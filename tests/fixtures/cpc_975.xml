@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000029729584</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/29/72/95/LEGIARTI000029729584.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>975</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2014-11-09</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089129">Livre II : Dispositions particulières à chaque juridiction.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-11-09" fin="2999-01-01" id="LEGISCTA000006117257">Titre VII : Dispositions particulières à la Cour de cassation.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1980-01-01" fin="2999-01-01" id="LEGISCTA000006135932">Chapitre Ier : La procédure avec représentation obligatoire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1980-01-01" etat="MODIFIE" fin="1989-09-15" id="LEGIARTI000006411647" num="975" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1989-09-15" etat="MODIFIE" fin="2006-03-01" id="LEGIARTI000006411648" num="975" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-01" etat="MODIFIE" fin="2008-05-25" id="LEGIARTI000006411649" num="975" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-05-25" etat="MODIFIE" fin="2014-11-09" id="LEGIARTI000018845604" num="975" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2014-11-09" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000029729584" num="975" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La déclaration de pourvoi contient, à peine de nullité :</p>
+<p> 1° Pour les demandeurs personnes physiques : l'indication des nom, prénoms et domicile ;</p>
+<p> Pour les demandeurs personnes morales : l'indication de leurs forme, dénomination et siège social et, s'agissant des autorités administratives ou judiciaires, l'indication de leur dénomination et du lieu où elles sont établies ;</p>
+<p> 2° Pour les défendeurs personnes physiques : l'indication des nom, prénoms et domicile ;</p>
+<p> Pour les défendeurs personnes morales : l'indication de leurs forme, dénomination et siège social et, s'agissant des autorités administratives ou judiciaires, l'indication de leur dénomination et du lieu où elles sont établies ;</p>
+<p> 3° La constitution de l'avocat au Conseil d'Etat et à la Cour de cassation du demandeur ;</p>
+<p> 4° L'indication de la décision attaquée.</p>
+<p> La déclaration précise, le cas échéant, les chefs de la décision auxquels le pourvoi est limité.</p>
+<p> Elle est signée par l'avocat au Conseil d'Etat et à la Cour de cassation. </p>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000029724108" datesignatexte="2014-11-06" id="LEGIARTI000029726144" naturetexte="DECRET" nortexte="JUSC1404879D" num="14" numtexte="2014-1338" sens="cible" typelien="MODIFIE">DÉCRET n°2014-1338 du 6 novembre 2014 - art. 14</LIEN>
+</LIENS>
+</ARTICLE>

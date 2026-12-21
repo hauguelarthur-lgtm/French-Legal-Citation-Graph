@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000023450761</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/23/45/07/LEGIARTI000023450761.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1479</NUM>
+
+<ETAT>ABROGE_DIFF</ETAT>
+
+<DATE_DEBUT>2011-05-01</DATE_DEBUT>
+<DATE_FIN>2027-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2999-01-01" id="LEGISCTA000006089134">Livre IV : L'arbitrage.</TITRE_TM>
+<TITRE_TM debut="1976-01-01" fin="1981-05-14" id="LEGISCTA000048519028">Livre IV : L'arbitrage.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1981-05-14" fin="2011-05-01" id="LEGISCTA000006117269">Titre Ier : Les conventions d'arbitrage.</TITRE_TM>
+<TITRE_TM debut="2011-05-01" fin="2999-01-01" id="LEGISCTA000023450934">Titre Ier : L'arbitrage interne.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2011-05-01" fin="2999-01-01" id="LEGISCTA000023421462">Chapitre IV : La sentence arbitrale</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1981-05-14" etat="MODIFIE" fin="2011-05-01" id="LEGIARTI000006412675" num="1479" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2011-05-01" etat="ABROGE_DIFF" fin="2027-01-01" id="LEGIARTI000023450761" num="1479" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2027-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000054637956" num="1479" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les délibérations du tribunal arbitral sont secrètes. </p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000000518652" datesignatexte="1980-05-14" id="LEGIARTI000006482464" naturetexte="DECRET" nortexte="" num="39" numtexte="80-354" sens="source" typelien="CONCORDANCE">Décret n°80-354 du 14 mai 1980 - art. 39 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000023417517" datesignatexte="2011-01-13" id="LEGIARTI000023419086" naturetexte="DECRET" nortexte="JUSC1025421D" num="2" numtexte="2011-48" sens="cible" typelien="MODIFIE">Décret n°2011-48 du 13 janvier 2011 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000054632457" datesignatexte="2026-08-06" id="LEGIARTI000054634157" naturetexte="DECRET" nortexte="JUSC2609620D" num="7" numtexte="2026-741" sens="cible" typelien="TRANSFERE">Décret n°2026-741 du 6 août 2026 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000054637987" naturetexte="CODE" nortexte="" num="1480" numtexte="" sens="source" typelien="CONCORDE">Code de procédure civile - art. 1480 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000054637921" naturetexte="CODE" nortexte="" num="1506" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1506 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

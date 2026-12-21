@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000042597347</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/42/59/73/LEGIARTI000042597347.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>54</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2021-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070716" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de procédure civile" debut="1976-01-01" fin="2999-01-01" id_txt="LEGITEXT000006070716">Code de procédure civile</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006089127">Livre Ier : Dispositions communes à toutes les juridictions</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006117224">Titre IV : La demande en justice.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006135864">Chapitre Ier : La demande initiale.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1976-01-01" fin="2999-01-01" id="LEGISCTA000006149644">Section I : La demande en matière contentieuse.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1976-01-01" etat="MODIFIE" fin="2006-03-01" id="LEGIARTI000006410153" num="54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-01" etat="MODIFIE" fin="2017-05-11" id="LEGIARTI000006410154" num="54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-11" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000034747901" num="54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2021-01-01" id="LEGIARTI000039623162" num="54" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2021-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000042597347" num="54" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l’article 12 du décret n° 2020-1452 du 27 novembre 2020, ces dispositions entrent en vigueur le 1<sup>er</sup> janvier 2021. Elles s'appliquent aux instances en cours à cette date.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>La demande initiale est formée par assignation ou par requête remise ou adressée au greffe de la juridiction. La requête peut être formée conjointement par les parties.<br/>
+<br/>
+<br/>
+A peine de nullité, la demande initiale mentionne :<br/>
+<br/>
+1° L'indication de la juridiction devant laquelle la demande est portée ;<br/>
+<br/>
+2° L'objet de la demande ;<br/>
+<br/>
+3° a) Pour les personnes physiques, les nom, prénoms, profession, domicile, nationalité, date et lieu de naissance de chacun des demandeurs ;<br/>
+<br/>
+b) Pour les personnes morales, leur forme, leur dénomination, leur siège social et l'organe qui les représente légalement ;<br/>
+<br/>
+4° Le cas échéant, les mentions relatives à la désignation des immeubles exigées pour la publication au fichier immobilier ;<br/>
+<br/>
+5° Lorsqu'elle doit être précédée d'une tentative de conciliation, de médiation ou de procédure participative, les diligences entreprises en vue d'une résolution amiable du litige ou la justification de la dispense d'une telle tentative.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000507244" datesignatexte="1975-12-05" id="JORFTEXT000000507244" naturetexte="DECRET" nortexte="" num="" numtexte="75-1123" sens="source" typelien="CODIFICATION">Décret n° 75-1123 du 5 décembre 1975</LIEN>
+<LIEN cidtexte="JORFTEXT000041990329" datesignatexte="2020-06-11" id="LEGIARTI000041991929" naturetexte="DECRET" nortexte="MTRT2005471D" num="1" numtexte="2020-713" sens="cible" typelien="CITATION">Décret n°2020-713 du 11 juin 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042066729" datesignatexte="2020-06-29" id="LEGIARTI000042068219" naturetexte="DECRET" nortexte="MTRT2007058D" num="1" numtexte="2020-825" sens="cible" typelien="CITATION">Décret n°2020-825 du 29 juin 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000042169987" datesignatexte="2020-07-29" id="LEGIARTI000042173239" naturetexte="DECRET" nortexte="MTRT2008556D" num="3" numtexte="2020-927" sens="cible" typelien="CITATION">Décret n°2020-927 du 29 juillet 2020 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000042574191" datesignatexte="2020-11-27" id="LEGIARTI000042578722" naturetexte="DECRET" nortexte="JUSC2025012D" num="1" numtexte="2020-1452" sens="cible" typelien="MODIFIE">Décret n°2020-1452 du 27 novembre 2020 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000044559743" datesignatexte="2021-12-23" id="LEGIARTI000044624537" naturetexte="DECRET" nortexte="MTRT2131275D" num="1" numtexte="2021-1791" sens="cible" typelien="CITATION">Décret n°2021-1791 du 23 décembre 2021 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000042597262" naturetexte="CODE" nortexte="" num="1000" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1000 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039624788" naturetexte="CODE" nortexte="" num="1052" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 1052 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000054560943" naturetexte="CODE" nortexte="" num="56" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 56 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039623150" naturetexte="CODE" nortexte="" num="57" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 57 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039623508" naturetexte="CODE" nortexte="" num="752" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 752 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039623505" naturetexte="CODE" nortexte="" num="753" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 753 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039623489" naturetexte="CODE" nortexte="" num="757" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 757 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000039624001" naturetexte="CODE" nortexte="" num="855" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 855 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000044200286" naturetexte="CODE" nortexte="" num="885" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 885 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070716" datesignatexte="2999-01-01" id="LEGIARTI000048868961" naturetexte="CODE" nortexte="" num="901" numtexte="" sens="cible" typelien="CITATION">Code de procédure civile - art. 901 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000042069089" naturetexte="CODE" nortexte="" num="R2122-27" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R2122-27 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000042174978" naturetexte="CODE" nortexte="" num="R2122-39" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R2122-39</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000042174903" naturetexte="CODE" nortexte="" num="R2122-95" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R2122-95 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000044630196" naturetexte="CODE" nortexte="" num="R7343-17" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R7343-17 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000044630222" naturetexte="CODE" nortexte="" num="R7343-27" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R7343-27 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000044630249" naturetexte="CODE" nortexte="" num="R7343-36" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R7343-36 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000044630307" naturetexte="CODE" nortexte="" num="R7343-56" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R7343-56 (V)</LIEN>
+</LIENS>
+</ARTICLE>

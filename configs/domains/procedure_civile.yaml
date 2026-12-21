@@ -1,0 +1,19 @@
+domain: procedure_civile
+# Must not be later than the LEGI dump, or articles changed in between would be wrong.
+reference_date: 2026-11-08
+codes:
+  - Code de procédure civile
+  - Code civil
+issue_taxonomy:
+  - recevabilité de la preuve
+  - fin de non-recevoir
+  - compétence juridictionnelle
+  - délais de procédure
+reference_patterns: default_fr
+traversal:
+  max_depth: 3
+  beam_k: 4
+  min_score: 0.35            # placeholder: calibrate on the eval set (M5)
+  follow: [CITES, CITED_BY]
+llm_prompts: prompts/procedure_civile/
+eval_set: eval/procedure_civile.jsonl
