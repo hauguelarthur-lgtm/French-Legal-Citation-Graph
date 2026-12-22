@@ -1,4 +1,4 @@
-"""Command line: `legal-graph eu|build|graph|show|view <domain.yaml>`."""
+"""Command line: `legal-graph eu|build|graph|cases|show|view <domain.yaml>`."""
 
 import argparse
 import re
@@ -8,10 +8,13 @@ from pathlib import Path
 
 import yaml
 
+from legal_graph.cases.build import build_cases
+from legal_graph.cases.show import cases_for, count_cases, describe
 from legal_graph.config import CODES_FILE, ROOT, DomainConfig, load_domain
 from legal_graph.ingest import eu
 from legal_graph.ingest.corpus import build_corpus
 from legal_graph.ingest.legi import find_dump
+from legal_graph.ingest.versions import build_versions
 from legal_graph.refs.parse import canon, fold
 from legal_graph.refs.resolve import build_graph
 from legal_graph.store import connect
@@ -23,6 +26,10 @@ EU_STORE = DATA / "raw" / "eu" / "eu.sqlite"
 def db_path(cfg: DomainConfig) -> Path:
     """One corpus per reference date, shared by the domains that use this date."""
     return DATA / "processed" / f"legi_{cfg.reference_date}.sqlite"
+
+
+def cases_path(cfg: DomainConfig) -> Path:
+    return DATA / "processed" / f"cases_{cfg.reference_date}.sqlite"
 
 
 def fetch_eu(cfg: DomainConfig) -> None:
@@ -59,6 +66,23 @@ def graph(cfg: DomainConfig) -> None:
     for name, n in sorted(count.items(), key=lambda x: (x[0].split()[0], -x[1])):
         if n >= 100 or not name.startswith("unresolved"):
             print(f"{n:12,} {name}")
+
+
+def cases(cfg: DomainConfig) -> None:
+    """Link the court decisions to the articles in force."""
+    if not db_path(cfg).exists():
+        sys.exit("No corpus for this date: run `legal-graph build` first")
+    dump, _ = find_dump(DATA / "raw" / "legi")
+    versions = db_path(cfg).with_name(f"versions_{dump.name.split('_')[3][:8]}.sqlite")
+    if not versions.exists():  # depends on the dump only, not on the reference date
+        print("Reading the past versions of the articles…", flush=True)
+        build_versions(dump, versions)
+    aliases = yaml.safe_load(CODES_FILE.read_text(encoding="utf-8"))
+    print("Reading the decisions…", flush=True)
+    count = build_cases(DATA / "raw" / "cases", db_path(cfg), versions, cases_path(cfg), aliases,
+                        cfg.reference_date.isoformat())  # fmt: skip
+    for name, n in sorted(count.items()):
+        print(f"{n:12,} {name}")
 
 
 def find_texts(db: sqlite3.Connection, name: str) -> list[tuple[str, str]]:
@@ -102,6 +126,7 @@ def show(cfg: DomainConfig, num: str, text: str | None) -> None:
     from legal_graph.graph.build import section_path
 
     db = connect(db_path(cfg))
+    decisions = connect(cases_path(cfg)) if cases_path(cfg).exists() else None
     for aid in find_articles(db, cfg, num, text):
         title, n, start, section, nota = db.execute(
             "SELECT t.title, a.num, a.date_debut, a.section_id, a.nota "
@@ -121,6 +146,10 @@ def show(cfg: DomainConfig, num: str, text: str | None) -> None:
         out = db.execute(count.format("dst", "src_article"), (aid,)).fetchone()[0]
         cited = db.execute(count.format("src_article", "dst"), (aid,)).fetchone()[0]
         print(f"  Cites {out} articles or texts, cited by {cited} articles")
+        if decisions:
+            print(f"  {count_cases(decisions, aid)} court decisions")
+            for case in cases_for(decisions, aid):
+                print(f"  - {describe(case, num)}")
 
 
 def view(cfg: DomainConfig, num: str | None, text: str | None, depth: int, nodes: int) -> None:
@@ -157,7 +186,8 @@ def main() -> None:
         "eu": "download EU law (optional, before build)",
         "build": "read every text in force from the dump",
         "graph": "extract the citations (run after build)",
-        "show": "print an article",
+        "cases": "link court decisions to the articles (optional, after build)",
+        "show": "print an article, and the main decisions about it",
         "view": "draw the surroundings of an article, or a whole text, as an HTML page",
     }
     for cmd, about in helps.items():
@@ -177,6 +207,8 @@ def main() -> None:
         build(cfg)
     elif args.cmd == "graph":
         graph(cfg)
+    elif args.cmd == "cases":
+        cases(cfg)
     elif args.cmd == "show":
         show(cfg, args.num, args.text)
     else:

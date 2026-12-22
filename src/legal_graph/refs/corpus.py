@@ -111,7 +111,7 @@ def text_group(nature: str) -> str:
 
 
 class Corpus:
-    def __init__(self, db: sqlite3.Connection):
+    def __init__(self, db: sqlite3.Connection, articles: bool = True):
         self.db = db
         self.texts: dict[str, TextInfo] = {}
         self.by_ref: dict[str, list[str]] = defaultdict(list)  # "LOI:65-557", "LOI:1965-07-10"
@@ -132,6 +132,8 @@ class Corpus:
         self._eu_aliases(eu_acts)
         self.articles: dict[str, Art] = {}
         self.of_text: dict[str, list[Art]] = defaultdict(list)
+        if not articles:  # enough to identify laws by number or date
+            return
         for row in db.execute("SELECT id_legi, text_id, num, section_id FROM article"):
             a = self.articles[row[0]] = Art(*row)
             self.of_text[a.text].append(a)

@@ -10,7 +10,10 @@ articles. The output helps find texts; it is not legal advice.
 - [x] M2: citation graph from the text and the official links
 - [x] Whole corpus: every code, law, ordinance, decree and arrêté in LEGI, not only two codes
 - [x] EU law: regulations, directives, the treaties, the Charter and the Lugano Convention
-- [ ] M3: search
+- [x] Case law, step 1: Cour de cassation (published decisions) and Conseil constitutionnel, shown
+  beside the articles
+- [ ] M3: search. The 20 evaluation questions are drafted (`eval/questions.jsonl`) and wait for a
+  legal review
 
 ## Usage
 Put the LEGI full dump (`Freemium_legi_global_*.tar.gz`, from
@@ -21,17 +24,23 @@ uv sync
 uv run legal-graph eu configs/domains/procedure_civile.yaml       # EU law, about 45 minutes, optional
 uv run legal-graph build configs/domains/procedure_civile.yaml
 uv run legal-graph graph configs/domains/procedure_civile.yaml
-uv run legal-graph show configs/domains/procedure_civile.yaml 145
+uv run legal-graph cases configs/domains/procedure_civile.yaml    # court decisions, optional
+uv run legal-graph show configs/domains/procedure_civile.yaml 145  # with the main decisions
 uv run legal-graph view configs/domains/procedure_civile.yaml 145             # around one article
 uv run legal-graph view configs/domains/procedure_civile.yaml 1 --text 78-17   # any other text
 uv run legal-graph show configs/domains/procedure_civile.yaml 6 --text 32016R0679   # GDPR, by CELEX number
 uv run legal-graph view configs/domains/procedure_civile.yaml --text "Code civil"  # a whole text
 uv run pytest
 uv run python scripts/check_references.py
+uv run python scripts/check_cases.py       # links between decisions and articles, checked by hand
 ```
 
 `build` takes about 7 minutes and `graph` about 5 (6 processes), EU law included. `eu` can be run
 again at any time: it refreshes the list of acts and only downloads what is missing.
+
+`cases` needs the two full files `Freemium_cass_global_*` and `Freemium_constit_global_*` (264 MB, from
+https://echanges.dila.gouv.fr/OPENDATA/, folders CASS and CONSTIT) under `data/raw/cases/`. It first
+reads the past versions of all articles from the LEGI dump (about 2 minutes, done once per dump).
 
 The result is one database per reference date, `data/processed/legi_<date>.sqlite` (2.8 GB), shared by all domains. The domain
 file does not limit what is in it: `main_codes` only says where to look for an article number given
@@ -40,7 +49,7 @@ without its code. `--text` takes a title, a number or a LEGI ID.
 ## Coverage
 Everything in the LEGI dump that is in force on the reference date: 696,219 articles (6.9 million
 alinéas) from 119,056 texts. Repealed texts are known by title only, so that citations to them can
-be labelled. Not included: case law, collective agreements (KALI), other treaties such as the ECHR,
+be labelled. Not included: collective agreements (KALI), other treaties such as the ECHR,
 and texts published only in the Journal officiel. Citations to those end on a leaf node.
 
 ### EU law
@@ -61,6 +70,39 @@ Charter, the Lugano Convention of 2007, and the few decisions French law cites b
 - About 30 old or badly formatted acts have no article; `build` lists them. Eight regulations of
   1962-1966 have no French page and are known by title only.
 - Consolidated texts have documentary value only. The Journal officiel is authentic.
+
+### Case law
+Decisions are resources shown beside an article. They are not nodes of the graph, are not embedded
+and never reach the LLM. They live in their own file, `cases_<date>.sqlite`, so a change there does not
+touch the law. Code: `src/legal_graph/cases/`.
+
+- **Which passages count**: only those where the court itself names the law. That is the list of
+  articles applied, the "Vu l'article…" lines, the official summary, and the ruling of the Conseil
+  constitutionnel. Articles cited by the parties are ignored, and so is the final "Vu l'article 700".
+- **Which version was applied**: the one the decision names ("dans sa rédaction issue de…"), otherwise
+  the one in force that day. If the number held another rule in the ten years before, the decision's
+  own words must settle it.
+- **What it has become**: the official concordances of LEGI (old 1382 → 1240), the same number if the
+  rule is still recognisable, or an article created the same day with nearly the same text
+  (CPC 809 → 835).
+- **Split articles** (old 1134 → 1103, 1104, 1193) are linked only if the decision gives the new number
+  or the alinéa, or if one part took over most of the text. Otherwise the link is left out.
+- **Renumbered and rewritten** articles need more than the official concordance, which also joins rules
+  that only share a subject: their rare words must match. This loses some right links (old 1165 → 1199).
+- **Left out**: anything unclear goes to `not_linked` with its reason. A number that holds another
+  rule today is never linked (old 2262).
+- **Warnings**: `changed` and `rule` say if the article was reworded, renumbered, split or largely
+  rewritten since. Case law that a later decision overturned is not detected.
+- **Names**: judges and lawyers are not recorded. The full text is not stored, only a link to
+  Légifrance.
+- **Size**: 73,662 decisions linked to 15,493 articles by 126,293 links, out of 147,817 decisions read. The
+  others cite nothing readable, or only articles that no longer have a certain equivalent. The build
+  takes about 3 minutes once the past versions are read (`cases` 213 MB, `versions` 751 MB).
+- **Precision**: 59 links right out of 60 read by hand (29/30 on renumbered articles, 30/30 at random),
+  in `eval/case_links.jsonl`. Read by comparing the texts, not by a lawyer.
+- **Limits**: only decisions published in the Bulletin. LEGI's history is incomplete before the 1980s,
+  and codes replaced before then (Code du travail before 1973) are absent. The European Convention on
+  Human Rights is not in the corpus, so citations to it are logged.
 
 ## Conventions
 - **In force** means `date_debut <= reference_date < date_fin`. `ETAT` is not used.

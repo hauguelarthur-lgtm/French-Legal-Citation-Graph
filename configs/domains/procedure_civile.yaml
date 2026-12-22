@@ -18,4 +18,4 @@ traversal:
   min_score: 0.35            # placeholder: calibrate on the eval set (M5)
   follow: [CITES, CITED_BY]
 llm_prompts: prompts/procedure_civile/
-eval_set: eval/procedure_civile.jsonl
+eval_set: eval/questions.jsonl
