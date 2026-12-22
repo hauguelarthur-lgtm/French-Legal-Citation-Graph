@@ -1,22 +1,21 @@
-from datetime import date, timedelta
+from datetime import timedelta
 from pathlib import Path
 
 import pytest
 from lxml import etree
 
 from legal_graph.parse.alineas import iter_lines, read_marker, split_alineas
-from legal_graph.parse.articles import in_force, parse_article
+from legal_graph.parse.articles import in_force, parse_article, peek
 
 FIXTURES = Path(__file__).parent / "fixtures"  # real LEGI files
-REF = date(2026, 11, 8)
-CODES = {
-    "cpc": ("LEGITEXT000006070716", "Code de procédure civile"),
-    "cciv": ("LEGITEXT000006070721", "Code civil"),
-}
+REF = "2026-11-08"
 
 
 def article(name, ref=REF):
-    return parse_article(FIXTURES / f"{name}.xml", *CODES[name.split("_")[0]], ref)
+    """None if the article is not in force on `ref`."""
+    xml = (FIXTURES / f"{name}.xml").read_bytes()
+    current, _ = peek(xml, ref)
+    return parse_article(xml, ref)[1] if current else None
 
 
 def split(xml):
@@ -69,18 +68,22 @@ def test_second_list_uses_its_own_introduction():
 def test_abroge_diff_is_kept_until_its_end_date():
     a = article("cpc_abroge_diff")
     assert a.etat == "ABROGE_DIFF"
-    assert article("cpc_abroge_diff", a.date_fin - timedelta(days=1)) is not None
-    assert article("cpc_abroge_diff", a.date_fin) is None
+    assert article("cpc_abroge_diff", str(a.date_fin - timedelta(days=1))) is not None
+    assert article("cpc_abroge_diff", str(a.date_fin)) is None
 
 
 def test_validity_interval_is_half_open():
-    start, end = date(2020, 1, 1), date(2021, 1, 1)
+    start, end = "2020-01-01", "2021-01-01"
     assert in_force(start, end, start) and not in_force(start, end, end)
+    assert not in_force("2999-01-01", "2999-01-01", REF)  # articles that only amended a text
 
 
-def test_wrong_code_name_is_rejected():
-    with pytest.raises(ValueError, match="Code pénal"):
-        parse_article(FIXTURES / "cpc_145.xml", "X", "Code pénal", REF)
+def test_text_is_described():
+    text, a = parse_article((FIXTURES / "cpc_145.xml").read_bytes(), REF)
+    assert (text.id, text.nature, text.title) == (
+        "LEGITEXT000006070716", "CODE", "Code de procédure civile",
+    )  # fmt: skip
+    assert a.text_id == text.id
 
 
 def test_inline_tags_and_comments_do_not_split_lines():

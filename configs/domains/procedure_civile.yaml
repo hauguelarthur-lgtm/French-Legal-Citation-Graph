@@ -1,7 +1,9 @@
 domain: procedure_civile
 # Must not be later than the LEGI dump, or articles changed in between would be wrong.
 reference_date: 2026-11-08
-codes:
+# The corpus holds every text in force. These codes are only looked at first when an article
+# number is given without its code.
+main_codes:
   - Code de procédure civile
   - Code civil
 issue_taxonomy:

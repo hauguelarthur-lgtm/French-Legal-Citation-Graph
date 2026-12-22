@@ -15,7 +15,7 @@ import torch
 from sentence_transformers import CrossEncoder, SentenceTransformer
 
 QUESTION = "Puis-je demander une expertise avant tout procès pour conserver une preuve ?"
-DB = Path(__file__).parents[1] / "data/processed/procedure_civile.sqlite"
+PROCESSED = Path(__file__).parents[1] / "data/processed"
 
 
 def timed(fn):
@@ -31,7 +31,11 @@ def main():
     ap.add_argument("--sample", type=int, default=96)
     args = ap.parse_args()
 
-    texts = [t for (t,) in sqlite3.connect(DB).execute("SELECT text FROM alinea ORDER BY id")]
+    db = sqlite3.connect(sorted(PROCESSED.glob("legi_*.sqlite"))[-1])
+    # The two codes the published figures were measured on
+    codes = "('LEGITEXT000006070716', 'LEGITEXT000006070721')"
+    query = f"SELECT id_legi FROM article WHERE text_id IN {codes}"
+    texts = [t for (t,) in db.execute(f"SELECT text FROM alinea WHERE article_id IN ({query})")]
     sample = random.Random(0).sample(texts, args.sample)
     print(f"torch {torch.__version__}, {torch.get_num_threads()} threads, {len(texts)} alinéas")
 

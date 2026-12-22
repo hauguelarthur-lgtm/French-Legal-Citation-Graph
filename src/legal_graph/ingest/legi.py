@@ -1,8 +1,8 @@
-"""Extract the configured codes from the LEGI full dump."""
+"""Read the LEGI full dump as a stream: extracting its 5.9 million entries would be too slow."""
 
 import re
-import shutil
 import subprocess
+from collections.abc import Iterator
 from datetime import date
 from pathlib import Path
 
@@ -22,30 +22,43 @@ def find_dump(raw_dir: Path) -> tuple[Path, date]:
     return path, day
 
 
-def extract_codes(dump: Path, code_ids: list[str], out_dir: Path) -> dict[str, Path]:
-    """Extract each code to `out_dir/<code_id>`, reading the archive at most once.
+def iter_members(dump: Path, prefix: str = "LEGIARTI") -> Iterator[tuple[str, bytes]]:
+    """Yield (file name, content) for the files whose name starts with `prefix`.
 
-    Codes already extracted are skipped. Extraction goes to a temporary folder that is renamed
-    at the end, so an interrupted run is never mistaken for a complete one.
+    This reads tar headers directly: `tarfile` builds an object per member, which is far slower.
+    Raises if the archive is truncated or corrupt.
     """
-    targets = {c: out_dir / c for c in code_ids}
-    todo = [c for c, p in targets.items() if not p.exists()]
-    if not todo:
-        return targets
-
-    tmp = out_dir / ".partial"
-    shutil.rmtree(tmp, ignore_errors=True)
-    tmp.mkdir(parents=True)
-    # GNU tar is much faster than tarfile on an archive with this many members.
-    subprocess.run(
-        ["tar", "-xzf", dump, "-C", tmp, "--no-same-owner", "--wildcards"]
-        + [f"*/{c}/*" for c in todo],
-        check=True,
-    )
-    for c in todo:
-        found = [p for p in tmp.rglob(c) if p.is_dir()]
-        if len(found) != 1:
-            raise RuntimeError(f"Expected one folder for {c} in {dump.name}, found {len(found)}")
-        found[0].rename(targets[c])
-    shutil.rmtree(tmp)
-    return targets
+    proc = subprocess.Popen(["gzip", "-dc", str(dump)], stdout=subprocess.PIPE, bufsize=1 << 20)
+    read = proc.stdout.read
+    long_name = None
+    finished = False
+    try:
+        while len(header := read(512)) == 512:
+            if header[0] == 0:  # end-of-archive marker
+                finished = True
+                while read(1 << 20):  # let gzip check the rest of the file
+                    pass
+                break
+            size = int(header[124:136].strip(b"\0 ") or b"0", 8)
+            kind = header[156:157]
+            body = read((size + 511) // 512 * 512) if size else b""
+            if len(body) < size:
+                break
+            if kind == b"L":  # GNU: the name of the next member
+                long_name = body[:size].rstrip(b"\0")
+                continue
+            if kind == b"x":  # PAX: same, as "<len> path=<name>\n"
+                if m := re.search(rb"\d+ path=([^\n]+)\n", body[:size]):
+                    long_name = m[1]
+                continue
+            name = long_name or header[:100].rstrip(b"\0")
+            long_name = None
+            base = name.rsplit(b"/", 1)[-1].decode()
+            if kind in (b"0", b"\0") and base.startswith(prefix):
+                yield base, body[:size]
+        if not finished or proc.wait() != 0:
+            raise RuntimeError(f"{dump.name} is truncated or corrupt")
+    finally:
+        proc.stdout.close()
+        proc.kill()
+        proc.wait()

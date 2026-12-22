@@ -1,80 +1,186 @@
-"""Command line: `legal-graph build <domain.yaml>` and `legal-graph show <domain.yaml> <num>`."""
+"""Command line: `legal-graph eu|build|graph|show|view <domain.yaml>`."""
 
 import argparse
-import json
+import re
 import sqlite3
 import sys
-from collections import Counter
 from pathlib import Path
 
-from legal_graph.config import ROOT, DomainConfig, load_domain
-from legal_graph.ingest.legi import extract_codes, find_dump
-from legal_graph.parse.articles import parse_code
-from legal_graph.store import write_db
+import yaml
+
+from legal_graph.config import CODES_FILE, ROOT, DomainConfig, load_domain
+from legal_graph.ingest import eu
+from legal_graph.ingest.corpus import build_corpus
+from legal_graph.ingest.legi import find_dump
+from legal_graph.refs.parse import canon, fold
+from legal_graph.refs.resolve import build_graph
+from legal_graph.store import connect
 
 DATA = ROOT / "data"
+EU_STORE = DATA / "raw" / "eu" / "eu.sqlite"
 
 
 def db_path(cfg: DomainConfig) -> Path:
-    return DATA / "processed" / f"{cfg.domain}.sqlite"
+    """One corpus per reference date, shared by the domains that use this date."""
+    return DATA / "processed" / f"legi_{cfg.reference_date}.sqlite"
+
+
+def fetch_eu(cfg: DomainConfig) -> None:
+    """Download the EU acts in force. Run it again after an interruption: it resumes."""
+    decisions: set[str] = set()
+    if db_path(cfg).exists():
+        db = connect(db_path(cfg))
+        if db.execute("SELECT 1 FROM sqlite_master WHERE name = 'external'").fetchone():
+            decisions = eu.cited_decisions(db)
+        db.close()  # the download is long: do not hold the corpus meanwhile
+    store = eu.open_store(EU_STORE)
+    print("Listing the acts…", flush=True)
+    eu.list_acts(store, decisions)
+    for name, n in eu.download(store, cfg.reference_date.isoformat()).items():
+        print(f"{n:12,} {name}")
 
 
 def build(cfg: DomainConfig) -> None:
     dump, dump_date = find_dump(DATA / "raw" / "legi")
     if cfg.reference_date > dump_date:
         sys.exit(f"reference_date {cfg.reference_date} is later than the dump ({dump_date}).")
-    codes = cfg.code_ids()
-    print(f"Extracting from {dump.name} (skipped if already done)")
-    dirs = extract_codes(dump, list(codes.values()), DATA / "interim" / dump_date.isoformat())
-
-    articles = []
-    for name, cid in codes.items():
-        arts = parse_code(dirs[cid], cid, name, cfg.reference_date)
-        articles += arts
-        dupes = [n for n, c in Counter(a.num for a in arts).items() if c > 1]
-        empty = [a.num for a in arts if not a.alineas]
-        print(
-            f"{name}: {len(arts)} articles in force, {sum(len(a.alineas) for a in arts)} alinéas, "
-            f"{sum(x.marker is not None for a in arts for x in a.alineas)} list items"
-        )
-        print(f"  duplicate numbers: {dupes or 'none'} | empty: {empty or 'none'}")
-    meta = {"reference_date": cfg.reference_date.isoformat(), "dump": dump.name}
-    write_db(db_path(cfg), meta, codes, articles)
-    print(f"Wrote {db_path(cfg).relative_to(ROOT)}")
+    print(f"Reading {dump.name}")
+    count = build_corpus(dump, cfg.reference_date.isoformat(), db_path(cfg), EU_STORE)
+    for name, n in count.items():
+        print(f"{n:12,} {name}")
+    print(f"Wrote {db_path(cfg).relative_to(ROOT)}. Next: legal-graph graph")
 
 
-def show(cfg: DomainConfig, num: str) -> None:
-    db = sqlite3.connect(f"file:{db_path(cfg)}?mode=ro", uri=True)
+def graph(cfg: DomainConfig) -> None:
+    """Extract citations from the parsed articles and store them as edges."""
+    if not db_path(cfg).exists():
+        sys.exit("No corpus for this date: run `legal-graph build` first")
+    count = build_graph(db_path(cfg), yaml.safe_load(CODES_FILE.read_text(encoding="utf-8")))
+    for name, n in sorted(count.items(), key=lambda x: (x[0].split()[0], -x[1])):
+        if n >= 100 or not name.startswith("unresolved"):
+            print(f"{n:12,} {name}")
+
+
+def find_texts(db: sqlite3.Connection, name: str) -> list[tuple[str, str]]:
+    """Texts in force by ID, number ("78-17") or the beginning of their title."""
     rows = db.execute(
-        "SELECT a.id_legi, c.name, a.path, a.date_debut FROM article a "
-        "JOIN code c ON c.id = a.code_id WHERE a.num = ?",
-        (num,),
+        "SELECT id, title FROM text WHERE in_force AND (id = ?1 OR num = ?1)", (name,)
     ).fetchall()
-    if not rows:
-        sys.exit(f"No article {num} in {cfg.domain}")
-    for aid, code, path, start in rows:
-        print(f"\n{code}, art. {num} ({aid}, since {start})")
-        print("  " + " > ".join(s["title"] for s in json.loads(path)))
-        for n, parent, text in db.execute(
-            "SELECT n, parent_id, text FROM alinea WHERE article_id = ? ORDER BY n", (aid,)
+    if rows:
+        return rows
+    wanted = " ".join(re.findall(r"\w+", fold(name)))
+    every = db.execute("SELECT id, title FROM text WHERE in_force ORDER BY nature <> 'CODE', id")
+    found = [(i, t) for i, t in every if " ".join(re.findall(r"\w+", fold(t))).startswith(wanted)]
+    exact = [(i, t) for i, t in found if fold(t).strip(" .") == fold(name).strip(" .")]
+    return exact or found
+
+
+def find_articles(db, cfg: DomainConfig, num: str, text: str | None) -> list[str]:
+    if text:
+        texts = find_texts(db, text)
+        if not texts:
+            sys.exit(f"No text in force matches {text!r}")
+        if len(texts) > 1:
+            for i, title in texts[:15]:
+                print(f"  {i}  {title[:110]}")
+            sys.exit(f"{len(texts)} texts match {text!r}: use an ID or a longer title")
+        ids = [texts[0][0]]
+    else:
+        ids = list(cfg.code_ids().values())
+    found = [
+        a
+        for t in ids
+        for a, n in db.execute("SELECT id_legi, num FROM article WHERE text_id = ?", (t,))
+        if canon(n) == canon(num)
+    ]
+    if not found:
+        sys.exit(f"No article {num} in force in {text or ', '.join(cfg.main_codes)}")
+    return found
+
+
+def show(cfg: DomainConfig, num: str, text: str | None) -> None:
+    from legal_graph.graph.build import section_path
+
+    db = connect(db_path(cfg))
+    for aid in find_articles(db, cfg, num, text):
+        title, n, start, section, nota = db.execute(
+            "SELECT t.title, a.num, a.date_debut, a.section_id, a.nota "
+            "FROM article a JOIN text t ON t.id = a.text_id WHERE a.id_legi = ?", (aid,)
+        ).fetchone()  # fmt: skip
+        print(f"\n{title}, art. {n} ({aid}, since {start})")
+        print("  " + " > ".join(section_path(db, section)))
+        for n, parent, line in db.execute(
+            "SELECT n, parent_n, text FROM alinea WHERE article_id = ? ORDER BY n", (aid,)
         ):
-            print(f"  [{n}{' in ' + parent.split('#')[1] if parent else ''}] {text}")
+            print(f"  [{n}{f' in {parent}' if parent else ''}] {line}")
+        if nota:
+            print(f"  NOTA: {nota}")
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE name = 'edge'").fetchone():
+            continue  # `legal-graph graph` has not been run yet
+        count = "SELECT count(DISTINCT {}) FROM edge WHERE {} = ? AND type <> 'OWN_SECTION'"
+        out = db.execute(count.format("dst", "src_article"), (aid,)).fetchone()[0]
+        cited = db.execute(count.format("src_article", "dst"), (aid,)).fetchone()[0]
+        print(f"  Cites {out} articles or texts, cited by {cited} articles")
+
+
+def view(cfg: DomainConfig, num: str | None, text: str | None, depth: int, nodes: int) -> None:
+    from legal_graph.graph.build import neighbourhood, text_graph
+    from legal_graph.ui.pyvis_view import render
+
+    db = connect(db_path(cfg))
+    if num is None:
+        texts = find_texts(db, text or cfg.main_codes[0])
+        if len(texts) != 1:
+            sys.exit(f"{len(texts)} texts match {text!r}: use an ID or a longer title")
+        tid, title = texts[0]
+        g, root, note, name = text_graph(db, tid), None, title, tid
+        if not g:
+            sys.exit(f"No citation between the articles of {title}")
+    else:
+        root = find_articles(db, cfg, num, text)[0]
+        g, left_out = neighbourhood(db, root, depth, nodes)
+        d = g.nodes[root]
+        note = f"Around {d['text_name']}, art. {d['num']}"
+        note += f": {left_out} more neighbours not shown" if left_out else ""
+        name = root.replace("/", "_")  # EU articles: "32016R0679/a6"
+    out = DATA / "processed" / "views" / f"{name}.html"
+    out.parent.mkdir(exist_ok=True)
+    render(g, out, root, note)
+    print(note)
+    print(f"{g.number_of_nodes()} nodes, {g.number_of_edges()} citations: {out.relative_to(ROOT)}")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="legal-graph")
     sub = parser.add_subparsers(dest="cmd", required=True)
-    for cmd in ("build", "show"):
-        p = sub.add_parser(cmd)
+    helps = {
+        "eu": "download EU law (optional, before build)",
+        "build": "read every text in force from the dump",
+        "graph": "extract the citations (run after build)",
+        "show": "print an article",
+        "view": "draw the surroundings of an article, or a whole text, as an HTML page",
+    }
+    for cmd, about in helps.items():
+        p = sub.add_parser(cmd, help=about)
         p.add_argument("config", type=Path)
-        if cmd == "show":
-            p.add_argument("num")
+        if cmd in ("show", "view"):
+            p.add_argument("num", nargs="?" if cmd == "view" else None)
+            p.add_argument("--text", help='title, number ("78-17") or ID; default: the main codes')
+        if cmd == "view":
+            p.add_argument("--depth", type=int, default=1)
+            p.add_argument("--nodes", type=int, default=250, help="most nodes to draw")
     args = parser.parse_args()
     cfg = load_domain(args.config)
-    if args.cmd == "build":
+    if args.cmd == "eu":
+        fetch_eu(cfg)
+    elif args.cmd == "build":
         build(cfg)
+    elif args.cmd == "graph":
+        graph(cfg)
+    elif args.cmd == "show":
+        show(cfg, args.num, args.text)
     else:
-        show(cfg, args.num)
+        view(cfg, args.num, args.text, args.depth, args.nodes)
 
 
 if __name__ == "__main__":

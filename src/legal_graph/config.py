@@ -25,7 +25,9 @@ class Traversal(Strict):
 class DomainConfig(Strict):
     domain: str
     reference_date: date
-    codes: list[str] = Field(min_length=1)
+    # The corpus always holds every text. These are only the codes looked at first when an
+    # article number is given without its code.
+    main_codes: list[str] = Field(min_length=1)
     issue_taxonomy: list[str] = Field(min_length=1)
     reference_patterns: str = "default_fr"
     traversal: Traversal = Traversal()
@@ -33,11 +35,11 @@ class DomainConfig(Strict):
     eval_set: Path
 
     def code_ids(self, codes_file: Path = CODES_FILE) -> dict[str, str]:
-        """Map each configured code name to its LEGITEXT ID."""
+        """Map each main code name to its LEGITEXT ID."""
         known = yaml.safe_load(codes_file.read_text(encoding="utf-8"))
-        if missing := [c for c in self.codes if c not in known]:
+        if missing := [c for c in self.main_codes if c not in known]:
             raise ValueError(f"No LEGITEXT ID in {codes_file} for: {', '.join(missing)}")
-        return {c: known[c] for c in self.codes}
+        return {c: known[c] for c in self.main_codes}
 
 
 def load_domain(path: Path) -> DomainConfig:

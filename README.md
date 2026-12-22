@@ -7,7 +7,10 @@ articles. The output helps find texts; it is not legal advice.
 ## Status
 - [x] Step 0: project setup, domain config, embedder and reranker benchmark (LLM still to time)
 - [x] M1: LEGI dump → articles and alinéas in force on the reference date
-- [ ] M2: citation graph
+- [x] M2: citation graph from the text and the official links
+- [x] Whole corpus: every code, law, ordinance, decree and arrêté in LEGI, not only two codes
+- [x] EU law: regulations, directives, the treaties, the Charter and the Lugano Convention
+- [ ] M3: search
 
 ## Usage
 Put the LEGI full dump (`Freemium_legi_global_*.tar.gz`, from
@@ -15,20 +18,82 @@ https://echanges.dila.gouv.fr/OPENDATA/LEGI/) under `data/raw/legi/`, then:
 
 ```bash
 uv sync
+uv run legal-graph eu configs/domains/procedure_civile.yaml       # EU law, about 45 minutes, optional
 uv run legal-graph build configs/domains/procedure_civile.yaml
+uv run legal-graph graph configs/domains/procedure_civile.yaml
 uv run legal-graph show configs/domains/procedure_civile.yaml 145
+uv run legal-graph view configs/domains/procedure_civile.yaml 145             # around one article
+uv run legal-graph view configs/domains/procedure_civile.yaml 1 --text 78-17   # any other text
+uv run legal-graph show configs/domains/procedure_civile.yaml 6 --text 32016R0679   # GDPR, by CELEX number
+uv run legal-graph view configs/domains/procedure_civile.yaml --text "Code civil"  # a whole text
 uv run pytest
+uv run python scripts/check_references.py
 ```
 
-The first build takes about 1.5 minutes to read the archive; later builds take seconds.
-The result is `data/processed/<domain>.sqlite`.
+`build` takes about 7 minutes and `graph` about 5 (6 processes), EU law included. `eu` can be run
+again at any time: it refreshes the list of acts and only downloads what is missing.
+
+The result is one database per reference date, `data/processed/legi_<date>.sqlite` (2.8 GB), shared by all domains. The domain
+file does not limit what is in it: `main_codes` only says where to look for an article number given
+without its code. `--text` takes a title, a number or a LEGI ID.
+
+## Coverage
+Everything in the LEGI dump that is in force on the reference date: 696,219 articles (6.9 million
+alinéas) from 119,056 texts. Repealed texts are known by title only, so that citations to them can
+be labelled. Not included: case law, collective agreements (KALI), other treaties such as the ECHR,
+and texts published only in the Journal officiel. Citations to those end on a leaf node.
+
+### EU law
+From the Publications Office (`src/legal_graph/ingest/eu.py`), in French: 17,620 acts in force on the
+reference date, 110,098 articles. That is every regulation and directive, the TEU, the TFEU, the
+Charter, the Lugano Convention of 2007, and the few decisions French law cites by number.
+
+- **Version**: the latest consolidated version on the reference date, or the original if there is
+  none in French. `text.version` says which. If a newer version exists only as a PDF, the `nota` of
+  each article warns that the text is older.
+- **In force** is the EU's own flag, corrected by the dates and by the repeal notices.
+- **Recitals and annexes** are stored as articles with `etat` CONSIDERANTS and ANNEXE, never VIGUEUR:
+  filter on it to search rules only. Citations made in recitals are not followed. Annexes are cut at
+  1,000 lines, with a note.
+- **Major acts**: `text.cited_by` counts the French articles citing an act, and `text.role` says
+  whether it is `main`, `council`, `technical` or `amending`. `MAJOR_EU` in `refs/resolve.py` combines
+  them (about 2,200 acts), to rank these first in a search. Nothing is left out.
+- About 30 old or badly formatted acts have no article; `build` lists them. Eight regulations of
+  1962-1966 have no French page and are known by title only.
+- Consolidated texts have documentary value only. The Journal officiel is authentic.
 
 ## Conventions
 - **In force** means `date_debut <= reference_date < date_fin`. `ETAT` is not used.
 - **Alinéa**: every line counts. `n` numbers all of them, `n_main` skips list content, and
   `parent_id` links list content to what introduces it.
-- `raw_link` holds the official links as published. Their targets are often outdated versions,
-  so they must be resolved by code and article number.
+- **Ordinals** ("sixième alinéa") count every line, list items included.
+- `raw_link` holds the official links as published. Their targets are often outdated versions, so
+  they are resolved by text and article number.
+
+## Citation graph
+Every edge stores the wording it comes from, its source, the rule that found the target and a
+confidence (scale in `src/legal_graph/refs/resolve.py`). The confidence says how sure the *target*
+is, not how relevant it is.
+
+- The text has the last word. An official link that the current text does not support is not an
+  edge: it goes to the `official_ignored` table.
+- References that cannot be resolved go to `unresolved`, with the reason.
+- Ranges of more than 60 articles are logged, not expanded.
+- "et suivants" is assumed to stop at the end of the section (confidence 0.5).
+- "du présent titre" only says where the article itself sits. It is stored as `OWN_SECTION`, not
+  `CITES`, and is neither drawn nor counted. "Chapitre II du présent titre" is a citation if the
+  article is not in that chapitre.
+- In an amending text, "l'article 4 est remplacé" is about the amended text, so it is logged as
+  unresolved rather than linked to the amending text's own article 4.
+- In an EU amending act, bare article numbers and "du présent règlement" are about the amended act,
+  so they are logged, not linked. So are bare numbers in the tables of EU annexes, and national codes
+  named by EU acts (the "code de procédure pénale" may be the Tunisian one).
+- "du règlement mentionné à l'article L. 712-7" is logged: it is named in the other article.
+- An article filed twice in the dump is in force only if both copies say so.
+- "du décret" or "de la même loi" means the last decree or law named, never a text of another kind.
+- A text cited by date alone is only resolved if one text fits: the title or an official link must
+  settle it when several were signed that day.
+- The graph stays in SQLite. Views load the surroundings of an article, 250 nodes at most by default.
 
 ## Model speed on CPU (i7-6820HQ, 4 threads)
 | Model | Speed |
