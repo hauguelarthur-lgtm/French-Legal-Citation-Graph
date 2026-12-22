@@ -83,7 +83,23 @@ def _graph(db: sqlite3.Connection, nodes: set[str], edges: list[dict]) -> nx.Mul
     g.add_nodes_from(_describe(db, nodes).items())
     for e in edges:
         g.add_edge(e["src_article"], e["dst"], **e)
+    _add_parts(db, g)
     return g
+
+
+def _add_parts(db: sqlite3.Connection, g: nx.MultiDiGraph) -> None:
+    """Note on each article the titles, books… it refers to, as "words used → heading".
+
+    "livre II du code de commerce" is a real reference, but to hundreds of articles at once: it is
+    kept as information on the citing article, not drawn as if it were one more article.
+    """
+    cited = [e for e in edges_of(db, sorted(g)) if e["dst_kind"] == "section"]
+    headings = _describe(db, {e["dst"] for e in cited})
+    for e in cited:
+        parts = g.nodes[e["src_article"]].setdefault("parts", [])
+        part = f"{e['evidence_text'] or 'official link'} → {headings[e['dst']]['label']}"
+        if part not in parts:
+            parts.append(part)
 
 
 def neighbourhood(
@@ -91,28 +107,34 @@ def neighbourhood(
 ) -> tuple[nx.MultiDiGraph, int]:
     """Everything within `depth` citations of an article, followed both ways.
 
+    Only articles lead further. Two articles that both mention the Code de commerce, or its book II,
+    are not related by that, so whole texts are end points and sections are not nodes at all.
+
     Some articles are cited thousands of times, so at most `max_nodes` are kept: nearest first,
     then the most confident. Returns the graph and the number of neighbours left out.
     """
     nodes = {root}
     frontier = {root}
     left_out: set[str] = set()
+    ends: set[str] = set()  # whole texts, and what lies outside the corpus
     edges: dict[tuple, dict] = {}
     for _ in range(depth):
         best: dict[str, float] = {}
         step = edges_of(db, sorted(frontier)) + edges_of(db, sorted(frontier), outgoing=False)
         for e in step:
-            if e["confidence"] < min_conf:
+            if e["confidence"] < min_conf or e["dst_kind"] == "section":
                 continue
+            if e["dst_kind"] != "article":
+                ends.add(e["dst"])
             edges[tuple(e.values())] = e
             for n in (e["src_article"], e["dst"]):
                 if n not in nodes:
                     best[n] = max(best.get(n, 0), e["confidence"])
         ranked = sorted(best, key=lambda n: (-best[n], n))
         room = max_nodes - len(nodes)
-        frontier = set(ranked[:room])
+        nodes |= set(ranked[:room])
         left_out |= set(ranked[room:])
-        nodes |= frontier
+        frontier = set(ranked[:room]) - ends
     kept = [e for e in edges.values() if e["src_article"] in nodes and e["dst"] in nodes]
     return _graph(db, nodes, kept), len(left_out - nodes)
 

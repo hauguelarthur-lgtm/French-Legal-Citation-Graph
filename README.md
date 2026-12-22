@@ -52,6 +52,9 @@ alinéas) from 119,056 texts. Repealed texts are known by title only, so that ci
 be labelled. Not included: collective agreements (KALI), other treaties such as the ECHR,
 and texts published only in the Journal officiel. Citations to those end on a leaf node.
 
+The full list of texts in force is in [LEGISLATIONS.md](LEGISLATIONS.md) (in French), written by
+`uv run python scripts/list_texts.py configs/domains/procedure_civile.yaml`.
+
 ### EU law
 From the Publications Office (`src/legal_graph/ingest/eu.py`), in French: 17,620 acts in force on the
 reference date, 110,098 articles. That is every regulation and directive, the TEU, the TFEU, the
@@ -72,7 +75,8 @@ Charter, the Lugano Convention of 2007, and the few decisions French law cites b
 - Consolidated texts have documentary value only. The Journal officiel is authentic.
 
 ### Case law
-Decisions are resources shown beside an article. They are not nodes of the graph, are not embedded
+Decisions are resources shown beside an article: in `show`, and in the pages made by `view`, where
+⚖ gives their number and a click on the article opens the main ones with a link to Légifrance. They are not nodes of the graph, are not embedded
 and never reach the LLM. They live in their own file, `cases_<date>.sqlite`, so a change there does not
 touch the law. Code: `src/legal_graph/cases/`.
 
@@ -135,6 +139,11 @@ is, not how relevant it is.
 - "du décret" or "de la même loi" means the last decree or law named, never a text of another kind.
 - A text cited by date alone is only resolved if one text fits: the title or an official link must
   settle it when several were signed that day.
+- "Livre II du code de commerce" is a real reference, but not to an article: the view gives it in the
+  details of the citing article instead of drawing it. Whole texts are drawn as end points: the view
+  does not go through them, since two articles naming the same code are not related by that. Hovering
+  one shows how its first articles begin; a repealed article shows its last wording, which needs the
+  past versions read by `legal-graph cases`.
 - The graph stays in SQLite. Views load the surroundings of an article, 250 nodes at most by default.
 
 ## Model speed on CPU (i7-6820HQ, 4 threads)

@@ -43,7 +43,8 @@ def warning(case: dict, num: str) -> str:
     return ", ".join(notes)
 
 
-def describe(case: dict, num: str) -> str:
+def summarise(case: dict, num: str) -> dict[str, str]:
+    """What to display: reference, beginning of the official summary, warning and link."""
     day = "/".join(reversed(case["date"].split("-")))
     head = f"{case['court']}, {case['formation']}, {day}, n° {case['number']}"
     if case["solution"]:
@@ -51,7 +52,12 @@ def describe(case: dict, num: str) -> str:
     about = " ".join((case["text"] or case["subject"] or "").split())
     if len(about) > 300:
         about = re.sub(r"\s\S*$", "", about[:300]) + "…"
-    lines = [head, f"    {about}"]
-    if note := warning(case, num):
-        lines.append(f"    Attention : {note}")
-    return "\n".join([*lines, f"    {case['url']}"])
+    return {"head": head, "about": about, "warning": warning(case, num), "url": case["url"]}
+
+
+def describe(case: dict, num: str) -> str:
+    c = summarise(case, num)
+    lines = [c["head"], f"    {c['about']}"]
+    if c["warning"]:
+        lines.append(f"    Attention : {c['warning']}")
+    return "\n".join([*lines, f"    {c['url']}"])

@@ -1,0 +1,57 @@
+<style>
+#panel{position:fixed;top:0;right:0;width:min(460px,90vw);height:100vh;box-sizing:border-box;overflow:auto;
+  padding:16px 18px;background:#fff;color:#1d2430;border-left:1px solid #c3c9d1;
+  box-shadow:-4px 0 14px rgba(0,0,0,.12);font:14px/1.45 sans-serif;z-index:20}
+#panel[hidden]{display:none}
+#panel h2{font-size:17px;margin:0 32px 4px 0}
+#panel h3{font-size:15px;margin:20px 0 6px;border-top:1px solid #dde1e6;padding-top:12px}
+#panel p{margin:0 0 8px;white-space:pre-wrap}
+#panel .path{color:#5d6b7a;font-size:12px}
+#panel .case{margin:0 0 16px}
+#panel .case b{display:block;margin-bottom:2px}
+#panel .warn{color:#a1431a}
+#panel button{position:absolute;top:10px;right:12px;border:0;background:none;font-size:22px;cursor:pointer}
+</style>
+<aside id="panel" hidden></aside>
+<script>
+(function () {
+  const DETAILS = /*DETAILS*/;
+  const panel = document.getElementById("panel");
+  function add(parent, tag, text, cls) {
+    const e = document.createElement(tag);
+    if (text) e.textContent = text;
+    if (cls) e.className = cls;
+    parent.appendChild(e);
+    return e;
+  }
+  function close() { panel.hidden = true; }
+  function open(d) {
+    panel.replaceChildren();
+    const x = add(panel, "button", "×");
+    x.setAttribute("aria-label", "Close");
+    x.onclick = close;
+    add(panel, "h2", d.title);
+    if (d.path) add(panel, "p", d.path, "path");
+    add(panel, "p", d.body);
+    for (const part of d.parts) add(panel, "p", "Also refers to: " + part, "path");
+    if (d.count) {
+      const all = d.count > d.cases.length ? ", main ones first: " + d.cases.length + " shown" : "";
+      add(panel, "h3", "Court decisions (" + d.count + all + ")");
+    }
+    for (const c of d.cases) {
+      const box = add(panel, "div", "", "case");
+      add(box, "b", c.head);
+      if (c.about) add(box, "p", c.about);
+      if (c.warning) add(box, "p", "Attention : " + c.warning, "warn");
+      const a = add(box, "a", "Read on Légifrance");
+      a.href = c.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+    panel.hidden = false;
+    panel.scrollTop = 0;
+  }
+  network.on("click", e => e.nodes.length ? open(DETAILS[e.nodes[0]]) : close());
+  document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+})();
+</script>

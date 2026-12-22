@@ -1,0 +1,2246 @@
+# Arrêtés — 1985 à 1989
+
+## 1985
+
+- Arrêté du 11 juillet 1985 relatif aux dépenses destinées à économiser l'énergie ouvrant droit à réduction d'impôt — `LEGITEXT000006069912`
+- Arrêté du 12 juillet 1985 fixant le domaine de compétence, la composition et l'organisation de la formation spécialisée Services centraux de la commission ministérielle de l'informatique et de la bureautique. — `JORFTEXT000000491728`
+- Arrêté du 12 juillet 1985 fixant le seuil en deçà duquel les caisses de mutualité sociale agricole et les autres organismes participant à l'application de la législation de protection sociale sont autorisés à différer la mise en recouvrement de leurs créances en matière de cotisations et de majorations de retard. — `LEGITEXT000006073737`
+- Arrêté du 12 juillet 1985 modifiant l'arrêté du 13 avril 1981 fixant le taux de la contribution instituée à l'article L. 613-4 III du code de la sécurité sociale. — `LEGITEXT000006073734`
+- Arrêté du 12 juillet 1985 portant création d'une formation spécialisée commune aux commissions ministérielles de l'informatique et de la bureautique du ministère des affaires sociales et de la solidarité nationale et du ministère du travail, de l'emploi et de la formation professionnelle pour le développement et la gestion du centre de calcul commun. — `JORFTEXT000000679317`
+- Arrêté du 17 juillet 1985 relatif aux conditions sanitaires minimales communes aux terrains aménagés pour l'accueil des campeurs et des caravanes et aux terrains affectés spécialement à l'implantation d'habitations légères de loisirs — `JORFTEXT000000319672`
+- Arrêté du 18 juillet 1985 relatif au contrôle au point fixe du niveau sonore des véhicules à moteur — `JORFTEXT000000324675`
+- Arrêté du 18 juillet 1985 relatif aux dispositifs antidérapants équipant les pneumatiques — `JORFTEXT000000681429`
+- Arrêté du 19 juillet 1985 accordant la garantie de l'Etat à deux emprunts de la Caisse française de développement industriel — `LEGITEXT000006073341`
+- Arrêté du 19 juillet 1985 portant octroi de la garantie de l'Etat — `LEGITEXT000006073345`
+- Arrêté du 19 juillet 1985 relatif à l'emploi de gluten de blé partiellement hydrolysé dans certaines denrées alimentaires — `LEGITEXT000006071977`
+- Arrêté du 19 juillet 1985 relatif à la méthode de dosage du benzo (a) pyrène dans le café — `JORFTEXT000000496938`
+- Arrêté du 23 juillet 1985 relatif au remboursement des frais occasionnés par les analyses des eaux destinées à l'alimentation humaine réalisée au titre du contrôle sanitaire — `LEGITEXT000006074774`
+- Arrêté du 24 juillet 1985 pris en application de l'article 153-1 du décret n° 46-1378 du 8 juin 1946 portant règlement d'administration publique pour l'application de l'ordonnance du 4 octobre 1945 portant organisation de la sécurité sociale, modifié — `LEGITEXT000006073748`
+- Arrêté du 24 juillet 1985 relatif à la circulation par la poste, avec dispense d'affranchissement, des plis concernant la législation de sécurité sociale du régime des marins du commerce, de la pêche et de la plaisance — `LEGITEXT000006073749`
+- Arrêté du 29 juillet 1985 portant application du décret n° 84-476 du 18 juin 1984 modifié instituant des prêts aux productions végétales spéciales — `JORFTEXT000000870987`
+- Arrêté du 29 juillet 1985 relatif à la rémunération des agents des services extérieurs de l'Etat ou des établissements publics de l'Etat, chargés par les collectivités territoriales et leurs établissements publics, accessoirement à leur activité principale, des fonctions de conservation de musée ou de bibliothèque, de l'organisation de la lecture publique, de la gestion des archives départementales et municipales et de la gestion des centres de documentation. — `LEGITEXT000006070565`
+- Arrêté du 1 août 1985 fixant le modèle de la déclaration de revenus professionnels de 1984 - Employeurs et travailleurs indépendants. — `LEGITEXT000006073770`
+- Arrêté du 1 août 1985 relatif à l'emploi de correcteurs d'acidité dans les conserves de viandes et les produits de charcuterie-salaison — `LEGITEXT000006071981`
+- Arrêté du 2 août 1985 portant création d'un modèle national de traitement automatisé d'informations nominatives relatif à la gestion des jeunes de seize à vingt-cinq ans reçus par les missions locales pour l'insertion professionnelle et sociale des jeunes. — `LEGITEXT000006071332`
+- Arrêté du 2 août 1985 relatif à l'émission d'obligations assimilables aux obligations de l'emprunt d'Etat Juin 1985, de la série d'Août 1985 — `LEGITEXT000006069506`
+- Arrêté du 3 août 1985 relatif aux prix de cession et de détail des allumettes — `LEGITEXT000006071980`
+- Arrêté du 5 août 1985 fixant pour 1983 les soldes de la compensation instituée par la loi n° 77-1454 du 29 décembre 1977 entre le régime général de sécurité sociale des travailleurs salariés du commerce et de l'industrie et le régime d'assurance des salariés agricoles contre les accidents du travail et les maladies professionnelles. — `LEGITEXT000006073728`
+- Arrêté du 8 août 1985 fixant la rémunération des personnels des services extérieurs du ministère de l'éducation nationale et du ministère de la jeunesse et des sports chargés d'assurer, à titre d'occupation accessoire, les fonctions de maître nageur sauveteur des plages ou piscines municipales — `LEGITEXT000006070566`
+- Arrêté du 9 août 1985 fixant le revenu de remplacement garanti aux bénéficiaires des contrats de solidarité et des conventions d'allocation spéciale du Fonds national de l'emploi. — `LEGITEXT000006072199`
+- Arrêté du 12 août 1985 relatif à l'emploi du thiabendazole pour le traitement en surface de certains fruits après récolte — `JORFTEXT000000875079`
+- Arrêté du 13 août 1985 fixant le modèle de Demande de remboursement de congé de naissance ou d'adoption — `JORFTEXT000000680728`
+- Arrêté du 19 août 1985 désignant l'Institut national de recherche et de sécurité et le Laboratoire national d'essais pour délivrer des visas d'examen technique concernant certaines des catégories de machines les plus dangereuses et précisant les règles applicables aux demandeurs de visas. — `JORFTEXT000000874845`
+- Arrêté du 20 août 1985 relatif aux bruits aériens émis dans l'environnement par les installations classées pour la protection de l'environnement — `JORFTEXT000000657976`
+- Arrêté du 21 août 1985 relatif à l'emploi de la diphénylamine pour le traitement en surface des pommes après récolte — `JORFTEXT000000320132`
+- Arrêté du 22 août 1985 fixant les modalités des concours pour l'accès aux emplois de moniteur ou monitrice des écoles de cadres et des écoles de sages-femmes relevant des établissements d'hospitalisation publics. — `LEGITEXT000006073064`
+- Arrêté du 22 août 1985 pris pour l'application de l'article R. 322-1 (5°) du code du travail. — `LEGITEXT000006072201`
+- Arrêté du 22 août 1985 relatif à la commission compétente pour les projets informatiques et bureautiques des organismes de sécurité sociale. — `LEGITEXT000006073729`
+- Arrêté du 27 août 1985 portant création du brevet professionnel des professions immobilières — `LEGITEXT000005625608`
+- Arrêté du 28 août 1985 relatif à la création d'une documentation automatisée concernant les évaluations foncières — `JORFTEXT000000874833`
+- Arrêté du 30 août 1985 modifiant le montant maximum des surprimes d'assurance applicables aux conducteurs novices — `LEGITEXT000006074317`
+- Arrêté du 30 août 1985 modifiant un précédent arrêté relatif au calcul de l'aide personnalisée au logement. — `LEGITEXT000006074216`
+- Arrêté du 30 août 1985 modifiant un précédent arrêté relatif au calcul de l'aide personnalisée au logement. — `LEGITEXT000006074217`
+- Arrêté du 30 août 1985 relatif à la création d'un fichier des entreprises titulaires de marchés publics — `LEGITEXT000006070654`
+- Arrêté du 2 septembre 1985 fixant un modèle de "Demande d'allocation pour adultes handicapés". — `LEGITEXT000006073771`
+- Arrêté du 4 septembre 1985 modifiant l'arrêté du 21 décembre 1982 relatif au classement et l'échelonnement indiciaires des personnels d'exécution des établissements d'hospitalisation publics et de certains établissements à caractère social. — `LEGITEXT000006072976`
+- Arrêté du 5 septembre 1985 fixant le modèle de la notification de décision : Allocation d'éducation spéciale. — `LEGITEXT000006073754`
+- Arrêté du 5 septembre 1985 fixant le modèle de la notification de décision : Allocation de parent isolé. — `LEGITEXT000006073755`
+- Arrêté du 5 septembre 1985 relatif au budget de l'Institut de l'enfance et de la famille pour 1985. — `LEGITEXT000006072657`
+- Arrêté du 6 septembre 1985 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de crédit coopératif — `LEGITEXT000006073342`
+- Arrêté du 6 septembre 1985 délimitant la zone de montagne dans les pays d'outre-mer — `LEGITEXT000006074771`
+- Arrêté du 6 septembre 1985 délimitant la zone de montagne en France métropolitaine — `LEGITEXT000006074770`
+- Arrêté du 9 septembre 1985 fixant le montant des charges et des ressources transférées aux communes au titre des bureaux municipaux d'hygiène — `LEGITEXT000006070201`
+- Arrêté du 10 septembre 1985 fixant la valeur du coupon à échéance du 19 septembre 1986 pour les obligations à taux variable septembre 1983 — `LEGITEXT000006069507`
+- Arrêté du 10 septembre 1985 relatif à la codification de textes concernant les assurances — `LEGITEXT000006074308`
+- Arrêté du 11 septembre 1985 fixant les plafonds de loyers à prendre en considération pour le calcul de l'allocation de logement visée à l'article L. 510 du code de la sécurité sociale et de l'allocation de logement aux personnes âgées, aux infirmes et aux jeunes travailleurs. — `LEGITEXT000006073753`
+- Arrêté du 12 septembre 1985 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de crédit coopératif — `LEGITEXT000006073343`
+- Arrêté du 13 septembre 1985 fixant la valeur du coupon à échéance du 12 mars 1986 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat Mars 1984 — `LEGITEXT000006069508`
+- Arrêté du 13 septembre 1985 fixant la valeur du coupon à échéance du 17 juillet 1986 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat Juillet 1984 — `LEGITEXT000006069509`
+- Arrêté du 16 septembre 1985 portant approbation du compte financier du fonds d'action sociale pour les travailleurs immigrés et leurs familles pour l'exercice 1983. — `LEGITEXT000006073723`
+- Arrêté du 20 septembre 1985 fixant la liste des titres ou diplômes ouvrant droit à dispense d'épreuves au diplôme d'études comptables supérieures — `LEGITEXT000005626806`
+- Arrêté du 25 septembre 1985 fixant le modèle de demande d'allocation de soutien familial pour un parent élevant seul son ou ses enfants et de demande de souscription à l'allocation de soutien familial. — `LEGITEXT000006073725`
+- Arrêté du 25 septembre 1985 relatif à l'émission de l'emprunt d'Etat septembre 1985 — `LEGITEXT000006069510`
+- Arrêté du 25 septembre 1985 relatif à la délivrance de l'agrément prévu à l'article 4 du décret n° 85-983 du 17 septembre 1985 pris pour l'application de l'article 40 de la loi du 11 juillet 1985 portant diverses dispositions d'ordre économique et financier — `LEGITEXT000006069921`
+- Arrêté du 26 septembre 1985 relatif au contrôle de la stabilité des conserves végétales — `JORFTEXT000000873421`
+- Arrêté du 26 septembre 1985 relatif au recouvrement des cotisations par prélèvement mensuel par les caisses de base relevant de l'organisation autonome d'assurance vieillesse des travailleurs non-salariés des professions artisanales. — `LEGITEXT000006073724`
+- Arrêté du 26 septembre 1985 relatif aux ateliers de traitements de surfaces — `JORFTEXT000000842406`
+- Arrêté du 26 septembre 1985 soumettant la société CdF Ingénierie Lorraine S.A. au contrôle économique et financier de l'Etat — `LEGITEXT000006070655`
+- Arrêté du 2 octobre 1985 relatif aux conditions d'octroi des prêts spéciaux d'élevage — `LEGITEXT000006071415`
+- Arrêté du 3 octobre 1985 fixant les conditions dans lesquelles des douches doivent être mises à la disposition du personnel effectuant des travaux insalubres ou salissants — `JORFTEXT000000659431`
+- Arrêté du 4 octobre 1985 relatif aux modalités de création et d'approvisionnement des points de vente de carburants — `LEGITEXT000005627259`
+- Arrêté du 7 octobre 1985 relatif à la formation des capitaines de 1ère classe de la navigation maritime. — `LEGITEXT000006072270`
+- Arrêté du 8 octobre 1985 complétant la liste des opérations qui se rattachent à des activités bancaires ou financières ne pouvant pas être soumises sur option à la taxe sur la valeur ajoutée — `LEGITEXT000006069925`
+- Arrêté du 8 octobre 1985 fixant le modèle de l'imprimé "Liaison inter-régimes concernant une demande de retraite ou de reconstitution de carrière", et de l'imprimé "Liaison inter-régimes pour l'application de l'article 6 de la loi n° 83-430 du 31 mai 1983". — `LEGITEXT000006073774`
+- Arrêté du 11 octobre 1985 fixant le contenu et les règles d'utilisation des documents et du suivi nécessaire à l'application des dispositions de l'article 22 du décret n° 85-968 relatif aux appareils de radiographie gamma industrielle — `LEGITEXT000006072547`
+- Arrêté du 14 octobre 1985 fixant une date limite d'utilisation et définissant les conditions d'utilisation de deux appareils portatifs de radiographie gamma industrielle (marque Sauerwein, modèles TI-F et TI-F-F) — `LEGITEXT000006072548`
+- Arrêté du 15 octobre 1985 fixant les conditions de prise en charge et d'imputation des frais de changement de résidence des praticiens à temps plein des établissements d'hospitalisation publics. — `JORFTEXT000000655986`
+- Arrêté du 15 octobre 1985 fixant une date limite d'utilisation et définissant les conditions d'utilisation d'un appareil portatif de radiographie gamma industrielle (marque Nuclear, modèle SU 100) — `LEGITEXT000006072549`
+- Arrêté du 15 octobre 1985 portant composition et mode de fonctionnement du conseil spécialisé de l'économie cidricole de l'office national interprofessionnel des vins — `LEGITEXT000006071732`
+- Arrêté du 16 octobre 1985 fixant une date limite d'utilisation et définissant les conditions d'utilisation d'un appareil portatif de radiographie gamma industrielle (marque Nuclear, modèle SU 100 S ou SU 100 V) — `LEGITEXT000006072550`
+- Arrêté du 17 octobre 1985 fixant une date limite d'utilisation et définissant les conditions d'utilisation d'un appareil portatif de radiographie gamma industrielle (marque Nuclear P.L.S., modèle Ageci) — `LEGITEXT000006072551`
+- Arrêté du 18 octobre 1985 fixant les modalités d'attribution des indemnités permettant la rémunération des personnels responsables de l'organisation des actions de formation continue ou chargés de leur gestion financière et comptable dans les établissements d'enseignement supérieur — `JORFTEXT000000470357`
+- Arrêté du 18 octobre 1985 fixant une date limite d'utilisation et définissant les conditions d'utilisation de deux appareils portatifs de radiographie gamma industrielle (marque CGR ou HBS, modèles GAM 80, GAM 120) — `LEGITEXT000006072523`
+- Arrêté du 18 octobre 1985 portant création de la commission de l'informatique et de la bureautique du ministère de l'environnement. — `JORFTEXT000000295439`
+- Arrêté du 18 octobre 1985 relatif à la rémunération des personnels participant à la conclusion et à la réalisation des contrats de formation professionnelle dans les établissements d'enseignement supérieur. — `JORFTEXT000000836526`
+- Arrêté du 20 octobre 1985 relatif à la méthode de dosage de l'aflatoxine M1 dans les laits — `JORFTEXT000000842868`
+- Arrêté du 22 octobre 1985 accordant la garantie de l'Etat à un emprunt des Fonds d'intervention sidérurgique — `LEGITEXT000006073346`
+- Arrêté du 22 octobre 1985 fixant le domaine de compétence, la composition et l'organisation de la formation spécialisée services déconcentrés des affaires sanitaires et sociales de la commission ministérielle de l'informatique et de la bureautique — `LEGITEXT000006073779`
+- Arrêté du 22 octobre 1985 fixant les cotisations de sécurité sociale dues au titre de l'emploi des stagiaires aides familiaux. — `JORFTEXT000000295958`
+- Arrêté du 22 octobre 1985 transférant le paiement des arrérages des pensions d'invalidité et des rentes d'accident du travail aux caisses primaires de l'assurance maladie. — `JORFTEXT000000658207`
+- Arrêté du 23 octobre 1985 relatif au contrôle, à l'aide de mini-ordinateurs, du dépôt des déclarations souscrites par les tiers déclarants et gestion de la taxe sur les salaires. — `JORFTEXT000000841668`
+- Arrêté du 25 octobre 1985 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de coopération économique — `LEGITEXT000006073349`
+- Arrêté du 25 octobre 1985 autorisant l'émission d'un emprunt par le Crédit national — `LEGITEXT000006073347`
+- Arrêté du 25 octobre 1985 autorisant la Régie française de publicité France Régions 3 Publicité à prendre une participation financière dans le capital de la société Espace 3 — `LEGITEXT000006070841`
+- Arrêté du 25 octobre 1985 autorisant la société France Régions 3 Publicité à prendre une participation financière dans le capital de la société Espace 3 — `LEGITEXT000006070840`
+- Arrêté du 28 octobre 1985 fixant la liste des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi de 1re classe et de 2e classe — `JORFTEXT000000841438`
+- Arrêté du 29 octobre 1985 relatif aux méthodes d'analyse de la bière — `JORFTEXT000000683453`
+- Arrêté du 30 octobre 1985 relatif aux montants et plafonds d'aides — `JORFTEXT000000656242`
+- Arrêté du 31 octobre 1985 modifiant l’arrêté du 12 décembre 1983 fixant les conditions d’exercice du chalutage dans le pertuis breton, le pertuis d’Antioche et le courreau d’Oléron — `JORFTEXT000000656474`
+- Arrêté du 31 octobre 1985 relatif aux dossiers du contrôle des produits chimiques. — `JORFTEXT000000843100`
+- Arrêté du 5 novembre 1985 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de crédit coopératif — `LEGITEXT000006073350`
+- Arrêté du 5 novembre 1985 modifiant l'arrêté du 21 novembre 1975 fixant les normes des casques utilisés par les conducteurs et les passagers des véhicules — `JORFTEXT000000468786`
+- Arrêté du 6 novembre 1985 fixant le montant des charges et des ressources transférées aux départements et aux autorités compétentes pour l'organisation des transports urbains au titre des transports scolaires. — `LEGITEXT000006070234`
+- Arrêté du 7 novembre 1985 relatif à la composition, à l'organisation et au fonctionnement de la commission paritaire régionale compétente pour les praticiens exerçant leur activité à temps partiel dans les établissements d'hospitalisation publics — `LEGITEXT000006072742`
+- Arrêté du 7 novembre 1985 relatif à la limitation des quantités de plomb et de cadmium extractibles des objets en céramique mis ou destinés à être mis au contact des denrées, produits et boissons alimentaires — `JORFTEXT000000874106`
+- Arrêté du 8 novembre 1985 accordant la garantie de l'Etat à deux emprunts émis par dix-huit sociétés de développement régional — `LEGITEXT000006073355`
+- Arrêté du 8 novembre 1985 portant agrément d'organismes paritaires habilités à recevoir les versements des employeurs pour financer les congés individuels de formation — `LEGITEXT000006072354`
+- Arrêté du 8 novembre 1985 relatif aux clauses de variation de prix — `LEGITEXT000006072015`
+- Arrêté du 12 novembre 1985 fixant les caractéristiques d'une nouvelle pièce de 10 F en alliage de métaux communs — `LEGITEXT000006073314`
+- Arrêté du 13 novembre 1985 relatif aux citernes fixes, citernes protégées, véhicules-citernes, wagons-citernes, canalisations, tuyauteries rigides et flexibles, nourrices et bidons - CL-1-A, articles 10 (paragraphe 5), 24 et 26 (paragraphe 2). — `LEGITEXT000006072623`
+- Arrêté du 14 novembre 1985 relatif à l'emploi d'émulsifiants dans certains produits de confiserie — `LEGITEXT000006074864`
+- Arrêté du 18 novembre 1985 du 18 novembre 1985 fixant la valeur de reprise des obligations 4 1/2 p. 100 1973 à capital garanti — `LEGITEXT000006069928`
+- Arrêté du 19 novembre 1985 relatif à l'émission d'obligations, assimilables aux obligations de l'emprunt d'Etat Juin 1985, de la série Novembre 1985 — `LEGITEXT000006069511`
+- Arrêté du 20 novembre 1985 du 20 novembre 1985 modifiant l'arrêté du 11 octobre 1950 portant création d'un centre technique des conserves de produits agricoles — `LEGITEXT000006069885`
+- Arrêté du 20 novembre 1985 portant modification des seuils d'examen des marchés par la commission des marchés de bâtiment — `LEGITEXT000005631929`
+- Arrêté du 20 novembre 1985 relatif aux taux de la taxe parafiscale due par les ressortissants du centre technique de la conservation des produits agricoles — `LEGITEXT000006069927`
+- Arrêté du 21 novembre 1985 accordant la garantie de l'Etat à un emprunt du Crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073351`
+- Arrêté du 21 novembre 1985 fixant les conditions d'émission des obligations P.T.T. 1985 — `LEGITEXT000006073352`
+- Arrêté du 22 novembre 1985 fixant la liste des diplômes permettant l'accès au concours externe d'admission à la session de formation théorique et pratique des directeurs de 4e classe organisée par l'Ecole nationale de la santé publique. — `LEGITEXT000006073077`
+- Arrêté du 22 novembre 1985 fixant le programme et les modalités des concours externe et interne d'admission aux sessions de formation théorique et pratique des directeurs de 4e classe organisées par l'Ecole nationale de la santé publique — `LEGITEXT000006073079`
+- Arrêté du 22 novembre 1985 portant organisation du programme de recherche sur le dépérissement des forêts attribué à la pollution atmosphérique (DEFORPA). — `LEGITEXT000006074781`
+- Arrêté du 22 novembre 1985 relatif au déroulement de la session de formation théorique des directeurs de 4e classe et à l'examen de fin de session. — `LEGITEXT000006072911`
+- Arrêté du 23 novembre 1985 fixant les modalités d'organisation des élections pour la constitution initiale des conseils d'administration des centres de gestion de la fonction publique territoriale. — `JORFTEXT000000473165`
+- Arrêté du 25 novembre 1985 déterminant la nature et les conditions d'utilisation des moyens mobiles de secours et de soins d'urgence dont doivent disposer certains établissements hospitaliers. — `LEGITEXT000006072810`
+- Arrêté du 25 novembre 1985 fixant la première liste des centres hospitaliers qui doivent disposer de moyens mobiles de secours et de soins d'urgence. — `LEGITEXT000006072809`
+- Arrêté du 25 novembre 1985 fixant les plafonds de loyers à prendre en considération pour le calcul de l'allocation de logement instituée par la loi n° 75-623 du 11 juillet 1975. — `LEGITEXT000006073787`
+- Arrêté du 27 novembre 1985 fixant le montant des charges et des ressources transférées aux départements au titre de l'action sociale et de la santé. — `LEGITEXT000006070235`
+- Arrêté du 27 novembre 1985 fixant les modalités de remboursement du coût du papier et des frais d'impression exposés pour l'élection des administrateurs des caisses du régime général de sécurité sociale. — `LEGITEXT000006073786`
+- Arrêté du 27 novembre 1985 fixant pour l'année 1985 les taux de l'indemnité de responsabilité attribuée aux personnels de direction énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique. — `LEGITEXT000006073071`
+- Arrêté du 27 novembre 1985 modifiant l'arrêté du 4 février 1981 relatif à la liste des titres exigés pour le recrutement par voie de concours sur titres des adjoints techniques des établissements visés à l'article L. 792 du code de la santé publique. — `LEGITEXT000006073068`
+- Arrêté du 27 novembre 1985 portant homologation de règlements du comité de la réglementation bancaire — `LEGITEXT000006073340`
+- Arrêté du 29 novembre 1985 du 29 novembre 1985 relatif à la réduction d'impôt accordée au titre de certaines primes d'assurance. — `LEGITEXT000006069932`
+- Arrêté du 2 décembre 1985 portant homologation de règlements du comité de la réglementation bancaire — `LEGITEXT000006073357`
+- Arrêté du 3 décembre 1985 fixant pour 1984 le montant de la compensation prévue à l'article 33 quater du décret du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines. — `LEGITEXT000006073785`
+- Arrêté du 5 décembre 1985 portant application des articles 2 (4°, 2ème alinéa) et 2 (6°) du décret n° 85-1144 du 30 octobre 1985 relatif à l'amélioration matérielle de l'exploitation agricole et portant modification du décret n° 84-84 du 1er février 1984 concernant l'octroi d'une indemnité annuelle de départ ayant le caractère d'un complément de retraite aux chefs d'exploitation agricole âgés cessant leur activité. — `LEGITEXT000006073789`
+- Arrêté du 5 décembre 1985 relatif aux prix de vente du fioul domestique — `LEGITEXT000006074635`
+- Arrêté du 6 décembre 1985 fixant le modèle de l'imprimé Déclaration nominative trimestrielle Employés de maison à envoyer à l'appui du versement des cotisations — `LEGITEXT000006073814`
+- Arrêté du 6 décembre 1985 fixant le modèle des formulaires statistiques relatif aux centres de formation d'apprentis en application du décret n° 85-26 du 7 janvier 1985 relatif aux modalités d'établissement par la région de statistiques en matière de formation professionnelle continue et d'apprentissage. — `LEGITEXT000006070327`
+- Arrêté du 6 décembre 1985 relatif à l'émission de l'emprunt d'Etat Décembre 1985 — `LEGITEXT000006069512`
+- Arrêté du 10 décembre 1985 fixant la valeur du coupon à échéance du 21 décembre 1986 pour les obligations à taux variable Décembre 1983 — `LEGITEXT000006069513`
+- Arrêté du 10 décembre 1985 relatif à la protection du grand tétras. — `LEGITEXT000006074806`
+- Arrêté du 11 décembre 1985 fixant la liste des actions des sociétés françaises traitées sur le marché hors cote des bourses de valeurs dont l'achat ou la vente sont à prendre en considération pour l'application du régime de détaxation. — `LEGITEXT000006069948`
+- Arrêté du 11 décembre 1985 relatif au versement d'avances à l'Union des groupements d'achats publics — `LEGITEXT000005631969`
+- Arrêté du 12 décembre 1985 autorisant l'émission d'un emprunt par le Crédit national — `LEGITEXT000006073360`
+- Arrêté du 12 décembre 1985 précisant les informations devant figurer au rapport prévu à l'article L. 236-4 du code du travail — `LEGITEXT000006072602`
+- Arrêté du 13 décembre 1985 autorisant l'émission de deux emprunts par la Caisse nationale des télécommunications — `LEGITEXT000006073353`
+- Arrêté du 13 décembre 1985 modifiant l'arrêté du 27 avril 1984 portant application de l'article 3 du décret n° 84-310 du 27 avril 1984 créant une aide publique à la réinsertion de certains travailleurs immigrés — `LEGITEXT000006072206`
+- Arrêté du 15 décembre 1985 fixant la liste des spécialités exercées par les chargés d'éducation populaire et de jeunesse — `JORFTEXT000000474947`
+- Arrêté du 16 décembre 1985 du 16 décembre 1985 relatif au traitement automatisé des déclarations annuelles prévues aux articles 87, 88, 240 et 241 du code général des impôts. — `LEGITEXT000006069933`
+- Arrêté du 16 décembre 1985 relatif aux disciplines et spécialités pour lesquelles peuvent être organisés des concours de recrutement de praticiens hospitaliers à temps partiel — `LEGITEXT000006072726`
+- Arrêté du 17 décembre 1985 accordant la garantie de l'Etat à un emprunt du crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073354`
+- Arrêté du 17 décembre 1985 fixant la forme et le contenu de la demande d'autorisation de transport à l'état vivant de poissons, de grenouilles et de crustacés appartenant à des espèces susceptibles de provoquer des déséquilibres biologiques. — `LEGITEXT000006074787`
+- Arrêté du 17 décembre 1985 fixant la liste des espèces de poissons, de crustacés et de grenouilles représentées dans les eaux visées à l'article 413 du code rural — `LEGITEXT000006074797`
+- Arrêté du 17 décembre 1985 portant homologation de règlements du comité de la réglementation bancaire — `LEGITEXT000006073356`
+- Arrêté du 19 décembre 1985 1985 pris pour l'application de l'article 5 du décret n° 70-912 du 5 octobre 1970 relatif aux conditions de nomination et d'avancement dans les emplois de directeur départemental et de chef de service régional de l'équipement — `JORFTEXT000000875338`
+- Arrêté du 19 décembre 1985 modifiant l'arrêté du 21 décembre 1982 relatif au classement et à l'échelonnement indiciaire des personnels d'exécution des établissements d'hospitalisation publics et de certains établissements à caractère social. — `LEGITEXT000006072981`
+- Arrêté du 19 décembre 1985 portant création d'une commission consultative de la création artistique compétente en matière d'arts décoratifs et de métiers d'art — `JORFTEXT000000320307`
+- Arrêté du 19 décembre 1985 portant création d'une commission consultative de la création artistique compétente en matière de photographie — `JORFTEXT000000320079`
+- Arrêté du 19 décembre 1985 relatif à la mise à disposition des titulaires de comptes chèques postaux d'un service de garde et de gestion de titres de valeurs mobilières — `LEGITEXT000006073365`
+- Arrêté du 20 décembre 1985 fixant le prix limite du repas payé à l'aide d'un titre-restaurant — `LEGITEXT000006072180`
+- Arrêté du 21 décembre 1985 relatif aux bulletins d'identification des produits et appareils homologués. — `LEGITEXT000006072754`
+- Arrêté du 23 décembre 1985 fixant la convention type prévue à l'article R. 611-128 (2e alinéa) du code de la sécurité sociale. — `LEGITEXT000006073764`
+- Arrêté du 23 décembre 1985 modifiant l'arrêté du 24 décembre 1974 fixant les modalités de calcul des cotisations de sécurité sociale et d'allocations familiales dues pour les nourrices et gardiennes d'enfants. — `LEGITEXT000006073758`
+- Arrêté du 23 décembre 1985 modifiant l'arrêté du 27 juin 1980 portant fixation des cotisations forfaitaires couvrant les charges résultant de la section 4 du chapitre 1er du titre VIII du livre III du code de la sécurité sociale relatif à l'assurance maladie des ministres des cultes et membres des congrégations religieuses. — `LEGITEXT000006073760`
+- Arrêté du 27 décembre 1985 fixant les majorations destinées à couvrir les charges visées à l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles. — `LEGITEXT000006073761`
+- Arrêté du 28 décembre 1985 fixant les tarifs des cotisations d'accidents du travail des activités professionnelles relevant du régime général de la sécurité sociale. — `LEGITEXT000006073762`
+- Arrêté du 28 décembre 1985 portant tarification des cotisations d'accidents du travail pour les exploitations minières et assimilées. — `LEGITEXT000006073763`
+- Arrêté du 30 décembre 1985 autorisant la Société nationale de télévision France Régions 3 à prendre une participation dans le capital de sociétés — `LEGITEXT000006070842`
+- Arrêté du 30 décembre 1985 autorisant la Société nationale de télévision France Régions 3 à prendre une participation dans le capital de sociétés. — `LEGITEXT000006070812`
+- Arrêté du 30 décembre 1985 concernant les entreprises de manutention portuaires et les consignataires de navires — `LEGITEXT000006074844`
+- Arrêté du 30 décembre 1985 fixant les conditions d'installation et d'équipement des fournisseurs de petit appareillage d'orthopédie — `LEGITEXT000006073809`
+- Arrêté du 30 décembre 1985 fixant les conditions à remplir en vue de l'agrément des revendeurs et loueurs de véhicules pour handicapés physiques — `LEGITEXT000006073808`
+- Arrêté du 30 décembre 1985 fixant les critères de compétence nécessaires à l'obtention de l'agrément des fournisseurs d'articles de petit appareillage d'orthopédie aux bénéficiaires des régimes de protection sociale — `LEGITEXT000006073810`
+- Arrêté du 30 décembre 1985 portant revalorisation des indemnités journalières dues au titre de l'assurance maladie et de la réparation des accidents du travail et des maladies professionnelles. — `LEGITEXT000006073799`
+- Arrêté du 30 décembre 1985 relatif aux marges de distribution et d'importation — `LEGITEXT000006074847`
+- Arrêté du 30 décembre 1985 relatif aux prix d'entrée dans les réunions sportives — `LEGITEXT000006074832`
+- Arrêté du 30 décembre 1985 relatif aux prix des prestations d'entretien, de dépannage et de réparation du secteur du bâtiment — `LEGITEXT000006074842`
+- Arrêté du 30 décembre 1985 relatif aux prix du chauffage collectif — `LEGITEXT000006074784`
+- Arrêté du 30 décembre 1985 relatif aux taux de la taxe intérieure de consommation sur les produits pétroliers et assimilés autres que le supercarburant, l'essence, le gazole, le fioul domestique et le fioul lourd — `LEGITEXT000006070059`
+- Arrêté du 31 décembre 1985 fixant la répartition entre les usagers et l'Etat des charges du système de traitement automatisé des opérations de dédouanement ainsi que les taux de la redevance d'abonnement et de la redevance d'utilisation pour la rémunération des services rendus par le système — `LEGITEXT000006071617`
+- Arrêté du 31 décembre 1985 fixant le taux de l'indemnité journalière de vol allouée aux mécaniciens brevetés appartenant aux groupes aériens de la direction générale des douanes et droits indirects — `JORFTEXT000000494784`
+- Arrêté du 31 décembre 1985 fixant les honoraires des orthophonistes — `LEGITEXT000006073812`
+- Arrêté du 31 décembre 1985 modifiant l'arrêté du 29 décembre 1982 relatif aux gardes des internes et des étudiants désignés pour occuper provisoirement un poste d'interne — `LEGITEXT000006072867`
+- Arrêté du 31 décembre 1985 portant application des dispositions du décret n° 85-1497 du 31 décembre 1985 relatif aux indemnités susceptibles d'être allouées au président, aux membres et aux rapporteurs de la commission de la sécurité des consommateurs — `LEGITEXT000006074872`
+- Arrêté du 31 décembre 1985 pris pour l'application de l'article 95 de la loi n° 83-8 du 7 janvier 1983 modifiée, relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat. — `LEGITEXT000006070294`
+- Arrêté du 31 décembre 1985 pris pour l'application de l'article 95 de la loi n° 83-8 du 7 janvier 1983 modifiée, relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat. — `LEGITEXT000006070295`
+- Arrêté du 31 décembre 1985 relatif à la construction, la vérification et l'utilisation des éthylomètres — `LEGITEXT000006069381`
+
+## 1986
+
+- Arrêté du 2 janvier 1986 fixant la liste des espèces migratrices présentes dans certains cours d'eau classés au titre de l'article 411 de la loi du 29 juin 1984 sur la pêche en eau douce et la gestion des ressources piscicoles. — `LEGITEXT000006074799`
+- Arrêté du 3 janvier 1986 accordant la garantie de l'Etat à deux emprunts de la Caisse française de développement industriel — `LEGITEXT000006073364`
+- Arrêté du 3 janvier 1986 portant création d'un traitement informatisé pour la gestion du recouvrement contentieux de l'impôt direct — `LEGITEXT000006069945`
+- Arrêté du 3 janvier 1986 portant création de la commission du développement des nouvelles technologies de communication dans le secteur sanitaire et social. — `LEGITEXT000006072755`
+- Arrêté du 6 janvier 1986 fixant la valeur du coupon de l'emprunt d'Etat 7 p. 100 1973 mis en paiement le 16 janvier 1986 — `LEGITEXT000006069514`
+- Arrêté du 6 janvier 1986 relatif à l'application du décret n° 67-1039 du 29 novembre 1967 modifié portant réglementation du logement et de l'ameublement des magistrats et des fonctionnaires de l'Etat en service dans les territoires d'outre-mer — `LEGITEXT000006070985`
+- Arrêté du 6 janvier 1986 relatif à l'informatisation de l'enquête dénommée Matrav sur les relations entre conditions de travail et maternité — `LEGITEXT000006072607`
+- Arrêté du 7 janvier 1986 autorisant le travail sous tension, en isolé, sur certaines installations électriques autres qu'à T.B.T.S. — `LEGITEXT000006072604`
+- Arrêté du 7 janvier 1986 portant dérogation à l'article 114 (alinéa 7) du décret n° 65-48 du 8 janvier 1965 relatif aux planchers des échafaudages fixes — `LEGITEXT000006072603`
+- Arrêté du 8 janvier 1986 relatif à l'application de l'article 1er du décret n° 73-364 du 12 mars 1973 fixant le régime des matériels de guerre, armes et munitions — `LEGITEXT000006071902`
+- Arrêté du 8 janvier 1986 relatif à la revalorisation de divers avantages de vieillesse, d'invalidité et d'accident du travail du régime général de la sécurité sociale et des prestations d'assurance vieillesse des travailleurs non-salariés des professions artisanales, industrielles et commerciales. — `LEGITEXT000006073802`
+- Arrêté du 8 janvier 1986 relevant la teneur limite en grisou pour le travail sous tension sur certaines installations électriques des mines grisouteuses. — `LEGITEXT000006072605`
+- Arrêté du 10 janvier 1986 portant modification du chiffre de la population et attribution de population fictive à certaines communes. — `LEGITEXT000006070203`
+- Arrêté du 14 janvier 1986 accordant la garantie de l'Etat à des emprunts de la Caisse de refinancement hypothécaire — `LEGITEXT000006073361`
+- Arrêté du 14 janvier 1986 relatif aux secteurs électoraux prévus pour l'élection du conseil d'administration de la Caisse nationale de l'organisation autonome d'assurance vieillesse des travailleurs non-salariés des professions industrielles et commerciales. — `LEGITEXT000006073804`
+- Arrêté du 15 janvier 1986 portant revalorisation du salaire de référence pris en considération pour le calcul des allocations spéciales dues aux bénéficiaires des contrats de solidarité et des conventions d'allocation spéciale du Fonds national de l'emploi \*FNE\*. — `LEGITEXT000006072177`
+- Arrêté du 15 janvier 1986 relatif à l'admission temporaire en exonération de taxe sur la valeur ajoutée des biens destinés à être utilisés en l'état dans le territoire français. — `LEGITEXT000006069947`
+- Arrêté du 15 janvier 1986 relatif à l'émission de l'emprunt d'Etat janvier 1986 — `LEGITEXT000006069515`
+- Arrêté du 16 janvier 1986 portant création du système informatique de la Cour nationale du droit d'asile — `LEGITEXT000006072175`
+- Arrêté du 16 janvier 1986 relatif à l'organisation des sociétés communales de chasse agréées du département de l’Aude — `JORFTEXT000000471878`
+- Arrêté du 16 janvier 1986 relatif à une opération d'automatisation des formalités administratives qui découlent du dépôt d'une demande de statut auprès de l'office français de protection des réfugiés et apatrides. — `LEGITEXT000006072176`
+- Arrêté du 17 janvier 1986 fixant le modèle de la carte familiale de priorité. — `LEGITEXT000006073803`
+- Arrêté du 17 janvier 1986 fixant les conditions d'élection au conseil d'administration du Conseil supérieur de la pêche des représentants des associations départementales agréées de pêcheurs amateurs aux engins et aux filets sur les eaux du domaine public. — `LEGITEXT000006074802`
+- Arrêté du 17 janvier 1986 fixant les conditions d'élection au conseil d'admistration du Conseil supérieur de la pêche des représentants des fédérations départementales des associations agréées de pêche et de pisciculture. — `LEGITEXT000006074804`
+- Arrêté du 17 janvier 1986 fixant les modalités d'élection au conseil d'administration du Conseil supérieur de la pêche des représentants des associations départementales ou interdépartementales agréées de pêcheurs professionnels en eau douce. — `LEGITEXT000006074803`
+- Arrêté du 17 janvier 1986 portant désignation des représentants de l'administration au comité technique paritaire spécial commun aux délégations régionales à l'architecture et à l'environnement. — `LEGITEXT000006074801`
+- Arrêté du 20 janvier 1986 du 20 janvier 1986 portant suspension de la formalité du bon de remis applicable aux chaussures et autres articles chaussants. — `LEGITEXT000006069964`
+- Arrêté du 20 janvier 1986 relatif au règlement intérieur modèle des caisses primaires d'assurance maladie pour le service des prestations supplémentaires de cure thermale — `LEGITEXT000006073811`
+- Arrêté du 21 janvier 1986 du 21 janvier 1986 pris pour l'application de l'article 242-0 P de l'annexe II au code général des impôts. — `JORFTEXT000000475208`
+- Arrêté du 22 janvier 1986 relatif aux dispositions particulières applicables aux élèves pharmaciens chimistes des écoles du service de santé des armées en vue de l'obtention du diplôme d'Etat de docteur en pharmacie — `JORFTEXT000000290949`
+- Arrêté du 24 janvier 1986 accordant la garantie de l'Etat à deux emprunts émis par quinze sociétés de développement régional — `LEGITEXT000006070656`
+- Arrêté du 24 janvier 1986 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de coopération économique — `LEGITEXT000006073368`
+- Arrêté du 24 janvier 1986 approuvant le règlement général du marché à terme d'instruments financiers — `LEGITEXT000006073439`
+- Arrêté du 24 janvier 1986 approuvant le règlement général du marché à terme d'instruments financiers — `LEGITEXT000006073767`
+- Arrêté du 24 janvier 1986 du 24 janvier 1986 relatif à la taxe due par les bénéficiaires du plan de chasse à titre de participation à la réparation des dégâts du grand gibier. — `LEGITEXT000006069974`
+- Arrêté du 24 janvier 1986 relatif aux indications codées qui désignent conventionnellement l'année de fabrication sur des récipients et emballages renfermant des conserves, semi-conserves et des laits de conserve partiellement ou totalement déshydratés destinés à l'alimentation humaine, fabriqués en 1986 — `LEGITEXT000006074875`
+- Arrêté du 27 janvier 1986 portant revalorisation de la prime de feu des sapeurs-pompiers professionnels — `LEGITEXT000006070598`
+- Arrêté du 28 janvier 1986 relatif à l'état statistique et financier auquel sont tenus les organismes de mutualisation agréés par l'Etat au titre des formations professionnelles en alternance — `LEGITEXT000006072326`
+- Arrêté du 28 janvier 1986 relatif à la commission permanente de la nomenclature générale des actes professionnels des médecins, chirurgiens-dentistes, sages-femmes et auxiliaires médicaux — `LEGITEXT000006074063`
+- Arrêté du 29 janvier 1986 fixant la liste des plans d'eau classés en 1ère catégorie où peuvent pêcher les membres des associations agréées de pêcheurs professionnels. — `LEGITEXT000006074805`
+- Arrêté du 30 janvier 1986 relatif à la définition du chapitre et de l'article du budget des collectivités territoriales appliquant les nomenclatures comptables M11, M12 et M51. — `LEGITEXT000006070297`
+- Arrêté du 31 janvier 1986 autorisant la Banque française du commerce extérieur à contracter un emprunt — `LEGITEXT000006073369`
+- Arrêté du 31 janvier 1986 relatif à la protection contre l'incendie des bâtiments d'habitation — `JORFTEXT000000474032`
+- Arrêté du 3 février 1986 fixant la valeur du coupon à échéance du 12 mars 1987 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat Mars 1984 — `LEGITEXT000006069516`
+- Arrêté du 3 février 1986 fixant la valeur du coupon à échéance du 21 février 1987 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat Février 1985 — `LEGITEXT000006069559`
+- Arrêté du 3 février 1986 portant approbation des statuts de l'Agence nationale pour les aides techniques et l'édition adaptée aux personnes déficientes visuelles. — `LEGITEXT000006072226`
+- Arrêté du 3 février 1986 portant création d'un Comité national pour la diffusion des produits biologiques obtenus par fractionnement du sang et des substituts sanguins obtenus par d'autres méthodes. — `LEGITEXT000006072778`
+- Arrêté du 4 février 1986 relatif au droit d'inscription à l'examen du permis de chasser. — `LEGITEXT000006069970`
+- Arrêté du 7 février 1986 accordant la garantie de l'Etat à un emprunt du fonds d'intervention sidérurgique — `LEGITEXT000006073370`
+- Arrêté du 7 février 1986 relatif aux marges de distribution des gaz de pétrole liquéfiés — `LEGITEXT000006074881`
+- Arrêté du 7 février 1986 relatif aux prix des soins et de l'hospitalisation afférents à l'interruption volontaire de grossesse. — `LEGITEXT000006072781`
+- Arrêté du 11 février 1986 fixant les conditions de validation des titres et qualifications des candidats au concours externe de recrutement des conseillers d'éducation populaire et de jeunesse — `JORFTEXT000000296219`
+- Arrêté du 11 février 1986 relatif aux droits de chancellerie à percevoir dans les postes diplomatiques et consulaires en matière de délivrance de passeports. — `LEGITEXT000006069966`
+- Arrêté du 12 février 1986 relatif à la publicité dans le domaine de l'énergie — `LEGITEXT000006074880`
+- Arrêté du 13 février 1986 relatif à l'organisation générale du premier concours d'agrégation pour le recrutement des professeurs des universités des disciplines juridiques, politiques, économiques et de gestion — `JORFTEXT000000660554`
+- Arrêté du 14 février 1986 accordant la garantie de l'Etat à un emprunt du Fonds spécial de grands travaux — `LEGITEXT000006073374`
+- Arrêté du 14 février 1986 autorisant l'Institut national de la communication audiovisuelle à prendre une participation financière dans le capital de la Société d'édition de programmes de télévision (S.E.P.T.). — `LEGITEXT000006070815`
+- Arrêté du 14 février 1986 autorisant l'émission d'un emprunt par le Crédit national — `LEGITEXT000006073371`
+- Arrêté du 14 février 1986 autorisant la Société nationale France Régions 3 à prendre une participation financière dans le capital de la Société d'édition de programmes de télévision (S.E.P.T.). — `LEGITEXT000006070814`
+- Arrêté du 14 février 1986 autorisant la Société nationale de radiodiffusion Radio France à prendre une participation financière dans le capital de la Société d'édition de programmes de télévision (S.E.P.T.). — `LEGITEXT000006070813`
+- Arrêté du 14 février 1986 fixant les modalités d'application du décret n° 82-935 du 29 octobre 1982 relatif aux indemnités d'hébergement et de transport des jeunes de seize à dix-huit ans bénéficiant des mesures prévues par l'ordonnance n° 82-273 du 26 mars 1982. — `LEGITEXT000006072178`
+- Arrêté du 14 février 1986 fixant les modalités d'application du décret n° 83-670 du 22 juillet 1983 relatif aux indemnités de frais annexes à la formation de certains stagiaires de formation professionnelle. — `LEGITEXT000006072325`
+- Arrêté du 17 février 1986 du 17 février 1986 complétant la liste des substances minérales solides prévue à l'article 39 ter B 1 du code général des impôts et fixée par l'article 4 C bis de l'annexe IV à ce code. — `LEGITEXT000006069965`
+- Arrêté du 17 février 1986 fixant la liste des spécialités exercées par les conseillers d'éducation populaire et de jeunesse — `JORFTEXT000000290489`
+- Arrêté du 17 février 1986 relatif à l'enrichissement du vocabulaire de l'urbanisme et du logement. — `LEGITEXT000006074088`
+- Arrêté du 18 février 1986 portant approbation de la convention conclue entre l'établissement public de diffusion Télédiffusion de France et le concessionnaire de la 5e chaîne — `LEGITEXT000006070816`
+- Arrêté du 18 février 1986 précisant les modalités d'organisation des élections aux commissions paritaires des agents non titulaires en application de l'article 9 du décret n° 86-228 du 18 février 1986 — `LEGITEXT000006070570`
+- Arrêté du 18 février 1986 relatif à la fabrication, au commerce, à l'acquisition, à la détention et à l'utilisation de moyens de cryptologie destinés à des fins professionnels ou privées sur le territoire national — `LEGITEXT000006070883`
+- Arrêté du 19 février 1986 autorisant l'Office national interprofessionnel des grandes cultures à contracter des avances de fonds et ouvertures de crédits — `LEGITEXT000006073373`
+- Arrêté du 19 février 1986 autorisant l'Office national interprofessionnel des vins à emprunter — `LEGITEXT000006071734`
+- Arrêté du 19 février 1986 fixant la composition des dossiers de demande d'agrément des centres de préorientation et de rééducation professionnelle — `LEGITEXT000006072327`
+- Arrêté du 19 février 1986 fixant la liste des périodes de suspension de l'activité de navigant du personnel navigant de l'aéronautique civile considérées comme valables pour la retraite. — `LEGITEXT000006073844`
+- Arrêté du 19 février 1986 relatif aux comptes budgétaires des caisses du régime d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles présentant un caractère limitatif. — `LEGITEXT000006073847`
+- Arrêté du 20 février 1986 accordant la garantie de l'Etat à un emprunt du crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073372`
+- Arrêté du 20 février 1986 relatif à la révision des pensions des agents retraités des chemins de fer d'intérêt général, des chemins de fer d'intérêt local et des tramways. — `LEGITEXT000006073843`
+- Arrêté du 21 février 1986 concernant le financement du comité interprofessionnel du vin de Champagne. — `LEGITEXT000006069960`
+- Arrêté du 21 février 1986 concernant le financement du comité interprofessionnel du vin de Champagne. — `LEGITEXT000006069963`
+- Arrêté du 21 février 1986 portant approbation de la convention conclue entre l'Etablissement public de diffusion Télédiffusion de France et le concessionnaire de la 6e chaîne. — `LEGITEXT000006070817`
+- Arrêté du 21 février 1986 relatif à l'émission d'obligations assimilées aux obligations de l'emprunt d'Etat Janvier 1986 de la série Février 1986 — `LEGITEXT000006069518`
+- Arrêté du 26 février 1986 portant fixation temporaire de certaines conditions d'application de l'article R. 351-50 du code du travail — `LEGITEXT000006072181`
+- Arrêté du 26 février 1986 pris en application des articles D. 322-13 et D. 322-14 du code du travail et fixant le taux d'indemnisation du chômage partiel — `LEGITEXT000006072182`
+- Arrêté du 27 février 1986 portant création d'un traitement automatisé relatif au marquage des fichiers de clientèle des entreprises. — `LEGITEXT000006071305`
+- Arrêté du 27 février 1986 portant homologation d'un règlement du comité de la réglementation bancaire — `LEGITEXT000006073377`
+- Arrêté du 27 février 1986 portant homologation de règlements du comité de la réglementation bancaire — `LEGITEXT000006073378`
+- Arrêté du 27 février 1986 relatif aux modalités d'organisation et de fonctionnement de la commission prévue à l'article 10 du décret n° 86-175 du 6 février 1986 relatif au soutien financier de l'Etat à l'industrie des programmes audiovisuels. — `LEGITEXT000006070799`
+- Arrêté du 28 février 1986 fixant l'organisation et les attributions de la mission recherche expérimentation. — `LEGITEXT000006072799`
+- Arrêté du 28 février 1986 modifiant le taux de rendement des bons du Trésor à intérêt progressif émis à compter du 1er mars 1986 — `LEGITEXT000006069519`
+- Arrêté du 28 février 1986 portant organisation du service des statistiques, des études et des systèmes d'information (S.E.S.I.) du ministère des affaires sociales et de la solidarité nationale. — `LEGITEXT000006072800`
+- Arrêté du 28 février 1986 relatif aux modalités d'inscription d'une oeuvre sur la liste des oeuvres de référence prévue à l'article 6 du décret n° 86-175 du 6 février 1986 relatif au soutien financier de l'Etat à l'industrie des programmes audiovisuels. — `LEGITEXT000006070800`
+- Arrêté du 28 février 1986 relatif aux prix de vente au stade expédition des fruits et légumes frais — `LEGITEXT000006074887`
+- Arrêté du 28 février 1986 relatif aux prix des prestations rendues par les agences de voyages et aux prix pratiqués par les tours-opérateurs — `LEGITEXT000006074888`
+- Arrêté du 3 mars 1986 du 3 mars 1986 portant suspension de la formalité du carnet de ventes applicable aux personnes qui vendent des viandes à la chine et au détail ainsi qu'aux personnes qui transportent des viandes en vue de les vendre en gros sans commandes préalables. — `LEGITEXT000006070047`
+- Arrêté du 3 mars 1986 du 3 mars 1986 relatif aux conditions d'utilisation des factures-titres de mouvement qui accompagnent la circulation de certaines boissons. — `LEGITEXT000006069967`
+- Arrêté du 3 mars 1986 fixant les modalités d'organisation des élections aux conseils d'administration des centres de formation de la fonction publique territoriale. — `JORFTEXT000000839611`
+- Arrêté du 3 mars 1986 relatif aux conditions d'utilisation des factures-titres de mouvement qui accompagnent la circulation de certaines boissons — `LEGITEXT000006074883`
+- Arrêté du 4 mars 1986 relatif à l'émission d'obligations assimilées aux obligations de la première tranche de l'emprunt d'Etat Septembre 1985 de la série Mars 1986 — `LEGITEXT000006069520`
+- Arrêté du 5 mars 1986 portant création d'un système de gestion automatisée des commissions techniques régionales d'invalidité, d'incapacité et d'inaptitude au sein des directions régionales des affaires sanitaires et sociales. — `LEGITEXT000006073850`
+- Arrêté du 5 mars 1986 relatif au chiffre de la population à prendre en considération dans certaines communes pour la création d'officines de pharmacie par application des dispositions des articles L. 571 et L. 572 du code de la santé publique — `LEGITEXT000006072779`
+- Arrêté du 5 mars 1986 relatif au fonds de soutien des rentes — `LEGITEXT000006071304`
+- Arrêté du 5 mars 1986 relatif à la pêche à la civelle — `LEGITEXT000006074817`
+- Arrêté du 6 mars 1986 fixant la liste des associations de gestion de réseaux de mesure de la pollution atmosphérique visées par le décret du 7 juin 1985 instituant une taxe parafiscale sur la pollution atmosphérique — `LEGITEXT000006069988`
+- Arrêté du 6 mars 1986 fixant pour 1984 les soldes de la compensation en matière d'assurance contre les accidents du travail et les maladies professionnelles visée aux articles L. 134-7 à L. 134-11 du code de la sécurité sociale — `LEGITEXT000006073796`
+- Arrêté du 6 mars 1986 relatif aux techniques de la recherche et du dosage d'alcool dans le sang pour l'application des articles L. 88 du code des débits de boissons et des mesures contre l'alcoolisme et L. 1er du code de la route. — `LEGITEXT000006072796`
+- Arrêté du 7 mars 1986 modifiant l'arrêté du 16 mai 1980 relatif aux conditions d'admission dans les établissements de formation au diplôme d'Etat d'assistant de service social. — `LEGITEXT000006072661`
+- Arrêté du 7 mars 1986 portant création d'une cellule santé-Urgence. — `LEGITEXT000006072795`
+- Arrêté du 7 mars 1986 pris pour l'application de l'article L. 451-1 du code du travail (alinéas 6 et 7). — `LEGITEXT000006072220`
+- Arrêté du 7 mars 1986 relatif au paiement des traitements de la Légion d'honneur et de la médaille militaire — `LEGITEXT000006071278`
+- Arrêté du 7 mars 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des mines de fer de Lorraine. — `LEGITEXT000006073845`
+- Arrêté du 7 mars 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains ouvriers des mines de fer de Lorraine, titulaires de rentes d'accidents du travail ou de maladies professionnelles. — `LEGITEXT000006073846`
+- Arrêté du 7 mars 1986 relatif à la composition et au fonctionnement de la commission du comité central d'entreprise prévue à l'article 2 du décret n° 85-527 du 15 mai 1985 relatif aux modalités de participation des fonctionnaires et des agents publics de l'Institut français de recherche pour l'exploitation de la mer aux instances représentatives du personnel — `JORFTEXT000000290736`
+- Arrêté du 10 mars 1986 désignant le Laboratoire national d'essais pour délivrer le visa d'examen technique aux appareils de radiographie gamma industrielle, l'habilitant pour vérifier leur conformité aux prescriptions d'hygiène et de sécurité applicables et précisant les règles applicables aux demandeurs de visa. — `LEGITEXT000006072609`
+- Arrêté du 10 mars 1986 portant composition de la formation spécialisée Santé-hôpitaux de la commission ministérielle de l'informatique et de la bureautique. — `LEGITEXT000006072794`
+- Arrêté du 11 mars 1986 autorisant l'établissement public de diffusion Télédiffusion de France (T.D.F.) à participer à l'augmentation du capital d'une société. — `LEGITEXT000006070811`
+- Arrêté du 11 mars 1986 portant autorisation de faire diffuser un programme par satellite de télédiffusion directe. — `LEGITEXT000006070805`
+- Arrêté du 11 mars 1986 portant autorisation de faire diffuser un programme par satellite de télédiffusion directe. — `LEGITEXT000006070806`
+- Arrêté du 11 mars 1986 portant modification de la composition de la commission ministérielle de l'informatique et de la bureautique auprès du ministre du travail, de l'emploi et de la formation professionnelle. — `LEGITEXT000006072222`
+- Arrêté du 11 mars 1986 relatif au conseil technique des clubs et équipes de prévention spécialisée. — `LEGITEXT000006072793`
+- Arrêté du 12 mars 1986 fixant la liste des documents administratifs émanant des services placés sous l'autorité ou le contrôle du ministre du travail, de l'emploi et de la formation professionnelle qui ne peuvent être communiqués au public. — `LEGITEXT000006072223`
+- Arrêté du 13 mars 1986 du 13 mars 1986 fixant les bases de calcul du remboursement forfaitaire de la taxe sur la valeur ajoutée \*TVA\* pour les animaux de grande valeur. — `LEGITEXT000006070041`
+- Arrêté du 13 mars 1986 du 13 mars 1986 relatif au régime fiscal des alcools et produits à base d'alcool impropres à la consommation en l'état et utilisés pour élaborer des produits destinés à l'alimentation humaine. — `LEGITEXT000006069968`
+- Arrêté du 13 mars 1986 fixant la liste des documents administratifs émanant des services, établissements ou organismes placés sous l'autorité ou le contrôle du ministre des affaires sociales et de la solidarité nationale ne pouvant être communiqués au public. — `LEGITEXT000006072801`
+- Arrêté du 13 mars 1986 fixant les conditions dans lesquelles les aérodynes ultralégers motorisés, ou U.L.M., peuvent atterrir et décoller ailleurs que sur un aérodrome — `LEGITEXT000006075019`
+- Arrêté du 13 mars 1986 fixant les conditions dans lesquelles les hydravions peuvent atterrir et décoller sur un plan d'eau autre qu'une hydrobase — `JORFTEXT000000663970`
+- Arrêté du 13 mars 1986 modifiant l'arrêté du 29 octobre 1962 relatif à la circulation par la poste, avec dispense d'affranchissement, des plis recommandés avec ou sans avis de réception, concernant l'application des législations de sécurité sociale (régime général et régimes spéciaux), des législations sociales agricoles et du Fonds national de solidarité — `LEGITEXT000006073822`
+- Arrêté du 13 mars 1986 prorogeant la durée des baux de pêche aux engins accordés par l'Etat dans les eaux du domaine public fluvial — `LEGITEXT000006074818`
+- Arrêté du 13 mars 1986 prorogeant la durée des baux de pêche aux lignes et aux balances accordées par l'Etat dans les eaux du domaine public fluvial — `LEGITEXT000006074819`
+- Arrêté du 13 mars 1986 relatif au taux de la cotisation professionnelle destinée aux formations initiales dans les métiers du bâtiment et des travaux publics. — `LEGITEXT000006072328`
+- Arrêté du 13 mars 1986 relatif aux plafonds de ressources des bénéficiaires de primes et prêts spéciaux accordés en vue de faciliter l'accession à la propriété dans les départements d'outre-mer — `LEGITEXT000006074128`
+- Arrêté du 13 mars 1986 relatif à l'application dans les départements d'outre-mer des dispositions relatives aux logements destinés à l'accession à la propriété construits à l'aide de primes à la construction convertibles en bonifications d'intérêt, de prêts spéciaux du Crédit foncier de France et de subventions complémentaires de l'Etat — `LEGITEXT000006074126`
+- Arrêté du 14 mars 1986 du 14 mars 1986 modifiant le contrôle des recettes dans les salles de spectacles cinématographiques — `LEGITEXT000006069986`
+- Arrêté du 14 mars 1986 définissant les modalités particulières de l'exercice du contrôle d'Etat sur les institutions de protection sociale de la sidérurgie. — `LEGITEXT000006072221`
+- Arrêté du 14 mars 1986 définissant les prescriptions techniques d'hygiène et de sécurité auxquelles doivent satisfaire les machines mobiles agricoles ou forestières. — `LEGITEXT000006072611`
+- Arrêté du 14 mars 1986 fixant la composition de la commission prévue à l'article 14 de la loi n° 85-660 du 3 juillet 1985 relative aux droits d'auteur et aux droits des artistes-interprètes, des producteurs de phonogrammes et de vidéogrammes et des entreprises de communication audiovisuelle — `LEGITEXT000006071085`
+- Arrêté du 14 mars 1986 fixant les conditions d'inscription sur la liste d'aptitude aux emplois de direction et d'agent comptable des organismes du régime de sécurité sociale. — `LEGITEXT000006074030`
+- Arrêté du 14 mars 1986 fixant les normes des canaux utilisés pour la télévision en France métropolitaine. — `LEGITEXT000006070809`
+- Arrêté du 14 mars 1986 fixant les seuils relatifs aux conditions de passation des marchés de maîtrise d'oeuvre de l'Etat et de ses établissements publics autres que ceux ayant le caractère industriel et commercial — `LEGITEXT000005631134`
+- Arrêté du 14 mars 1986 fixant les seuils relatifs aux conditions de passation des marchés de maîtrise d'oeuvre des collectivités locales et de leurs établissements publics — `LEGITEXT000005631129`
+- Arrêté du 14 mars 1986 modifiant le classement et l'échelonnement indiciaire des grades et emplois des personnels de direction des établissements d'hospitalisation publics et de certains établissements à caractère social. — `LEGITEXT000006073057`
+- Arrêté du 14 mars 1986 portant approbation de la convention conclue entre l'établissement public de diffusion Télédiffusion de France et la Société d'exploitation de la 4ème chaîne. \*Canal plus\*. — `LEGITEXT000006070807`
+- Arrêté du 14 mars 1986 portant création d'un comité de gestion de la taxe parafiscale sur les huiles de base. — `LEGITEXT000006069976`
+- Arrêté du 14 mars 1986 portant désignation du représentant du ministre chargé de la santé dans le cas prévu par l'article 314 ter du code des marchés publics — `LEGITEXT000005632150`
+- Arrêté du 14 mars 1986 portant organisation de la direction de la sécurité et de la circulation routières — `LEGITEXT000006071265`
+- Arrêté du 14 mars 1986 portant organisation de la direction des affaires économiques et internationales — `LEGITEXT000006071266`
+- Arrêté du 14 mars 1986 portant suspension de la fabrication, de l'importation, de l'exportation et de la mise sur le marché de certains modèles de poussettes-cannes et de landaus-cannes pliants — `LEGITEXT000006074885`
+- Arrêté du 14 mars 1986 relatif au contrôle des organismes collecteurs de la participation des employeurs à l'effort de construction — `LEGITEXT000006074141`
+- Arrêté du 14 mars 1986 relatif aux conditions d'utilisation de caisses automatisées par les exploitants de salles de spectacles cinématographiques — `LEGITEXT000006070873`
+- Arrêté du 14 mars 1986 relatif aux dates de paiement des pensions d'invalidité et des pensions de veuf ou veuve invalide du régime général ainsi que des rentes d'accident du travail — `LEGITEXT000006073793`
+- Arrêté du 14 mars 1986 relatif à l'emploi du gluconate ferreux dans la préparation des olives noires — `LEGITEXT000006074886`
+- Arrêté du 14 mars 1986 relatif à la liste des maladies donnant droit à l'octroi de congés de longue maladie — `JORFTEXT000000471431`
+- Arrêté du 15 mars 1986 relatif à la commission de l'informatique et de la bureautique au ministère de l'intérieur et de la décentralisation — `LEGITEXT000006071263`
+- Arrêté du 18 mars 1986 portant classement de l'île de Clipperton dans le domaine public de l'Etat — `LEGITEXT000006070631`
+- Arrêté du 19 mars 1986 relatif aux plans de gestion cynégétique approuvés — `LEGITEXT000006074821`
+- Arrêté du 25 mars 1986 abrogeant l'Arrêté du 23 novembre 1985 fixant la date des élections aux conseils d'administration des centres de formation de la fonction publique territoriale et suspendant les modalités d'organisation des élections aux conseils d'administration des centres de formation de la fonction publique territoriale. — `LEGITEXT000006070572`
+- Arrêté du 10 avril 1986 relatif au taux de la taxe intérieure de consommation sur les produits pétroliers — `LEGITEXT000006070060`
+- Arrêté du 11 avril 1986 relatif à l'émission d'obligations assimilées aux obligations de la première tranche de l'emprunt d'Etat Septembre 1985 de la série Avril 1986 — `LEGITEXT000006069521`
+- Arrêté du 14 avril 1986 relatif aux élections pour la désignation des représentants de la profession au Conseil supérieur de l'enseignement de la conduite automobile — `LEGITEXT000006075060`
+- Arrêté du 16 avril 1986 relatif aux marges de distribution et d'importation — `LEGITEXT000006074892`
+- Arrêté du 16 avril 1986 relatif aux modalités des concours externe et interne spéciaux de recrutement des attachés des services extérieurs affectés au traitement de l'information en qualité d'analyste (femmes et hommes) — `JORFTEXT000000317879`
+- Arrêté du 18 avril 1986 fixant les compétences et la composition de la commission locale et les modalités de délivrance des licences de capitaine pilote — `JORFTEXT000000872447`
+- Arrêté du 18 avril 1986 relatif aux conditions de délivrance des titres de formation professionnelle maritime. — `LEGITEXT000006072329`
+- Arrêté du 21 avril 1986 fixant la répartition des sommes misées au loto sportif. — `LEGITEXT000006069977`
+- Arrêté du 22 avril 1986 relatif au chiffre de la population à prendre en considération dans certaines communes pour la création d'officines de pharmacie, par application des dispositions de l'article L. 571 du code de la santé publique. — `LEGITEXT000006072803`
+- Arrêté du 24 avril 1986 relatif à la mise en place, à titre expérimental, d'un système d'information statistique sur les retraites. — `LEGITEXT000006073842`
+- Arrêté du 25 avril 1986 relatif à l'émission d'obligations assimilées aux obligations de la seconde tranche de l'emprunt d'Etat Janvier 1986 de la série Avril 1986 — `LEGITEXT000006069523`
+- Arrêté du 25 avril 1986 relatif à l'émission d'obligations assimilées aux obligations de la seconde tranche de l'emprunt d'Etat Janvier 1986 de la série Mars 1986 — `LEGITEXT000006069522`
+- Arrêté du 28 avril 1986 fixant la liste des certificats d'aptitude professionnelle agricole connexes pouvant être préparés par la voie de l'apprentissage. — `LEGITEXT000006072330`
+- Arrêté du 5 mai 1986 relatif aux dérogations aux règles de réservation des logements gérés par les organismes d'H.L.M. au bénéfice des fonctionnaires des services actifs de police dans les départements de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne — `LEGITEXT000006074142`
+- Arrêté du 5 mai 1986 relatif aux méthodes d'analyse des caséines et caséinates alimentaires — `JORFTEXT000000318183`
+- Arrêté du 5 mai 1986 relatif à la détermination de la teneur en patuline dans les jus de pommes, boissons à base de jus de pommes et les cidres — `JORFTEXT000000872218`
+- Arrêté du 5 mai 1986 relatif à la méthode d'analyse des magrets de canard — `JORFTEXT000000689756`
+- Arrêté du 5 mai 1986 relatif à la méthode officielle de dosage de l'acide sorbique dans les pruneaux — `JORFTEXT000000867556`
+- Arrêté du 6 mai 1986 relatif à la cotisation due par les entreprises visées aux articles L. 731-1 et R. 731-1 du code du travail. — `LEGITEXT000006072224`
+- Arrêté du 7 mai 1986 autorisant l'Institut supérieur privé des sciences techniques et économie commerciales de Paris à délivrer un diplôme visé du ministre de l'éducation nationale — `LEGITEXT000006070926`
+- Arrêté du 7 mai 1986 fixant les modalités de rattachement au budget du ministère de l'agriculture du montant de la somme forfaitaire à prélever sur le produit de la taxe unique sur les produits forestiers — `LEGITEXT000006069995`
+- Arrêté du 7 mai 1986 fixant les modalités de rattachement par voie de fonds de concours des sommes versées par les employeurs à titre de participation aux actions de formation confiées aux écoles nationales supérieures des techniques industrielles et des mines. — `LEGITEXT000006072331`
+- Arrêté du 7 mai 1986 fixant, en application de l'article D. 612-25 du code de la sécurité sociale, le montant de la contribution que la Caisse nationale d'assurance maladie et maternité des travailleurs non-salariés de professions non-agricoles verse aux organismes d'assurance vieillesse mentionnés à l'article D. 612-21 du code de la sécurité sociale. — `LEGITEXT000006073798`
+- Arrêté du 7 mai 1986 modifiant le prix de journée et le tarif des frais de réeducation des mutilés et assurés sociaux admis à la réeducation professionelle dans les écoles dépendant de l'Office nationale des anciens combattants et victimes de guerre. — `LEGITEXT000006073951`
+- Arrêté du 9 mai 1986 accordant la garantie de l'Etat à un emprunt du crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073379`
+- Arrêté du 9 mai 1986 relatif aux orientations générales de l'action sanitaire et sociale des caisses du régime d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles. — `LEGITEXT000006073830`
+- Arrêté du 12 mai 1986 relatif à l'augmentation du titre alcoométrique naturel des raisins frais, des moûts et des vins de la récolte 1985. — `LEGITEXT000006069983`
+- Arrêté du 14 mai 1986 fixant certaines modalités d'établissement de l'indemnité de changement de résidence prévue aux articles 24 et 25 du décret n° 86-416 du 12 mars 1986 — `JORFTEXT000000872460`
+- Arrêté du 14 mai 1986 modifiant le taux de rendement des bons du Trésor à intérêt progressif émis à compter du 16 mai 1986 — `LEGITEXT000006069525`
+- Arrêté du 14 mai 1986 portant homologation de règlements du Comité de la réglementation bancaire — `LEGITEXT000006073382`
+- Arrêté du 14 mai 1986 relatif aux taux d'intérêt des dépôts et des prêts d'épargne-logement et au montant de la prime propre au régime des plans et des comptes d'épargne-logement — `LEGITEXT000006073380`
+- Arrêté du 15 mai 1986 FIXANT SUR TOUT OU PARTIE DU TERRITOIRE NATIONAL DES MESURES DE PROTECTION DES MAMMIFERES REPRESENTES DANS LE DEPARTEMENT DE LA GUYANE — `JORFTEXT000000497500`
+- Arrêté du 15 mai 1986 fixant les versements que le régime complémentaire obligatoire d'assurance vieillesse des travailleurs non-salariés des professions artisanales doit effectuer de 1982 à 1985 au profit du régime d'assurance vieillesse de base des travailleurs non-salariés des professions artisanales. — `LEGITEXT000006073848`
+- Arrêté du 15 mai 1986 relatif à la construction et au contrôle des instruments de mesure de pression acoustique (sonomètres) — `LEGITEXT000006074922`
+- Arrêté du 16 mai 1986 du 16 mai 1986 fixant la valeur de reprise et de remboursement des obligations 4,50 p. 100 1973 à capital garanti. — `LEGITEXT000006069989`
+- Arrêté du 16 mai 1986 du 16 mai 1986 fixant la valeur de reprise et de remboursement des titres de rentes amortissables 4,5 % 1952 à capital garanti dont la souscription est réservée aux sociétés d'assurances et de capitalisation. — `LEGITEXT000006069990`
+- Arrêté du 16 mai 1986 fixant la valeur de reprise et de remboursement des obligations 4,50 p. 100 1973 à capital garanti — `LEGITEXT000006069526`
+- Arrêté du 16 mai 1986 relatif aux méthodes officielles d'analyse de la crème — `JORFTEXT000000320531`
+- Arrêté du 21 mai 1986 relatif à la méthode officielle d'analyse de la vitamine C dans les produits diététiques et de régime — `LEGITEXT000006074908`
+- Arrêté du 23 mai 1986 fixant le modèle de la demande d'aide au recouvrement des pensions alimentaires. — `LEGITEXT000006073849`
+- Arrêté du 23 mai 1986 fixant pour 1986 le seuil d'application du dégrèvement de 25 p. 100 de taxe d'habitation en faveur des personnes non imposables à l'impôt sur le revenu — `LEGITEXT000006069994`
+- Arrêté du 23 mai 1986 relatif aux prix de l'hôtellerie — `LEGITEXT000006074716`
+- Arrêté du 26 mai 1986 fixant la liste des cours d'eau ou partie de cours d'eau de la première catégorie classés comme cours d'eau principalement peuplés d'ombres communs. — `LEGITEXT000006074824`
+- Arrêté du 26 mai 1986 relatif à la procédure de contrôle des filets, engins et hameçons utilisés pour la pêche en eau douce. — `LEGITEXT000006074825`
+- Arrêté du 28 mai 1986 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de crédit coopératif — `LEGITEXT000006073383`
+- Arrêté du 28 mai 1986 fixant les modalités d'exercice du droit à congé de formation des praticiens exerçant leur activité à temps partiel dans les établissements d'hospitalisation publics — `LEGITEXT000006072734`
+- Arrêté du 29 mai 1986 fixant la composition de l'uniforme des gardes-pêche du Conseil supérieur de la pêche — `LEGITEXT000006074828`
+- Arrêté du 29 mai 1986 fixant le modèle des documents annexes aux conventions de formation professionnelle, en application du décret n° 85-26 du 7 janvier 1985 relatif aux modalités d'établissement par la région de statistiques en matière de formation professionnelle continue et d'apprentissage — `LEGITEXT000006072355`
+- Arrêté du 29 mai 1986 fixant le modèle des documents annexes aux conventions de formation professionnelle, en application du décret n° 85-26 du 7 janvier 1986 relatif aux modalités d'établissement par la région de statistiques en matière de formation professionnelle continue et d'apprentissage. — `LEGITEXT000006070328`
+- Arrêté du 1 juin 1987 relatif à la méthode officielle d'analyse relative au dénombrement des cellules somatiques dans le lait cru — `JORFTEXT000000841282`
+- Arrêté du 4 juin 1986 fixant les conditions d'émission des obligations P.T.T. 1986 — `LEGITEXT000006069527`
+- Arrêté du 4 juin 1986 relatif au livre généalogique des races françaises de chevaux de selle — `LEGITEXT000006071465`
+- Arrêté du 5 juin 1986 fixant la valeur du coupon à échéance du 17 juillet 1987 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat Juillet 1984 — `LEGITEXT000006069528`
+- Arrêté du 5 juin 1986 modifiant l'arrêté du 9 mai 1985 fixant une assiette forfaitaire pour les cotisations de sécurité sociale dues pour certaines catégories de travailleurs occasionnels et de demandeurs d'emploi — `LEGITEXT000006073851`
+- Arrêté du 5 juin 1986 portant création du comité technique pour la valorisation des déchets organiques — `LEGITEXT000006074834`
+- Arrêté du 6 juin 1986 modifiant l'arrêté du 7 octobre 1980 relatif à la couverture des frais exposés pour le recouvrement de la cotisation et le service de l'allocation de logement et de la prime de déménagement prévues au titre III du livre VIII du code de la sécurité sociale. — `LEGITEXT000006074061`
+- Arrêté du 6 juin 1986 portant fixation des taux de taxes à percevoir en 1986 pour alimenter le fonds commun des accidents du travail agricole — `LEGITEXT000006069984`
+- Arrêté du 11 juin 1986 relatif à des élections de membres du Conseil supérieur des universités. — `LEGITEXT000006070903`
+- Arrêté du 18 juin 1986 portant création d'un système de gestion automatisée des affaires civiles dans les tribunaux judiciaires — `JORFTEXT000000320543`
+- Arrêté du 18 juin 1986 pris en application de l'article R. 242-13 du code de la sécurité sociale — `LEGITEXT000006073826`
+- Arrêté du 18 juin 1986 relatif aux concours de recrutement de praticiens des hôpitaux à temps partiel — `LEGITEXT000006072824`
+- Arrêté du 24 juin 1986 portant création d'une série et d'une tranche d'obligations renouvelables assimilables du Trésor — `LEGITEXT000006069529`
+- Arrêté du 24 juin 1986 relatif à la liste des espèces végétales protégées en Corse complétant la liste nationale — `LEGITEXT000006074836`
+- Arrêté du 25 juin 1986 interdisant la mise et le maintien sur le marché de produits cosmétiques présentant un danger pour l'utilisateur — `LEGITEXT000006073183`
+- Arrêté du 26 juin 1986 portant interdiction de la vente de certaines espèces de gibier de montagne — `LEGITEXT000006074835`
+- Arrêté du 27 juin 1986 modifiant le taux de rendement des bons du Trésor à intérêt progressif émis à compter du 1er juillet 1986 — `LEGITEXT000006069530`
+- Arrêté du 27 juin 1986 relatif à la revalorisation de divers avantages de vieillesse, d'invalidité et d'accident du travail du régime général de la sécurité sociale et des prestations d'assurance vieillesse des travailleurs non-salariés des professions artisanales, industrielles et commerciales. — `LEGITEXT000006073824`
+- Arrêté du 30 juin 1986 accordant la garantie de l'Etat à des emprunts de la caisse de refinancement hypothécaire — `LEGITEXT000006073386`
+- Arrêté du 1 juillet 1986 portant approbation du cahier des clauses comptables applicables à la détermination des coûts de revient des prestations des sociétés d'ingénierie, des bureaux d'études, des ingénieurs-conseils et des sociétés de conseils — `LEGITEXT000005631782`
+- Arrêté du 2 juillet 1986 portant création d'un comité technique paritaire central auprès du directeur général de la concurrence, de la consommation et de la répression des fraudes — `LEGITEXT000006074912`
+- Arrêté du 3 juillet 1986 relatif à l'organisation de la campagne rhumière 1986-1987 — `LEGITEXT000006070056`
+- Arrêté du 4 juillet 1986 accordant la garantie de l'Etat à des emprunts émis par dix-sept sociétés de développement régional — `LEGITEXT000006073388`
+- Arrêté du 4 juillet 1986 accordant la garantie de l'Etat à un emprunt de la Banque française du commerce extérieur — `LEGITEXT000006073389`
+- Arrêté du 4 juillet 1986 accordant la garantie de l'Etat à un emprunt émis par seize sociétés de développement régional — `LEGITEXT000006073387`
+- Arrêté du 4 juillet 1986 autorisant la création d'un système de gestion automatisée des secrétariats des commissions techniques d'orientation et de reclassement professionnel (Cotorep) — `LEGITEXT000006072230`
+- Arrêté du 4 juillet 1986 autorisant la mise en oeuvre d'un système de gestion automatisée des interventions au profit des entreprises (AIDE) — `LEGITEXT000006072233`
+- Arrêté du 4 juillet 1986 fixant les modèles d'imprimés de demande d'allocation de logement à caractère social pour les chômeurs de longue durée et son attestation — `LEGITEXT000006073828`
+- Arrêté du 7 juillet 1986 fixant la liste des publications périodiques visées au titre Ier du décret n° 85-1305 du 9 décembre 1985 pris pour l'application de la loi n° 85-706 du 12 juillet 1985 relative à la publicité faite en faveur des armes à feu et de leurs munitions — `LEGITEXT000006074917`
+- Arrêté du 8 juillet 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin, titulaires de rentes d'accidents du travail ou de maladies professionnelles — `LEGITEXT000006073853`
+- Arrêté du 8 juillet 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin. — `LEGITEXT000006073852`
+- Arrêté du 9 juillet 1986 fixant les taux de redevances communale et départementale des mines applicables en 1986. — `LEGITEXT000006070000`
+- Arrêté du 9 juillet 1986 relatif à l'émission des obligations de la première tranche de l'emprunt d'Etat Juillet 1986 — `LEGITEXT000006069531`
+- Arrêté du 10 juillet 1986 relatif aux prêts spéciaux de modernisation — `LEGITEXT000006071456`
+- Arrêté du 11 juillet 1986 autorisant l'émission de deux emprunts par la Caisse nationale des télécommunications — `LEGITEXT000006073392`
+- Arrêté du 11 juillet 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des mines de fer de Lorraine, titulaires de rentes d'accidents du travail ou de maladies professionnelles — `LEGITEXT000006073854`
+- Arrêté du 15 juillet 1986 relatif à l'agrément et au fonctionnement des écoles de sages-femmes — `LEGITEXT000006070914`
+- Arrêté du 16 juillet 1986 relatif au budget de l'Institut national de la consommation — `LEGITEXT000006074930`
+- Arrêté du 17 juillet 1986 relatif à la composition de la commission d'évaluation de l'écotoxicité des substances chimiques — `LEGITEXT000006074849`
+- Arrêté du 18 juillet 1986 modifiant l'arrêté du 15 février 1973 relatif à l'organisation et à l'indemnisation des services de garde dans les hôpitaux publics autres que les hôpitaux locaux. — `LEGITEXT000006072739`
+- Arrêté du 22 juillet 1986 modifiant l'arrêté du 5 août 1985 fixant les conditions d'inscription sur la liste d'aptitude aux emplois de cadre supérieur des organismes de sécurité sociale dans les mines. — `LEGITEXT000006074027`
+- Arrêté du 22 juillet 1986 portant répartition pour 1985 du produit des cotisations instituées par l'article L. 213-1 du code des assurances — `LEGITEXT000006074310`
+- Arrêté du 22 juillet 1986 relatif à la commission d'ouverture des plis pour les marchés publics passés par le ministère — `LEGITEXT000005631182`
+- Arrêté du 25 juillet 1986 fixant le programme et les modalités de l'examen professionnel d'huissier de justice — `JORFTEXT000000472148`
+- Arrêté du 25 juillet 1986 modifiant la liste des produits et appareils à usage préventif, diagnostique ou thérapeutique soumis à homologation — `LEGITEXT000006072785`
+- Arrêté du 25 juillet 1986 relatif aux tarifs des interventions des vétérinaires et aux marges de distribution des spécialités vétérinaires — `LEGITEXT000006074929`
+- Arrêté du 25 juillet 1986 relatif à la méthode officielle d'analyse pour la détermination de la teneur en fibres alimentaires totales des produits au son — `LEGITEXT000006074936`
+- Arrêté du 25 juillet 1986 relatif à la réglementation des conditions d'importation en France des produits de la mer et d'eau douce destinés à la consommation humaine — `JORFTEXT000000841494`
+- Arrêté du 28 juillet 1986 fixant les modalités de fonctionnement de la section permanente du Conseil supérieur pour le reclassement professionnel et social des travailleurs handicapés — `LEGITEXT000006072229`
+- Arrêté du 29 juillet 1986 fixant la liste des écoles et établissements français d'enseignement hors du territoire de la République française satisfaisant aux conditions fixées par l'article 1er du décret n° 77-822 du 13 juillet 1977 — `LEGITEXT000006070913`
+- Arrêté du 29 juillet 1986 modifiant l'arrêté du 18 octobre 1985 fixant les modalités d'attribution des indemnités permettant la rémunération des personnels responsables de l'organisation des actions de formation continue ou chargés de leur gestion financière et comptable dans les établissements d'enseignement supérieur — `JORFTEXT000049778251`
+- Arrêté du 29 juillet 1986 modifiant l'arrêté du 22 novembre 1977 relatif aux prêts conventionnés — `LEGITEXT000006073395`
+- Arrêté du 29 juillet 1986 relatif au montant des cotisations d'assurances sociales à verser par les assurés volontaires — `LEGITEXT000006073829`
+- Arrêté du 30 juillet 1986 portant approbation du cahier des clauses comptables applicables à la détermination des coûts de revient des prestations des sociétés aéronautiques et spatiales — `LEGITEXT000005631201`
+- Arrêté du 31 juillet 1986 fixant le montant et les conditions d'importation de contingents tarifaires pour les produits de la sous-position 22-09 C I originaires des Etats d'Afrique, des Caraïbes et du Pacifique (A.C.P.) ainsi que des pays et territoires d'outre-mer associés à la Communauté économique européenne (P.T.O.M.A.) — `LEGITEXT000006071622`
+- Arrêté du 1 août 1986 modifiant l'arrêté du 26 juillet 1977 abrogeant les dispositions d'un précédent arrêté relatif aux modalités de versement par les organismes conventionnés des cotisations dues au titre du régime d'assurance maladie et maternité institué par la loi n° 66-509 du 12 juillet 1966 — `LEGITEXT000006073978`
+- Arrêté du 1 août 1986 pris pour l'application du décret n° 86-574 du 14 mars 1986 portant statut des gardes-pêche de l'Office national de l'eau et des milieux aquatiques — `LEGITEXT000006070965`
+- Arrêté du 1 août 1986 relatif à divers procédés de chasse, de destruction des animaux nuisibles et à la reprise du gibier vivant dans un but de repeuplement — `JORFTEXT000000862758`
+- Arrêté du 4 août 1986 relatif aux conditions générales d'emploi de certains fumigants en agriculture et dispositions particulières visant le bromure de méthyle, le phosphure d'hydrogène et l'acide cyanhydrique — `LEGITEXT000006071438`
+- Arrêté du 4 août 1986 relatif à l'emploi des substances d'addition dans la fabrication des aliments destinés à une alimentation particulière — `JORFTEXT000000321005`
+- Arrêté du 6 août 1986 fixant la valeur du coupon à échéance du 13 septembre 1987 pour les obligations assimilables du Trésor à taux révisable Septembre 2000 — `LEGITEXT000006069532`
+- Arrêté du 6 août 1986 fixant la valeur du coupon à échéance du 30 septembre 1987 pour les obligations assimilables du Trésor à taux révisable et à options d'échange Septembre 1998 — `LEGITEXT000006069533`
+- Arrêté du 6 août 1986 portant application des dispositions du titre II du livre V du code de l'aviation civile, troisième partie (Décrets) — `LEGITEXT000006071183`
+- Arrêté du 7 août 1986 relatif à l'autorisation de rejet d'effluents radioactifs gazeux par le centre de production nucléaire de Chinon (tranches A 2, A 3, B 1 à B 4 et atelier des matériaux irradiés) — `LEGITEXT000006074840`
+- Arrêté du 7 août 1986 relatif à l'autorisation de rejet d'effluents radioactifs liquides par l'atelier de maintenance nucléaire de la Société de maintenance nucléaire à Maubeuge (Nord) — `LEGITEXT000006074841`
+- Arrêté du 7 août 1986 relatif à l'autorisation de rejet d'effluents radioactifs liquides par le centre de production nucléaire de Chinon (tranches A 2, A 3, B 1 à B 4 et atelier des matériaux irradiés) — `LEGITEXT000006074838`
+- Arrêté du 8 août 1986 fixant les modèles de formulaires pour l'établissement de statistiques en application du décret n° 86-989 du 8 août 1986 relatif aux modalités d'établissement de statistiques par les collectivités locales en matière de ports maritimes — `LEGITEXT000006070204`
+- Arrêté du 8 août 1986 modifiant l'article 50 quindecies de l'annexe IV au code général des impôts — `LEGITEXT000006069996`
+- Arrêté du 8 août 1986 portant application de l'article R. 236-12 du code du travail et déterminant la nature des renseignements à fournir par les comités d'hygiène, de sécurité et des conditions de travail à l'administration \*CHSCT\* — `LEGITEXT000006072591`
+- Arrêté du 8 août 1986 portant fixation des caractéristiques de l'alcool de betterave acheté par l'Etat — `LEGITEXT000006070002`
+- Arrêté du 8 août 1986 relatif à l'émission des obligations de la deuxième tranche de l'emprunt d'Etat Juillet 1986 — `LEGITEXT000006069534`
+- Arrêté du 11 août 1986 relatif aux dates de paiement des prestations de vieillesse du régime général — `LEGITEXT000006073876`
+- Arrêté du 12 août 1986 fixant l'échelonnement indiciaire des corps d'ingénieurs et de personnels techniques et administratifs de recherche et de formation du ministère de l'éducation nationale. — `JORFTEXT000000321009`
+- Arrêté du 12 août 1986 relatif au traitement par rayonnements ionisants des matériaux et objets mis ou destinés à être mis au contact des denrées, produits et boissons destinés à l'alimentation — `JORFTEXT000000664224`
+- Arrêté du 13 août 1986 fixant le modèle de l'attestation annuelle d'activité salariée pour le remboursement des frais de maladie et de maternité de certains assurés sociaux du secteur public ou des collectivités locales. — `LEGITEXT000006073877`
+- Arrêté du 18 août 1986 instituant des commissions administratives paritaires dans les services déconcentrés de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `LEGITEXT000006074944`
+- Arrêté du 18 août 1986 portant agrément des accords du 23 juin 1986 relatifs aux annexes VIII et X au règlement annexé à la convention du 19 novembre 1985 relative à l'assurance chômage — `LEGITEXT000006072231`
+- Arrêté du 19 août 1986 portant autorisation d'un traitement informatisé de statistiques sur la télédistribution, dans l'expérience du réseau câblé de Biarritz — `LEGITEXT000006070852`
+- Arrêté du 21 août 1986 fixant les conditions d'application de l'article 2 du décret n° 57-1352 du 30 décembre 1957 affectant au budget général le produit des droits de chancellerie perçus par l'Office français de protection des réfugiés et apatrides — `LEGITEXT000006072232`
+- Arrêté du 22 août 1986 portant création d'instituts régionaux du travail social — `LEGITEXT000006072358`
+- Arrêté du 22 août 1986 relatif au séjour des marchandises dans les entrepôts de stockage — `LEGITEXT000006071623`
+- Arrêté du 22 août 1986 relatif aux modalités de conventionnement des établissements de formation de certaines catégories de travailleurs sociaux — `LEGITEXT000006072357`
+- Arrêté du 22 août 1986 relatif à la fixation des justifications nécessaires à l'attribution de l'aide personnalisée au logement et à son renouvellement — `LEGITEXT000006074218`
+- Arrêté du 26 août 1986 fixant la liste des travaux et des matériels agricoles prévue par l'article 31 de la loi de finances rectificative pour 1986 (n° 86-824 du 11 juillet 1986) — `LEGITEXT000006070001`
+- Arrêté du 26 août 1986 fixant les modalités du contrôle financier sur l'Ecole nationale supérieure des arts décoratifs — `LEGITEXT000006070906`
+- Arrêté du 27 août 1986 relatif à l'importation en France des produits alimentaires contenant un pourcentage minime de viande ou de produits à base de viande — `LEGITEXT000006072040`
+- Arrêté du 29 août 1986 accordant la garantie de l'Etat à un emprunt du Fonds spécial de grands travaux — `LEGITEXT000006073267`
+- Arrêté du 29 août 1986 portant application de l'article 9 du décret n° 83-785 du 2 septembre 1983 modifié fixant le statut des internes en médecine et en pharmacie. — `LEGITEXT000006072740`
+- Arrêté du 29 août 1986 portant organisation de l'administration centrale du secrétariat d'État chargé de la jeunesse et des sports — `LEGITEXT000006071280`
+- Arrêté du 2 septembre 1986 portant modification de l'arrêté modifié du 17 novembre 1977 fixant l'organisation du conseil de perfectionnement de l'Ecole supérieure de métrologie — `LEGITEXT000006070902`
+- Arrêté du 3 septembre 1986 portant classement de communes — `LEGITEXT000020679858`
+- Arrêté du 5 septembre 1986 portant création d'un traitement automatisé d'informations nominatives relatives à la gestion des greffes des tribunaux administratifs — `LEGITEXT000006071098`
+- Arrêté du 8 septembre 1986 relatif à l'émission des obligations de la deuxième tranche de l'emprunt d'Etat Juillet 1986 — `LEGITEXT000006069535`
+- Arrêté du 9 septembre 1986 fixant la valeur du coupon à échéance du 19 septembre 1987 pour les obligations à taux variable Septembre 1983 — `LEGITEXT000006069536`
+- Arrêté du 10 septembre 1986 relatif au remboursement des frais occasionnés par les analyses des eaux destinées à l'alimentation humaine réalisées au titre du contrôle sanitaire — `LEGITEXT000006072782`
+- Arrêté du 11 septembre 1986 modifiant l'arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraite complémentaire des assurances sociales institué par le décret du 23 décembre 1970 — `LEGITEXT000006073890`
+- Arrêté du 11 septembre 1986 portant application de l'article R. 382-16 du code de la sécurité sociale — `LEGITEXT000006073856`
+- Arrêté du 12 septembre 1986 fixant la liste des commissions scientifiques spécialisées de l'Institut national de la santé et de la recherche médicale — `LEGITEXT000006072783`
+- Arrêté du 12 septembre 1986 portant désignation de fonctionnaires pour l'application de certaines clauses de documents contractuels liant l'Etat (administration des postes et télécommunications) et les sociétés agréées pour le financement des télécommunications — `LEGITEXT000006070879`
+- Arrêté du 12 septembre 1986 relatif à l'incorporation de farine de soja aux farines panifiables — `JORFTEXT000000863225`
+- Arrêté du 15 septembre 1986 fixant la liste des opérations intéressant les écoles françaises à l'étranger pouvant être financées au moyen d'emprunts garantis par l'Etat — `LEGITEXT000006070905`
+- Arrêté du 15 septembre 1986 fixant la liste des spécialités professionnelles exercées par les experts techniques des services techniques du ministère de l'équipement, du logement, de l'aménagement du territoire et des transports — `LEGITEXT000006071245`
+- Arrêté du 15 septembre 1986 fixant les règles techniques auxquelles doivent satisfaire au titre de la protection de l'environnement les élevages d'animaux carnassiers à fourrure — `LEGITEXT000006074852`
+- Arrêté du 15 septembre 1986 relatif aux marges de détail des vins — `LEGITEXT000006074941`
+- Arrêté du 15 septembre 1986 relatif aux prix des prestations de contrôle technique des véhicules — `LEGITEXT000006074942`
+- Arrêté du 15 septembre 1986 relatif aux prix des prestations rendues par les agences de voyages et aux prix pratiqués par les tours opérateurs — `LEGITEXT000006074943`
+- Arrêté du 16 septembre 1986 fixant le modèle de l'imprimé " déclaration nominative trimestrielle des assistantes maternelles". — `LEGITEXT000006073894`
+- Arrêté du 16 septembre 1986 fixant les modalités du contrôle financier sur la Bibliothèque nationale. — `LEGITEXT000006070843`
+- Arrêté du 16 septembre 1986 pris en application du décret n° 85-944 du 4 septembre 1985 relatif au calcul du taux effectif global — `LEGITEXT000006073260`
+- Arrêté du 17 septembre 1986 portant création d'un traitement automatisé de gestion des conducteurs de véhicules administratifs — `LEGITEXT000006071239`
+- Arrêté du 19 septembre 1986 abrogeant l'arrêté du 10 février 1926 fixant les conditions de délivrance et de validité des brevets et licences du personnel navigant de l'aéronautique civile — `LEGITEXT000006075002`
+- Arrêté du 23 septembre 1986 fixant la liste des personnes morales ou organismes mentionnés au 3° de l'article 37 de la loi n° 85-660 du 3 juillet 1985 relative aux droits d'auteur et aux droits des artistes interprètes, des producteurs de phonogrammes et de vidéogrammes et des entreprises de communication audiovisuelle — `LEGITEXT000006071086`
+- Arrêté du 24 septembre 1986 portant création d'un groupe de travail chargé d'évaluer les mécanismes de compensation entre les régimes de sécurité sociale et désignation de ses membres — `LEGITEXT000006073857`
+- Arrêté du 24 septembre 1986 portant création d'une commission d'évaluation et de sauvegarde de l'assurance vieillesse et désignation de ses membres — `LEGITEXT000006073858`
+- Arrêté du 24 septembre 1986 portant désignation des personnes responsables des marchés — `LEGITEXT000006071238`
+- Arrêté du 25 septembre 1986 fixant l'assiette des cotisations de sécurité sociale pour les employés de maison — `LEGITEXT000006073859`
+- Arrêté du 25 septembre 1986 fixant la valeur du coupon à échéance du 8 octobre 1987 pour les obligations à taux variable Octobre 1984 de l'emprunt d'Etat Octobre 1984 — `LEGITEXT000006069537`
+- Arrêté du 25 septembre 1986 portant règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués — `LEGITEXT000006070237`
+- Arrêté du 25 septembre 1986 relatif à la mention des consommations conventionnelles des véhicules automobiles — `LEGITEXT000006071913`
+- Arrêté du 25 septembre 1986 relatif à la mention des consommations énergétiques des appareils de chauffage de l'eau sanitaire — `LEGITEXT000006074949`
+- Arrêté du 25 septembre 1986 relatif à la mention des consommations énergétiques des fours électriques — `LEGITEXT000006074948`
+- Arrêté du 1 octobre 1986 relatif au procès-verbal d'infraction à la police des services publics de transports ferroviaires et des services de transports publics de personnes réguliers et à la demande — `LEGITEXT000006075000`
+- Arrêté du 1 octobre 1986 relatif à l'automatisation de fichiers nominatifs des objets en instance dans les bureaux de poste — `LEGITEXT000006070847`
+- Arrêté du 1 octobre 1986 relatif à la méthode officielle de dosage des composés polaires dans les graisses et les huiles comestibles — `JORFTEXT000000866367`
+- Arrêté du 2 octobre 1986 relatif au fonctionnement du conseil d'orientation de l'Observatoire des langues vivantes étrangères — `LEGITEXT000006070907`
+- Arrêté du 3 octobre 1986 relatif à l'émission d'obligations assimilées aux obligations de la première tranche de l'emprunt d'Etat Juillet 1986, de la série Octobre 1986 — `LEGITEXT000006069538`
+- Arrêté du 3 octobre 1986 relatif à la révision des pensions des agents retraités des réseaux de chemins de fer secondaires d'intérêt général, des chemins de fer d'intérêt local et des tramways — `LEGITEXT000006073888`
+- Arrêté du 6 octobre 1986 portant désignation des autorités habilitées à signer les marchés passés et les bons de commande émis par les directions et services du ministère de la défense ou à engager l'Etat par des achats ou des commandes effectués selon la procédure de l'article 123 du code des marchés publics — `JORFTEXT000000870561`
+- Arrêté du 7 octobre 1986 autorisant la création de traitements informatisés d'aide à la gestion administrative au sein des directions des services extérieurs de la direction générale des impôts — `LEGITEXT000006070005`
+- Arrêté du 7 octobre 1986 autorisant la création de traitements informatisés d'aide à la gestion administrative au sein des directions des services extérieurs de la direction générale des impôts — `LEGITEXT000006070006`
+- Arrêté du 7 octobre 1986 autorisant la création de traitements informatisés d'aide à la gestion administrative au sein des directions des services extérieurs de la direction générale des impôts — `LEGITEXT000006070008`
+- Arrêté du 8 octobre 1986 fixant la valeur du coupon à échéance du 25 novembre 1987 pour les obligations à taux révisable des P.T.T. Novembre 1985 — `LEGITEXT000006069558`
+- Arrêté du 8 octobre 1986 fixant les plafonds de loyers à prendre en considération pour le calcul de l'allocation de logement prévue au titre IV du livre V du code de la sécurité sociale et de l'allocation de logement prévue au titre III du livre VIII du code de la sécurité sociale — `LEGITEXT000006073860`
+- Arrêté du 8 octobre 1986 fixant les plafonds de loyers à prendre en considération pour le calcul de l'allocation de logement prévue au titre V du livre VII du code de la sécurité sociale — `LEGITEXT000006073886`
+- Arrêté du 8 octobre 1986 relatif aux conditions sanitaires des échanges intracommunautaires de bovins et porcins — `LEGITEXT000006071624`
+- Arrêté du 9 octobre 1986 fixant la limite pour l'étranger jusqu'à laquelle les fournisseurs sont dispensés de produire des mémoires ou factures — `LEGITEXT000006074951`
+- Arrêté du 9 octobre 1986 fixant les conditions de fonctionnement des jurys des concours de recrutement d'astronomes et physiciens et d'astronomes adjoints et physiciens adjoints — `LEGITEXT000006070909`
+- Arrêté du 9 octobre 1986 portant création d'un traitement automatisé d'informations nominatives relatif à la gestion des GRETA (gestion administrative et pédagogique des stagiaires, gestion de l'activité des formateurs, fichier des entreprises) — `LEGITEXT000006070910`
+- Arrêté du 9 octobre 1986 relatif au recyclage et au perfectionnement des équipes cynophiles de recherche et de sauvetage en décombres — `LEGITEXT000006074850`
+- Arrêté du 9 octobre 1986 relatif aux marges de distribution des gaz de pétrole liquéfiés — `LEGITEXT000006074952`
+- Arrêté du 9 octobre 1986 relatif à la revalorisation de divers avantages de vieillesse, d'invalidité et d'accident du travail du régime général de la sécurité sociale et des prestations d'assurance vieillesse des travailleurs non-salariés des professions artisanales, industrielles et commerciales — `LEGITEXT000006073887`
+- Arrêté du 10 octobre 1986 fixant la composition et le fonctionnement de la commission consultative du judo et jiu-jitsu, de l'aïkido, du karaté et des disciplines assimilées — `LEGITEXT000006071186`
+- Arrêté du 10 octobre 1986 portant création du service Téléimpression — `LEGITEXT000006070848`
+- Arrêté du 13 octobre 1986 portant création d'un système de gestion automatisée des comptes nominatifs des détenus et d'un système de gestion automatisée des greffes des établissements pénitentiaires — `JORFTEXT000000689289`
+- Arrêté du 13 octobre 1986 relatif à l'octroi d'aides au développement des activités équestres — `LEGITEXT000006071184`
+- Arrêté du 14 octobre 1986 rapportant un précédent arrêté portant création d'un service au sein de l'Ecole nationale supérieure de bibliothécaires — `LEGITEXT000006070917`
+- Arrêté du 14 octobre 1986 relatif au règlement intérieur type des unités pour malades difficiles — `LEGITEXT000006072816`
+- Arrêté du 16 octobre 1986 relatif aux modalités de l'inspection sanitaire et qualitative à l'importation des denrées animales ou d'origine animale destinées à la consommation humaine ou des animaux de compagnie — `LEGITEXT000006072041`
+- Arrêté du 20 octobre 1986 portant désignation des personnes responsables des marchés pour le secrétaire d'Etat auprès du ministre de l'industrie, des P. et T. et du tourisme, chargé du tourisme — `LEGITEXT000006071246`
+- Arrêté du 20 octobre 1986 portant organisation de l'administration centrale de la direction de l'industrie touristique — `LEGITEXT000006071247`
+- Arrêté du 20 octobre 1986 pris en application de l'article L. 245-4 du code de la sécurité sociale — `LEGITEXT000006073889`
+- Arrêté du 22 octobre 1986 prévoyant les conditions d'exploitation des stations terriennes de réception de signaux de télévision transmis point à point dans les bandes 10,7-11,7 GHz et 12,5-12,75 GHz pour la France métropolitaine et la Réunion et dans les bandes 10,7-12,2 GHz pour les Antilles, la Guyane et Saint-Pierre-et-Miquelon — `LEGITEXT000006070850`
+- Arrêté du 23 octobre 1986 portant agrément de l'avenant n° 1 du 14 octobre 1985 à l'annexe XI à l'accord national interprofessionnel de retraite du 8 décembre 1961 — `LEGITEXT000006073892`
+- Arrêté du 23 octobre 1986 portant approbation de dispositions complétant et modifiant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP type OA). — `JORFTEXT000000689544`
+- Arrêté du 24 octobre 1986 habilitant certaines autorités du ministère de la défense à signer les autorisations prévues par le décret du 12 mars 1973 relatif à l'application du décret du 18 avril 1939 fixant le régime des matériels de guerre, armes et munitions — `LEGITEXT000006071908`
+- Arrêté du 24 octobre 1986 portant agrément de l'accord de retraite professionnel du 29 mai 1985 concernant les salariés cadres, non cadres et artistiques des entreprises de radios locales privées — `LEGITEXT000006073891`
+- Arrêté du 27 octobre 1986 relatif au conseil d'orientation du Centre national d'art et de culture Georges-Pompidou — `LEGITEXT000006071185`
+- Arrêté du 28 octobre 1986 autorisant l'Ecole nationale supérieure de physique de Marseille à organiser des épreuves conduisant au titre d'ingénieur diplômé de l'Etat — `LEGITEXT000006070912`
+- Arrêté du 28 octobre 1986 fixant l'université de rattachement des internes des filières spécialisées de médecine recrutés en vertu des dispositions de l'article 91 du décret n° 84-586 du 9 juillet 1984 modifié fixant, à titre transitoire, l'organisation du troisième cycle des études médicales — `LEGITEXT000006072896`
+- Arrêté du 29 octobre 1986 fixant les cotisations forfaitaires de sécurité sociale dues pour les personnes bénéficiant d'une allocation versée en application d'une convention entre l'Etat et un département — `LEGITEXT000006073903`
+- Arrêté du 30 octobre 1986 fixant les conditions dans lesquelles sont déterminés les taux moyens, les attributions individuelles et le montant des crédits nécessaires au paiement de la prime de participation à la recherche scientifique allouée à certains ingénieurs et personnels techniques du ministère de l'éducation nationale. — `JORFTEXT000000497517`
+- Arrêté du 30 octobre 1986 relatif aux congés représentation pour les salariés représentants familiaux — `LEGITEXT000006072235`
+- Arrêté du 3 novembre 1986 habilitant les chefs d'établissements publics locaux d'enseignement à instituer des régies de recettes et d'avances — `LEGITEXT000006071303`
+- Arrêté du 3 novembre 1986 relatif au tarif applicable à la commercialisation d'impulsions téléphoniques utilisables à partir des publiphones — `LEGITEXT000006074955`
+- Arrêté du 3 novembre 1986 relatif aux prélèvements de sang — `LEGITEXT000006072819`
+- Arrêté du 3 novembre 1986 relatif aux tarifs des spectacles — `LEGITEXT000006074953`
+- Arrêté du 4 novembre 1986 fixant la liste des systèmes d'exploitation et des langages susceptibles d'être choisis par les candidats à divers concours et examens portant sur le traitement de l'information du ministère de l'économie, des finances et de la privatisation — `LEGITEXT000006070915`
+- Arrêté du 4 novembre 1986 instituant la commission d'étude de l'utilisation de produits issus du génie biomoléculaire — `LEGITEXT000006074956`
+- Arrêté du 4 novembre 1986 portant nomination au conseil d'administration de l'Office national d'information sur les enseignements et les professions — `LEGITEXT000006070918`
+- Arrêté du 5 novembre 1986 concernant la vaccination antityphoparatyphoïdique dans le département de la Martinique — `LEGITEXT000006072820`
+- Arrêté du 5 novembre 1986 relatif au concours d'entrée en section de première année du cycle de formation des capitaines de 1re classe de la navigation maritime — `LEGITEXT000006070916`
+- Arrêté du 10 novembre 1986 portant nomination au comité consultatif de règlement amiable des litiges nés à l'occasion des marchés publics — `LEGITEXT000005631206`
+- Arrêté du 12 novembre 1986 portant agrément de l'avenant à l'annexe II du 10 décembre 1985 au règlement annexé à la convention du 19 novembre 1985 relative à l'assurance chômage — `LEGITEXT000006072236`
+- Arrêté du 12 novembre 1986 portant agrément de l'avenant à l'annexe VIII du 23 juin 1986 au règlement annexé à la convention du 19 novembre 1985 relative à l'assurance chômage — `LEGITEXT000006072237`
+- Arrêté du 12 novembre 1986 relatif aux méthodes officielles de dosage des vitamines A, D et E dans les aliments pour animaux familiers — `JORFTEXT000000340228`
+- Arrêté du 12 novembre 1986 relatif à l'émission de deux séries Novembre 1986 d'obligations assimilées aux obligations de la première tranche de l'emprunt d'Etat Juillet 1986 et aux obligations de la deuxième tranche de l'emprunt d'Etat Juin 1985 — `LEGITEXT000006069539`
+- Arrêté du 13 novembre 1986 fixant le modèle de l'imprimé Attestation annuelle d'activité salariée pour le remboursement des frais de maladie et maternité des assurés sociaux des professions agricoles et non-agricoles dans les départements d'outre-mer — `LEGITEXT000006073896`
+- Arrêté du 13 novembre 1986 portant fixation de tarifs particuliers en matière d'accidents du travail — `JORFTEXT000000682106`
+- Arrêté du 13 novembre 1986 relatif aux dossiers de demande d'autorisation d'emploi des constituants de matériaux et objets mis ou destinés à être mis au contact des denrées, produits et boissons alimentaires — `JORFTEXT000000495178`
+- Arrêté du 17 novembre 1986 fixant la liste des maladies contagieuses portant interdiction de certaines opérations funéraires prévues par le décret n° 76-435 du 18 mai 1976 modifiant le décret du 31 décembre 1941 — `LEGITEXT000006072821`
+- Arrêté du 18 novembre 1986 fixant la valeur de reprise des obligations 4 1/2 p. 100 1973 à capital garanti — `LEGITEXT000006069540`
+- Arrêté du 18 novembre 1986 fixant le nombre de décharges de service à caractère interministériel attribuées aux fédérations syndicales de fonctionnaires représentées au Conseil supérieur de la fonction publique — `LEGITEXT000006070970`
+- Arrêté du 18 novembre 1986 relatif au conseil d'orientation et de coordination de l'Institut supérieur agro-vétérinaire de Toulouse — `LEGITEXT000006070922`
+- Arrêté du 18 novembre 1986 relatif à l'échelonnement indiciaire applicable au grade d'expert technique principal des services techniques. — `JORFTEXT000000682119`
+- Arrêté du 19 novembre 1986 fixant la moyenne nationale de participation des communes aux dépenses légales d'aide sociale et de santé des départements — `LEGITEXT000006070238`
+- Arrêté du 19 novembre 1986 fixant le modèle de formulaire statistique en application du décret n° 86-423 du 12 mars 1986 relatif aux modalités d'établissement de statistiques sur les transports scolaires — `LEGITEXT000006070205`
+- Arrêté du 19 novembre 1986 relatif à l'alimentation à bord des navires — `LEGITEXT000006072592`
+- Arrêté du 21 novembre 1986 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de coopération économique — `LEGITEXT000006073193`
+- Arrêté du 21 novembre 1986 fixant les modalités de la privatisation de la Compagnie de Saint-Gobain — `LEGITEXT000006070659`
+- Arrêté du 21 novembre 1986 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions de la Compagnie de Saint-Gobain cédées par l'Etat par offre publique de vente du 24 novembre 1986 — `LEGITEXT000006073192`
+- Arrêté du 24 novembre 1986 fixant le tarif de certains dérivés sanguins cédés par les centres et postes de transfusion sanguine aux établissements de soins publics et privés — `LEGITEXT000006072814`
+- Arrêté du 24 novembre 1986 fixant le tarif des produits sanguins déposés dans les officines de pharmacie — `LEGITEXT000006072812`
+- Arrêté du 24 novembre 1986 relatif au mode de fixation de l'indemnité de garantie des ouvriers dockers — `LEGITEXT000006075004`
+- Arrêté du 25 novembre 1986 portant création au ministère de la coopération d'une commission de l'informatique et de la bureautique — `LEGITEXT000006071253`
+- Arrêté du 25 novembre 1986 portant suppression de la déclaration préalable prévue pour l'importation de certains engrais potassiques composés et complexes — `LEGITEXT000006071625`
+- Arrêté du 26 novembre 1986 abrogeant les dispositions de l'arrêté du 22 mars 1984 modifiant l'arrêté du 23 mars 1973 fixant l'organisation et le fonctionnement du comité de sélection prévu à l'article 10 du décret n° 73-276 du 14 mars 1973 modifié relatif au statut particulier du corps de l'inspection générale des finances — `LEGITEXT000006070969`
+- Arrêté du 27 novembre 1986 portant revalorisation des indemnités journalières dues au titre de l'assurance maladie et de la réparation des accidents du travail et des maladies professionnelles — `LEGITEXT000006073898`
+- Arrêté du 27 novembre 1986 pris pour l'application de l'article 3 du décret n° 67-290 du 28 mars 1967 fixant les modalités de calcul des émoluments des personnels de l'Etat et des établissements publics de l'Etat à caractère administratif en service à l'étranger — `LEGITEXT000006070972`
+- Arrêté du 28 novembre 1986 portant création du système informatique N.A.S.A. — `LEGITEXT000006074315`
+- Arrêté du 28 novembre 1986 portant organisation et attributions du service de l'information et des relations publiques — `LEGITEXT000006071250`
+- Arrêté du 1 décembre 1986 introduisant l'enseignement des techniques des systèmes automatisés et de la productique en classe de seconde des lycées — `LEGITEXT000006070920`
+- Arrêté du 1 décembre 1986 portant création d'une mention complémentaire de metteur au point en systèmes de contrôle et d'asservissement des matériels agricoles et de travaux publics — `LEGITEXT000006070921`
+- Arrêté du 1 décembre 1986 portant revalorisation du salaire de référence pris en considération pour le calcul des allocations spéciales dues aux bénéficiaires des contrats de solidarité et des conventions d'allocation spéciale du Fonds national de l'emploi \*FNE\*. — `LEGITEXT000006072238`
+- Arrêté du 2 décembre 1986 abrogeant les arrêtés du 13 février 1969 relatif aux centres de renseignements et de coordination et du 9 août 1972 relatif aux centres de renseignements et de coordination dans les départements et territoires d'outre-mer — `LEGITEXT000006070713`
+- Arrêté du 2 décembre 1986 fixant la valeur du coupon à échéance du 13 décembre 1987 pour les obligations à taux révisable Décembre 1997 — `LEGITEXT000006069541`
+- Arrêté du 2 décembre 1986 fixant les conditions d'hygiène et de sécurité auxquelles doivent satisfaire les machines mobiles agricoles ou forestières — `LEGITEXT000006072612`
+- Arrêté du 3 décembre 1986 modifiant pour les animaux de compagnie l'arrêté du 20 juillet 1949 portant exonération de la réglementation des substances vénéneuses destinées à la médecine vétérinaire — `LEGITEXT000006072822`
+- Arrêté du 5 décembre 1986 accordant la garantie de l'Etat à deux emprunts du Crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073197`
+- Arrêté du 5 décembre 1986 fixant les conditions d'émission des obligations P.T.T. 1986 — `LEGITEXT000006073202`
+- Arrêté du 5 décembre 1986 portant inscription sur la liste des établissements et services prévue par l'article 1er du décret n° 86-434 du 12 mars 1986 portant statut du corps des astronomes et physiciens et du corps des astronomes adjoints et physiciens adjoints. — `JORFTEXT000000683630`
+- Arrêté du 5 décembre 1986 relatif à l'émission d'obligations assimilées aux obligations de la première tranche de l'emprunt d'Etat Décembre 1985, de la série Décembre 1986 — `LEGITEXT000006069542`
+- Arrêté du 6 décembre 1986 portant suppression du fonds industriel de modernisation — `LEGITEXT000006069440`
+- Arrêté du 8 décembre 1986 relatif aux modalités d'exercice du contrôle financier sur l'Agence nationale pour l'amélioration des conditions de travail — `LEGITEXT000006072239`
+- Arrêté du 9 décembre 1986 fixant le montant des frais de nature à donner lieu à remboursement par certains élèves et anciens élèves des écoles du service de santé des armées — `LEGITEXT000006070923`
+- Arrêté du 9 décembre 1986 modifiant l'arrêté du 11 janvier 1978 portant fixation de l'assiette des cotisations de sécurité sociale dues au titre des travailleurs non rémunérés en espèces — `LEGITEXT000006073904`
+- Arrêté du 9 décembre 1986 portant réaménagement des prestations offertes par la poste en matière d'encaissement — `LEGITEXT000006073201`
+- Arrêté du 10 décembre 1986 portant délégation de pouvoir au directeur du fonds d'action sociale en faveur des travailleurs immigrés et de leurs familles \*FAS\* — `LEGITEXT000006072240`
+- Arrêté du 11 décembre 1986 fixant la valeur du coupon à échéance du 21 décembre 1987 pour les obligations à taux variable Décembre 1983 — `LEGITEXT000006069543`
+- Arrêté du 11 décembre 1986 fixant les modalités de la cession aux salariés et anciens salariés des actions de la Société nationale Elf-Aquitaine — `LEGITEXT000006070621`
+- Arrêté du 11 décembre 1986 portant homologation de règlements du comité de la réglementation bancaire — `LEGITEXT000006073199`
+- Arrêté du 12 décembre 1986 relatif aux imprimés utilisés pour la constatation et le paiement des contraventions soumises à la procédure de l'amende forfaitaire — `JORFTEXT000000500688`
+- Arrêté du 12 décembre 1986 relatif à la liquidation des avantages de retraite institués par la loi n° 85-489 du 9 mai 1985 relative aux conditions de cessation d'activité de maîtres de l'enseignement public ayant exercé dans certains établissements d'enseignement privés et le décret n° 86-999 du 27 août 1986 pris pour son application — `LEGITEXT000006070971`
+- Arrêté du 12 décembre 1986 relatifs à la représentation des régions, des départements, des diverses catégories d'usagers, des personnes compétentes et de l'administration aux comités de bassin (ADOUR-GARONNE). — `LEGITEXT000006074857`
+- Arrêté du 12 décembre 1986 relatifs à la représentation des régions, des départements, des diverses catégories d'usagers, des personnes compétentes et de l'administration aux comités de bassin (ARTOIS-PICARDIE). — `LEGITEXT000006074858`
+- Arrêté du 12 décembre 1986 relatifs à la représentation des régions, des départements, des diverses catégories d'usagers, des personnes compétentes et de l'administration aux comités de bassin (LOIRE-BRETAGNE). — `LEGITEXT000006074859`
+- Arrêté du 12 décembre 1986 relatifs à la représentation des régions, des départements, des diverses catégories d'usagers, des personnes compétentes et de l'administration aux comités de bassin (RHIN-MEUSE). — `LEGITEXT000006074860`
+- Arrêté du 12 décembre 1986 relatifs à la représentation des régions, des départements, des diverses catégories d'usagers, des personnes compétentes et de l'administration aux comités de bassin (RHONE-MEDITERRANEE). — `LEGITEXT000006074861`
+- Arrêté du 12 décembre 1986 relatifs à la représentation des régions, des départements, des diverses catégories d'usagers, des personnes compétentes et de l'administration aux comités de bassin (SEINE-NORMANDIE). — `LEGITEXT000006074865`
+- Arrêté du 14 décembre 1986 relatif au règlement intérieur type fixant organisation des services médico-psychologiques régionaux relevant des secteurs de psychiatrie en milieu pénitentiaire — `LEGITEXT000006072823`
+- Arrêté du 15 décembre 1986 relatif à une aide au stockage privé des vins de table et des moûts de raisin — `LEGITEXT000006071735`
+- Arrêté du 16 décembre 1986 fixant le modèle de contrainte pour le recouvrement des cotisations et des remboursements dus au titre des régimes de protection sociale agricole — `JORFTEXT000000682122`
+- Arrêté du 16 décembre 1986 modifiant l'arrêté du 21 novembre 1986 fixant les modalités de la privatisation de la Compagnie Saint-Gobain — `LEGITEXT000006070661`
+- Arrêté du 16 décembre 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des mines de fer de Lorraine — `LEGITEXT000006073918`
+- Arrêté du 16 décembre 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains ouvriers des mines de fer de Lorraine titulaires de rentes d'accidents du travail ou de maladies professionnelles — `LEGITEXT000006073917`
+- Arrêté du 16 décembre 1986 relatif à la diffusion de mises en garde et de précautions d'emploi concernant l'utilisation de certains jouets-poussettes pliantes — `JORFTEXT000000497797`
+- Arrêté du 17 décembre 1986 accordant la garantie de l'Etat à un emprunt émis par seize sociétés de développement régional — `LEGITEXT000006073200`
+- Arrêté du 17 décembre 1986 portant modification des plafonds de compétence des représentants du Gouvernement dans les territoires et départements d'outre-mer — `LEGITEXT000006071277`
+- Arrêté du 18 décembre 1986 concernant les entreprises de manutention portuaires et les consignataires de navires — `LEGITEXT000006074963`
+- Arrêté du 18 décembre 1986 relatif au modèle d'imprimé de Recours contre tiers : relevé des consultations et soins externes. — `JORFTEXT000000317683`
+- Arrêté du 19 décembre 1986 fixant la liste des actions des sociétés françaises traitées sur le marché hors-cote des bourses de valeurs dont l'achat ou la vente sont à prendre en considération pour l'application du régime de détaxation — `LEGITEXT000006070019`
+- Arrêté du 19 décembre 1986 modifiant l'arrêté du 8 août 1985 portant organisation de la direction du personnel — `JORFTEXT000000690487`
+- Arrêté du 19 décembre 1986 relatif aux conditions de réduction des demandes d'actions de la Compagnie de Saint-Gobain présentées par les salariés et anciens salariés — `LEGITEXT000006070660`
+- Arrêté du 22 décembre 1986 fixant les majorations destinées à couvrir les charges visées à l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles — `LEGITEXT000006073883`
+- Arrêté du 22 décembre 1986 portant création d'un système de gestion automatisée des affaires civiles aux tribunaux d'instance de Brignoles, Cannes, Digne, Draguignan, Fréjus et Toulon — `LEGITEXT000006071100`
+- Arrêté du 22 décembre 1986 portant création d'un système de gestion automatisée du recrutement des élèves surveillants des établissements pénitentiaires — `LEGITEXT000006071101`
+- Arrêté du 22 décembre 1986 relatif au déroulement de la session de formation des assistants et à l'examen de fin de session. — `LEGITEXT000006073056`
+- Arrêté du 22 décembre 1986 relatif à la création à l'Ecole nationale d'ingénieurs des techniques des industries agricoles et alimentaires d'un traitement automatisé de gestion d'adresses — `LEGITEXT000006070924`
+- Arrêté du 23 décembre 1986 relatif à la perception de droits et de frais par la Caisse des dépôts et consignations pour la gestion des avoirs visés à l'article 2 de la loi n° 77-4 du 3 janvier 1977 — `LEGITEXT000006071087`
+- Arrêté du 23 décembre 1986 relatif à la pratique de la monte publique en 1987 par insémination artificielle pour les espèces chevaline et asine — `JORFTEXT000000682129`
+- Arrêté du 23 décembre 1986 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles des sportifs professionnels — `LEGITEXT000006073884`
+- Arrêté du 24 décembre 1986 prorogeant l'arrêté du 30 décembre 1981 relatif à la définition de l'équivalent-habitant — `LEGITEXT000006074856`
+- Arrêté du 24 décembre 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents et anciens agents d'ardoisières de Maine-et-Loire — `LEGITEXT000006073919`
+- Arrêté du 24 décembre 1986 relatif à l'ouverture anticipée du droit à pension de retraite pour certains anciens ouvriers d'ardoisières de Maine-et-Loire titulaires de rentes d'accidents du travail ou de maladies professionnelles — `LEGITEXT000006073920`
+- Arrêté du 26 décembre 1986 fixant le plafond de la participation des caisses primaires d'assurance maladie aux frais de séjour des assurés sociaux et de leurs ayants droit dans les stations de cure thermale — `LEGITEXT000006073885`
+- Arrêté du 26 décembre 1986 portant réaménagement des taxes des services postaux du régime intérieur — `LEGITEXT000006070867`
+- Arrêté du 29 décembre 1986 fixant les tarifs des cotisations d'accidents du travail pour les exploitations minières et assimilées — `LEGITEXT000006073911`
+- Arrêté du 29 décembre 1986 relatif aux modalités techniques et financières de lutte contre certaines maladies animales — `LEGITEXT000006072825`
+- Arrêté du 30 décembre 1986 accordant la garantie de l'Etat à des emprunts de la caisse de refinancement hypothécaire — `JORFTEXT000000498019`
+- Arrêté du 30 décembre 1986 fixant l'échelonnement indiciaire applicable aux interprètes du ministère des affaires étrangères. — `JORFTEXT000000317497`
+- Arrêté du 30 décembre 1986 fixant la répartition des ressources de la caisse de retraite et de prévoyance des clercs et employés de notaires entre les différents comptes ouverts dans les écritures de la caisse — `LEGITEXT000006073910`
+- Arrêté du 30 décembre 1986 fixant le montant du forfait journalier hospitalier prévu à l'article L. 174-4 du code de la sécurité sociale — `LEGITEXT000006073914`
+- Arrêté du 30 décembre 1986 fixant le tarif de la taxe intérieure de consommation sur les produits pétroliers et assimilés, autres que le fioul lourd et le gaz naturel — `LEGITEXT000006070061`
+- Arrêté du 30 décembre 1986 modifiant l'arrêté du 27 juin 1980 portant fixation des cotisations forfaitaires couvrant les charges résultant de la section 4 du chapitre Ier du titre VIII du livre III du code de la sécurité sociale relatif à l'assurance maladie des ministres des cultes et membres des congrégations religieuses — `LEGITEXT000006073913`
+- Arrêté du 31 décembre 1986 fixant la liste des centres et instituts dont les stages ou sessions ouvrent droit, en faveur des agents des établissements mentionnés à l'article 2 de la loi 86-33 du 9 janvier 1986, au congé pour formation syndicale. — `LEGITEXT000006073023`
+- Arrêté du 31 décembre 1986 fixant la liste des diplômes, titres et qualifications ouvrant accès aux concours sur épreuves pour le recrutement de laborantins et à l'échelon exceptionnel de l'emploi de laborantin des établissements mentionnés à l'article 2 de la loi 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière. — `LEGITEXT000006073058`
+- Arrêté du 31 décembre 1986 fixant la liste des diplômes, titres et qualifications ouvrant accès aux concours sur épreuves pour le recrutement des manipulateurs d'électroradiologie et à l'échelon exceptionnel de l'emploi de manipulateur d'électroradiologie des établissements mentionnés à l'article 2 de la loi 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière. — `LEGITEXT000006073059`
+- Arrêté du 31 décembre 1986 fixant le modèle de contrainte prévue à l'article L. 244-9 du code de la sécurité sociale — `JORFTEXT000000497784`
+- Arrêté du 31 décembre 1986 fixant le montant de l'indemnité mensuelle allouée au médecin rapporteur de la Commission supérieure des soins gratuits — `LEGITEXT000006073922`
+- Arrêté du 31 décembre 1986 fixant le montant de l'indemnité mensuelle allouée aux médecins rapporteurs des commissions départementales des soins gratuits — `LEGITEXT000006073923`
+- Arrêté du 31 décembre 1986 fixant le montant des indemnités allouées aux membres non fonctionnaires des commissions supérieure et départementales des soins gratuits — `LEGITEXT000006073924`
+- Arrêté du 31 décembre 1986 fixant le taux de la taxe parafiscale sur certains produits pétroliers perçue au profit de la Caisse nationale de l'énergie — `JORFTEXT000000317681`
+- Arrêté du 31 décembre 1986 portant extension d'accords nationaux interprofessionnels sur l'emploi — `LEGITEXT000006072212`
+- Arrêté du 31 décembre 1986 portant modification de l'arrêté du 10 juillet 1968 fixant les conditions de rémunération des contrôleurs et des délégués du service de la protection des végétaux chargés des opérations de contrôle phytosanitaire à l'importation — `LEGITEXT000006070974`
+- Arrêté du 31 décembre 1986 portant modification de l'arrêté du 7 août 1978 modifié fixant les coefficients servant au calcul des majorations familiales pour les agents de coopération culturelle, scientifique et technique en service dans certains Etats étrangers — `LEGITEXT000006070975`
+- Arrêté du 31 décembre 1986 portant élargissement d'accords nationaux interprofessionnels sur l'emploi — `LEGITEXT000006072213`
+- Arrêté du 31 décembre 1986 pris en application de l'article 17 bis du décret n° 47-1846 du 19 septembre 1947 relatif à la constitution de la Caisse nationale de retraites prévue à l'article 3 de l'ordonnance n° 45-993 du 17 mai 1945 relative aux services publics des départements et des communes et de leurs établissements publics — `JORFTEXT000000321041`
+- Arrêté du 31 décembre 1986 pris pour l'application au titre de l'exercice 1986 de l'article 95 de la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat — `JORFTEXT000000500479`
+- Arrêté du 31 décembre 1986 relatif au contrôle des caisses régionales d'assurance maladie. — `JORFTEXT000000867345`
+- Arrêté du 31 décembre 1986 relatif au financement du centre technique interprofessionnel Etablissement national technique pour l'amélioration de la viticulture (Entav) — `JORFTEXT000000497292`
+- Arrêté du 31 décembre 1986 relatif au service d'information de vol d'aérodrome (AFIS) — `JORFTEXT000000689113`
+
+## 1987
+
+- Arrêté du 5 janvier 1987 fixant la valeur du coupon de l'emprunt d'Etat 7 p. 100 1973 mis en paiement le 16 janvier 1987 — `LEGITEXT000006069544`
+- Arrêté du 6 janvier 1987 relatif à l'informatisation du suivi des procédures de contrôle des chambres régionales des comptes (application provisoire) — `JORFTEXT000000495651`
+- Arrêté du 6 janvier 1987 relatif à la compétence des sections du conseil général des ponts et chaussées — `LEGITEXT000006071259`
+- Arrêté du 6 janvier 1988 relatif aux modalités de contrôle des conditions d'hygiène et de sécurité auxquelles doivent satisfaire les scies à chaîne portatives à moteur thermique utilisées pour le travail du bois, du liège et des matières de résistance similaire — `JORFTEXT000000660618`
+- Arrêté du 7 janvier 1987 portant clause type en assurance obligatoire de responsabilité décennale — `LEGITEXT000006074321`
+- Arrêté du 8 janvier 1987 fixant les indications codées qui désignent conventionnellement l'année de fabrication sur des récipients et emballages renfermant des conserves, des semi-conserves et des laits de conserve partiellement ou totalement déshydratés, destinés à l'alimentation humaine, fabriqués en 1987 — `LEGITEXT000006074964`
+- Arrêté du 8 janvier 1987 relatif aux modalités d'imputation budgétaire et de répartition des subventions de l'Etat pour l'informatique pédagogique allouées aux établissements d'enseignement privés placés sous contrat simple et d'association — `JORFTEXT000000498268`
+- Arrêté du 9 janvier 1987 portant homologation de règlements du comité de la réglementation bancaire — `JORFTEXT000000318217`
+- Arrêté du 12 janvier 1987 fixant l'échelonnement indiciaire applicable aux inspecteurs généraux et inspecteurs généraux adjoints du tourisme. — `JORFTEXT000000317503`
+- Arrêté du 13 janvier 1987 fixant le modèle 1986 de déclaration de ressources à remplir par les bénéficiaires de certaines allocations à caractère familial ou social — `JORFTEXT000000863944`
+- Arrêté du 14 janvier 1987 portant création de la mention complémentaire Réparateur en équipement de moteur Diesel — `LEGITEXT000006070925`
+- Arrêté du 14 janvier 1987 relatif à l'information des utilisateurs sur la présence de silice libre dans les abrasifs destinés aux opérations de décapage, de dépolissage ou de dessablage au jet — `JORFTEXT000000690488`
+- Arrêté du 14 janvier 1987 relatif à l'émission des obligations des première, troisième et cinquième tranches de l'emprunt d'Etat Janvier 1987 — `JORFTEXT000000318164`
+- Arrêté du 16 janvier 1987 accordant la garantie de l'Etat à un emprunt de la Banque française du commerce extérieur — `JORFTEXT000000690496`
+- Arrêté du 16 janvier 1987 fixant les modalités de la privatisation de la Compagnie financière de Paribas — `LEGITEXT000006070662`
+- Arrêté du 16 janvier 1987 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions de la Compagnie financière de Paribas cédées par l'Etat par offre publique de vente du 19 janvier 1987 — `JORFTEXT000000498030`
+- Arrêté du 19 janvier 1987 fixant la liste des sections scientifiques ou pharmaceutiques du Conseil supérieur des universités appelées à désigner des représentants siégeant au sein du groupe des disciplines odontologiques — `JORFTEXT000000494435`
+- Arrêté du 19 janvier 1987 fixant le modèle de contrainte utilisable par les organismes conventionnés chargés du recouvrement des cotisations d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles — `JORFTEXT000000494690`
+- Arrêté du 19 janvier 1987 fixant les modalités de règlement des indemnités de dégâts de gibier par les fédérations départementales des chasseurs pour le compte de l'Office national de la chasse — `JORFTEXT000000683113`
+- Arrêté du 19 janvier 1987 portant fixation du prix de revente de l'alcool de betterave acheté par l'Etat — `JORFTEXT000000863248`
+- Arrêté du 19 janvier 1987 pris pour l'application de l'article 242-OP de l'annexe II au code général des impôts — `JORFTEXT000000494697`
+- Arrêté du 19 janvier 1987 relatif à la formation des médecins étrangers dans le cadre des diplômes interuniversitaires de spécialisation et des diplômes interuniversitaires de spécialisation complémentaire en médecine — `LEGITEXT000006072898`
+- Arrêté du 20 janvier 1987 relatif au traitement automatisé d'informations nominatives baptisé " Icare " concernant la comptabilité administrative des services extérieurs de la direction générale de la poste — `LEGITEXT000006071261`
+- Arrêté du 20 janvier 1987 relatif à la signalisation complémentaire des véhicules d'intervention urgente et des véhicules à progression lente — `JORFTEXT000000500221`
+- Arrêté du 21 janvier 1987 complétant la liste des centres hospitaliers qui doivent disposer de moyens mobiles de secours et de soins d'urgence. — `LEGITEXT000006072858`
+- Arrêté du 22 janvier 1987 portant création du comité spécial d'hygiène et de sécurité de l'Institut national de recherche sur les transports et leur sécurité — `LEGITEXT000006072613`
+- Arrêté du 22 janvier 1987 portant fixation des taux des redevances à percevoir par l'Office français de coopération pour les chemins de fer et les matériels d'équipement (Ofermat) pour l'exercice 1986 — `JORFTEXT000000318460`
+- Arrêté du 22 janvier 1987 relatif à l'exportation des produits laitiers — `JORFTEXT000000497812`
+- Arrêté du 22 janvier 1987 relatif à la commercialisation expérimentale d'un réseau multiservice large bande dénommé Réseau fibres optiques — `JORFTEXT000000494935`
+- Arrêté du 23 janvier 1987 fixant l'année à compter de laquelle la déclaration de données sociales sur formulaire unique doit être adressée au centre de transfert de données sociales — `LEGITEXT000006073925`
+- Arrêté du 23 janvier 1987 portant fixation de la valeur du point de retraite dans le régime de retraites complémentaires des assurances sociales institué par le décret n° 70-1277 du 23 décembre 1970 (Ircantec) — `JORFTEXT000000863939`
+- Arrêté du 23 janvier 1987 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents d'une mine de zinc — `JORFTEXT000000683330`
+- Arrêté du 26 janvier 1987 portant modification du tableau de répartition des bandes de fréquences pour les services de radiodiffusion (R.T.V.) établi par le comité de coordination des télécommunications — `LEGITEXT000006070870`
+- Arrêté du 27 janvier 1987 fixant la composition de la commission prévue à l'article 24 de la loi n° 85-660 du 3 juillet 1985 relative aux droits d'auteur et aux droits des artistes interprètes, des producteurs de phonogrammes et de vidéogrammes et des entreprises de communication audiovisuelle — `JORFTEXT000000500220`
+- Arrêté du 28 janvier 1987 portant création d'un traitement autorisant l'enregistrement de toutes les catégories de communications au fur et à mesure des possibilités techniques — `JORFTEXT000000338978`
+- Arrêté du 29 janvier 1987 aménageant le régime d'importation de produits potassiques simples originaires des Etats membres de la Communauté économique européenne ou mis en libre pratique dans l'un de ces Etats — `JORFTEXT000000495418`
+- Arrêté du 29 janvier 1987 relatif au contrôle financier de l'association pour la commémoration du bicentenaire de la Révolution française et de la Déclaration des droits de l'homme et du citoyen — `JORFTEXT000000495927`
+- Arrêté du 30 janvier 1987 fixant la liste des services habilités à passer des contrats d'incitation à la recherche ou au développement en application de l'article II-310 du cahier des clauses comptables des sociétés de matériels de télécommunications et électroniques — `JORFTEXT000000340091`
+- Arrêté du 30 janvier 1987 portant création d'un traitement automatisé relatif à la constitution du service Télétex — `JORFTEXT000000500234`
+- Arrêté du 2 février 1987 portant agrément d'un accord relatif à l'indemnisation du chômage intempéries dans les entreprises de parcs, jardins et reboisement — `JORFTEXT000000340092`
+- Arrêté du 2 février 1987 portant agrément d'un accord relatif à l'indemnisation du chômage partiel dans les industries chimiques — `LEGITEXT000006072215`
+- Arrêté du 2 février 1987 portant création du Conseil supérieur du mécénat culturel — `LEGITEXT000006070872`
+- Arrêté du 3 février 1987 fixant la valeur du coupon à échéance du 12 mars 1988 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat Mars 1984 — `LEGITEXT000006069545`
+- Arrêté du 3 février 1987 fixant la valeur du coupon à échéance du 21 février 1988 pour les obligations de la deuxième tranche à taux révisable et à option d'échange de l'emprunt d'Etat février 1985 — `LEGITEXT000006069546`
+- Arrêté du 3 février 1987 portant désignation à Saint-Pierre-et-Miquelon d'un expert pour les examens du permis de conduire — `JORFTEXT000000688655`
+- Arrêté du 5 février 1987 fixant la valeur d'échange des titres de l'emprunt d'Etat 7 p. 100 1973, remis en règlement des obligations assimilables à celles de l'emprunt d'Etat Janvier 1987 émises en février 1987 — `LEGITEXT000006069547`
+- Arrêté du 5 février 1987 relatif à l'automatisation de fichiers nominatifs titulaires de comptes-titres — `JORFTEXT000000683561`
+- Arrêté du 9 février 1987 fixant la liste des titres et diplômes reconnus comme équivalents à la licence en droit pour l'exercice de la profession d'huissier de justice — `JORFTEXT000000339880`
+- Arrêté du 10 février 1987 relatif à l'émission des obligations des première et cinquième tranches de la série Février 1987 et des obligations de la quatrième tranche de l'emprunt d'Etat Janvier 1987 — `LEGITEXT000006069548`
+- Arrêté du 11 février 1987 modifiant l'arrêté du 28 novembre 1979 fixant la liste des emplois d'inspecteur d'académie, directeur des services départementaux de l'éducation, qui comportent six échelons — `JORFTEXT000000339990`
+- Arrêté du 11 février 1987 modifiant l'arrêté du 6 décembre 1952 instituant une commission consultative des marchés auprès du Commissariat à l'énergie atomique — `JORFTEXT000000500231`
+- Arrêté du 11 février 1987 relatif aux immeubles à loyer moyen dans les départements d'outre-mer modifiant l'arrêté du 24 mars 1972 relatif aux conditions de location des logements primés bénéficiant de prêts à la construction — `JORFTEXT000000471461`
+- Arrêté du 12 février 1987 portant création du comité de coopération avec l'Afrique et Madagascar pour la promotion universitaire et scientifique \*"Campus"\* — `JORFTEXT000000871029`
+- Arrêté du 12 février 1987 portant extension de garantie du risque de responsabilité civile en matière de circulation de certains véhicules terrestres à moteur — `LEGITEXT000006074322`
+- Arrêté du 12 février 1987 relatif à la bourse de la vocation scientifique et technique des femmes — `JORFTEXT000000340471`
+- Arrêté du 13 février 1987 fixant les bases de calcul de la contribution due par les communes en contrepartie des missions d'aide technique à la gestion communale qu'elles confient aux directions départementales de l'équipement — `JORFTEXT000000660102`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 13 mars 1979 modifié relatif aux caractéristiques techniques et aux prix des immeubles bâtis, acquis et améliorés avec l'aide de l'Etat pour y aménager des logements en accession à la propriété — `JORFTEXT000000871040`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 21 mars 1978 modifié relatif aux caractéristiques techniques et aux prix des logements-foyers à usage locatif bénéficiant de prêts aidés par l'Etat — `JORFTEXT000000340603`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 24 février 1978 relatif aux caractéristiques techniques et aux prix de revient des immeubles bâtis, améliorés ou acquis et améliorés avec l'aide de l'Etat pour y aménager des logements locatifs — `JORFTEXT000000498038`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 26 mars 1985 relatif aux caractéristiques techniques et aux prix des logements neufs en accession à la propriété financés au moyen de prêts aidés par l'Etat — `JORFTEXT000000871039`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 26 mars 1985 relatif aux caractéristiques techniques et aux prix des logements neufs à usage locatif bénéficiant de prêts aidés par l'Etat — `JORFTEXT000000871038`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 5 juillet 1983 relatif au financement des opérations de logements neufs à usage locatif ou en accession à la propriété aidées par l'Etat et bénéficiant du label haute performance énergétique ou du label solaire — `JORFTEXT000000498039`
+- Arrêté du 13 février 1987 modifiant l'arrêté du 5 juillet 1983 relatif au financement des opérations de logements-foyers neufs à usage locatif aidées par l'Etat et bénéficiant du label haute performance énergétique ou du label solaire — `JORFTEXT000000690021`
+- Arrêté du 13 février 1987 municipal relatif à la campagne 1987 de remise en état de propreté obligatoire des immeubles de Paris. — `LEGITEXT000006074090`
+- Arrêté du 13 février 1987 portant fixation du coefficient de majoration prévu par l'article 32 du décret du 17 mai 1974 modifié portant statut particulier des corps militaires des médecins, des pharmaciens chimistes et des vétérinaires biologistes des armées — `JORFTEXT000000497790`
+- Arrêté du 13 février 1987 relatif au traitement automatisé de la gestion des services civils des greffes des cours d'appel — `JORFTEXT000000688866`
+- Arrêté du 13 février 1987 relatif aux conditions de production des raisins de table — `JORFTEXT000000339985`
+- Arrêté du 13 février 1987 relatif à la vinification des raisins de table — `LEGITEXT000006071736`
+- Arrêté du 16 février 1987 portant délégation de pouvoir en matière d'indemnité de soins aux pensionnés à 100 p. 100 pour tuberculose — `JORFTEXT000000340469`
+- Arrêté du 17 février 1987 modifiant les dispositions du code des assurances relatives aux états comptables des entreprises d'assurance et de capitalisation — `JORFTEXT000000339994`
+- Arrêté du 17 février 1987 relatif aux méthodes officielles d'analyse des jus de fruits et de légumes — `JORFTEXT000000660324`
+- Arrêté du 18 février 1987 définissant les modalités de retrait de pièces de 10 F — `JORFTEXT000000340243`
+- Arrêté du 18 février 1987 modifiant l'arrêté du 25 mai 1973 fixant les conditions de recrutement, de nomination et de promotion de certains personnels des établissements relevant des services départementaux de l'aide sociale à l'enfance. — `LEGITEXT000006073087`
+- Arrêté du 18 février 1987 relatif à l'enrichissement du vocabulaire économique et financier — `JORFTEXT000000872714`
+- Arrêté du 19 février 1987 fixant la liste des groupes, des sections et des sous-sections ainsi que le nombre des membres de chaque section ou sous-section du Conseil national des universités, à l'exception des disciplines médicales et odontologiques — `JORFTEXT000000500924`
+- Arrêté du 19 février 1987 fixant la liste des sections et des sous-sections du groupe des disciplines odontologiques du Conseil national des universités ainsi que le nombre de membres de chaque sous-section — `JORFTEXT000000500925`
+- Arrêté du 19 février 1987 fixant la liste des sections, des sous-sections et des options du groupe des disciplines médicales du Conseil national des universités ainsi que le nombre des membres de chaque sous-section — `JORFTEXT000000500926`
+- Arrêté du 19 février 1987 instituant une commission " défense-météorologie " — `JORFTEXT000000870789`
+- Arrêté du 19 février 1987 relatif aux modalités d'élection des membres du Conseil national des universités — `JORFTEXT000000873921`
+- Arrêté du 19 février 1987 relatif aux modalités de prise en charge par le régime d'assurance maladie des travailleurs non salariés des professions non agricoles des affections graves ne figurant pas sur la liste mentionnée au 3° de l'article L. 322-3 du code de la sécurité sociale — `JORFTEXT000000871032`
+- Arrêté du 20 février 1987 modifiant l'arrêté du 16 janvier 1987 fixant les modalités de la privatisation de la Compagnie financière de Paribas — `JORFTEXT000000497301`
+- Arrêté du 20 février 1987 relatif aux conditions de réduction des demandes d'actions de la Compagnie financière de Paribas présentées par les salariés et anciens salariés — `JORFTEXT000000340252`
+- Arrêté du 21 février 1987 relatif à la composition et au fonctionnement des comités départementaux de la consommation — `JORFTEXT000000688646`
+- Arrêté du 24 février 1987 relatif au tarif de cession du plasma destiné au fractionnement — `JORFTEXT000000871042`
+- Arrêté du 25 février 1987 fixant l'organisation et le fonctionnement de l'Ecole nationale supérieure de l'aéronautique et de l'espace et de l'Ecole nationale supérieure de techniques avancées — `JORFTEXT000000690513`
+- Arrêté du 25 février 1987 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents d'une mine de fluorine — `JORFTEXT000000863261`
+- Arrêté du 25 février 1987 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des mines de fer de l'Ouest — `JORFTEXT000000863262`
+- Arrêté du 26 février 1987 modifiant l'arrêté du 13 mars 1979 relatif aux prêts aidés par l'Etat dans le secteur locatif — `JORFTEXT000000689570`
+- Arrêté du 26 février 1987 modifiant les arrêtés relatifs aux prix témoins des logements améliorés ou acquis et améliorés à usage locatif ou en accession à la propriété bénéficiant de prêts aidés par l'Etat — `JORFTEXT000000494467`
+- Arrêté du 26 février 1987 modifiant les arrêtés relatifs aux prix témoins des logements à usage locatif, des logements en accession à la propriété et des logements-foyers à usage locatif bénéficiant de prêts aidés par l'Etat — `JORFTEXT000000494466`
+- Arrêté du 26 février 1987 relatif à la révision des pensions des agents retraités des réseaux de chemins de fer secondaires d'intérêt général, des chemins de fer d'intérêt local et des tramways — `JORFTEXT000000494701`
+- Arrêté du 27 février 1987 fixant le modèle d'imprimé de demande d'allocation de logement à caractère familial — `JORFTEXT000000662306`
+- Arrêté du 27 février 1987 fixant les modèles d'imprimés de demande d'allocation de logement à caractère social — `JORFTEXT000000294046`
+- Arrêté du 27 février 1987 relatif aux établissements assujettis à l'obligation de déclaration des mouvements de main-d'oeuvre — `LEGITEXT000006072243`
+- Arrêté du 2 mars 1987 fixant la valeur d'échange des titres de l'emprunt d'Etat 7 % 1973, remis en règlement des obligations assimilables à celles de l'emprunt d'Etat Janvier 1987 émises en mars 1987 — `JORFTEXT000000689566`
+- Arrêté du 2 mars 1987 fixant le modèle de la déclaration prévue à l'article 35-II de la loi de finances pour 1987 du 30 décembre 1986 — `JORFTEXT000000498041`
+- Arrêté du 2 mars 1987 portant application de l'article 1565 du code général des impôts — `JORFTEXT000000689810`
+- Arrêté du 2 mars 1987 relatif aux conditions sanitaires d'importation des animaux vivants des espèces équine, asine et leurs croisements, bovine, porcine, ovine et caprine destinés à la boucherie — `JORFTEXT000000322037`
+- Arrêté du 4 mars 1987 relatif aux modalités de gestion du Fonds national de solidarité et d'action mutualistes — `LEGITEXT000006073935`
+- Arrêté du 5 mars 1987 abrogeant les arrêtés du 30 décembre 1985 relatifs à la liste d'aptitude aux fonctions de conservateur de musées contrôlés — `JORFTEXT000000338746`
+- Arrêté du 5 mars 1987 portant homologation du comité de la réglementation bancaire — `JORFTEXT000000498040`
+- Arrêté du 6 mars 1987 fixant les modalités du transfert au secteur privé des actions de la Société générale alsacienne de banque détenues par l'Etat — `JORFTEXT000000871272`
+- Arrêté du 6 mars 1987 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions de la Société générale alsacienne de banque cédées par l'Etat par offre publique de vente du 9 mars 1987 — `LEGITEXT000006073216`
+- Arrêté du 6 mars 1987 relatif aux conventions de conversion — `JORFTEXT000000682634`
+- Arrêté du 6 mars 1987 relatif à l'inscription sur le registre d'immatriculation des aéronefs munis de laissez-passer — `JORFTEXT000000690506`
+- Arrêté du 6 mars 1987 relatif à la Caisse la dette publique — `JORFTEXT000000689811`
+- Arrêté du 9 mars 1987 fixant la liste des établissements et services prévue par l'article 7 du décret n° 86-433 du 12 mars 1986 relatif au Conseil national des astronomes et physiciens — `JORFTEXT000000690491`
+- Arrêté du 9 mars 1987 fixant les coefficients de majoration de la solde et du pécule alloués aux militaires volontaires accomplissant un service long — `JORFTEXT000000338751`
+- Arrêté du 9 mars 1987 modifiant l'arrêté du 25 septembre 1986 fixant l'assiette des cotisations de sécurité sociale pour les employés de maison — `JORFTEXT000000690507`
+- Arrêté du 9 mars 1987 portant approbation des modifications apportées aux régimes complémentaires de retraite des sections professionnelles des officiers ministériels, des officiers publics et des compagnies judiciaires ; des auteurs et compositeurs dramatiques et auteurs de films ; des auteurs et compositeurs lyriques ; aux régimes complémentaires de retraite et d'invalidité-décès des sections professionnelles des experts-comptables, des comptables agréés et des commissaires aux comptes ; des architectes agréés en architecture, ingénieurs, techniciens experts et conseils — `JORFTEXT000000321565`
+- Arrêté du 10 mars 1987 relatif aux conditions d'agrément des centres de contrôle des véhicules de plus de cinq ans d'âge — `JORFTEXT000000863492`
+- Arrêté du 11 mars 1987 fixant le modèle du tableau des emplois prévus à l'article 15 du décret n° 83-744 du 11 août 1983 — `JORFTEXT000000495673`
+- Arrêté du 12 mars 1987 relatif à l'aide au financement des investissements des entreprises françaises d'armement au commerce — `JORFTEXT000000321568`
+- Arrêté du 12 mars 1987 relatif à l'émission d'obligations renouvelables assimilées aux obligations renouvelables assimilables de la série 6,70 p. 100 Juin 1986, et modifiant l'arrêté du 26 janvier 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `LEGITEXT000006069549`
+- Arrêté du 12 mars 1987 relatif à l'émission des obligations des quatrième et cinquième tranches de la série Mars 1987 et des obligations de la deuxième tranche de l'emprunt d'Etat Janvier 1987 — `JORFTEXT000000494469`
+- Arrêté du 13 mars 1987 portant organisation et attributions de la direction de la production et des échanges — `LEGITEXT000006071270`
+- Arrêté du 13 mars 1987 portant organisation et attributions de la direction des affaires financières et économiques — `JORFTEXT000000340108`
+- Arrêté du 13 mars 1987 portant organisation et attributions de la direction des exploitations, de la politique sociale et de l'emploi — `JORFTEXT000000340109`
+- Arrêté du 13 mars 1987 portant organisation et répartissant les attributions du service des haras, des courses et de l'équitation — `JORFTEXT000000873715`
+- Arrêté du 16 mars 1987 relatif à la cotisation due par les entreprises visées aux articles L. 731-1 et R. 731-1 du code du travail — `JORFTEXT000000321800`
+- Arrêté du 17 mars 1987 fixant les modalités de recrutement dans les classes préparatoires et les sections de techniciens supérieurs des établissements publics d'enseignement relevant du ministère de l'agriculture (formation initiale) — `LEGITEXT000006070927`
+- Arrêté du 17 mars 1987 portant agrément d'organismes professionnels pour l'exécution d'enquêtes de statistiques industrielles — `JORFTEXT000000495631`
+- Arrêté du 17 mars 1987 portant délégation de pouvoirs du ministre de la défense à certaines autorités militaires pour désigner, en matière d'attribution d'emplois réservés, les officiers membres des commissions d'examen prévues par le code des pensions militaires d'invalidité et des victimes de guerre — `JORFTEXT000000863954`
+- Arrêté du 17 mars 1987 portant organisation de la direction de la construction — `JORFTEXT000000872943`
+- Arrêté du 17 mars 1987 relatif aux modalités de désignation des personnalités membres du Conseil supérieur de la recherche et de la technologie choisies en qualité de membres des comités consultatifs régionaux de la recherche et du développement technologique — `LEGITEXT000006070928`
+- Arrêté du 18 mars 1987 portant extension aux territoires d'outre-mer et à Mayotte de textes réglementaires relatifs à l'aviation civile — `JORFTEXT000000500950`
+- Arrêté du 19 mars 1987 déterminant les modalités d'élection des représentants du personnel au conseil d'administration et au conseil scientifique du centre d'études de l'emploi — `JORFTEXT000000863951`
+- Arrêté du 20 mars 1987 fixant certaines mesures de gestion et de conservation des ressources halieutiques dans les eaux territoriales et la zone économique françaises au large des côtes de Saint-Pierre-et-Miquelon pris en application du décret n° 87-182 du 19 mars 1987 — `JORFTEXT000000318479`
+- Arrêté du 20 mars 1987 instituant un comité directeur chargé d'assister le secrétaire d'Etat chargé du Pacifique Sud pour la répartition des crédits inscrits au titre du Fonds de coopération économique, sociale et culturelle pour le Pacifique Sud — `LEGITEXT000006071269`
+- Arrêté du 23 mars 1987 relatif aux concours et examen professionnels de changement de grade des gardes nationaux de la chasse et de la faune sauvage — `JORFTEXT000000873924`
+- Arrêté du 23 mars 1987 relatif aux concours et examen professionnels de changement de grade des gardes nationaux de la chasse et de la faune sauvage - Annexe. — `JORFTEXT000000497316`
+- Arrêté du 23 mars 1987 relatif à l'utilisation des dispositifs d'épuration biologique à cultures fixées sur supports immergés — `JORFTEXT000000318965`
+- Arrêté du 24 mars 1987 modifiant l'arrêté du 12 décembre 1986 relatif à la liquidation des avantages de retraite institués par la loi n° 85-489 du 9 mai 1985 relative aux conditions de cessation d'activité de maîtres de l'enseignement public ayant exercé dans certains établissements d'enseignement privés et le décret n° 86-999 du 27 août 1986 pris pour son application — `JORFTEXT000000863729`
+- Arrêté du 24 mars 1987 portant création d'un comité médical à l'Institut national de la santé et de la recherche médicale — `JORFTEXT000000474771`
+- Arrêté du 24 mars 1987 portant désignation de l'organisme chargé d'effectuer la liquidation et le paiement des avantages de retraite institués par le décret n° 80-7 du 2 janvier 1980 modifié relatif aux conditions de cessation d'activité de certains maîtres contractuels ou agréés des établissements d'enseignement privés sous contrat — `JORFTEXT000000495426`
+- Arrêté du 24 mars 1987 relatif aux centres nationaux de référence pour la lutte contre les maladies transmissibles — `JORFTEXT000000683139`
+- Arrêté du 24 mars 1987 relatif à la rémunération des médecins chargés de l'instruction des demandes de carte d'invalidité à " double barre rouge " — `JORFTEXT000000863962`
+- Arrêté du 25 mars 1987 portant création d'une commission de réforme auprès de l'Institut national de la santé et de la recherche médicale — `JORFTEXT000000297679`
+- Arrêté du 26 mars 1987 fixant l'abattement applicable au taux des cotisations de sécurité sociale dues pour l'emploi de certaines catégories de journalistes — `JORFTEXT000000322036`
+- Arrêté du 26 mars 1987 portant approbation des modifications apportées aux régimes de l'allocation vieillesse des sections professionnelles des officiers ministériels, des officiers publics et des compagnies judiciaires, des architectes, agréés en architecture, ingénieurs, techniciens, experts et conseils et aux statuts généraux et au régime de l'allocation vieillesse des auxiliaires médicaux — `JORFTEXT000000872945`
+- Arrêté du 27 mars 1987 fixant la procédure à suivre pour bénéficier de l'exonération des cotisations de sécurité sociale afférentes à l'emploi d'une tierce personne — `JORFTEXT000000495435`
+- Arrêté du 27 mars 1987 portant organisation et attributions de la direction des transmissions et de l'informatique — `JORFTEXT000000500488`
+- Arrêté du 27 mars 1987 relatif à l'affichage des prix dans les établissements servant des repas, denrées ou boissons à consommer sur place — `JORFTEXT000000338985`
+- Arrêté du 27 mars 1987 relatif à la publicité des prix des prestations de services dans le secteur de la blanchisserie et du nettoyage à sec — `JORFTEXT000000863040`
+- Arrêté du 27 mars 1987 relatif à la publicité des tarifs de coiffure — `JORFTEXT000000495194`
+- Arrêté du 27 mars 1987 relatif à la publicité des tarifs des prestations d'esthétique corporelle — `JORFTEXT000000494961`
+- Arrêté du 30 mars 1987 abrogeant l'arrêté du 20 janvier 1984 relatif à une mission d'animation, d'administration et de promotion d'un cirque national — `LEGITEXT000006070874`
+- Arrêté du 30 mars 1987 relatif à l'enrichissement du vocabulaire de l'informatique — `JORFTEXT000000477717`
+- Arrêté du 31 mars 1987 fixant la composition de la commission de terminologie du ministère de la défense — `JORFTEXT000000500256`
+- Arrêté du 31 mars 1987 fixant la nature des épreuves des examens d'aptitude technique spéciale donnant accès aux emplois de fonctionnaires de l'ordre technique du ministère de la défense réservés aux bénéficiaires des dispositions du code des pensions militaires d'invalidité et des victimes de guerre et de la législation sur les travailleurs handicapés — `JORFTEXT000000683619`
+- Arrêté du 31 mars 1987 fixant la valeur d'échange des titres de l'emprunt d'Etat 7 p. 100 1973 remis en règlement des obligations assimilables à celles de l'emprunt d'Etat Janvier 1987 émises en avril 1987 — `JORFTEXT000000683379`
+- Arrêté du 31 mars 1987 fixant les justificatifs nécessaires à l'ouverture du droit à l'allocation de garde d'enfant à domicile prévue à l'article L. 533-1 du code de la sécurité sociale — `JORFTEXT000000322491`
+- Arrêté du 31 mars 1987 instituant un prix d'architecture sportive contemporaine et en fixant l'organisation — `JORFTEXT000000500487`
+- Arrêté du 31 mars 1987 nommant les membres de la Commission nationale pour la promotion de la gestion auprès des agriculteurs — `JORFTEXT000000846534`
+- Arrêté du 31 mars 1987 portant création de la commission nationale pour la promotion de la gestion auprès des agriculteurs — `JORFTEXT000000474066`
+- Arrêté du 31 mars 1987 relatif aux conditions de réduction des demandes d'actions de la Société générale alsacienne de banque présentées par les salariés et anciens salariés — `JORFTEXT000000318727`
+- Arrêté du 31 mars 1987 relatif aux prêts aidés par l'Etat pour la construction de certains logements en accession à la propriété dits " maisons agrandissables " — `JORFTEXT000000683138`
+- Arrêté du 31 mars 1987 relatif à l'enrichissement du vocabulaire de la télédétection aérospatiale — `JORFTEXT000000688870`
+- Arrêté du 1 avril 1987 du 1er avril 1987 fixant les bases de calcul du remboursement forfaitaire de la taxe sur la valeur ajoutée \*TVA\* pour les animaux de grande valeur. — `JORFTEXT000000322494`
+- Arrêté du 1 avril 1987 portant application des articles D. 322-13 et D. 322-14 du code du travail — `JORFTEXT000000873016`
+- Arrêté du 3 avril 1987 fixant les modalités de la privatisation de la Banque du bâtiment et des travaux publics — `LEGITEXT000006070663`
+- Arrêté du 3 avril 1987 relatif à la réception CEE (Communauté économique européenne) concernant l'installation, l'emplacement, le fonctionnement et l'identification des commandes des tracteurs agricoles ou forestiers à roues — `JORFTEXT000000322761`
+- Arrêté du 6 avril 1987 portant organisation de la direction de la Météorologie nationale — `JORFTEXT000000474521`
+- Arrêté du 7 avril 1987 portant création d'un prix destiné à récompenser l'exportation des technologies de l'environnement adaptées aux besoins spécifiques des pays en voie de développement — `JORFTEXT000000873480`
+- Arrêté du 7 avril 1987 portant création d'un prix destiné à récompenser la conception d'un produit écologique — `JORFTEXT000000688250`
+- Arrêté du 7 avril 1987 relatif à l'enrichissement du vocabulaire des sciences et techniques de l'agriculture — `JORFTEXT000000297432`
+- Arrêté du 10 avril 1987 relatif au Bureau national interprofessionnel du cognac — `JORFTEXT000000477707`
+- Arrêté du 13 avril 1987 portant fixation de la tarification provisoire applicable au poste téléphonique PE 1 et à ses options — `JORFTEXT000000340264`
+- Arrêté du 15 avril 1987 fixant les conditions d'adhésion et les droits des bénéficiaires des conventions d'allocations spéciales du Fonds national de l'emploi. — `JORFTEXT000000688656`
+- Arrêté du 15 avril 1987 relatif aux programmes des concours de recrutement des gardes nationaux de la chasse et de la faune sauvage — `JORFTEXT000000471691`
+- Arrêté du 16 avril 1987 instituant une indemnité de responsabilité en faveur de personnels des hôpitaux locaux, des maisons de retraite publiques et des hospices publiques comptant quarante lits au plus. — `LEGITEXT000006073072`
+- Arrêté du 17 avril 1987 fixant la liste des opérations intéressant les écoles françaises à l'étranger pouvant être financées au moyen d'emprunts garantis par l'Etat — `JORFTEXT000000844320`
+- Arrêté du 17 avril 1987 fixant les modalités de la privatisation de la Banque industrielle et mobilière privée — `JORFTEXT000000340104`
+- Arrêté du 17 avril 1987 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions de la Banque industrielle et mobilière privée cédées par l'Etat par offre publique de vente du 21 avril 1987 — `JORFTEXT000000500951`
+- Arrêté du 22 avril 1987 portant modification de l'arrêté du 29 avril 1985 relatif à l'organisation du contrôle d'aptitude des agents de service spécialistes des établissements d'enseignement supérieur agricole et vétérinaire et des établissements d'enseignement technique agricole publics en vue de leur inscription au tableau d'avancement au grade d'agent de service chef — `JORFTEXT000000297193`
+- Arrêté du 22 avril 1987 relatif à la liste des pays au titre desquels le montant des investissements réalisés par les entreprises françaises peut bénéficier de la déduction provisoire pour implantations commerciales à l'étranger — `JORFTEXT000000843847`
+- Arrêté du 23 avril 1987 définissant les conditions et les modalités d'inscription sur des listes régionales des sportifs mentionnés à l'article 7 du décret n° 87-161 du 5 mars 1987 fixant les conditions générales d'attribution et de retrait de la qualité de sportif de haut niveau — `JORFTEXT000000477711`
+- Arrêté du 23 avril 1987 portant suspension de l'importation, de l'exportation et de la mise sur le marché de conserves d'asperges originaires d'Espagne — `JORFTEXT000000688888`
+- Arrêté du 23 avril 1987 relatif au contrôle financier de l'association du bicentenaire de la Révolution française et de la Déclaration des droits de l'homme et du citoyen — `JORFTEXT000000656932`
+- Arrêté du 24 avril 1987 concernant le financement du comité interprofessionnel du vin de Champagne — `JORFTEXT000000474285`
+- Arrêté du 24 avril 1987 fixant les modalités de la privatisation du Crédit commercial de France — `LEGITEXT000006070664`
+- Arrêté du 24 avril 1987 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions du Crédit commercial de France cédées par l'Etat par offre publique de vente du 27 avril 1987 — `JORFTEXT000000873926`
+- Arrêté du 24 avril 1987 modifiant l'arrêté du 3 avril 1987 fixant les modalités de la privatisation de la Banque du bâtiment et des travaux publics — `JORFTEXT000000497325`
+- Arrêté du 24 avril 1987 relatif aux conditions de réduction des demandes d'actions de la Banque du bâtiment et des travaux publics présentées par les salariés et anciens salariés — `JORFTEXT000000873927`
+- Arrêté du 27 avril 1987 modifiant l'arrêté du 30 décembre 1975 fixant les indices de solde applicables aux militaires non officiers à solde mensuelle et personnels militaires de rang correspondant — `JORFTEXT000000656909`
+- Arrêté du 27 avril 1987 relatif aux procédures financières et comptables applicables aux concours de la communauté économique européenne dans le cadre du cofinancement (fonds européen de développement régional et ligne particulière du budget européen - Programmes intégrés méditerranéens - Apport additionnel). — `JORFTEXT000000660572`
+- Arrêté du 28 avril 1987 instituant un Comité national du mémorial de la France d'outre-mer — `LEGITEXT000006071271`
+- Arrêté du 28 avril 1987 portant création d'un traitement automatisé relatif à la constitution d'un annuaire électronique des fournisseurs et des services Télétel — `JORFTEXT000000656935`
+- Arrêté du 28 avril 1987 relatif aux déclarations des services privés de transport routier non urbain de personnes — `JORFTEXT000000475735`
+- Arrêté du 28 avril 1987 relatif à la commission de l'informatique, de la bureautique et des réseaux de communication du ministère de l'industrie, des P. et T. et du tourisme — `JORFTEXT000000660601`
+- Arrêté du 28 avril 1987 relatif à la création d'un traitement informatisé de simplification de la gestion des informations de recoupement. — `JORFTEXT000000474289`
+- Arrêté du 29 avril 1987 fixant les modèles de demande de retraite personnelle et de demande de retraite de réversion — `JORFTEXT000000297192`
+- Arrêté du 29 avril 1987 fixant les traitements applicables aux personnels de la Réunion des musées nationaux — `LEGITEXT000006070982`
+- Arrêté du 29 avril 1987 modifiant l'arrêté du 18 avril 1966 relatif aux conditions d'exercice de la profession d'entrepreneur de remise et de tourisme — `JORFTEXT000000475019`
+- Arrêté du 30 avril 1987 modifiant le règlement intérieur modèle des caisses primaires d'assurance maladie pour le service des prestations annexé à l'arrêté du 19 juin 1947 — `JORFTEXT000000474044`
+- Arrêté du 30 avril 1987 relatif au contrôle sanitaire des végétaux à l'importation dans les départements de la Guadeloupe, de la Guyane et de la Martinique — `JORFTEXT000000471919`
+- Arrêté du 4 mai 1987 relatif aux associations intermédiaires — `LEGITEXT000006072244`
+- Arrêté du 4 mai 1987 relatif à la mission de la recherche du secrétariat d'Etat à la mer — `JORFTEXT000000846997`
+- Arrêté du 5 mai 1987 fixant pour 1987 le seuil d'application du dégrèvement de 25 p. 100 de taxe d'habitation en faveur des personnes non imposables à l'impôt sur le revenu — `JORFTEXT000000657427`
+- Arrêté du 6 mai 1987 fixant la liste des diplômes d'études spécialisées de pharmacie. — `JORFTEXT000000474293`
+- Arrêté du 6 mai 1987 modifiant l'arrêté du 17 avril 1987 fixant les modalités de la privatisation de la Banque industrielle et mobilière privée — `JORFTEXT000000296962`
+- Arrêté du 6 mai 1987 portant application de l'article L. 611-14 du code de la sécurité sociale. — `JORFTEXT000000290774`
+- Arrêté du 6 mai 1987 relatif aux conditions de réduction des demandes d'actions de la Banque industrielle et mobilière privée présentées par les salariés et anciens salariés — `JORFTEXT000000474059`
+- Arrêté du 6 mai 1987 relatif aux modalités d'élection des membres du Conseil national des astronomes et physiciens — `JORFTEXT000000656929`
+- Arrêté du 6 mai 1987 relatif aux modalités de titularisation des professeurs des écoles de rééducation professionnelle de l'Office national des anciens combattants et victimes de guerre recrutés sur liste d'aptitude en application du décret n° 86-840 du 10 juillet 1986 — `JORFTEXT000000475255`
+- Arrêté du 6 mai 1987 relatif à la formation des professeurs des écoles de rééducation professionnelle de l'Office national des anciens combattants et victimes de guerre recrutés sur liste d'aptitude en application du décret n° 86-840 du 10 juillet 1986 — `JORFTEXT000000662317`
+- Arrêté du 6 mai 1987 relatif à la rémunération des militaires en service à l'étranger — `JORFTEXT000000846763`
+- Arrêté du 7 mai 1987 fixant les modalités de la privatisation de la Compagnie générale d'électricité — `JORFTEXT000000846535`
+- Arrêté du 7 mai 1987 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions de la Compagnie générale d'électricité cédées par l'Etat par offre publique de vente du 11 mai 1987 — `LEGITEXT000006073223`
+- Arrêté du 11 mai 1987 fixant le rôle et la composition de la commission spéciale des activités techniques et administratives de l'Institut français de recherche scientifique pour le développement en coopération et les modalités de désignation de ses membres — `JORFTEXT000000297429`
+- Arrêté du 11 mai 1987 relatif à l'émission des obligations des première, troisième et cinquième tranches de l'emprunt d'Etat Janvier 1987, de la série Mai 1987 — `JORFTEXT000000656936`
+- Arrêté du 11 mai 1987 relatif à la création d'un modèle type Défense de traitement automatisé d'informations nominatives concernant la gestion des personnels militaires — `LEGITEXT000006071273`
+- Arrêté du 12 mai 1987 relatif aux nouvelles conditions d'attribution de la prime à l'amélioration de l'habitat à titre expérimental — `JORFTEXT000000294060`
+- Arrêté du 12 mai 1987 relatif à la nature des travaux pouvant être financés par la prime à l'amélioration de l'habitat à titre expérimental — `JORFTEXT000000294059`
+- Arrêté du 14 mai 1987 prorogeant des dérogations aux prescriptions du décret du 14 novembre 1962 relatif à la protection des travailleurs dans les établissements qui mettent en oeuvre des courants électriques — `JORFTEXT000000662548`
+- Arrêté du 14 mai 1987 relatif au comité des études de l'Ecole nationale de la santé publique — `JORFTEXT000000294283`
+- Arrêté du 15 mai 1987 fixant les conditions du service des prestations supplémentaires par les caisses générales de sécurité sociale et portant création de prestations supplémentaires facultatives — `JORFTEXT000000662086`
+- Arrêté du 18 mai 1987 fixant la valeur de reprise et de remboursement des obligations 4 1/2 p. 100 1973 à capital garanti — `JORFTEXT000000474766`
+- Arrêté du 18 mai 1987 modifiant l'arrêté du 1er août 1986 relatif à divers procédés de chasse, de destruction des animaux nuisibles et à la reprise de gibier vivant dans un but de repeuplement — `JORFTEXT000000474314`
+- Arrêté du 18 mai 1987 modifiant l'arrêté du 20 avril 1977 fixant l'organisation et le programme des concours de recrutement des inspecteurs du travail — `JORFTEXT000000475247`
+- Arrêté du 19 mai 1987 portant convention type de chômage partiel — `JORFTEXT000000689131`
+- Arrêté du 19 mai 1987 relatif aux documents devant se trouver à bord des véhicules de transport routier de marchandises — `JORFTEXT000000840334`
+- Arrêté du 19 mai 1987 relatif à l'informatisation des données concernant les offres de stages à l'étranger faites par les entreprises auprès du ministère du commerce extérieur — `LEGITEXT000006071274`
+- Arrêté du 19 mai 1987 relatif à l'observation des prix et des coûts de transports routiers de marchandises — `JORFTEXT000000290765`
+- Arrêté du 21 mai 1987 modifiant l'arrêté du 24 avril 1987 fixant les modalités de la privatisation du Crédit commercial de France — `JORFTEXT000000843598`
+- Arrêté du 21 mai 1987 relatif aux conditions de réduction des demandes d'actions du Crédit commercial de France présentées par les salariés et anciens salariés — `JORFTEXT000000474772`
+- Arrêté du 21 mai 1987 relatif aux opérations de change manuel — `JORFTEXT000000843607`
+- Arrêté du 22 mai 1987 autorisant la création d'un traitement automatisé du recouvrement de la taxe d'habitation dans les départements de la Guadeloupe, de la Guyane, de la Martinique et de la Réunion — `JORFTEXT000000844103`
+- Arrêté du 22 mai 1987 fixant les modalités de la privatisation de l'Agence Havas — `JORFTEXT000000297688`
+- Arrêté du 22 mai 1987 fixant les modèles de demande d'allocation parentale d'éducation et de demande simplifiée d'allocation parentale d'éducation \*APE\* — `JORFTEXT000000840585`
+- Arrêté du 22 mai 1987 modifiant l'arrêté du 7 mai 1987 fixant les modalités de la privatisation de la Compagnie générale d'électricité — `JORFTEXT000000662303`
+- Arrêté du 22 mai 1987 portant création d'un conseil ministériel des systèmes d'information — `JORFTEXT000000294291`
+- Arrêté du 22 mai 1987 portant modification de l'arrêté du 10 décembre 1974 modifié fixant les conditions de recrutement, de rémunération et de gestion des personnels contractuels exerçant les fonctions de technicien expert du service de la sécurité de la navigation maritime — `JORFTEXT000000290284`
+- Arrêté du 26 mai 1987 relatif à certains frais d'élections prud'homales — `JORFTEXT000000294056`
+- Arrêté du 26 mai 1987 relatif à l'homologation des pièges — `JORFTEXT000000475029`
+- Arrêté du 27 mai 1987 relatif aux transports en commun de personnes au ministère de la défense — `JORFTEXT000000291465`
+- Arrêté du 29 mai 1987 portant délégation permanente de pouvoirs aux directeurs académiques des services de l'éducation nationale agissants sur délégation du recteur d'académie en matière d'organisation des circonscriptions d'inspecteurs départementaux de l'éducation nationale — `JORFTEXT000000844564`
+- Arrêté du 29 mai 1987 relatif à la composition du Comité national de l'Institut national de l'origine et de la qualité — `JORFTEXT000000843859`
+- Arrêté du 1 juin 1987 autorisant la validation pour la retraite des services effectués en qualité de vacataire des services financiers à l'étranger du ministère de l'économie, des finances et de la privatisation — `JORFTEXT000000296514`
+- Arrêté du 1 juin 1987 modifiant l'arrêté du 10 octobre 1983 fixant la liste et les conditions d'étiquetage et d'emballage de substances dangereuses — `JORFTEXT000000663510`
+- Arrêté du 1 juin 1987 relatif à la constitution de jurys de concours de recrutement de maîtres de conférences et de professeurs des universités, à la désignation des emplois qui en relèvent et fixant la date de début des concours — `JORFTEXT000000290749`
+- Arrêté du 1er juin 1987 modifiant l'arrêté du 7 mai 1987 fixant les modalités de la privatisation de la Compagnie générale d'électricité — `JORFTEXT000000844102`
+- Arrêté du 2 juin 1987 autorisant la création d'un traitement informatisé relatif à la gestion du fichier des personnes agréées pour l'exécution des travaux cadastraux — `JORFTEXT000000290773`
+- Arrêté du 3 juin 1987 fixant la répartition des cotisations des assurances maladie maternité, invalidité, décès et de l'assurance des accidents du travail et des maladies professionnelles pour 1986 — `JORFTEXT000000663753`
+- Arrêté du 3 juin 1987 portant création de la commission exécutive pour la célébration du 70 ème anniversaire de l'entrée en guerre des Etats-Unis aux côtés de la France en 1917 — `JORFTEXT000000663291`
+- Arrêté du 4 juin 1987 fixant le nombre des fonctionnaires des postes et télécommunications susceptibles de bénéficier de l'article 20 de la loi du 27 décembre 1975 relatif à l'attribution d'une pension à jouissance immédiate à l'âge de cinquante-cinq ans — `JORFTEXT000000663512`
+- Arrêté du 4 juin 1987 portant révision du schéma directeur routier national — `JORFTEXT000000840583`
+- Arrêté du 4 juin 1987 relatif aux conditions de réduction des demandes d'actions de la Compagnie générale d'électricité présentées par les salariés et anciens salariés — `LEGITEXT000006070620`
+- Arrêté du 5 juin 1987 définissant les modalités d'application aux travaux sur les monuments classés du décret n° 87-312 du 5 mai 1987 relatif aux honoraires et vacations alloués aux architectes en chef des monuments historiques et aux vérificateurs. — `JORFTEXT000000843395`
+- Arrêté du 5 juin 1987 portant transfert des biens, droits et obligations de l'établissement public de diffusion T.D.F. à la société anonyme prévue à l'article 51 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication — `JORFTEXT000000840581`
+- Arrêté du 5 juin 1987 relatif au traitement automatisé des contraventions relevant de la procédure de l'amende forfaitaire — `LEGITEXT000006071102`
+- Arrêté du 5 juin 1987 relatif aux conditions de remboursement des frais de déplacement des architectes en chef des monuments historiques et des vérificateurs — `JORFTEXT000000474061`
+- Arrêté du 5 juin 1987 relatif à l'émission des obligations des première, quatrième et cinquième tranches de l'emprunt d'Etat Janvier 1987 de la série Juin 1987 — `JORFTEXT000000844560`
+- Arrêté du 10 juin 1987 fixant le modèle de l'inventaire technique que les institutions de prévoyance ou de sécurité sociale établies dans le cadre d'une ou plusieurs entreprises doivent fournir en application de l'article R. 731-4 du code de la sécurité sociale — `LEGITEXT000006073937`
+- Arrêté du 10 juin 1987 modifiant l'arrêté du 22 mai 1987 fixant les modalités de la privatisation de l'Agence Havas — `JORFTEXT000052180042`
+- Arrêté du 11 juin 1987 fixant les cotisations sociales agricoles applicables aux personnels des centres de vacances — `JORFTEXT000000841517`
+- Arrêté du 12 juin 1987 fixant la liste des organismes relevant du ministère des affaires étrangères pour l'application du décret n° 86-1301 du 22 décembre 1986 relatif au développement de l'informatique, de la bureautique et des réseaux de communication pour l'administration — `LEGITEXT000006071279`
+- Arrêté du 12 juin 1987 fixant les modalités de la privatisation de la Société générale — `JORFTEXT000000290983`
+- Arrêté du 12 juin 1987 relatif à l'émission d'obligations renouvelables assimilées aux obligations renouvelables assimilables de la série 6,70 % Juin 1986, et modifiant l'arrêté du 14 mai 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000471696`
+- Arrêté du 15 juin 1987 Montant de la rémunération des bureaux de garantie instituée par l'article 191 de l'annexe III au code général des impôts. — `JORFTEXT000000663511`
+- Arrêté du 15 juin 1987 fixant le modèle de l'attestation de droit relative à l'allocation parentale d'éducation — `JORFTEXT000000472170`
+- Arrêté du 15 juin 1987 fixant les règles d'équivalence des fonctions prévues par les articles 26 et 48 du décret n° 83-1260 du 30 décembre 1983 fixant les dispositions statutaires communes aux corps de fonctionnaires des établissements publics scientifiques et technologiques avec celles de directeurs et chargés de recherche de l'Institut national de la santé et de la recherche médicale — `JORFTEXT000000663532`
+- Arrêté du 16 juin 1987 classement en catégories des musées nationaux, musées classés et grands départements de conservation des musées nationaux dont les responsables, membres du corps scientifique de la conservation des musées de France nommés à cet effet, peuvent prétendre à l'attribution d'une bonification indiciaire. — `JORFTEXT000000472915`
+- Arrêté du 16 juin 1987 fixant le taux du prélèvement pour frais d'assiette et de perception opéré sur le produit de la contribution de 0,4 p. 100 affectée à la Caisse nationale d'assurance vieillesse des travailleurs salariés — `JORFTEXT000000296731`
+- Arrêté du 16 juin 1987 relatif aux conditions de réduction des demandes d'actions de l'Agence Havas présentées par les salariés et anciens salariés — `JORFTEXT000000840802`
+- Arrêté du 17 juin 1987 fixant la compensation à verser aux départements en contrepartie de la suppression par la loi du 11 juillet 1985 de la taxe spéciale sur les voitures particulières de plus de 16 CV — `JORFTEXT000000471700`
+- Arrêté du 17 juin 1987 relatif au niveau de puissance acoustique admissible des tondeuses à gazon — `JORFTEXT000000472663`
+- Arrêté du 17 juin 1987 relatif à la cotisation due par les entreprises visées aux articles L. 731-1 et R. 731-1 du code du travail — `JORFTEXT000000472913`
+- Arrêté du 18 juin 1987 fixant les conditions de remboursement des frais occasionnés par les prélèvements d'organes humains destinés à la greffe — `JORFTEXT000000292079`
+- Arrêté du 18 juin 1987 portant homologation d'une modification au règlement général de la Compagnie des agents de change — `LEGITEXT000006073957`
+- Arrêté du 18 juin 1987 portant homologation du règlement n° 87-03 relatif à l'établissement et à la diffusion d'une note d'information concernant le marché d'options négociables créé à la Bourse de Paris — `JORFTEXT000000870570`
+- Arrêté du 18 juin 1987 relatif au traitement automatisé de la gestion des affaires civiles relevant de la compétence des tribunaux d'instance — `JORFTEXT000000846059`
+- Arrêté du 19 juin 1987 RELATIF AUX LOTERIES AUTORISEES EN APPLICATION DE L'ART. 5 DE LA LOI DU 21-05-1836 PORTANT PROHIBITION DE LOTERIES — `JORFTEXT000000471931`
+- Arrêté du 19 juin 1987 relatif au recrutement de lieutenants de réserve parmi les sous-officiers de réserve de l'armée de terre réunissant quinze ans de services militaires effectifs — `JORFTEXT000000474540`
+- Arrêté du 19 juin 1987 relatif à la publicité des prix des prestations d'enseignement de la conduite des véhicules — `JORFTEXT000000495195`
+- Arrêté du 22 juin 1987 autorisant la validation pour la retraite des services effectués en qualité de vacataire dans les services extérieurs de la direction générale des douanes et droits indirects — `JORFTEXT000000475268`
+- Arrêté du 22 juin 1987 modifiant l'arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaires des assurances sociales institué par le décret du 23 décembre 1970 — `LEGITEXT000006073936`
+- Arrêté du 22 juin 1987 portant création de la mention complémentaire Mise au point : électricité et électronique automobile — `JORFTEXT000000844105`
+- Arrêté du 23 juin 1987 abrogeant l'arrêté du 14 mars 1986 portant création d'un groupe interministériel permanent de coordination dans le domaine de la coopération administrative internationale — `LEGITEXT000006071275`
+- Arrêté du 23 juin 1987 relatif au programme-cadre d'action sociale familiale des caisses d'allocations familiales — `JORFTEXT000000660360`
+- Arrêté du 24 juin 1987 fixant les modalités spéciales d'exercice du contrôle économique et financier de l'Etat sur l'association dénommée " Comité d'organisation des jeux Olympiques d'hiver d'Albertville et de la Savoie " — `JORFTEXT000000291464`
+- Arrêté du 24 juin 1987 modifiant le montant des cotisations personnelles à la charge des ministres des cultes et membres des congrégations religieuses — `JORFTEXT000000291480`
+- Arrêté du 24 juin 1987 portant création de la matrice de sciences biologiques et médicales — `JORFTEXT000000841304`
+- Arrêté du 24 juin 1987 relatif aux modalités de représentation des personnels relevant du ministre de la défense dans les commissions consultatives de l'environnement des aérodromes dont le ministère de la défense est affectataire — `JORFTEXT000000477706`
+- Arrêté du 25 juin 1987 fixant les coefficients utilisés pour calculer les montants de la solde spéciale — `JORFTEXT000000663752`
+- Arrêté du 25 juin 1987 relatif à l'arrêt de la distribution du plasma sec par les centres de transfusion sanguine — `JORFTEXT000000472410`
+- Arrêté du 26 juin 1987 fixant la liste des espèces de gibier dont la chasse est autorisée — `JORFTEXT000000296288`
+- Arrêté du 26 juin 1987 fixant les modalités de la cession de la participation de 50 p. 100 détenue par l'Etat dans le capital de la société T.F. 1 — `JORFTEXT000000291246`
+- Arrêté du 26 juin 1987 modifiant la composition du Haut Comité médical de la sécurité sociale — `JORFTEXT000000663996`
+- Arrêté du 26 juin 1987 relatif aux subventions du fonds forestier national pour les entreprises de travaux sylvicoles, d'exploitation forestière et de scieries — `JORFTEXT000000870571`
+- Arrêté du 29 juin 1987 portant délégation de pouvoir aux recteurs d'académie en matière de nomination d'agents comptables — `JORFTEXT000000472918`
+- Arrêté du 30 juin 1987 définissant les modalités d'application aux travaux sur les monuments classés du décret n° 87-312 du 5 mai 1987 relatif aux honoraires et vacations alloués aux architectes en chef des monuments historiques et aux vérificateurs. — `JORFTEXT000000843396`
+- Arrêté du 30 juin 1987 fixant le taux de la contribution des employeurs à la Caisse nationale de garantie des ouvriers dockers — `JORFTEXT000000296027`
+- Arrêté du 30 juin 1987 portant ouverture de la commercialisation des codes d'accès aux services Télétel et fixation de la tarification applicable à ce service — `JORFTEXT000000296266`
+- Arrêté du 30 juin 1987 portant ouverture à titre expérimental du service Minitel Guide des services — `JORFTEXT000000841827`
+- Arrêté du 30 juin 1987 relatif aux vacations des architectes en chef des monuments historiques. — `JORFTEXT000000294053`
+- Arrêté du 30 juin 1987 relatif à l'aménagement des cotisations versées à la caisse générale de prévoyance par les pensionnés de l'Etablissement national des invalides de la marine — `JORFTEXT000000472418`
+- Arrêté du 1 juillet 1987 portant création de la commission chargée d'émettre un avis sur les dérogations au recrutement des ingénieurs, techniciens et administratifs — `JORFTEXT000000664238`
+- Arrêté du 2 juillet 1987 relatif au montant de l'aide à la création d'emplois d'initiative locale — `JORFTEXT000000847002`
+- Arrêté du 3 juillet 1987 portant autorisation d'exploitation d'un service de radiomessagerie unilatérale — `JORFTEXT000000663999`
+- Arrêté du 3 juillet 1987 portant création d'une mention complémentaire d'opérateur-régleur sur machine-outil à commande numérique — `JORFTEXT000000660614`
+- Arrêté du 6 juillet 1987 portant création d'un système automatisé de gestion pour l'application de la loi n° 85-1098 du 11 octobre 1985 relative à la prise en charge par l'Etat, les départements et les régions des dépenses de personnel, de fonctionnement et d'équipement des services placés sous leur autorité — `JORFTEXT000000296741`
+- Arrêté du 6 juillet 1987 pris pour l'application, au titre de l'exercice 1987, de l'article 95 de la loi n° 83-8 du 7 janvier 1983 relative à la répartition de compétences entre les communes, les départements, les régions et l'Etat — `JORFTEXT000000340382`
+- Arrêté du 7 juillet 1987 relatif à l'émission des obligations des deuxième, quatrième et cinquième tranches de l'emprunt d'Etat Janvier 1987 de la série Juillet 1987 — `JORFTEXT000000477718`
+- Arrêté du 8 juillet 1987 fixant les modalités du contrôle financier sur l'Institut national de recherche pédagogique — `JORFTEXT000000843855`
+- Arrêté du 8 juillet 1987 fixant les modalités du contrôle financier sur le Centre national de documentation pédagogique — `JORFTEXT000000294062`
+- Arrêté du 8 juillet 1987 modifiant l'arrêté du 12 juin 1987 fixant les modalités de la privatisation de la Société générale — `LEGITEXT000006070623`
+- Arrêté du 8 juillet 1987 relatif aux conditions de réduction des demandes d'actions de la Société générale présentées par les salariés et anciens salariés — `LEGITEXT000006070624`
+- Arrêté du 9 juillet 1987 autorisant certaines écoles supérieures d'arts appliqués à délivrer un diplôme de fin d'études secondaires et portant création de diplômes — `JORFTEXT000000476000`
+- Arrêté du 9 juillet 1987 fixant le revenu de remplacement garanti aux bénéficiaires des conventions d'allocations spéciales mi-temps du Fonds national de l'emploi — `JORFTEXT000000660115`
+- Arrêté du 9 juillet 1987 fixant les modalités de désignation des représentants des régions et des départements et territoires d'outre-mer au Conseil national du crédit institué par l'article 24 de la loi n° 84-46 du 24 janvier 1984 relative à l'activité et au contrôle des établissements de crédit — `JORFTEXT000000477728`
+- Arrêté du 9 juillet 1987 relatif à l'utilisation de certaines bandes de fréquences par le Centre national d'études spatiales — `JORFTEXT000000846777`
+- Arrêté du 10 juillet 1987 relatif aux conditions de délivrance du permis de tir prévu par le décret n° 87-231 du 27 mars 1987 concernant les prescriptions particulières de protection relatives à l'emploi des explosifs dans les travaux du bâtiment, les travaux publics et les travaux agricoles — `JORFTEXT000000660610`
+- Arrêté du 10 juillet 1987 relatif à l'emploi des esters acétiques, lactiques et citriques des mono- et diglycérides d'acides gras dans certaines denrées alimentaires — `JORFTEXT000000846988`
+- Arrêté du 11 juin 1987 relatif à la méthode officielle de dosage de la vanilline, de l'aldéhyde p-hydroxybenzoïque, de l'acide vanillique et de l'acide p-hydroxybenzoïque dans les gousses de vanille et les produits vanillés — `JORFTEXT000000474303`
+- Arrêté du 15 juillet 1987 fixant les conditions de dépôt des demandes d'autorisations valables en 1988 pour les transports routiers de marchandises effectués dans le cadre du contingent communautaire ou du contingent multilatéral — `JORFTEXT000000474789`
+- Arrêté du 16 juillet 1987 relatif aux modalités d'élection des représentants du personnel au conseil d'administration de France Education international — `JORFTEXT000000689561`
+- Arrêté du 17 juillet 1987 portant abrogation des arrêtés du 21 février 1966 portant création du C.A.P. Mécanicien régleur de machines de bonneterie à quatre options, du 8 juillet 1961 portant création du C.A.P. Mécanicien régleur de machines de filature, du 9 octobre 1956 portant création du C.A.P. Mécanicien régleur de machines à coudre de bonneterie et du 14 avril 1960 portant création du C.A.P. Mécanicien régleur de métiers à tisser — `JORFTEXT000000475269`
+- Arrêté du 17 juillet 1987 relatif au paiement mensuel des pensions inscrites au Grand-Livre de la dette publique — `JORFTEXT000000657169`
+- Arrêté du 17 juillet 1987 relatif aux déclarations et documents souscrits par les entreprises industrielles et commerciales — `JORFTEXT000000296739`
+- Arrêté du 20 juillet 1987 relatif à la création d'un fichier informatique relatif aux agences de voyages — `JORFTEXT000000494479`
+- Arrêté du 21 juillet 1987 fixant les modèles de la demande d'allocation de garde d'enfant à domicile et de l'attestation trimestrielle pour la garde d'enfant à domicile. — `JORFTEXT000000297702`
+- Arrêté du 21 juillet 1987 portant suspension de mise à disposition des usagers de certaines essoreuses à linge — `JORFTEXT000000660355`
+- Arrêté du 22 juillet 1987 autorisant la création à la sous-préfecture de Saint-Germain-en-Laye d'un traitement automatisé d'informations nominatives de gestion des expulsions locatives — `JORFTEXT000000294054`
+- Arrêté du 22 juillet 1987 fixant les conditions de réduction des demandes d'actions de la société T.F.1 présentées dans le cadre de l'offre publique de vente — `JORFTEXT000000474312`
+- Arrêté du 22 juillet 1987 portant homologation d'une modification au règlement général du marché à terme d'instruments financiers — `JORFTEXT000000657749`
+- Arrêté du 23 juillet 1987 fixant le plafond du taux effectif global du crédit consenti à l'acquéreur d'un logement mis en vente par un organisme d'habitations à loyer modéré — `JORFTEXT000000689560`
+- Arrêté du 23 juillet 1987 portant mise en application obligatoire de normes — `JORFTEXT000000472188`
+- Arrêté du 23 juillet 1987 relatif aux cessions d'éléments du patrimoine immobilier autres que les logements. — `LEGITEXT000006074184`
+- Arrêté du 23 juillet 1987 relatif aux modalités de calcul et de reversement des aides de l'Etat pouvant donner lieu à remboursement — `JORFTEXT000000290781`
+- Arrêté du 23 juillet 1987 relatif à l'informatisation d'un fichier en vue de l'étude rétrospective des lois d'évolution de la dystrophie musculaire de Duchenne de Boulogne — `JORFTEXT000000656948`
+- Arrêté du 23 juillet 1987 relatif à la liste des espèces végétales protégées en Bretagne complétant la liste nationale — `JORFTEXT000000296043`
+- Arrêté du 28 juillet 1987 relatif à la dotation globale pour le développement culturel des régions d'outre-mer — `JORFTEXT000000477746`
+- Arrêté du 29 juillet 1987 fixant la liste des branches d'activité professionnelle (métiers et spécialités) des corps d'ingénieur et de personnels techniques de l'Institut français de recherche scientifique pour le développement en coopération — `JORFTEXT000000841294`
+- Arrêté du 29 juillet 1987 portant homologation du comité de la réglementation bancaire — `JORFTEXT000000846773`
+- Arrêté du 29 juillet 1987 relatif aux plafonds de ressources des bénéficiaires de la législation sur les habitations à loyer modéré et des nouvelles aides de l'Etat en secteur locatif — `JORFTEXT000000294318`
+- Arrêté du 29 juillet 1987 relatif à l'informatique générale au ministère de la défense — `JORFTEXT000000840573`
+- Arrêté du 30 juillet 1987 fixant les conditions de généralisation de l'expérience paquet départemental à délai garanti — `JORFTEXT000000660604`
+- Arrêté du 30 juillet 1987 portant délégation d'attributions aux inspecteurs d'académie, directeurs des services départementaux de l'éducation — `JORFTEXT000000843854`
+- Arrêté du 30 juillet 1987 portant réaménagement des taxes des services postaux applicables dans le service intérieur de la collectivité territoriale de Saint-Pierre-et-Miquelon — `JORFTEXT000000297438`
+- Arrêté du 30 juillet 1987 relatif à l'emploi de phosphate tricalcique à titre d'agent anti-agglomérant dans des mélanges à base de grains et flocons de céréales prêts à l'emploi — `JORFTEXT000000870357`
+- Arrêté du 30 juillet 1987 relatif à la liste indicative des maladies pouvant ouvrir droit à un congé de longue maladie (régime des congés de maladie des fonctionnaires territoriaux) — `JORFTEXT000000294064`
+- Arrêté du 31 juillet 1987 relatif au remboursement des frais occasionnés par les analyses des eaux destinées à l'alimentation humaine réalisées au titre du contrôle sanitaire — `JORFTEXT000000840597`
+- Arrêté du 3 août 1987 fixant la valeur d'échange des titres de l'emprunt d'Etat 7 p. 100 1973 remis en règlement des obligations assimilables à celles de l'emprunt d'Etat Janvier 1987 émises en août 1987 — `JORFTEXT000000475273`
+- Arrêté du 3 août 1987 fixant les taux des cotisations d'assurances volontaires dues pour le service des prestations prévues à l'article 6 de la loi n° 84-604 du 13 juillet 1984 — `JORFTEXT000000663523`
+- Arrêté du 4 août 1987 fixant la valeur du coupon à échéance du 13 septembre 1988 pour les obligations assimilables du Trésor à taux révisable Septembre 2000 — `JORFTEXT000000297701`
+- Arrêté du 4 août 1987 portant création d'une commission relative à la copropriété — `JORFTEXT000000475507`
+- Arrêté du 4 août 1987 relatif au certificat d'études cliniques spéciales mention Orthodontie — `JORFTEXT000000844106`
+- Arrêté du 4 août 1987 relatif aux prix et aux marges des médicaments remboursables et des vaccins et des allergènes préparés spécialement pour un individu — `JORFTEXT000000843609`
+- Arrêté du 4 août 1987 relatif aux tarifs des transports effectués en ambulances automobiles par les entreprises privées non agréées — `JORFTEXT000000657167`
+- Arrêté du 4 août 1987 relatif aux tarifs des transports effectués par des véhicules sanitaires terrestres privés agréés — `JORFTEXT000000656940`
+- Arrêté du 5 août 1987 portant application de l'article 24 du décret n° 85-384 du 29 mars 1985 portant statut des praticiens exerçant leur activité à temps partiel dans les établissements d'hospitalisation publics — `JORFTEXT000000844107`
+- Arrêté du 5 août 1987 relatif aux conditions de certification des moteurs thermiques fonctionnant avec un combustible liquide de point d'éclair supérieur ou égal à 55 °C et utilisables dans les travaux souterrains à risque de grisou MT 1, A, article 16 — `JORFTEXT000000663044`
+- Arrêté du 5 août 1987 relatif aux moyens de lutte contre l'incendie associés à l'utilisation de matériels équipés de moteurs thermiques (MT-1-A, articles 9 et 13) — `JORFTEXT000000663054`
+- Arrêté du 5 août 1987 relatif aux transducteurs de pression statique intégrés dans un voludéprimomètre ou dans un ensemble de correction de volume de gaz de type 2 — `JORFTEXT000000841073`
+- Arrêté du 6 août 1987 portant ouverture à titre expérimental du service après-vente téléphonique à délai d'intervention garanti et fixation de sa tarification — `JORFTEXT000000471938`
+- Arrêté du 6 août 1987 relatif au développement de l'informatique, de la bureautique et des réseaux de communication au sein du ministère de l'éducation nationale — `JORFTEXT000000294073`
+- Arrêté du 6 août 1987 relatif aux modalités d'évaluation des stocks de produits de la viticulture en cas de passage d'un exploitant agricole du régime transitoire d'imposition à un régime de bénéfice réel — `JORFTEXT000000297695`
+- Arrêté du 6 août 1987 relatif à l'émission des obligations des deuxième, troisième et cinquième tranches de l'emprunt d'Etat Janvier 1987, de la série Août 1987 — `JORFTEXT000000843631`
+- Arrêté du 11 août 1987 portant abrogation de divers arrêtés relatifs à la destruction des parasites et des animaux nuisibles — `JORFTEXT000000475998`
+- Arrêté du 11 août 1987 portant abrogation de l'arrêté du 2 novembre 1962 ayant institué la mention complémentaire de dessinateur en chaudronnerie et tuyauterie industrielle — `JORFTEXT000000844098`
+- Arrêté du 11 août 1987 relatif au programme de japonais dans les lycées — `JORFTEXT000000294312`
+- Arrêté du 11 août 1987 relatif aux conditions d'emploi en agriculture des huiles d'anthracène — `JORFTEXT000000662080`
+- Arrêté du 12 août 1987 portant création d'une mention complémentaire de rectification — `JORFTEXT000000476001`
+- Arrêté du 13 août 1987 fixant la liste des budgets annexes prévus à l'article 11 du décret n° 83-744 du 11 août 1983 — `JORFTEXT000000840814`
+- Arrêté du 14 août 1987 modifiant l'arrêté du 30 juin 1979 relatif au calcul de l'aide personnalisée au logement attribuée aux personnes résidant dans un logement-foyer — `JORFTEXT000000475513`
+- Arrêté du 14 août 1987 modifiant un précédent arrêté relatif au calcul de l'aide personnalisée au logement — `JORFTEXT000000475512`
+- Arrêté du 17 août 1987 fixant les conditions de délivrance du diplôme et la durée des études de l'Ecole nationale d'ingénieurs de Brest — `JORFTEXT000000662324`
+- Arrêté du 18 août 1987 pris en application de l'article R. 242-13 du code de la sécurité sociale — `JORFTEXT000000291242`
+- Arrêté du 18 août 1987 relatif à l'emploi de certains agents de démoulage présentés sous forme d'aérosols — `JORFTEXT000000662329`
+- Arrêté du 19 août 1987 relatif à l'organisation de la commission mixte des fréquences et de la commission exécutive d'assignation des fréquences — `JORFTEXT000000471708`
+- Arrêté du 19 août 1987 relatif à la Commission des conférences de radiocommunication — `JORFTEXT000000290771`
+- Arrêté du 19 août 1987 relatif à la commission d'étude de la répartition géographique des stations radio-électriques. — `JORFTEXT000000471709`
+- Arrêté du 19 août 1987 relatif à la commission des servitudes radio-électriques — `JORFTEXT000000662326`
+- Arrêté du 20 août 1987 fixant le montant horaire de l'aide forfaitaire de formation du contrat de réinsertion en alternance — `JORFTEXT000000662798`
+- Arrêté du 20 août 1987 instituant un comité consultatif national de l'enseignement des jeunes sourds — `JORFTEXT000000340488`
+- Arrêté du 20 août 1987 portant fixation du taux des redevances à percevoir par l'Office français de coopération pour les chemins de fer et les matériels d'équipement à compter du 1er janvier 1987 — `JORFTEXT000000471951`
+- Arrêté du 20 août 1987 pris en application de l'article 5 du décret n° 85-1499 du 31 décembre 1985 fixant le montant des dépenses d'équipements immobiliers — `JORFTEXT000000662821`
+- Arrêté du 21 août 1987 fixant les caractéristiques de l'avertissement prévu à l'article L. 233-5 du code du travail — `JORFTEXT000000472190`
+- Arrêté du 24 août 1987 relatif au contrôle financier de l'association pour la gérance des écoles de formation maritime et aquacole — `JORFTEXT000000663041`
+- Arrêté du 24 août 1987 relatif à l'application des dispositions du décret n° 56-585 du 12 juin 1956 aux jurys des épreuves de sélection organisées en vue du recrutement des attachés scientifiques contractuels de l'Institut national de recherche pour l'agriculture, l'alimentation et l'environnement — `JORFTEXT000000291263`
+- Arrêté du 25 août 1987 relatif aux conditions de délivrance et d'emploi en agriculture du paraquat — `JORFTEXT000000846553`
+- Arrêté du 25 août 1987 relatif à la commission de la nomenclature des actes de biologie médicale — `JORFTEXT000000472433`
+- Arrêté du 27 août 1987 relatif aux matériaux et objets en aluminium ou en alliages d'aluminium au contact des denrées, produits et boissons alimentaires — `JORFTEXT000000663769`
+- Arrêté du 27 août 1987 relatif à l'indemnisation des gardes effectuées par les internes et les étudiants désignés pour occuper provisoirement un poste d'interne dans les établissements d'hospitalisation publics autres que les hôpitaux locaux — `JORFTEXT000000296509`
+- Arrêté du 28 août 1987 fixant la limite de remise par paiement des titres de l'emprunt d'Etat 7 p. 100 1973 en souscription des obligations assimilables de l'emprunt d'Etat Janvier 1987 de la série Septembre 1987 — `JORFTEXT000000291251`
+- Arrêté du 28 août 1987 fixant le modèle de demandes de location du droit de pêche de l'Etat — `JORFTEXT000000472422`
+- Arrêté du 31 août 1987 fixant les règles d'équivalence des fonctions prévues par les articles 26 et 48 du décret n° 83-1260 du 30 décembre 1983 fixant les dispositions statutaires communes aux corps de fonctionnaires des établissements publics scientifiques et technologiques avec celles de directeurs et chargés de recherche du Centre national de la recherche scientifique — `JORFTEXT000000474087`
+- Arrêté du 31 août 1987 portant application de l'article 21 (3°) du décret n° 85-384 du 29 mars 1985 portant statut des praticiens exerçant leur activité à temps partiel dans les établissements d'hospitalisation publics. — `JORFTEXT000000842101`
+- Arrêté du 1 septembre 1987 fixant la valeur d'échange des titres de l'emprunt d'Etat 7 p. 100 1973 remis en règlement des obligations assimilables à celles de l'emprunt d'Etat Janvier 1987 émises en septembre 1987 — `JORFTEXT000000291495`
+- Arrêté du 1 septembre 1987 modifiant l'arrêté du 20 avril 1984 portant harmonisation des nomenclatures des régimes de sécurité sociale, des bénéficiaires, des risques et des organismes d'assurance maladie utilisées par les différents régimes de sécurité sociale et les établissements d'hospitalisation publics et privés participant au service public hospitalier — `JORFTEXT000000296751`
+- Arrêté du 3 septembre 1987 portant création d'un système de gestion automatisée des mesures judiciaires en milieu ouvert — `JORFTEXT000000663773`
+- Arrêté du 7 septembre 1987 abrogeant l'arrêté du 11 janvier 1984 relatif aux taux de la redevance pour atténuation des nuisances phoniques perçue par Aéroports de Paris sur les aérodromes d'Orly et de Roissy - Charles-de-Gaulle — `JORFTEXT000000472851`
+- Arrêté du 8 septembre 1987 relatif à l'émission d'obligations renouvelables assimilées aux obligations renouvelables assimilables de la série 6,70 % Juin 1986 et modifiant l'arrêté du 21 août 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000841535`
+- Arrêté du 9 septembre 1987 fixant la réglementation applicable au contrôle sanitaire aux frontières en matière de certificats internationaux de vaccination — `JORFTEXT000000846551`
+- Arrêté du 9 septembre 1987 fixant la valeur du coupon à échéance du 19 septembre 1988 pour les obligations à taux variable Septembre 1983 — `JORFTEXT000000841589`
+- Arrêté du 9 septembre 1987 relatif à la dotation d'installation aux jeunes agriculteurs dans les départements d'outre-mer — `JORFTEXT000000841882`
+- Arrêté du 14 septembre 1987 portant organisation de la participation française au programme de recherche européen sur le transport et la transformation de constituants atmosphériques en traces, d'origine naturelle et anthropogénique (projet Eurotrac-Eurêka) — `JORFTEXT000000870804`
+- Arrêté du 15 septembre 1987 fixant les conditions d'adhésion et les droits des bénéficiaires des conventions d'allocations spéciales du Fonds national de l'emploi — `JORFTEXT000000497815`
+- Arrêté du 15 septembre 1987 portant fixation du taux de prélèvement pour frais d'assiette et de perception de la taxe de stockage du secteur céréalier et de la taxe perçue pour le financement des actions du secteur céréalier — `JORFTEXT000000846313`
+- Arrêté du 15 septembre 1987 relatif à l'emploi du thiabendazole pour le traitement en surface de certaines pommes de terre — `JORFTEXT000000477747`
+- Arrêté du 16 septembre 1987 portant création d'une commission de l'informatique et de la bureautique commune au ministère de l'équipement, du logement, de l'aménagement du territoire et des transports et au secrétariat d'Etat à la mer — `JORFTEXT000000338754`
+- Arrêté du 16 septembre 1987 relatif aux conditions d'incorporation de composés oxygénés organiques dans l'essence, le supercarburant et le supercarburant sans plomb — `JORFTEXT000000472855`
+- Arrêté du 17 septembre 1987 fixant les conditions d'application de l'article R. 416-17 du code de la route — `JORFTEXT000000498049`
+- Arrêté du 17 septembre 1987 fixant les conditions de recrutement et les modalités de rémunération des psychologues vacataires de l'administration pénitentiaire — `JORFTEXT000000664017`
+- Arrêté du 17 septembre 1987 relatif à l'organisation et au fonctionnement de l'Ecole nationale supérieure d'ingénieurs de constructions aéronautiques — `JORFTEXT000000862815`
+- Arrêté du 17 septembre 1987 relatif à l'organisation et au fonctionnement de l'Ecole nationale supérieure des ingénieurs des études et techniques d'armement — `JORFTEXT000000494731`
+- Arrêté du 22 septembre 1987 fixant les règles d'équivalence des fonctions prévues par les articles 26 et 48 du décret n° 83-1260 du 30 décembre 1983 fixant les dispositions statutaires communes aux corps de fonctionnaires des établissements publics scientifiques et technologiques avec celles des directeurs et chargés de recherche de l'Institut national de la recherche en informatique et en automatique — `JORFTEXT000000870590`
+- Arrêté du 22 septembre 1987 soumettant l'Agence pour la promotion du Pacifique Sud au contrôle financier de l'Etat — `JORFTEXT000000664012`
+- Arrêté du 23 septembre 1987 fixant la valeur du coupon à échéance du 8 octobre 1988 pour les obligations à taux variable octobre 1984 de l'emprunt d'Etat Octobre 1984 — `JORFTEXT000000474088`
+- Arrêté du 23 septembre 1987 fixant les modalités d'application de l'article 35 de la loi n° 86-1318 du 30 décembre 1986 relatif à la contribution additionnelle complémentaire établie au profit du fonds de garantie des calamités agricoles — `JORFTEXT000000296973`
+- Arrêté du 23 septembre 1987 relatif à l'enrichissement du vocabulaire de la navigation maritime — `JORFTEXT000000321809`
+- Arrêté du 28 septembre 1987 approuvant l'avenant à l'accord du 28 octobre 1960 entre la direction des Archives de France et la Société généalogique de Salt Lake City — `JORFTEXT000000322495`
+- Arrêté du 24 septembre 1987 pris pour l'application des articles D. 385-3, D. 385-4 et D. 385-9 du code des postes et télécommunications — `JORFTEXT000000477742`
+- Arrêté du 28 septembre 1987 relatif aux modalités de fonctionnement du Conseil national des universités pour les disciplines de santé — `JORFTEXT000000498058`
+- Arrêté du 29 septembre 1987 relatif aux tarifs des établissements thermaux — `JORFTEXT000000321817`
+- Arrêté du 29 septembre 1987 relatif à l'émission des obligations des première, troisième et cinquième tranches de l'emprunt d'Etat Janvier 1987 de la série Septembre 1987 — `JORFTEXT000000497814`
+- Arrêté du 30 septembre 1987 confirmant les arrêtés en date des 18 avril 1968, 19 avril 1968, 20 avril 1968, 22 avril 1968 et 23 avril 1968 relatifs à la protection des travailleurs contre les dangers des rayonnements ionisants — `JORFTEXT000000498300`
+- Arrêté du 30 septembre 1987 fixant la limite de paiement par remise de titres ainsi que la valeur de reprise du 7 % 1973 pour l'émission d'obligations assimilables du Trésor de la série Octobre 1987 — `JORFTEXT000000870815`
+- Arrêté du 1 octobre 1987 portant abrogation de l'arrêté du 8 mai 1981 relatif au contrôle financier de l'association dénommée Fondation scolaire et culturelle à vocation internationale — `JORFTEXT000000338873`
+- Arrêté du 1 octobre 1987 portant abrogation de l'arrêté du 8 mai 1981 relatif au contrôle financier de l'association dénommée Mission laïque française — `JORFTEXT000000494706`
+- Arrêté du 2 octobre 1987 fixant la valeur du coupon à échéance du 25 novembre 1988 pour les obligations à taux révisable des P.T.T. Novembre 1985 — `JORFTEXT000000871047`
+- Arrêté du 2 octobre 1987 fixant les modalités de la privatisation de la Compagnie financière de Suez — `JORFTEXT000000870593`
+- Arrêté du 2 octobre 1987 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions de la Compagnie financière de Suez cédées par l'Etat par offre publique de vente du 5 octobre 1987 — `JORFTEXT000000338747`
+- Arrêté du 2 octobre 1987 relatif à l'émission des obligations des première, quatrième et cinquième tranches de l'emprunt d'Etat Janvier 1987 de la série Octobre 1987 — `JORFTEXT000000338748`
+- Arrêté du 5 octobre 1987 fixant les conditions de désignation des représentants des membres du Conseil d'Etat et des magistrats de l'ordre judiciaire aux conseils médicaux — `JORFTEXT000000494484`
+- Arrêté du 5 octobre 1987 fixant les modalités d'application des dispositions du décret n° 83-1035 du 22 novembre 1983 portant attribution de la médaille de bronze de la jeunesse et des sports — `JORFTEXT000000494726`
+- Arrêté du 5 octobre 1987 portant extension de la compétence de la commission de réforme près l'administration centrale du ministère de la justice — `JORFTEXT000000690277`
+- Arrêté du 6 octobre 1987 fixant la liste des sections prévue par l'article 38 du décret du 12 mars 1986 portant statuts du corps des astronomes et physiciens et du corps des astronomes adjoints et physiciens adjoints — `JORFTEXT000000338889`
+- Arrêté du 7 octobre 1987 fixant les modèles de demande d'allocation de soutien familial pour un foyer recueillant un ou des enfants — `JORFTEXT000000863505`
+- Arrêté du 7 octobre 1987 portant extension aux territoires d'outre-mer de l'arrêté du 31 décembre 1986 relatif au service d'information de vol d'aérodrome (A.F.I.S.) — `JORFTEXT000000322498`
+- Arrêté du 7 octobre 1987 relatif aux méthodes officielles d'analyse des confitures, gelées, crèmes de marron, crèmes de pruneaux et préparations similaires — `JORFTEXT000000322261`
+- Arrêté du 8 octobre 1987 fixant le modèle de bordereau mensuel de cotisations à utiliser par les employeurs de main-d'oeuvre agricole occupant plus de neuf salariés \*effectifs\*. — `JORFTEXT000000682401`
+- Arrêté du 8 octobre 1987 portant fixation à titre expérimental de la tarification de la mise à disposition de cabines téléphoniques — `JORFTEXT000000321797`
+- Arrêté du 8 octobre 1987 relatif au contrôle périodique des installations d'aération et d'assainissement des locaux de travail — `JORFTEXT000000863044`
+- Arrêté du 9 octobre 1987 fixant la composition de la commission prévue à l'article 3 du décret n° 53-807 du 1er septembre 1953 — `JORFTEXT000000690517`
+- Arrêté du 12 octobre 1987 relatif à la production, à l'importation et à la commercialisation d'espèces végétales protégées — `JORFTEXT000000873486`
+- Arrêté du 13 octobre 1987 fixant les conditions de prise en charge par le fonds d'action sanitaire et sociale des caisses du régime d'assurance maladie et maternité des travailleurs non salariés des professions non agricoles de certaines dépenses — `JORFTEXT000000338987`
+- Arrêté du 13 octobre 1987 fixant les modalités et le montant de la rémunération des chefs de clinique des universités-assistants des hôpitaux et des assistants hospitaliers universitaires. — `JORFTEXT000000320144`
+- Arrêté du 14 octobre 1987 fixant la liste des maîtrises prévue par l'article 26-3 du décret n° 84-135 du 24 février 1984 modifié relatif au statut des personnels enseignants et hospitaliers des centres hospitaliers et universitaires — `JORFTEXT000000690516`
+- Arrêté du 14 octobre 1987 fixant la liste des sections médicales, scientifiques ou pharmaceutiques du Conseil national des universités appelées à désigner des représentants siégeant au sein du groupe des disciplines odontologiques — `JORFTEXT000000338986`
+- Arrêté du 14 octobre 1987 relatif au recul de la limite d'âge pour l'admission au bénéfice du régime de la sécurité sociale des étudiants — `JORFTEXT000000321336`
+- Arrêté du 15 octobre 1987 relatif aux modalités d'exercice des poursuites judiciaires des policiers auxiliaires — `JORFTEXT000000495455`
+- Arrêté du 16 octobre 1987 fixant le montant forfaitaire des frais administratifs d'établissement d'un document spécifique à chaque aéronef pour la délivrance de certificats relatifs à la navigabilité et à la limitation des nuisances — `JORFTEXT000000690074`
+- Arrêté du 16 octobre 1987 portant création d'un traitement automatisé relatif à l'utilisation, à titre expérimental, de cartes bancaires à mémoire dans les publiphones — `JORFTEXT000000682400`
+- Arrêté du 20 octobre 1987 du 20 octobre 1987 portant fixation du prix de quintal de blé-fermage pour la campagne 1987-1988. — `JORFTEXT000000321592`
+- Arrêté du 22 octobre 1987 portant modification du pourcentage prévu à l'article 15 des décrets relatifs à l'attribution des autorisations spéciales d'importation, de réception et de traitement de pétrole brut, dérivés et résidus — `JORFTEXT000000495688`
+- Arrêté du 23 octobre 1987 relatif au tir sans bourrage dans les travaux souterrains de certaines mines et des carrières — `LEGITEXT000006072618`
+- Arrêté du 23 octobre 1987 relatif à l'introduction dans les travaux du fond d'un dispositif d'arrêt-barrage déclenché de protection contre les explosions de poussières inflammables — `JORFTEXT000000322051`
+- Arrêté du 27 octobre 1987 fixant la composition de la Commission nationale d'homologation des cahiers des charges définissant les conditions de production de l'agriculture n'utilisant pas de produits chimiques de synthèse, dite "agriculture biologique" — `JORFTEXT000000689361`
+- Arrêté du 27 octobre 1987 portant règlement financier des chambres d'agriculture — `JORFTEXT000000322274`
+- Arrêté du 28 octobre 1987 modifiant l'arrêté du 2 octobre 1987 fixant les modalités de la privatisation de la Compagnie financière de Suez — `JORFTEXT000000321816`
+- Arrêté du 28 octobre 1987 relatif au conseil d'orientation de la forêt méditerranéenne — `JORFTEXT000000704009`
+- Arrêté du 28 octobre 1987 relatif à la création d'un traitement automatisé Mediapost concernant le recensement des caractéristiques d'une tournée postale — `JORFTEXT000000864190`
+- Arrêté du 3 novembre 1987 relatif aux conditions de réduction des demandes d'actions de la Compagnie financière de Suez présentées par les salariés et anciens salariés — `JORFTEXT000000863958`
+- Arrêté du 29 octobre 1987 relatif au montant annuel de l'allocation simple à domicile aux personnes âgées dans les départements d'outre-mer \*DOM\* — `JORFTEXT000000322040`
+- Arrêté du 29 octobre 1987 relatif aux émoluments des assistants des hôpitaux \*rémunération, traitement\* — `JORFTEXT000000682653`
+- Arrêté du 30 octobre 1987 fixant les modalités de rémunération des lecteurs de langue étrangère et des maîtres de langue étrangère dans les établissements publics d'enseignement supérieur relevant du ministre chargé de l'enseignement supérieur — `JORFTEXT000000500957`
+- Arrêté du 30 octobre 1987 fixant les modalités de rémunération des répétiteurs de langue étrangère et des maîtres de langue étrangère de l'Institut national des langues et civilisations orientales — `JORFTEXT000000873490`
+- Arrêté du 30 octobre 1987 relatif aux dispositifs spéciaux de signalisation des véhicules d'intervention urgente — `JORFTEXT000000322497`
+- Arrêté du 30 octobre 1987 relatif aux masses nettes du miel préemballé en vue de la vente au détail — `JORFTEXT000000682903`
+- Arrêté du 30 octobre 1987 relatif à la fixation des tarifs de location des liaisons spécialisées concernant les départements d'outre-mer — `JORFTEXT000000682641`
+- Arrêté du 30 octobre 1987 relatif à la fixation des tarifs du service public de transmission de données international — `JORFTEXT000000863518`
+- Arrêté du 2 novembre 1987 fixant la limite de paiement par remise de titres ainsi que la valeur de reprise du 7 p. 100 1973 (code Sicovam n° 131) pour l'émission d'obligations assimilables du Trésor de la série Novembre 1987 — `JORFTEXT000000863747`
+- Arrêté du 2 novembre 1987 relatif à une aide au stockage privé des vins de table — `JORFTEXT000000873495`
+- Arrêté du 3 novembre 1987 fixant les cotisations accidents du travail dues par les associations intermédiaires pour certains de leurs salariés — `JORFTEXT000000319703`
+- Arrêté du 3 novembre 1987 portant approbation du cahier des charges relatif à l'homologation des rampes spéciales de signalisation et des signaux sonores des véhicules prioritaires — `JORFTEXT000000873244`
+- Arrêté du 3 novembre 1987 relatif aux prix et tarifs d'honoraires des professions médicales, des auxiliaires médicaux et des directeurs de laboratoires d'analyses médicales — `JORFTEXT000000683407`
+- Arrêté du 3 novembre 1987 relatif aux tarifs des cliniques privées conventionnées — `JORFTEXT000000500503`
+- Arrêté du 4 novembre 1987 fixant la valeur du coupon à échéance du 15 décembre 1988 pour les obligations à taux révisable des P.T.T. Décembre 1986 (code Sicovam n° 10221) — `JORFTEXT000000682898`
+- Arrêté du 4 novembre 1987 modifiant l'arrêté du 2 octobre 1987 fixant les modalités de la privatisation de la Compagnie financière de Suez — `JORFTEXT000000863748`
+- Arrêté du 4 novembre 1987 portant création d'une commission chargée de donner son avis en matière d'accidents du travail survenant aux personnels non titulaires et de maladies professionnelles — `JORFTEXT000000496484`
+- Arrêté du 4 novembre 1987 portant fixation des caractéristiques techniques des liaisons spécialisées télégraphiques — `JORFTEXT000000319462`
+- Arrêté du 4 novembre 1987 portant fixation des caractéristiques techniques des liaisons spécialisées à large bande de fréquence de qualité radiophonique — `JORFTEXT000000873249`
+- Arrêté du 4 novembre 1987 relatif au prix de cession des titres du Crédit local de France (C.A.E.C.L. S.A.) — `JORFTEXT000000495922`
+- Arrêté du 4 novembre 1987 relatif aux méthodes officielles d'analyse des ovoproduits — `JORFTEXT000000474327`
+- Arrêté du 4 novembre 1987 relatif à la validation pour la retraite des services rendus en qualité d'agent vacataire de l'Institut national de recherche pour l'agriculture, l'alimentation et l'environnement — `JORFTEXT000000500251`
+- Arrêté du 5 novembre 1987 relatif à la rémunération des médecins et des chirurgiens-dentistes qui apportent leur concours aux services de prévention sociale et aux services de lutte contre l'alcoolisme, la toxicomanie ou le tabagisme — `JORFTEXT000000873487`
+- Arrêté du 5 novembre 1987 relatif à la rémunération de certains personnels qui apportent leur concours aux services de prévention sociale et aux services de lutte contre l'alcoolisme, la toxicomanie ou le tabagisme — `JORFTEXT000000500504`
+- Arrêté du 9 novembre 1987 fixant les conditions de fonctionnement de la commission mentionnée à l'article R. 5146-38 du code de la santé publique — `JORFTEXT000000683145`
+- Arrêté du 9 novembre 1987 relatif à l'informatisation du traitement des actions mises en jeu et les produits ou services sur lesquels elles ont porté dans les services extérieurs de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `LEGITEXT000006071281`
+- Arrêté du 10 novembre 1987 pris pour l'application de l'article 7 du décret n° 87-907 du 10 novembre 1987 fixant les conditions d'application du chapitre Ier de la loi n° 87-416 du 17 juin 1987 sur l'épargne — `JORFTEXT000000322050`
+- Arrêté du 12 novembre 1987 relatif à l'émission des obligations des deuxième et cinquième tranches de l'emprunt d'Etat Janvier 1987, de la série Novembre 1987 — `JORFTEXT000000683634`
+- Arrêté du 13 novembre 1987 complétant et modifiant l'arrêté du 3 juillet 1987 portant autorisation d'exploitation d'un service de radiomessagerie unilatérale — `JORFTEXT000000500254`
+- Arrêté du 16 novembre 1987 portant création aux Archives nationales d'un système d'information du Centre d'accueil et de recherche des archives nationales — `JORFTEXT000000689137`
+- Arrêté du 17 novembre 1987 fixant la valeur de reprise des obligations 4 1/2 p. 100 1973 à capital garanti (code valeur n° 31800) — `LEGITEXT000006069550`
+- Arrêté du 17 novembre 1987 fixant le taux des indemnités des personnes apportant leur collaboration à la Cour nationale du droit d'asile instituée auprès de l'Office français de protection des réfugiés et apatrides — `JORFTEXT000000683394`
+- Arrêté du 17 novembre 1987 portant modification des droits de port dans le Port autonome de Paris — `JORFTEXT000000319469`
+- Arrêté du 17 novembre 1987 portant organisation de la direction de l'architecture et de l'urbanisme — `JORFTEXT000000500500`
+- Arrêté du 18 novembre 1987 fixant les modèles des bordereaux, avis et certificats prévus par les articles R. 243-47, R. 243-48 et R. 243-51 à R. 243-53 du code de la sécurité sociale — `JORFTEXT000000688900`
+- Arrêté du 18 novembre 1987 portant approbation de dispositions modifiant et complétant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP : Type T) — `JORFTEXT000000680970`
+- Arrêté du 18 novembre 1987 portant désignation des agents du Centre national de documentation pédagogique auxquels le directeur général peut déléguer sa signature — `JORFTEXT000000688894`
+- Arrêté du 19 novembre 1987 relatif aux méthodes officielles d'analyse des laits fermentés et des yaourts — `JORFTEXT000000863753`
+- Arrêté du 20 novembre 1987 pris pour l'application de l'article 11 du décret n° 86-15 du 6 janvier 1986 relatif à l'amélioration de la situation des victimes d'accidents de la circulation et à l'accélération des procédures d'indemnisation — `JORFTEXT000000688899`
+- Arrêté du 23 novembre 1987 pris en application de l'article 31 du décret n° 85-295 du 1er mars 1985 relatif à la mise en oeuvre du commissariat aux comptes par les fédérations agréées de coopératives agricoles et aux règles d'indépendance et de discipline s'imposant à ces fédérations ainsi qu'aux personnes physiques exerçant les fonctions de commissaire aux comptes en vertu de l'article R. 527-12 du code rural — `JORFTEXT000000340276`
+- Arrêté du 23 novembre 1987 relatif à la sécurité des navires et à la prévention de la pollution — `JORFTEXT000000841523`
+- Arrêté du 24 novembre 1987 fixant la liste des cours d'eau, parties de cours d'eau et plans d'eau où la taille minimum de capture de la truite et de l'omble de fontaine est ramenée à 0,18 mètre — `JORFTEXT000000322045`
+- Arrêté du 24 novembre 1987 modifiant l'arrêté du 5 mai 1986 fixant la liste des grands lacs intérieurs de montagne pour lesquels peut être établie une réglementation spéciale de la pêche et la composition des commissions consultatives — `JORFTEXT000000863760`
+- Arrêté du 24 novembre 1987 relatif au conseil de perfectionnement commun à l'Ecole nationale supérieure des ingénieurs des études et techniques d'armement et à l'Ecole nationale supérieure d'ingénieurs de constructions aéronautiques — `JORFTEXT000000497574`
+- Arrêté du 24 novembre 1987 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des mines de fer de Lorraine — `JORFTEXT000000340386`
+- Arrêté du 24 novembre 1987 relatif à la composition de la commission de sélection des inspecteurs et inspecteurs principaux de l'enseignement agricole — `JORFTEXT000000319922`
+- Arrêté du 25 novembre 1987 portant extension du système informatique de gestion des affaires du Conseil d'Etat — `JORFTEXT000000497333`
+- Arrêté du 25 novembre 1987 relatif à la cession par les caisses départementales de la mutualité sociale agricole d'informations nominatives relatives aux exploitations agricoles aux services statistiques départementaux du ministère de l'agriculture — `JORFTEXT000000319931`
+- Arrêté du 26 novembre 1987 fixant la liste des cours d'eau ou parties de cours d'eau classés comme cours d'eau à saumon — `JORFTEXT000000664038`
+- Arrêté du 26 novembre 1987 fixant la liste des cours d'eau ou parties de cours d'eau classés comme cours d'eau à truite de mer — `JORFTEXT000000296996`
+- Arrêté du 26 novembre 1987 portant suspension de la fabrication, de l'importation, de l'exportation et de la mise sur le marché de certains jouets gonflants — `JORFTEXT000000873722`
+- Arrêté du 26 novembre 1987 relatif au recouvrement des cotisations par prélèvement mensuel par les caisses de base relevant de l'organisation autonome d'assurance vieillesse des travailleurs non salariés des professions industrielles et commerciales — `JORFTEXT000000870354`
+- Arrêté du 1 décembre 1987 fixant la limite de paiement par remise de titres ainsi que la valeur de reprise de l'emprunt d'Etat 7 p. 100 1973 (code Sicovam n° 131) pour l'émission d'obligations assimilables au Trésor de la série Décembre 1987 — `JORFTEXT000000319927`
+- Arrêté du 1 décembre 1987 portant modèle de l'engagement souscrit par les cautions personnelles et solidaires en remplacement des cautionnements ou des retenues de garantie exigés des titulaires de marchés passés au nom des sociétés d'habitations à loyer modéré — `JORFTEXT000000477751`
+- Arrêté du 1 décembre 1987 relatif à l'homologation des produits visés aux points 4 et 7 de l'article 1er de la loi du 2 novembre 1943 sur l'organisation du contrôle des produits antiparasitaires à usage agricole — `JORFTEXT000000321149`
+- Arrêté du 2 décembre 1987 fixant la valeur du coupon à échéance du 13 décembre 1988 pour les obligations à taux révisable Décembre 1997 (code Sicovam n° 10192) — `JORFTEXT000000689146`
+- Arrêté du 3 décembre 1987 relatif à l'information du consommateur sur les prix — `JORFTEXT000000689147`
+- Arrêté du 4 décembre 1987 fixant les conditions d'application des dispositions des articles 31 et 32 du décret n° 86-416 du 12 mars 1986 — `JORFTEXT000000498304`
+- Arrêté du 4 décembre 1987 relatif à la création d'un fichier automatisé des recours contentieux et des recours hiérarchiques en matière de licenciement de représentants du personnel et d'élections professionnelles — `JORFTEXT000000689590`
+- Arrêté du 7 décembre 1987 portant application du décret n° 87-844 du 16 octobre 1987 portant création d'une aide publique à la réinsertion des travailleurs étrangers — `JORFTEXT000000689842`
+- Arrêté du 7 décembre 1987 relatif à la durée et au champ de l'expérimentation du règlement des marchés publics par lettre de change-relevé — `JORFTEXT000000870353`
+- Arrêté du 8 décembre 1987 instituant une qualification de conseiller agricole spécialisé en agronomie — `JORFTEXT000000338897`
+- Arrêté du 8 décembre 1987 modifiant l'arrêté du 23 décembre 1985 fixant la convention type prévue au deuxième alinéa de l'article R. 611-128 du code de la sécurité sociale — `JORFTEXT000000338904`
+- Arrêté du 8 décembre 1987 portant organisation du musée du Louvre — `JORFTEXT000000871073`
+- Arrêté du 9 décembre 1987 fixant la valeur du coupon à échéance du 21 décembre 1988 pour les obligations à taux variable Décembre 1983 (code Sicovam n° 10018) — `JORFTEXT000000870585`
+- Arrêté du 9 décembre 1987 fixant le taux du prélèvement pour frais d'assiette et de perception opéré sur le produit du prélèvement exceptionnel de 1 p. 100 assis sur le montant des revenus fonciers, des rentes viagères, des revenus des capitaux mobiliers et des plus-values affecté à la Caisse nationale d'assurance vieillesse des travailleurs salariés — `JORFTEXT000000870830`
+- Arrêté du 10 décembre 1987 relatif à l'émission d'obligations renouvelables assimilées aux obligations renouvelables assimilables de la série 6,70 p. 100 Juin 1986 et modifiant l'arrêté du 6 novembre 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000689816`
+- Arrêté du 10 décembre 1987 relatif à l'émission des obligations des deuxième, troisième et cinquième tranches de l'emprunt d'Etat Janvier 1987, de la série Décembre 1987 — `JORFTEXT000000498063`
+- Arrêté du 11 décembre 1987 instituant des réserves nationales de pêche sur les eaux du domaine public fluvial et sur les cours d'eau non domaniaux jusqu'au 31 décembre 1992 — `JORFTEXT000000664037`
+- Arrêté du 11 décembre 1987 relatif à l'application du décret n° 87-984 du 7 décembre 1987 instituant un système expérimental de règlement des marchés publics — `JORFTEXT000000320618`
+- Arrêté du 14 décembre 1987 fixant l'organisation des sous-directions en bureaux de la direction de l'architecture et de l'urbanisme — `JORFTEXT000000474550`
+- Arrêté du 15 décembre 1987 autorisant un établissement d'enseignement supérieur public à délivrer, seul, le doctorat — `JORFTEXT000000340510`
+- Arrêté du 15 décembre 1987 fixant les heures d'ouverture et de fermeture des bureaux de douane — `LEGITEXT000006071627`
+- Arrêté du 15 décembre 1987 fixant les modalités d'application de l'article 16 de la loi n° 69-1263 du 31 décembre 1969 et relatif au respect des dispositions relatives au marché hypothécaire — `JORFTEXT000000498313`
+- Arrêté du 15 décembre 1987 modifiant l'arrêté du 16 septembre 1977 modifié relatif à l'attribution de ristournes sur la cotisation et d'avances ou à l'imposition de cotisations supplémentaires en matière d'accident du travail et de maladies professionnelles et l'arrêté du 19 septembre 1977 modifié relatif à l'attribution de ristournes sur la majoration forfaitaire correspondant à la couverture des accidents du trajet — `JORFTEXT000000689843`
+- Arrêté du 16 décembre 1987 fixant les conditions de rémunération des membres et des rapporteurs des commissions du contentieux de l'indemnisation — `LEGITEXT000006070986`
+- Arrêté du 16 décembre 1987 portant autorisation d'établissement et d'exploitation d'un service de radiotéléphonie publique — `JORFTEXT000000498310`
+- Arrêté du 17 décembre 1987 fixant le plafond de la participation des caisses primaires d'assurance maladie aux frais de séjour des assurés sociaux et de leurs ayants droit dans les stations de cure thermale — `JORFTEXT000000494499`
+- Arrêté du 17 décembre 1987 portant fixation du taux d'appel des cotisations du régime de retraites complémentaire des assurances sociales des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000871306`
+- Arrêté du 17 décembre 1987 pris pour l'application de l'article 2 du décret n° 84-1193 du 28 décembre 1984 relatif à l'organisation et aux attributions des directions départementales de l'agriculture et de la forêt — `JORFTEXT000000297236`
+- Arrêté du 17 décembre 1987 relatif à la mise en place de liaisons informatisées entre l'Agence nationale pour l'emploi et les institutions gestionnaires du régime d'assurance chômage — `JORFTEXT000000871072`
+- Arrêté du 18 décembre 1987 fixant le classement des cours d'eau, canaux et plans d'eau en deux catégories — `JORFTEXT000000844134`
+- Arrêté du 18 décembre 1987 portant application de l'article R. 731-25 du code de la sécurité sociale — `JORFTEXT000000340503`
+- Arrêté du 18 décembre 1987 portant application de l'article R. 731-31 du code de la sécurité sociale — `JORFTEXT000000340504`
+- Arrêté du 18 décembre 1987 relatif à l'information du fichier du service des boursiers étrangers à la division des relations internationales du ministère des affaires sociales et de l'emploi — `LEGITEXT000006071282`
+- Arrêté du 18 décembre 1987 relatif à la composition et au fonctionnement de la commission consultative de la transfusion sanguine — `JORFTEXT000000657201`
+- Arrêté du 21 décembre 1987 relatif à la composition du dossier d'agrément des personnes effectuant des transports sanitaires terrestres et au contrôle des véhicules affectés aux transports sanitaires — `JORFTEXT000000321604`
+- Arrêté du 22 décembre 1987 fixant le modèle du bordereau récapitulatif annuel des cotisations d'accident du travail des membres bénévoles des organismes sociaux — `JORFTEXT000000681268`
+- Arrêté du 22 décembre 1987 pris en application de l'article 1er du décret n° 87-1045 du 22 décembre 1987 relatif à la présentation des écrits constatant les contrats de garantie et de service après vente — `JORFTEXT000000494747`
+- Arrêté du 23 décembre 1987 fixant la liste des actions des sociétés françaises traitées sur le marché hors cote des bourses de valeurs dont l'achat ou la vente sont à prendre en considération pour l'application du régime de détaxation — `JORFTEXT000000338998`
+- Arrêté du 23 décembre 1987 fixant la liste des diplômes reconnus comme équivalents au diplôme juridique et au diplôme d'histoire ou d'histoire de l'art pour l'exercice de la profession de commissaire-priseur judiciaire — `JORFTEXT000000863301`
+- Arrêté du 23 décembre 1987 fixant les cotisations forfaitaires d'assurance maladie des ministres des cultes et membres des congrégations religieuses — `JORFTEXT000000690535`
+- Arrêté du 23 décembre 1987 portant application de l'article 28-3 du décret n° 84-131 du 24 février 1984 portant statut des praticiens hospitaliers — `JORFTEXT000000664251`
+- Arrêté du 23 décembre 1987 relatif à la constitution de jurys de concours de recrutement de maîtres de conférences et de professeurs des universités, à la désignation des emplois qui en relèvent et fixant la date de début des concours — `JORFTEXT000000863064`
+- Arrêté du 24 décembre 1987 fixant les conditions de nomination et d'avancement des personnels nommés dans les emplois contractuels de chef de département du Centre national de documentation pédagogique — `JORFTEXT000000863051`
+- Arrêté du 24 décembre 1987 modifiant l'arrêté du 17 juin 1987 relatif au niveau de puissance acoustique admissible des tondeuses à gazon — `JORFTEXT000000296997`
+- Arrêté du 24 décembre 1987 modifiant l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles — `JORFTEXT000000863053`
+- Arrêté du 24 décembre 1987 relatif aux modalités de mesure de la biodégradabilité des agents de surface — `JORFTEXT000000339005`
+- Arrêté du 24 décembre 1987 relatif à la biodégradabilité des agents de surface non ioniques contenus dans les détergents — `JORFTEXT000000690762`
+- Arrêté du 27 décembre 1987 accordant la garantie de l'Etat à deux emprunts de la Caisse centrale de coopération économique — `JORFTEXT000000495477`
+- Arrêté du 28 décembre 1987 modifiant l'arrêté du 2 décembre 1976 fixant les règles particulières de tarification des risques d'accidents du travail et de maladies professionnelles dans les industries du bâtiment et des travaux publics — `JORFTEXT000000494990`
+- Arrêté du 28 décembre 1987 modifiant l'arrêté du 28 avril 1972 modifié fixant les conditions d'établissement des redevances de route — `JORFTEXT000000495222`
+- Arrêté du 28 décembre 1987 portant création d'un traitement automatisé des présentations de candidature pour l'élection du Président de la République — `JORFTEXT000000329066`
+- Arrêté du 28 décembre 1987 portant fixation de l'assiette forfaitaire des cotisations sociales dues pour les formateurs occasionnels — `JORFTEXT000000495234`
+- Arrêté du 28 décembre 1987 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles des sportifs professionnels — `JORFTEXT000000863052`
+- Arrêté du 28 décembre 1987 reportant la date limite d'utilisation de certains appareils portatifs de radiographie gamma industrielle — `JORFTEXT000000680549`
+- Arrêté du 29 décembre 1987 fixant le montant du forfait journalier hospitalier prévu à l'article L. 174-4 du code de la sécurité sociale — `JORFTEXT000000495212`
+- Arrêté du 29 décembre 1987 fixant les majorations destinées à couvrir les charges visées à l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles — `JORFTEXT000000495213`
+- Arrêté du 29 décembre 1987 fixant les tarifs des cotisations d'accidents du travail des activités professionnelles relevant du régime général de la sécurité sociale — `JORFTEXT000000494988`
+- Arrêté du 31 décembre 1987 fixant la moyenne nationale de participation des communes aux dépenses légales d'aide sociale et de santé des départements — `JORFTEXT000000680540`
+- Arrêté du 31 décembre 1987 fixant le modèle de la déclaration annuelle des données sociales (DADS 1) et de la déclaration annuelle des données sociales simplifiée (DADS 1 simplifiée) communes à l'administration fiscale et à la sécurité sociale — `JORFTEXT000000846798`
+- Arrêté du 31 décembre 1987 fixant le modèle de la feuille de soins assurance maladie — `JORFTEXT000000846790`
+- Arrêté du 31 décembre 1987 pris en application de l'article 21 de la loi n° 85-1098 du 11 octobre 1985 et fixant la répartition du prélèvement à opérer sur la dotation générale de décentralisation de chaque département ou à défaut sur le produit de la fiscalité transférée pour compenser les charges nouvelles résultant des transferts de compétences — `JORFTEXT000000296988`
+
+## 1988
+
+- Arrêté du 4 janvier 1988 fixant la valeur d'échange des titres de l'emprunt 7 p. 100 1973 remis en paiement des titres du Crédit local de France - C.A.E.C.L. S.A. — `JORFTEXT000000495699`
+- Arrêté du 4 janvier 1988 relatif aux loyers plafonds applicables aux logements construits à l'aide de primes ou de prêts spéciaux à la construction du Crédit foncier de France ou de la Caisse centrale de coopération économique — `JORFTEXT000000474778`
+- Arrêté du 5 janvier 1988 fixant la valeur de remboursement des obligations de l'emprunt d'Etat 7 p. 100 1973 (code Sicovam n° 131) et de la valeur du coupon du même emprunt mis en paiement en janvier 1988 — `JORFTEXT000000680757`
+- Arrêté du 5 janvier 1988 fixant la valeur du coupon à échéance du 25 janvier 1988 pour les obligations assimilables du Trésor à taux variable Janvier 1999 (code Sicovam n° 10249) — `JORFTEXT000000863971`
+- Arrêté du 5 janvier 1988 portant agrément de l'accord du 26 février 1987 relatif au régime de prévoyance des salariés temporaires des entreprises de travail temporaire — `JORFTEXT000000296984`
+- Arrêté du 5 janvier 1988 portant agrément de l'avenant du 25 février 1986 à l'accord du 4 février 1983 relatif à l'abaissement de l'âge de la retraite — `JORFTEXT000000846791`
+- Arrêté du 6 janvier 1988 modifiant l'arrêté du 12 octobre 1983 fixant la liste et les conditions d'étiquetage et d'emballage des peintures, vernis, encres d'imprimerie, colles et produits connexes — `JORFTEXT000000656942`
+- Arrêté du 6 janvier 1988 portant nomination de deux commissaires du Gouvernement auprès de la section spécialisée de l'association pour la gestion des informations sur le risque automobile créée pour l'application de l'article 26 de la loi n° 85-677 du 5 juillet 1985 tendant à l'amélioration de la situation des victimes d'accidents de la circulation et à l'accélération des procédures d'indemnisation — `JORFTEXT000000660358`
+- Arrêté du 6 janvier 1988 relatif à la rémunération des fonctionnaires de l'Etat chargés, accessoirement à leur activité principale, des fonctions de secrétaire administratif des syndicats de communes et des associations syndicales de propriétaires — `JORFTEXT000000660379`
+- Arrêté du 7 décembre 1987 relatif au jugement des comptes de certaines catégories d'établissements publics nationaux — `JORFTEXT000000664255`
+- Arrêté du 7 janvier 1988 fixant la limite de paiement par remise de titres ainsi que la valeur de reprise de l'emprunt d'Etat 7 p. 100 1973 (code Sicovam n° 131) pour l'émission d'obligations assimilables du Trésor de la série Janvier 1988 — `JORFTEXT000000495710`
+- Arrêté du 11 janvier 1988 fixant les conditions dans lesquelles les établissements d'enseignement public peuvent être habilités par le recteur à mettre en oeuvre le contrôle continu pour tout ou partie des formations qu'ils dispensent — `JORFTEXT000000680766`
+- Arrêté du 12 janvier 1988 fixant le classement de cours d'eau, canaux et plans d'eau en deux catégories — `JORFTEXT000000840839`
+- Arrêté du 12 janvier 1988 portant majoration des plafonds de prêts aidés par l'Etat pour la construction de logements en accession à la propriété dans le cas de l'attribution aux bâtiments d'habitation d'un label haute performance énergétique ou d'un label solaire — `JORFTEXT000000843650`
+- Arrêté du 13 janvier 1988 fixant les conditions de rémunération des membres de la commission médicale centrale et des commissions médicales académiques compétentes en matière d'aptitude ou d'inaptitude des candidats aux concours d'enseignant d'éducation physique et sportive de l'Etat — `JORFTEXT000000843625`
+- Arrêté du 13 janvier 1988 portant attribution d'une aide exceptionnelle aux producteurs de maïs victimes de la tempête des 15 et 16 octobre 1987 — `JORFTEXT000000664253`
+- Arrêté du 14 janvier 1988 fixant les règles d'équivalence des fonctions prévues par les articles 26 et 48 du décret n° 83-1260 du 30 décembre 1983 fixant les dispositions statutaires communes aux corps de fonctionnaires des établissements publics scientifiques et technologiques avec celles des directeurs et chargés de recherche du développement durable — `JORFTEXT000000296548`
+- Arrêté du 15 janvier 1988 portant constitution, organisation et implantation des unités d'hébergement — `JORFTEXT000000843651`
+- Arrêté du 15 janvier 1988 relatif à l'informatisation de l'annuaire téléphonique du ministère de la culture et de la communication — `LEGITEXT000006071284`
+- Arrêté du 18 janvier 1988 portant création d'un comité permanent d'orientation des boursiers — `LEGITEXT000006071028`
+- Arrêté du 18 janvier 1988 relatif à l'émission des obligations assimilables du Trésor de la série Janvier 1988 — `JORFTEXT000000660132`
+- Arrêté du 19 janvier 1988 fixant les modalités de la privatisation de la société Matra — `JORFTEXT000000660134`
+- Arrêté du 19 janvier 1988 fixant les valeurs d'échange des titres d'emprunt remis en paiement des actions Matra cédées par l'Etat par offre publique de vente du 20 janvier 1988 — `JORFTEXT000000660135`
+- Arrêté du 19 janvier 1988 relatif aux conditions de fonctionnement des écoles paramédicales — `JORFTEXT000000844111`
+- Arrêté du 20 janvier 1988 concernant la constatation des prix des beurres — `JORFTEXT000000294315`
+- Arrêté du 20 janvier 1988 relatif aux perceptions forfaitaires prévues par la loi n° 66-1010 du 28 décembre 1966 relative à l'usure, aux prêts d'argent et à certaines opérations de démarchage et de publicité — `JORFTEXT000000843639`
+- Arrêté du 20 janvier 1988 relatif à l'organisation de la commission de toxicovigilance — `JORFTEXT000000294594`
+- Arrêté du 21 janvier 1988 autorisant la création à la préfecture de la Haute-Corse d'un fichier automatisé des électeurs — `LEGITEXT000006071283`
+- Arrêté du 21 janvier 1988 portant création du Conseil supérieur des archives — `JORFTEXT000000844354`
+- Arrêté du 22 janvier 1988 instituant une commission de dérogation prévue aux articles 31 et 32 du décret n° 87-796 du 29 septembre 1987 relatif aux services de radiodiffusion sonore et de télévision distribués par câble — `JORFTEXT000000844355`
+- Arrêté du 25 janvier 1988 autorisant la création au sein des services de l'Etat dans le département d'un fichier automatisé de gestion des demandes d'aides publiques déposées par les entreprises — `JORFTEXT000000656967`
+- Arrêté du 25 janvier 1988 portant délégation permanente de pouvoirs aux recteurs d'académie en matière de gestion des directeurs académiques des services de l'éducation nationale agissants sur délégation du recteur d'académie et des inspecteurs principaux de l'enseignement technique — `JORFTEXT000000475276`
+- Arrêté du 28 janvier 1988 modifiant l'arrêté du 7 novembre 1985 modifié portant délégation de pouvoirs en matière de gestion de certains personnels des services extérieurs du ministère de l'éducation nationale — `JORFTEXT000000475758`
+- Arrêté du 26 janvier 1988 fixant le taux annuel de l'indemnité forfaitaire pour sujétions spéciales attribuée aux personnels d'enseignement général, technique et professionnel du second degré relevant du ministère de l'éducation nationale et exerçant dans des classes destinées aux enfants et adolescents déficients et inadaptés — `JORFTEXT000000471493`
+- Arrêté du 26 janvier 1988 fixant les branches d'activité professionnelle des corps d'ingénieurs et de personnels techniques de l'Institut français de recherche pour l'exploitation de la mer — `JORFTEXT000000473220`
+- Arrêté du 26 janvier 1988 portant application des articles D. 322-13 et D. 322-14 du code du travail — `JORFTEXT000000844593`
+- Arrêté du 26 janvier 1988 pris pour l'application de l'article 242-0P de l'annexe II au code général des impôts — `JORFTEXT000000840613`
+- Arrêté du 26 janvier 1988 relatif au recrutement et à la rémunération des vacataires enseignants dans les écoles d'architecture — `JORFTEXT000000296990`
+- Arrêté du 26 janvier 1988 relatif aux conditions des prêts de consolidation consentis aux rapatriés — `JORFTEXT000000296059`
+- Arrêté du 26 janvier 1988 relatif aux établissements agréés pour la cure de désintoxication prévue aux articles L. 355-16 et L. 355-19 du code de la santé publique — `JORFTEXT000000290554`
+- Arrêté du 26 janvier 1988 relatif à la conclusion d'un marché d'étude d'un prototype expérimental de fichier photographique signalétique — `JORFTEXT000000475771`
+- Arrêté du 27 janvier 1988 autorisant la création d'un fichier automatisé de gestion des premières demandes de permis de conduire — `JORFTEXT000000840587`
+- Arrêté du 27 janvier 1988 portant homologation d'un règlement de la Commission des opérations de bourse — `LEGITEXT000006073436`
+- Arrêté du 28 janvier 1988 fixant les modalités de la mise en oeuvre d'un traitement automatisé d'informations nominatives relatives à la gestion administrative des personnels de la police nationale — `JORFTEXT000000475780`
+- Arrêté du 29 janvier 1988 portant abrogation de textes relatifs aux brevets, licences et qualifications de pilotes non professionnels de l'aéronautique civile — `JORFTEXT000000664031`
+- Arrêté du 29 janvier 1988 relatif aux tarifs du remorquage portuaire — `JORFTEXT000000475770`
+- Arrêté du 29 janvier 1988 relatif à l'emploi d'esters polyglycériques d'acides gras (E 475) dans certains produits de pâtisserie — `JORFTEXT000000662587`
+- Arrêté du 29 janvier 1988 relatif à la fixation des tarifs d'un service téléphonique à accès rapide " Star direct " entre la France métropolitaine et les Etats-Unis d'Amérique — `JORFTEXT000000475280`
+- Arrêté du 1 février 1988 relatif à la révision des pensions des agents retraités des réseaux de chemins de fer secondaires d'intérêt général, des chemins de fer d'intérêt local et des tramways — `JORFTEXT000000290549`
+- Arrêté du 2 février 1988 autorisant l'automatisation de l'instruction des demandes d'aide de l'Etat dans le cadre de la mise en oeuvre des dispositions législatives et réglementaires prévoyant des indemnisations, allocations, subventions et secours en faveur des anciens membres des formations supplétives en Algérie — `JORFTEXT000000471723`
+- Arrêté du 2 février 1988 modifiant l'arrêté du 11 août 1986 relatif au traitement des gardes nationaux de la chasse et de la faune sauvage — `JORFTEXT000000846326`
+- Arrêté du 2 février 1988 modifiant l'arrêté du 23 janvier 1986 modifié fixant pour 1986 le montant d'acomptes à divers régimes de sécurité sociale — `JORFTEXT000000291267`
+- Arrêté du 2 février 1988 portant adaptation, au système harmonisé de désignation et de codification des marchandises, de la liste des produits repris aux articles 50 undecies et 50 duodecies de l'annexe IV au code général des impôts dont l'importation dans les départements de la Guadeloupe, de la Martinique et de la Réunion peut avoir lieu en franchise de la taxe sur la valeur ajoutée — `JORFTEXT000000474350`
+- Arrêté du 2 février 1988 relatif aux modèles de déclaration de création, de modification de situation et de cessation d'activité des entreprises — `JORFTEXT000000475520`
+- Arrêté du 3 février 1988 fixant la valeur du coupon à échéance du 12 mars 1989 pour les obligations de la 2e tranche à taux révisable et à option d'échange de l'emprunt d'Etat Mars 1984 — `JORFTEXT000000840366`
+- Arrêté du 3 février 1988 fixant la valeur du coupon à échéance du 21 février 1989 pour les obligations de la 2e tranche à taux révisable et à option d'échange de l'emprunt d'Etat Février 1985 — `JORFTEXT000000840367`
+- Arrêté du 3 février 1988 pris en application de l'article 3 du décret n° 88-113 du 3 février 1988 portant création d'un fonds d'action sociale à la caisse autonome mutuelle de retraites des agents des chemins de fer secondaires d'intérêt général, des chemins de fer d'intérêt local et des tramways — `JORFTEXT000000844589`
+- Arrêté du 3 février 1988 relatif aux autorisations et aux procédures de dépôt et d'approbation des programmes des services aériens réguliers interrégionaux entre Etats membres de la Communauté économique européenne — `JORFTEXT000000841550`
+- Arrêté du 3 février 1988 relatif aux procédures d'approbation des tarifs des services aériens réguliers entre Etats membres de la Communauté économique européenne — `JORFTEXT000000663069`
+- Arrêté du 5 février 1988 relatif à l'agrément de production des constructeurs de produits aéronautiques — `JORFTEXT000000294094`
+- Arrêté du 8 février 1988 portant autorisation d'un traitement automatisé relatif à la gestion des réseaux de vidéocommunications — `JORFTEXT000000864206`
+- Arrêté du 9 février 1988 fixant le modèle de registre de déclaration des accidents bénins défini à l'article 1163 du code rural — `JORFTEXT000000291781`
+- Arrêté du 9 février 1988 fixant le régime d'indemnisation des membres de la Commission nationale et des commissions régionales de conciliation de la marine marchande — `JORFTEXT000000296278`
+- Arrêté du 9 février 1988 fixant le taux de la taxe intérieure de consommation applicable au supercarburant, à l'essence, au gazole et au fioul domestique — `JORFTEXT000000475054`
+- Arrêté du 9 février 1988 relatif au registre du commerce et des sociétés — `JORFTEXT000000291022`
+- Arrêté du 9 février 1988 relatif à l'emploi du sorbitol (E 420) et des polyphosphates (E 450) dans une pulpe obtenue à partir de chair de poisson et les préparations élaborées à partir de cette pulpe — `JORFTEXT000000840850`
+- Arrêté du 10 février 1988 portant création d'une Commission nationale consultative de la communauté tzigane de France — `JORFTEXT000000475539`
+- Arrêté du 10 février 1988 relatif aux commissions régionales de défense économique — `JORFTEXT000000291026`
+- Arrêté du 10 février 1988 relatif à l'émission des obligations assimilables du Trésor de la série Février 1988 — `JORFTEXT000000291025`
+- Arrêté du 11 février 1988 modifiant l'arrêté du 19 janvier 1988 fixant les modalités de la privatisation de la société Matra — `LEGITEXT000006070665`
+- Arrêté du 11 février 1988 portant abrogation de l'arrêté du 26 mai 1976 relatif à la commission chargée du contrôle et de la révision des dictionnaires de spécialités pharmaceutiques — `JORFTEXT000000680980`
+- Arrêté du 11 février 1988 relatif aux conditions de réduction des demandes d'actions de la société Matra présentées par les salariés et anciens salariés — `JORFTEXT000000474818`
+- Arrêté du 12 février 1988 fixant le montant des droits à compensation des départements et de la collectivité territoriale de Mayotte en matière de fonctionnement des bibliothèques centrales de prêt — `JORFTEXT000000844614`
+- Arrêté du 12 février 1988 portant création d'un traitement informatisé de constitution et de mise à jour d'un fichier des établissements publics nationaux et autres organismes dotés d'un agent comptable — `JORFTEXT000000472193`
+- Arrêté du 12 février 1988 portant création de traitements informatisés d'aide à la gestion administrative et comptable des services extérieurs du Trésor (A.G.A.C. 4) — `JORFTEXT000000864209`
+- Arrêté du 15 février 1988 fixant la liste des établissements publics autres que les établissements publics à caractère scientifique, culturel et professionnel dans lesquels sont instituées des commissions de spécialistes — `JORFTEXT000000662353`
+- Arrêté du 15 février 1988 fixant les conditions d'inscription sur les listes électorales et les modalités des élections de représentants des maîtres de conférences, maîtres-assistants et chefs de travaux dans les commissions de spécialistes — `JORFTEXT000000291038`
+- Arrêté du 15 février 1988 modifiant l'arrêté du 30 juillet 1987 portant réaménagement des taxes des services postaux applicables dans le service intérieur de la collectivité territoriale de Saint-Pierre-et-Miquelon — `LEGITEXT000006071285`
+- Arrêté du 15 février 1989 fixant le taux de l'indemnité de technicité instituée en faveur de certains personnels en fonctions à la direction générale de l'aviation civile et à la direction de la météorologie nationale — `JORFTEXT000000326370`
+- Arrêté du 16 février 1988 portant ouverture d'un service de messagerie dénommé Mestel et fixation de sa tarification — `JORFTEXT000000297267`
+- Arrêté du 16 février 1988 relatif à l'approbation de modifications de l'instruction interministérielle sur la signalisation routière — `JORFTEXT000000847022`
+- Arrêté du 16 février 1988 relatif à la fixation des tarifs des actes et consultations externes hospitaliers — `JORFTEXT000000296521`
+- Arrêté du 17 février 1988 fixant les conditions de construction, d'approbation et d'installation spécifiques aux taximètres électroniques — `JORFTEXT000000474348`
+- Arrêté du 17 février 1988 portant ouverture à titre expérimental du service " Télex Plus " et fixation de sa tarification — `JORFTEXT000000472192`
+- Arrêté du 18 février 1988 relatif à la terminologie du sport — `JORFTEXT000000846564`
+- Arrêté du 19 février 1988 fixant les indications codées qui désignent conventionnellement l'année de fabrication sur des récipients et emballages renfermant des conserves, des semi-conserves et des laits de conserve partiellement ou totalement déshydratés destinés à l'alimentation humaine, fabriqués en 1988 — `JORFTEXT000000475795`
+- Arrêté du 19 février 1988 modifié créant le diplôme de directeur d'établissement d'éducation adaptée et spécialisée — `JORFTEXT000000474347`
+- Arrêté du 19 février 1988 relatif aux commissions régionales des qualifications — `JORFTEXT000000321836`
+- Arrêté du 19 février 1988 relatif à l'échelonnement indiciaire applicable aux personnels de direction des établissements d'hospitalisation publics, des maisons de retraite publiques et des hospices publics — `JORFTEXT000000475302`
+- Arrêté du 19 février 1988 relatif à la création du traitement automatisé dénommé " Compte-client courrier " — `JORFTEXT000000846319`
+- Arrêté du 19 février 1988 relatif à la rémunération des agents des services extérieurs de l'Etat et des établissements publics de l'Etat, hydrogéologues agréés en matière d'hygiène publique — `JORFTEXT000000847035`
+- Arrêté du 22 février 1988 complétant l'arrêté du 23 décembre 1987 relatif aux conditions d'admission dans les écoles préparant au diplôme d'Etat d'ergothérapeute, de laborantin d'analyses médicales, de manipulateur d'électroradiologie médicale, de masseur-kinésithérapeute, de pédicure-podologue et de psychomotricien. — `JORFTEXT000000296770`
+- Arrêté du 22 février 1988 modifiant l'arrêté du 16 décembre 1987 portant autorisation d'établissement et d'exploitation d'un service de radiotéléphonie publique — `JORFTEXT000000294346`
+- Arrêté du 22 février 1988 portant fixation de nouveaux régimes de tarification Kiosque télématique applicables aux services d'informations professionnelles — `JORFTEXT000000472998`
+- Arrêté du 23 février 1988 modifiant l'arrêté du 21 août 1980 relatif aux visites techniques des véhicules des entreprises de transports sanitaires agréées et des véhicules des services publics effectuant des transports sanitaires. — `JORFTEXT000000663542`
+- Arrêté du 23 février 1988 relatif aux prêts à moyen terme spéciaux — `JORFTEXT000000841546`
+- Arrêté du 24 février 1988 fixant le montant de la subvention de fonctionnement versée par l'Etat aux associations et organismes responsables d'établissements d'enseignement agricole privés relevant de l'article 4 de la loi n° 84-1285 du 31 décembre 1984 — `JORFTEXT000000843882`
+- Arrêté du 24 février 1988 relatif à l'exercice des fonctions de médecin inspecteur du travail en Polynésie française — `JORFTEXT000000296523`
+- Arrêté du 24 février 1988 relatif à la délivrance d'un document d'approbation pour des équipements destinés à être montés sur les aéronefs civils — `JORFTEXT000000662129`
+- Arrêté du 25 février 1988 fixant les conditions d'équivalence totale ou partielle du certificat d'aptitude au professorat de l'enseignement des jeunes sourds — `JORFTEXT000000847038`
+- Arrêté du 25 février 1988 fixant les modalités de la mutualisation de la Caisse nationale de crédit agricole — `JORFTEXT000000841522`
+- Arrêté du 25 février 1988 portant extension aux territoires d'outre-mer de l'arrêté du 8 décembre 1987 relatif aux procédures générales de circulation aérienne pour l'utilisation des aérodromes par les aéronefs — `JORFTEXT000000660622`
+- Arrêté du 26 février 1988 modifiant l'arrêté du 13 mars 1979 modifié relatif aux caractéristiques techniques et aux prix des immeubles bâtis, acquis et améliorés avec l'aide de l'Etat pour y aménager des logements en accession à la propriété — `JORFTEXT000000297468`
+- Arrêté du 26 février 1988 modifiant l'arrêté du 21 mars 1978 modifié relatif aux caractéristiques techniques et aux prix des logements-foyers à usage locatif bénéficiant de subventions ou de prêts aidés par l'Etat — `JORFTEXT000000472439`
+- Arrêté du 26 février 1988 modifiant l'arrêté du 24 février 1978 relatif aux caractéristiques techniques et aux prix de revient des immeubles bâtis, améliorés ou acquis et améliorés avec l'aide de l'Etat pour y aménager des logements locatifs — `JORFTEXT000000843647`
+- Arrêté du 26 février 1988 modifiant l'arrêté du 26 mars 1985 relatif aux caractéristiques techniques et aux prix des logements neufs en accession à la propriété financés au moyen de prêts aidés par l'Etat — `JORFTEXT000000664272`
+- Arrêté du 26 février 1988 modifiant l'arrêté du 26 mars 1985 relatif aux caractéristiques techniques et aux prix des logements neufs à usage locatif bénéficiant de subventions ou de prêts aidés par l'Etat — `JORFTEXT000000297467`
+- Arrêté du 26 février 1988 modifiant les arrêtés relatifs aux prix témoins des logements améliorés ou acquis et améliorés à usage locatif ou en accession à la propriété bénéficiant de subventions ou de prêts aidés par l'Etat — `JORFTEXT000000841095`
+- Arrêté du 26 février 1988 modifiant les arrêtés relatifs aux prix témoins des logements à usage locatif, des logements en accession à la propriété et des logements-foyers à usage locatif bénéficiant de subventions ou de prêts aidés par l'Etat — `JORFTEXT000000294100`
+- Arrêté du 26 février 1988 portant constitution d'une commission d'examen des offres de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000664033`
+- Arrêté du 29 février 1988 portant création à la préfecture de police d'un fichier informatisé des infractions — `JORFTEXT000000663791`
+- Arrêté du 29 février 1988 relatif aux vidéomusiques pris en application des dispositions des articles 2, 7 bis et 9 du décret du 6 février 1986 modifié relatif au soutien financier de l'Etat à l'industrie des programmes audiovisuels — `JORFTEXT000000660635`
+- Arrêté du 2 mars 1988 modifiant l'arrêté du 21 août 1980 modifié relatif à la construction, à l'approbation de modèles, à l'installation et à la vérification primitive des taximètres — `JORFTEXT000000843401`
+- Arrêté du 2 mars 1988 portant abrogation de divers textes relatifs aux brevets, licences et qualifications du personnel navigant de l'aéronautique civile — `JORFTEXT000000479941`
+- Arrêté du 2 mars 1988 portant règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués — `JORFTEXT000000663555`
+- Arrêté du 3 mars 1988 fixant le modèle des marques distinctives attestant la qualification artisanale — `JORFTEXT000000847027`
+- Arrêté du 4 mars 1988 fixant la liste des emplois de directeur général des centres hospitaliers régionaux ayant accès à l'échelon fonctionnel prévu à l'article 2 du décret 88-163 du 19 février 1988 — `JORFTEXT000000664027`
+- Arrêté du 4 mars 1988 portant approbation de la convention nationale des infirmiers — `JORFTEXT000000843889`
+- Arrêté du 7 mars 1988 portant agrément de la convention du 26 janvier 1988 relative aux programmes d'insertion locale — `JORFTEXT000000663785`
+- Arrêté du 7 mars 1988 portant relèvement des seuils de production du relevé détaillé des frais généraux — `JORFTEXT000000472204`
+- Arrêté du 8 mars 1988 modifiant l'arrêté du 14 mars 1986 portant organisation de la direction de la sécurité et de la circulation routières — `JORFTEXT000000657142`
+- Arrêté du 9 mars 1988 relatif à l'émission des obligations assimilables du Trésor de la série Mars 1988 — `JORFTEXT000000663787`
+- Arrêté du 9 mars 1988 fixant les caractéristiques de la nouvelle pièce de 10 F — `JORFTEXT000000477762`
+- Arrêté du 9 mars 1988 relatif au remboursement anticipé de l'emprunt 4 1/2 p. 100 1973 à capital garanti — `JORFTEXT000000846818`
+- Arrêté du 10 mars 1988 modifiant l'arrêté du 17 mars 1987 fixant les modalités de recrutement dans les classes préparatoires et les sections des techniciens supérieurs des établissements publics d'enseignement relevant du ministère de l'agriculture (formation initiale) — `JORFTEXT000000294339`
+- Arrêté du 10 mars 1988 relatif à l'organisation et au fonctionnement de la commission d'intégration créée en application du décret n° 86-1233 du 28 novembre 1986 — `JORFTEXT000000843658`
+- Arrêté du 10 mars 1988 relatif à la mise en place de la Juridiction disciplinaire nationale prévue par l'article 22 du décret n° 84-135 du 24 février 1984 portant statut des personnels enseignants et hospitaliers des centres hospitaliers et universitaires — `JORFTEXT000000472440`
+- Arrêté du 11 mars 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments sanitaires et sociaux — `JORFTEXT000000476262`
+- Arrêté du 14 mars 1988 fixant le montant de la contribution annuelle pouvant être versée par les employeurs pour s'acquitter de l'obligation d'emploi des travailleurs handicapés, des mutilés de guerre et assimilés — `JORFTEXT000000843659`
+- Arrêté du 14 mars 1988 relatif à la taxe de stockage et à la taxe destinée au budget annexe des prestations sociales agricoles en matière d'importation et d'exportation de céréales et produits dérivés — `JORFTEXT000000657217`
+- Arrêté du 15 mars 1988 relatif à l'emploi des sorbates de calcium et de potassium sur les papiers d'emballage de certains fromages frais — `JORFTEXT000000664274`
+- Arrêté du 15 mars 1988 relatif à l'homologation d'un contrat type d'intégration pour la production de volailles de chair à façon — `JORFTEXT000000472683`
+- Arrêté du 15 mars 1988 relatif à la mise en place du système automatisé d'exploitation des déclarations de récolte de vin — `JORFTEXT000000296549`
+- Arrêté du 16 mars 1988 relatif aux subventions du fonds forestier national pour le reboisement, l'équipement et la protection de la forêt — `JORFTEXT000000847046`
+- Arrêté du 17 mars 1988 autorisant la création d'un système automatisé d'information sur les retraites — `JORFTEXT000000844125`
+- Arrêté du 17 mars 1988 fixant les modalités d'organisation de l'examen professionnel d'accès au grade d'attaché principal territorial — `JORFTEXT000000844123`
+- Arrêté du 17 mars 1988 fixant les modèles de contrats de fournitures, de sous-traitance ou de prestations de services devant être utilisés par les employeurs, les ateliers protégés, les centres de distribution de travail à domicile ou les centres d'aide par le travail dans le cadre de l'exonération partielle de l'obligation d'emploi des travailleurs handicapés, des mutilés de guerre et assimilés — `JORFTEXT000000660130`
+- Arrêté du 17 mars 1988 portant reclassement en échelle de solde n° 2 des sergents et sergents-chefs retraités à l'échelle de solde n° 1 à compter du 1er janvier 1951 jusqu'au 31 décembre 1975 — `JORFTEXT000000297489`
+- Arrêté du 17 mars 1988 relatif aux prix et aux marges des produits et aux prix des prestations de services inscrits au tarif interministériel des prestations sanitaires — `JORFTEXT000000664277`
+- Arrêté du 18 mars 1988 portant homologation de règlements du comité de la réglementation bancaire — `JORFTEXT000000473223`
+- Arrêté du 18 mars 1988 relatif aux indemnités susceptibles d'être allouées aux rapporteurs occasionnels du Conseil de la concurrence — `JORFTEXT000000297470`
+- Arrêté du 21 mars 1988 complétant l'arrêté du 3 novembre 1986 relatif aux prélèvements de sang — `JORFTEXT000000660145`
+- Arrêté du 21 mars 1988 fixant les modèles d'imprimés relatifs à la déclaration d'accident du travail agricole — `JORFTEXT000000680560`
+- Arrêté du 21 mars 1988 portant agrément d'un accord sur l'indemnisation du chômage partiel dans les industries chimiques — `JORFTEXT000000844139`
+- Arrêté du 21 mars 1988 portant relèvement des seuils de production du relevé détaillé des frais généraux — `JORFTEXT000000844368`
+- Arrêté du 22 mars 1988 modifiant l'arrêté du 10 décembre 1981, modifié par l'arrêté du 23 décembre 1986 et portant application au ministère des P.T.T. (à l'exception de Télédiffusion de France) de l'article 6 de la loi n° 78-753 du 17 juillet 1978 modifiée portant diverses mesures d'amélioration des relations entre l'administration et le public et diverses dispositions d'ordre administratif, social et fiscal — `JORFTEXT000000478737`
+- Arrêté du 23 mars 1988 relatif à la mise en application du système de fabrication et de gestion informatisée des cartes nationales d'identité — `JORFTEXT000000294330`
+- Arrêté du 25 mars 1988 portant homologation du circuit du Bugatti au Mans — `JORFTEXT000000844615`
+- Arrêté du 25 mars 1988 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents d'une mine de fer de Lorraine titulaires de rentes d'accidents du travail ou de maladies professionnelles — `JORFTEXT000000297252`
+- Arrêté du 25 mars 1988 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des mines de fer de Lorraine — `JORFTEXT000000840614`
+- Arrêté du 28 mars 1988 fixant la liste des aérodromes non classés en catégories A, B ou C devant être dotés d'un plan d'exposition au bruit — `JORFTEXT000000294351`
+- Arrêté du 28 mars 1988 portant homologation d'une modification au règlement général du M.A.T.I.F — `JORFTEXT000000660389`
+- Arrêté du 29 mars 1988 relatif aux modalités de dépôt de candidature pour la nomination aux fonctions de chef de service dans les établissements d'hospitalisation publics visés aux titres II et III du décret n° 88-225 du 10 mars 1988 — `JORFTEXT000000476990`
+- Arrêté du 30 mars 1988 relatif aux mesures de publicité des prix applicables dans les départements d'outre-mer et à Saint-Pierre-et-Miquelon — `JORFTEXT000000657445`
+- Arrêté du 31 mars 1988 autorisant la création d'un traitement informatisé: procédé d'examen et de recherche des changements d'évaluation des propriétés bâties et non bâties (Perceval) — `JORFTEXT000000322289`
+- Arrêté du 31 mars 1988 constatant la mutualisation de la Caisse nationale de crédit agricole — `JORFTEXT000000844379`
+- Arrêté du 31 mars 1988 relatif au régime indemnitaire du personnel susceptible d'être utilisé par le ministre délégué auprès du ministre de l'équipement, du logement, de l'aménagement du territoire et des transports, chargé de l'environnement — `JORFTEXT000000297485`
+- Arrêté du 31 mars 1988 relatif aux mesures techniques relatives à la recherche de la brucellose bovine et caprine en vue des opérations de rédhibition — `JORFTEXT000000840630`
+- Arrêté du 1 avril 1988 pris pour l'application de l'article 1er du décret n° 88-255 du 15 mars 1988 modifiant les modalités de remboursement de la taxe sur la valeur ajoutée aux assujettis établis hors de la Communauté économique européenne \*CEE\* — `JORFTEXT000000840619`
+- Arrêté du 5 avril 1988 modifiant l'arrêté du 29 juillet 1977 modifié relatif aux prêts aidés par l'Etat pour la construction de logements en accession à la propriété — `JORFTEXT000000663078`
+- Arrêté du 5 avril 1988 portant révision de pension des aspirants, des adjudants-chefs et des militaires d'un grade assimilé retraités avant le 1er janvier 1951 — `JORFTEXT000000846587`
+- Arrêté du 5 avril 1988 relatif aux solutions techniques pour maisons individuelles et aux méthodes de calcul des coefficients de déperditions thermiques, de besoins de chauffage et de performance thermique globale des logements — `JORFTEXT000000500521`
+- Arrêté du 5 avril 1988 relatif aux équipements et aux caractéristiques thermiques des bâtiments d'habitation — `JORFTEXT000000322499`
+- Arrêté du 5 avril 1988 relatif à l'habilitation à diriger des recherches en sciences — `JORFTEXT000000840386`
+- Arrêté du 5 avril 1988 relatif à l'informatisation de la gestion de la situation des personnels navigants techniques et commerciaux des compagnies aériennes françaises sur le plan du contrôle technique — `JORFTEXT000000841328`
+- Arrêté du 5 avril 1988 relatif à l'organisation et à l'indemnisation des services de garde dans les hôpitaux publics autres que les hôpitaux locaux — `JORFTEXT000000474808`
+- Arrêté du 5 avril 1988 relatif à la durée du travail et au repos hebdomadaire des personnels civils travaillant pour le compte de la défense et dans les établissements de l'Etat en Polynésie française dont la nomenclature est fixée par le décret n° 87-1007 du 17 décembre 1987 — `JORFTEXT000000840843`
+- Arrêté du 6 avril 1988 relatif au contrôle des connaissances prévu à l'article 3 du décret n° 86-1195 du 21 novembre 1986 fixant les catégories de personnes habilitées à effectuer des actes professionnels en ergothérapie — `JORFTEXT000000662842`
+- Arrêté du 7 avril 1988 relatif au Bureau des ressources génétiques — `JORFTEXT000000664292`
+- Arrêté du 29 avril 1988 portant organisation du troisième cycle de médecine générale — `JORFTEXT000000662359`
+- Arrêté du 8 avril 1988 fixant la date et les conditions dans lesquelles sera exécutée une application pilote en vue du prochain recensement général de la population — `JORFTEXT000000662355`
+- Arrêté du 8 avril 1988 fixant les conditions de l'achèvement de la liquidation du Centre mondial Informatique et ressource humaine — `JORFTEXT000000841348`
+- Arrêté du 8 avril 1988 fixant les unités de production concernées par le recensement général de l'agriculture en 1988 — `JORFTEXT000000657218`
+- Arrêté du 8 avril 1988 instituant auprès du ministre de la coopération un comité des bourses d'excellence — `JORFTEXT000000841108`
+- Arrêté du 8 avril 1988 relatif aux conditions de fonctionnement des commissions de spécialistes — `JORFTEXT000000297741`
+- Arrêté du 11 avril 1988 fixant les correspondances entre les emplois de la fonction publique territoriale et les emplois de la fonction publique hospitalière pour l'application du décret n° 88-347 du 11 avril 1988 — `JORFTEXT000000657138`
+- Arrêté du 11 avril 1988 portant agrément d'un avenant à l'accord national interprofessionnel du 19 juin 1985 sur l'indemnisation complémentaire du chômage partiel dans la coopération agricole — `JORFTEXT000000846335`
+- Arrêté du 12 avril 1988 PORTANT DELEGATION PERMANENTE DE POUVOIR AUX DIRECTEURS ACADEMIQUES DES SERVICES DE L'EDUCATION NATIONALE AGISSANTS SUR DELEGATION DU RECTEUR D'ACADEMIE,POUR PRONONCER LES DECISIONS RELATIVES A LA GESTION DES INSTITUTEURS — `JORFTEXT000000476757`
+- Arrêté du 12 avril 1988 déterminant les laboratoires d'analyses de biologie médicale et les catégories de personnes auxquels est réservée l'exécution des actes de diagnostic prénatal — `JORFTEXT000000477814`
+- Arrêté du 12 avril 1988 portant approbation de la convention nationale des sages-femmes — `JORFTEXT000000846345`
+- Arrêté du 13 avril 1988 portant création d'un conseil scientifique au sein des établissements publics d'enseignement supérieur relevant du ministère de l'agriculture — `JORFTEXT000000663550`
+- Arrêté du 13 avril 1988 portant extension du règlement du pari mutuel — `JORFTEXT000000846566`
+- Arrêté du 13 avril 1988 relatif aux bénéficiaires d'une dérogation à l'obligation d'assurance — `JORFTEXT000000476756`
+- Arrêté du 13 avril 1988 relatif aux tarifs des transports effectués en ambulances automobiles par les entreprises privées non agréées — `JORFTEXT000000843426`
+- Arrêté du 13 avril 1988 relatif aux tarifs des transports effectués par des véhicules sanitaires terrestres privés agréés — `JORFTEXT000000291712`
+- Arrêté du 13 avril 1988 relatif aux élections des membres des conseils scientifiques au sein des établissements publics d'enseignement supérieur relevant du ministère de l'agriculture — `JORFTEXT000000680771`
+- Arrêté du 13 avril 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments autres que les bâtiments d'habitation, les bâtiments à usage d'enseignement, les bâtiments à usage de bureaux ou de commerce, les bâtiments sanitaires et sociaux, les bâtiments à usage sportif, les bâtiments à usage d'hôtellerie, les bâtiments à usage industriel et les bâtiments à usage agricole — `JORFTEXT000000840841`
+- Arrêté du 13 avril 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments à usage d'hôtellerie — `JORFTEXT000000297481`
+- Arrêté du 13 avril 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments à usage de bureaux ou de commerce — `JORFTEXT000000476263`
+- Arrêté du 13 avril 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments à usage industriel — `JORFTEXT000000297482`
+- Arrêté du 13 avril 1988 relatif à l'indemnisation des administrateurs de la Caisse nationale de l'assurance maladie des travailleurs salariés, de la Caisse nationale des allocations familiales, de la Caisse nationale d'assurance vieillesse des travailleurs salariés et de l'Agence centrale des organismes de sécurité sociale — `JORFTEXT000000294593`
+- Arrêté du 13 avril 1988 relatif à l'indemnisation des administrateurs des organismes de sécurité sociale du régime général — `JORFTEXT000000841563`
+- Arrêté du 13 avril 1988 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin — `JORFTEXT000000498491`
+- Arrêté du 13 avril 1988 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin titulaires de pensions d'invalidité professionnelle — `JORFTEXT000000680768`
+- Arrêté du 13 avril 1988 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin titulaires de rentes d'accidents du travail ou de maladies professionnelles — `JORFTEXT000000680769`
+- Arrêté du 13 avril 1988 relatif à l'émission des obligations assimilables du Trésor de la série Avril 1988 — `JORFTEXT000000297483`
+- Arrêté du 13 avril 1988 relatif à la représentation française à la Commission internationale pour le service international de recherches (archives d'Arolsen) — `JORFTEXT000000844381`
+- Arrêté du 13 avril 1988 relatif à une concentration dans le secteur du sucre — `LEGITEXT000006074994`
+- Arrêté du 14 avril 1988 désignant les autorités et organismes français habilités à délivrer les attestations, demandes et documents visés à l'article 3 du décret n° 88-122 du 5 février 1988 — `JORFTEXT000000297001`
+- Arrêté du 14 avril 1988 modifiant l'arrêté du 14 mars 1986 portant organisation de la direction des affaires économiques et internationales — `JORFTEXT000000662111`
+- Arrêté du 14 avril 1988 portant organisation du conseil scientifique des risques majeurs — `JORFTEXT000000841756`
+- Arrêté du 14 avril 1988 relatif à la création du traitement automatisé d'informations nominatives dont l'objet est l'information des bénéficiaires de permis de construire sur la mise en place de boîtes aux lettres normalisées — `JORFTEXT000000478232`
+- Arrêté du 14 avril 1988 relatif à la création du traitement automatisé d'informations nominatives dont l'objet est le traitement comptable et le suivi statistique des erreurs de caisse constatées dans les bureaux de poste — `LEGITEXT000006071286`
+- Arrêté du 14 avril 1988 relatif à la création du traitement automatisé dont l'objet est le suivi des caractéristiques des tournées de distribution — `JORFTEXT000000842123`
+- Arrêté du 18 avril 1988 portant agrément d'une convention et du règlement qui y est annexé concernant l'assurance conversion — `JORFTEXT000000663564`
+- Arrêté du 18 avril 1988 portant agrément de la convention du 26 février 1988 relative à l'assurance chômage et du règlement annexé à cette convention — `JORFTEXT000000291041`
+- Arrêté du 18 avril 1988 portant autorisation d'un traitement automatisé d'informations nominatives relatif au service Minitélex — `JORFTEXT000000296538`
+- Arrêté du 18 avril 1988 portant autorisation d'un traitement automatisé relatif à l'identification de la ligne appelante dans le réseau numérique à intégration de services ouvert dans le département des Côtes-du-Nord — `JORFTEXT000000846828`
+- Arrêté du 18 avril 1988 portant création d'un traitement automatisé de dépôt de télégramme par minitel au service télégraphique — `JORFTEXT000000846829`
+- Arrêté du 18 avril 1988 relatif au montant maximum de la rémunération concernant les titres au porteur identifiable — `JORFTEXT000000297755`
+- Arrêté du 18 avril 1988 relatif au plafonnement des frais de gestion du compte unique visé à l'article 45 de la loi de finances rectificative pour 1986 — `JORFTEXT000000296788`
+- Arrêté du 18 avril 1988 relatif aux prêts à long terme des caisses de crédit agricole mutuel pour l'hydraulique — `JORFTEXT000000663074`
+- Arrêté du 18 avril 1988 relatif à l'organisation d'une sous-direction de la direction générale des douanes et droits indirects — `JORFTEXT000000841093`
+- Arrêté du 19 avril 1988 relatif à la liste des espèces végétales protégées en région Poitou-Charentes complétant la liste nationale — `JORFTEXT000000663820`
+- Arrêté du 20 avril 1988 modifiant l'arrêté du 9 mai 1986 modifié relatif aux orientations générales de l'action sanitaire et sociale des caisses du régime d'assurance maladie et maternité des travailleurs non salariés des professions non agricoles — `JORFTEXT000000477512`
+- Arrêté du 20 avril 1988 portant approbation de l'avenant n° 3 à la convention nationale des orthoptistes — `JORFTEXT000000478736`
+- Arrêté du 21 avril 1988 portant homologation de deux règlements de la Commission des opérations de bourse — `JORFTEXT000000841575`
+- Arrêté du 22 avril 1988 modifiant l'arrêté du 5 avril 1988 relatif à l'habilitation à diriger des recherches en sciences — `JORFTEXT000000846577`
+- Arrêté du 22 avril 1988 portant révision de pension de certains officiers mariniers ayant accompli des services en sous-marins et retraités avant le 1er janvier 1951 — `JORFTEXT000000873267`
+- Arrêté du 22 avril 1988 relatif au montant des frais annuels de scolarité exigés des candidats au diplôme d'Etat de sage-femme — `JORFTEXT000000296320`
+- Arrêté du 22 avril 1988 relatif à la fixation et à la révision de la grille indiciaire des emplois de rédacteur, adjoint technique, inspecteur de salubrité — `JORFTEXT000000843425`
+- Arrêté du 25 avril 1988 pris pour l'application de l'article R. 233-104-1 du code du travail et relatif à l'information sur le bruit émis par les machines et appareils — `JORFTEXT000000843652`
+- Arrêté du 26 avril 1988 fixant le modèle 1987 de déclaration de ressources à remplir par les bénéficiaires de certaines allocations à caractère familial ou social — `JORFTEXT000000844389`
+- Arrêté du 26 avril 1988 portant création d'un comité administratif pour la coordination de l'action du ministère de l'éducation nationale et du ministère chargé de la santé dans le domaine des politiques préventives et de promotion de la santé dans le domaine des enfants et des adolescents — `JORFTEXT000000479223`
+- Arrêté du 26 avril 1988 relatif aux conditions générales de délivrance et d'emploi des préparations destinées à la lutte contre les souris et les rats (rats noirs et surmulots) — `JORFTEXT000000843918`
+- Arrêté du 26 avril 1988 relatif à la désignation des laboratoires agréés par la direction générale de la concurrence, de la consommation et de la répression des fraudes pour procéder aux analyses relatives aux interventions communautaires de soutien des marchés concernant les produits visés à l'article 1er du règlement C.E.E. du 16 mars 1987 modifié portant organisation commune de marché — `JORFTEXT000000479452`
+- Arrêté du 27 avril 1988 fixant l'organisation des sous-directions et divisions de la direction de l'administration générale, du personnel et du budget — `JORFTEXT000000478491`
+- Arrêté du 27 avril 1988 fixant les modalités du contrôle financier sur l'observatoire de la Côte d'Azur — `JORFTEXT000000480434`
+- Arrêté du 27 avril 1988 modifiant l'arrêté du 6 novembre 1970 relatif aux écoles de cadres de sages-femmes et à la délivrance du certificat Cadre sage-femme — `JORFTEXT000000664048`
+- Arrêté du 27 avril 1988 modifiant temporairement certaines dispositions de l'arrêté du 30 mai 1969 modifié relatif aux modalités de fonctionnement du régime de la masse d'habillement — `JORFTEXT000000844136`
+- Arrêté du 28 avril 1988 fixant une assiette forfaitaire pour les cotisations de sécurité sociale dues pour les salariés agricoles employés à titre occasionnel dans les départements d'outre-mer — `JORFTEXT000000498485`
+- Arrêté du 28 avril 1988 modifiant l'arrêté du 28 novembre 1986 portant organisation et attributions de la direction de la sécurité civile — `JORFTEXT000000843908`
+- Arrêté du 28 avril 1988 relatif au comité d'histoire de la poste et des télécommunications — `JORFTEXT000000322301`
+- Arrêté du 29 avril 1988 fixant la réglementation et la liste des capacités de médecine — `JORFTEXT000000844143`
+- Arrêté du 29 avril 1988 fixant la réglementation et la liste des diplômes d'études spécialisées complémentaires de biologie médicale — `JORFTEXT000000844144`
+- Arrêté du 29 avril 1988 portant revalorisation des indemnités journalières dues au titre de l'assurance maladie et de la réparation des accidents du travail et des maladies professionnelles — `JORFTEXT000000664515`
+- Arrêté du 29 avril 1988 relatif aux actes d'anatomie et de cytologie pathologiques pratiqués par les médecins spécialistes qualifiés en dehors des laboratoires d'analyses de biologie médicale — `JORFTEXT000000847045`
+- Arrêté du 30 avril 1988 pris pour l'application en 1988 de l'article 95 de la loi n° 83-8 du 7 janvier 1983 relative à la répartition des compétences entre les communes, les départements, les régions et l'Etat — `JORFTEXT000000844386`
+- Arrêté du 2 mai 1988 fixant le modèle 1987 de déclaration de ressources à remplir par les bénéficiaires de certaines allocations à caractère familial ou social — `JORFTEXT000000322302`
+- Arrêté du 2 mai 1988 fixant le taux de la cotisation à l'assurance volontaire invalidité parentale — `JORFTEXT000000478735`
+- Arrêté du 2 mai 1988 fixant les modalités de recrutement des agents techniques de bureau de la police nationale — `JORFTEXT000000663819`
+- Arrêté du 2 mai 1988 portant application de l'article 2 du décret n° 85-378 du 27 mars 1985 relatif à la formation professionnelle maritime — `JORFTEXT000000291521`
+- Arrêté du 3 mai 1988 portant autorisation d'un traitement informatisé d'informations nominatives relatif à la messagerie électronique Mestel — `JORFTEXT000000479950`
+- Arrêté du 3 mai 1988 relatif au classement et à l'échelonnement indiciaire de certains grades et emplois des personnels des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000000498713`
+- Arrêté du 4 mai 1988 fixant les modalités de recrutement, le régime de rémunération et de déroulement de carrière des agents régis par le décret n° 88-541 du 4 mai 1988 relatif à certains agents sur contrat des services à caractère industriel ou commercial du ministère de la défense — `JORFTEXT000000664068`
+- Arrêté du 4 mai 1988 portant application de l'article 11 (2°) du décret n° 87-788 du 28 septembre 1987 relatif aux assistants des hôpitaux, et relatif aux conditions dans lesquelles les assistants des hôpitaux et les assistants associés peuvent être indemnisés pour leur collaboration au service de gardes et d'astreintes — `JORFTEXT000000663825`
+- Arrêté du 4 mai 1988 portant mise en application obligatoire de normes — `JORFTEXT000000291519`
+- Arrêté du 4 mai 1988 portant modification des seuils d'examen des marchés par la commission des marchés de génie civil — `JORFTEXT000000296296`
+- Arrêté du 4 mai 1988 relatif aux conditions dans lesquelles les assistants des hôpitaux peuvent participer aux jurys de concours et à la formation des personnels des établissements hospitaliers — `JORFTEXT000000844619`
+- Arrêté du 4 mai 1988 relatif aux indemnités perçues par les assistants des hôpitaux participant à l'enseignement et à la formation des personnels des établissements hospitaliers et aux jurys de concours — `JORFTEXT000000297239`
+- Arrêté du 4 mai 1988 relatif aux modalités de recrutement et de rémunération des agents sur contrat du ministère de la défense dans les services de la direction générale de l'armement qui n'ont pas un caractère industriel ou commercial — `JORFTEXT000000297026`
+- Arrêté du 4 mai 1988 relatif à l'octroi d'une aide au départ aux agriculteurs en difficulté appelés à cesser leur activité agricole — `JORFTEXT000000498494`
+- Arrêté du 4 mai 1988 relatif à la validation pour la retraite des services rendus en qualité d'agent vacataire de l'Institut national de recherche en informatique et en automatique — `JORFTEXT000000297014`
+- Arrêté du 6 mai 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments à usage d'enseignement — `JORFTEXT000000660152`
+- Arrêté du 5 mai 1988 fixant la liste des titres ou diplômes prévus au 2° de l'article 8 du décret n° 87-1110 du 30 décembre 1987 ainsi que les modalités d'organisation, la nature et le programme des épreuves des examens d'aptitude aux fonctions de dactylographe et de sténodactylographe — `JORFTEXT000000478980`
+- Arrêté du 5 mai 1988 relatif à l'organisation des concours d'internat donnant accès au troisième cycle spécialisé des études médicales à compter de l'année universitaire 1988-1989. — `JORFTEXT000000660147`
+- Arrêté du 5 mai 1988 relatif à la fixation des temps de séjour des professeurs enseignant à l'étranger — `JORFTEXT000000480196`
+- Arrêté du 6 mai 1988 fixant les modalités d'organisation, la nature et le programme des épreuves des examens professionnels pour l'accès aux grades de conducteur spécialisé de premier niveau, de conducteur spécialisé de second niveau et de chef de garage — `JORFTEXT000000479447`
+- Arrêté du 6 mai 1988 fixant les règles d'équivalence des fonctions prévues par les articles 26 et 48 du décret n° 83-1260 du 30 décembre 1983 fixant les dispositions statutaires communes aux corps de fonctionnaires des établissements publics scientifiques et technologiques avec celles de directeurs et chargés de recherche de l'Institut national de la recherche agronomique — `JORFTEXT000000291529`
+- Arrêté du 6 mai 1988 portant application des articles R. 623-2 à R. 623-9 relatif à l'organisation financière des régimes d'assurance vieillesse des travailleurs non salariés des professions non agricoles et du régime des avocats — `JORFTEXT000000843662`
+- Arrêté du 6 mai 1988 portant approbation de la convention relative à la cessation anticipée d'activité des médecins — `JORFTEXT000000843661`
+- Arrêté du 6 mai 1988 portant création d'un traitement automatisé relatif à l'utilisation de cartes bancaires à microprocesseur dans les publiphones — `JORFTEXT000000663350`
+- Arrêté du 6 mai 1988 portant création d'une commission administrative paritaire compétente à l'égard des professeurs de l'Ecole nationale supérieure d'arts et métiers — `JORFTEXT000000843435`
+- Arrêté du 6 mai 1988 portant organisation et attributions de la direction de l'espace rural et de la forêt — `JORFTEXT000000480182`
+- Arrêté du 6 mai 1988 portant utilisation des recettes de publicité de marques déposées auprès de la Régie française de publicité — `JORFTEXT000000663813`
+- Arrêté du 6 mai 1988 pris pour l'application des dispositions du décret n° 56-585 du 12 juin 1956 et relatif aux préparations et aux jurys de concours de recrutement dans les corps et grades de fonctionnaires de l'Institut national de recherche sur les transports et leur sécurité — `JORFTEXT000000844388`
+- Arrêté du 6 mai 1988 relatif au comité interministériel Sirène — `JORFTEXT000000843424`
+- Arrêté du 6 mai 1988 relatif au contrôle, avant la mise en circulation des véhicules automobiles, des émissions de gaz polluants et de particules polluantes provenant des moteurs à allumage par compression et des moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié, destinés à la propulsion de ces véhicules. — `JORFTEXT000000296781`
+- Arrêté du 6 mai 1988 relatif aux exigences en matière de carburant du moteur des véhicules automobiles — `JORFTEXT000000479716`
+- Arrêté du 6 mai 1988 relatif aux équipements et aux caractéristiques thermiques dans les bâtiments à usage sportif à l'exclusion des piscines et des patinoires — `JORFTEXT000000660153`
+- Arrêté du 6 mai 1988 relatif à la composition des commissions d'ouverture des plis concernant les marchés publics passés par les directions régionales de l'industrie et de la recherche — `JORFTEXT000000843665`
+- Arrêté du 6 mai 1988 relatif à la réception C.E.E. (Communauté économique européenne) des véhicules en ce qui concerne les émissions de gaz polluants provenant des moteurs Diesel destinés à la propulsion des véhicules — `JORFTEXT000000843916`
+- Arrêté du 6 mai 1988 relatif à la répartition du soutien financier de l'Etat à l'industrie des programmes audiovisuels — `JORFTEXT000000663811`
+- Arrêté du 6 mai 1988 relatif à la teneur maximale en formaldéhyde provenant de l'injection des mousses urée-formol dans les locaux à usage d'habitation ou destinés à une occupation humaine permanente ou semi-permanente — `JORFTEXT000000479694`
+- Arrêté du 7 mai 1988 fixant les modalités de rémunération des attachés temporaires d'enseignement et de recherche — `JORFTEXT000000296298`
+- Arrêté du 9 mai 1988 modifiant l'arrêté du 16 juillet 1986 relatif au taux nominal des prêts aidés à l'artisanat — `JORFTEXT000000844150`
+- Arrêté du 9 mai 1988 relatif au calcul des cotisations dues à la caisse d'assurance volontaire vieillesse des marins — `JORFTEXT000000297241`
+- Arrêté du 20 mai 1988 relatif à l'assiette des cotisations dues par les personnes visées à l'article 6 du décret n° 52-645 du 3 juin 1952 — `LEGITEXT000006073983`
+- Arrêté du 24 mai 1988 modifiant les arrêtés des 29 janvier 1985 et 27 mars 1987 fixant les dispositions relatives à la constitution de la banque de données Tabalo — `JORFTEXT000000294762`
+- Arrêté du 27 mai 1988 portant création d'un système de gestion automatisée de la section du sceau à la direction des affaires civiles et du sceau du ministère de la justice — `JORFTEXT000000662632`
+- Arrêté du 30 mai 1988 fixant la valeur de remboursement des obligations 4 1/2 p. 100 1973 à capital garanti — `JORFTEXT000000664300`
+- Arrêté du 30 mai 1988 fixant la valeur de reprise et de remboursement des titres de rentes amortissables 4,5 p. 100 1952 à capital garanti dont la souscription est réservée aux sociétés d'assurance et de capitalisation — `LEGITEXT000006069551`
+- Arrêté du 2 juin 1988 modifiant l'arrêté du 21 décembre 1979 relatif aux critères microbiologiques auxquels doivent satisfaire certaines denrées animales ou d'origine animale — `JORFTEXT000000499215`
+- Arrêté du 2 juin 1988 portant homologation du circuit des Vingt-Quatre Heures du Mans — `JORFTEXT000000476038`
+- Arrêté du 3 juin 1988 fixant les conditions d'accès aux examens des brevets de technicien supérieur des candidats préparés par les établissements d'enseignement à distance — `JORFTEXT000000660402`
+- Arrêté du 3 juin 1988 portant création d'un système informatique destiné à l'automatisation du grand-livre de la dette publique (traitement S.A.G.A.) \*SAGA\* — `JORFTEXT000000660405`
+- Arrêté du 6 juin 1988 fixant les modalités de constitution des jurys pour la délivrance de mentions complémentaires — `JORFTEXT000000295012`
+- Arrêté du 6 juin 1988 portant homologation du circuit de Chavy à La Châtre — `JORFTEXT000000476279`
+- Arrêté du 8 juin 1988 complétant les dispositions de l'arrêté du 11 mars 1987, fixant le niveau de vote des crédits dans les établissements hospitaliers publics. — `JORFTEXT000000318379`
+- Arrêté du 9 juin 1988 fixant les caractéristiques des aliments lactés diététiques pour nourrissons et des aliments de régime destinés aux enfants du premier âge (moins de quatre mois) dont la vente au détail et toute délivrance au public sont réservées aux pharmaciens par l'article L. 512 du code de la santé publique — `JORFTEXT000000476503`
+- Arrêté du 9 juin 1988 pris pour l'application de l'article R. 322-1 (4°) du code du travail relatif à la mise en oeuvre des contrats de formation conversion — `JORFTEXT000000660648`
+- Arrêté du 9 juin 1988 pris pour l'application de l'article R. 322-1 (4°) du code du travail relatif à la mise en oeuvre des contrats de formation interne à la sidérurgie — `JORFTEXT000000295496`
+- Arrêté du 10 juin 1988 pris pour l'application de l'article R. 322-1 (4°) du code du travail — `JORFTEXT000000660644`
+- Arrêté du 13 juin 1988 portant agrément de l'avenant du 25 avril 1988 au règlement annexé à la convention du 26 février 1988 relative à l'assurance chômage — `JORFTEXT000000499207`
+- Arrêté du 14 juin 1988 modifiant l'arrêté du 25 janvier 1985 relatif à la composition, à l'organisation et au fonctionnement de la Commission statutaire nationale compétente pour les praticiens hospitaliers et fixant une procédure particulière pour des élections à la section Radiologie et la section Pharmacie — `JORFTEXT000000300067`
+- Arrêté du 17 juin 1988 relatif à la rémunération des commissaires du Gouvernement et rapporteurs des commissions régionales de la tarification sanitaire et sociale — `JORFTEXT000000476771`
+- Arrêté du 20 juin 1988 portant fixation de l'assiette forfaitaire des cotisations de sécurité sociale dues pour l'emploi rémunéré de certains élèves d'établissements de l'enseignement supérieur — `JORFTEXT000000318124`
+- Arrêté du 21 juin 1988 modifiant l'arrêté du 6 janvier 1977 réglementant le conditionnement des coquillages et fixant les modèles des imprimés et étiquettes devant accompagner les colis — `JORFTEXT000000683347`
+- Arrêté du 21 juin 1988 relatif aux conventions de conversion — `JORFTEXT000000689159`
+- Arrêté du 21 juin 1988 relatif à l'agrément des organisations de défense de consommateurs — `LEGITEXT000006074995`
+- Arrêté du 22 juin 1988 fixant la liste des sections du Comité national de la recherche scientifique et du Conseil national des universités compétentes pour proposer des personnalités en vue de leur nomination en qualité de membres du conseil scientifique de l'Ecole française d'Extrême-Orient — `JORFTEXT000000680985`
+- Arrêté du 22 juin 1988 fixant la liste des sections du Comité national de la recherche scientifique et du Conseil national des universités compétentes pour proposer des personnalités en vue de leur nomination en qualité de membres du conseil scientifique de l'Institut français d'archéologie orientale du Caire — `JORFTEXT000000498736`
+- Arrêté du 22 juin 1988 fixant le taux des cotisations d'assurances sociales à verser pour les assurés volontaires — `JORFTEXT000000318380`
+- Arrêté du 22 juin 1988 modifiant l'arrêté du 25 avril 1969 modifié fixant le taux et les modalités de versement de la cotisation d'assurance volontaire maladie et maternité dans les professions agricoles — `JORFTEXT000000873275`
+- Arrêté du 22 juin 1988 modifiant le taux de la cotisation prévue à l'article 53 du décret du 27 novembre 1946 modifié portant organisation de la sécurité sociale dans les mines — `JORFTEXT000000318381`
+- Arrêté du 22 juin 1988 portant aménagement des cotisations versées à la caisse générale de prévoyance par les pensionnés de l'Etablissement national des invalides de la marine — `JORFTEXT000000873501`
+- Arrêté du 22 juin 1988 portant extension de garantie du risque de responsabilité civile en matière de circulation de certains véhicules terrestres à moteur — `JORFTEXT000000846351`
+- Arrêté du 22 juin 1988 portant répartition entre le personnel en activité de service, d'une part, et le service ou l'exploitation, d'autre part, de la cotisation d'assurances sociales due au titre de l'emploi des salariés bénéficiaires du statut national du personnel des industries électriques et gazières — `JORFTEXT000000499205`
+- Arrêté du 22 juin 1988 relatif aux brigades départementales de garderie du Conseil supérieur de la pêche — `LEGITEXT000006074911`
+- Arrêté du 22 juin 1988 relatif à la codification de textes concernant les assurances — `JORFTEXT000000873740`
+- Arrêté du 22 juin 1988 relatif à la taxe intérieure de consommation applicable à l'alcool éthylique contenu dans le supercarburant et l'essence — `JORFTEXT000000842350`
+- Arrêté du 4 juillet 1988 relatif à la commission de synthèse et de prospective en radiocommunications — `JORFTEXT000000688917`
+- Arrêté du 4 juillet 1988 relatif à la mise en oeuvre d'un traitement automatisé permettant l'analyse des acquis scolaires des mineurs et des jeunes majeurs protégés dont la scolarité est assurée dans les établissements de l'éducation surveillée — `JORFTEXT000000871075`
+- Arrêté du 8 juillet 1988 relatif à la publicité des prix de vente des carburants — `JORFTEXT000000688923`
+- Arrêté du 12 juillet 1988 relatif à l'informatisation du suivi et du traitement des résultats des contrôles effectués sur l'ensemble du réseau autoroutier français — `JORFTEXT000000508715`
+- Arrêté du 18 juillet 1988 modifiant l'arrêté du 24 octobre 1984 fixant les modalités de la tarification individualisée du régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles — `JORFTEXT000000689618`
+- Arrêté du 19 juillet 1988 relatif à la liste des espèces végétales marines protégées — `JORFTEXT000000689850`
+- Arrêté du 22 juillet 1988 relatif au plan comptable notarial — `JORFTEXT000000870843`
+- Arrêté du 25 juillet 1988 AUTORISANT LA CREATION D'UN TRAITEMENT AUTOMATISE RELATIF A L'INFORMATISATION DES INSPECTIONS D'ASSIETTE ET DE DOCUMENTATION — `JORFTEXT000000505655`
+- Arrêté du 25 juillet 1988 autorisant la création d'un traitement automatisé de calcul des dégrèvements de taxe foncière sur les propriétés non bâties accordés en cas de pertes de récoltes — `JORFTEXT000000505654`
+- Arrêté du 26 juillet 1988 fixant le modèle de l'attestation de salaire pour le paiement des indemnités journalières maladie et maternité — `JORFTEXT000000689844`
+- Arrêté du 26 juillet 1988 relatif à l'enrichissement du vocabulaire de la télédétection aérospatiale — `JORFTEXT000000681929`
+- Arrêté du 27 juillet 1988 fixant le modèle d'avis d'information préalable à la consultation relative aux marchés négociés passés par l'Etat et par ses établissements publics autres que ceux à caractère industriel et commercial — `JORFTEXT000000689849`
+- Arrêté du 27 juillet 1988 portant tarification, à titre expérimental, des communications téléphoniques établies entre le réseau téléphonique général et le réseau Transpac à un débit de 9 600 bits par seconde — `JORFTEXT000000339858`
+- Arrêté du 27 juillet 1988 relatif au montant des engagements des mutuelles et des caisses autonomes mutualistes, au calcul des provisions techniques et des tarifs, au taux d'intérêt garanti et aux pénalités de rachat — `JORFTEXT000000339753`
+- Arrêté du 27 juillet 1988 relatif aux conditions d'importation et d'exportation de moyens de paiement — `LEGITEXT000006071999`
+- Arrêté du 27 juillet 1988 relatif à la déclaration prévue à l'article 41 (2°) du code des marchés publics — `JORFTEXT000000498982`
+- Arrêté du 27 juillet 1988 relatif à la réception européenne partielle des tracteurs en ce qui concerne les dispositifs de protection en cas de renversement ainsi que leur fixation sur le tracteur et l'homologation européenne de ces dispositifs — `JORFTEXT000000862854`
+- Arrêté du 28 juillet 1988 relatif à la réception européenne partielle des tracteurs agricoles et forestiers à roues en ce qui concerne l'espace de manoeuvre, les facilités d'accès au poste de conduite ainsi que les portes et les fenêtres — `JORFTEXT000000505883`
+- Arrêté du 29 juillet 1988 déterminant les personnes et les laboratoires d'analyses de biologie médicale auxquels est réservée l'exécution des examens biologiques nécessitant l'utilisation de radioéléments artificiels en sources non scellées et ne comportant pas l'administration au malade d'un radioélément — `JORFTEXT000000326613`
+- Arrêté du 29 juillet 1988 portant modification et extension des dispositions de l'arrêté du 4 avril 1984 relatif au règlement sur les marchés des organismes de sécurité sociale du régime général — `JORFTEXT000000505659`
+- Arrêté du 29 juillet 1988 relatif à l'émission des obligations assimilables du Trésor de la série Juillet 1988 — `JORFTEXT000000870842`
+- Arrêté du 1 août 1988 fixant le modèle de la demande de reconstitution de carrière des travailleurs privés d'emploi indemnisés — `JORFTEXT000000871087`
+- Arrêté du 1 août 1988 fixant le modèle de la demande de retraite de réversion — `JORFTEXT000000505651`
+- Arrêté du 1 août 1988 relatif à la liste des emplois correspondant à l'échelon fonctionnel des inspecteurs principaux de l'enseignement agricole — `JORFTEXT000000690070`
+- Arrêté du 1 août 1988 relatif à la liste indicative des maladies pouvant ouvrir droit à un congé de longue maladie pour les agents de la fonction publique hospitalière. — `JORFTEXT000000326872`
+- Arrêté du 2 août 1988 relatif au classement des marins embarqués à bord des navires de plaisance à utilisation collective — `JORFTEXT000000690069`
+- Arrêté du 3 août 1988 portant désignation des personnes responsables des marchés — `JORFTEXT000000871083`
+- Arrêté du 3 août 1988 relatif à l'organisation de la sous-direction des actions économiques, sociales et réglementaires et modifiant l'arrêté du 14 mars 1986 portant organisation de la direction des affaires économiques et internationales — `LEGITEXT000006071288`
+- Arrêté du 4 août 1988 modifiant l'arrêté du 29 octobre 1980 instituant une commission consultative des inventions des personnels du ministère de la défense — `JORFTEXT000000690777`
+- Arrêté du 4 août 1988 relatif à l'organisation de la sous-direction du soutien logistique de l'administration centrale et des réalisations informatiques et modifiant l'arrêté du 18 août 1986 portant organisation de la direction de l'administration générale — `JORFTEXT000000690093`
+- Arrêté du 5 août 1988 relatif à l'émission des obligations assimilables du Trésor de la série Août 1988 — `LEGITEXT000006069552`
+- Arrêté du 8 août 1988 portant création d'un traitement automatisé d'informations nominatives pour communiquer les résultats des concours de recrutement par Minitel — `LEGITEXT000006071287`
+- Arrêté du 8 août 1988 relatif à la convention signée entre l'Etat et les centres de formation pédagogique privés — `JORFTEXT000000871321`
+- Arrêté du 10 août 1988 fixant la composition des dossiers de création et de renouvellement de services autonomes de médecine du travail en agriculture — `JORFTEXT000000863309`
+- Arrêté du 10 août 1988 portant réaménagement des taxes applicables au paquet départemental à délai garanti — `JORFTEXT000000871320`
+- Arrêté du 10 août 1988 relatif au modèle de déclaration d'emploi à remplir par l'employeur en application de l'article 30 du décret n° 82-397 du 11 mai 1982 modifié relatif à l'organisation et au fonctionnement des services médicaux du travail en agriculture — `JORFTEXT000000863522`
+- Arrêté du 10 août 1988 relatif à l'informatisation des services du secrétariat d'Etat auprès du ministre d'Etat, ministre de l'éducation nationale, de la jeunesse et des sports, chargé de la jeunesse et des sports — `JORFTEXT000000319592`
+- Arrêté du 10 août 1988 relatif à la réception européenne partielle des tracteurs agricoles et forestiers à roues en ce qui concerne l'installation des sièges et l'homologation européenne des sièges de tracteur — `JORFTEXT000000326629`
+- Arrêté du 12 août 1988 relatif à l'homologation des pièges — `JORFTEXT000000327349`
+- Arrêté du 16 août 1988 portant abrogation du règlement des pharmaciens des sociétés de secours minières — `JORFTEXT000000690779`
+- Arrêté du 16 août 1988 portant transfert au régime de la sécurité sociale dans les mines de l'ensemble de la gestion du risque d'incapacité temporaire due à un accident du travail ou une maladie professionnelle — `JORFTEXT000000326873`
+- Arrêté du 17 août 1988 fixant les modalités du recrutement au titre de la liste d'aptitude spéciale parmi les ingénieurs des travaux du ministère de l'agriculture et de la forêt et les professeurs certifiés de l'enseignement agricole pour leur admission dans le corps des ingénieurs d'agronomie — `JORFTEXT000000681212`
+- Arrêté du 18 août 1988 fixant les programmes et les modalités de la formation préparatoire au diplôme d'Etat relatif aux fonctions d'animation. — `JORFTEXT000000318876`
+- Arrêté du 18 août 1988 modifiant l'arrêté du 4 mars 1986 relatif aux aides particulières en faveur de la modernisation — `JORFTEXT000000690567`
+- Arrêté du 19 août 1988 instituant une commission Justice pénale et droits de l'homme au ministère de la justice — `JORFTEXT000000690780`
+- Arrêté du 21 août 1988 portant agrément de la convention du 6 juillet 1988 relative à l'assurance chômage et du règlement annexé à cette convention — `JORFTEXT000000681730`
+- Arrêté du 22 août 1988 pris pour l'application de l'article 12 du décret n° 74-930 du 6 novembre 1974 modifié portant organisation de la tutelle d'Etat et de la curatelle d'Etat prévue à l'article 433 du code civil — `JORFTEXT000000863534`
+- Arrêté du 22 août 1988 relatif au comité des sciences de la Terre du Bureau des recherches géologiques et minières — `JORFTEXT000000317897`
+- Arrêté du 22 août 1988 relatif à la liquidation du Centre d'études des systèmes et des technologies avancées — `JORFTEXT000000498262`
+- Arrêté du 22 août 1988 relatif à la rémunération des médecins, vétérinaires et pharmaciens qui apportent leur concours à l'évaluation technique et scientifique du médicament — `JORFTEXT000000327113`
+- Arrêté du 23 août 1988 concernant l'encaissement des cotisations des URSSAF par titre interbancaire de paiement — `JORFTEXT000000863535`
+- Arrêté du 23 août 1988 relatif au dossier technique et financier à produire à l'appui d'une demande de conversion d'établissements d'hospitalisation privés — `JORFTEXT000000327114`
+- Arrêté du 23 août 1988 relatif au dossier technique et financier à produire à l'appui d'une demande de regroupement d'établissements d'hospitalisation privés — `JORFTEXT000000682221`
+- Arrêté du 25 août 1988 relatif à l'établissement de critères de pureté pour un agent conservateur — `JORFTEXT000000863537`
+- Arrêté du 30 août 1988 relatif à la couverture par les fédérations départementales des chasseurs des frais d'indemnisation des dommages du gibier — `JORFTEXT000000318881`
+- Arrêté du 30 août 1988 relatif à la formation préparant au certificat d'aptitude aux fonctions d'infirmier spécialisé en anesthésie-réanimation — `JORFTEXT000000681485`
+- Arrêté du 31 août 1988 organisant les modalités de fixation du cautionnement des comptables des établissements publics d'enseignement et de formation — `JORFTEXT000000298417`
+- Arrêté du 31 août 1988 portant fixation des taux de taxes à percevoir en 1988 pour alimenter le fonds commun des accidents du travail agricole — `JORFTEXT000000499234`
+- Arrêté du 31 août 1988 relatif au remboursement des frais occasionnés par les analyses des eaux destinées à l'alimentation humaine réalisées en application du décret n° 61-859 du 1er août 1961 — `JORFTEXT000000478982`
+- Arrêté du 6 septembre 1988 fixant la valeur du coupon à échéance du 19 septembre 1989 pour les obligations à taux variable Septembre 1983 (code Sicovam n° 4351) — `LEGITEXT000006069553`
+- Arrêté du 6 septembre 1988 portant suspension de la fabrication, de l'importation, de l'exportation, de la mise sur le marché et ordonnant le retrait de montres-bracelets comportant un briquet incorporé — `JORFTEXT000000681495`
+- Arrêté du 6 septembre 1988 relatif au rapport d'activité des consultations de dépistage anonyme et gratuit du virus de l'immunodéficience humaine — `JORFTEXT000000477020`
+- Arrêté du 6 septembre 1988 relatif à l'émission des obligations assimilables du Trésor de la série Septembre 1988 — `JORFTEXT000000863993`
+- Arrêté du 8 septembre 1988 fixant les bases de calcul de la contribution due par les communes en contrepartie des missions d'aide technique à la gestion communale qu'elles confient aux directions départementales de l'équipement — `JORFTEXT000000870381`
+- Arrêté du 12 septembre 1988 modifiant l'arrêté du 3 novembre 1986 relatif aux prélèvements de sang — `JORFTEXT000000681505`
+- Arrêté du 12 septembre 1988 relatif à la réception CEE (Communauté économique européenne) concernant certains éléments et caractéristiques des tracteurs agricoles ou forestiers à roues — `JORFTEXT000000319594`
+- Arrêté du 13 septembre 1988 relatif à l'évaluation continue des connaissances et des aptitudes acquises au cours des études préparatoires au diplôme d'Etat d'infirmier — `JORFTEXT000000864490`
+- Arrêté du 13 septembre 1988 relatif à la formation sanctionnée par le certificat d'aptitude aux fonctions d'infirmier de salle d'opération — `JORFTEXT000000318146`
+- Arrêté du 22 septembre 1988 portant homologation d'un règlement de la Commission des opérations de bourse — `JORFTEXT000000873522`
+- Arrêté du 16 septembre 1988 portant agrément de la convention du 6 juillet 1988 relative à l'aide conventionnelle à la réinsertion en faveur des travailleurs étrangers et du règlement annexé à cette convention — `JORFTEXT000000873297`
+- Arrêté du 20 septembre 1988 fixant le modèle d'avis d'information préalable à la consultation relative aux marchés négociés passés par les collectivités locales et par leurs établissements publics — `JORFTEXT000000844154`
+- Arrêté du 20 septembre 1988 portant création d'un modèle national de traitement automatisé d'informations nominatives réalisé par les centres d'information et d'orientation — `JORFTEXT000000680992`
+- Arrêté du 20 septembre 1988 relatif à la déclaration prévue à l'article 251 (2°) du code des marchés publics — `JORFTEXT000000844408`
+- Arrêté du 23 septembre 1988 fixant la contribution des différents régimes d'assurance maladie au financement des assurances sociales des étudiants pour l'exercice 1986 et les acomptes dus au titre de l'exercice 1988 — `LEGITEXT000006074012`
+- Arrêté du 23 septembre 1988 modifiant l'arrêté du 21 décembre 1987 relatif à la composition du dossier d'agrément des personnes effectuant des transports sanitaires terrestres et au contrôle des véhicules affectés aux transports sanitaires et l'arrêté du 22 février 1988 fixant les conditions demandées aux véhicules et aux installations matérielles affectés aux transports terrestres. — `JORFTEXT000000873968`
+- Arrêté du 28 septembre 1988 fixant la valeur du coupon à échéance du 8 octobre 1989 pour les obligations à taux variable Octobre 1984 de l'emprunt d'Etat Octobre 1984 (code Sicovam n° 10186) — `JORFTEXT000000688951`
+- Arrêté du 28 septembre 1988 fixant les conditions de l'achèvement de la liquidation de l'Agence de l'informatique — `JORFTEXT000000506130`
+- Arrêté du 28 septembre 1988 relatif aux dispositifs complémentaires de protection contre une utilisation non autorisée destinés aux véhicules — `JORFTEXT000000656977`
+- Arrêté du 28 septembre 1988 relatif à la validation pour la retraite des services rendus en qualité d'agent vacataire de l'Institut français de recherche scientifique pour le développement en coopération (O.R.S.T.O.M.) — `JORFTEXT000000873960`
+- Arrêté du 29 septembre 1988 déterminant les interrégions et les subdivisions prévues par le décret n° 88-321 du 7 avril 1988 fixant l'organisation du troisième cycle des études médicales — `JORFTEXT000000298667`
+- Arrêté du 30 septembre 1988 portant autorisation d'un traitement automatisé relatif à l'identification de la ligne appelante des abonnés au réseau numérique à intégration de services — `JORFTEXT000000318888`
+- Arrêté du 5 octobre 1988 fixant la valeur du coupon à échéance du 25 novembre 1989 pour les obligations à taux révisable des P.T.T. Novembre 1985 (code Sicovam n° 4353) — `JORFTEXT000000689168`
+- Arrêté du 5 octobre 1988 portant relèvement du montant des secours urgents et exceptionnels payés par la régie d'avances de l'administration centrale et du plafond de la régie d'avances — `LEGITEXT000006071289`
+- Arrêté du 6 octobre 1988 fixant les modalités du contrôle financier sur l'Université française du Pacifique — `JORFTEXT000000298659`
+- Arrêté du 6 octobre 1988 modifiant l'arrêté du 22 octobre 1984 relatif à l'attribution d'une indemnité journalière spéciale aux agents affectés dans les quartiers de sûreté des centres hospitaliers spécialisés en psychiatrie. — `JORFTEXT000000300886`
+- Arrêté du 7 octobre 1988 portant autorisation d'un traitement automatisé relatif à une messagerie électronique interne dénommée Télémap — `JORFTEXT000000300883`
+- Arrêté du 10 octobre 1988 fixant la procédure de demande de rachat de cotisations d'assurance vieillesse — `JORFTEXT000000505205`
+- Arrêté du 10 octobre 1988 modifiant l'arrêté du 3 juillet 1978 modifié relatif au calcul de l'aide personnalisée au logement — `JORFTEXT000000508500`
+- Arrêté du 10 octobre 1988 modifiant l'arrêté du 30 juin 1979 modifié relatif au calcul de l'aide personnalisée au logement attribuée aux personnes résidant dans un logement-foyer — `JORFTEXT000000873971`
+- Arrêté du 10 octobre 1988 relatif aux conditions particulières de délivrance et d'emploi du phosphure d'hydrogène pour la lutte contre la taupe — `LEGITEXT000006071429`
+- Arrêté du 10 octobre 1988 relatif à la cotisation due par les entreprises visées aux articles L. 731-1 et R. 731-1 du code du travail — `JORFTEXT000000846582`
+- Arrêté du 12 octobre 1988 fixant la liste des familles politiques du territoire de la Nouvelle-Calédonie autorisées à participer à la campagne radio-télévisée en vue du référendum du 6 novembre 1988 — `JORFTEXT000000508497`
+- Arrêté du 12 octobre 1988 fixant la liste des organisations politiques du territoire de la Nouvelle-Calédonie autorisées à participer, sur ce territoire, à la campagne en vue du référendum du 6 novembre 1988 — `JORFTEXT000000508498`
+- Arrêté du 12 octobre 1988 fixant la liste des organisations politiques habilitées à participer à la campagne en vue du référendum — `JORFTEXT000000508496`
+- Arrêté du 13 octobre 1988 fixant les modalités de calcul du résultat brut d'exploitation départemental par unité de travail agricole familial ainsi que le montant maximum des revenus non tirés d'activités professionnelles pour l'octroi des aides à l'installation aux jeunes agriculteurs — `JORFTEXT000000477217`
+- Arrêté du 14 octobre 1988 autorisant le traitement informatisé des données recueillies lors du recensement général de l'agriculture en 1988 — `JORFTEXT000000863084`
+- Arrêté du 14 octobre 1988 fixant le montant des droits d'inscription au concours d'entrée dans les écoles d'infirmiers et d'infirmières — `JORFTEXT000000301393`
+- Arrêté du 14 octobre 1988 portant organisation du service technique de l'urbanisme — `JORFTEXT000000689392`
+- Arrêté du 14 octobre 1988 relatif à l'homologation des produits antidérapants pour produits de marquage de chaussées — `JORFTEXT000000664468`
+- Arrêté du 17 octobre 1988 relatif à la formation des enquêteurs et des personnels en tenue de la police nationale visés à l'article 20 (5°) du code de procédure pénale et aux modalités de l'examen technique d'agent de police judiciaire — `JORFTEXT000000478248`
+- Arrêté du 18 octobre 1988 répartissant la compensation financière prévue par le premier alinéa de l'article 1er du décret n° 88-708 du 9 mai 1988 pris pour l'application de l'article 15 de la loi de programme n° 86-1383 du 31 décembre 1986 relative au développement des départements d'outre-mer, de Saint-Pierre-et-Miquelon et de Mayotte — `JORFTEXT000000656988`
+- Arrêté du 19 octobre 1988 portant agrément de l'avenant n° 1 du 8 septembre 1988 à la convention du 6 juillet 1988 relative à l'assurance chômage — `JORFTEXT000000478252`
+- Arrêté du 19 octobre 1988 portant agrément de l'avenant n° 2 du 8 septembre 1988 au règlement annexé à la convention du 6 juillet 1988 relative à l'assurance chômage — `JORFTEXT000000478253`
+- Arrêté du 20 octobre 1988 fixant l'organisation de l'Ecole nationale des techniciens de l'équipement — `JORFTEXT000000844636`
+- Arrêté du 21 octobre 1988 portant création d'un traitement automatisé d'informations nominatives réalisé à l'occasion du recensement général de la population de 1988 en Polynésie française — `JORFTEXT000000477018`
+- Arrêté du 21 octobre 1988 portant organisation de la direction des ports et de la navigation maritimes — `JORFTEXT000000656987`
+- Arrêté du 24 octobre 1988 portant homologation de règlements du Comité de la réglementation bancaire — `JORFTEXT000000657380`
+- Arrêté du 25 octobre 1988 fixant les mesures financières relatives à la lutte contre l'enzootie de rage des animaux sauvages — `JORFTEXT000000844151`
+- Arrêté du 25 octobre 1988 portant création du certificat de spécialisation de conducteur de machines de verrerie — `JORFTEXT000000301382`
+- Arrêté du 26 octobre 1988 relatif aux missions des services de médecine préventive et de promotion de la santé — `JORFTEXT000000298203`
+- Arrêté du 27 octobre 1988 relatif aux taxes perçues par l'Institut national de la propriété industrielle — `JORFTEXT000000871095`
+- Arrêté du 27 octobre 1988 relatif à la rémunération des rapporteurs auprès du conseil départemental de l'environnement et des risques sanitaires et technologiques — `JORFTEXT000000843668`
+- Arrêté du 28 octobre 1988 fixant le programme et le régime des examens pour l'obtention du brevet et de la licence de pilote de ligne Avion — `JORFTEXT000000690647`
+- Arrêté du 28 octobre 1988 relatif à la formation des tuteurs aux majeurs protégés — `JORFTEXT000000843450`
+- Arrêté du 2 novembre 1988 autorisant la participation des services de police à la gestion d'un traitement automatisé des chèques volés ou perdus (système D.M.C.V.) mis en oeuvre par la chambre de commerce et d'industrie de Dijon — `JORFTEXT000000844390`
+- Arrêté du 2 novembre 1988 fixant la limite de paiement par remise d'obligations renouvelables du Trésor et la valeur d'échange de ces titres pour l'émission d'obligations assimilables du Trésor de la série Novembre 1988 — `JORFTEXT000000662847`
+- Arrêté du 2 novembre 1988 pris en application du décret du 15 mai 1981 sur les aliments destinés à une alimentation particulière — `JORFTEXT000000505670`
+- Arrêté du 2 novembre 1988 relatif à la fixation du taux de prélèvement pour frais d'assiette et de perception de la taxe instituée au profit de l'Association nationale pour le développement agricole \*ANDA\* pour être versée au Fonds national de développement agricole \*ANDA\* — `JORFTEXT000000657228`
+- Arrêté du 3 novembre 1988 portant fixation à titre expérimental de la tarification applicable aux messages émis à destination d'un abonné au service Operator — `JORFTEXT000000478981`
+- Arrêté du 3 novembre 1988 relatif aux prix des soins et de l'hospitalisation afférents à l'interruption volontaire de grossesse — `LEGITEXT000006072860`
+- Arrêté du 4 novembre 1988 fixant la valeur du coupon à échéance du 15 décembre 1989 pour les obligations à taux révisable des P.T.T. Décembre 1986 (code Sicovam n° 10221) — `JORFTEXT000000478745`
+- Arrêté du 4 novembre 1988 portant homologation d'une modification au règlement général du marché à terme d'instruments financiers — `JORFTEXT000000297941`
+- Arrêté du 4 novembre 1988 relatif à la mission d'inspection générale exercée par le Conseil général des ponts et chaussées sur les activités des directions départementales de l'équipement — `JORFTEXT000000479219`
+- Arrêté du 15 novembre 1988 relatif à la définition des chapitres et articles du budget des offices publics d'habitations à loyer modéré et des offices publics d'aménagement et de construction (soumis aux règles de la comptabilité publique ou à celles des entreprises de commerce) — `JORFTEXT000000844643`
+- Arrêté du 8 novembre 1988 modifiant l'arrêté du 25 octobre 1983 fixant les modalités de rattachement ou de report des crédits budgétaires de la section d'investissement et de la section d'exploitation à la clôture d'un exercice. — `JORFTEXT000000480201`
+- Arrêté du 9 novembre 1988 fixant le modèle de l'insigne de la médaille d'honneur régionale, départementale et communale — `JORFTEXT000000479220`
+- Arrêté du 9 novembre 1988 relatif à l'emploi d'additifs dans des produits d'enrobage de denrées à base de viande — `JORFTEXT000000663325`
+- Arrêté du 15 novembre 1988 instituant au sein du Syndicat des transports parisiens un bureau d'adjudication et une commission d'ouverture des plis — `JORFTEXT000000479712`
+- Arrêté du 17 novembre 1988 relatif à l'application des dispositions du décret n° 56-585 du 12 juin 1956 modifié aux jurys de concours de recrutement dans les corps et grades de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000000479466`
+- Arrêté du 18 novembre 1988 relatif au montant de l'aide versée par hectare de terre retiré — `JORFTEXT000000479217`
+- Arrêté du 20 novembre 1988 relatif à l'indemnisation pour perte de temps de travail des présidents et des administrateurs de centres régionaux de la propriété forestière — `JORFTEXT000000840645`
+- Arrêté du 22 novembre 1988 relatif à l'informatisation de la gestion des autorisations de pratiquer des expériences sur les animaux — `JORFTEXT000000294550`
+- Arrêté du 23 novembre 1988 relatif à l'habilitation à diriger des recherches — `JORFTEXT000000298904`
+- Arrêté du 23 novembre 1988 relatif à la création, à la composition et au fonctionnement de la commission des marchés de la direction de la programmation, des affaires financières et immobilières — `JORFTEXT000000294772`
+- Arrêté du 24 novembre 1988 fixant le classement des cours d'eau, canaux et plans d'eau en deux catégories — `JORFTEXT000000873534`
+- Arrêté du 24 novembre 1988 relatif à l'informatisation des fiches par patient mises en place dans les secteurs de psychiatrie rattachés à un centre hospitalier participant à la lutte contre les maladies mentales — `JORFTEXT000000327352`
+- Arrêté du 24 novembre 1988 relatif à la création d'un traitement automatisé d'informations nominatives dénommé " M.A.R.S. " dont l'objet est l'archivage de spécimens de signatures en vue de leur vérification par les centres de chèques postaux — `JORFTEXT000000871340`
+- Arrêté du 25 novembre 1988 définissant la composition et les règles de fonctionnement de la commission instituée par le décret n° 88-1063 du 25 novembre 1988 relatif à l'utilisation du reliquat des fonds perçus au titre de la taxe parafiscale instituée pour l'atténuation des nuisances phoniques subies par les riverains des aérodromes d'Orly et Charles-de-Gaulle — `JORFTEXT000000298901`
+- Arrêté du 25 novembre 1988 relatif à l'informatisation des services du secrétariat d'Etat auprès du ministre d'Etat, ministre de l'éducation nationale, de la jeunesse et des sports, chargé de la jeunesse et des sports — `JORFTEXT000000704524`
+- Arrêté du 25 novembre 1988 relatif à la détermination des zones où pourront être effectuées les dépenses prévues par le décret n° 88-1063 du 25 novembre 1988 relatif à l'utilisation du reliquat des fonds perçus au titre de la taxe parafiscale instituée pour l'atténuation des nuisances phoniques subies par les riverains des aérodromes d'Orly et Charles-de-Gaulle ainsi que les limites et conditions de ces dépenses — `JORFTEXT000000479708`
+- Arrêté du 28 novembre 1988 fixant la date d'entrée en vigueur du décret n° 79-1134 du 19 décembre 1979 portant création d'un tribunal pour enfants à Saint-Pierre (collectivité territoriale de Saint-Pierre-et-Miquelon) — `JORFTEXT000000661305`
+- Arrêté du 28 novembre 1988 modifiant l'arrêté du 23 novembre 1982 relatif à la construction du matériel électrique utilisable dans les mines grisouteuses — `JORFTEXT000000840889`
+- Arrêté du 29 novembre 1988 relatif aux titres requis pour le recrutement des ingénieurs des établissements relevant de la loi 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière. — `JORFTEXT000000505907`
+- Arrêté du 29 novembre 1988 revalorisant les plafonds de loyer à prendre en considération pour le calcul des allocations de logement — `JORFTEXT000000479720`
+- Arrêté du 30 novembre 1988 fixant la limite de paiement par remise d'obligations renouvelables du Trésor et la valeur d'échange de ces titres pour l'émission d'obligations assimilables du Trésor de la série Décembre 1988 — `JORFTEXT000000479963`
+- Arrêté du 30 novembre 1988 fixant le montant de la prime spécifique à certains agents — `JORFTEXT000000661288`
+- Arrêté du 2 décembre 1988 fixant la valeur du coupon à échéance du 13 décembre 1989 pour les obligations à taux révisable Décembre 1997 (code Sicovam n° 10 192) — `JORFTEXT000000294548`
+- Arrêté du 2 décembre 1988 fixant les caractéristiques de la marque de conformité prévue aux articles R. 233-63 et R. 233-69 du code du travail et établissant les modèles de certificats de conformité prévus aux articles R. 233-62, R. 233-68 et R. 233-77 du code du travail — `JORFTEXT000000863083`
+- Arrêté du 2 décembre 1988 fixant les conditions de titres permettant l'accès au concours pour le recrutement des conseillers principaux d'éducation et au concours pour le recrutement des conseillers d'éducation des établissements d'enseignement agricole — `JORFTEXT000000480206`
+- Arrêté du 2 décembre 1988 relatif à l'aptitude physique et mentale du personnel navigant technique de l'aviation civile — `JORFTEXT000000667224`
+- Arrêté du 3 décembre 1988 relatif à la fixation et à la révision de la grille indiciaire de certains emplois communaux — `JORFTEXT000000318393`
+- Arrêté du 5 décembre 1988 portant révision du schéma directeur routier national — `JORFTEXT000000687302`
+- Arrêté du 5 décembre 1988 relatif à la contribution forfaitaire aux frais de restauration à l'Ecole nationale supérieure des techniques industrielles et des mines d'Alès — `JORFTEXT000000661303`
+- Arrêté du 5 décembre 1988 relatif à la contribution forfaitaire aux frais de restauration à l'Ecole nationale supérieure des techniques industrielles et des mines de Douai — `JORFTEXT000000840403`
+- Arrêté du 6 décembre 1988 pris en application de l'article R. 242-13 du code de la sécurité sociale — `JORFTEXT000000687057`
+- Arrêté du 6 décembre 1988 relatif aux conditions de financement de la rémunération des internes en médecine recrutés au titre du décret n° 87-221 du 27 mars 1987 fixant à titre transitoire les conditions d'accès à la filière de médecine spécialisée du troisième cycle des études médicales pour les médecins étrangers autres que les ressortissants d'Etats appartenant à la Communauté économique européenne ou de la Principauté d'Andorre — `JORFTEXT000000863560`
+- Arrêté du 7 décembre 1988 relatif aux modes d'alimentation des matériels électriques portatifs à main à l'intérieur des enceintes conductrices exiguës — `JORFTEXT000000684154`
+- Arrêté du 8 décembre 1988 fixant la liste des espèces de poissons protégées sur l'ensemble du territoire national — `JORFTEXT000000327373`
+- Arrêté du 8 décembre 1988 relatif aux dispositions assurant la mise hors de portée des parties actives au moyen d'obstacles dans les locaux et emplacements de travail autres que ceux à risques particuliers de choc électrique — `LEGITEXT000006072248`
+- Arrêté du 9 décembre 1988 fixant le fonctionnement des collèges de trois médecins prévus à l'article D. 461-6 du code de la sécurité sociale — `JORFTEXT000000871341`
+- Arrêté du 9 décembre 1988 fixant les dispositions particulières applicables à certains locaux ou emplacements de travail réservés à la production, la conversion ou la distribution de l'électricité — `LEGITEXT000006072249`
+- Arrêté du 12 décembre 1988 fixant le revenu cadastral plafond prévu à l'article 14 du décret n° 88-1111 du 12 décembre 1988 relatif à la détermination du revenu minimum d'insertion et à l'allocation du revenu minimum d'insertion et modifiant le code de la sécurité sociale (deuxième partie : Décrets en Conseil d'Etat) — `JORFTEXT000000326373`
+- Arrêté du 12 décembre 1988 fixant les dispositions particulières applicables aux installations de galvanoplastie et d'électrophorèse aux cellules d'électrolyse et aux fours électriques à arc — `JORFTEXT000000327851`
+- Arrêté du 12 décembre 1988 modifiant l'arrêté du 31 juillet 1975 fixant les conditions d'établissement, de délivrance et de validité des permis de conduire — `JORFTEXT000000327376`
+- Arrêté du 12 décembre 1988 relatif à l'informatisation des services du secrétariat d'Etat auprès du ministre d'Etat, ministre de l'éducation nationale, de la jeunesse et des sports, chargé de la jeunesse et des sports — `JORFTEXT000000498276`
+- Arrêté du 12 décembre 1988 relatif à la neutralisation de certaines prestations pour le calcul de l'allocation de revenu minimum d'insertion — `JORFTEXT000000687058`
+- Arrêté du 13 décembre 1988 fixant des dispositions particulières applicables à certains laboratoires, plates-formes d'essais et ateliers pilotes — `JORFTEXT000000506627`
+- Arrêté du 14 décembre 1988 fixant la moyenne nationale de participation des communes aux dépenses légales d'aide sociale et de santé des départements — `JORFTEXT000000327118`
+- Arrêté du 14 décembre 1988 fixant les conditions de délivrance de la licence sportive, catégorie Motocyclisme, mentionnée aux articles 2 et 3 du décret du 28 mars 1988 pris pour l'application du premier alinéa de l'article R. 123 du code de la route — `JORFTEXT000000319140`
+- Arrêté du 14 décembre 1988 relatif aux circuits électriques mis en oeuvre dans le soudage électrique à l'arc et par résistance et dans les techniques connexes — `JORFTEXT000000327852`
+- Arrêté du 15 décembre 1988 fixant les modalités pratiques de réalisation de mesures de protection contre les contacts indirects — `JORFTEXT000000327853`
+- Arrêté du 15 décembre 1988 relatif aux conditions de délivrance et d'emploi en agriculture de certains insecticides et nématicides du sol — `JORFTEXT000000499228`
+- Arrêté du 15 décembre 1988 relatif à l'application du plan comptable des clubs et équipes de prévention spécialisée — `LEGITEXT000006072859`
+- Arrêté du 16 décembre 1988 fixant les modalités pratiques de mise en oeuvre des mesures de protection contre les effets thermiques en service normal et en cas de surintensités — `JORFTEXT000000506628`
+- Arrêté du 19 décembre 1988 relatif aux conditions d'installation des matériels électriques sur les emplacements présentant des risques d'explosion — `JORFTEXT000000684376`
+- Arrêté du 20 décembre 1988 fixant la périodicité, l'objet et l'étendue des vérifications des installations électriques ainsi que le contenu des rapports relatifs auxdites vérifications — `JORFTEXT000000863775`
+- Arrêté du 20 décembre 1988 fixant les majorations destinées à couvrir les charges visées à l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles — `LEGITEXT000006074013`
+- Arrêté du 20 décembre 1988 fixant les tarifs des cotisations d'accidents du travail pour les exploitations minières et assimilées — `JORFTEXT000000683926`
+- Arrêté du 20 décembre 1988 portant attributions et organisation du service administratif de la météorologie — `LEGITEXT000006071290`
+- Arrêté du 20 décembre 1988 portant attributions et organisation du service des équipements et des techniques instrumentales de la météorologie — `JORFTEXT000000684162`
+- Arrêté du 20 décembre 1988 portant tarification, à titre expérimental, des communications établies entre le réseau numérique (R.N.I.S. - dénommé Numeris - canal B ou Transcom) et le réseau Transpac — `JORFTEXT000000683929`
+- Arrêté du 20 décembre 1988 relatif à une publication périodique de presse éditée par le service d'information et de relations publiques des armées — `JORFTEXT000000506623`
+- Arrêté du 21 décembre 1988 fixant le plafond de la participation des caisses primaires d'assurance maladie aux frais de séjour des assurés sociaux et de leurs ayants droit dans les stations de cure thermale — `JORFTEXT000000863319`
+- Arrêté du 21 décembre 1988 modifiant l'arrêté du 23 décembre 1987 portant fixation des cotisations forfaitaires d'assurance maladie des ministres des cultes et membres des congrégations religieuses — `JORFTEXT000000506372`
+- Arrêté du 21 décembre 1988 relatif aux hydrolysats de protéines dans la fabrication des aliments destinés à une alimentation particulière — `JORFTEXT000000318161`
+- Arrêté du 23 décembre 1988 relatif à la déconcentration de l'octroi, sur agrément, des allégements fiscaux en faveur de l'aménagement du territoire — `JORFTEXT000000864496`
+- Arrêté du 26 décembre 1988 fixant le montant du forfait journalier hospitalier prévu à l'article L. 174-4 du code de la sécurité sociale — `JORFTEXT000000506394`
+- Arrêté du 26 décembre 1988 fixant les modalités de calcul du taux de la cotisation due par certains employeurs en ce qui concerne les accidents du travail et les maladies professionnelles — `JORFTEXT000000506390`
+- Arrêté du 26 décembre 1988 relatif à la liste des espèces végétales protégées en région Guadeloupe — `JORFTEXT000000665001`
+- Arrêté du 26 décembre 1988 relatif à la liste des espèces végétales protégées en région Martinique — `JORFTEXT000000478998`
+- Arrêté du 26 décembre 1988 relatif à la mission d'inspection générale exercée par le conseil général des ponts et chaussées sur les activités des directions départementales de l'équipement — `JORFTEXT000000498768`
+- Arrêté du 27 décembre 1988 relatif au fonctionnement de la Commission nationale paritaire des pharmaciens-résidents en application de l'article 38 du décret n° 88-665 du 6 mai 1988 modifiant le décret n° 84-131 du 24 février 1984 portant statut des praticiens hospitaliers et rattachant les pharmaciens des hôpitaux au corps des praticiens hospitaliers — `JORFTEXT000000318168`
+- Arrêté du 27 décembre 1988 relatif à l'échelonnement indiciaire des lieutenants de sapeurs-pompiers professionnels — `JORFTEXT000000498516`
+- Arrêté du 28 décembre 1988 complétant l'arrêté du 23 juillet 1947 modifié et l'arrêté du 3 octobre 1985 fixant les conditions dans lesquelles des douches doivent être mises à la disposition du personnel effectuant des travaux insalubres ou salissants — `JORFTEXT000000318156`
+- Arrêté du 29 décembre 1988 fixant la valeur unitaire des objets qui peuvent être regroupés sur le registre d'objets mobiliers — `JORFTEXT000000684401`
+- Arrêté du 29 décembre 1988 modifiant le règlement des retraites de la Compagnie générale des eaux — `JORFTEXT000000684385`
+- Arrêté du 29 décembre 1988 relatif à la révision des pensions des agents retraités des réseaux de chemins de fer secondaires d'intérêt général, des chemins de fer d'intérêt local et des tramways — `JORFTEXT000000506869`
+- Arrêté du 29 décembre 1988 fixant la liste des actions des sociétés françaises traitées sur le marché hors cote des bourses de valeurs dont l'achat ou la vente sont à prendre en considération pour l'application du régime de détaxation — `JORFTEXT000000863784`
+- Arrêté du 30 décembre 1988 fixant le tarif de la taxe intérieure de consommation sur les produits pétroliers et assimilés — `JORFTEXT000000506872`
+- Arrêté du 30 décembre 1988 fixant le taux des cotisations d'assurances sociales à verser par les assurés volontaires — `JORFTEXT000000684386`
+- Arrêté du 30 décembre 1988 fixant le taux du prélèvement pour frais d'assiette et de perception opéré sur le produit du prélèvement social de 1 p. 100 assis sur le montant des revenus fonciers, des rentes viagères, des revenus des capitaux mobiliers, des plus-values affecté à la Caisse nationale d'assurance vieillesse des travailleurs salariés — `JORFTEXT000000498765`
+- Arrêté du 30 décembre 1988 portant application du décret n° 88-1226 du 30 décembre 1988 instituant une taxe parafiscale au profit de l'Institut français de recherche pour l'exploitation de la mer \*IFREMER\* et du comité interprofessionnel de la conchyliculture — `JORFTEXT000000863782`
+- Arrêté du 30 décembre 1988 portant rangement en 1re classe d'emplois de chef d'établissement. — `LEGITEXT000006073088`
+- Arrêté du 30 décembre 1988 portant rangement en 2e classe d'emplois de chef d'établissement. — `LEGITEXT000006073089`
+- Arrêté du 30 décembre 1988 relatif à l'attribution pour des bâtiments d'habitation d'un label haute performance énergétique et d'un label solaire — `JORFTEXT000000873773`
+
+## 1989
+
+- Arrêté du 2 janvier 1989 fixant les modalités de recrutement d'ingénieurs-élèves d'agronomie à l'Ecole nationale supérieure des sciences agronomiques appliquées — `JORFTEXT000000318662`
+- Arrêté du 3 janvier 1989 relatif au choix de la circonscription et de la discipline et à l'affectation des internes du troisième cycle de médecine spécialisée — `JORFTEXT000000704464`
+- Arrêté du 5 janvier 1989 portant délégation de pouvoirs du ministre de l'éducation nationale aux recteurs d'académie pour la nomination des assistants étrangers de langues vivantes. — `JORFTEXT000000318406`
+- Arrêté du 5 janvier 1989 relatif à l'emploi de l'acide benzoïque et ses sels de sodium et de potassium dans les arômes naturels et les mélanges d'arômes naturels et de synthèse destinés à la consommation humaine — `JORFTEXT000000874001`
+- Arrêté du 6 janvier 1989 fixant les titres requis pour le recrutement des professeurs certifiés par liste d'aptitude — `JORFTEXT000000704971`
+- Arrêté du 6 janvier 1989 relatif à la terminologie économique et financière — `JORFTEXT000000662155`
+- Arrêté du 9 janvier 1989 fixant les modalités de calcul des cotisations de sécurité sociale dues pour les acteurs de complément — `JORFTEXT000000873538`
+- Arrêté du 9 janvier 1989 fixant les modèles de fiche individuelle et de fiche familiale d'état civil — `LEGITEXT000006071291`
+- Arrêté du 10 janvier 1989 relatif à la formation des élèves instituteurs de la Polynésie française recrutés aux concours ouverts aux candidats justifiant de services en qualité d'instituteur suppléant — `JORFTEXT000000704625`
+- Arrêté du 10 janvier 1989 relatif à la rémunération des architectes-conseils de l'équipement — `JORFTEXT000000874004`
+- Arrêté du 10 janvier 1989 relatif à la rémunération des services publics de distributeurs d'eau — `JORFTEXT000000499010`
+- Arrêté du 10 janvier 1989 régissant les règles d'attribution des subventions du Fonds pour l'amélioration des conditions de travail — `JORFTEXT000000318403`
+- Arrêté du 11 janvier 1989 relatif à l'informatisation du fichier des changeurs manuels — `JORFTEXT000000841367`
+- Arrêté du 11 janvier 1989 relatif à la liste des additifs et produits autorisés pour la fabrication des boissons alcoolisées à base de raisin ou de pomme ainsi que des traitements dont elles peuvent faire l'objet — `JORFTEXT000000704737`
+- Arrêté du 12 janvier 1989 portant organisation de l'état-major de l'armée de l'air et des organismes directement subordonnés au chef d'état-major — `JORFTEXT000000873530`
+- Arrêté du 12 janvier 1989 relatif à la commission de recensement pour les élections au Conseil national de l'enseignement supérieur et de la recherche — `JORFTEXT000000873763`
+- Arrêté du 13 janvier 1989 fixant la composition de la Commission nationale technique des services d'incendie et de secours — `JORFTEXT000000319138`
+- Arrêté du 13 janvier 1989 modifiant l'arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaires des assurances sociales institué par le décret du 23 décembre 1970 modifié — `JORFTEXT000000318891`
+- Arrêté du 13 janvier 1989 relatif aux modalités d'organisation des élections des membres des commissions administratives des services départementaux d'incendie et de secours — `JORFTEXT000000319137`
+- Arrêté du 17 janvier 1989 fixant les mesures de prévention des risques d'incendie présentés par l'épandage et l'inflammation des diélectriques liquides inflammables utilisés dans les matériels électriques — `JORFTEXT000000841121`
+- Arrêté du 17 janvier 1989 fixant les modalités d'application du décret n° 84-913 du 12 octobre 1984 applicables aux étudiants relevant du régime d'études défini par le décret n° 88-996 du 19 octobre 1988 — `JORFTEXT000000873980`
+- Arrêté du 17 janvier 1989 portant approbation d'un recueil d'instructions générales de sécurité d'ordre électrique — `JORFTEXT000000319141`
+- Arrêté du 17 janvier 1989 relatif à la thèse des étudiants en médecine de la filière de recherche médicale — `JORFTEXT000000319135`
+- Arrêté du 17 janvier 1989 relatif à la thèse des étudiants en pharmacie de la filière de recherche médicale — `JORFTEXT000000499705`
+- Arrêté du 18 janvier 1989 relatif aux modèles des diplômes du brevet de technicien supérieur, du brevet de technicien, du brevet professionnel, du certificat d'aptitude professionnelle, de la mention complémentaire, du brevet et du certificat de formation générale — `JORFTEXT000000480451`
+- Arrêté du 18 janvier 1989 relatif à la création d'un système de gestion électronique du temps de présence à la direction générale des impôts — `LEGITEXT000006071292`
+- Arrêté du 19 janvier 1989 relatif à la conservation, au classement, à l'inventaire et à la consultation des archives audiovisuelles de la justice — `JORFTEXT000000667230`
+- Arrêté du 21 janvier 1989 fixant la troisième liste des centres hospitaliers qui doivent disposer de moyens mobiles de secours et de soins d'urgence — `JORFTEXT000000687497`
+- Arrêté du 23 janvier 1989 modifiant l'arrêté n° 21 du 6 janvier 1977 modifié réglementant le conditionnement des coquillages et fixant les modèles des imprimés et étiquettes devant accompagner les colis — `JORFTEXT000000667964`
+- Arrêté du 23 janvier 1989 pris pour l'application de l'article 242-0 P de l'annexe II au code général des impôts — `JORFTEXT000000476051`
+- Arrêté du 24 janvier 1989 désignant l'Institut national de recherche et de sécurité et le Laboratoire national d'essais pour délivrer des attestations d'examen de type concernant certaines catégories de machines les plus dangereuses et précisant les règles applicables aux demandeurs d'attestation — `JORFTEXT000000295720`
+- Arrêté du 24 janvier 1989 modifiant l'arrêté du 20 mai 1988 relatif à l'assiette des cotisations dues par les personnes visées à l'article 6 du décret n° 52-645 du 3 juin 1952 — `JORFTEXT000000480460`
+- Arrêté du 24 janvier 1989 relatif à l'emploi de l'acide propionique et de ses sels dans certains produits de cuisson céréaliers — `JORFTEXT000000841538`
+- Arrêté du 25 janvier 1989 portant agrément d'appareils et de fournitures destinés à être utilisés par les officiers publics et ministériels pour la reproduction des documents judiciaires — `JORFTEXT000000476052`
+- Arrêté du 27 janvier 1989 instituant la commission de la coopération décentralisée pour le développement — `JORFTEXT000000315404`
+- Arrêté du 30 janvier 1989 portant agrément de l'accord du 7 décembre 1988 relatif aux annexes VIII et X au règlement annexé à la convention du 6 juillet 1988 relative à l'assurance chômage — `JORFTEXT000000847080`
+- Arrêté du 31 janvier 1989 fixant les modèles de la déclaration annuelle des données sociales (DADS 1), de la déclaration annuelle des données sociales simplifiée (DADS 1 simplifiée), de la déclaration annuelle des données sociales " saisie unique " (DADS 1 " saisie unique ") et du tableau récapitulatif des cotisations annexe à la DADS 1 — `JORFTEXT000000841610`
+- Arrêté du 31 janvier 1989 portant rangement en 3e classe d'un emploi de chef d'établissement. — `LEGITEXT000006073090`
+- Arrêté du 1 février 1989 fixant la limite de paiement par remise d'obligations renouvelables du Trésor et la valeur d'échange de ces titres pour l'émission d'obligations assimilables du Trésor de la série Février 1989 — `JORFTEXT000000841129`
+- Arrêté du 1 février 1989 modifiant l'arrêté du 29 juillet 1977 modifié relatif aux prêts aidés par l'Etat pour la construction de logements en accession à la propriété — `JORFTEXT000000664768`
+- Arrêté du 2 février 1989 portant dérogation aux prescriptions des articles 11 et 16 du décret du 14 novembre 1988 pour l'utilisation des installations de pêche à l'électricité — `LEGITEXT000006072622`
+- Arrêté du 2 février 1989 relatif à l'organisation de la direction des services administratifs et financiers des services du Premier ministre en sous-directions et bureaux — `JORFTEXT000000666708`
+- Arrêté du 3 février 1989 relatif à la création d'un traitement automatisé d'informations nominatives dont l'objet est le traitement des comptes chèques postaux clôturés d'office — `JORFTEXT000000300629`
+- Arrêté du 6 février 1989 relatif à l'automatisation de la tarification téléphonique — `JORFTEXT000000841361`
+- Arrêté du 7 février 1989 créant à l'Institut national de la jeunesse un comité Jeunesse pour l'Europe — `JORFTEXT000000862871`
+- Arrêté du 7 février 1989 créant à l'Institut national de la jeunesse un conseil d'orientation — `JORFTEXT000000705556`
+- Arrêté du 7 février 1989 portant création d'une commission d'ouverture des plis d'appels d'offres à la Cour des comptes — `JORFTEXT000000478518`
+- Arrêté du 7 février 1989 portant création de commissions d'ouverture des plis d'appels d'offres dans les chambres régionales des comptes — `JORFTEXT000000301398`
+- Arrêté du 8 février 1989 relatif à la suppression de l'autorisation donnée au Crédit foncier de France d'assumer lui-même la charge totale du risque accidents du travail et maladies professionnelles — `JORFTEXT000000300644`
+- Arrêté du 9 février 1989 fixant les conditions d'importation par voie postale d'insectes ou d'autres animaux vivants — `JORFTEXT000000846607`
+- Arrêté du 10 février 1989 fixant l'année à compter de laquelle la déclaration annuelle de données sociales sur formulaires unique doit être adressée au centre de transfert de données sociales — `JORFTEXT000000841835`
+- Arrêté du 10 février 1989 relatif aux teneurs maximales en résidus de pesticides admissibles dans et sur les céréales destinées à la consommation humaine — `JORFTEXT000000301631`
+- Arrêté du 13 février 1989 portant autorisation d'un traitement automatisé relatif à l'identification par les abonnés au réseau numérique à intégration de services (dit Numeris) de la ligne appelante non R.N.I.S. — `JORFTEXT000000301632`
+- Arrêté du 14 février 1989 autorisant la mise en place d'un système de gestion automatisé des horaires de travail dans les directions et services qui en feront la demande — `JORFTEXT000000690654`
+- Arrêté du 14 février 1989 portant application pour 1989 de l'article 3 du décret n° 85-402 du 3 avril 1985 relatif aux allocations de recherche — `JORFTEXT000000298193`
+- Arrêté du 14 février 1989 relatif à l'Observatoire de la vie étudiante — `JORFTEXT000000478526`
+- Arrêté du 15 février 1989 fixant les taux de l'indemnité spéciale attribuée aux médecins inspecteurs de la santé, aux médecins de la santé publique et aux médecins contractuels de santé scolaire — `JORFTEXT000000301647`
+- Arrêté du 16 février 1989 instituant le Grand Prix d'architecture, le Grand Prix d'urbanisme et d'art urbain, le Trophée de la promotion de l'architecture, le Trophée de la critique architecturale et le Trophée du paysage — `JORFTEXT000000478758`
+- Arrêté du 16 février 1989 portant création du Comité national du commerce extérieur du tourisme — `JORFTEXT000000478522`
+- Arrêté du 16 février 1989 relatif à la mission d'inspection générale exercée par le conseil général des ponts et chaussées sur les activités des directions départementales de l'équipement — `JORFTEXT000000665003`
+- Arrêté du 17 février 1989 fixant des mesures de protection des espèces animales représentées dans le département de la Réunion — `JORFTEXT000000327123`
+- Arrêté du 17 février 1989 fixant des mesures de protection des oiseaux représentés dans le département de la Martinique — `JORFTEXT000000871352`
+- Arrêté du 17 février 1989 fixant la liste des espèces de gibier dont la chasse est autorisée sur le territoire du département de la Guadeloupe — `JORFTEXT000000687745`
+- Arrêté du 17 février 1989 fixant la liste des espèces de gibier dont la chasse est autorisée sur le territoire du département de la Martinique — `JORFTEXT000000871351`
+- Arrêté du 17 février 1989 relatif aux modalités de fixation du montant du cautionnement auquel sont astreints les agents comptables des caisses des organisations autonomes d'assurance vieillesse des professions libérales artisanales industrielles et commerciales et les personnes agissant pour leur compte — `JORFTEXT000000301648`
+- Arrêté du 20 février 1989 modifiant différents arrêtés relatifs à la police de la chasse — `JORFTEXT000000326124`
+- Arrêté du 21 février 1989 relatif à l'aide à la sélection des candidats du personnel navigant et leur suivi administratif lors de leur formation en école — `JORFTEXT000000687273`
+- Arrêté du 23 février 1989 portant dérogation à l'obligation d'assurance des véhicules terrestres à moteur — `JORFTEXT000000843457`
+- Arrêté du 27 février 1989 portant à 1 500 F la limite jusqu'à laquelle les fournisseurs sont dispensés de produire des mémoires ou des factures — `JORFTEXT000000504981`
+- Arrêté du 27 février 1989 relatif aux modalités du contrôle financier sur le Centre national d'études vétérinaires et alimentaires — `JORFTEXT000000870632`
+- Arrêté du 1 mars 1989 fixant le taux maximal des frais de contrôle des fromages d'appellation d'origine — `JORFTEXT000000704984`
+- Arrêté du 2 mars 1989 relatif aux tarifs des transports effectués en ambulances automobiles par les entreprises privées non agréées. — `JORFTEXT000000479002`
+- Arrêté du 2 mars 1989 relatif aux tarifs des transports effectués par des véhicules sanitaires terrestres privés agréés — `JORFTEXT000000843454`
+- Arrêté du 3 mars 1989 modifiant l'arrêté du 30 novembre 1988 fixant les taux des indemnités pour travail normal de nuit et de la majoration pour travail intensif — `JORFTEXT000000504983`
+- Arrêté du 4 mars 1989 relatif au concours de recrutement des professeurs techniques chefs d'atelier et des professeurs techniques des instituts nationaux de jeunes sourds et de l'Institut national des jeunes aveugles (spécialité Décorateur céramiste) — `JORFTEXT000000873992`
+- Arrêté du 6 mars 1989 relatif aux contrats types des pharmaciens gérants des établissements de soins — `JORFTEXT000000479244`
+- Arrêté du 6 mars 1989 relatif à la convention type portant création d'un centre de formation d'apprentis à recrutement national — `JORFTEXT000000327859`
+- Arrêté du 9 mars 1989 modifiant l'arrêté du 28 décembre 1987 portant fixation de l'assiette forfaitaire des cotisations dues pour les formateurs occasionnels — `JORFTEXT000000505226`
+- Arrêté du 9 mars 1989 relatif au tarif de cession du plasma destiné au fractionnement — `JORFTEXT000000863339`
+- Arrêté du 10 mars 1989 relatif à la création d'un laissez-passer national destiné aux personnes requises dans le cadre de la lutte contre un accident, un sinistre ou une catastrophe survenant au cours du transport de matières dangereuses — `JORFTEXT000000499698`
+- Arrêté du 13 mars 1989 fixant l'échelonnement indiciaire applicable au corps des officiers contrôleurs en chef de la circulation aérienne et au corps des officiers contrôleurs de la circulation aérienne — `JORFTEXT000000870873`
+- Arrêté du 13 mars 1989 fixant l'échelonnement indiciaire applicable au corps des techniciens de l'aviation civile — `JORFTEXT000000326371`
+- Arrêté du 13 mars 1989 fixant l'échelonnement indiciaire applicable au corps des électroniciens de la sécurité aérienne — `JORFTEXT000000505222`
+- Arrêté du 13 mars 1989 relatif au largage de parachutistes par des pilotes non professionnels d'avion — `JORFTEXT000000863105`
+- Arrêté du 13 mars 1989 relatif à la taxe de stockage et à la taxe destinée au budget annexe des prestations sociales agricoles en matière d'importation et d'exportation de céréales et produits dérivés — `LEGITEXT000006070046`
+- Arrêté du 14 mars 1989 fixant le nombre des sièges au sein du collège des magistrats des cours et tribunaux et du ministère de la justice — `JORFTEXT000000870871`
+- Arrêté du 14 mars 1989 portant abrogation de l'arrêté du 30 novembre 1978 instituant une commission consultative chargée de formuler un avis sur les conditions de vie à l'étranger des assistants techniques relevant du ministère de la coopération — `JORFTEXT000000871100`
+- Arrêté du 15 mars 1989 fixant pour 1989 le seuil d'application des dégrèvements partiels de taxe d'habitation en faveur des personnes de condition modeste — `JORFTEXT000000315410`
+- Arrêté du 16 mars 1989 portant application du décret n° 86-1037 du 15 septembre 1986 relatif aux produits et substances destinés à l'alimentation animale — `JORFTEXT000000691364`
+- Arrêté du 16 mars 1989 relatif aux émoluments des praticiens hospitaliers exerçant leurs fonctions à temps plein ou à temps partiel dans les établissements hospitaliers publics — `JORFTEXT000000690891`
+- Arrêté du 21 mars 1989 relatif à une autorisation de port d'arme — `JORFTEXT000000506408`
+- Arrêté du 22 mars 1989 portant autorisation d'un traitement automatisé relatif au traitement Vidéo — `JORFTEXT000000690886`
+- Arrêté du 23 mars 1989 portant règlement intérieur du Conseil supérieur d'hygiène publique de France — `JORFTEXT000000704636`
+- Arrêté du 24 mars 1989 portant autorisation d'un traitement automatisé relatif à la gestion des horaires de certains personnels de la direction opérationnelle des télécommunications de Marseille — `JORFTEXT000000684160`
+- Arrêté du 28 mars 1989 fixant la liste et les conditions d'étiquetage et d'emballage de substances et préparations dangereuses ou vénéneuses — `JORFTEXT000000318176`
+- Arrêté du 28 mars 1989 portant approbation de modifications au règlement du régime d'assurance invalidité-décès des travailleurs non salariés des professions industrielles et commerciales — `JORFTEXT000000505686`
+- Arrêté du 29 mars 1989 modifiant l'arrêté du 9 avril 1984 relatif au programme et aux modalités des concours d'admission aux sessions de formations des assistants organisés à l'Ecole nationale de la santé publique pour l'accès aux emplois du personnel de direction des établissements énumérés par l'article L. 792 (1, 2 et 3) du code de la santé publique. — `JORFTEXT000000684391`
+- Arrêté du 30 mars 1989 fixant les règles d'équivalence des fonctions prévues par les articles 26 et 48 du décret n° 83-1260 du 30 décembre 1983 fixant les dispositions statutaires communes aux corps des fonctionnaires des établissements publics scientifiques et technologiques avec celles de directeurs et chargés de recherche de l'Institut national d'études démographiques — `JORFTEXT000000498783`
+- Arrêté du 30 mars 1989 relatif aux méthodes officielles d'analyse des produits textiles — `JORFTEXT000000691362`
+- Arrêté du 31 mars 1989 modifiant l'arrêté du 29 décembre 1982 relatif aux gardes des internes, des résidents en médecine et des étudiants désignés pour occuper provisoirement un poste d'interne — `JORFTEXT000000506166`
+- Arrêté du 31 mars 1989 portant ouverture à titre expérimental et tarification provisoire d'un service de correspondance télématique dénommé Minicom — `JORFTEXT000000864023`
+- Arrêté du 31 mars 1989 pris pour l'application de l'article R. 322-1 (4°) du code du travail — `JORFTEXT000000315882`
+- Arrêté du 1 avril 1989 modifiant l'arrêté du 1er avril 1981 fixant les prescriptions nécessaires à l'application de certaines dispositions du décret n° 81-170 du 20 février 1981 en ce qui concerne les machines à scier, à lame de scie circulaire, destinées au travail du bois, du liège et autres matières similaires — `JORFTEXT000000864254`
+- Arrêté du 1 avril 1989 pris en application de l'article R. 241-25 du code du travail et relatif aux indications afférentes à la médecine du travail devant figurer dans le document signé par l'employeur et le président du service médical du travail interentreprises — `JORFTEXT000000864267`
+- Arrêté du 3 avril 1989 fixant la limite de paiement par remise d'obligations renouvelables du Trésor et la valeur d'échange de ces titres pour l'émission d'obligations assimilables du Trésor de la série Avril 1989 — `JORFTEXT000000691129`
+- Arrêté du 3 avril 1989 fixant les modalités de recrutement des bibliothécaires adjoints principaux — `JORFTEXT000000320596`
+- Arrêté du 3 avril 1989 modifiant l'arrêté du 6 décembre 1988 relatif aux émoluments, rémunérations ou indemnités des personnels médicaux exerçant leurs fonctions à temps plein ou à temps partiel dans les établissements hospitaliers publics — `JORFTEXT000000328117`
+- Arrêté du 3 avril 1989 portant désignation des organismes chargés de fournir des services de la circulation aérienne dans la zone de contrôle et région de contrôle terminale de Quimper — `JORFTEXT000000506884`
+- Arrêté du 3 avril 1989 relatif au contrôle financier de l'Association pour la Bibliothèque de France — `JORFTEXT000000318900`
+- Arrêté du 3 avril 1989 relatif à l'informatisation d'un dispositif d'observation des prix en vue de repérer le plus tôt possible les amorces de dérapage — `JORFTEXT000000873542`
+- Arrêté du 3 avril 1989 relatif à l'informatisation d'un indicateur conjoncturel sur le niveau des prix de certains produits alimentaires de consommation courante et sur leur évolution — `JORFTEXT000000498532`
+- Arrêté du 3 avril 1989 relatif à l'informatisation d'un indicateur conjoncturel sur le niveau des prix des carburants par catégorie de réseau et sur leur évolution — `JORFTEXT000000872922`
+- Arrêté du 3 avril 1989 relatif à l'informatisation de l'enregistrement et du suivi des résultats d'analyse des prélèvements d'échantillons effectués par les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000498291`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du fichier départemental des entreprises, des sociétés contrôlées par la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000498290`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du suivi de l'analyse des marges des entreprises enquêtées par les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000318656`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du suivi des courriers "arrivée" et "départ" des services extérieurs de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000318657`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du suivi et du traitement des dossiers d'instruction et de liquidation des aides de l'Etat et des collectivités situées dans les départements — `JORFTEXT000000872920`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du suivi et du traitement des plaintes des particuliers reçues dans le cadre de la boîte postale 5000 — `JORFTEXT000000872921`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du traitement et du suivi des dossiers contentieux consécutifs aux relevés d'infractions des agents des services extérieurs de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000339186`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du traitement et du suivi des dossiers d'enquête ou de plainte dans les services extérieurs de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000000339187`
+- Arrêté du 3 avril 1989 relatif à l'informatisation du traitement et du suivi des dossiers des marchés publics passés au nom des collectivités locales et de leurs établissements dans les départements — `JORFTEXT000000498530`
+- Arrêté du 4 avril 1989 portant agrément de l'avenant du 11 janvier 1989 portant extension du champ d'application territorial de la convention du 6 juillet 1988 relative à l'assurance chômage au territoire monégasque — `LEGITEXT000006072250`
+- Arrêté du 4 avril 1989 portant revalorisation des indemnités journalières dues au titre de l'assurance maladie et de la réparation des accidents du travail et des maladies professionnelles — `JORFTEXT000000863807`
+- Arrêté du 5 avril 1989 modifiant l'arrêté du 5 novembre 1987 relatif aux conditions d'utilisation des avions exploités par une entreprise de transports aériens — `JORFTEXT000000315175`
+- Arrêté du 6 avril 1989 portant nomination au Conseil national du tourisme — `JORFTEXT000000506405`
+- Arrêté du 6 avril 1989 portant nomination au Conseil national du tourisme — `JORFTEXT000000506406`
+- Arrêté du 7 avril 1989 supprimant l'obligation de produire un état spécial en cas de récupération de la taxe sur la valeur ajoutée \*TVA\* afférente à des opérations résiliées, annulées ou impayées — `JORFTEXT000000318173`
+- Arrêté du 10 avril 1989 fixant les modalités d'application du décret n° 89-210 du 10 avril 1989 relatif aux indemnités de transport et d'hébergement de certains stagiaires de la formation professionnelle — `JORFTEXT000000328108`
+- Arrêté du 10 avril 1989 portant fixation de l'assiette forfaitaire des cotisations sociales dues pour les formateurs occasionnels au régime de protection sociale des salariés des professions agricoles — `JORFTEXT000000498778`
+- Arrêté du 10 avril 1989 portant prorogation de dérogation à certaines prescriptions des articles 130 et 131 du décret n° 65-48 du 8 janvier 1965 relatifs aux échafaudages volants — `JORFTEXT000000498764`
+- Arrêté du 11 avril 1989 fixant le montant du droit établi au profit de l'Institut national de l'origine et de la qualité des vins et eaux-de-vie — `JORFTEXT000000685141`
+- Arrêté du 12 avril 1989 fixant les taux des indemnités forfaitaires de changement de résidence prévues aux articles 26 et 27 du décret n° 89-271 du 12 avril 1989 fixantles conditions et les modalités de règlement des frais de déplacement des personnels civils à l'intérieur des départements d'outre-mer, entre la métropoleet ces départements, et pour se rendre d'un département d'outre-mer à un autre — `JORFTEXT000000499239`
+- Arrêté du 12 avril 1989 modifiant les arrêtés du 14 mars 1989 relatifs aux émoluments, rémunérations ou indemnités des personnels médicaux exerçant leurs fonctions à temps plein ou à temps partiel dans les établissements hospitaliers publics — `JORFTEXT000000874007`
+- Arrêté du 13 avril 1989 fixant le contrôle général des marchés publics et autres conventions au secrétariat d'Etat chargé des anciens combattants et des victimes de guerre — `JORFTEXT000000844426`
+- Arrêté du 13 avril 1989 modifiant l'arrêté du 20 juillet 1976 fixant le classement des agents des établissements relevant du livre IX du code de la santé publique dans les groupes prévus à l'article 1er de l'arrêté du 28 mai 1968. — `JORFTEXT000000870417`
+- Arrêté du 14 avril 1989 modifiant l'arrêté du 14 mars 1986 relatif aux informations et aux résultats d'essais à fournir en application du premier alinéa de l'article R. 231-51 du code du travail — `JORFTEXT000000873555`
+- Arrêté du 17 avril 1989 relatif à l'enrichissement du vocabulaire en usage au ministère de la défense — `JORFTEXT000000315900`
+- Arrêté du 18 avril 1989 modifiant l'arrêté du 21 décembre 1982 relatif au classement et à l'échelonnement indiciaire des personnels d'exécution des établissements d'hospitalisation publics et de certains établissements à caractère social — `JORFTEXT000000684404`
+- Arrêté du 18 avril 1989 modifiant l'arrêté du 30 novembre 1988 relatif aux différentes échelles de rémunération des fonctionnaires hospitaliers des catégories C et D — `JORFTEXT000000318410`
+- Arrêté du 18 avril 1989 portant création d'un traitement automatisé d'informations relatives à la gestion des zones franches de Gex et de Haute-Savoie — `JORFTEXT000000871118`
+- Arrêté du 18 avril 1989 relatif à la qualité des réalisations et aux conditions d'exercice de la maîtrise d'oeuvre dans les remontées mécaniques — `JORFTEXT000000871361`
+- Arrêté du 19 avril 1989 relatif au classement et à l'échelonnement indiciaire des techniciens de laboratoire, des préparateurs en pharmacie et des adjoints techniques des établissements mentionnés à l'article 2 de la loi 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière. — `JORFTEXT000000704748`
+- Arrêté du 19 avril 1989 relatif aux conditions de constitution et de fonctionnement de la commission nationale prévue à l'article 47 du décret n° 88-665 du 6 mai 1988 modifiant le décret n° 84-131 du 24 février 1984 portant statut des praticiens hospitaliers et rattachant les pharmaciens des hôpitaux au corps des praticiens hospitaliers — `JORFTEXT000000871362`
+- Arrêté du 20 avril 1989 fixant les modalités d'exercice du contrôle économique et financier de l'Etat sur la Société pour l'expansion des ventes des produits agricoles et alimentaires — `JORFTEXT000000339188`
+- Arrêté du 20 avril 1989 portant révision des seuils monétaires mentionnés aux articles 2 et 11 du décret n° 84-617 du 17 juillet 1984 — `JORFTEXT000000704641`
+- Arrêté du 20 avril 1989 relatif à une publication périodique de presse éditée par la direction de la fonction militaire et des relations sociales — `JORFTEXT000000499246`
+- Arrêté du 21 avril 1989 portant extension aux territoires d'outre-mer et à Mayotte de textes réglementaires relatifs à l'aviation civile — `JORFTEXT000000705262`
+- Arrêté du 24 avril 1989 portant réaménagement des taxes des services postaux du régime intérieur — `JORFTEXT000000874018`
+- Arrêté du 24 avril 1989 relatif au revenu professionnel à déclarer par les travailleurs non salariés non agricoles pour la fixation de leurs cotisations d'assurance vieillesse et d'allocations familiales — `JORFTEXT000000661327`
+- Arrêté du 25 avril 1989 portant création au secrétariat général du Gouvernement, direction de l'information légale et administrative, d'une banque de données qui recense les collections photographiques consultables en France — `JORFTEXT000000874016`
+- Arrêté du 25 avril 1989 portant création au secrétariat général du Gouvernement, direction de l'information légale et administrative, d'une banque de données relative à l'information du public sur la vie politique et l'administration française — `JORFTEXT000000874017`
+- Arrêté du 26 avril 1989 fixant la composition des états-majors zonaux de sécurité civile — `JORFTEXT000000319393`
+- Arrêté du 26 avril 1989 modifiant l'arrêté du 20 décembre 1984 portant organisation de l'administration centrale du ministère de l'éducation nationale — `JORFTEXT000000319396`
+- Arrêté du 26 avril 1989 portant création d'un traitement automatisé réalisé à l'occasion du recensement général de la population de 1989 en Nouvelle-Calédonie — `JORFTEXT000000704634`
+- Arrêté du 26 avril 1989 portant création d'un traitement automatisé réalisé à l'occasion du recensement général de la population de 1990 — `JORFTEXT000000339525`
+- Arrêté du 26 avril 1989 portant nomination des recteurs présidents des commissions d'agrément pour la formation en sciences pharmaceutiques spécialisées — `JORFTEXT000000499023`
+- Arrêté du 28 avril 1989 fixant les catégories de produits non soumis aux dispositions de l'article R. 5235 nouveau du code de la santé publique en application des b et c du huitième alinéa de cet article — `JORFTEXT000000319614`
+- Arrêté du 28 avril 1989 fixant les modalités de désignation des personnalités membres du Conseil supérieur de la recherche et de la technologie choisies en qualité de membres des comités consultatifs régionaux de la recherche et du développement technologique — `JORFTEXT000000499253`
+- Arrêté du 2 mai 1989 portant agrément d'un accord relatif à l'indemnisation du chômage partiel dans les industries chimiques — `LEGITEXT000006072282`
+- Arrêté du 3 mai 1989 relatif aux durées et conditions d'éviction, mesures de prophylaxie à prendre à l'égard des élèves et du personnel dans les établissements d'enseignement et d'éducation publics et privés en cas de maladies contagieuses — `JORFTEXT000000705286`
+- Arrêté du 9 mai 1989 modifiant l'arrêté du 3 mai 1946 modifié fixant les modalités des élections à l'ordre des pharmaciens — `JORFTEXT000000705412`
+- Arrêté du 9 mai 1989 portant création du Conseil national scientifique du patrimoine des bibliothèques publiques — `JORFTEXT000000295283`
+- Arrêté du 9 mai 1989 relatif à la répartition du soutien financier de l'Etat à l'industrie des programmes audiovisuels — `JORFTEXT000000705547`
+- Arrêté du 10 mai 1989 fixant les conditions de passation de convention entre l'Etat et les personnes morales apportant leur concours aux enseignements et activités artistiques dispensés dans les établissements scolaires des premier et second degrés — `JORFTEXT000000871117`
+- Arrêté du 10 mai 1989 fixant les modalités d'attestation de compétence professionnelle pour les personnes apportant leur concours aux enseignements et activités artistiques — `JORFTEXT000000499723`
+- Arrêté du 10 mai 1989 relatif au fichier national informatisé des entreprises d'aquaculture marine, de transformation et de commercialisation de produits de la mer — `JORFTEXT000000315660`
+- Arrêté du 11 mai 1989 modifiant l'arrêté du 27 mars 1973 relatif à la prohibition de l'importation sur le territoire français de tous ruminants et porcins vivants ainsi que de divers produits — `JORFTEXT000000705406`
+- Arrêté du 11 mai 1989 relatif au traitement informatisé à des fins statistiques des informations contenues dans les bulletins normalisés "Situation des bénéficiaires" accompagnant les contrats d'insertion signés entre les bénéficiaires du revenu minimum d'insertion et les présidents des commissions locales d'insertion — `JORFTEXT000000705274`
+- Arrêté du 16 mai 1989 fixant les conditions de commercialisation de Colissimo J + 1/J + 2 — `JORFTEXT000000870901`
+- Arrêté du 17 mai 1989 relatif à la réglementation technique et de sécurité des téléphériques à voyageurs — `JORFTEXT000000315641`
+- Arrêté du 18 mai 1989 portant application du décret n° 89-222 du 4 avril 1989 fixant les modalités de rétribution des personnels des musées nationaux participant à l'organisation de manifestations dans le cadre du mécénat — `JORFTEXT000000505001`
+- Arrêté du 19 mai 1989 relatif à l'organisation interne de la direction de la réglementation générale du ministère des postes, des télécommunications et de l'espace — `JORFTEXT000000705263`
+- Arrêté du 22 mai 1989 relatif à l'application de la directive C.E.E. n° 87-354 du 25 juin 1987 modifiant certaines directives concernant le rapprochement des législations des Etats membres relatives aux produits industriels en ce qui concerne les sigles distinctifs attribués aux Etats membres — `JORFTEXT000000505474`
+- Arrêté du 24 mai 1989 relatif aux programmes de l'épreuve écrite à option du concours d'entrée en première année du cycle de formation des capitaines de 1re classe de la navigation maritime — `JORFTEXT000000505483`
+- Arrêté du 24 mai 1989 relatif à la mise en place du système automatisé d'exploitation des déclarations de récolte de vin — `JORFTEXT000000505697`
+- Arrêté du 25 mai 1989 relatif au taux de la cotisation professionnelle à caractère parafiscal destinée aux formations initiales dans les métiers de la réparation de l'automobile, du cycle et du motocycle — `JORFTEXT000000315173`
+- Arrêté du 26 mai 1989 fixant la composition du conseil d'orientation et de coordination de l'Institut supérieur agronomique et agro-alimentaire de Dijon — `JORFTEXT000000661311`
+- Arrêté du 29 mai 1989 autorisant la création d'un système de gestion de données nominatives concernant les agents artistiques — `JORFTEXT000000506658`
+- Arrêté du 29 mai 1989 fixant la liste des services hospitaliers prévus à l'article 59 du décret n° 88-321 du 7 avril 1988 relatif au troisième cycle des études médicales — `JORFTEXT000000666728`
+- Arrêté du 29 mai 1989 portant création d'un traitement informatique de l'enregistrement et du suivi des interventions et questions écrites — `JORFTEXT000000690896`
+- Arrêté du 29 mai 1989 portant modification de l'arrêté du 9 octobre 1980 relatif aux vérifications et réparations de certains réservoirs utilisés à l'emmagasinage de gaz liquéfiés — `JORFTEXT000000688043`
+- Arrêté du 29 mai 1989 relatif au montant de l'indemnité annuelle d'attente — `JORFTEXT000000315642`
+- Arrêté du 1 juin 1989 habilitant les préfets à instituer des régies de recettes et des régies d'avances auprès des services régionaux et départementaux relevant du ministère de l'agriculture et de la forêt — `JORFTEXT000000480471`
+- Arrêté du 2 juin 1989 autorisant la validation pour la retraite au titre de l'article L. 5 du code des pensions civiles et militaires de retraite de services accomplis par certains agents vacataires — `JORFTEXT000000863119`
+- Arrêté du 2 juin 1989 fixant les modèles des formulaires de demande de retraite du régime local applicable dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle — `JORFTEXT000000505940`
+- Arrêté du 2 juin 1989 portant création d'un système informatique de gestion des échanges avec les personnalités étrangères ayant effectué en France des séjours de formation, de spécialisation, d'information ou de recherche — `JORFTEXT000000690901`
+- Arrêté du 2 juin 1989 relatif à la création au Centre international des étudiants et stagiaires d'un système de gestion administrative et financière des étudiants ou stagiaires étrangers — `JORFTEXT000000866128`
+- Arrêté du 5 juin 1989 portant autorisation d'un traitement informatisé relatif au contentieux des lignes des directions opérationnelles des télécommunications — `JORFTEXT000000863802`
+- Arrêté du 5 juin 1989 relatif aux centres de lutte contre le cancer — `JORFTEXT000000866129`
+- Arrêté du 6 juin 1989 portant création de la commission consultative de l'insuffisance rénale chronique — `JORFTEXT000000479972`
+- Arrêté du 6 juin 1989 portant création de la commission consultative de la transplantation — `JORFTEXT000000298457`
+- Arrêté du 7 juin 1989 portant dispositions d'application des articles R. 124-7 et R. 322-15 du code de la mutualité — `JORFTEXT000000690907`
+- Arrêté du 7 juin 1989 relatif à la création d'un suivi des dossiers objet d'un contentieux pour le service de santé des armées — `JORFTEXT000000843950`
+- Arrêté du 8 juin 1989 relatif au taux de la cotisation professionnelle à caractère parafiscal destinée aux formations initiales dans les métiers du bâtiment et des travaux publics — `JORFTEXT000000505702`
+- Arrêté du 9 juin 1989 modifiant l'arrêté du 8 décembre 1987 relatif aux procédures générales de circulation aérienne pour l'utilisation des aérodromes par les aéronefs — `JORFTEXT000000840423`
+- Arrêté du 12 juin 1989 fixant la liste des confédérations et fédérations reconnues représentatives de l'artisanat au sens du décret n° 59-1315 du 19 novembre 1959 modifié — `JORFTEXT000000479726`
+- Arrêté du 13 juin 1989 fixant le montant des redevances perçues par le service de contrôle sanitaire aux frontières pour l'utilisation de ses installations — `JORFTEXT000000316357`
+- Arrêté du 13 juin 1989 relatif aux méthodes de prélèvement des caséines et caséinates alimentaires en vue de l'analyse chimique — `JORFTEXT000000506415`
+- Arrêté du 15 juin 1989 portant mise en application obligatoire de normes — `JORFTEXT000000661077`
+- Arrêté du 16 juin 1989 fixant la composition du dossier à établir par les personnes demandant l'autorisation de faire usage du titre de diététicien — `JORFTEXT000000843937`
+- Arrêté du 19 juin 1989 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin — `JORFTEXT000000661559`
+- Arrêté du 19 juin 1989 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin titulaires de pensions d'invalidité professionnelle — `JORFTEXT000000298699`
+- Arrêté du 19 juin 1989 relatif à l'ouverture anticipée du droit à pension de retraite pour certains agents des houillères de bassin titulaires de rentes d'accidents du travail ou de maladies professionnelles — `JORFTEXT000000480218`
+- Arrêté du 20 juin 1989 relatif à l'importation des produits antiparasitaires à usage agricole et des produits assimilés — `JORFTEXT000000667956`
+- Arrêté du 21 juin 1989 relatif à l'ouverture anticipée du droit à pension de retraite pour certains ouvriers de mines d'uranium et de bauxite — `JORFTEXT000000844411`
+- Arrêté du 22 juin 1989 fixant la répartition des cotisations des assurances maladie, maternité, invalidité-décès et de l'assurance des accidents du travail et des maladies professionnelles pour 1988 — `JORFTEXT000000661084`
+- Arrêté du 22 juin 1989 modifiant l'arrêté du 1er avril 1981 fixant les prescriptions nécessaires à l'application de certaines dispositions du décret n° 81-170 du 20 février 1981 en ce qui concerne les machines à scier à lame circulaire — `JORFTEXT000000661570`
+- Arrêté du 22 juin 1989 relatif à la désignation des membres du Conseil économique, social et environnemental représentant les activités économiques et sociales des départements et territoires d'outre-mer — `JORFTEXT000000664483`
+- Arrêté du 23 juin 1989 fixant le programme et les modalités des examens professionnels prévus à l'article 29 (2°) du décret n° 88-1077 du 30 novembre 1988 portant statuts particuliers des personnels infirmiers de la fonction publique hospitalière — `JORFTEXT000000661086`
+- Arrêté du 23 juin 1989 habilitant les préfets à instituer des régies de recettes et des régies d'avances auprès des directions de l'agriculture et de la forêt des départements d'outre-mer — `JORFTEXT000000661851`
+- Arrêté du 23 juin 1989 portant agrément de l'avenant n° 3 du 9 mai 1989 au règlement annexé à la convention du 6 juillet 1988 relative à l'assurance chômage — `JORFTEXT000000661310`
+- Arrêté du 23 juin 1989 portant autorisation d'un traitement informatisé d'informations nominatives relatif à la messagerie électronique Minicom — `JORFTEXT000000299162`
+- Arrêté du 23 juin 1989 relatif à la cotisation due par les entreprises visées aux articles L. 731-1 et R. 731-1 du code du travail — `JORFTEXT000000479727`
+- Arrêté du 26 juin 1989 relatif au traitement automatisé de gestion des réponses aux questions écrites des parlementaires — `LEGITEXT000006071297`
+- Arrêté du 27 juin 1989 portant admission en franchise postale de certaines correspondances — `JORFTEXT000000295748`
+- Arrêté du 27 juin 1989 relatif à l'enrichissement du vocabulaire de l'informatique — `JORFTEXT000000844442`
+- Arrêté du 28 juin 1989 relatif à la création d'un fichier informatisé des empreintes digitales des demandeurs du statut de réfugié — `JORFTEXT000000661844`
+- Arrêté du 30 juin 1989 donnant délégation aux préfets du pouvoir d'approbation de certaines conventions constitutives de groupements d'intérêt public — `JORFTEXT000000480226`
+- Arrêté du 30 juin 1989 relatif à la création d'un traitement statistique de données indirectement nominatives sur les toxicomanes ayant recours au système de soins — `JORFTEXT000000667983`
+- Arrêté du 3 juillet 1989 modifiant l'arrêté du 14 mars 1986 portant organisation de la direction de la sécurité et de la circulation routières — `JORFTEXT000000479072`
+- Arrêté du 3 juillet 1989 relatif à l'informatisation du bureau administratif du cabinet du ministère de l'agriculture et de la forêt — `JORFTEXT000000294551`
+- Arrêté du 4 juillet 1989 fixant la limite de paiement par remise d'obligations renouvelables du Trésor et la valeur d'échange de ces titres pour l'émission d'obligations assimilables du Trésor de la série Juillet 1989 — `JORFTEXT000000661330`
+- Arrêté du 7 juillet 1989 fixant la valeur du coupon à échéance du 13 août 1989 des obligations Juillet 1984 à taux variable de l'ex-Fonds d'intervention sidérurgique (code Sicovam n° 4101) — `JORFTEXT000000294801`
+- Arrêté du 10 juillet 1989 donnant délégation de signature aux directeurs régionaux de l'alimentation, de l'agriculture et de la forêt et aux directeurs de l'agriculture et de la forêt pour signer les contrats de participation au service public d'éducation et de formation des établissements d'enseignement agricole privés à temps plein mentionnés à l'article 4 de la loi n° 84-1285 du 31 décembre 1984 — `JORFTEXT000000295277`
+- Arrêté du 10 juillet 1989 fixant pour 1989 l'assiette des cotisations sociales dues au régime de protection sociale des personnes non salariées des professions agricoles par certains éleveurs — `JORFTEXT000000840905`
+- Arrêté du 10 juillet 1989 portant réaménagement des taxes des services postaux applicables dans le service intérieur de la collectivité territoriale de Saint-Pierre-et-Miquelon — `JORFTEXT000000841372`
+- Arrêté du 10 juillet 1989 relatif aux conditions auxquelles doivent répondre les établissements préparant au diplôme d'Etat d'ambulancier. — `JORFTEXT000000479780`
+- Arrêté du 11 juillet 1989 modifiant et complétant diverses mesures propres à moderniser le matériel fluvial — `JORFTEXT000000668440`
+- Arrêté du 11 juillet 1989 relatif au rachat par Voies navigables de France de bateaux affectés au transport public fluvial de marchandises — `JORFTEXT000000301159`
+- Arrêté du 11 juillet 1989 relatif à l'admission dans les écoles préparant au diplôme d'Etat de masseur-kinésithérapeute. — `JORFTEXT000000667466`
+- Arrêté du 11 juillet 1989 relatif à l'émission des obligations assimilables du Trésor de la série Juillet 1989 — `JORFTEXT000000666713`
+- Arrêté du 11 juillet 1989 relatif à l'émission des obligations assimilables du Trésor en ECU de la série Juillet 1989 — `JORFTEXT000000666715`
+- Arrêté du 11 juillet 1989 relatif à la possibilité pour les ingénieurs des télécommunications d'occuper en position d'activité des emplois au ministère de la solidarité, de la santé et de la protection sociale — `JORFTEXT000000870905`
+- Arrêté du 11 juillet 1989 relatif à la possibilité pour les ingénieurs des télécommunications d'occuper en position d'activité des emplois au ministère des affaires étrangères — `LEGITEXT000006070995`
+- Arrêté du 11 juillet 1989 relatif à la possibilité pour les ingénieurs des télécommunications d'occuper en position d'activité des emplois au ministère des affaires étrangères — `LEGITEXT000006070997`
+- Arrêté du 12 juillet 1989 portant répartition des sièges attribués aux représentants des fonctionnaires territoriaux au Conseil supérieur de la fonction publique territoriale — `JORFTEXT000000295033`
+- Arrêté du 12 juillet 1989 portant répartition des sièges attribués aux représentants des fonctionnaires territoriaux au conseil d'administration du Centre national de la fonction publique territoriale — `JORFTEXT000000666716`
+- Arrêté du 2 juillet 1989 portant suspension de l'importation, de la mise sur le marché et ordonnant le retrait des pneumatiques roumains Danubiana et Victoria fabriqués à Caracal — `JORFTEXT000000294799`
+- Arrêté du 13 juillet 1989 fixant les modalités de rémunération des experts assistant les personnels chargés de l'inspection de l'apprentissage pour des actes déterminés — `JORFTEXT000000316818`
+- Arrêté du 14 juillet 1989 modifiant l'arrêté du 28 décembre 1983 modifié pris en application de l'article 2 (3°) du décret n° 83-228 du 22 mars 1983 fixant le régime de l'autorisation des exploitations de cultures marines — `JORFTEXT000000664763`
+- Arrêté du 17 juillet 1989 portant création d'un comité chargé d'instruire les demandes d'attribution d'une aide de solidarité en faveur des hémophiles atteints du sida — `JORFTEXT000000295043`
+- Arrêté du 18 juillet 1989 relatif à l'enrichissement du vocabulaire des transports — `JORFTEXT000000846621`
+- Arrêté du 19 juillet 1989 fixant le taux du prélèvement pour frais d'assiette et de perception opéré sur le produit de la contribution de 0,4 p. 100 affectée à la Caisse nationale d'assurance vieillesse des travailleurs salariés — `JORFTEXT000000847094`
+- Arrêté du 24 juillet 1989 relatif à la reconnaissance du comité interprofessionnel des vins d'A.O.C. « Côtes du Rhône » et de la « Vallée du Rhône » — `JORFTEXT000000476113`
+- Arrêté du 25 juillet 1989 modifiant l'arrêté du 22 décembre 1986 relatif aux conditions d'homologation et d'utilisation d'un aérodrome pour l'exécution de procédures d'approche de précision — `JORFTEXT000000506891`
+- Arrêté du 25 juillet 1989 portant autorisation d'un traitement informatisé d'informations nominatives relatif à de nouvelles applications de la carte Pastel — `JORFTEXT000000506894`
+- Arrêté du 27 juillet 1989 relatif aux catégories d'internes et de médecins pouvant accéder au troisième cycle de médecine générale — `JORFTEXT000000841844`
+- Arrêté du 28 juillet 1989 relatif au décompte des droits à l'allocation chômage — `JORFTEXT000000661081`
+- Arrêté du 28 juillet 1989 relatif aux états de service à valider pour des militaires quittant l'armée avant d'y avoir accompli quinze ans de service — `JORFTEXT000000476619`
+- Arrêté du 31 juillet 1989 instituant le plan de chasse au chamois et à l'isard sur l'ensemble du territoire national — `JORFTEXT000000668441`
+- Arrêté du 31 juillet 1989 portant homologation du règlement de l'Autorité des marchés financiers relatif aux règles d'agrément et de fonctionnement des fonds communs de créances — `JORFTEXT000000479782`
+- Arrêté du 2 août 1989 relatif au diplôme d'études supérieures de chirurgie buccale. — `JORFTEXT000000300897`
+- Arrêté du 3 août 1989 instituant une indemnité compensatoire pour frais de transport en faveur des fonctionnaires et agents de la fonction publique territoriale en service dans les départements de la Haute-Corse et de la Corse du Sud — `JORFTEXT000000667979`
+- Arrêté du 3 août 1989 modifiant l'arrêté du 30 novembre 1988 relatif à l'échelonnement indiciaire des personnels infirmiers de la fonction publique hospitalière. — `JORFTEXT000000668198`
+- Arrêté du 4 août 1989 relatif à l'organisation des associations communales de chasse agréées du département de l’Aude — `JORFTEXT000000843716`
+- Arrêté du 7 août 1989 relatif au dossier-guide prévu par l'article L. 162-3 du code de la santé publique — `LEGITEXT000006072891`
+- Arrêté du 7 août 1989 relatif à la tenue informatisée du fichier des candidatures à l'agrément comme expert agricole et foncier ou expert forestier — `JORFTEXT000000660851`
+- Arrêté du 7 août 1989 relatif à la tenue informatisée du fichier des experts agricoles et fonciers et des experts forestiers — `JORFTEXT000000298940`
+- Arrêté du 8 août 1989 modifiant l'arrêté du 26 mai 1975 relatif aux frais professionnels déductibles pour le calcul des cotisations de sécurité sociale — `JORFTEXT000000301651`
+- Arrêté du 8 août 1989 portant agrément d'un accord concernant le financement de l'assurance conversion par l'assurance chômage — `JORFTEXT000000844421`
+- Arrêté du 8 août 1989 portant agrément d'un accord relatif aux anciens bénéficiaires de l'assurance conversion — `JORFTEXT000000843946`
+- Arrêté du 8 août 1989 portant agrément d'une convention et du règlement qui y est annexé concernant l'assurance conversion — `JORFTEXT000000298451`
+- Arrêté du 9 août 1989 modifiant l'arrêté du 20 mars 1980 relatif au montant maximum de l'allocation de remplacement instituée par l'article 1106-3-1 du code rural — `JORFTEXT000000476867`
+- Arrêté du 10 août 1989 fixant pour 1988 le montant de la compensation prévue à l'article 33 quater du décret du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines — `JORFTEXT000000665262`
+- Arrêté du 10 août 1989 relatif à l'emploi de certains agents conservateurs et acidifiants dans les fruits et légumes condimentaires — `LEGITEXT000006075086`
+- Arrêté du 10 août 1989 relatif à la rémunération de certains agents contractuels de renforcement du remembrement — `JORFTEXT000000668463`
+- Arrêté du 10 août 1989 relatif à la rémunération de certains agents contractuels des eaux et forêts — `JORFTEXT000000668462`
+- Arrêté du 10 août 1989 relatif à la rémunération de certains agents contractuels du génie rural — `JORFTEXT000000301659`
+- Arrêté du 10 août 1989 relatif à la rémunération de certains agents contractuels du service des nouvelles du marché et du service de la normalisation au ministère de l'agriculture et de la forêt — `JORFTEXT000000301657`
+- Arrêté du 11 août 1989 fixant le taux de la contribution financière due à l'Ecole nationale de la santé publique par les établissements énumérés à l'article 2 (1°, 2° et 3°) du titre IV du statut général des fonctionnaires de l'Etat et des collectivités territoriales — `JORFTEXT000000847099`
+- Arrêté du 11 août 1989 relatif à certaines modalités d'appréciation des ressources par les organismes débiteurs de prestations familiales — `JORFTEXT000000480280`
+- Arrêté du 11 août 1989 relatif à l'emploi de certains régulateurs d'acidité en fromagerie — `JORFTEXT000000664773`
+- Arrêté du 16 août 1989 portant homologation de règlements du Comité de la réglementation bancaire — `JORFTEXT000000301663`
+- Arrêté du 16 août 1989 portant homologation de règlements du Comité de la réglementation bancaire — `JORFTEXT000000301664`
+- Arrêté du 16 août 1989 portant réglementation de l'importation, de la mise en vente et de la vente des appareils électrodomestiques, outils portatifs et appareils similaires susceptibles de perturber la réception des émissions radioélectriques — `JORFTEXT000000661094`
+- Arrêté du 16 août 1989 portant réglementation de l'importation, de la mise en vente et de la vente des luminaires avec démarreur pour éclairage à fluorescence susceptibles de perturber la réception des émissions radioélectriques — `JORFTEXT000000476868`
+- Arrêté du 17 août 1989 relatif à la capture de l'alouette des champs au moyen de matoles dans les départements des Landes, de Lot-et-Garonne et de Tarn-et-Garonne — `JORFTEXT000000294579`
+- Arrêté du 17 août 1989 relatif à la capture de l'alouette des champs au moyen de pantes dans les départements de la Gironde, des Landes, de Lot-et-Garonne et des Pyrénées-Atlantiques — `JORFTEXT000000294567`
+- Arrêté du 17 août 1989 relatif à la liste des espèces végétales protégées en région Picardie complétant la liste nationale — `JORFTEXT000000872926`
+- Arrêté du 18 août 1989 autorisant la création par la direction générale des impôts d'un traitement informatisé d'aide à la gestion du suivi des dossiers portés devant les commissions départementales ou communales — `JORFTEXT000000298455`
+- Arrêté du 21 août 1989 fixant la liste des espèces migratrices de poissons, par bassin ou sous-bassin, présentes dans certains cours d'eau classés au titre de l'article 411 du code rural — `JORFTEXT000000294822`
+- Arrêté du 23 août 1989 fixant le modèle de la déclaration nominative annuelle relative aux bénéficiaires de certaines prestations familiales — `JORFTEXT000000294805`
+- Arrêté du 23 août 1989 relatif au recrutement des ingénieurs des sciences géographiques et du numérique de l'Institut national de l'information géographique et forestière — `JORFTEXT000000661547`
+- Arrêté du 23 août 1989 relatif à l'incinération de déchets contaminés dans une usine d'incinération de résidus urbains — `JORFTEXT000000505016`
+- Arrêté du 25 août 1989 fixant les modalités de rémunération des allocataires d'enseignement et de recherche — `JORFTEXT000000478834`
+- Arrêté du 25 août 1989 relatif à la modification d'un traitement automatisé d'informations nominatives dont l'objet est la gestion des défenses de payer sur les comptes chèques postaux — `JORFTEXT000000298941`
+- Arrêté du 28 août 1989 portant agrément d'un accord relatif à l'aide conventionnelle à la réinsertion — `JORFTEXT000000660846`
+- Arrêté du 28 août 1989 relatif au taux de l'indemnité de responsabilité des régisseurs de recettes des communes, des départements, des régions et des établissements publics locaux — `JORFTEXT000000840678`
+- Arrêté du 29 août 1989 portant autorisation d'un traitement informatisé de gestion interne de la consommation téléphonique dénommé Gescompte — `JORFTEXT000000295059`
+- Arrêté du 30 août 1989 fixant l'échelonnement indiciaire applicable aux chargés d'enseignement — `JORFTEXT000000477573`
+- Arrêté du 1 septembre 1989 portant approbation des modifications apportées aux statuts du régime de l'allocation de vieillesse de la section professionnelle des architectes, agréés en architecture, ingénieurs, techniciens, experts et conseils. — `JORFTEXT000000688290`
+- Arrêté du 1 septembre 1989 relatif à la liste des espèces végétales protégées en région Limousin complétant la liste nationale — `JORFTEXT000000690918`
+- Arrêté du 4 septembre 1989 relatif à l'informatisation d'un traitement automatisé de la gestion des dossiers départementaux de demande d'autorisation d'urbanisme commercial — `JORFTEXT000000506669`
+- Arrêté du 5 septembre 1989 relatif aux bonnes pratiques de laboratoire — `JORFTEXT000000840430`
+- Arrêté du 6 septembre 1989 fixant la composition de la commission chargée de donner son avis sur les exonérations, en médecine vétérinaire, de la réglementation des substances vénéneuses — `JORFTEXT000000507135`
+- Arrêté du 6 septembre 1989 fixant les modalités des concours pour le recrutement des professeurs des disciplines scientifiques et techniques de l'Ecole nationale supérieure d'arts et métiers — `JORFTEXT000000844432`
+- Arrêté du 6 septembre 1989 pris pour l'application de la loi n° 88-1201 du 23 décembre 1988 relative aux organismes de placement collectif en valeurs mobilières et portant création des fonds communs de créances — `JORFTEXT000000477337`
+- Arrêté du 6 septembre 1989 relatif à la nature des épreuves du deuxième concours pour le recrutement des professeurs de l'Ecole nationale supérieure d'arts et métiers (concours interne) — `JORFTEXT000000294802`
+- Arrêté du 6 septembre 1989 relatif à la nature des épreuves du premier concours pour le recrutement des professeurs de l'Ecole nationale supérieure d'arts et métiers (concours externe) — `JORFTEXT000000661542`
+- Arrêté du 8 septembre 1989 déterminant les pièces et les renseignements prévus à l'article 8 du décret n° 89-636 du 8 septembre 1989 pris pour l'application de la loi n° 89-378 du 13 juin 1989 relatif à l'organisation judiciaire en Nouvelle-Calédonie et fixant dans les territoires de la Nouvelle-Calédonie et des îles Wallis et Futuna le siège et le ressort de la cour d'appel, des tribunaux de première instance et des sections détachées des tribunaux de première instance — `JORFTEXT000000661346`
+- Arrêté du 8 septembre 1989 relatif à la rémunération des vacataires mis en place en qualité de conseiller public — `JORFTEXT000000477563`
+- Arrêté du 11 septembre 1989 pris en application de l'article R. 322-7-1 du code du travail — `JORFTEXT000000661855`
+- Arrêté du 11 septembre 1989 relatif aux conventions d'aide à la mobilité géographique du Fonds national de l'emploi — `JORFTEXT000000661857`
+- Arrêté du 11 septembre 1989 rendant obligatoires des normes relatives aux prescriptions techniques d'hygiène et de sécurité des chariots de manutention automoteurs et de leurs équipements — `JORFTEXT000000840683`
+- Arrêté du 12 septembre 1989 relatif aux conditions d'élection des représentants des praticiens hospitaliers à temps plein au sein du conseil de discipline dont la composition est fixée par le décret n° 85-1295 du 4 décembre 1985 modifié — `JORFTEXT000000478846`
+- Arrêté du 12 septembre 1989 rendant obligatoire une norme relative aux informations qui doivent figurer sur les chariots de manutention automoteurs et leurs équipements — `JORFTEXT000000479089`
+- Arrêté du 13 septembre 1989 fixant les essais et mesures relatifs à la conformité des chariots de manutention automoteurs et de leurs équipements et rendant obligatoire une norme spécifiant ces essais et mesures et leurs résultats — `JORFTEXT000000667220`
+- Arrêté du 13 septembre 1989 relatif au contrôle médical des inaptitudes à la pratique de l'éducation physique et sportive dans les établissements d'enseignement — `JORFTEXT000000840437`
+- Arrêté du 14 septembre 1989 relatif au certificat de conformité prévu par l'article R. 233-68 du code du travail et à la marque de conformité prévue par l'article R. 233-69 du code du travail, des chariots de manutention automoteurs — `JORFTEXT000000840684`
+- Arrêté du 15 septembre 1989 fixant les rémunérations des médecins chargés de l'instruction des demandes de carte d'invalidité à " double barre rouge " — `JORFTEXT000000506898`
+- Arrêté du 18 septembre 1989 portant fixation des conditions d'émission des factures et de paiement des sommes dues au titre des services de télécommunications — `JORFTEXT000000684623`
+- Arrêté du 20 septembre 1989 relatif au concours interne d'accès au cycle de formation des élèves directeurs d'hôpitaux. — `LEGITEXT000006073091`
+- Arrêté du 21 septembre 1989 portant agrément de l'accord du 5 juillet 1989 relatif à la rémunération des travailleurs privés d'emploi accomplissant une action de formation — `JORFTEXT000000479092`
+- Arrêté du 22 septembre 1989 autorisant la création d'un traitement informatisé de calcul de taxe professionnelle — `JORFTEXT000000863349`
+- Arrêté du 22 septembre 1989 fixant les bases de calcul de la contribution due par les communes en contrepartie des missions d'aide technique à la gestion communale qu'elles confient aux directions départementales de l'équipement — `JORFTEXT000000686346`
+- Arrêté du 22 septembre 1989 relatif au traitement automatisé de gestion et suivi des ateliers de saisie des données des centres régionaux d'informatique de la direction générale des impôts — `JORFTEXT000000863348`
+- Arrêté du 25 septembre 1989 modifiant l'arrêté du 26 avril 1965 fixant les modalités de concours et d'examens professionnels pour l'accès à certains emplois des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000499503`
+- Arrêté du 26 septembre 1989 relatif à la validation pour la retraite des services accomplis par certains personnels de l'Institut national d'études démographiques en qualité d'agent contractuel ou auxiliaire — `JORFTEXT000000498789`
+- Arrêté du 28 septembre 1989 fixant le montant des allocations journalières versées au personnel technique recruté à titre temporaire au Conservatoire national des arts et métiers — `JORFTEXT000000684904`
+- Arrêté du 28 septembre 1989 modifiant l'arrêté du 15 mai 1974 relatif à l'estampillage sanitaire des viandes de boucherie et des produits à base de viande — `JORFTEXT000000499511`
+- Arrêté du 28 septembre 1989 portant homologation du règlement de la Commission des opérations de bourse relatif aux offres publiques et acquisitions de blocs de contrôle — `JORFTEXT000000506905`
+- Arrêté du 28 septembre 1989 portant homologation du règlement de la Commission des opérations de bourse relatif aux organismes de placement collectif en valeurs mobilières — `JORFTEXT000000338990`
+- Arrêté du 28 septembre 1989 relatif à l'organisation de la direction de l'administration et du financement de la recherche — `JORFTEXT000000688295`
+- Arrêté du 28 septembre 1989 relatif à l'organisation de la délégation à l'information scientifique et technique — `JORFTEXT000000688294`
+- Arrêté du 28 septembre 1989 relatif à l'organisation des départements scientifiques et techniques de la direction générale de la recherche et de la technologie — `JORFTEXT000000339184`
+- Arrêté du 1 octobre 1989 relatif à l'importation de matériel de multiplication de la vigne originaire ou en provenance des pays membres de la Communauté économique européenne — `JORFTEXT000000315906`
+- Arrêté du 2 novembre 1989 portant application de l'article L. 322-7 relatif à l'aide à l'adaptation des salariés aux évolutions de l'emploi, dans le cadre des accords sur l'emploi — `JORFTEXT000000505025`
+- Arrêté du 2 octobre 1989 relatif à l'emploi du d-l-alpha-tocophérol de synthèse, du d-l-gamma-tocophérol de synthèse, du d-l-delta-tocophérol de synthèse et des extraits d'origine naturelle riches en tocophérols dans les arômes alimentaires et les huiles essentielles — `JORFTEXT000000499520`
+- Arrêté du 3 octobre 1989 fixant les modèles des formulaires relatifs au revenu minimum d'insertion — `JORFTEXT000000874031`
+- Arrêté du 3 octobre 1989 relatif à l'organisation du stage probatoire organisé à l'intention des techniciens des travaux publics de l'Etat (service de l'équipement) reçus au concours interne d'admission à l'Ecole nationale des travaux publics de l'État — `JORFTEXT000000870425`
+- Arrêté du 5 octobre 1989 portant création d'une commission chargée de donner son avis en matière d'accidents du travail survenant aux personnels non titulaires du Haut-Commissariat à la stratégie et au plan et services rattachés et de maladies professionnelles — `JORFTEXT000000685619`
+- Arrêté du 6 octobre 1989 complétant l'arrêté du 8 août 1986 portant désignation de personnes responsables des marchés — `JORFTEXT000000685377`
+- Arrêté du 6 octobre 1989 relatif aux méthodes de prélèvement des laits de conserve partiellement ou totalement déshydratés destinés à l'alimentation humaine en vue de l'analyse chimique — `JORFTEXT000000499498`
+- Arrêté du 9 octobre 1989 abrogeant l'arrêté du 27 octobre 1971 modifié relatif à l'organisation, à la procédure et aux instruments du contrôle tarifaire ainsi qu'à la répression des infractions dans le domaine des tarifications bilatérales par route établies entre les Etats membres de la Communauté économique européenne — `JORFTEXT000000500056`
+- Arrêté du 9 octobre 1989 portant nomination à la commission de technologie alimentaire — `JORFTEXT000000339202`
+- Arrêté du 9 octobre 1989 relatif à une mission d'information, de concertation et de proposition sur la réforme hospitalière — `JORFTEXT000000871388`
+- Arrêté du 10 octobre 1989 complétant l'arrêté du 17 octobre 1983 fixant la liste des médicaments que les sages-femmes peuvent prescrire et les conditions de leur délivrance par les pharmaciens. — `JORFTEXT000000705137`
+- Arrêté du 10 octobre 1989 portant modification de l'arrêté du 17 octobre 1983 fixant la liste des examens radiologiques, de laboratoire et de recherche que les sages-femmes peuvent prescrire. — `JORFTEXT000000705136`
+- Arrêté du 12 octobre 1989 complétant l'arrêté du 12 décembre 1988 relatif à la neutralisation de certaines prestations pour le calcul de l'allocation de revenu minimum d'insertion — `JORFTEXT000000499734`
+- Arrêté du 12 octobre 1989 relatif aux conditions d'aptitude exigées des candidats au poste de directeur de caisse de crédit municipal — `JORFTEXT000000339628`
+- Arrêté du 13 octobre 1989 modifiant l'arrêté du 11 mars 1986 portant application de l'article 3 de la directive C.E.E. n° 84-526 relative aux bouteilles à gaz sans soudure en aluminium non allié et en alliage d'aluminium — `JORFTEXT000000499508`
+- Arrêté du 13 octobre 1989 modifiant l'arrêté du 11 mars 1986 portant application de l'article 3 de la directive n° 84-525 C.E.E. relative aux bouteilles à gaz en acier sans soudure — `JORFTEXT000000499282`
+- Arrêté du 13 octobre 1989 modifiant l'arrêté du 16 février 1989 relatif à l'exploitation et aux contrôles périodiques des appareils à pression de vapeur à couvercle amovible — `JORFTEXT000000499509`
+- Arrêté du 13 octobre 1989 modifiant l'arrêté du 27 janvier 1981 relatif à l'emploi des bouteilles forgées de construction ancienne — `JORFTEXT000000686345`
+- Arrêté du 13 octobre 1989 relatif à la liste des espèces végétales sauvages pouvant faire l'objet d'une réglementation préfectorale permanente ou temporaire — `JORFTEXT000000339093`
+- Arrêté du 15 octobre 1989 modifiant l'arrêté du 8 septembre 1987 portant création d'une commission des maladies mentales — `JORFTEXT000000863824`
+- Arrêté du 16 octobre 1989 modifiant l'arrêté du 25 avril 1977 relatif aux mesures de sécurité applicables aux chariots automoteurs de manutention à conducteurs portés — `JORFTEXT000000319325`
+- Arrêté du 16 octobre 1989 relatif aux mesures de blocage et d'échelonnement des contingents de rhum traditionnel et de rhum agricole — `JORFTEXT000000499268`
+- Arrêté du 16 octobre 1989 relatif aux modalités d'attribution des contingents de rhum traditionnel et de rhum agricole — `JORFTEXT000000874025`
+- Arrêté du 17 octobre 1989 relatif au rôle des directions régionales des affaires sanitaires et sociales dans le cadre de l'organisation de l'administration dans le domaine de l'eau — `JORFTEXT000000863606`
+- Arrêté du 18 octobre 1989 fixant les modalités de remboursement des sommes perçues en qualité d'allocataire d'enseignement — `JORFTEXT000000339842`
+- Arrêté du 18 octobre 1989 portant approbation de l'avenant n° 1 à la convention du 28 février 1984, conclu entre la société Télédiffusion de France et la société d'exploitation de la 4e chaîne de télévision dénommée Canal Plus — `JORFTEXT000000685392`
+- Arrêté du 23 octobre 1989 fixant la liste des personnels de l'enseignement supérieur pouvant bénéficier de la prime de recherche et d'enseignement supérieur instituée parle décret n° 89-775 du 23 octobre 1989 relatif à la prime de recherche et d'enseignement supérieur des personnels de l'enseignement supérieur relevant du ministère chargé de l'enseignement supérieur — `JORFTEXT000000704860`
+- Arrêté du 23 octobre 1989 portant création d'un traitement automatisé d'informations nominatives sur les actions de recherche et de développement des institutions sans but lucratif dans le domaine scientifique et technique — `JORFTEXT000000339837`
+- Arrêté du 23 octobre 1989 relatif aux astreintes des internes — `JORFTEXT000000315679`
+- Arrêté du 23 octobre 1989 relatif à l'organisation et à l'indemnisation des services de garde dans les hôpitaux publics autres que les hôpitaux locaux — `LEGITEXT000006072893`
+- Arrêté du 25 octobre 1989 portant création d'une mission juridique du Conseil d'Etat au sein du ministère de la culture, de la communication, des grands travaux et du Bicentenaire — `JORFTEXT000000874052`
+- Arrêté du 27 octobre 1989 modifiant l'arrêté du 6 septembre 1976 relatif aux écoles de cadres de kinésithérapie — `JORFTEXT000000315414`
+- Arrêté du 27 octobre 1989 portant modification de l'arrêté du 13 mars 1987 modifié portant organisation et attributions de la direction générale de l'administration — `JORFTEXT000000499738`
+- Arrêté du 27 octobre 1989 portant organisation de la direction régionale de l'équipement d'Ile-de-France — `JORFTEXT000000705281`
+- Arrêté du 27 octobre 1989 relatif à la construction et au contrôle des sonomètres — `JORFTEXT000000864052`
+- Arrêté du 30 octobre 1989 fixant le classement des cours d'eau, canaux et plans d'eau en deux catégories — `JORFTEXT000000339220`
+- Arrêté du 30 octobre 1989 modifiant l'arrêté du 24 novembre 1987 fixant la liste des cours d'eau, parties de cours d'eau et plans d'eau où la taille minimum de capture de la truite et de l'omble de fontaine est ramenée à 0,18 m — `JORFTEXT000000166256`
+- Arrêté du 30 octobre 1989 modifiant l'arrêté du 24 novembre 1987 fixant la liste des cours d'eau, parties de cours d'eau et plans d'eau où la taille minimum de capture de la truite et de l'omble de fontaine est ramenée à 0,18 mètre — `JORFTEXT000000687822`
+- Arrêté du 30 octobre 1989 modifiant l'arrêté du 24 novembre 1987 modifiant la liste des grands lacs intérieurs de montagne pour lesquels peut être établie une réglementation spéciale de la pêche et la composition des commissions consultatives — `JORFTEXT000000506918`
+- Arrêté du 30 octobre 1989 modifiant l'arrêté du 7 mai 1988 fixant les modalités de rémunération des attachés temporaires d'enseignement et de recherche — `JORFTEXT000000871135`
+- Arrêté du 30 octobre 1989 portant création de traitements automatisés d'informations nominatives relatifs à la gestion des communications téléphoniques par autocommutateurs dans les organismes relevant de la direction générale de la gendarmerie nationale — `JORFTEXT000000863614`
+- Arrêté du 30 octobre 1989 portant incorporation à l'annexe IV au code général des impôts de divers textes modifiant et complétant cette annexe — `JORFTEXT000000499612`
+- Arrêté du 31 octobre 1989 relatif aux prêts spéciaux du Crédit agricole mutuel consentis aux éleveurs victimes de la sécheresse de 1989 — `JORFTEXT000000691156`
+- Arrêté du 2 novembre 1989 portant fixation de la tarification du Minitel 2 — `JORFTEXT000000314931`
+- Arrêté du 2 novembre 1989 relatif à une aide au stockage privé des vins de table — `JORFTEXT000000506430`
+- Arrêté du 3 novembre 1989 fixant les caractéristiques de gestion que doivent présenter les employeurs déposant mensuellement auprès de l'Etablissement national des invalides de la marine une déclaration nominative informatisée de services, cotisations et contributions — `JORFTEXT000000505946`
+- Arrêté du 3 novembre 1989 portant agrément de l'avenant n° 2 du 13 septembre 1989 à la convention du 6 juillet 1988 relative à l'assurance chômage — `JORFTEXT000000871620`
+- Arrêté du 3 novembre 1989 portant agrément de l'avenant n° 4 du 13 septembre 1989 au règlement annexé à la convention du 6 juillet 1988 relative à l'assurance chômage — `JORFTEXT000000315190`
+- Arrêté du 4 novembre 1989 modifiant l'arrêté du 16 août 1951 modifié fixant les conditions de vérification des appareils de levage autres que les ascenseurs et monte-charge — `JORFTEXT000000863605`
+- Arrêté du 5 novembre 1989 fixant les prélèvements à opérer sur le produit de la taxe instituée à l'article 3 de la loi n° 72-657 du 13 juillet 1972 modifiée pour la couverture des frais de gestion de l'organisme chargé du recouvrement de cette taxe — `JORFTEXT000000524372`
+- Arrêté du 6 novembre 1989 fixant les taux de rémunération des heures complémentaires — `JORFTEXT000000315917`
+- Arrêté du 6 novembre 1989 portant modification de l'arrêté du 7 mars 1986 relatif aux conditions d'admission dans les établissements de formation au diplôme d'Etat d'assistant de service social — `JORFTEXT000000687824`
+- Arrêté du 6 novembre 1989 relatif à la taxe de stockage et à la taxe destinée au budget annexe des prestations sociales agricoles en matière d'importation et d'exportation de céréales et produits dérivés — `JORFTEXT000000685630`
+- Arrêté du 7 novembre 1989 portant modification du code de procédure pénale (quatrième partie : Arrêtés) — `JORFTEXT000000691397`
+- Arrêté du 7 novembre 1989 relatif à la déclaration prévue à l'article L. 162-10 du code de la santé publique — `JORFTEXT000000498809`
+- Arrêté du 8 novembre 1989 modifiant l'arrêté du 8 octobre 1986 relatif aux conditions sanitaires des échanges intracommunautaires de bovins et porcins — `JORFTEXT000000315915`
+- Arrêté du 9 novembre 1989 fixant le taux de l'indemnité spéciale attribuée aux instituteurs affectés dans les établissements régionaux d'enseignement adapté et les écoles régionales du premier degré, aux instituteurs affectés dans les sections d'éducation spécialisées, aux directeurs adjoints chargés de section d'éducation spécialisée et aux instituteurs affectés au Centre national d'enseignement à distance — `JORFTEXT000000505713`
+- Arrêté du 9 novembre 1989 relatif à l'engagement par l'Agence nationale pour l'emploi des frais de transport gratuit et de recherche d'emploi — `JORFTEXT000000691406`
+- Arrêté du 10 novembre 1989 modifiant l'arrêté du 14 avril 1965 relatif à l'organisation du sauvetage dans les mines de combustibles minéraux solides — `JORFTEXT000000873817`
+- Arrêté du 10 novembre 1989 revalorisant les plafonds de loyer à prendre en considération pour le calcul des allocations de logement — `JORFTEXT000000686588`
+- Arrêté du 13 novembre 1989 portant création du certificat de spécialisation Employé traiteur — `JORFTEXT000000315919`
+- Arrêté du 14 novembre 1989 relatif à l'émission des obligations assimilables du Trésor de la série Novembre 1989 — `JORFTEXT000000506175`
+- Arrêté du 14 novembre 1989 relatif à la durée maximale du travail journalier dans les chantiers chauds — `JORFTEXT000000506442`
+- Arrêté du 15 novembre 1989 modifiant l'arrêté du 1er avril 1981 relatif au programme et à la durée des enseignements dispensés dans les centres de formation professionnelle d'avocats — `JORFTEXT000000690677`
+- Arrêté du 15 novembre 1989 modifiant l'arrêté du 22 octobre 1986 portant organisation et fonctionnement du comité des archives de la défense — `JORFTEXT000000863627`
+- Arrêté du 15 novembre 1989 modifiant l'arrêté du 3 juillet 1978 modifié relatif au calcul de l'aide personnalisée au logement — `JORFTEXT000000690678`
+- Arrêté du 15 novembre 1989 modifiant l'arrêté du 30 juin 1979 modifié relatif au calcul de l'aide personnalisée au logement attribuée aux personnes résidant dans un logement-foyer — `JORFTEXT000000506178`
+- Arrêté du 15 novembre 1989 modifiant l'arrêté du 7 novembre 1983 relatif à la constitution d'un bureau du Conseil national de la consommation — `JORFTEXT000000690923`
+- Arrêté du 17 novembre 1989 fixant la convention type relative à la dispense d'avance des frais de transports sanitaires terrestres — `JORFTEXT000000498801`
+- Arrêté du 17 novembre 1989 modifiant l'arrêté du 16 mai 1989 fixant les conditions de commercialisation du Colissimo — `JORFTEXT000000315678`
+- Arrêté du 17 novembre 1989 modifiant l'arrêté du 6 octobre 1989 fixant la répartition du nombre des allocations d'enseignement à attribuer à compter du 1er septembre 1989 — `JORFTEXT000000691163`
+- Arrêté du 17 novembre 1989 portant abrogation de l'article A. 332-4 du code des assurances — `JORFTEXT000000316373`
+- Arrêté du 20 novembre 1989 relatif aux attributions et à l'organisation de l'établissement d'études et de recherches météorologiques — `JORFTEXT000000499514`
+- Arrêté du 20 novembre 1989 relatif à la couverture par les fédérations départementales des chasseurs des frais d'indemnisation des dommages du gibier — `JORFTEXT000000338991`
+- Arrêté du 21 novembre 1989 modifiant l'arrêté du 21 novembre 1979 relatif aux conditions d'élimination des huiles usagées — `JORFTEXT000000687828`
+- Arrêté du 21 novembre 1989 modifiant l'arrêté du 7 juin 1960 instituant une commission spécialement constituée en vue d'examiner les personnes atteintes d'une amputation ou d'un trouble de fonctionnement pour la délivrance ou le maintien du permis de conduire — `JORFTEXT000000866150`
+- Arrêté du 22 novembre 1989 complétant l'arrêté du 23 juillet 1947 modifié et l'arrêté du 3 octobre 1985 fixant les conditions dans lesquelles des douches doivent être mises à la disposition du personnel effectuant des travaux insalubres ou salissants — `JORFTEXT000000863845`
+- Arrêté du 22 novembre 1989 fixant le programme et les modalités des examens professionnels prévus à l'article 44 (dernier alinéa) du décret n° 89-609 du 1er septembre 1989 portant statuts particuliers des personnels de rééducation de la fonction publique hospitalière — `JORFTEXT000000316616`
+- Arrêté du 22 novembre 1989 relatif aux solutions techniques applicables aux immeubles collectifs ne comportant pas plus de cinquante logements — `JORFTEXT000000342186`
+- Arrêté du 23 novembre 1989 modifiant l'arrêté du 4 octobre 1968 déterminant les modalités de calcul des ressources consacrées au financement de l'action sociale des caisses d'allocations familiales dans les départements d'outre-mer. — `JORFTEXT000000707920`
+- Arrêté du 24 novembre 1989 fixant les mesures financières relatives à la lutte contre l'enzootie de rage des animaux sauvages — `JORFTEXT000000685393`
+- Arrêté du 24 novembre 1989 modifiant l'arrêté du 16 décembre 1985 relatif aux cotisations d'accidents du travail dues pour les élèves et étudiants des établissements d'enseignement relevant de l'article L. 412-8 (2°) du code de la sécurité sociale — `JORFTEXT000000866144`
+- Arrêté du 24 novembre 1989 modifiant le code de procédure pénale (4e partie : Arrêtés) et relatif à la désignation des officiers de police judiciaire de la police nationale — `JORFTEXT000000342061`
+- Arrêté du 24 novembre 1989 relatif à l'automatisation de fichiers d'usagers destinés à la gestion de la distribution postale dans le bureau de poste de Granville (Manche) — `JORFTEXT000000499287`
+- Arrêté du 24 novembre 1989 relatif à la création du traitement automatisé d'informations nominatives dont l'objet est l'information des bénéficiaires de permis de construire sur la mise en place de boîtes aux lettres normalisées — `JORFTEXT000000339197`
+- Arrêté du 27 novembre 1989 modifiant l'arrêté du 4 avril 1984 relatif au règlement sur les marchés des organismes de sécurité sociale du régime général — `JORFTEXT000000499748`
+- Arrêté du 27 novembre 1989 portant création du Bulletin officiel du ministère de la coopération et du développement — `JORFTEXT000000506919`
+- Arrêté du 28 novembre 1989 relatif aux commissions administratives paritaires de la grande chancellerie de la légion d'honneur — `JORFTEXT000000687829`
+- Arrêté du 28 novembre 1989 relatif aux conditions de délivrance et d'emploi de la chloralose (glucochloral) en agriculture — `JORFTEXT000000316396`
+- Arrêté du 29 novembre 1989 fixant le montant des subsides pouvant être reçus par les condamnés et considérés comme ayant un caractère alimentaire pour les prévenus — `JORFTEXT000000684865`
+- Arrêté du 29 novembre 1989 modifiant l'arrêté du 9 décembre 1988 relatif aux indemnités susceptibles d'être allouées aux sapeurs-pompiers professionnels participant à la campagne de lutte contre les feux de forêts — `JORFTEXT000000499048`
+- Arrêté du 30 novembre 1989 portant organisation à titre transitoire de sessions aménagées de formation au diplôme d'Etat d'ambulancier — `JORFTEXT000000873818`
+- Arrêté du 30 novembre 1989 relatif au paiement des impositions comprises dans les rôles d'impôt sur le revenu mis en recouvrement au cours du mois de décembre 1989 — `JORFTEXT000000864063`
+- Arrêté du 30 novembre 1989 relatif à l'enrichissement de la terminologie de l'ingénierie nucléaire — `JORFTEXT000000686092`
+- Arrêté du 1 décembre 1989 fixant la limite de paiement par remise d'obligations renouvelables du Trésor et la valeur d'échange de ces titres pour l'émission d'obligations assimilables du Trésor de la série Décembre 1989 — `JORFTEXT000000864061`
+- Arrêté du 1 décembre 1989 fixant la valeur du coupon à échéance du 13 décembre 1990 pour les obligations à taux révisable Décembre 1997 (code Sicovam n° 10192) — `JORFTEXT000000316399`
+- Arrêté du 1 décembre 1989 modifiant l'arrêté du 19 mai 1987 relatif aux documents de transport devant se trouver à bord des véhicules de transport routier de marchandises — `JORFTEXT000000708123`
+- Arrêté du 1 décembre 1989 portant fixation de l'assiette forfaitaire des cotisations de sécurité sociale dues pour les agents temporaires recrutés en vue du recensement général de la population en 1990 — `JORFTEXT000000684918`
+- Arrêté du 1 décembre 1989 relatif à la composition du parc de la batellerie — `JORFTEXT000000707088`
+- Arrêté du 4 décembre 1989 fixant les conditions d'émission des obligations P.T.T. 1989 — `JORFTEXT000000863358`
+- Arrêté du 4 décembre 1989 relatif à la mise en oeuvre d'un contrôle national des attributions multiples de revenu minimum d'insertion. — `JORFTEXT000000348416`
+- Arrêté du 5 décembre 1989 portant création du groupe interministériel sur la sécurité domestique — `JORFTEXT000000499279`
+- Arrêté du 5 décembre 1989 relatif à l'utilisation de l'acide cyanhydrique pour la destruction des animaux vecteurs de la rage — `JORFTEXT000000339531`
+- Arrêté du 5 décembre 1989 relatif à l'élection complémentaire des membres de la juridiction disciplinaire prévue à l'article 5 de l'ordonnance n° 58-1373 du 30 décembre 1958 (médecine) — `JORFTEXT000000499278`
+- Arrêté du 5 décembre 1989 relatif à l'élection complémentaire des membres de la juridiction disciplinaire prévue à l'article 5 de l'ordonnance n° 58-1373 du 30 décembre 1958 (odontologie) — `JORFTEXT000000684920`
+- Arrêté du 6 décembre 1989 autorisant l'informatisation de résumés de sortie standardisés " modifiés " expérimentaux dans les établissements hospitaliers volontaires — `JORFTEXT000000532324`
+- Arrêté du 6 décembre 1989 autorisant l'informatisation de résumés de sortie standardisés modifiés expérimentaux dans les établissements hospitaliers volontaires — `JORFTEXT000000341891`
+- Arrêté du 6 décembre 1989 portant nomination des recteurs présidents des commissions d'agrément pour la biologie médicale — `JORFTEXT000000339196`
+- Arrêté du 6 décembre 1989 pris en application de l'article R. 242-13 du code de la sécurité sociale. — `JORFTEXT000000685632`
+- Arrêté du 7 décembre 1989 fixant la valeur du coupon à échéance du 21 décembre 1990 pour les obligations à taux variable Décembre 1983 (code Sicovam n° 10018) — `JORFTEXT000000499289`
+- Arrêté du 7 décembre 1989 fixant les modalités et conditions d'attribution de bourses aux chercheurs de l'Ecole française d'Athènes — `JORFTEXT000000685152`
+- Arrêté du 7 décembre 1989 portant organisation du programme de recherche sur le génie génétique et l'environnement — `JORFTEXT000000158781`
+- Arrêté du 8 décembre 1989 modifiant l'arrêté du 7 mai 1976 fixant les modalités de l'examen pour la délivrance du permis de chasser — `JORFTEXT000000707453`
+- Arrêté du 11 décembre 1989 fixant la valeur du coupon à échéance du 15 mars 1990 pour les obligations assimilables de la troisième tranche de l'emprunt d'Etat Janvier 1988 (code Sicovam n° 11049) — `JORFTEXT000000685158`
+- Arrêté du 11 décembre 1989 fixant les conditions d'application aux personnels de l'Institut national de la santé et de la recherche médicale des dispositions du décret n° 67-290 du 28 mars 1967 fixant les modalités de calcul des émoluments des personnels de l'Etat et des établissements publics à caractère administratif en service à l'étranger — `JORFTEXT000000707169`
+- Arrêté du 11 décembre 1989 fixant pour 1988 le montant de la compensation prévue à l'article 33 quater du décret du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines — `JORFTEXT000000685625`
+- Arrêté du 11 décembre 1989 modifiant l'arrêté du 13 novembre 1987 portant autorisation d'exploitation d'un service de radiomessagerie unilatérale — `JORFTEXT000000524160`
+- Arrêté du 11 décembre 1989 portant création de la conférence des conservateurs régionaux de l'inventaire général — `JORFTEXT000000870926`
+- Arrêté du 13 décembre 1989 portant modification de l'arrêté du 6 janvier 1977 modifié réglementant le conditionnement des coquillages et fixant les modèles des imprimés et étiquettes devant accompagner les colis — `JORFTEXT000000708014`
+- Arrêté du 13 décembre 1989 relatif à l'émission des obligations assimilables du Trésor de la série Décembre 1989 — `JORFTEXT000000873816`
+- Arrêté du 14 décembre 1989 modifiant et complétant l'arrêté du 10 mars 1986 relatif à l'agrément C.E.E. et à la vérification C.E.E. des appareils à pression soumis à une directive particulière du Conseil des communautés européennes — `JORFTEXT000000870677`
+- Arrêté du 14 décembre 1989 modifiant l'arrêté du 13 janvier 1978 modifié relatif au renouvellement de l'épreuve des bouteilles en acier utilisées à l'emmagasinage de l'hydrogène ou d'un gaz de l'air — `JORFTEXT000000499751`
+- Arrêté du 14 décembre 1989 portant modification de l'arrêté du 21 septembre 1978 relatif aux récipients à double paroi utilisés à l'emmagasinage de gaz liquéfiés à basse température — `JORFTEXT000000342082`
+- Arrêté du 14 décembre 1989 portant modification de l'arrêté du 27 avril 1960 relatif à l'application de la réglementation sur les appareils à pression aux installations de production ou de mise en oeuvre du froid — `JORFTEXT000000524990`
+- Arrêté du 14 décembre 1989 relatif au taux de travail maximal admissible des appareils à pression de gaz soumis aux dispositions de l'arrêté du 23 juillet 1943 et portant modification des arrêtés du 23 juillet 1943 et du 16 décembre 1980 — `JORFTEXT000000342081`
+- Arrêté du 18 décembre 1989 fixant le taux des redevances superficiaires applicables aux permis forestiers dans le département de la Guyane — `JORFTEXT000000339741`
+- Arrêté du 18 décembre 1989 portant abrogation de l'arrêté du 7 mai 1987 fixant les cotisations dues par les associations intermédiaires pour certains de leurs salariés — `JORFTEXT000000870678`
+- Arrêté du 18 décembre 1989 relatif à l'informatisation des déclarations obligatoires de tuberculose — `JORFTEXT000000707504`
+- Arrêté du 19 décembre 1989 déterminant les valeurs minima et maxima des loyers applicables aux logements construits en application du titre II de la loi du 13 juillet 1928 et n'appartenant pas aux organismes d'H.L.M. — `JORFTEXT000000524835`
+- Arrêté du 19 décembre 1989 modifiant les dispositions de l'arrêté du 13 mars 1987 portant organisation et attributions de la direction de la production et des échanges — `JORFTEXT000000339219`
+- Arrêté du 20 décembre 1989 fixant la composition du jury et les modalités du concours sur titres permettant l'accès au corps de manipulateur d'électroradiologie médicale — `JORFTEXT000000707393`
+- Arrêté du 20 décembre 1989 fixant la composition du jury et les modalités du concours sur titres permettant l'accès au corps de technicien de laboratoire — `JORFTEXT000000159246`
+- Arrêté du 20 décembre 1989 fixant le programme et les modalités du concours sur épreuves pour l'accès au corps des préparateurs en pharmacie — `JORFTEXT000000159389`
+- Arrêté du 20 décembre 1989 fixant les modalités des concours professionnels pour l'accès à la classe fonctionnelle du corps de préparateur en pharmacie et du corps de technicien de laboratoire (cadre d'extinction) — `JORFTEXT000000707394`
+- Arrêté du 20 décembre 1989 fixant les modalités des examens professionnels permettant l'accès au grade de technicien de laboratoire surveillant et de manipulateur d'électroradiologie surveillant — `JORFTEXT000000158778`
+- Arrêté du 21 décembre 1989 fixant la liste des actions des sociétés françaises traitées sur le marché hors cote des bourses de valeurs dont l'achat ou la vente sont à prendre en considération pour l'application du régime de détaxation — `JORFTEXT000000339642`
+- Arrêté du 21 décembre 1989 fixant la moyenne nationale de participation des communes aux dépenses légales d'aide sociale et de santé des départements — `JORFTEXT000000524188`
+- Arrêté du 21 décembre 1989 modifiant l'arrêté du 28 décembre 1987 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles des sportifs professionnels — `JORFTEXT000000339641`
+- Arrêté du 21 décembre 1989 relatif à l'informatisation du suivi des délais impartis par les tribunaux administratifs — `JORFTEXT000000342653`
+- Arrêté du 21 décembre 1989 relatif à la commission d'animation touristique — `JORFTEXT000000525269`
+- Arrêté du 21 décembre 1989 relatif à la liste des établissements autorisés à délivrer, seuls, l'habilitation à diriger des recherches — `JORFTEXT000000342506`
+- Arrêté du 22 décembre 1989 définissant le contenu du dossier prescrit en application des articles 2, 4 et 6 du décret n° 89-788 du 24 octobre 1989 soumettant à déclaration et au contrôle de l'Etat certaines catégories d'ouvrages de transport d'hydrocarbures liquides ou liquéfiés — `JORFTEXT000000707037`
+- Arrêté du 22 décembre 1989 fixant le plafond de la participation des caisses primaires d'assurance maladie aux frais de séjour des assurés sociaux et de leurs ayants droit dans les stations de cure thermale — `LEGITEXT000006074025`
+- Arrêté du 22 décembre 1989 fixant les taux des cotisations patronales de sécurité sociale dues pour les voyageurs, représentants et placiers à cartes multiples — `JORFTEXT000000158756`
+- Arrêté du 22 décembre 1989 modifiant l'arrêté du 15 juillet 1970 relatif à la production et à la commercialisation de la volaille de Bresse — `JORFTEXT000000158681`
+- Arrêté du 22 décembre 1989 modifiant l'arrêté du 23 décembre 1987 portant fixation des cotisations forfaitaires d'assurance maladie des ministres des cultes et membres des congrégations religieuses — `JORFTEXT000000686580`
+- Arrêté du 22 décembre 1989 modifiant l'arrêté du 24 novembre 1967 relatif à la signalisation des routes et autoroutes — `JORFTEXT000000349887`
+- Arrêté du 22 décembre 1989 modifiant l'arrêté du 9 avril 1984 fixant le programme et les modalités des concours d'admission aux sessions de formation des assistants organisées à l'Ecole nationale de la santé publique pour l'accès aux emplois du personnel de direction des établissements énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique — `JORFTEXT000000524037`
+- Arrêté du 22 décembre 1989 modifiant le règlement intérieur modèle des caisses primaires d'assurance maladie pour le service des prestations annexé à l'arrêté du 19 juin 1947 — `JORFTEXT000000707870`
+- Arrêté du 22 décembre 1989 portant classement du territoire de la Brenne en parc naturel régional — `JORFTEXT000000686116`
+- Arrêté du 22 décembre 1989 portant inscription de l'emploi de chef de service de comptabilité des postes et télécommunications sur la liste des emplois prévus à l'article D. 15 du code des pensions civiles et militaires de retraite — `JORFTEXT000000525156`
+- Arrêté du 22 décembre 1989 relatif au recrutement des ingénieurs des techniques forestières civils — `JORFTEXT000000341945`
+- Arrêté du 22 décembre 1989 relatif au recrutement des élèves ingénieurs des travaux des eaux et forêts (fonctionnaires) — `JORFTEXT000000165375`
+- Arrêté du 26 décembre 1989 fixant les majorations destinées à couvrir les charges visées à l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles — `JORFTEXT000000870928`
+- Arrêté du 26 décembre 1989 modifiant l'arrêté du 17 mars 1988 autorisant la création d'un système automatisé d'information sur les retraités — `JORFTEXT000000158530`
+- Arrêté du 26 décembre 1989 portant homologation de règlements du Comité de la réglementation bancaire — `JORFTEXT000000500023`

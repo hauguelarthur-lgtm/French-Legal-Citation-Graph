@@ -1,0 +1,2174 @@
+# Décrets et décrets-lois — 2015 à 2017
+
+## 2015
+
+- Décret n° 2015-1865 du 30 décembre 2015 relatif aux bénéficiaires et aux prestations de la protection universelle maladie et à la cotisation forfaitaire prévue à l'article L. 381-8 du code de la sécurité sociale — `JORFTEXT000031740633`
+- Décret n° 2015-1866 du 30 décembre 2015 relatif au financement de l'amélioration de la qualité et de la sécurité des soins — `JORFTEXT000031740647`
+- Décret n° 2015-1868 du 30 décembre 2015 relatif à la liste des prestations minimales d'hébergement délivrées par les établissements d'hébergement pour personnes âgées dépendantes — `JORFTEXT000031740683`
+- Décret n° 2015-1869 du 30 décembre 2015 relatif à l'affiliation au régime général de sécurité sociale des personnes participant de façon occasionnelle à des missions de service public — `JORFTEXT000031740692`
+- Décret n° 2015-1872 du 30 décembre 2015 relatif à la mutualisation des pensions de retraite ayant un faible montant — `JORFTEXT000031740715`
+- Décret n° 2015-1873 du 30 décembre 2015 définissant le taux maximal d'évolution annuelle des prix des prestations relatives à l'hébergement de certains établissements accueillant des personnes âgées — `JORFTEXT000031740720`
+- Décret n° 2015-1874 du 30 décembre 2015 relatif aux modalités de fonctionnement des réunions conjointes des instances représentatives du personnel au sein des agences régionales de santé — `JORFTEXT000031740727`
+- Décret n° 2015-1875 du 30 décembre 2015 relatif aux cotisations applicables aux régimes d'assurance vieillesse complémentaire et invalidité décès des officiers ministériels, officiers publics et des compagnies judiciaires — `JORFTEXT000031740732`
+- Décret n° 2015-1876 du 30 décembre 2015 relatif aux taux de cotisations de droit commun dus au titre de l'assurance vieillesse-veuvage applicable à Saint-Pierre-et-Miquelon — `JORFTEXT000031740737`
+- Décret n° 2015-1877 du 30 décembre 2015 relatif au régime d'assurance vieillesse complémentaire des artistes et auteurs professionnels — `JORFTEXT000031740740`
+- Décret n° 2015-1878 du 30 décembre 2015 relatif aux commissions de coordination des politiques publiques de santé — `JORFTEXT000031740745`
+- Décret n° 2015-1879 du 30 décembre 2015 relatif à la conférence régionale de la santé et de l'autonomie — `JORFTEXT000031740750`
+- Décret n° 2015-1880 du 30 décembre 2015 relatif aux conseils de surveillance des agences régionales de santé — `JORFTEXT000031740756`
+- Décret n° 2015-1881 du 30 décembre 2015 relatif au régime spécial de sécurité sociale de la Régie autonome des transports parisiens — `JORFTEXT000031740763`
+- Décret n° 2015-1882 du 30 décembre 2015 relatif aux modalités de prise en charge des frais de santé en cas de maladie ou de maternité des bénéficiaires de la protection universelle maladie — `JORFTEXT000031740771`
+- Décret n° 2015-1883 du 30 décembre 2015 pris pour l'application de l'article 34 de la loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016 — `JORFTEXT000031740777`
+- Décret n° 2015-1885 du 30 décembre 2015 relatif à la simplification du compte personnel de prévention de la pénibilité — `JORFTEXT000031740858`
+- Décret n° 2015-1886 du 30 décembre 2015 relatif au portage salarial — `JORFTEXT000031740863`
+- Décret n° 2015-1887 du 30 décembre 2015 relatif au congé de formation économique, sociale et syndicale — `JORFTEXT000031740869`
+- Décret n° 2015-1888 du 30 décembre 2015 relatif à la simplification du compte personnel de prévention de la pénibilité et à la modification de certains facteurs et seuils de pénibilité — `JORFTEXT000031740873`
+- Décret n° 2015-1889 du 30 décembre 2015 relatif aux règles de composition et de fonctionnement du comité d'expertise prévu à l'article L. 5424-23 du code du travail — `JORFTEXT000031740878`
+- Décret n° 2015-1890 du 30 décembre 2015 modifiant le décret n° 2013-880 du 1er octobre 2013 relatif à l'expérimentation de la « garantie jeunes » — `JORFTEXT000031740881`
+- Décret n° 2015-1891 du 30 décembre 2015 fixant les taux et les montants des rémunérations versées aux stagiaires de la formation professionnelle à Mayotte — `JORFTEXT000031740885`
+- Décret n° 2015-1896 du 30 décembre 2015 modifiant le décret n° 2005-939 du 2 août 2005 portant statut particulier du corps de conception et de direction de la police nationale — `JORFTEXT000031740951`
+- Décret n° 2015-1897 du 30 décembre 2015 fixant les règles particulières applicables à certains frais auxquels sont directement exposés les services actifs de la police nationale et les unités de la gendarmerie nationale et leurs agents dans le cadre de leurs missions — `JORFTEXT000031740954`
+- Décret n° 2015-1901 du 30 décembre 2015 relatif à la mise en œuvre de la conditionnalité des aides de la politique agricole commune — `JORFTEXT000031741323`
+- Décret n° 2015-1903 du 30 décembre 2015 relatif au régime d'autorisation de plantations de vigne — `JORFTEXT000031741339`
+- Décret n° 2015-1904 du 30 décembre 2015 modifiant les seuils applicables aux marchés publics et autres contrats de la commande publique — `JORFTEXT000031741397`
+- Décret n° 2015-1905 du 30 décembre 2015 relatif aux modalités de transmission et de mise à disposition des informations constitutives du registre national du commerce et des sociétés — `JORFTEXT000031741407`
+- Décret n° 2015-1906 du 30 décembre 2015 relatif à la déduction des dépenses d'intermédiation locative du prélèvement prévu à l'article L. 302-7 du code de la construction et de l'habitation et modifiant certaines dispositions du même code relatives au logement social — `JORFTEXT000031741441`
+- Décret n° 2015-1907 du 30 décembre 2015 relatif aux modalités de mise à disposition des pièces justificatives des charges de copropriété — `JORFTEXT000031741450`
+- Décret n° 2015-1908 du 30 décembre 2015 relatif aux aides personnelles au logement — `JORFTEXT000031741456`
+- Décret n° 2015-1909 du 30 décembre 2015 relatif au Fonds national d'aide au logement — `JORFTEXT000031741462`
+- Décret n° 2015-1910 du 30 décembre 2015 relatif aux avances remboursables sans intérêt destinées au financement de travaux de rénovation afin d'améliorer la performance énergétique des logements anciens — `JORFTEXT000031741472`
+- Décret n° 2015-1911 du 30 décembre 2015 relatif au règlement des aides du fonds d'aide à la rénovation thermique des logements privés (FART) — `JORFTEXT000031741478`
+- Décret n° 2015-1917 du 30 décembre 2015 modifiant le code général des collectivités territoriales et relatif à la refonte de la carte des conseils économiques, sociaux et environnementaux régionaux, à leur composition et aux conditions d'exercice des mandats de leurs membres — `JORFTEXT000031741615`
+- Décret n° 2015-1919 du 30 décembre 2015 abrogeant diverses dispositions indemnitaires applicables à certains corps du ministère de la culture et de la communication — `JORFTEXT000031741634`
+- Décret n° 2015-1920 du 30 décembre 2015 relatif à l'indemnité spéciale allouée aux agents publics exerçant certaines fonctions de conseiller technique sportif auprès des fédérations sportives — `JORFTEXT000031741668`
+- Décret n° 2015-1924 du 30 décembre 2015 pris pour l'application de l'article 218-1 de la loi organique du 19 mars 1999 relative à la Nouvelle-Calédonie — `JORFTEXT000031741741`
+- Décret n° 2015-1925 du 30 décembre 2015 portant statut de l'établissement public administratif dénommé l'Agence de l'outre-mer pour la mobilité (LADOM) — `JORFTEXT000031741751`
+- Décret n° 2015-1926 du 30 décembre 2015 modifiant le décret n° 2012-14 du 5 janvier 2012 relatif à l'évaluation des moyens d'aération et à la mesure des polluants effectuées au titre de la surveillance de la qualité de l'air intérieur de certains établissements recevant du public — `JORFTEXT000031741934`
+- Décret n° 2015-1927 du 31 décembre 2015 relatif à l'Etablissement public d'aménagement de Paris-Saclay — `JORFTEXT000031742020`
+- Décret n° 2015-1928 du 31 décembre 2015 portant modification de diverses dispositions relatives aux aides à l'achat ou à la location de véhicules automobiles peu polluants de la partie réglementaire du code de l'énergie — `JORFTEXT000031742165`
+- Décret n° 2015-1929 du 31 décembre 2015 relatif à l'évaluation des acquis scolaires des élèves et au livret scolaire, à l'école et au collège — `JORFTEXT000031742252`
+
+## 2016
+
+- Décret n° 2016-1 du 2 janvier 2016 relatif à la prise en charge des victimes d'actes de terrorisme par les organismes d'assurance maladie — `JORFTEXT000031742390`
+- Décret n° 2016-2 du 4 janvier 2016 relatif à l'information triennale des salariés prévue par l'article 18 de la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire — `JORFTEXT000031758289`
+- Décret n° 2016-3 du 5 janvier 2016 relatif à l'entrée en vigueur d'un arrêté — `JORFTEXT000031769398`
+- Décret n° 2016-5 du 5 janvier 2016 portant création du Centre national des soins palliatifs et de la fin de vie — `JORFTEXT000031769527`
+- Décret n° 2016-6 du 5 janvier 2016 relatif à la durée de validité des autorisations d'urbanisme et portant diverses dispositions relatives à l'application du droit des sols et à la fiscalité associée — `JORFTEXT000031769678`
+- Décret n° 2016-7 du 5 janvier 2016 relatif aux exceptions à l'application du principe « silence vaut rejet » sur le fondement du 3° du I de l'article 21 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations — `JORFTEXT000031783036`
+- Décret n° 2016-10 du 8 janvier 2016 relatif au label « investissement socialement responsable » — `JORFTEXT000031800648`
+- Décret n° 2016-9 du 8 janvier 2016 concernant les ouvrages de production et de transport d'énergie renouvelable en mer — `JORFTEXT000031800532`
+- Décret n° 2016-12 du 11 janvier 2016 relatif aux conditions techniques d'organisation et de fonctionnement des structures dénommées « lits halte soins santé » (LHSS) et « lits d'accueil médicalisés » (LAM) — `JORFTEXT000031824723`
+- Décret n° 2016-13 du 11 janvier 2016 relatif à la production d'eau chaude sanitaire outre-mer — `JORFTEXT000031824893`
+- Décret n° 2016-11 du 12 janvier 2016 relatif au montant de l'aide juridictionnelle — `JORFTEXT000031824585`
+- Décret n° 2016-18 du 13 janvier 2016 relatif au régime de mutualisation de certaines heures syndicales dans les établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000031837458`
+- Décret n° 2016-17 du 14 janvier 2016 relatif à la société AREVA — `JORFTEXT000031837390`
+- Décret n° 2016-19 du 14 janvier 2016 modifiant les dispositions réglementaires du code général des collectivités territoriales relatives à la composition et au fonctionnement du Conseil national d'évaluation des normes — `JORFTEXT000031837617`
+- Décret n° 2016-21 du 14 janvier 2016 attribuant le grade de licence aux titulaires du diplôme de technicien supérieur en imagerie médicale et radiologie thérapeutique et aux titulaires du diplôme d'Etat de manipulateur d'électroradiologie médicale — `JORFTEXT000031844697`
+- Décret n° 2016-22 du 14 janvier 2016 modifiant l'article R. 518-61 du code monétaire et financier — `JORFTEXT000031844708`
+- Décret n° 2016-20 du 15 janvier 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000031844605`
+- Décret n° 2016-23 du 18 janvier 2016 relatif à la définition de la puissance installée des installations de production d'électricité qui utilisent des énergies renouvelables — `JORFTEXT000031872808`
+- Décret n° 2016-24 du 18 janvier 2016 relatif à l'Institut d'études politiques de Paris — `JORFTEXT000031872907`
+- Décret n° 2016-26 du 18 janvier 2016 relatif aux frais de trousseau et de pension des élèves des lycées de la défense admis au titre de l'aide au recrutement — `JORFTEXT000031873023`
+- Décret n° 2016-28 du 18 janvier 2016 fixant les modalités de financement du régime de retraite complémentaire obligatoire des non-salariés agricoles pour l'année 2015 en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy et à Saint-Martin — `JORFTEXT000031873177`
+- Décret n° 2016-27 du 19 janvier 2016 relatif aux obligations des maîtres d'ouvrage et des donneurs d'ordre dans le cadre de la réalisation de prestations de services internationales — `JORFTEXT000031873128`
+- Décret n° 2016-29 du 19 janvier 2016 relatif à la sécurité des remontées mécaniques et tapis roulants en zone de montagne — `JORFTEXT000031878889`
+- Décret n° 2016-30 du 19 janvier 2016 instituant une indemnité différentielle en faveur de certains personnels de la direction générale des finances publiques — `JORFTEXT000031878946`
+- Décret n° 2016-32 du 20 janvier 2016 relatif à la participation financière des agences de l'eau à la protection sociale complémentaire de leurs personnels contractuels — `JORFTEXT000031885630`
+- Décret n° 2016-33 du 20 janvier 2016 fixant la liste des pièces justificatives des dépenses des collectivités territoriales, des établissements publics locaux et des établissements publics de santé — `JORFTEXT000031885772`
+- Décret n° 2016-34 du 20 janvier 2016 portant dispositions pénales et de procédure pénale pour l'application du code de l'environnement de Saint-Barthélemy et modifiant le code de procédure pénale — `JORFTEXT000031886324`
+- Décret n° 2016-38 du 22 janvier 2016 relatif à la Commission nationale d'évaluation de la sécurité des ouvrages routiers — `JORFTEXT000031890400`
+- Décret n° 2016-39 du 22 janvier 2016 pris en application de l'article L. 224-14 du code de la route — `JORFTEXT000031890537`
+- Décret n° 2016-40 du 25 janvier 2016 instituant une aide à l'embauche dans les petites et moyennes entreprises — `JORFTEXT000031909980`
+- Décret n° 2016-43 du 26 janvier 2016 relatif au comité du système de distribution publique d'électricité — `JORFTEXT000031921986`
+- Décret n° 2016-44 du 26 janvier 2016 relatif aux sociétés exploitant un laboratoire de biologie médicale privé et aux sociétés de participations financières de profession libérale de biologistes médicaux — `JORFTEXT000031922109`
+- Décret n° 2016-45 du 26 janvier 2016 relatif aux modalités spécifiques d'aménagement de la procédure d'accréditation des laboratoires de biologie médicale pour la Guadeloupe, la Guyane, la Martinique, Mayotte, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon — `JORFTEXT000031922226`
+- Décret n° 2016-46 du 26 janvier 2016 relatif à la biologie médicale — `JORFTEXT000031922237`
+- Décret n° 2016-47 du 26 janvier 2016 relatif à l'entretien individuel des fonctionnaires exerçant leurs fonctions à Orange SA — `JORFTEXT000031922439`
+- Décret n° 2016-42 du 27 janvier 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000031921952`
+- Décret n° 2016-48 du 27 janvier 2016 modifiant les dispositions du code de l'éducation relatives au label « lycée des métiers » — `JORFTEXT000031933261`
+- Décret n° 2016-49 du 27 janvier 2016 relatif aux missions des comptables publics et des régisseurs chargés d'exécuter les opérations de l'Etat à l'étranger — `JORFTEXT000031933285`
+- Décret n° 2016-50 du 27 janvier 2016 relatif aux aides bovines relevant de la politique agricole commune — `JORFTEXT000031933699`
+- Décret n° 2016-51 du 27 janvier 2016 relatif aux décisions de classement des hôtels de tourisme — `JORFTEXT000031933712`
+- Décret n° 2016-52 du 27 janvier 2016 fixant l'entrée en vigueur des dispositions relatives au crédit d'impôt pour dépenses de production déléguée d'œuvres cinématographiques ou audiovisuelles et au crédit d'impôt pour dépenses de production exécutive d'œuvres cinématographiques et audiovisuelles prévues à l'article 77 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014 — `JORFTEXT000031933755`
+- Décret n° 2016-59 du 28 janvier 2016 instituant la commission des conditions de travail commune aux personnels de direction de la fonction publique hospitalière — `JORFTEXT000031939780`
+- Décret n° 2016-60 du 28 janvier 2016 relatif aux modalités d'acquittement partiel de l'obligation d'emploi des travailleurs handicapés — `JORFTEXT000031939796`
+- Décret n° 2016-61 du 28 janvier 2016 modifiant le décret n° 2008-952 du 12 septembre 2008 portant statut particulier du corps des sous-officiers de gendarmerie — `JORFTEXT000031939825`
+- Décret n° 2016-55 du 29 janvier 2016 relatif à l'obligation de constitution et de conservation de stocks stratégiques pétroliers — `JORFTEXT000031939302`
+- Décret n° 2016-62 du 29 janvier 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (2e circonscription de l'Aisne) — `JORFTEXT000031939844`
+- Décret n° 2016-63 du 29 janvier 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (2e circonscription des Yvelines) — `JORFTEXT000031939857`
+- Décret n° 2016-64 du 29 janvier 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (10e circonscription du Nord) — `JORFTEXT000031939870`
+- Décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement — `JORFTEXT000031940885`
+- Décret n° 2016-69 du 29 janvier 2016 approuvant le deuxième avenant à la convention de concession passée entre l'Etat et la Compagnie EIFFAGE du viaduc de Millau pour le financement, la conception, la construction, l'exploitation et l'entretien du viaduc de Millau et au cahier des charges annexé à cette convention — `JORFTEXT000031941043`
+- Décret n° 2016-71 du 29 janvier 2016 autorisant la société AREVA NC à modifier l'installation nucléaire de base STE 3 située dans son établissement de La Hague — `JORFTEXT000031941141`
+- Décret n° 2016-72 du 29 janvier 2016 approuvant la convention de concession passée entre l'Etat et la société concessionnaire de l'autoroute de contournement ouest de Strasbourg pour le financement, la conception, la construction, l'entretien, l'exploitation et la maintenance de l'autoroute A 355, autoroute de contournement ouest de Strasbourg, ainsi que le cahier des charges annexé à cette convention — `JORFTEXT000031941189`
+- Décret n° 2016-73 du 29 janvier 2016 relatif au service d'aide à la mobilité bancaire mentionné à l'article L. 312-1-7 du code monétaire et financier et aux plans d'épargne-logement inactifs mentionnés à l'article L. 312-20 du même code — `JORFTEXT000031941379`
+- Décret n° 2016-74 du 29 janvier 2016 relatif au diplôme d'Etat d'accompagnant éducatif et social et modifiant le code de l'action sociale et des familles (partie réglementaire) — `JORFTEXT000031941461`
+- Décret n° 2016-75 du 29 janvier 2016 modifiant plusieurs décrets statutaires relatifs aux sapeurs-pompiers professionnels — `JORFTEXT000031941575`
+- Décret n° 2016-76 du 29 janvier 2016 modifiant le décret n° 90-850 du 25 septembre 1990 portant dispositions communes à l'ensemble des sapeurs-pompiers professionnels — `JORFTEXT000031941675`
+- Décret n° 2016-77 du 29 janvier 2016 modifiant plusieurs décrets relatifs aux concours des sapeurs-pompiers professionnels — `JORFTEXT000031941690`
+- Décret n° 2016-78 du 29 janvier 2016 relatif au dispositif d'installation progressive en agriculture — `JORFTEXT000031941769`
+- Décret n° 2016-81 du 29 janvier 2016 relatif à l'emploi de conseiller numérique de l'Etat — `JORFTEXT000031941982`
+- Décret n° 2016-82 du 29 janvier 2016 modifiant le décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics — `JORFTEXT000031942003`
+- Décret n° 2016-83 du 29 janvier 2016 portant diverses dispositions relatives à la lutte contre le dopage — `JORFTEXT000031942028`
+- Décret n° 2016-84 du 29 janvier 2016 relatif aux sanctions disciplinaires en matière de lutte contre le dopage — `JORFTEXT000031942135`
+- Décret n° 2016-85 du 29 janvier 2016 modifiant le décret n° 2007-1532 du 24 octobre 2007 relatif aux redevances d'utilisation des fréquences radioélectriques dues par les titulaires d'autorisations d'utilisation de fréquences délivrées par l'Autorité de régulation des communications électroniques et des postes — `JORFTEXT000031963707`
+- Décret n° 2016-92 du 1er février 2016 modifiant le décret n° 81-778 du 13 août 1981 modifié fixant le tarif des droits à percevoir dans les chancelleries diplomatiques et consulaires et, en territoire français, par le ministère des relations extérieures — `JORFTEXT000031970387`
+- Décret n° 2016-93 du 1er février 2016 relatif aux tarifs réduits en matière de taxe intérieure de consommation modifiant le décret n° 2014-913 du 18 août 2014 relatif aux modalités d'application de l'article 265 nonies du code des douanes — `JORFTEXT000031970537`
+- Décret n° 2016-94 du 1er février 2016 portant application des dispositions de la loi du 27 septembre 2013 relative aux droits et à la protection des personnes faisant l'objet de soins psychiatriques et aux modalités de leur prise en charge — `JORFTEXT000031970564`
+- Décret n° 2016-95 du 1er février 2016 relatif à l'accueil d'un salarié en contrat de professionnalisation au sein de plusieurs entreprises — `JORFTEXT000031970746`
+- Décret n° 2016-99 du 1er février 2016 portant publication de la décision CM-I-15-5.2-1-2 du 11 juin 2015 relative à l'adoption d'un amendement à l'article 4.07 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes), adopté le 24 mai 1995, tel que modifié par la décision de la Commission de la Moselle CM/2008-I-6 du 19 juin 2008 (1) — `JORFTEXT000031974390`
+- Décret n° 2016-100 du 2 février 2016 relatif à la reconnaissance de la lourdeur du handicap — `JORFTEXT000031974532`
+- Décret n° 2016-101 du 2 février 2016 portant diverses dispositions relatives aux personnels enseignants et d'éducation relevant du ministre chargé de l'agriculture — `JORFTEXT000031974649`
+- Décret n° 2016-102 du 2 février 2016 relatif aux conventions de mise à disposition de fonctionnaires ou d'agents contractuels territoriaux auprès de personnes morales qui participent aux maisons de services au public ou qui les gèrent — `JORFTEXT000031974691`
+- Décret n° 2016-109 du 3 février 2016 relatif à la Commission nationale d'inscription et de discipline des administrateurs judiciaires et des mandataires judiciaires — `JORFTEXT000031978701`
+- Décret n° 2016-112 du 3 février 2016 relatif à la reconnaissance des qualifications requises pour procéder à la restauration d'un bien faisant partie des collections des musées de France — `JORFTEXT000031979083`
+- Décret n° 2016-103 du 4 février 2016 portant prorogation du mandat des membres du Haut Conseil de la famille — `JORFTEXT000031978456`
+- Décret n° 2016-104 du 4 février 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000031978461`
+- Décret n° 2016-110 du 4 février 2016 relatif au transfert à la Caisse d'amortissement de la dette sociale des déficits du régime général et du Fonds de solidarité vieillesse à effectuer en 2016 — `JORFTEXT000031978809`
+- Décret n° 2016-111 du 4 février 2016 pris pour l'application des articles 9 et 9-1 de la loi n° 88-227 du 11 mars 1988 modifiée relative à la transparence financière de la vie politique — `JORFTEXT000031978954`
+- Décret n° 2016-115 du 4 février 2016 relatif à diverses dispositions cynégétiques — `JORFTEXT000031983293`
+- Décret n° 2016-116 du 4 février 2016 modifiant le décret du 17 juin 1938 relatif à la réorganisation et à l'unification du régime d'assurance des marins — `JORFTEXT000031983307`
+- Décret n° 2016-117 du 5 février 2016 relatif au reversement des cotisations d'assurance vieillesse aux assurés qui justifient d'une faible durée d'assurance — `JORFTEXT000031984447`
+- Décret n° 2016-118 du 5 février 2016 portant dispositions transitoires relatives aux organismes à vocation sanitaire et aux organisations vétérinaires à vocation technique reconnus dans le cadre de la nouvelle délimitation des régions — `JORFTEXT000031984496`
+- Décret n° 2016-119 du 5 février 2016 relatif à l'identification des camélidés — `JORFTEXT000031984511`
+- Décret n° 2016-120 du 5 février 2016 pris pour l'application des articles L. 123-28-1 et L. 123-28-2 du code de commerce — `JORFTEXT000031984587`
+- Décret n° 2016-123 du 8 février 2016 portant création d'un 8e échelon dans le grade d'administrateur hors classe de l'Institut national de la statistique et des études économiques — `JORFTEXT000032000111`
+- Décret n° 2016-125 du 8 février 2016 modifiant le décret n° 2015-871 du 16 juillet 2015 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000032000258`
+- Décret n° 2016-126 du 8 février 2016 relatif à la mise en œuvre des programmes cofinancés par les fonds européens structurels et d'investissement pour la période 2014-2020 — `JORFTEXT000032000333`
+- Décret n° 2016-127 du 8 février 2016 relatif aux modalités de calcul du remboursement des frais de fonctionnement des services mis à disposition en application de l'article L. 5219-12 du code général des collectivités territoriales — `JORFTEXT000032000351`
+- Décret n° 2016-122 du 9 février 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000031999986`
+- Décret n° 2016-132 du 9 février 2016 portant création du « comité d'actualisation des barèmes des accidents du travail et des maladies professionnelles » — `JORFTEXT000032005250`
+- Décret n° 2016-133 du 9 février 2016 relatif à la suspension et au retrait des agréments des stages accomplis au cours du troisième cycle long des études odontologiques et du troisième cycle spécialisé des études pharmaceutiques — `JORFTEXT000032005259`
+- Décret n° 2016-135 du 9 février 2016 modifiant les livres III, VII et VIII du code du travail applicable à Mayotte — `JORFTEXT000032005341`
+- Décret n° 2016-136 du 9 février 2016 relatif à l'organisation économique dans le secteur du lait de chèvre et de brebis — `JORFTEXT000032005448`
+- Décret n° 2016-137 du 9 février 2016 relatif aux agréments d'engagement de service civique et de volontariat associatif — `JORFTEXT000032005497`
+- Décret n° 2016-140 du 10 février 2016 authentifiant la population des Français établis hors de France au 1er janvier 2016 — `JORFTEXT000032036355`
+- Décret n° 2016-142 du 10 février 2016 modifiant le décret n° 90-998 du 8 novembre 1990 portant statut du corps des ingénieurs du contrôle de la navigation aérienne — `JORFTEXT000032036420`
+- Décret n° 2016-143 du 10 février 2016 modifiant le décret n° 2008-1299 du 11 décembre 2008 créant la direction de la sécurité de l'aviation civile — `JORFTEXT000032036447`
+- Décret n° 2016-145 du 10 février 2016 relatif aux conditions dans lesquelles la majoration prévue à l'article L. 162-5-3 du code de la sécurité sociale n'est pas appliquée — `JORFTEXT000032036752`
+- Décret n° 2016-147 du 10 février 2016 portant création de la chambre de commerce et d'industrie territoriale Bordeaux Gironde — `JORFTEXT000032036914`
+- Décret n° 2016-148 du 10 février 2016 portant création de la chambre de commerce et d'industrie territoriale Ille-et-Vilaine — `JORFTEXT000032036921`
+- Décret n° 2016-149 du 10 février 2016 portant création de la chambre de commerce et d'industrie Finistère — `JORFTEXT000032036929`
+- Décret n° 2016-150 du 10 février 2016 modifiant les articles R.\* 442-13 et R.\* 442-14 du code de la construction et de l'habitation — `JORFTEXT000032036937`
+- Décret n° 2016-139 du 11 février 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000032036321`
+- Décret n° 2016-141 du 11 février 2016 relatif au statut d'électro-intensif et à la réduction de tarif d'utilisation du réseau public de transport accordée aux sites fortement consommateurs d'électricité — `JORFTEXT000032036397`
+- Décret n° 2016-144 du 11 février 2016 relatif au versement d'une indemnité kilométrique vélo par les employeurs privés — `JORFTEXT000032036463`
+- Décret n° 2016-146 du 11 février 2016 relatif aux modalités de publication et de transmission, par voie écrite et par voie électronique, des actes des collectivités territoriales et des établissements publics de coopération intercommunale — `JORFTEXT000032036829`
+- Décret n° 2016-152 du 11 février 2016 relatif aux centres de ressources, d'expertise et de performance sportive — `JORFTEXT000032037039`
+- Décret n° 2016-153 du 12 février 2016 relatif à l'organisation du service public régional de la formation professionnelle — `JORFTEXT000032048102`
+- Décret n° 2016-154 du 15 février 2016 fixant la procédure de transaction en matière de recouvrement de cotisations et contributions de sécurité sociale — `JORFTEXT000032066049`
+- Décret n° 2016-155 du 15 février 2016 modifiant les articles 20 et 31 du décret n° 2010-1711 du 30 décembre 2010 portant code de déontologie du service public pénitentiaire — `JORFTEXT000032066103`
+- Décret n° 2016-156 du 15 février 2016 relatif au fichier national des interdits d'acquisition et de détention d'armes — `JORFTEXT000032066116`
+- Décret n° 2016-159 du 17 février 2016 relatif au pourcentage des meilleurs élèves par filière de chaque lycée bénéficiant d'un droit d'accès dans les formations de l'enseignement supérieur public où une sélection peut être opérée — `JORFTEXT000032074587`
+- Décret n° 2016-161 du 17 février 2016 relatif à la commission territoriale de la préservation des espaces naturels, agricoles et forestiers en Corse — `JORFTEXT000032074869`
+- Décret n° 2016-158 du 18 février 2016 relatif à la compensation des charges de service public de l'énergie — `JORFTEXT000032074515`
+- Décret n° 2016-163 du 18 février 2016 modifiant les modalités du régime de centralisation du Livret A et du Livret de développement durable — `JORFTEXT000032079296`
+- Décret n° 2016-164 du 18 février 2016 modifiant le régime de centralisation du livret d'épargne populaire en application de l'article R. 221-58 du code monétaire et financier — `JORFTEXT000032079308`
+- Décret n° 2016-170 du 18 février 2016 relatif à la procédure d'appel d'offres pour les installations de production d'électricité — `JORFTEXT000032080513`
+- Décret n° 2016-172 du 18 février 2016 relatif au fonctionnement du Comité économique des produits de santé — `JORFTEXT000032080590`
+- Décret n° 2016-173 du 18 février 2016 relatif à la formation continue des professionnels de l'immobilier — `JORFTEXT000032080616`
+- Décret n° 2016-174 du 18 février 2016 modifiant le décret n° 2004-386 du 28 avril 2004 relatif au régime indemnitaire des agents contractuels de droit public de l'opérateur France Travail — `JORFTEXT000032080643`
+- Décret n° 2016-175 du 22 février 2016 relatif à la carte d'identification professionnelle des salariés du bâtiment et des travaux publics — `JORFTEXT000032093430`
+- Décret n° 2016-177 du 22 février 2016 relatif aux obligations déclaratives afférentes au régime du report d'imposition prévu à l'article 150-0 B ter du code général des impôts — `JORFTEXT000032097359`
+- Décret n° 2016-178 du 22 février 2016 fixant les conditions d'exercice du droit de communication mentionné à l'article L. 102 AE du livre des procédures fiscales — `JORFTEXT000032097381`
+- Décret n° 2016-179 du 22 février 2016 relatif aux modalités d'application de la réduction d'impôt pour mise à disposition d'une flotte de vélos prévue à l'article 220 undecies A du code général des impôts — `JORFTEXT000032097398`
+- Décret n° 2016-176 du 23 février 2016 fixant les conditions dans lesquelles est acquittée l'obligation de capacité de transport établie par l'article L. 631-1 du code de l'énergie — `JORFTEXT000032097243`
+- Décret n° 2016-180 du 23 février 2016 portant association d'établissements publics du site lyonnais — `JORFTEXT000032101260`
+- Décret n° 2016-181 du 23 février 2016 portant association d'établissements du site Aix-Marseille-Provence-Méditerranée — `JORFTEXT000032101280`
+- Décret n° 2016-182 du 23 février 2016 précisant le régime de publicité des engagements pris par les sociétés en faveur de leurs mandataires sociaux à raison de la cessation de fonctions — `JORFTEXT000032101299`
+- Décret n° 2016-183 du 23 février 2016 portant simplification des procédures administratives relevant de l'Agence nationale de sécurité du médicament et des produits de santé dans le domaine des produits de santé — `JORFTEXT000032101471`
+- Décret n° 2016-184 du 23 février 2016 prorogeant le mandat des personnalités qualifiées membres des instances du Haut Conseil de la santé publique — `JORFTEXT000032101557`
+- Décret n° 2016-185 du 23 février 2016 pris pour l'application de l'ordonnance n° 2015-1288 du 15 octobre 2015 portant simplification et modernisation du droit de la famille — `JORFTEXT000032101615`
+- Décret n° 2016-186 du 24 février 2016 modifiant le décret n° 2009-730 du 18 juin 2009 relatif à l'espace de stockage accessible en ligne pris en application de l'article 7 de l'ordonnance n° 2005-1516 du 8 décembre 2005 relative aux échanges électroniques entre les usagers et les autorités administratives et entre les autorités administratives — `JORFTEXT000032106761`
+- Décret n° 2016-188 du 24 février 2016 relatif aux modalités d'attribution de l'allocation prévue à l'article 133 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 — `JORFTEXT000032106990`
+- Décret n° 2016-189 du 24 février 2016 relatif à la prise en charge par les organismes collecteurs paritaires agréés de la rémunération des stagiaires dans le cadre du plan de formation des employeurs occupant moins de dix salariés — `JORFTEXT000032107036`
+- Décret n° 2016-191 du 24 février 2016 relatif à la composition du conseil d'administration et des commissions territoriales du Centre national pour le développement du sport — `JORFTEXT000032107213`
+- Décret n° 2016-187 du 25 février 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000032106807`
+- Décret n° 2016-190 du 25 février 2016 relatif aux mentions figurant sur le bulletin de paie — `JORFTEXT000032107049`
+- Décret n° 2016-192 du 25 février 2016 relatif à la simplification et à l'harmonisation du recouvrement des cotisations et contributions de sécurité sociale des travailleurs indépendants non agricoles — `JORFTEXT000032110674`
+- Décret n° 2016-193 du 25 février 2016 relatif au recouvrement des cotisations et contributions de sécurité sociale des travailleurs indépendants non agricoles relevant du régime prévu à l'article L. 133-6-8 du code de la sécurité sociale — `JORFTEXT000032110718`
+- Décret n° 2016-196 du 25 février 2016 relatif aux délais prévus par l'article 12 du décret n° 2014-128 du 14 février 2014 relatif à la toxicovigilance — `JORFTEXT000032110833`
+- Décret n° 2016-197 du 25 février 2016 portant modification de la composition et du fonctionnement du Conseil national consultatif des personnes handicapées — `JORFTEXT000032110844`
+- Décret n° 2016-198 du 25 février 2016 modifiant le décret n° 2011-619 du 31 mai 2011 relatif à la santé et à la sécurité au travail à La Poste ainsi que le décret n° 2011-1063 du 7 septembre 2011 relatif aux comités techniques de La Poste — `JORFTEXT000032111328`
+- Décret n° 2016-199 du 25 février 2016 modifiant le décret n° 97-840 du 11 septembre 1997 portant création de la chambre de commerce et d'industrie des Ardennes — `JORFTEXT000032111352`
+- Décret n° 2016-200 du 26 février 2016 portant statut particulier du cadre d'emplois des ingénieurs en chef territoriaux — `JORFTEXT000032111393`
+- Décret n° 2016-201 du 26 février 2016 portant statut particulier du cadre d'emplois des ingénieurs territoriaux — `JORFTEXT000032111484`
+- Décret n° 2016-202 du 26 février 2016 portant échelonnement indiciaire applicable aux ingénieurs en chef territoriaux — `JORFTEXT000032111634`
+- Décret n° 2016-203 du 26 février 2016 portant échelonnement indiciaire applicable aux ingénieurs territoriaux — `JORFTEXT000032111649`
+- Décret n° 2016-204 du 26 février 2016 relatif à l'organisation de la formation initiale des élèves ingénieurs en chef territoriaux — `JORFTEXT000032111668`
+- Décret n° 2016-205 du 26 février 2016 fixant les conditions d'accès et les modalités d'organisation des concours pour le recrutement des ingénieurs en chef territoriaux — `JORFTEXT000032111692`
+- Décret n° 2016-206 du 26 février 2016 fixant les conditions d'accès et les modalités d'organisation des concours pour le recrutement des ingénieurs territoriaux — `JORFTEXT000032111761`
+- Décret n° 2016-207 du 26 février 2016 fixant les modalités d'organisation des examens professionnels pour l'accès au cadre d'emplois des ingénieurs territoriaux — `JORFTEXT000032111832`
+- Décret n° 2016-208 du 26 février 2016 fixant les modalités d'organisation de l'examen professionnel d'accès au cadre d'emplois des ingénieurs en chef territoriaux — `JORFTEXT000032111865`
+- Décret n° 2016-209 du 26 février 2016 relatif à la conférence des financeurs de la prévention de la perte d'autonomie des personnes âgées — `JORFTEXT000032112654`
+- Décret n° 2016-210 du 26 février 2016 relatif à la revalorisation et à l'amélioration de l'allocation personnalisée d'autonomie et simplifiant l'attribution des cartes d'invalidité et de stationnement pour leurs bénéficiaires — `JORFTEXT000032112672`
+- Décret n° 2016-211 du 26 février 2016 relatif aux filiales et aux prises de participation des centres hospitaliers universitaires — `JORFTEXT000032112797`
+- Décret n° 2016-212 du 26 février 2016 relatif à certains concours versés aux départements par la Caisse nationale de solidarité pour l'autonomie — `JORFTEXT000032112817`
+- Décret n° 2016-213 du 26 février 2016 portant application de l'article 69 de l'ordonnance n° 58-1270 du 22 décembre 1958 modifiée portant loi organique relative au statut de la magistrature — `JORFTEXT000032113191`
+- Décret n° 2016-214 du 26 février 2016 relatif aux droits des victimes — `JORFTEXT000032113212`
+- Décret n° 2016-215 du 26 février 2016 portant définition des critères prévus pour l'application de l'article L. 462-4-2 du code de commerce — `JORFTEXT000032113239`
+- Décret n° 2016-216 du 26 février 2016 relatif à l'établissement de la carte instituée au I de l'article 52 de la loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques — `JORFTEXT000032113254`
+- Décret n° 2016-217 du 26 février 2016 fixant la liste et le ressort des tribunaux de commerce spécialisés — `JORFTEXT000032113265`
+- Décret n° 2016-218 du 26 février 2016 modifiant divers décrets relatifs aux statuts particuliers des corps de fonctionnaires de France Télécom — `JORFTEXT000032114282`
+- Décret n° 2016-219 du 26 février 2016 relatif au statut particulier du corps des contremaîtres de France Télécom exerçant leurs fonctions au sein d'Orange SA — `JORFTEXT000032114422`
+- Décret n° 2016-220 du 26 février 2016 relatif au statut particulier du corps des agents d'exploitation du service des lignes de France Télécom exerçant leurs fonctions au sein d'Orange SA — `JORFTEXT000032114538`
+- Décret n° 2016-221 du 26 février 2016 modifiant le décret n° 2007-1329 du 10 septembre 2007 relatif aux dispositions statutaires applicables au corps des cadres supérieurs de La Poste — `JORFTEXT000032114604`
+- Décret n° 2016-222 du 26 février 2016 modifiant divers décrets relatifs aux statuts particuliers des corps dits « de classification » de fonctionnaires de La Poste — `JORFTEXT000032114618`
+- Décret n° 2016-223 du 26 février 2016 modifiant divers décrets relatifs aux statuts particuliers des corps dits « de reclassement » de fonctionnaires de La Poste — `JORFTEXT000032114707`
+- Décret n° 2016-224 du 26 février 2016 modifiant le décret n° 2011-1681 du 29 novembre 2011 fixant l'échelonnement indiciaire des grades des fonctionnaires de France Télécom et le décret n° 2013-1070 du 27 novembre 2013 fixant l'échelonnement indiciaire de certains grades de France Télécom — `JORFTEXT000032115017`
+- Décret n° 2016-225 du 26 février 2016 modifiant le décret n° 2011-1680 du 29 novembre 2011 portant classement hiérarchique de certains grades de fonctionnaires de France Télécom et le décret n° 2013-1069 du 27 novembre 2013 portant classement hiérarchique de certains grades des personnels de France Télécom — `JORFTEXT000032115050`
+- Décret n° 2016-227 du 26 février 2016 fixant l'échelonnement indiciaire des grades dits « de classification » de fonctionnaires de La Poste — `JORFTEXT000032115075`
+- Décret n° 2016-228 du 26 février 2016 modifiant le classement hiérarchique de grades dits « de reclassement » de fonctionnaires de La Poste — `JORFTEXT000032115103`
+- Décret n° 2016-229 du 26 février 2016 fixant l'échelonnement indiciaire des grades dits « de reclassement » de La Poste — `JORFTEXT000032115113`
+- Décret n° 2016-230 du 26 février 2016 relatif aux tarifs de certains professionnels du droit et au fonds interprofessionnel de l'accès au droit et à la justice — `JORFTEXT000032115195`
+- Décret n° 2016-234 du 1er mars 2016 relatif à la régulation des contrats dans le secteur des autoroutes — `JORFTEXT000032142480`
+- Décret n° 2016-235 du 1er mars 2016 modifiant l'article 46 AX de l'annexe III au code général des impôts relatif au crédit d'impôt pour la transition énergétique — `JORFTEXT000032145950`
+- Décret n° 2016-236 du 1er mars 2016 relatif à la composition du Conseil d'orientation des retraites — `JORFTEXT000032146043`
+- Décret n° 2016-237 du 1er mars 2016 fixant le seuil prévu à l'article L. 441-9 du code de commerce — `JORFTEXT000032146230`
+- Décret n° 2016-246 du 2 mars 2016 fixant la date d'entrée en vigueur des dispositions de l'article 48 de la loi n° 2015-1785 de finances pour 2016 portant affectation de taxe sur les services fournis par les opérateurs de communications électroniques au bénéfice de France Télévisions — `JORFTEXT000032148542`
+- Décret n° 2016-249 du 2 mars 2016 relatif aux corps des aides-soignants et agents des services hospitaliers qualifiés civils et des techniciens paramédicaux civils du ministère de la défense — `JORFTEXT000032148728`
+- Décret n° 2016-253 du 2 mars 2016 relatif aux centres provisoires d'hébergement des réfugiés et des bénéficiaires de la protection subsidiaire — `JORFTEXT000032148822`
+- Décret n° 2016-255 du 2 mars 2016 relatif au statut particulier des fonctionnaires de la filière recherche du ministère de la culture et de la communication — `JORFTEXT000032148925`
+- Décret n° 2016-256 du 2 mars 2016 fixant l'échelonnement indiciaire des corps des ingénieurs de recherche, des ingénieurs d'études et des assistants ingénieurs du ministère de la culture et de la communication — `JORFTEXT000032149015`
+- Décret n° 2016-240 du 3 mars 2016 modifiant le décret n° 2014-399 du 17 avril 2014 relatif aux attributions déléguées au secrétaire d'Etat chargé des relations avec le Parlement — `JORFTEXT000032148441`
+- Décret n° 2016-242 du 3 mars 2016 relatif aux attributions déléguées au secrétaire d'Etat chargé du développement et de la francophonie — `JORFTEXT000032148453`
+- Décret n° 2016-243 du 3 mars 2016 relatif aux attributions du ministre de l'environnement, de l'énergie et de la mer, chargé des relations internationales sur le climat — `JORFTEXT000032148471`
+- Décret n° 2016-244 du 3 mars 2016 relatif aux attributions déléguées à la secrétaire d'Etat chargée de la biodiversité — `JORFTEXT000032148485`
+- Décret n° 2016-245 du 3 mars 2016 relatif aux attributions déléguées au secrétaire d'Etat chargé des transports, de la mer et de la pêche — `JORFTEXT000032148491`
+- Décret n° 2016-247 du 3 mars 2016 créant la direction des achats de l'Etat et relatif à la gouvernance des achats de l'Etat — `JORFTEXT000032148548`
+- Décret n° 2016-248 du 3 mars 2016 relatif aux attributions déléguées à la secrétaire d'Etat chargée des personnes âgées et de l'autonomie — `JORFTEXT000032148679`
+- Décret n° 2016-250 du 3 mars 2016 relatif aux attributions déléguées à la secrétaire d'Etat chargée de la formation professionnelle et de l'apprentissage — `JORFTEXT000032148788`
+- Décret n° 2016-251 du 3 mars 2016 relatif aux attributions du ministre de l'aménagement du territoire, de la ruralité et des collectivités territoriales — `JORFTEXT000032148802`
+- Décret n° 2016-252 du 3 mars 2016 relatif aux attributions déléguées à la secrétaire d'Etat chargée des collectivités territoriales — `JORFTEXT000032148815`
+- Décret n° 2016-254 du 3 mars 2016 relatif aux attributions du ministre du logement et de l'habitat durable — `JORFTEXT000032148892`
+- Décret n° 2016-257 du 3 mars 2016 relatif aux attributions du ministre des familles, de l'enfance et des droits des femmes — `JORFTEXT000032149028`
+- Décret n° 2016-258 du 3 mars 2016 relatif aux attributions du ministre de la fonction publique — `JORFTEXT000032149105`
+- Décret n° 2016-259 du 3 mars 2016 modifiant le décret n° 2014-439 du 29 avril 2014 relatif aux attributions déléguées au secrétaire d'Etat chargé des sports — `JORFTEXT000032149202`
+- Décret n° 2016-260 du 3 mars 2016 relatif aux attributions déléguées à la secrétaire d'Etat chargée de la ville — `JORFTEXT000032149219`
+- Décret n° 2016-261 du 3 mars 2016 relatif aux traitements automatisés du contrôle des personnes placées sous surveillance électronique et sous surveillance électronique mobile et modifiant le code de procédure pénale (deuxième partie : Décrets en Conseil d'Etat) — `JORFTEXT000032153389`
+- Décret n° 2016-262 du 4 mars 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (3e circonscription de Loire-Atlantique) — `JORFTEXT000032153457`
+- Décret n° 2016-268 du 4 mars 2016 relatif à la contribution locale temporaire en matière ferroviaire — `JORFTEXT000032154777`
+- Décret n° 2016-269 du 4 mars 2016 modifiant le décret n° 2015-996 du 17 août 2015 portant application de l'article 67 de la loi n° 2013-595 du 8 juillet 2013 d'orientation et de programmation pour la refondation de l'école de la République et relatif au fonds de soutien au développement des activités périscolaires — `JORFTEXT000032154810`
+- Décret n° 2016-270 du 4 mars 2016 relatif à l'Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture — `JORFTEXT000032154824`
+- Décret n° 2016-271 du 4 mars 2016 modifiant le décret n° 2015-997 du 17 août 2015 portant application de l'article 32 de la loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014 — `JORFTEXT000032154861`
+- Décret n° 2016-272 du 4 mars 2016 relatif aux modalités de déclaration et de recouvrement applicables à la taxe de solidarité additionnelle — `JORFTEXT000032154896`
+- Décret n° 2016-273 du 4 mars 2016 relatif à l'assistance médicale à la procréation — `JORFTEXT000032154926`
+- Décret n° 2016-275 du 7 mars 2016 autorisant le transfert au secteur privé de la majorité du capital de la société anonyme Aéroports de la Côte d'Azur — `JORFTEXT000032164876`
+- Décret n° 2016-276 du 7 mars 2016 autorisant le transfert au secteur privé de la majorité du capital de la société anonyme Aéroports de Lyon — `JORFTEXT000032164884`
+- Décret n° 2016-278 du 8 mars 2016 prorogeant le mandat des membres des conférences de territoire — `JORFTEXT000032174084`
+- Décret n° 2016-279 du 8 mars 2016 fixant les règles nationales d'éligibilité des dépenses dans le cadre des programmes soutenus par les fonds structurels et d'investissement européens pour la période 2014-2020 — `JORFTEXT000032174265`
+- Décret n° 2016-280 du 8 mars 2016 relatif aux indications géographiques protégeant les produits industriels et artisanaux — `JORFTEXT000032174369`
+- Décret n° 2016-281 du 8 mars 2016 relatif à la simplification des mesures administratives applicables aux établissements d'activités physiques et sportives — `JORFTEXT000032174395`
+- Décret n° 2016-285 du 9 mars 2016 relatif à la procédure simplifiée de recouvrement des petites créances — `JORFTEXT000032182760`
+- Décret n° 2016-283 du 10 mars 2016 relatif à l'Institut de radioprotection et de sûreté nucléaire — `JORFTEXT000032182273`
+- Décret n° 2016-284 du 10 mars 2016 relatif à la protection des installations nucléaires intéressant la dissuasion et portant diverses dispositions intéressant la défense nationale — `JORFTEXT000032182685`
+- Décret n° 2016-288 du 10 mars 2016 portant diverses dispositions d'adaptation et de simplification dans le domaine de la prévention et de la gestion des déchets — `JORFTEXT000032187830`
+- Décret n° 2016-289 du 10 mars 2016 portant modification du décret n° 63-1104 du 30 octobre 1963 relatif au régime d'allocations viagères des gérants de débits de tabac — `JORFTEXT000032188211`
+- Décret n° 2016-290 du 10 mars 2016 pris pour l'application de l'article 16 de la loi n° 86-845 du 17 juillet 1986 et fixant le cadre de la négociation collective des personnels civils recrutés localement dans les établissements du ministère de la défense en Polynésie française — `JORFTEXT000032188270`
+- Décret n° 2016-291 du 11 mars 2016 relatif à la commission médicale d'établissement, au règlement intérieur et aux fonctions de chefs de services et de responsables de départements, unités fonctionnelles ou structures internes des établissements publics de santé — `JORFTEXT000032189148`
+- Décret n° 2016-292 du 11 mars 2016 portant expérimentation du volume complémentaire individuel pour les vins tranquilles blancs, rouges ou rosés, bénéficiant d'une indication géographique protégée — `JORFTEXT000032189209`
+- Décret n° 2016-293 du 11 mars 2016 relatif aux chambres interdépartementales d'Alsace et du Nord - Pas-de-Calais — `JORFTEXT000032189231`
+- Décret n° 2016-294 du 11 mars 2016 relatif au dépôt de la demande unique dans le cadre de la politique agricole commune — `JORFTEXT000032189249`
+- Décret n° 2016-295 du 11 mars 2016 relatif à la Caisse de garantie du logement locatif social — `JORFTEXT000032189290`
+- Décret n° 2016-296 du 11 mars 2016 relatif à la simplification de formalités en matière de droit commercial — `JORFTEXT000032189429`
+- Décret n° 2016-299 du 14 mars 2016 relatif aux attributions, composition, mandats et fonctionnement du Conseil national de l'inspection du travail — `JORFTEXT000032209244`
+- Décret n° 2016-300 du 14 mars 2016 relatif au conseil de concertation et au comité de résidents dans les logements-foyers — `JORFTEXT000032209316`
+- Décret n° 2016-302 du 14 mars 2016 fixant l'entrée en vigueur des dispositions relatives à la taxe sur les éditeurs et distributeurs de services de télévision prévues à l'article 115 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 — `JORFTEXT000032211683`
+- Décret n° 2016-303 du 15 mars 2016 relatif aux modalités d'exercice du droit d'alerte et de retrait des gens de mer à bord des navires — `JORFTEXT000032233376`
+- Décret n° 2016-304 du 15 mars 2016 relatif à la définition de la prime de rendement et de son complément versés aux ouvriers des parcs et ateliers des ponts et chaussées et des bases aériennes — `JORFTEXT000032233398`
+- Décret n° 2016-306 du 15 mars 2016 modifiant le décret n° 2013-252 du 25 mars 2013 fixant la liste des biens pouvant être aliénés en application de l'article L. 3211-5-1 du code général de la propriété des personnes publiques — `JORFTEXT000032233634`
+- Décret n° 2016-305 du 16 mars 2016 relatif au versement des crédits attribués aux organisations professionnelles d'employeurs des secteurs de la production cinématographique, de l'audiovisuel et du spectacle par l'association gestionnaire du fonds paritaire national — `JORFTEXT000032233560`
+- Décret n° 2016-310 du 16 mars 2016 relatif au comité de gestion des charges de service public de l'électricité — `JORFTEXT000032242711`
+- Décret n° 2016-313 du 16 mars 2016 portant modification de l'article D. 213-8 du code monétaire et financier — `JORFTEXT000032243015`
+- Décret n° 2016-317 du 16 mars 2016 relatif à la prescription et à la délivrance des médicaments utilisés en médecine vétérinaire contenant une ou plusieurs substances antibiotiques d'importance critique — `JORFTEXT000032251629`
+- Décret n° 2016-318 du 16 mars 2016 modifiant le décret n° 2008-616 du 27 juin 2008 portant création de l'Institut supérieur des sciences agronomiques, agroalimentaires, horticoles et du paysage (Agro campus Ouest) — `JORFTEXT000032251644`
+- Décret n° 2016-319 du 16 mars 2016 relatif au Bulletin officiel dématérialisé de l'Office national des forêts — `JORFTEXT000032251681`
+- Décret n° 2016-328 du 16 mars 2016 relatif aux bourses nationales de collège et aux bourses nationales d'études du second degré de lycée — `JORFTEXT000032259363`
+- Décret n° 2016-308 du 17 mars 2016 relatif à la réutilisation des informations publiques et modifiant le code des relations entre le public et l'administration (dispositions réglementaires) — `JORFTEXT000032242493`
+- Décret n° 2016-309 du 17 mars 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000032242705`
+- Décret n° 2016-327 du 17 mars 2016 relatif à l'organisation du transport ferroviaire de voyageurs et portant diverses dispositions relatives à la gestion financière et comptable de SNCF Voyageurs — `JORFTEXT000032259279`
+- Décret n° 2016-329 du 17 mars 2016 autorisant la cession à l'euro symbolique d'une fraction d'un ensemble immobilier domanial dénommé « Caserne commandant Bulle », reconnue inutile par le ministère de la défense, sise à Bourg-Saint-Maurice (73) — `JORFTEXT000032259483`
+- Décret n° 2016-330 du 17 mars 2016 relatif aux régimes de soutien couplé du domaine végétal dans le cadre de la politique agricole commune et modifiant le code rural et de la pêche maritime — `JORFTEXT000032259591`
+- Décret n° 2016-331 du 18 mars 2016 relatif à la mention « Mort pour le service de la Nation » — `JORFTEXT000032260461`
+- Décret n° 2016-332 du 18 mars 2016 modifiant le décret n° 2010-1641 du 23 décembre 2010 portant classement hiérarchique des grades et emplois des personnels placés sous statut spécial des services déconcentrés de l'administration pénitentiaire — `JORFTEXT000032260482`
+- Décret n° 2016-2015 du 21 mars 2016 portant création d'une section d'appui judiciaire à Montpellier (Hérault) — `JORFTEXT000034251574`
+- Décret n° 2016-334 du 21 mars 2016 relatif au paquet neutre des cigarettes et de certains produits du tabac — `JORFTEXT000032276104`
+- Décret n° 2016-335 du 21 mars 2016 relatif au registre national de disponibilité des taxis — `JORFTEXT000032276150`
+- Décret n° 2016-336 du 21 mars 2016 portant statut particulier du cadre d'emplois des cadres territoriaux de santé paramédicaux — `JORFTEXT000032276187`
+- Décret n° 2016-337 du 21 mars 2016 portant échelonnement indiciaire applicable aux cadres territoriaux de santé paramédicaux — `JORFTEXT000032276293`
+- Décret n° 2016-342 du 22 mars 2016 relatif au transfert des biens rattachés à l'activité du centre de ressources et d'information sur les multimédias pour l'enseignement supérieur (CERIMES) et appartenant au Réseau Canopé — `JORFTEXT000032286825`
+- Décret n° 2016-347 du 22 mars 2016 facilitant le renouvellement du permis de conduire français des personnes établies à l'étranger et l'échange du permis français contre un permis étranger — `JORFTEXT000032287138`
+- Décret n° 2016-344 du 23 mars 2016 fixant une valeur limite d'exposition professionnelle contraignante pour le styrène — `JORFTEXT000032286974`
+- Décret n° 2016-345 du 23 mars 2016 relatif à la composition et au fonctionnement de la délégation unique du personnel — `JORFTEXT000032286981`
+- Décret n° 2016-346 du 23 mars 2016 relatif à la composition et au fonctionnement de l'instance mentionnée à l'article L. 2391-1 du code du travail — `JORFTEXT000032286993`
+- Décret n° 2016-348 du 23 mars 2016 relatif au projet de conversion du réseau de gaz naturel à bas pouvoir calorifique dans les départements de l'Aisne, du Nord, de l'Oise, du Pas-de-Calais, de la Seine-Maritime et de la Somme — `JORFTEXT000032291031`
+- Décret n° 2016-349 du 24 mars 2016 relatif à la procédure et aux conditions d'inscription des spécialités pharmaceutiques sur la liste mentionnée à l'article L. 162-22-7 du code de la sécurité sociale — `JORFTEXT000032291186`
+- Décret n° 2016-350 du 24 mars 2016 portant diverses modifications du titre IV du livre Ier du code de l'énergie — `JORFTEXT000032294009`
+- Décret n° 2016-355 du 25 mars 2016 relatif à l'articulation des procédures d'autorisation d'urbanisme avec diverses procédures relevant du code de l'environnement — `JORFTEXT000032294489`
+- Décret n° 2016-356 du 25 mars 2016 relatif au mandat de directeur général de l'Etablissement public de la Cité de la musique - Philharmonie de Paris — `JORFTEXT000032294551`
+- Décret n° 2016-357 du 25 mars 2016 modifiant le décret n° 2007-1665 du 26 novembre 2007 relatif à l'organisation des services déconcentrés de la direction générale des douanes et droits indirects — `JORFTEXT000032295712`
+- Décret n° 2016-358 du 25 mars 2016 portant modification du conseil d'administration de l'Office français de l'immigration et de l'intégration et portant suppression du comité consultatif auprès de ce conseil d'administration — `JORFTEXT000032295902`
+- Décret n° 2016-359 du 25 mars 2016 relatif à la garantie financière en cas de vente en l'état futur d'achèvement — `JORFTEXT000032295920`
+- Décret n° 2016-362 du 25 mars 2016 relatif aux emplois de direction de l'Institut national du service public — `JORFTEXT000032297177`
+- Décret n° 2016-363 du 25 mars 2016 modifiant l'article 2 du décret n° 2009-906 du 24 juillet 2009 relatif aux pouvoirs du représentant de l'Etat, à l'organisation et à l'action des services de l'Etat à Saint-Barthélemy et à Saint-Martin — `JORFTEXT000032297235`
+- Décret n° 2016-364 du 29 mars 2016 fixant les exigences de sécurité concernant les bicyclettes — `JORFTEXT000032304239`
+- Décret n° 2016-380 du 29 mars 2016 fixant les modalités de l'accès gratuit aux formations des niveaux V et IV dispensées dans le cadre du service public régional de formation professionnelle — `JORFTEXT000032320270`
+- Décret n° 2016-385 du 29 mars 2016 portant création de la direction des affaires culturelles de Mayotte — `JORFTEXT000032320651`
+- Décret n° 2016-387 du 29 mars 2016 pris pour l'application du chapitre III de l'ordonnance n° 2015-904 du 23 juillet 2015 portant simplification du régime des associations et des fondations et relatif à la modernisation du fonctionnement des fédérations sportives agréées — `JORFTEXT000032320723`
+- Décret n° 2016-379 du 30 mars 2016 relatif aux modalités de mise en œuvre de la limitation des sacs en matières plastiques à usage unique — `JORFTEXT000032319878`
+- Décret n° 2016-381 du 30 mars 2016 relatif aux modalités d'accès à la profession d'enseignant de la conduite automobile et de la sécurité routière — `JORFTEXT000032320311`
+- Décret n° 2016-382 du 30 mars 2016 fixant les modalités d'établissement de l'état des lieux et de prise en compte de la vétusté des logements loués à usage de résidence principale — `JORFTEXT000032320564`
+- Décret n° 2016-383 du 30 mars 2016 fixant le montant maximal de la majoration de la prime annuelle d'assurance pour compte du locataire — `JORFTEXT000032320582`
+- Décret n° 2016-384 du 30 mars 2016 fixant les conditions de délégation de l'exercice du droit de préemption urbain par les organes délibérants des organismes mentionnés à l'article L. 211-2 du code de l'urbanisme — `JORFTEXT000032320590`
+- Décret n° 2016-386 du 30 mars 2016 relatif aux conditions d'intégration, de détachement et de mise à disposition des fonctionnaires des administrations parisiennes en application de l'article 13 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles — `JORFTEXT000032320672`
+- Décret n° 2016-389 du 30 mars 2016 relatif à l'organisation de l'Institut national de police scientifique — `JORFTEXT000032325323`
+- Décret n° 2016-390 du 30 mars 2016 modifiant le code de procédure pénale (partie réglementaire) et relatif à l'attribution de la qualité d'officier de police judiciaire aux militaires de la gendarmerie nationale et aux fonctionnaires du corps d'encadrement et d'application de la police nationale — `JORFTEXT000032325364`
+- Décret n° 2016-392 du 31 mars 2016 relatif à la cotisation d'assurance maladie et maternité des travailleurs indépendants agricoles — `JORFTEXT000032325846`
+- Décret n° 2016-393 du 31 mars 2016 relatif à la charte pour la prévention de l'expulsion — `JORFTEXT000032325878`
+- Décret n° 2016-395 du 31 mars 2016 portant simplification des obligations déclaratives relatives à certains crédits et réduction d'impôt — `JORFTEXT000032345466`
+- Décret n° 2016-396 du 31 mars 2016 fixant les modalités du contrôle de la destination des houilles, lignites et cokes affectés à des usages exemptés, exonérés ou taxés à taux réduits de la taxe intérieure de consommation sur les houilles, lignites et cokes prévue à l'article 266 quinquies B du code des douanes — `JORFTEXT000032345495`
+- Décret n° 2016-398 du 1er avril 2016 relatif à la revalorisation de l'allocation de soutien familial et du montant majoré du complément familial — `JORFTEXT000032345545`
+- Décret n° 2016-399 du 1er avril 2016 relatif au délai de raccordement des installations de production d'électricité à partir de sources d'énergie renouvelable — `JORFTEXT000032346727`
+- Décret n° 2016-400 du 1er avril 2016 relatif aux administrateurs judiciaires et aux mandataires judiciaires — `JORFTEXT000032346963`
+- Décret n° 2016-402 du 4 avril 2016 pris pour l'application de l'article 26 de la loi n° 95-115 du 4 février 1995 d'orientation pour l'aménagement et le développement du territoire — `JORFTEXT000032367550`
+- Décret n° 2016-404 du 4 avril 2016 relatif à l'information des personnes prises en charge dans les centres d'hébergement — `JORFTEXT000032367636`
+- Décret n° 2016-401 du 5 avril 2016 relatif à la présentation des offres faites aux victimes du benfluorex — `JORFTEXT000032367437`
+- Décret n° 2016-405 du 5 avril 2016 portant modification du cahier des charges de la société nationale de programme Radio France — `JORFTEXT000032367664`
+- Décret n° 2016-406 du 5 avril 2016 modifiant le décret n° 2006-1533 du 6 décembre 2006 modifié relatif à l'Académie des technologies — `JORFTEXT000032369589`
+- Décret n° 2016-408 du 5 avril 2016 relatif à la composition du conseil d'administration de l'Office national des forêts — `JORFTEXT000032369685`
+- Décret n° 2016-409 du 5 avril 2016 modifiant le décret n° 2007-1532 du 24 octobre 2007 relatif aux redevances d'utilisation des fréquences radioélectriques dues par les titulaires d'autorisations d'utilisation de fréquences délivrées par l'Autorité de régulation des communications électroniques et des postes — `JORFTEXT000032369725`
+- Décret n° 2016-414 du 6 avril 2016 portant modification d'un traitement automatisé de données à caractère personnel dénommé « PARAFE » — `JORFTEXT000032372112`
+- Décret n° 2016-416 du 6 avril 2016 soumettant les sociétés CSTB Développement, CERTIVEA et CERTISOLIS TC au contrôle économique et financier de l'Etat — `JORFTEXT000032372266`
+- Décret n° 2016-410 du 7 avril 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000032371804`
+- Décret n° 2016-412 du 7 avril 2016 relatif à la prise en compte de la performance énergétique dans certains contrats et marchés publics — `JORFTEXT000032371845`
+- Décret n° 2016-417 du 7 avril 2016 modifiant diverses dispositions du code de l'environnement relatives à la pêche en eau douce — `JORFTEXT000032376516`
+- Décret n° 2016-418 du 7 avril 2016 adaptant le titre VI du livre II de la première partie du code du travail aux entreprises de transport détachant des salariés roulants ou navigants sur le territoire national et modifiant le code des transports — `JORFTEXT000032376624`
+- Décret n° 2016-419 du 8 avril 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (1re circonscription du Bas-Rhin) — `JORFTEXT000032376923`
+- Décret n° 2016-420 du 8 avril 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (5e circonscription des Alpes-Maritimes) — `JORFTEXT000032376936`
+- Décret n° 2016-421 du 8 avril 2016 modifiant le décret n° 2002-1490 du 20 décembre 2002 fixant le statut des militaires infirmiers et techniciens des hôpitaux des armées et le décret n° 2008-959 du 12 septembre 2008 modifié relatif aux militaires commissionnés — `JORFTEXT000032378136`
+- Décret n° 2016-422 du 8 avril 2016 fixant certaines dispositions applicables aux élèves sous-officiers du service de santé des armées et modifiant certaines dispositions applicables aux élèves médecins, pharmaciens, vétérinaires et chirurgiens-dentistes des écoles du service de santé des armées — `JORFTEXT000032378166`
+- Décret n° 2016-423 du 8 avril 2016 relatif aux dotations de l'Etat, aux collectivités territoriales et à la péréquation des ressources fiscales — `JORFTEXT000032378211`
+- Décret n° 2016-424 du 8 avril 2016 portant création de la chambre de commerce et d'industrie territoriale Alsace Eurométropole — `JORFTEXT000032378336`
+- Décret n° 2016-425 du 8 avril 2016 portant création de la chambre de commerce et d'industrie de région Grand Est — `JORFTEXT000032378343`
+- Décret n° 2016-426 du 8 avril 2016 portant création de la chambre de commerce et d'industrie locale Beaujolais — `JORFTEXT000032378352`
+- Décret n° 2016-427 du 11 avril 2016 portant création de la chambre de commerce et d'industrie de région Nouvelle-Aquitaine — `JORFTEXT000032385680`
+- Décret n° 2016-428 du 11 avril 2016 portant création de la chambre de commerce et d'industrie de région Auvergne - Rhône-Alpes — `JORFTEXT000032385691`
+- Décret n° 2016-429 du 11 avril 2016 portant création de la chambre de commerce et d'industrie de région Bourgogne - Franche-Comté — `JORFTEXT000032385702`
+- Décret n° 2016-430 du 11 avril 2016 portant création de la chambre de commerce et d'industrie de région Hauts-de-France — `JORFTEXT000032385711`
+- Décret n° 2016-431 du 11 avril 2016 portant changement de la dénomination de la chambre de commerce et d'industrie de région Centre — `JORFTEXT000032385722`
+- Décret n° 2016-438 du 11 avril 2016 relatif à la revalorisation du montant majoré du complément familial servi en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy et à Saint-Martin — `JORFTEXT000032393830`
+- Décret n° 2016-442 du 11 avril 2016 relatif aux conventions de rupture des contrats des directeurs généraux des offices publics de l'habitat et modifiant le code de la construction et de l'habitation — `JORFTEXT000032393986`
+- Décret n° 2016-439 du 12 avril 2016 relatif au comité de pilotage du tiers payant — `JORFTEXT000032393840`
+- Décret n° 2016-440 du 12 avril 2016 modifiant le décret n° 2003-734 du 1er août 2003 portant création et organisation des services déconcentrés de la direction centrale de la police aux frontières et modifiant le code de procédure pénale — `JORFTEXT000032393879`
+- Décret n° 2016-441 du 12 avril 2016 modifiant le décret n° 2012-328 du 6 mars 2012 relatif à l'organisation territoriale de la direction centrale de la police aux frontières — `JORFTEXT000032393932`
+- Décret n° 2016-443 du 12 avril 2016 portant création de la chambre de commerce et d'industrie de région Occitanie — `JORFTEXT000032393998`
+- Décret n° 2016-446 du 12 avril 2016 modifiant le décret n° 2002-22 du 4 janvier 2002 modifié relatif à la situation administrative et financière des personnels des établissements d'enseignement français à l'étranger — `JORFTEXT000032396224`
+- Décret n° 2016-447 du 12 avril 2016 relatif à la mise à disposition de données de comptage d'énergie aux propriétaires ou gestionnaires d'immeuble par les gestionnaires de réseau d'énergie — `JORFTEXT000032396236`
+- Décret n° 2016-449 du 12 avril 2016 portant aménagement, à titre transitoire, des règles applicables aux mandats des élus dans les conseils régionaux et au Conseil supérieur de l'ordre des experts-comptables — `JORFTEXT000032396546`
+- Décret n° 2016-450 du 12 avril 2016 relatif aux comités d'agence, aux comités d'hygiène, de sécurité et des conditions de travail et au comité national de concertation des agences régionales de santé — `JORFTEXT000032396578`
+- Décret n° 2016-451 du 12 avril 2016 modifiant la composition du conseil d'orientation stratégique du Centre national des soins palliatifs et de la fin de vie — `JORFTEXT000032396593`
+- Décret n° 2016-452 du 12 avril 2016 relatif à la mise en œuvre des périodes d'immersion et au taux de la cotisation obligatoire versée par les collectivités territoriales et leurs établissements pour la formation des emplois d'avenir à Mayotte — `JORFTEXT000032396708`
+- Décret n° 2016-453 du 12 avril 2016 relatif à certaines modalités de déroulement des réunions des institutions représentatives du personnel — `JORFTEXT000032396723`
+- Décret n° 2016-454 du 12 avril 2016 modifiant le décret n° 90-77 du 17 janvier 1990 relatif aux indemnités pour enseignements complémentaires en faveur des personnels enseignants des établissements publics d'enseignement supérieur relevant du ministre chargé de l'agriculture — `JORFTEXT000032396846`
+- Décret n° 2016-456 du 12 avril 2016 abrogeant le décret n° 92-1258 du 30 novembre 1992 pris en application de la loi n° 92-675 du 17 juillet 1992 portant diverses dispositions relatives à l'apprentissage et à la formation professionnelle et plus particulièrement le chapitre II concernant l'expérimentation de l'apprentissage dans le secteur public non industriel et commercial — `JORFTEXT000032396919`
+- Décret n° 2016-448 du 13 avril 2016 modifiant certaines dispositions du code de la route relatives aux véhicules — `JORFTEXT000032396247`
+- Décret n° 2016-463 du 14 avril 2016 relatif à l'application de l'article 61-1 de la Constitution à la Cour nationale du droit d'asile — `JORFTEXT000032402295`
+- Décret n° 2016-464 du 14 avril 2016 portant création de la chambre de commerce et d'industrie territoriale de l'Aude — `JORFTEXT000032402349`
+- Décret n° 2016-465 du 14 avril 2016 portant création de la chambre de commerce et d'industrie territoriale du Gard — `JORFTEXT000032402357`
+- Décret n° 2016-466 du 14 avril 2016 portant création de la chambre de commerce et d'industrie territoriale de l'Hérault — `JORFTEXT000032402365`
+- Décret n° 2016-469 du 14 avril 2016 portant dispositions relatives à l'inscription au répertoire des groupes génériques des spécialités dont le principe actif est d'origine végétale ou minérale — `JORFTEXT000032407146`
+- Décret n° 2016-470 du 14 avril 2016 modifiant le décret n° 2002-1569 du 24 décembre 2002 portant statut particulier du corps de l'inspection de l'action sanitaire et sociale — `JORFTEXT000032407161`
+- Décret n° 2016-471 du 14 avril 2016 relatif à l'agrément et aux missions des organismes de sélection d'équidés, au contrôle des performances des équidés et portant adaptation aux équidés du service universel de distribution et de mise en place de la semence des ruminants — `JORFTEXT000032407453`
+- Décret n° 2016-472 du 14 avril 2016 relatif aux élections des conseillers des centres régionaux de la propriété forestière — `JORFTEXT000032407491`
+- Décret n° 2016-473 du 14 avril 2016 portant création des chambres de commerce et d'industrie locales de l'Artois, Grand Hainaut, Grand Lille et Littoral Hauts de France — `JORFTEXT000032407588`
+- Décret n° 2016-467 du 15 avril 2016 modifiant l'article R. 225-4 du code de la route pour habiliter les fonctionnaires et agents de l'Etat chargés du contrôle des transports terrestres placés sous l'autorité du ministre chargé des transports à accéder directement aux informations relatives au permis de conduire — `JORFTEXT000032406897`
+- Décret n° 2016-474 du 15 avril 2016 portant association d'établissements privés — `JORFTEXT000032409120`
+- Décret n° 2016-475 du 15 avril 2016 relatif aux modalités de télétransmission des documents budgétaires — `JORFTEXT000032409241`
+- Décret n° 2016-476 du 15 avril 2016 relatif au régime indemnitaire des agents contractuels de droit public de l'Office français de l'immigration et de l'intégration — `JORFTEXT000032409253`
+- Décret n° 2016-477 du 18 avril 2016 portant convocation des électeurs pour l'élection d'un député à l'Assemblée nationale (3e circonscription de l'Ain) — `JORFTEXT000032425972`
+- Décret n° 2016-478 du 18 avril 2016 relatif aux prestations familiales à Saint-Pierre-et-Miquelon — `JORFTEXT000032429587`
+- Décret n° 2016-479 du 18 avril 2016 relatif au traitement des états et mémoires des frais de justice — `JORFTEXT000032429619`
+- Décret n° 2016-480 du 18 avril 2016 portant diverses dispositions relatives au fonds d'assurance formation des chefs d'entreprise exerçant une activité artisanale et aux conseils de la formation institués auprès des chambres de métiers et de l'artisanat de région et des chambres régionales de métiers et de l'artisanat — `JORFTEXT000032429858`
+- Décret n° 2016-481 du 18 avril 2016 fixant les exigences de sécurité auxquelles doivent répondre les cages de buts de football, de handball, de hockey sur gazon et en salle et les buts de basket-ball — `JORFTEXT000032429902`
+- Décret n° 2016-484 du 19 avril 2016 portant abrogation du décret n° 71-426 du 4 juin 1971 relatif au corps des ingénieurs de réserve des études et techniques de travaux maritimes, modification de l'article R. 4138-29-1 du code de la défense et modification du décret n° 2008-955 du 12 septembre 2008 relatif aux volontariats militaires — `JORFTEXT000032434754`
+- Décret n° 2016-490 du 20 avril 2016 portant création de la métropole dénommée « Métropole du Grand Nancy » — `JORFTEXT000032439462`
+- Décret n° 2016-491 du 21 avril 2016 relatif à la consultation locale sur les projets susceptibles d'avoir une incidence sur l'environnement — `JORFTEXT000032439482`
+- Décret n° 2016-495 du 21 avril 2016 relatif au contenu du compte rendu annuel de concession transmis par les organismes de distribution de gaz naturel aux autorités concédantes — `JORFTEXT000032445772`
+- Décret n° 2016-496 du 21 avril 2016 relatif au compte rendu annuel d'activité des concessions d'électricité, prévu à l'article L. 2224-31 du code général des collectivités territoriales — `JORFTEXT000032445788`
+- Décret n° 2016-494 du 22 avril 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000032445766`
+- Décret n° 2016-498 du 22 avril 2016 modifiant le décret n° 2015-871 du 16 juillet 2015 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000032445901`
+- Décret n° 2016-501 du 22 avril 2016 relatif aux prêts entre entreprises — `JORFTEXT000032447207`
+- Décret n° 2016-502 du 22 avril 2016 relatif au cahier des charges national des services d'aide et d'accompagnement à domicile et modifiant le code de l'action sociale et des familles — `JORFTEXT000032447240`
+- Décret n° 2016-504 du 22 avril 2016 relatif à la profession de conseil en propriété industrielle — `JORFTEXT000032447368`
+- Décret n° 2016-509 du 25 avril 2016 relatif à la couverture complémentaire santé des personnes de soixante-cinq ans et plus — `JORFTEXT000032456215`
+- Décret n° 2016-510 du 25 avril 2016 relatif au contrôle de l'application du droit du travail — `JORFTEXT000032456367`
+- Décret n° 2016-511 du 26 avril 2016 relatif au fonds de soutien aux médias d'information sociale de proximité — `JORFTEXT000032456435`
+- Décret n° 2016-512 du 26 avril 2016 relatif au contrôle des opérations d'épargne-logement par la société de gestion mentionnée à l'article L. 312-1 du code de la construction et de l'habitation — `JORFTEXT000032459617`
+- Décret n° 2016-514 du 26 avril 2016 relatif à l'organisation judiciaire, aux modes alternatifs de résolution des litiges et à la déontologie des juges consulaires — `JORFTEXT000032459686`
+- Décret n° 2016-515 du 26 avril 2016 relatif aux conditions d'exercice des activités privées de sécurité et au Conseil national des activités privées de sécurité — `JORFTEXT000032459858`
+- Décret n° 2016-516 du 26 avril 2016 relatif à l'organisation de l'épreuve théorique générale du permis de conduire — `JORFTEXT000032460184`
+- Décret n° 2016-517 du 26 avril 2016 relatif aux modalités temporaires d'accès au corps des secrétaires administratifs de l'intérieur et de l'outre-mer pour les années 2016 à 2020 — `JORFTEXT000032460213`
+- Décret n° 2016-521 du 27 avril 2016 modifiant le décret n° 2015-907 du 23 juillet 2015 relatif aux modalités de collecte et de transmission des informations par les institutions financières en application de l'accord entre le Gouvernement de la République française et le Gouvernement des Etats-Unis d'Amérique en vue de mettre en œuvre la loi relative au respect des obligations fiscales concernant les comptes étrangers (dite « loi FATCA ») et de l'article 1649 AC du code général des impôts — `JORFTEXT000032465645`
+- Décret n° 2016-522 du 27 avril 2016 relatif à la mission d'appui au financement des infrastructures — `JORFTEXT000032465655`
+- Décret n° 2016-523 du 27 avril 2016 relatif à la création de l'Agence nationale de santé publique — `JORFTEXT000032465745`
+- Décret n° 2016-524 du 27 avril 2016 relatif aux groupements hospitaliers de territoire — `JORFTEXT000032465957`
+- Décret n° 2016-527 du 27 avril 2016 relatif au brevet professionnel de la jeunesse, de l'éducation populaire et du sport — `JORFTEXT000032466301`
+- Décret n° 2016-528 du 27 avril 2016 relatif à l'évaluation du comportement des personnes au sein d'un aérodrome — `JORFTEXT000032471570`
+- Décret n° 2016-529 du 27 avril 2016 relatif aux contrôles et aux sanctions applicables aux schémas directeurs d'accessibilité - agendas d'accessibilité programmée pour la mise en accessibilité des transports publics de voyageurs — `JORFTEXT000032471593`
+- Décret n° 2016-530 du 27 avril 2016 relatif aux concessions d'énergie hydraulique et approuvant le modèle de cahier des charges applicable à ces concessions — `JORFTEXT000032471614`
+- Décret n° 2016-531 du 27 avril 2016 relatif à l'insertion par l'activité économique en milieu pénitentiaire — `JORFTEXT000032471858`
+- Décret n° 2016-532 du 27 avril 2016 relatif à la procédure d'autorisation des substances naturelles à usage biostimulant — `JORFTEXT000032472048`
+- Décret n° 2016-535 du 27 avril 2016 relatif à la revalorisation de l'allocation aux adultes handicapés — `JORFTEXT000032482318`
+- Décret n° 2016-536 du 27 avril 2016 portant revalorisation du montant forfaitaire de la prime d'activité — `JORFTEXT000032482324`
+- Décret n° 2016-537 du 27 avril 2016 portant revalorisation du montant forfaitaire du revenu de solidarité active à Mayotte — `JORFTEXT000032482330`
+- Décret n° 2016-538 du 27 avril 2016 portant revalorisation du montant forfaitaire du revenu de solidarité active — `JORFTEXT000032482340`
+- Décret n° 2016-519 du 28 avril 2016 portant réforme de l'autorité environnementale — `JORFTEXT000032465348`
+- Décret n° 2016-525 du 28 avril 2016 relatif à l'organisation militaire territoriale et supprimant une commission d'experts — `JORFTEXT000032466079`
+- Décret n° 2016-539 du 3 mai 2016 modifiant certaines dispositions relatives à l'Agence de la biomédecine — `JORFTEXT000032487025`
+- Décret n° 2016-540 du 3 mai 2016 revalorisant l'allocation temporaire d'attente, l'allocation de solidarité spécifique et l'allocation équivalent retraite — `JORFTEXT000032487122`
+- Décret n° 2016-542 du 3 mai 2016 modifiant le décret n° 2005-1444 du 24 novembre 2005 relatif à l'Ecole pratique des hautes études — `JORFTEXT000032490129`
+- Décret n° 2016-543 du 3 mai 2016 relatif au régime de garantie de l'Etat en faveur des sociétés du secteur de la construction navale — `JORFTEXT000032490228`
+- Décret n° 2016-544 du 3 mai 2016 portant dispositions relatives aux conventions de mandat conclues par les établissements publics et les groupements d'intérêt public nationaux et les autorités publiques indépendantes avec des tiers — `JORFTEXT000032490265`
+- Décret n° 2016-545 du 3 mai 2016 relatif à l'évaluation et au contrôle de qualité des examens de diagnostic prénatal mentionnés au II de l'article R. 2131-2-1 du code de la santé publique — `JORFTEXT000032490386`
+- Décret n° 2016-547 du 3 mai 2016 modifiant le décret n° 2000-1328 du 26 décembre 2000 relatif à l'Ecole nationale d'administration pénitentiaire — `JORFTEXT000032490469`
+- Décret n° 2016-549 du 3 mai 2016 relatif à l'expérimentation d'un parcours de formation permettant à des élèves titulaires d'un baccalauréat professionnel agricole d'accéder aux formations d'ingénieur d'établissements d'enseignement supérieur agricole publics — `JORFTEXT000032490699`
+- Décret n° 2016-550 du 3 mai 2016 relatif à la mise sur le marché des ascenseurs et des composants de sécurité pour ascenseurs — `JORFTEXT000032490724`
+- Décret n° 2016-552 du 3 mai 2016 relatif à la passation des marchés par les concessionnaires d'autoroutes — `JORFTEXT000032490849`
+- Décret n° 2016-546 du 4 mai 2016 relatif à la Commission nationale des prothésistes et orthésistes pour l'appareillage des personnes handicapées — `JORFTEXT000032490395`
+- Décret n° 2016-548 du 4 mai 2016 relatif à la mesure de l'audience des organisations syndicales concernant les entreprises de moins de onze salariés — `JORFTEXT000032490543`
+- Décret n° 2016-551 du 4 mai 2016 relatif au Centre scientifique et technique du bâtiment — `JORFTEXT000032490824`
+- Décret n° 2016-553 du 6 mai 2016 portant modifications de dispositions relatives à la prévention de la délinquance — `JORFTEXT000032495914`
+- Décret n° 2016-555 du 6 mai 2016 relatif au chèque énergie — `JORFTEXT000032496630`
+- Décret n° 2016-556 du 6 mai 2016 modifiant le décret n° 2010-1725 du 30 décembre 2010 pris pour l'application de l'article 266 quinquies C du code des douanes — `JORFTEXT000032496705`
+- Décret n° 2016-558 du 6 mai 2016 portant dispositions relatives au corps de l'inspection du travail — `JORFTEXT000032496848`
+- Décret n° 2016-559 du 6 mai 2016 modifiant le décret n° 2011-182 du 15 février 2011 fixant l'échelonnement indiciaire applicable au corps de l'inspection du travail et à l'emploi de responsable d'unité départementale en direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi — `JORFTEXT000032496884`
+- Décret n° 2016-560 du 6 mai 2016 relatif aux avances remboursables sans intérêt destinées au financement de travaux de rénovation afin d'améliorer la performance énergétique des logements anciens — `JORFTEXT000032496911`
+- Décret n° 2016-561 du 9 mai 2016 modifiant le décret n° 2008-680 du 9 juillet 2008 portant organisation de l'administration centrale du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire — `JORFTEXT000032507599`
+- Décret n° 2016-562 du 9 mai 2016 relatif au fonds de péréquation du réseau des chambres de commerce et d'industrie — `JORFTEXT000032507801`
+- Décret n° 2016-566 du 9 mai 2016 relatif à l'exonération de cotisations sociales applicable aux entreprises implantées en outre-mer — `JORFTEXT000032510988`
+- Décret n° 2016-565 du 10 mai 2016 pris pour l'application de l'article 45 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte — `JORFTEXT000032510781`
+- Décret n° 2016-567 du 10 mai 2016 relatif au registre public des trusts — `JORFTEXT000032511026`
+- Décret n° 2016-569 du 10 mai 2016 relatif au fonctionnement des chambres de commerce et d'industrie et à l'élection de leurs membres — `JORFTEXT000032516544`
+- Décret n° 2016-570 du 11 mai 2016 relatif à la transmission à la Haute Autorité pour la transparence de la vie publique des déclarations de situation patrimoniale et déclarations d'intérêts par l'intermédiaire d'un téléservice — `JORFTEXT000032519467`
+- Décret n° 2016-573 du 11 mai 2016 modifiant le décret n° 93-658 du 26 mars 1993 portant statut particulier du corps des moniteurs d'atelier de la fonction publique hospitalière — `JORFTEXT000032519786`
+- Décret n° 2016-574 du 11 mai 2016 fixant l'échelonnement indiciaire du corps des éducateurs spécialisés des Instituts nationaux de jeunes sourds et de l'Institut national des jeunes aveugles — `JORFTEXT000032519795`
+- Décret n° 2016-575 du 11 mai 2016 modifiant le décret n° 2007-842 du 11 mai 2007 relatif au classement indiciaire applicable aux moniteurs d'atelier de la fonction publique hospitalière — `JORFTEXT000032519811`
+- Décret n° 2016-576 du 11 mai 2016 portant adaptation du décret n° 91-1197 du 27 novembre 1991 organisant la profession d'avocat au droit de l'Union européenne — `JORFTEXT000032519891`
+- Décret n° 2016-578 du 11 mai 2016 relatif aux contrôles et aux sanctions applicables aux agendas d'accessibilité programmée pour la mise en accessibilité des établissements recevant du public et des installations ouvertes au public — `JORFTEXT000032519936`
+- Décret n° 2016-579 du 11 mai 2016 modifiant les articles D. 271-6 et D. 271-7 du code de la construction et de l'habitation — `JORFTEXT000032519953`
+- Décret n° 2016-580 du 11 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique de l'Etat — `JORFTEXT000032519983`
+- Décret n° 2016-581 du 11 mai 2016 modifiant divers décrets relatifs à l'organisation des carrières des fonctionnaires de catégorie B de la fonction publique de l'Etat — `JORFTEXT000032520064`
+- Décret n° 2016-583 du 11 mai 2016 modifiant le décret n° 2012-762 du 9 mai 2012 portant dispositions statutaires communes aux corps d'infirmiers de catégorie A des administrations de l'Etat — `JORFTEXT000032520440`
+- Décret n° 2016-585 du 11 mai 2016 modifiant divers décrets relatifs à l'organisation des carrières de certains fonctionnaires de catégorie A de la fonction publique de l'Etat relevant de corps à caractère socio-éducatif — `JORFTEXT000032520598`
+- Décret n° 2016-586 du 11 mai 2016 modifiant le décret n° 2012-1100 du 28 septembre 2012 relatif à l'emploi de conseiller pour l'action sociale des administrations de l'Etat — `JORFTEXT000032520692`
+- Décret n° 2016-587 du 11 mai 2016 relatif aux modalités de classement d'échelon lors de la nomination dans certains corps de la fonction publique de l'Etat — `JORFTEXT000032520729`
+- Décret n° 2016-588 du 11 mai 2016 portant mise en œuvre de la mesure dite du « transfert primes/points » — `JORFTEXT000032520735`
+- Décret n° 2016-589 du 11 mai 2016 modifiant le décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et emplois communs aux administrations de l'Etat et de ses établissements publics ou afférents à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics — `JORFTEXT000032520775`
+- Décret n° 2016-590 du 11 mai 2016 relatif à l'homologation des enceintes accueillant des manifestations sportives — `JORFTEXT000032520816`
+- Décret n° 2016-591 du 11 mai 2016 relatif au contrat d'adulte-relais applicable à Mayotte — `JORFTEXT000032520835`
+- Décret n° 2016-577 du 12 mai 2016 modifiant le décret n° 2009-369 du 1er avril 2009 fixant l'échelonnement indiciaire de certains personnels relevant du ministère de l'intérieur, de l'outre-mer et des collectivités territoriales — `JORFTEXT000032519919`
+- Décret n° 2016-592 du 12 mai 2016 portant modification de la composition de la formation spécialisée du Conseil d'orientation de l'édition publique et de l'information administrative — `JORFTEXT000032526414`
+- Décret n° 2016-594 du 12 mai 2016 portant dispositions statutaires communes à divers cadres d'emplois de fonctionnaires de la catégorie B de la fonction publique territoriale — `JORFTEXT000032526619`
+- Décret n° 2016-595 du 12 mai 2016 modifiant les dispositions statutaires des cadres d'emplois sociaux de catégorie B de la fonction publique territoriale — `JORFTEXT000032526700`
+- Décret n° 2016-596 du 12 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique territoriale — `JORFTEXT000032526775`
+- Décret n° 2016-597 du 12 mai 2016 modifiant les dispositions statutaires des cadres d'emplois médico-sociaux de la catégorie B de la fonction publique territoriale — `JORFTEXT000032526841`
+- Décret n° 2016-598 du 12 mai 2016 modifiant les dispositions statutaires de certains cadres d'emplois médico-sociaux de catégorie A de la fonction publique territoriale — `JORFTEXT000032526890`
+- Décret n° 2016-599 du 12 mai 2016 modifiant le décret n° 2013-489 du 10 juin 2013 portant statut particulier du cadre d'emplois des conseillers territoriaux socio-éducatifs — `JORFTEXT000032527002`
+- Décret n° 2016-600 du 12 mai 2016 modifiant les dispositions indiciaires applicables à certains cadres d'emplois médico-sociaux de la catégorie A de la fonction publique territoriale — `JORFTEXT000032527034`
+- Décret n° 2016-601 du 12 mai 2016 modifiant le décret n° 2010-330 du 22 mars 2010 fixant l'échelonnement indiciaire applicable aux membres des cadres d'emplois régis par le décret n° 2010-329 du 22 mars 2010 portant dispositions statutaires communes à plusieurs cadres d'emplois de fonctionnaires de la catégorie B de la fonction publique territoriale — `JORFTEXT000032527074`
+- Décret n° 2016-602 du 12 mai 2016 modifiant les dispositions indiciaires applicables aux cadres d'emplois sociaux de catégorie B de la fonction publique territoriale — `JORFTEXT000032527092`
+- Décret n° 2016-603 du 12 mai 2016 modifiant les dispositions indiciaires applicables aux cadres d'emplois médico-sociaux de la catégorie B de la fonction publique territoriale — `JORFTEXT000032527111`
+- Décret n° 2016-604 du 12 mai 2016 fixant les différentes échelles de rémunération pour les fonctionnaires de catégorie C de la fonction publique territoriale — `JORFTEXT000032527130`
+- Décret n° 2016-605 du 12 mai 2016 modifiant le décret n° 2013-492 du 10 juin 2013 portant échelonnement indiciaire applicable aux conseillers territoriaux socio-éducatifs — `JORFTEXT000032527144`
+- Décret n° 2016-607 du 13 mai 2016 portant sur les contrats de crédit immobilier aux consommateurs relatifs aux biens immobiliers à usage d'habitation — `JORFTEXT000032528180`
+- Décret n° 2016-608 du 13 mai 2016 relatif à la couverture contre les accidents du travail et les maladies professionnelles des sportifs de haut niveau — `JORFTEXT000032528373`
+- Décret n° 2016-609 du 13 mai 2016 relatif à la couverture complémentaire santé des salariés relevant des régimes locaux d'assurance maladie complémentaire des départements du Haut-Rhin, du Bas-Rhin et de la Moselle — `JORFTEXT000032528386`
+- Décret n° 2016-610 du 13 mai 2016 relatif au réseau des chambres d'agriculture — `JORFTEXT000032528436`
+- Décret n° 2016-613 du 17 mai 2016 relatif à la reconnaissance des qualifications professionnelles de certaines professions réglementées par le code de la route et par le code des transports — `JORFTEXT000032542992`
+- Décret n° 2016-614 du 17 mai 2016 relatif à la commission « développement agricole et rural » prévue à l'article D. 611-15 du code rural et de la pêche maritime — `JORFTEXT000032543093`
+- Décret n° 2016-611 du 18 mai 2016 fixant les dates limites pour la transmission obligatoire de la déclaration sociale nominative — `JORFTEXT000032542850`
+- Décret n° 2016-612 du 18 mai 2016 relatif aux informations communiquées par l'autorité judiciaire aux administrations, notamment en cas de procédures concernant des personnes exerçant une activité les mettant en contact habituel avec des mineurs — `JORFTEXT000032542955`
+- Décret n° 2016-616 du 18 mai 2016 modifiant le décret n° 2003-1267 du 23 décembre 2003, fixant les dispositions applicables à certains agents du ministère chargé de l'équipement visés par l'article 34 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations — `JORFTEXT000032547058`
+- Décret n° 2016-617 du 18 mai 2016 modifiant le décret n° 2008-576 du 17 juin 2008 portant attribution d'un supplément d'indemnité spéciale de qualification à certains personnels techniques de l'aviation civile — `JORFTEXT000032547073`
+- Décret n° 2016-618 du 18 mai 2016 modifiant le décret n° 2010-920 du 3 août 2010 fixant le régime particulier des primes allouées à certains personnels techniques de la navigation aérienne — `JORFTEXT000032547083`
+- Décret n° 2016-619 du 18 mai 2016 modifiant le décret n° 99-878 du 13 octobre 1999 relatif au statut du corps de l'inspection générale de l'administration de l'éducation nationale et de la recherche — `JORFTEXT000032547274`
+- Décret n° 2016-624 du 18 mai 2016 fixant les conditions de qualification des personnes qui font de l'information par démarchage ou de la prospection pour des médicaments vétérinaires, y compris des aliments médicamenteux — `JORFTEXT000032547524`
+- Décret n° 2016-626 du 18 mai 2016 modifiant le décret n° 2000-239 du 13 mars 2000 instituant une prime spéciale en faveur de certains personnels du ministère chargé de l'agriculture — `JORFTEXT000032547789`
+- Décret n° 2016-627 du 18 mai 2016 relatif au taux de contribution des chambres d'agriculture au fonds national de solidarité et de péréquation du réseau des chambres d'agriculture — `JORFTEXT000032547796`
+- Décret n° 2016-628 du 18 mai 2016 relatif à la composition des établissements du réseau des chambres de métiers et de l'artisanat et de leurs délégations et à l'élection de leurs membres — `JORFTEXT000032547828`
+- Décret n° 2016-625 du 19 mai 2016 relatif aux exceptions à l'application du principe « silence vaut acceptation » ainsi qu'aux exceptions au délai de deux mois de naissance des décisions implicites pour les demandes adressées aux collectivités territoriales, à leurs établissements publics et aux établissements publics de coopération, dans le cadre des procédures prévues par leurs délibérations — `JORFTEXT000032547718`
+- Décret n° 2016-630 du 19 mai 2016 modifiant la nomenclature des installations classées pour la protection de l'environnement — `JORFTEXT000032551134`
+- Décret n° 2016-632 du 19 mai 2016 relatif au lien avec la commune pour la domiciliation — `JORFTEXT000032551267`
+- Décret n° 2016-633 du 19 mai 2016 relatif aux demandes d'élection de domicile pour l'aide médicale de l'Etat (AME) — `JORFTEXT000032551273`
+- Décret n° 2016-634 du 19 mai 2016 modifiant le décret n° 2007-839 du 11 mai 2007 portant statut particulier du corps des cadres socio-éducatifs de la fonction publique hospitalière — `JORFTEXT000032551298`
+- Décret n° 2016-635 du 19 mai 2016 modifiant le décret n° 2014-100 du 4 février 2014 portant statut particulier du corps des conseillers en économie sociale et familiale, du corps des éducateurs techniques spécialisés et du corps des éducateurs de jeunes enfants de la fonction publique hospitalière et le décret n° 2014-101 du 4 février 2014 portant statut particulier du corps des assistants socio-éducatifs de la fonction publique hospitalière — `JORFTEXT000032551322`
+- Décret n° 2016-636 du 19 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique hospitalière — `JORFTEXT000032551378`
+- Décret n° 2016-637 du 19 mai 2016 relatif à l'organisation des carrières des fonctionnaires de la catégorie B de la fonction publique hospitalière — `JORFTEXT000032551460`
+- Décret n° 2016-638 du 19 mai 2016 modifiant les décrets n° 2011-746 et n° 2011-748 du 27 juin 2011 portant statuts particuliers des corps des personnels de rééducation et des corps médico-techniques de la catégorie B de la fonction publique hospitalière — `JORFTEXT000032551535`
+- Décret n° 2016-639 du 19 mai 2016 modifiant les décrets relatifs à l'organisation des carrières de certains corps paramédicaux de la catégorie A de la fonction publique hospitalière — `JORFTEXT000032551585`
+- Décret n° 2016-640 du 19 mai 2016 modifiant le décret n° 88-1077 du 30 novembre 1988 portant statuts particuliers des personnels infirmiers de la fonction publique hospitalière — `JORFTEXT000032551666`
+- Décret n° 2016-641 du 19 mai 2016 relatif à la domiciliation des personnes sans domicile stable — `JORFTEXT000032551718`
+- Décret du 20 mai 2016 prorogeant les effets de la déclaration d'utilité publique prononcée par décret du 22 mai 2006 relative aux travaux d'aménagement à 2 × 2 voies du contournement de Baraqueville sur la route nationale 88 — `JORFTEXT000032551149`
+- Décret n° 2016-649 du 20 mai 2016 pris en application du III de l'article 265 C du code des douanes fixant les modalités relatives au régime des utilités — `JORFTEXT000032553378`
+- Décret n° 2016-650 du 20 mai 2016 portant encadrement de l'augmentation des tarifs de prestations servant de base au calcul de la participation de l'assuré aux frais d'hospitalisation — `JORFTEXT000032553396`
+- Décret n° 2016-651 du 20 mai 2016 relatif aux avocats au Conseil d'Etat et à la Cour de cassation salariés — `JORFTEXT000032553419`
+- Décret n° 2016-652 du 20 mai 2016 modifiant les conditions d'accès à la profession d'avocat au Conseil d'Etat et à la Cour de cassation — `JORFTEXT000032553469`
+- Décret n° 2016-656 du 20 mai 2016 modifiant certains statuts particuliers des personnels enseignants relevant du ministre chargé de l'éducation nationale — `JORFTEXT000032569627`
+- Décret n° 2016-657 du 20 mai 2016 modifiant diverses dispositions relatives au changement de dénomination des chefs de travaux en directeurs délégués aux formations professionnelles et technologiques — `JORFTEXT000032569680`
+- Décret n° 2016-658 du 20 mai 2016 relatif aux hôpitaux de proximité et à leur financement — `JORFTEXT000032569767`
+- Décret n° 2016-659 du 20 mai 2016 relatif au traitement et à l'authentification des pièces en euros — `JORFTEXT000032575915`
+- Décret n° 2016-660 du 20 mai 2016 relatif à la justice prud'homale et au traitement judiciaire du contentieux du travail — `JORFTEXT000032576110`
+- Décret n° 2016-661 du 20 mai 2016 relatif aux officiers publics et ministériels — `JORFTEXT000032576285`
+- Décret n° 2016-662 du 20 mai 2016 relatif aux modalités d'accompagnement des parlementaires par des journalistes dans un établissement pénitentiaire ou un centre éducatif fermé — `JORFTEXT000032576715`
+- Décret n° 2016-663 du 24 mai 2016 portant création d'un comité d'audition pour la nomination des directeurs d'administration centrale — `JORFTEXT000032576842`
+- Décret n° 2016-664 du 24 mai 2016 portant création d'un comité d'audition pour la nomination des chefs de service des administrations de l'Etat — `JORFTEXT000032576854`
+- Décret n° 2016-666 du 24 mai 2016 pris pour l'application de l'article L. 4312-3-4 du code des transports et relatif au régime d'organisation et d'aménagement du temps de travail applicable aux agents de droit public de Voies navigables de France — `JORFTEXT000032584095`
+- Décret n° 2016-667 du 24 mai 2016 relatif au calcul des droits à pension d'invalidité dans le cadre de la coordination entre divers régimes — `JORFTEXT000032584137`
+- Décret n° 2016-668 du 24 mai 2016 relatif aux dispenses d'épreuves accordées aux sportifs de haut niveau pour l'admission dans les instituts de formation en masso-kinésithérapie, en pédicurie-podologie, en ergothérapie et en psychomotricité — `JORFTEXT000032584184`
+- Décret n° 2016-669 du 24 mai 2016 modifiant le décret n° 2001-1356 du 28 décembre 2001 instituant la nouvelle bonification indiciaire en faveur du personnel exerçant des fonctions de responsabilité supérieure au sein de l'administration centrale et des services territoriaux du ministère de la justice — `JORFTEXT000032584233`
+- Décret n° 2016-671 du 24 mai 2016 relatif à la convention type de mise à disposition de services des centres de ressources, d'expertise et de performance sportive chargés d'exercer les compétences de la région — `JORFTEXT000032584349`
+- Décret n° 2016-670 du 25 mai 2016 portant majoration de la rémunération des personnels civils et militaires de l'Etat, des personnels des collectivités territoriales et des établissements publics d'hospitalisation — `JORFTEXT000032584286`
+- Décret n° 2016-672 du 25 mai 2016 relatif au diplôme national de master — `JORFTEXT000032587047`
+- Décret n° 2016-673 du 25 mai 2016 modifiant le décret n° 2015-751 du 24 juin 2015 relatif aux modalités de publication et de notification des décisions prises en vue de la détermination des paramètres d'évaluation des valeurs locatives des locaux professionnels — `JORFTEXT000032587141`
+- Décret n° 2016-675 du 25 mai 2016 relatif à la prise en compte de la situation particulière de certains étudiants inscrits en troisième cycle des études de médecine et en troisième cycle long des études odontologiques dans le déroulement de leur formation universitaire en stage — `JORFTEXT000032587192`
+- Décret n° 2016-677 du 25 mai 2016 relatif aux exceptions à l'application du délai de deux mois de naissance de la décision implicite d'acceptation pour les demandes adressées aux collectivités territoriales, à leurs établissements publics et aux établissements publics de coopération, dans le cadre des procédures prévues par leurs délibérations — `JORFTEXT000032587481`
+- Décret n° 2016-681 du 26 mai 2016 modifiant le décret n° 89-693 du 21 septembre 1989 instituant la médaille du tourisme — `JORFTEXT000032591116`
+- Décret n° 2016-683 du 26 mai 2016 relatif à la délivrance de la contraception d'urgence par les infirmiers scolaires — `JORFTEXT000032591404`
+- Décret n° 2016-684 du 26 mai 2016 modifiant le code de la sécurité intérieure et relatif au recrutement des adjoints de sécurité — `JORFTEXT000032591424`
+- Décret n° 2016-682 du 27 mai 2016 relatif à l'obligation d'achat et au complément de rémunération prévus aux articles L. 314-1 et L. 314-18 du code de l'énergie et complétant les dispositions du même code relatives aux appels d'offres et à la compensation des charges de service public de l'électricité — `JORFTEXT000032591142`
+- Décret n° 2016-685 du 27 mai 2016 autorisant les téléservices tendant à la mise en œuvre du droit des usagers de saisir l'administration par voie électronique — `JORFTEXT000032592483`
+- Décret n° 2016-686 du 27 mai 2016 relatif à la durée de validité de la certification des entreprises souhaitant être destinataires de produits liés à la défense — `JORFTEXT000032592502`
+- Décret n° 2016-687 du 27 mai 2016 relatif à l'autorisation d'exploiter les installations de production d'électricité — `JORFTEXT000032592512`
+- Décret n° 2016-688 du 27 mai 2016 relatif à la publicité sur l'emprise des équipements sportifs — `JORFTEXT000032592528`
+- Décret n° 2016-692 du 27 mai 2016 relatif à l'exercice de la tutelle de trois établissements publics à caractère scientifique, culturel et professionnel — `JORFTEXT000032592645`
+- Décret n° 2016-693 du 27 mai 2016 relatif au régime indemnitaire des fonctionnaires de la Caisse des dépôts et consignations — `JORFTEXT000032592715`
+- Décret n° 2016-694 du 27 mai 2016 modifiant le décret n° 2005-1316 du 21 octobre 2005 relatif aux conditions de nomination et d'avancement dans l'emploi de directeur du centre des liaisons européennes et internationales de sécurité sociale — `JORFTEXT000032592752`
+- Décret n° 2016-695 du 27 mai 2016 fixant l'échelonnement indiciaire applicable à l'emploi de directeur du centre des liaisons européennes et internationales de sécurité sociale — `JORFTEXT000032592771`
+- Décret n° 2016-696 du 27 mai 2016 relatif aux résidences autonomie et portant diverses dispositions relatives aux établissements sociaux et médico-sociaux pour personnes âgées — `JORFTEXT000032592780`
+- Décret n° 2016-697 du 27 mai 2016 relatif aux véhicules d'intérêt général et au parc des autocars de la police et de la gendarmerie — `JORFTEXT000032592938`
+- Décret n° 2016-698 du 27 mai 2016 relatif aux subventions à l'amélioration des logements locatifs sociaux en Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte, prévus aux articles R. 323-13 à R. 323-22 du code de la construction et de l'habitation — `JORFTEXT000032592991`
+- Décret n° 2016-690 du 28 mai 2016 pris pour l'application de l'article L. 314-6-1 du code de l'énergie — `JORFTEXT000032592577`
+- Décret n° 2016-691 du 28 mai 2016 définissant les listes et les caractéristiques des installations mentionnées aux articles L. 314-1, L. 314-2, L. 314-18, L. 314-19 et L.314-21 du code de l'énergie — `JORFTEXT000032592588`
+- Décret n° 2016-703 du 30 mai 2016 relatif à l'utilisation de pièces de rechange automobiles issues de l'économie circulaire — `JORFTEXT000032610837`
+- Décret n° 2016-704 du 30 mai 2016 relatif aux expérimentations de services de flexibilité locaux sur des portions du réseau public de distribution d'électricité — `JORFTEXT000032610853`
+- Décret n° 2016-705 du 30 mai 2016 relatif au comité du système de distribution publique d'électricité des zones non interconnectées au réseau métropolitain continental — `JORFTEXT000032610873`
+- Décret n° 2016-706 du 30 mai 2016 précisant les modalités d'intervention des collectivités de Corse, de Guadeloupe, de Guyane, de Martinique, de Mayotte et de La Réunion dans les procédures d'appels d'offres mentionnées à l'article L. 311-11-1 du code de l'énergie — `JORFTEXT000032610890`
+- Décret n° 2016-707 du 30 mai 2016 portant réforme des titres de créances négociables — `JORFTEXT000032611011`
+- Décret n° 2016-708 du 30 mai 2016 portant intégration des fonctionnaires appartenant au corps des adjoints de protection de l'Office français de protection des réfugiés et apatrides dans le corps des adjoints administratifs de l'intérieur et de l'outre-mer — `JORFTEXT000032611165`
+- Décret n° 2016-709 du 30 mai 2016 modifiant le décret n° 2012-492 du 16 avril 2012 relatif aux indemnités des sapeurs-pompiers volontaires — `JORFTEXT000032611214`
+- Décret n° 2016-710 du 30 mai 2016 relatif à la détermination individuelle de la quantité de chaleur consommée et à la répartition des frais de chauffage dans les immeubles collectifs — `JORFTEXT000032611296`
+- Décret n° 2016-711 du 30 mai 2016 relatif aux travaux d'isolation en cas de travaux de ravalement de façade, de réfection de toiture ou d'aménagement de locaux en vue de les rendre habitables — `JORFTEXT000032611310`
+- Décret n° 2016-714 du 30 mai 2016 modifiant le décret n° 2011-905 du 29 juillet 2011 relatif à l'organisation et au fonctionnement des services du Défenseur des droits — `JORFTEXT000032616206`
+- Décret n° 2016-715 du 30 mai 2016 modifiant le décret n° 2007-1777 du 17 décembre 2007 relatif à l'attribution d'une indemnité pour charges pénitentiaires à certains personnels de l'administration pénitentiaire — `JORFTEXT000032616219`
+- Décret n° 2016-716 du 30 mai 2016 portant attribution d'une indemnité compensatoire pour sujétions spécifiques à certains fonctionnaires du corps d'encadrement et d'application de l'administration pénitentiaire — `JORFTEXT000032616234`
+- Décret n° 2016-717 du 30 mai 2016 relatif aux modalités de classement d'échelon lors de la nomination dans certains cadres d'emplois de la fonction publique territoriale — `JORFTEXT000032616275`
+- Décret n° 2016-712 du 31 mai 2016 relatif à la société AREVA — `JORFTEXT000032616104`
+- Décret n° 2016-713 du 31 mai 2016 relatif aux évacuations d'urgence de victimes par les associations agréées de sécurité civile — `JORFTEXT000032616157`
+- Décret n° 2016-718 du 31 mai 2016 relatif à la procédure intégrée pour l'immobilier d'entreprise — `JORFTEXT000032616338`
+- Décret n° 2016-723 du 31 mai 2016 modifiant les conditions d'obtention des catégories A et BE du permis de conduire — `JORFTEXT000032619550`
+- Décret n° 2016-725 du 1er juin 2016 modifiant le décret n° 2007-914 du 15 mai 2007 pris pour l'application du I de l'article 30 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés — `JORFTEXT000032623238`
+- Décret n° 2016-726 du 1er juin 2016 relatif à la commission des usagers des établissements de santé — `JORFTEXT000032623281`
+- Décret n° 2016-729 du 1er juin 2016 relatif au système d'information concernant les demandeurs d'emploi et salariés mis en œuvre par l'opérateur France Travail — `JORFTEXT000032623849`
+- Décret n° 2016-724 du 2 juin 2016 modifiant le décret n° 91-602 du 27 juin 1991 relatif à l'Ecole nationale supérieure Louis Lumière — `JORFTEXT000032623167`
+- Décret n° 2016-730 du 2 juin 2016 portant renouvellement de la zone d'aménagement différé sur les communes de Colombier-Saugnieu, Genas, Pusignan, Saint-Bonnet-de-Mure et Saint-Laurent-de-Mure (Rhône) — `JORFTEXT000032623894`
+- Décret n° 2016-733 du 2 juin 2016 actualisant le régime des aides à l'investissement immobilier et à la location d'immeubles accordées aux entreprises par les collectivités territoriales et leurs groupements — `JORFTEXT000032628432`
+- Décret n° 2016-734 du 2 juin 2016 relatif au plan simple de gestion concerté et à la procédure de reconnaissance de la qualité de groupement d'intérêt économique et environnemental forestier — `JORFTEXT000032628489`
+- Décret n° 2016-735 du 2 juin 2016 relatif à l'option pour l'assiette de cotisations du conjoint survivant en cas de décès du chef d'exploitation ou d'entreprise agricole et à l'option pour l'assiette annuelle de cotisations des chefs d'exploitation ou d'entreprise agricole — `JORFTEXT000032628508`
+- Décret n° 2016-736 du 2 juin 2016 portant classement au titre des monuments historiques d'un ensemble d'objets mobiliers conservés au château de Craon à Haroué (Meurthe-et-Moselle) — `JORFTEXT000032628584`
+- Décret n° 2016-737 du 2 juin 2016 relatif au Comité paralympique et sportif français — `JORFTEXT000032628590`
+- Décret n° 2016-740 du 2 juin 2016 modifiant le décret du 12 mai 1981 modifié autorisant la création de l'installation nucléaire de base n° 116 dénommée « UP3-A » implantée dans l'établissement de La Hague (département de la Manche) — `JORFTEXT000032630118`
+- Décret n° 2016-741 du 2 juin 2016 modifiant le décret du 12 mai 1981 modifié autorisant la création de l'installation nucléaire de base n° 117 dénommée « UP2-800 » implantée dans l'établissement de La Hague (département de la Manche) — `JORFTEXT000032630193`
+- Décret n° 2016-742 du 2 juin 2016 portant association d'établissements du site picard — `JORFTEXT000032630447`
+- Décret n° 2016-743 du 2 juin 2016 relatif aux compétences des sages-femmes en matière d'interruption volontaire de grossesse par voie médicamenteuse et en matière de vaccination — `JORFTEXT000032630558`
+- Décret n° 2016-744 du 2 juin 2016 modifiant le décret n° 2015-1869 du 30 décembre 2015 relatif à l'affiliation au régime général de sécurité sociale des personnes participant de façon occasionnelle à des missions de service public — `JORFTEXT000032630618`
+- Décret n° 2016-745 du 2 juin 2016 complétant la liste des maladies faisant l'objet d'une transmission obligatoire de données individuelles à l'autorité sanitaire — `JORFTEXT000032630670`
+- Décret n° 2016-746 du 2 juin 2016 relatif à l'établissement des listes nominatives de masseurs-kinésithérapeutes salariés en vue de leur inscription au tableau de l'ordre — `JORFTEXT000032630683`
+- Décret n° 2016-747 du 6 juin 2016 relatif à des commissions administratives à caractère consultatif relevant du ministère de la justice — `JORFTEXT000032644091`
+- Décret n° 2016-749 du 6 juin 2016 modifiant le décret n° 2005-632 du 30 mai 2005 relatif aux conditions de nomination et d'avancement dans les emplois d'ingénieur en chef des travaux publics de l'Etat du 1er groupe et du 2e groupe — `JORFTEXT000032657242`
+- Décret n° 2016-750 du 6 juin 2016 relatif à la liste des activités de services à la personne soumises à agrément ou à autorisation dans le cadre du régime commun de la déclaration — `JORFTEXT000032657398`
+- Décret n° 2016-751 du 6 juin 2016 relatif aux conditions d'agrément des sociétés d'économie mixte exerçant une activité de construction et de gestion de logements sociaux — `JORFTEXT000032657614`
+- Décret n° 2016-752 du 6 juin 2016 portant modification du cahier des charges de la société nationale de programme France Télévisions — `JORFTEXT000032657653`
+- Décret n° 2016-753 du 7 juin 2016 relatif aux évaluations des émissions de gaz à effet de serre et de polluants atmosphériques à réaliser dans le cadre des plans de déplacements urbains — `JORFTEXT000032669257`
+- Décret n° 2016-754 du 7 juin 2016 définissant les travaux et activités mentionnés à l'article L. 5541-1-1 du code des transports — `JORFTEXT000032669276`
+- Décret n° 2016-756 du 7 juin 2016 relatif à l'amélioration de la reconnaissance des pathologies psychiques comme maladies professionnelles et du fonctionnement des comités régionaux de reconnaissance des maladies professionnelles (CRRMP) — `JORFTEXT000032669434`
+- Décret n° 2016-757 du 7 juin 2016 relatif à la procédure d'homologation du prix de vente au détail des tabacs manufacturés — `JORFTEXT000032669494`
+- Décret n° 2016-758 du 7 juin 2016 relatif au commerce et à la protection des animaux de compagnie — `JORFTEXT000032669542`
+- Décret n° 2016-759 du 7 juin 2016 relatif aux fonds de mutualisation des risques sanitaires et environnementaux en agriculture — `JORFTEXT000032669624`
+- Décret n° 2016-755 du 8 juin 2016 relatif au régime de la durée du travail des salariés des entreprises du secteur du transport ferroviaire et des salariés affectés à des activités ferroviaires au sens de l'article L. 2161-2 du code des transports — `JORFTEXT000032669297`
+- Décret n° 2016-760 du 8 juin 2016 pris pour l'application des articles L. 131-16-1 et L. 333-1-4 du code du sport et relatif aux interdictions de paris sportifs — `JORFTEXT000032669652`
+- Décret n° 2016-761 du 8 juin 2016 relatif à l'enquête nautique — `JORFTEXT000032672681`
+- Décret n° 2016-762 du 8 juin 2016 modifiant le décret n° 2009-615 du 3 juin 2009 fixant la liste des routes à grande circulation — `JORFTEXT000032672710`
+- Décret n° 2016-764 du 9 juin 2016 relatif à la nomination, dans un office créé à cet effet, d'un associé qui se retire d'une société civile professionnelle d'avocats au Conseil d'Etat et à la Cour de cassation pour cause de mésentente et à la nomination en qualité d'avocat au Conseil d'Etat et à la Cour de cassation salarié — `JORFTEXT000032673004`
+- Décret n° 2016-765 du 9 juin 2016 modifiant le décret n° 93-861 du 18 juin 1993 portant création de l'établissement public Météo-France — `JORFTEXT000032675117`
+- Décret n° 2016-766 du 9 juin 2016 relatif au comité consultatif du crédit d'impôt pour dépenses de recherche — `JORFTEXT000032675279`
+- Décret n° 2016-767 du 9 juin 2016 modifiant le décret n° 97-270 du 19 mars 1997 portant création et organisation de l'Institut national de formation des personnels du ministère de l'agriculture — `JORFTEXT000032676035`
+- Décret n° 2016-768 du 9 juin 2016 relatif à la Commission nationale d'identification — `JORFTEXT000032676063`
+- Décret n° 2016-769 du 9 juin 2016 relatif aux instruments de mesure — `JORFTEXT000032676097`
+- Décret n° 2016-770 du 10 juin 2016 relatif au renouvellement de certaines commissions administratives à caractère consultatif en matière de sécurité maritime — `JORFTEXT000032676832`
+- Décret n° 2016-771 du 10 juin 2016 relatif à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du baccalauréat professionnel dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience — `JORFTEXT000032676900`
+- Décret n° 2016-772 du 10 juin 2016 relatif à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du certificat d'aptitude professionnelle dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience — `JORFTEXT000032676985`
+- Décret n° 2016-773 du 10 juin 2016 autorisant la cession à l'euro symbolique d'une fraction d'un ensemble immobilier domanial dénommé « Base aérienne 112 », reconnue inutile par le ministère de la défense, sise à Bétheny (51) — `JORFTEXT000032677014`
+- Décret n° 2016-774 du 10 juin 2016 fixant le seuil de gain prévu au second alinéa de l'article L. 561-13 du code monétaire et financier — `JORFTEXT000032677024`
+- Décret n° 2016-775 du 10 juin 2016 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code — `JORFTEXT000032677037`
+- Décret n° 2016-776 du 10 juin 2016 portant incorporation au livre des procédures fiscales de divers textes modifiant et complétant certaines dispositions de ce livre — `JORFTEXT000032677305`
+- Décret n° 2016-777 du 10 juin 2016 modifiant l'annexe au décret n° 2003-561 du 23 juin 2003 portant répartition des communes pour les besoins du recensement de la population — `JORFTEXT000032677332`
+- Décret n° 2016-778 du 10 juin 2016 relatif à l'habilitation et au contrôle des organismes habilités pour l'évaluation de la conformité des dispositifs médicaux et des dispositifs médicaux de diagnostic in vitro — `JORFTEXT000032677390`
+- Décret n° 2016-779 du 10 juin 2016 relatif au déontologue dans les autorités et organismes sanitaires — `JORFTEXT000032677422`
+- Décret n° 2016-780 du 10 juin 2016 modifiant le décret n° 2013-784 du 28 août 2013 relatif aux missions et à l'organisation de l'inspection générale de la police nationale — `JORFTEXT000032677485`
+- Décret n° 2016-781 du 10 juin 2016 recodifiant les dispositions relatives à l'outre-mer du code rural et de la pêche maritime (partie réglementaire) — `JORFTEXT000032677523`
+- Décret n° 2016-782 du 10 juin 2016 relatif à l'acquisition progressive du baccalauréat professionnel pour les spécialités relevant du deuxième alinéa de l'article D. 337-53 du code de l'éducation — `JORFTEXT000032677937`
+- Décret n° 2016-783 du 10 juin 2016 modifiant le décret n° 2006-501 du 3 mai 2006 relatif au fonds pour l'insertion des personnes handicapées dans la fonction publique — `JORFTEXT000032677956`
+- Décret n° 2016-791 du 14 juin 2016 modifiant le décret n° 2007-1315 du 6 septembre 2007 relatif à l'emploi de conseiller d'administration de l'écologie, du développement et de l'aménagement durables — `JORFTEXT000032711481`
+- Décret n° 2016-792 du 14 juin 2016 modifiant le décret n° 2012-1058 du 17 septembre 2012 fixant l'échelonnement indiciaire applicable à certains corps et emplois du ministère de l'écologie, du développement durable et de l'énergie — `JORFTEXT000032711504`
+- Décret n° 2016-793 du 14 juin 2016 autorisant le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) à créer une installation nucléaire de base dénommée DIADEM sur le site de Marcoule, dans la commune de Chusclan (Gard) — `JORFTEXT000032711514`
+- Décret n° 2016-794 du 14 juin 2016 modifiant le décret n° 2015-1826 du 30 décembre 2015 relatif à la commission des filières de responsabilité élargie des producteurs — `JORFTEXT000032711535`
+- Décret n° 2016-795 du 14 juin 2016 portant abrogation de six décrets relatifs au contrôle des dépenses engagées, à la gestion des crédits et à la comptabilité des dépenses et des recettes — `JORFTEXT000032711570`
+- Décret n° 2016-796 du 14 juin 2016 modifiant le décret n° 97-109 du 6 février 1997 relatif aux conditions d'agrément des personnes habilitées à procéder à des identifications par empreintes génétiques dans le cadre d'une procédure judiciaire ou de la procédure extrajudiciaire d'identification des personnes décédées — `JORFTEXT000032711627`
+- Décret n° 2016-797 du 14 juin 2016 revalorisant l'allocation de solidarité spécifique à Mayotte — `JORFTEXT000032711723`
+- Décret n° 2016-798 du 14 juin 2016 relatif aux travaux d'isolation acoustique en cas de travaux de rénovation importants — `JORFTEXT000032711800`
+- Décret n° 2016-787 du 15 juin 2016 portant approbation du règlement intérieur du Conseil économique, social et environnemental — `JORFTEXT000032711393`
+- Décret n° 2016-801 du 15 juin 2016 modifiant la procédure d'appel à projets et d'autorisation mentionnée à l'article L. 313-1-1 du code de l'action sociale et des familles — `JORFTEXT000032719655`
+- Décret n° 2016-802 du 15 juin 2016 facilitant la délivrance d'une autorisation d'urbanisme pour la mise en œuvre d'une isolation thermique ou d'une protection contre le rayonnement solaire — `JORFTEXT000032719839`
+- Décret n° 2016-803 du 15 juin 2016 portant modification des cahiers des charges des sociétés nationales de programme France Télévisions, Radio France et de la société en charge de l'audiovisuel extérieur de la France — `JORFTEXT000032719855`
+- Décret n° 2016-804 du 15 juin 2016 renouvelant certaines commissions à caractère consultatif relevant du ministère de la ville, de la jeunesse et des sports — `JORFTEXT000032719901`
+- Décret n° 2016-799 du 16 juin 2016 relatif aux obligations d'assurance de responsabilité civile professionnelle des conseillers en investissements participatifs et des intermédiaires en financement participatif — `JORFTEXT000032719440`
+- Décret n° 2016-805 du 16 juin 2016 portant réforme des titres de créances négociables — `JORFTEXT000032723429`
+- Décret n° 2016-806 du 16 juin 2016 relatif aux centres nationaux de référence pour la lutte contre les maladies transmissibles — `JORFTEXT000032723470`
+- Décret n° 2016-807 du 16 juin 2016 relatif aux conditions de prises de participation au capital de sociétés commerciales par les régions — `JORFTEXT000032723556`
+- Décret n° 2016-808 du 16 juin 2016 relatif à l'instauration du grade de commissaire général de police — `JORFTEXT000032723566`
+- Décret n° 2016-809 du 16 juin 2016 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000032723612`
+- Décret n° 2016-810 du 16 juin 2016 modifiant l'article R. 37 du code des pensions civiles et militaires de retraite — `JORFTEXT000032723636`
+- Décret n° 2016-811 du 17 juin 2016 relatif au plan régional de prévention et de gestion des déchets — `JORFTEXT000032724719`
+- Décret n° 2016-812 du 17 juin 2016 portant application de l'article 65 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte — `JORFTEXT000032724755`
+- Décret n° 2016-813 du 17 juin 2016 approuvant les statuts de l'Académie nationale de pharmacie — `JORFTEXT000032724810`
+- Décret n° 2016-814 du 17 juin 2016 relatif au regroupement du contentieux de l'expropriation pour cause d'utilité publique lié à la réalisation du réseau de transport du Grand Paris — `JORFTEXT000032724909`
+- Décret n° 2016-815 du 17 juin 2016 relatif au Conseil supérieur de l'éducation routière — `JORFTEXT000032724929`
+- Décret n° 2016-817 du 20 juin 2016 modifiant le décret n° 90-1215 du 20 décembre 1990 portant application de la loi du 12 juillet 1937 instituant une caisse de retraite et de prévoyance des clercs et employés de notaires — `JORFTEXT000032729458`
+- Décret n° 2016-818 du 20 juin 2016 portant changement de dénomination de l'Etablissement public du musée du quai Branly — `JORFTEXT000032729699`
+- Décret n° 2016-821 du 20 juin 2016 relatif à l'organisation du service des retraites de l'Etat — `JORFTEXT000032743335`
+- Décret n° 2016-824 du 21 juin 2016 relatif aux missions des centres communaux et intercommunaux d'action sociale — `JORFTEXT000032749769`
+- Décret n° 2016-823 du 22 juin 2016 autorisant le Syndicat des transports d'Ile-de-France (STIF) à prendre possession immédiate de certaines propriétés privées nécessaires à la réalisation des travaux de débranchement de la ligne de tramway T4 jusqu'au plateau de Clichy/Montfermeil (Seine-Saint-Denis) — `JORFTEXT000032749682`
+- Décret n° 2016-826 du 22 juin 2016 modifiant le décret n° 2016-468 du 14 avril 2016 portant association d'établissements du site toulousain — `JORFTEXT000032752890`
+- Décret n° 2016-828 du 22 juin 2016 relatif au suivi médical post-professionnel des agents des établissements publics de santé, sociaux et médico-sociaux exposés à un agent cancérogène, mutagène ou toxique pour la reproduction — `JORFTEXT000032753666`
+- Décret n° 2016-829 du 22 juin 2016 relatif aux modalités de classement d'échelon lors de la nomination dans certains corps de la fonction publique hospitalière — `JORFTEXT000032753690`
+- Décret n° 2016-830 du 22 juin 2016 portant création des comités opérationnels de lutte contre le racisme et l'antisémitisme — `JORFTEXT000032753762`
+- Décret n° 2016-831 du 22 juin 2016 relatif aux techniciens-conseils agréés pour les orgues protégées au titre des monuments historiques — `JORFTEXT000032753839`
+- Décret n° 2016-825 du 23 juin 2016 relatif aux redevances aéroportuaires et modifiant le code de l'aviation civile — `JORFTEXT000032752723`
+- Décret n° 2016-833 du 23 juin 2016 relatif aux conditions d'utilisation des technologies de l'information et de la communication par les organisations syndicales représentant les maîtres et documentalistes des établissements d'enseignement privés sous contrat — `JORFTEXT000032769526`
+- Décret n° 2016-834 du 23 juin 2016 relatif à la mise en ligne par les collectivités territoriales et par leurs établissements publics de coopération de documents d'informations budgétaires et financières — `JORFTEXT000032769576`
+- Décret n° 2016-835 du 24 juin 2016 relatif à l'obligation d'assurance prévue à l'article L. 164-1-1 du code minier et portant diverses dispositions en matière de géothermie — `JORFTEXT000032770016`
+- Décret n° 2016-836 du 24 juin 2016 relatif aux modalités de consigne ou de système de reprise équivalent des bouteilles de gaz destinées à un usage individuel et à la gestion des déchets de bouteilles de gaz — `JORFTEXT000032770063`
+- Décret n° 2016-837 du 24 juin 2016 relatif aux conditions de fixation des coefficients de conversion en poids vif des ressources halieutiques — `JORFTEXT000032770104`
+- Décret n° 2016-838 du 24 juin 2016 pris pour l'application de l'article L. 2333-55-3 du code général des collectivités territoriales relatif aux manifestations artistiques de qualité organisées par les casinos, ouvrant droit à un crédit d'impôt — `JORFTEXT000032770164`
+- Décret n° 2016-839 du 24 juin 2016 relatif aux conditions et modalités d'exercice des biologistes médicaux et portant création de la Commission nationale de biologie médicale — `JORFTEXT000032770243`
+- Décret n° 2016-840 du 24 juin 2016 pris en application de l'article L. 221-2-2 du code de l'action sociale et des familles et relatif à l'accueil et aux conditions d'évaluation de la situation des mineurs privés temporairement ou définitivement de la protection de leur famille — `JORFTEXT000032770349`
+- Décret n° 2016-841 du 24 juin 2016 relatif au contenu ainsi qu'aux modalités de publication et de transmission du rapport d'orientation budgétaire — `JORFTEXT000032770388`
+- Décret n° 2016-842 du 24 juin 2016 relatif à la garantie contre les impayés de pensions alimentaires et modifiant les dispositions relatives à l'allocation de soutien familial — `JORFTEXT000032770451`
+- Décret n° 2016-843 du 24 juin 2016 relatif aux manifestations publiques de sports de combat — `JORFTEXT000032770497`
+- Décret n° 2016-845 du 27 juin 2016 modifiant le décret n° 2008-539 du 6 juin 2008 relatif à l'instauration d'une indemnité dite de garantie individuelle du pouvoir d'achat — `JORFTEXT000032788705`
+- Décret n° 2016-851 du 27 juin 2016 modifiant le décret n° 2013-790 du 30 août 2013 instituant une indemnité de suivi et d'accompagnement des élèves au bénéfice des personnels enseignants du premier degré — `JORFTEXT000032791116`
+- Décret n° 2016-852 du 27 juin 2016 relatif à la composition du conseil d'administration du Fonds de garantie des assurances obligatoires de dommages — `JORFTEXT000032791157`
+- Décret n° 2016-854 du 27 juin 2016 fixant les missions de l'Ecole nationale supérieure de formation de l'enseignement agricole — `JORFTEXT000032791264`
+- Décret n° 2016-855 du 27 juin 2016 relatif au bail réel immobilier — `JORFTEXT000032791452`
+- Décret n° 2016-857 du 27 juin 2016 portant adaptation au droit de l'Union européenne du décret n° 2009-1490 du 2 décembre 2009 relatif à la reconnaissance des qualifications professionnelles pour l'exercice de la profession d'architecte — `JORFTEXT000032791514`
+- Décret n° 2016-846 du 28 juin 2016 relatif à la modification, à l'arrêt définitif et au démantèlement des installations nucléaires de base ainsi qu'à la sous-traitance — `JORFTEXT000032790726`
+- Décret n° 2016-847 du 28 juin 2016 relatif aux zones à circulation restreinte — `JORFTEXT000032790919`
+- Décret n° 2016-848 du 28 juin 2016 relatif à la liste des agglomérations de plus de 100 000 et de plus de 250 000 habitants mentionnées aux articles L. 221-2 et L. 222-4 du code de l'environnement — `JORFTEXT000032790944`
+- Décret n° 2016-849 du 28 juin 2016 relatif au plan climat-air-énergie territorial — `JORFTEXT000032790960`
+- Décret n° 2016-850 du 28 juin 2016 relatif aux modalités de compensation des contributions des fournisseurs d'électricité aux fonds de solidarité pour le logement — `JORFTEXT000032790986`
+- Décret n° 2016-853 du 28 juin 2016 renouvelant le Comité national des retraités et des personnes âgées — `JORFTEXT000032791191`
+- Décret n° 2016-856 du 28 juin 2016 fixant les conditions à remplir pour bénéficier du dépassement des règles de constructibilité prévu au 3° de l'article L. 151-28 du code de l'urbanisme — `JORFTEXT000032791477`
+- Décret n° 2016-863 du 28 juin 2016 relatif à la Conférence nationale de santé — `JORFTEXT000032795804`
+- Décret n° 2016-873 du 28 juin 2016 relatif à la composition des comités régionaux des céréales — `JORFTEXT000032796725`
+- Décret n° 2016-858 du 29 juin 2016 relatif aux certificats qualité de l'air — `JORFTEXT000032795419`
+- Décret n° 2016-859 du 29 juin 2016 relatif aux procédures d'approbation, de mise à disposition sur le marché ainsi que de déclaration des produits et des substances actives biocides — `JORFTEXT000032795432`
+- Décret n° 2016-862 du 29 juin 2016 portant aménagement des règles électorales au sein des conseils régionaux de l'ordre des experts-comptables — `JORFTEXT000032795705`
+- Décret n° 2016-864 du 29 juin 2016 relatif à la prime d'activité à Mayotte — `JORFTEXT000032795815`
+- Décret n° 2016-865 du 29 juin 2016 relatif à la participation de l'assuré pour les frais liés à la contraception des mineures d'au moins quinze ans — `JORFTEXT000032795904`
+- Décret n° 2016-866 du 29 juin 2016 relatif à la prime d'activité à Mayotte — `JORFTEXT000032795914`
+- Décret n° 2016-867 du 29 juin 2016 portant application des articles 230-40 à 230-42 du code de procédure pénale — `JORFTEXT000032796051`
+- Décret n° 2016-868 du 29 juin 2016 relatif aux modalités de consultation des institutions représentatives du personnel — `JORFTEXT000032796091`
+- Décret n° 2016-870 du 29 juin 2016 relatif aux modalités d'application du droit individuel à la formation des titulaires de mandats locaux — `JORFTEXT000032796374`
+- Décret n° 2016-871 du 29 juin 2016 relatif à la cotisation des élus locaux bénéficiant d'indemnité de fonctions pour le financement du droit individuel à la formation des titulaires de mandats locaux — `JORFTEXT000032796506`
+- Décret n° 2016-872 du 29 juin 2016 relatif aux modalités de réception et d'instruction des déclarations de nationalité souscrites en application des articles 21-2, 21-13-1 ou 21-13-2 du code civil — `JORFTEXT000032796529`
+- Décret n° 2016-874 du 29 juin 2016 relatif à l'exercice de la profession de géomètre expert sous forme de société d'exercice libéral et aux sociétés de participations financières de profession libérale de géomètres experts — `JORFTEXT000032796855`
+- Décret n° 2016-875 du 29 juin 2016 relatif à l'exercice de la profession de conseil en propriété industrielle sous forme de société d'exercice libéral et aux sociétés de participations financières de profession libérale de conseils en propriété industrielle — `JORFTEXT000032796905`
+- Décret n° 2016-876 du 29 juin 2016 relatif à l'exercice de la profession d'architecte sous forme de société d'exercice libéral et aux sociétés de participations financières de profession libérale d'architectes — `JORFTEXT000032796933`
+- Décret n° 2016-877 du 29 juin 2016 relatif à l'exercice de la profession d'expert-comptable sous forme de société d'exercice libéral et aux sociétés de participations financières de sociétés de profession libérale d'experts-comptables — `JORFTEXT000032796967`
+- Décret n° 2016-879 du 29 juin 2016 modifiant le décret n° 2014-354 du 19 mars 2014 pris pour l'application de l'article 31-2 de la loi n° 90-1258 du 31 décembre 1990 relative à l'exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé — `JORFTEXT000032797014`
+- Décret n° 2016-884 du 29 juin 2016 relatif à la partie réglementaire du code de la consommation — `JORFTEXT000032797752`
+- Décret n° 2016-885 du 29 juin 2016 modifiant le décret n° 2009-1377 du 10 novembre 2009 relatif à l'organisation et aux missions des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi — `JORFTEXT000032799298`
+- Décret n° 2016-886 du 29 juin 2016 modifiant le décret n° 93-375 du 17 mars 1993 instituant la nouvelle bonification indiciaire dans certains établissements publics nationaux à caractère administratif relevant du ministère de l'éducation nationale et de la culture — `JORFTEXT000032816754`
+- Décret n° 2016-887 du 29 juin 2016 modifiant le décret n° 2001-987 du 26 octobre 2001 instituant la nouvelle bonification indiciaire en faveur des personnels exerçant des fonctions de responsabilité supérieure dans les services centraux et les services déconcentrés des ministères chargés de l'éducation nationale, de l'enseignement supérieur et de la recherche — `JORFTEXT000032816769`
+- Décret n° 2016-888 du 29 juin 2016 portant création d'un traitement automatisé de données à caractère personnel dénommé « Plateforme RECONAI » — `JORFTEXT000032816811`
+- Décret n° 2016-889 du 29 juin 2016 fixant l'échelonnement indiciaire applicable au corps des chefs de service éducatif de la protection judiciaire de la jeunesse — `JORFTEXT000032816934`
+- Décret n° 2016-890 du 29 juin 2016 fixant l'échelonnement indiciaire applicable au corps des éducateurs de la protection judiciaire de la jeunesse — `JORFTEXT000032816949`
+- Décret n° 2016-891 du 30 juin 2016 modifiant le décret n° 2005-1225 du 29 septembre 2005 modifié instituant une aide au financement de la formation à la conduite et à la sécurité routière — `JORFTEXT000032816990`
+- Décret n° 2016-892 du 30 juin 2016 relatif à la définition de seuils d'opérations exceptionnelles d'investissement prévus par l'article 107 de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République — `JORFTEXT000032817024`
+- Décret n° 2016-893 du 30 juin 2016 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000032817035`
+- Décret n° 2016-894 du 30 juin 2016 relatif à l'impression par l'Imprimerie nationale de documents relevant du ministère de l'environnement, de l'énergie et de la mer, en charge des relations internationales sur le climat, et du ministère de l'agriculture, de l'agroalimentaire et de la forêt — `JORFTEXT000032817081`
+- Décret n° 2016-895 du 30 juin 2016 portant majoration du traitement de certains fonctionnaires de l'Etat bénéficiaires de la conservation de leur indice à titre personnel — `JORFTEXT000032817138`
+- Décret n° 2016-898 du 30 juin 2016 modifiant certaines dispositions relatives à l'agrément des associations représentant les usagers dans les instances hospitalières ou de santé publique — `JORFTEXT000032823883`
+- Décret n° 2016-899 du 1er juillet 2016 modifiant le code de justice administrative (partie réglementaire) — `JORFTEXT000032823946`
+- Décret n° 2016-900 du 1er juillet 2016 pris pour l'application de l'article 1er de la loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France et relatif au parcours personnalisé d'intégration républicaine — `JORFTEXT000032823987`
+- Décret n° 2016-901 du 1er juillet 2016 portant création du Fonds national des aides à la pierre — `JORFTEXT000032824082`
+- Décret n° 2016-902 du 1er juillet 2016 relatif à l'exercice sous forme de société ou d'autre entité dotée de la personnalité morale de la profession d'administrateur judiciaire ou de mandataire judiciaire — `JORFTEXT000032824096`
+- Décret n° 2016-904 du 1er juillet 2016 relatif à l'affiliation aux régimes de retraite complémentaire obligatoire et pris pour l'application de l'article 51 de la loi n° 2014-40 du 20 janvier 2014 garantissant l'avenir et la justice du système de retraites — `JORFTEXT000032825921`
+- Décret n° 2016-905 du 1er juillet 2016 portant création du Haut Conseil du travail social — `JORFTEXT000032825931`
+- Décret n° 2016-906 du 1er juillet 2016 modifiant le décret n° 2015-871 du 16 juillet 2015 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000032825968`
+- Décret n° 2016-907 du 1er juillet 2016 portant diverses dispositions relatives au corps interministériel des attachés d'administration de l'Etat — `JORFTEXT000032825990`
+- Décret n° 2016-908 du 1er juillet 2016 modifiant le décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics — `JORFTEXT000032826111`
+- Décret n° 2016-915 du 4 juillet 2016 modifiant le décret n° 66-866 du 18 novembre 1966 modifié portant réorganisation du conseil interprofessionnel du vin de Bordeaux — `JORFTEXT000032843055`
+- Décret n° 2016-918 du 4 juillet 2016 relatif aux actifs relevant de l'économie sociale et solidaire des contrats et placements mentionnés au I bis de l'article 990 I du code général des impôts — `JORFTEXT000032847981`
+- Décret n° 2016-919 du 4 juillet 2016 relatif aux fonctions d'appui aux professionnels pour la coordination des parcours de santé complexes — `JORFTEXT000032848079`
+- Décret n° 2016-917 du 5 juillet 2016 relatif à la contribution des publications de presse apportée aux organismes agréés de la filière à responsabilité élargie des producteurs de papiers — `JORFTEXT000032847905`
+- Décret n° 2016-921 du 5 juillet 2016 modifiant le décret n° 2011-388 du 13 avril 2011 fixant les indices de solde applicables aux corps militaires de la gendarmerie nationale — `JORFTEXT000032851614`
+- Décret n° 2016-922 du 5 juillet 2016 modifiant le décret n° 2013-252 du 25 mars 2013 fixant la liste des biens pouvant être aliénés en application de l'article L. 3211-5-1 du code général de la propriété des personnes publiques — `JORFTEXT000032851648`
+- Décret n° 2016-923 du 5 juillet 2016 relatif aux aides personnelles au logement — `JORFTEXT000032851669`
+- Décret n° 2016-924 du 5 juillet 2016 instituant une commission d'acquisition compétente pour les musées nationaux érigés en services à compétence nationale et les musées nationaux du château de Fontainebleau, de la céramique à Sèvres et Adrien Dubouché à Limoges — `JORFTEXT000032851720`
+- Décret n° 2016-930 du 6 juillet 2016 relatif aux conditions d'application à Mayotte des dispositions statutaires relatives aux professeurs des écoles et mettant en extinction le corps des instituteurs de la fonction publique de l'Etat recrutés à Mayotte — `JORFTEXT000032855157`
+- Décret n° 2016-931 du 6 juillet 2016 portant approbation du schéma d'aménagement régional de la Guyane — `JORFTEXT000032855348`
+- Décret n° 2016-932 du 6 juillet 2016 relatif au diplôme d'Etat de professeur de musique — `JORFTEXT000032855370`
+- Décret du 7 juillet 2016 portant nomination dans l’Ordre national de la Légion d’honneur — `JORFTEXT000032861291`
+- Décret n° 2016-926 du 7 juillet 2016 instituant un secrétaire général de l'inspection des services de renseignement — `JORFTEXT000032855084`
+- Décret n° 2016-929 du 7 juillet 2016 pris pour l'application de l'article L. 541-39 du code de l'environnement — `JORFTEXT000032855125`
+- Décret n° 2016-933 du 7 juillet 2016 modifiant le décret n° 59-1205 du 23 octobre 1959 relatif à l'organisation administrative et financière du BRGM — `JORFTEXT000032861303`
+- Décret n° 2016-934 du 7 juillet 2016 modifiant le décret n° 97-1194 du 19 décembre 1997 pris pour l'application au ministre de l'économie, des finances et de l'industrie du 1° de l'article 2 du décret n° 97-34 du 15 janvier 1997 relatif à la déconcentration des décisions administratives individuelles — `JORFTEXT000032861395`
+- Décret n° 2016-935 du 7 juillet 2016 modifiant le décret n° 97-1195 du 24 décembre 1997 pris pour l'application du 2° de l'article 2 du décret n° 97-34 du 15 janvier 1997 relatif à la déconcentration des décisions administratives individuelles relevant du ministre de l'économie, des finances et de l'industrie ainsi que diverses dispositions relatives à la réglementation douanière et fiscale — `JORFTEXT000032861481`
+- Décret n° 2016-938 du 7 juillet 2016 relatif au service de la trésorerie aux armées — `JORFTEXT000032861889`
+- Décret n° 2016-939 du 8 juillet 2016 relatif aux bureaux de vote constitués pour le vote des Français établis hors de France — `JORFTEXT000032862339`
+- Décret n° 2016-940 du 8 juillet 2016 relatif au bureau chargé du contrôle des opérations de vote électronique pour les Français établis hors de France — `JORFTEXT000032862354`
+- Décret n° 2016-941 du 8 juillet 2016 relatif au renforcement des droits des cotisants — `JORFTEXT000032862389`
+- Décret n° 2016-942 du 8 juillet 2016 relatif à l'organisation du développement professionnel continu des professionnels de santé — `JORFTEXT000032862648`
+- Décret n° 2016-943 du 8 juillet 2016 pris pour l'application de l'article 189 de la loi organique du 27 février 2004 portant statut d'autonomie de la Polynésie française et modifiant le code électoral (partie réglementaire) — `JORFTEXT000032862819`
+- Décret n° 2016-944 du 11 juillet 2016 portant diverses dispositions d'adaptation du code de l'énergie au droit de l'Union européenne en matière de production d'électricité à partir de sources renouvelables ou de cogénération — `JORFTEXT000032878912`
+- Décret n° 2016-950 du 11 juillet 2016 modifiant l'article D. 123-12 du code de la sécurité intérieure — `JORFTEXT000032887174`
+- Décret n° 2016-951 du 11 juillet 2016 relatif à la manutention portuaire — `JORFTEXT000032887189`
+- Décret n° 2016-952 du 11 juillet 2016 modifiant le décret n° 2012-1223 du 2 novembre 2012 relatif à l'Ecole nationale supérieure d'arts et métiers — `JORFTEXT000032887318`
+- Décret n° 2016-953 du 11 juillet 2016 fixant les taux de la cotisation additionnelle due au titre du financement du compte personnel de prévention de la pénibilité — `JORFTEXT000032887383`
+- Décret n° 2016-954 du 11 juillet 2016 relatif au titre professionnel délivré par le ministre chargé de l'emploi — `JORFTEXT000032887451`
+- Décret n° 2016-955 du 11 juillet 2016 relatif à l'officier de sapeurs-pompiers volontaires, référent pour le volontariat — `JORFTEXT000032887477`
+- Décret n° 2016-956 du 11 juillet 2016 relatif au certificat d'aptitude aux fonctions de professeur de musique — `JORFTEXT000032887582`
+- Décret n° 2016-949 du 12 juillet 2016 portant création de la médaille nationale de reconnaissance aux victimes du terrorisme — `JORFTEXT000032887156`
+- Décret n° 2016-957 du 12 juillet 2016 pris pour l'application de l'article 6 de la loi n° 2016-564 du 10 mai 2016 renforçant le dialogue avec les supporters et la lutte contre le hooliganisme — `JORFTEXT000032887615`
+- Décret n° 2016-958 du 12 juillet 2016 modifiant l'annexe II au décret n° 2007-1665 du 26 novembre 2007 relatif à l'organisation des services déconcentrés de la direction générale des douanes et droits indirects — `JORFTEXT000032891586`
+- Décret n° 2016-960 du 12 juillet 2016 relatif à l'inscription des médicaments biologiques similaires sur la liste de référence des groupes biologiques similaires — `JORFTEXT000032891743`
+- Décret n° 2016-959 du 13 juillet 2016 relatif aux transferts d'actifs vers des engagements donnant lieu à constitution d'une provision de diversification — `JORFTEXT000032891593`
+- Décret n° 2016-961 du 13 juillet 2016 relatif au régime d'assurance chômage des travailleurs involontairement privés d'emploi — `JORFTEXT000032891833`
+- Décret n° 2016-964 du 13 juillet 2016 modifiant le décret n° 2016-672 du 25 mai 2016 relatif au diplôme national de master — `JORFTEXT000032893926`
+- Décret n° 2016-968 du 13 juillet 2016 relatif aux installations dédiées à la recharge des véhicules électriques ou hybrides rechargeables et aux infrastructures permettant le stationnement des vélos lors de la construction de bâtiments neufs — `JORFTEXT000032894192`
+- Décret n° 2016-963 du 15 juillet 2016 portant création du parc naturel marin du cap Corse et de l'Agriate — `JORFTEXT000032893631`
+- Décret n° 2016-970 du 15 juillet 2016 modifiant les missions et la composition du comité de suivi des autorisations de mise sur le marché constitué au sein de l'agence nationale prévue à l'article L. 1313-1 du code de la santé publique — `JORFTEXT000032895069`
+- Décret n° 2016-971 du 15 juillet 2016 relatif aux modalités de désignation et d'habilitation des officiers de police judiciaire, ainsi que des agents des douanes et des agents des services fiscaux habilités à effectuer des enquêtes judiciaires en application, respectivement, des dispositions des articles 28-1 et 28-2 du code de procédure pénale, autorisés à consulter le fichier national des comptes bancaires (FICOBA) et le fichier des contrats de capitalisation et d'assurance-vie (FICOVIE) — `JORFTEXT000032895027`
+- Décret n° 2016-972 du 18 juillet 2016 relatif à la confidentialité des informations détenues par les opérateurs gaziers et par les gestionnaires des réseaux publics de transport ou de distribution d'électricité — `JORFTEXT000032914454`
+- Décret n° 2016-973 du 18 juillet 2016 relatif à la mise à disposition des personnes publiques de données relatives au transport, à la distribution et à la production d'électricité, de gaz naturel et de biométhane, de produits pétroliers et de chaleur et de froid — `JORFTEXT000032914473`
+- Décret n° 2016-975 du 18 juillet 2016 relatif aux modalités d'établissement de listes, à l'exercice et à la formation des défenseurs syndicaux intervenant en matière prud'homale — `JORFTEXT000032914787`
+- Décret n° 2016-976 du 18 juillet 2016 modifiant le décret n° 93-399 du 18 mars 1993 modifié relatif aux conditions d'accès et aux modalités d'organisation des concours sur titres pour le recrutement des psychologues territoriaux, des sages-femmes territoriales et des biologistes, vétérinaires et pharmaciens territoriaux et le décret n° 2013-646 du 18 juillet 2013 fixant les modalités d'organisation du concours pour le recrutement des assistants territoriaux socio-éducatifs — `JORFTEXT000032914805`
+- Décret n° 2016-977 du 18 juillet 2016 modifiant les modalités d'organisation de l'examen professionnel d'accès par voie de promotion interne au cadre d'emplois des professeurs territoriaux d'enseignement artistique — `JORFTEXT000032914841`
+- Décret n° 2016-978 du 19 juillet 2016 portant application des dispositions du décret n° 2015-1120 du 4 septembre 2015 relatif aux mesures d'accompagnement indemnitaire des réorganisations de service liées à la nouvelle organisation territoriale de l'Etat aux réorganisations de service mises en œuvre en application des dispositions des articles R. 222-3, R. 222-3-4, R. 222-3-5 et R. 222-3-7 du code de l'éducation — `JORFTEXT000032918017`
+- Décret n° 2016-979 du 19 juillet 2016 relatif aux modalités de calcul de la cotisation prévue à l'article L. 380-2 du code de la sécurité sociale — `JORFTEXT000032918069`
+- Décret n° 2016-980 du 19 juillet 2016 relatif à l'information nutritionnelle complémentaire sur les denrées alimentaires — `JORFTEXT000032918119`
+- Décret n° 2016-981 du 19 juillet 2016 relatif aux conditions d'exportation et d'importation de produits sanguins labiles par le centre de transfusion sanguine des armées — `JORFTEXT000032918137`
+- Décret n° 2016-983 du 19 juillet 2016 relatif aux militaires du rang — `JORFTEXT000032918414`
+- Décret n° 2016-984 du 19 juillet 2016 modifiant le décret n° 2004-87 du 27 janvier 2004 fixant les dispositions applicables aux personnels navigants contractuels de la base d'avions de la sécurité civile au groupement des moyens aériens — `JORFTEXT000032918468`
+- Décret n° 2016-989 du 20 juillet 2016 modifiant le décret n° 93-1289 du 8 décembre 1993 relatif à l'Ecole nationale des ponts et chaussées — `JORFTEXT000032922051`
+- Décret n° 2016-990 du 20 juillet 2016 modifiant le décret n° 2015-1131 du 11 septembre 2015 portant association d'établissements du site grenoblois — `JORFTEXT000032922323`
+- Décret n° 2016-991 du 20 juillet 2016 pris pour la détermination du seuil de chiffre d'affaires caractérisant la première vente commerciale au sens de l'article 885-0 V bis du code général des impôts et la mise à jour des obligations déclaratives en matière de réduction d'impôt de solidarité sur la fortune prévue à ce même article — `JORFTEXT000032922338`
+- Décret n° 2016-992 du 20 juillet 2016 actualisant les obligations déclaratives relatives à la réduction d'impôt sur le revenu prévue à l'article 199 terdecies-0 A du code général des impôts — `JORFTEXT000032922393`
+- Décret n° 2016-993 du 20 juillet 2016 relatif à la lutte contre les ruptures d'approvisionnement de médicaments — `JORFTEXT000032922434`
+- Décret n° 2016-994 du 20 juillet 2016 relatif aux conditions d'échange et de partage d'informations entre professionnels de santé et autres professionnels des champs social et médico-social et à l'accès aux informations de santé à caractère personnel — `JORFTEXT000032922455`
+- Décret n° 2016-995 du 20 juillet 2016 relatif aux lettres de liaison — `JORFTEXT000032922482`
+- Décret n° 2016-996 du 20 juillet 2016 relatif à la liste des structures de coopération, d'exercice partagé ou de coordination sanitaire ou médico-sociale dans lesquelles peuvent exercer les membres d'une équipe de soins — `JORFTEXT000032922503`
+- Décret n° 2016-997 du 20 juillet 2016 modifiant diverses dispositions du code de la défense relatives aux organismes consultatifs et de concertation des militaires — `JORFTEXT000032922533`
+- Décret n° 2016-998 du 20 juillet 2016 modifiant le décret n° 55-1397 du 22 octobre 1955 instituant la carte nationale d'identité et relatif aux durées de conservation des dossiers de demande — `JORFTEXT000032922623`
+- Décret n° 2016-1003 du 21 juillet 2016 portant approbation de la modification du règlement général de l'Institut de France et des académies — `JORFTEXT000032927578`
+- Décret n° 2016-1005 du 21 juillet 2016 relatif à la limite d'âge des agents du cadre permanent de la SNCF, SNCF Réseau et SNCF Voyageurs — `JORFTEXT000032927675`
+- Décret n° 2016-1006 du 21 juillet 2016 portant modification des dispositions relatives au régime spécial de la Société nationale des chemins de fer français — `JORFTEXT000032927685`
+- Décret n° 2016-1007 du 21 juillet 2016 relatif à la réserve sanitaire — `JORFTEXT000032927785`
+- Décret n° 2016-1008 du 21 juillet 2016 relatif à l'accompagnement des étudiants inscrits en deuxième et troisième cycles des études de santé en situation de handicap et à la prise en compte de la situation particulière de certains étudiants de troisième cycle spécialisé des études pharmaceutiques dans le déroulement de leur formation universitaire en stage — `JORFTEXT000032927800`
+- Décret n° 2016-1009 du 21 juillet 2016 relatif aux modalités d'évaluation des pratiques de refus de soins — `JORFTEXT000032927844`
+- Décret n° 2016-1010 du 21 juillet 2016 relatif à la mise en conformité des dispositions nationales avec le droit de l'Union européenne sur la réception et la surveillance du marché des tracteurs agricoles et forestiers — `JORFTEXT000032927958`
+- Décret n° 2016-1012 du 22 juillet 2016 relatif à la mise en place d'un numéro d'appel national d'accès à la permanence des soins ambulatoires — `JORFTEXT000032928958`
+- Décret n° 2016-1013 du 22 juillet 2016 relatif au régime de paiement de base et précisant le dispositif retenu pour la constitution et l'utilisation des réserves de droits à paiement de base, les critères d'attribution du paiement redistributif et paiement en faveur des jeunes agriculteurs — `JORFTEXT000032929031`
+- Décret n° 2016-1014 du 22 juillet 2016 portant mesures de simplification pour la gestion et le contrôle des organisations de producteurs et des associations d'organisations de producteurs — `JORFTEXT000032929045`
+- Décret n° 2016-1016 du 25 juillet 2016 fixant les conditions de délivrance et de distribution des produits de santé issus des stocks de l'Etat en cas d'accident nucléaire ou d'acte terroriste — `JORFTEXT000032935721`
+- Décret n° 2016-1017 du 25 juillet 2016 modifiant l'annexe 7-2 du livre VII du code de commerce (partie réglementaire) fixant le nombre des juges et le nombre des chambres des tribunaux de commerce — `JORFTEXT000032935834`
+- Décret n° 2016-1020 du 26 juillet 2016 relatif aux conventions conclues en application de l'article L. 822-1 - 8ème alinéa, du code de l'éducation et fixant les critères d'attribution de certaines catégories de logements destinés aux étudiants — `JORFTEXT000032938278`
+- Décret n° 2016-1021 du 26 juillet 2016 relatif au recrutement des personnels enseignants et de documentation issus de l'enseignement agricole privé dans les établissements d'enseignement privés sous contrat — `JORFTEXT000032938300`
+- Décret n° 2016-1023 du 26 juillet 2016 relatif au projet régional de santé — `JORFTEXT000032938566`
+- Décret n° 2016-1024 du 26 juillet 2016 relatif aux territoires de démocratie sanitaire aux zones des schémas régionaux de santé et aux conseils territoriaux de santé — `JORFTEXT000032938580`
+- Décret n° 2016-1025 du 26 juillet 2016 relatif à la coordination des actions des agences régionales de santé et des organismes d'assurance maladie — `JORFTEXT000032938594`
+- Décret n° 2016-1026 du 26 juillet 2016 pris pour l'application de l'ordonnance n° 2016-315 du 17 mars 2016 relative au commissariat aux comptes — `JORFTEXT000032938640`
+- Décret n° 2016-1029 du 26 juillet 2016 relatif à l'échelon d'élève et à la modulation de la formation initiale pour certaines promotions d'élèves gardiens de la paix relevant du corps d'encadrement et d'application de la police nationale — `JORFTEXT000032939411`
+- Décret n° 2016-1030 du 26 juillet 2016 relatif aux centres de formalités des entreprises — `JORFTEXT000032939481`
+- Décret n° 2016-1031 du 26 juillet 2016 modifiant le décret n° 2012-225 du 16 février 2012 relatif au Conseil supérieur de la fonction publique de l'Etat — `JORFTEXT000032939524`
+- Décret n° 2016-1034 du 27 juillet 2016 déclarant d'utilité publique et urgents les travaux nécessaires à la réalisation du tronçon de métro automatique du réseau de transport public du Grand Paris reliant la gare d'Olympiades (gare non incluse) et le site de maintenance et de remisage en arrière-gare d'Aéroport d'Orly (tronçon inclus dans la ligne dite « bleue » et correspondant au prolongement sud de la ligne 14) dans les départements de l'Essonne, Paris et Val-de-Marne et emportant mise en compatibilité des documents d'urbanisme des communes de Chevilly-Larue, Le Kremlin-Bicêtre, L'Haÿ-les-Roses, Morangis et Thiais — `JORFTEXT000032944722`
+- Décret n° 2016-1035 du 28 juillet 2016 prorogeant les effets de la déclaration d'utilité publique relative à la réalisation de la zone d'aménagement concerté « Seguin Rives de Seine » sur le territoire de la commune de Boulogne-Billancourt (Hauts-de-Seine) — `JORFTEXT000032945001`
+- Décret n° 2016-1036 du 28 juillet 2016 relatif au principe et aux modalités de fixation des redevances de réutilisation des informations du secteur public — `JORFTEXT000032948847`
+- Décret n° 2016-1037 du 28 juillet 2016 relatif à la reconnaissance de l'acquisition des blocs de compétences par les candidats préparant l'examen du brevet de technicien supérieur dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience — `JORFTEXT000032948965`
+- Décret n° 2016-1039 du 28 juillet 2016 modifiant le décret n° 2005-939 du 2 août 2005 portant statut particulier du corps de conception et de direction de la police nationale — `JORFTEXT000032949211`
+- Décret n° 2016-1041 du 28 juillet 2016 portant revalorisation du revenu de solidarité en Guadeloupe, en Guyane, en Martinique, à La Réunion et dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon — `JORFTEXT000032949537`
+- Décret n° 2016-1038 du 29 juillet 2016 fixant les modalités d'organisation des concours d'accès au cadre d'emplois des cadres territoriaux de santé paramédicaux et les modalités d'organisation de l'examen professionnel d'accès au grade de cadre supérieur de santé — `JORFTEXT000032949163`
+- Décret n° 2016-1040 du 29 juillet 2016 relatif à l'évolution de certains loyers dans le cadre d'une nouvelle location ou d'un renouvellement de bail, pris en application de l'article 18 de la loi n° 89-462 du 6 juillet 1989 — `JORFTEXT000032949481`
+- Décret n° 2016-1042 du 29 juillet 2016 relatif aux missions et à l'organisation des œuvres universitaires — `JORFTEXT000032950661`
+- Décret n° 2016-1043 du 29 juillet 2016 relatif aux associations professionnelles nationales de militaires — `JORFTEXT000032950883`
+- Décret n° 2016-1044 du 29 juillet 2016 relatif à la transmission dématérialisée des déclarations et attestations de détachement de salariés et autorisant un traitement des données à caractère personnel qui y figurent — `JORFTEXT000032950925`
+- Décret n° 2016-1045 du 29 juillet 2016 relatif à la mise en œuvre de traitements de conservation, de gestion et d'exploitation électroniques des documents des services du ministère de l'intérieur chargés des missions de renseignement territorial — `JORFTEXT000032950964`
+- Décret n° 2016-1049 du 1er août 2016 autorisant des dérogations à l'organisation de la semaine scolaire dans les écoles maternelles et élémentaires publiques — `JORFTEXT000032958366`
+- Décret n° 2016-1050 du 1er août 2016 fixant les conditions d'attribution des indemnités compensatoires des handicaps naturels permanents dans le cadre de l'agriculture de montagne et des autres zones défavorisées et modifiant le code rural et de la pêche maritime — `JORFTEXT000032958527`
+- Décret n° 2016-1051 du 1er août 2016 relatif au projet éducatif territorial et à l'encadrement des enfants scolarisés bénéficiant d'activités périscolaires dans ce cadre — `JORFTEXT000032958631`
+- Décret n° 2016-1054 du 1er août 2016 relatif au règlement disciplinaire type des fédérations sportives agréées — `JORFTEXT000032963271`
+- Décret n° 2016-1055 du 1er août 2016 relatif à la date et aux modalités de transfert définitif des services ou parties de services des centres de ressources, d'expertise et de performance sportive qui participent à l'exercice des compétences transférées aux régions par la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République — `JORFTEXT000032963300`
+- Décret n° 2016-1056 du 3 août 2016 portant création des comités locaux d'aide aux victimes et des espaces d'information et d'accompagnement des victimes d'actes de terrorisme — `JORFTEXT000032965311`
+- Décret n° 2016-1061 du 3 août 2016 modifiant le code de l'aviation civile et relatif aux normes techniques applicables au service de sauvetage et de lutte contre l'incendie des aéronefs sur les aérodromes — `JORFTEXT000032967100`
+- Décret n° 2016-1062 du 3 août 2016 modifiant l'article 84 A de l'annexe III du code général des impôts — `JORFTEXT000032967114`
+- Décret n° 2016-1063 du 3 août 2016 relatif à l'organisation de la journée scolaire au collège — `JORFTEXT000032967294`
+- Décret n° 2016-1066 du 3 août 2016 modifiant le code de déontologie médicale et relatif aux procédures collégiales et au recours à la sédation profonde et continue jusqu'au décès prévus par la loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie — `JORFTEXT000032967551`
+- Décret n° 2016-1067 du 3 août 2016 relatif aux directives anticipées prévues par la loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie — `JORFTEXT000032967571`
+- Décret n° 2016-1068 du 3 août 2016 relatif aux modalités de mutualisation de missions ou activités entre organismes de sécurité sociale — `JORFTEXT000032967601`
+- Décret n° 2016-1070 du 3 août 2016 relatif à la procédure de dérogation permettant aux jeunes âgés d'au moins quinze ans et de moins de dix-huit ans en situation de formation professionnelle dans la fonction publique territoriale d'effectuer des travaux dits « réglementés » — `JORFTEXT000032967795`
+- Décret n° 2016-1071 du 3 août 2016 relatif au schéma régional d'aménagement, de développement durable et d'égalité des territoires — `JORFTEXT000032967812`
+- Décret n° 2016-1072 du 3 août 2016 relatif aux offres d'avances remboursables sans intérêt complémentaires destinées au financement de travaux de rénovation afin d'améliorer la performance énergétique des logements anciens — `JORFTEXT000032967956`
+- Décret n° 2016-1073 du 3 août 2016 relatif à la mise à disposition et à la conservation sur support électronique des bulletins de paye et de solde des agents publics et des bulletins de paye de certains agents de droit privé — `JORFTEXT000032974124`
+- Décret n° 2016-1074 du 3 août 2016 relatif à la protection des travailleurs contre les risques dus aux champs électromagnétiques — `JORFTEXT000032974358`
+- Décret n° 2016-1075 du 3 août 2016 abrogeant le décret n° 2003-430 du 13 mai 2003 relatif au régime indemnitaire du directeur de l'Office français de protection des réfugiés et apatrides — `JORFTEXT000032974386`
+- Décret n° 2016-1076 du 3 août 2016 modifiant le décret n° 83-975 du 10 novembre 1983 relatif à l'organisation et au fonctionnement de l'Institut national de la santé et de la recherche médicale — `JORFTEXT000032974954`
+- Décret n° 2016-1077 du 3 août 2016 relatif à la prolongation des recrutements réservés pour l'accès aux échelles de rémunération des maîtres contractuels et agréés de l'enseignement privé sous contrat relevant du ministre chargé de l'éducation nationale — `JORFTEXT000032974997`
+- Décret n° 2016-1078 du 3 août 2016 portant création d'un traitement automatisé de données à caractère personnel d'aide au recouvrement des créances émises par les organismes publics locaux et les établissements publics de santé dénommé Héra — `JORFTEXT000032975010`
+- Décret n° 2016-1079 du 3 août 2016 relatif au recouvrement des cotisations dues à la Caisse nationale de retraites des agents des collectivités locales — `JORFTEXT000032975057`
+- Décret n° 2016-1080 du 3 août 2016 portant création d'un traitement automatisé de données à caractère personnel relatif à une étude du risque de cancer radio-induit après exposition dans l'enfance, dénommée « Enfant scanner » — `JORFTEXT000032975079`
+- Décret n° 2016-1081 du 3 août 2016 prorogeant le mandat des membres du Conseil supérieur de la mutualité — `JORFTEXT000032975101`
+- Décret n° 2016-1082 du 3 août 2016 modifiant l'annexe 7-2 du livre VII du code de commerce (partie réglementaire) fixant le nombre des juges et le nombre des chambres des tribunaux de commerce — `JORFTEXT000032975106`
+- Décret n° 2016-1083 du 3 août 2016 modifiant l'article R. 111-14 du code de la construction et de l'habitation — `JORFTEXT000032975168`
+- Décret n° 2016-1084 du 3 août 2016 modifiant le décret n° 2016-580 du 11 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique de l'Etat et les décrets relatifs à l'organisation de leurs carrières — `JORFTEXT000032975230`
+- Décret n° 2016-1085 du 3 août 2016 relatif à la prolongation des recrutements réservés pour l'accès à l'emploi titulaire des agents contractuels de l'Etat et aux conditions d'organisation de ces recrutements — `JORFTEXT000032975667`
+- Décret n°° 2016-1069 du 3 août 2016 relatif aux garanties et délais de paiement en cas de pratique du tiers payant — `JORFTEXT000032967626`
+- Décret n° 2016-1089 du 8 août 2016 relatif à l'aide à la recherche du premier emploi — `JORFTEXT000033000375`
+- Décret n° 2016-1091 du 11 août 2016 relatif à la compétence du ministre chargé de l'économie pour conclure la convention prévue à l'article L. 432-4 du code des assurances — `JORFTEXT000033017492`
+- Décret n° 2016-1092 du 11 août 2016 fixant les modalités de suspension du droit d'user du titre de psychothérapeute et de radiation du registre national des psychothérapeutes — `JORFTEXT000033017508`
+- Décret n° 2016-1093 du 11 août 2016 relatif à la liste de fonctions prévue à l'article 3 du décret n° 2016-961 du 13 juillet 2016 relatif à l'indemnisation du chômage — `JORFTEXT000033017953`
+- Décret n° 2016-1094 du 11 août 2016 relatif aux aides ovines et bovines relevant de la politique agricole commune — `JORFTEXT000033018032`
+- Décret n° 2016-1095 du 11 août 2016 relatif à l'aide en faveur des entreprises exposées à un risque significatif de fuite de carbone en raison des coûts du système d'échange de quotas d'émission de gaz à effet de serre répercutés sur les prix de l'électricité — `JORFTEXT000033018097`
+- Décret n° 2016-1096 du 11 août 2016 modifiant le décret n° 2013-7 du 3 janvier 2013 portant création d'une mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains — `JORFTEXT000033018172`
+- Décret n° 2016-1097 du 11 août 2016 relatif au fonds de garantie pour la rénovation énergétique — `JORFTEXT000033026050`
+- Décret n° 2016-1098 du 11 août 2016 relatif aux modalités d'évaluation et de révision simplifiée de la programmation pluriannuelle de l'énergie — `JORFTEXT000033026066`
+- Décret n° 2016-1099 du 11 août 2016 relatif à la réorganisation du traitement du contentieux juridictionnel fiscal au sein des services de la direction générale des finances publiques — `JORFTEXT000033026108`
+- Décret n° 2016-1101 du 11 août 2016 relatif à la validation des années d'études d'infirmier, de sage-femme et d'assistant social des agents affiliés à la Caisse nationale de retraites des agents des collectivités locales — `JORFTEXT000033026173`
+- Décret n° 2016-1102 du 11 août 2016 autorisant la création d'un traitement de données à caractère personnel dénommé « compte professionnel de prévention » — `JORFTEXT000033026211`
+- Décret n° 2016-1103 du 11 août 2016 portant création d'un traitement automatisé de données à caractère personnel relatif à une étude, dénommée « Coccinelle », du risque de cancer radio-induit après exposition aux procédures de cardiologie interventionnelle dans l'enfance — `JORFTEXT000033026240`
+- Décret n° 2016-1104 du 11 août 2016 relatif à l'état de l'installation intérieure de gaz dans les logements en location — `JORFTEXT000033026422`
+- Décret n° 2016-1105 du 11 août 2016 relatif à l'état de l'installation intérieure d'électricité dans les logements en location — `JORFTEXT000033026442`
+- Décret n° 2016-1106 du 11 août 2016 relatif à la composition et aux modalités de fonctionnement de l'instance de concertation départementale mentionnée au E du II de l'article L. 34-9-1 du code des postes et des communications électroniques — `JORFTEXT000033026464`
+- Décret n° 2016-1107 du 11 août 2016 modifiant la composition du Conseil national de l'alimentation — `JORFTEXT000033026489`
+- Décret n° 2016-1108 du 11 août 2016 portant création de recueils d'actes administratifs des préfectures maritimes sous forme électronique — `JORFTEXT000033027264`
+- Décret n° 2016-1109 du 11 août 2016 modifiant le décret n° 99-487 du 11 juin 1999 relatif aux indemnités susceptibles d'être allouées aux membres de la Commission nationale de l'informatique et des libertés et aux personnes qui lui prêtent leur concours — `JORFTEXT000033027274`
+- Décret n° 2016-1110 du 11 août 2016 relatif à la modification des règles applicables à l'évaluation environnementale des projets, plans et programmes — `JORFTEXT000033027297`
+- Décret n° 2016-1112 du 11 août 2016 modifiant le décret n° 2015-528 du 12 mai 2015 portant association d'établissements du site alsacien — `JORFTEXT000033027586`
+- Décret n° 2016-1113 du 11 août 2016 modifiant le décret n° 2015-785 du 29 juin 2015 portant association d'établissements à l'université de Bordeaux — `JORFTEXT000033027599`
+- Décret n° 2016-1115 du 11 août 2016 modifiant le décret n° 92-1293 du 1er décembre 1992 instituant la nouvelle bonification indiciaire dans les services de la Caisse des dépôts et consignations — `JORFTEXT000033027676`
+- Décret n° 2016-1116 du 11 août 2016 portant répartition de la compétence en matière d'homologation des rôles d'impôts directs et taxes assimilées — `JORFTEXT000033027685`
+- Décret n° 2016-1117 du 11 août 2016 relatif à la fabrication, à la présentation, à la vente et à l'usage des produits du tabac, des produits du vapotage et des produits à fumer à base de plantes autres que le tabac — `JORFTEXT000033027704`
+- Décret n° 2016-1118 du 11 août 2016 relatif aux modalités d'expression du refus de prélèvement d'organes après le décès — `JORFTEXT000033027728`
+- Décret n° 2016-1119 du 11 août 2016 relatif à la prolongation des recrutements réservés permettant l'accès à l'emploi titulaire des agents contractuels de la fonction publique hospitalière — `JORFTEXT000033027742`
+- Décret n° 2016-1120 du 11 août 2016 relatif au service des essences des armées et modifiant l'article R. 3233-5 du code de la défense — `JORFTEXT000033027772`
+- Décret n° 2016-1121 du 11 août 2016 portant application de l'article L. 465-3-6 du code monétaire et financier — `JORFTEXT000033027881`
+- Décret n° 2016-1122 du 11 août 2016 instituant une aide à l'embauche dans les petites et moyennes entreprises établies à Mayotte et modifiant le décret n° 2015-806 du 3 juillet 2015 instituant une aide à l'embauche d'un premier salarié — `JORFTEXT000033027898`
+- Décret n° 2016-1123 du 11 août 2016 relatif à la prolongation des recrutements réservés permettant l'accès à l'emploi titulaire des agents contractuels de la fonction publique territoriale ainsi qu'à la mise à disposition et à la rémunération de ces agents — `JORFTEXT000033027932`
+- Décret n° 2016-1124 du 11 août 2016 portant majoration du traitement de certains fonctionnaires territoriaux bénéficiaires d'une clause de conservation d'indice à titre personnel — `JORFTEXT000033027992`
+- Décret n° 2016-1125 du 11 août 2016 modifiant les conditions de délivrance et de renouvellement des certificats individuels pour l'application des produits phytopharmaceutiques — `JORFTEXT000033028011`
+- Décret n° 2016-1126 du 11 août 2016 relatif à l'Institut national de recherches archéologiques préventives — `JORFTEXT000033028037`
+- Décret n° 2016-1127 du 11 août 2016 relatif à la rémunération des services rendus par l'Institut national de la jeunesse et de l'éducation populaire — `JORFTEXT000033028117`
+- Décret n° 2016-1128 du 17 août 2016 relatif à la consignation en cas de non-respect du niveau de qualité en matière d'interruption de l'alimentation en électricité — `JORFTEXT000033047380`
+- Décret n° 2016-1129 du 17 août 2016 relatif à la procédure de dialogue concurrentiel pour les installations de production d'électricité — `JORFTEXT000033047388`
+- Décret n° 2016-1131 du 17 août 2016 relatif aux plafonds régionaux déterminés pour l'application du régime de paiement de base — `JORFTEXT000033052610`
+- Décret n° 2016-1132 du 19 août 2016 modifiant les dispositions de la partie réglementaire du code de l'énergie relatives aux effacements de consommation d'électricité — `JORFTEXT000033052738`
+- Décret n° 2016-1133 du 19 août 2016 relatif aux tarifs de cession de l'électricité aux entreprises locales de distribution — `JORFTEXT000033052814`
+- Décret n° 2016-1134 du 19 août 2016 relatif à la stratégie nationale de mobilisation de la biomasse et aux schémas régionaux biomasse — `JORFTEXT000033052833`
+- Décret n° 2016-1135 du 19 août 2016 modifiant le décret n° 86-1170 du 30 octobre 1986 fixant le régime de participation à la recherche scientifique des ingénieurs et personnels techniques du ministère de l'éducation nationale — `JORFTEXT000033052917`
+- Décret n° 2016-1136 du 19 août 2016 modifiant l'article D. 531-29 du code de l'éducation — `JORFTEXT000033052928`
+- Décret n° 2016-1137 du 19 août 2016 relatif à l'indication de l'origine du lait et du lait et des viandes utilisés en tant qu'ingrédient — `JORFTEXT000033053008`
+- Décret n° 2016-1138 du 19 août 2016 pris pour l'application de l'article L. 225-102-1 du code de commerce et relatif aux informations environnementales figurant dans le rapport de gestion des entreprises — `JORFTEXT000033053035`
+- Décret n° 2016-1139 du 22 août 2016 complétant les dispositions relatives à la fabrication, à la présentation, à la vente et à l'usage des produits du tabac, des produits du vapotage et des produits à fumer à base de plantes autres que le tabac — `JORFTEXT000033057618`
+- Décret n° 2016-1140 du 22 août 2016 relatif à l'organisation de la préparation à l'installation en agriculture — `JORFTEXT000033057733`
+- Décret n° 2016-1141 du 22 août 2016 relatif aux aides à l'installation des jeunes agriculteurs — `JORFTEXT000033057749`
+- Décret n° 2016-1142 du 23 août 2016 relatif aux modalités de rattachement des offices publics de l'habitat communaux aux établissements publics de coopération intercommunale compétents en matière d'habitat et aux établissements publics territoriaux — `JORFTEXT000033063813`
+- Décret n° 2016-1143 du 24 août 2016 relatif à la cessation anticipée volontaire d'activité en faveur de certains personnels administratifs et techniques de la direction de l'information légale et administrative relevant des conventions collectives de la presse parisienne — `JORFTEXT000033066687`
+- Décret n° 2016-1150 du 24 août 2016 relatif à l'indemnisation et à la compensation en temps des astreintes, des permanences et des interventions effectuées par des personnels de certains établissements relevant du ministre chargé de l'enseignement supérieur et de la recherche — `JORFTEXT000033066830`
+- Décret n° 2016-1151 du 24 août 2016 relatif au portail de signalement des événements sanitaires indésirables — `JORFTEXT000033067017`
+- Décret n° 2016-1152 du 24 août 2016 relatif à la lutte contre la conduite après usage de substances ou plantes classées comme stupéfiants — `JORFTEXT000033067101`
+- Décret n° 2016-1153 du 24 août 2016 relatif à la révision des coopératives d'habitants — `JORFTEXT000033067133`
+- Décret n° 2016-1154 du 24 août 2016 portant création du conseil national des œuvres dans l'espace public dans le domaine des arts plastiques — `JORFTEXT000033067148`
+- Décret n° 2016-1155 du 24 août 2016 relatif à la publicité du procès-verbal de rétablissement dans les fonctions pris en application de l'article 30 de la loi n° 83-634 du 13 juillet 1983 relative aux droits et obligations des fonctionnaires — `JORFTEXT000033067188`
+- Décret n° 2016-1157 du 24 août 2016 relatif au certificat médical attestant de l'absence de contre-indication à la pratique du sport — `JORFTEXT000033067209`
+- Décret n° 2016-1158 du 25 août 2016 relatif à l'organisation professionnelle des notaires dans le ressort de la cour d'appel de Nancy — `JORFTEXT000033069998`
+- Décret n° 2016-1160 du 25 août 2016 modifiant les dispositions réglementaires du code général de la propriété des personnes publiques relatives aux conditions d'aliénation des terrains du domaine privé de l'Etat et de ses établissements publics en vue de la réalisation de programmes de logements sociaux — `JORFTEXT000033070095`
+- Décret n° 2016-1159 du 26 août 2016 pris pour l'application de l'article 706-95-8 du code de procédure pénale — `JORFTEXT000033070038`
+- Décret n° 2016-1161 du 26 août 2016 relatif au soutien à l'émergence et à l'innovation dans la presse et réformant les aides à la presse — `JORFTEXT000033070165`
+- Décret n° 2016-1162 du 26 août 2016 relatif aux obligations déclaratives afférentes au crédit d'impôt mentionné à l'article 200 quindecies du code général des impôts — `JORFTEXT000033070617`
+- Décret n° 2016-1164 du 26 août 2016 relatif aux conditions techniques minimales d'organisation et de fonctionnement des établissements d'hébergement pour personnes âgées dépendantes — `JORFTEXT000033070665`
+- Décret n° 2016-1167 du 26 août 2016 relatif au registre national d'immatriculation des syndicats de copropriétaires — `JORFTEXT000033070818`
+- Décret n° 2016-1168 du 29 août 2016 autorisant la Société d'aménagement foncier et d'établissement rural de Centre à exercer le droit de préemption et à bénéficier de l'offre amiable avant adjudication volontaire — `JORFTEXT000033074010`
+- Décret n° 2016-1171 du 29 août 2016 relatif aux agents contractuels recrutés pour exercer des fonctions d'enseignement, d'éducation et d'orientation dans les écoles, les établissements publics d'enseignement du second degré ou les services relevant du ministre chargé de l'éducation nationale — `JORFTEXT000033076257`
+- Décret n° 2016-1172 du 29 août 2016 modifiant le décret n° 50-1253 du 6 octobre 1950 fixant les taux de rémunération des heures supplémentaires d'enseignement effectuées pour les personnels enseignants des établissements d'enseignement du second degré — `JORFTEXT000033076309`
+- Décret n° 2016-1173 du 29 août 2016 modifiant le décret n° 2009-464 du 23 avril 2009 relatif aux doctorants contractuels des établissements publics d'enseignement supérieur ou de recherche — `JORFTEXT000033076338`
+- Décret n° 2016-1183 du 29 août 2016 relatif aux conditions de mise à disposition par les collectivités territoriales et leurs groupements d'infrastructures de réseaux de radiocommunications mobiles ouverts au public — `JORFTEXT000033076918`
+- Décret n° 2016-1170 du 30 août 2016 relatif aux modalités de mise en œuvre de la limitation des gobelets, verres et assiettes jetables en matière plastique — `JORFTEXT000033076240`
+- Décret n° 2016-1174 du 30 août 2016 abrogeant le décret n° 2008-927 du 12 septembre 2008 instituant une prime spéciale au bénéfice des enseignants qui assurent au moins trois heures supplémentaires année d'enseignement dans l'enseignement secondaire — `JORFTEXT000033076393`
+- Décret n° 2016-1176 du 30 août 2016 portant statut particulier du cadre d'emplois des infirmiers de sapeurs-pompiers professionnels — `JORFTEXT000033076574`
+- Décret n° 2016-1177 du 30 août 2016 portant statut particulier du cadre d'emplois des cadres de santé de sapeurs-pompiers professionnels — `JORFTEXT000033076677`
+- Décret n° 2016-1178 du 30 août 2016 portant échelonnement indiciaire applicable aux infirmiers de sapeurs-pompiers professionnels — `JORFTEXT000033076779`
+- Décret n° 2016-1180 du 30 août 2016 portant échelonnement indiciaire applicable aux cadres de santé de sapeurs-pompiers professionnels — `JORFTEXT000033076825`
+- Décret n° 2016-1182 du 30 août 2016 modifiant les articles R. 111-1 et R. 111-14 du code de la construction et de l'habitation — `JORFTEXT000033076899`
+- Décret n° 2016-1185 du 30 août 2016 relatif à la participation des assurés pour les frais liés au dépistage spécifique du cancer du sein en cas de risque élevé — `JORFTEXT000033080098`
+- Décret n° 2016-1186 du 30 août 2016 modifiant le ressort de certaines juridictions à la suite de la création de communes nouvelles — `JORFTEXT000033080175`
+- Décret n° 2016-1187 du 31 août 2016 relatif au régime d'amortissement exceptionnel sur cinq ans des investissements réalisés dans les petites et moyennes entreprises innovantes prévu à l'article 217 octies du code général des impôts — `JORFTEXT000033084510`
+- Décret n° 2016-1190 du 31 août 2016 relatif à l'étude préalable et aux mesures de compensation prévues à l'article L. 112-1-3 du code rural et de la pêche maritime — `JORFTEXT000033084702`
+- Décret n° 2016-1191 du 31 août 2016 fixant l'entrée en vigueur des dispositions relatives au crédit d'impôt pour dépenses de production déléguée d'œuvres cinématographiques ou audiovisuelles prévues à l'article 111 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 et modifiant la partie réglementaire du code du cinéma et de l'image animée — `JORFTEXT000033084715`
+- Décret n° 2016-1188 du 1er septembre 2016 relatif à la liquidation unique des pensions de retraite de base des pensionnés affiliés au régime général de sécurité sociale, au régime des salariés agricoles et aux régimes d'assurance vieillesse des professions artisanales, industrielles et commerciales et au Fonds de solidarité vieillesse — `JORFTEXT000033084558`
+- Décret n° 2016-1189 du 1er septembre 2016 relatif à la compensation financière entre régimes au titre de la liquidation unique des pensions de retraite de base — `JORFTEXT000033084603`
+- Décret n° 2016-1192 du 1er septembre 2016 relatif aux dépenses déductibles de la contribution prévue à l'article L. 5212-9 du code du travail, en application de l'article L. 5212-11 du code du travail — `JORFTEXT000033086700`
+- Décret n° 2016-1193 du 1er septembre 2016 fixant la période durant laquelle se déroule le scrutin visant à la mesure de l'audience des organisations syndicales auprès des salariés des entreprises de moins de onze salariés — `JORFTEXT000033086712`
+- Décret n° 2016-1194 du 2 septembre 2016 modifiant le décret n° 2016-25 du 18 janvier 2016 portant association d'établissements à l'Université de recherche Paris sciences et lettres - PSL Research University — `JORFTEXT000033087109`
+- Décret n° 2016-1195 du 2 septembre 2016 portant statut particulier du corps des attachés statisticiens de l'Institut national de la statistique et des études économiques — `JORFTEXT000033087130`
+- Décret n° 2016-1196 du 2 septembre 2016 fixant l'échelonnement indiciaire applicable au corps des attachés statisticiens de l'Institut national de la statistique et des études économiques — `JORFTEXT000033087238`
+- Décret n° 2016-1198 du 2 septembre 2016 modifiant le décret n° 2011-1644 du 25 novembre 2011 relatif au régime des prestations complémentaires de vieillesse des médecins libéraux prévu à l'article L. 645-1 du code de la sécurité sociale — `JORFTEXT000033087377`
+- Décret n° 2016-1199 du 5 septembre 2016 modifiant certaines dispositions du code de la sécurité intérieure relatives à la réserve civile — `JORFTEXT000033096935`
+- Décret n° 2016-1200 du 5 septembre 2016 modifiant le décret n° 2011-980 du 23 août 2011 relatif à l'armement des personnels de l'administration pénitentiaire — `JORFTEXT000033098817`
+- Décret n° 2016-1201 du 5 septembre 2016 portant modification du décret n° 95-260 du 8 mars 1995 relatif à la commission consultative départementale de sécurité et d'accessibilité — `JORFTEXT000033098987`
+- Décret n° 2016-1202 du 7 septembre 2016 portant simplification des dispositions du code de procédure pénale (troisième partie : décret) — `JORFTEXT000033101027`
+- Décret n° 2016-1203 du 7 septembre 2016 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000033101089`
+- Décret n° 2016-1205 du 7 septembre 2016 relatif aux conditions de transfert dans la fonction publique hospitalière de certains personnels des établissements médico-sociaux gérés par l'Office national des anciens combattants et victimes de guerre en application de l'article 90 de la loi n° 2016-483 du 20 avril 2016 relative à la déontologie et aux droits et obligations des fonctionnaires — `JORFTEXT000033103707`
+- Décret n° 2016-1206 du 7 septembre 2016 relatif au conseil départemental de la citoyenneté et de l'autonomie — `JORFTEXT000033103734`
+- Décret n° 2016-1207 du 7 septembre 2016 relatif au transfert de la gestion du régime de retraite de la Banque de France à la Caisse des dépôts et consignations — `JORFTEXT000033103781`
+- Décret n° 2016-1209 du 7 septembre 2016 relatif au crédit d'impôt au titre des dépenses de création, d'exploitation et de numérisation d'un spectacle vivant musical prévu à l'article 220 quindecies du code général des impôts — `JORFTEXT000033103909`
+- Décret n° 2016-1204 du 8 septembre 2016 relatif aux attributions du ministre de l'économie et des finances — `JORFTEXT000033103580`
+- Décret n° 2016-1208 du 8 septembre 2016 modifiant le décret n° 2004-69 du 16 janvier 2004 relatif à la délimitation des massifs — `JORFTEXT000033103867`
+- Décret n° 2016-1210 du 8 septembre 2016 modifiant le décret n° 2008-1299 du 11 décembre 2008 créant la direction de la sécurité de l'aviation civile — `JORFTEXT000033105179`
+- Décret n° 2016-1211 du 9 septembre 2016 relatif à l'information locale en matière d'exposition du public aux champs électromagnétiques et au comité national de dialogue de l'Agence nationale des fréquences — `JORFTEXT000033105888`
+- Décret n° 2016-1212 du 9 septembre 2016 relatif aux relations financières entre le régime général et les autres régimes dans le cadre de la protection universelle maladie — `JORFTEXT000033105908`
+- Décret n° 2016-1214 du 12 septembre 2016 relatif aux conditions selon lesquelles sont signalés les incidents graves de sécurité des systèmes d'information — `JORFTEXT000033117678`
+- Décret n° 2016-1215 du 12 septembre 2016 relatif aux organismes de foncier solidaire — `JORFTEXT000033117798`
+- Décret n° 2016-1218 du 13 septembre 2016 relatif aux sociétés constituées pour l'exercice de certaines professions réglementées du droit ou du chiffre relevant du code de commerce et aux sociétés de participations financières dans ces sociétés — `JORFTEXT000033119198`
+- Décret n° 2016-1221 du 13 septembre 2016 modifiant le décret n° 91-1060 du 14 octobre 1991 portant attribution d'une nouvelle bonification indiciaire à différents emplois du ministère de l'économie, des finances et du budget, de la Cour des comptes et des chambres régionales des comptes — `JORFTEXT000033119252`
+- Décret n° 2016-1216 du 14 septembre 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033119125`
+- Décret n° 2016-1222 du 14 septembre 2016 relatif aux permissions de sortir et aux autorisations de sortie sous escorte — `JORFTEXT000033120997`
+- Décret n° 2016-1223 du 14 septembre 2016 portant modification de la composition du Conseil supérieur de la prud'homie — `JORFTEXT000033121090`
+- Décret n° 2016-1224 du 15 septembre 2016 modifiant le décret n° 2010-1182 du 7 octobre 2010 relatif à l'impression par l'Imprimerie nationale de documents relevant du ministère de l'écologie, de l'énergie, du développement durable et de la mer, en charge des technologies vertes et des négociations sur le climat — `JORFTEXT000033123112`
+- Décret n° 2016-1228 du 16 septembre 2016 relatif aux modalités d'élection des représentants des lycéens au sein du conseil d'administration et du conseil de discipline des établissements publics locaux d'enseignement relevant du ministre chargé de l'éducation — `JORFTEXT000033123569`
+- Décret n° 2016-1229 du 16 septembre 2016 relatif aux modalités d'élection des représentants des lycéens au sein du conseil d'administration et du conseil des délégués pour la vie lycéenne des établissements d'Etat, et aux compétences du conseil des délégués pour la vie lycéenne des établissements d'Etat — `JORFTEXT000033123607`
+- Décret n° 2016-1231 du 16 septembre 2016 portant majoration du traitement de certains fonctionnaires hospitaliers bénéficiaires d'une clause de conservation d'indice à titre personnel — `JORFTEXT000033123649`
+- Décret n° 2016-1232 du 19 septembre 2016 relatif à l'obligation de porter des gants pour les conducteurs et les passagers de motocyclette, de tricycle à moteur, de quadricycle à moteur ou de cyclomoteur — `JORFTEXT000033131556`
+- Décret n° 2016-1233 du 19 septembre 2016 modifiant le décret n° 2015-1065 du 26 août 2015 portant approbation des statuts de la communauté d'universités et établissements « HESAM Université » — `JORFTEXT000033133200`
+- Décret n° 2016-1234 du 19 septembre 2016 modifiant le décret n° 2008-310 du 3 avril 2008 relatif à la direction générale des finances publiques et portant création d'une direction de l'immobilier de l'Etat — `JORFTEXT000033133211`
+- Décret n° 2016-1235 du 19 septembre 2016 pris en application de l'article L. 4139-5 du code de la défense — `JORFTEXT000033133307`
+- Décret n° 2016-1236 du 20 septembre 2016 portant statut particulier du cadre d'emplois des médecins et des pharmaciens de sapeurs-pompiers professionnels — `JORFTEXT000033133349`
+- Décret n° 2016-1237 du 20 septembre 2016 portant échelonnement indiciaire applicable aux médecins et pharmaciens de sapeurs-pompiers professionnels — `JORFTEXT000033133483`
+- Décret n° 2016-1238 du 20 septembre 2016 relatif au mécanisme de signalement prévu à l'article L. 224-43 du code de la consommation et de l'information des opérateurs sur les numéros les concernant en application de l'article L. 224-51 — `JORFTEXT000033136650`
+- Décret n° 2016-1239 du 20 septembre 2016 relatif aux dérogations en matière d'hébergement collectif des travailleurs saisonniers agricoles — `JORFTEXT000033136729`
+- Décret n° 2016-1240 du 21 septembre 2016 relatif à l'Institut national des hautes études de la sécurité et de la justice — `JORFTEXT000033138336`
+- Décret n° 2016-1242 du 21 septembre 2016 modifiant certaines conditions de prescription des médicaments à usage humain — `JORFTEXT000033138530`
+- Décret n° 2016-1241 du 22 septembre 2016 relatif au commissaire général à l'investissement — `JORFTEXT000033138346`
+- Décret n° 2016-1244 du 22 septembre 2016 modifiant le décret n° 2013-246 du 25 mars 2013 portant création du Conseil national de l'innovation pour la réussite éducative — `JORFTEXT000033141280`
+- Décret n° 2016-1245 du 22 septembre 2016 relatif à l'octroi de la garantie de l'Etat pour des opérations d'acquisition par des entreprises françaises de navires ou d'engins spatiaux civils produits en France — `JORFTEXT000033141296`
+- Décret n° 2016-1246 du 22 septembre 2016 relatif au régime d'assurance vieillesse, à l'allocation spéciale pour les personnes âgées et au régime d'assurance maladie, maternité, invalidité et décès applicables à Mayotte — `JORFTEXT000033141331`
+- Décret n° 2016-1248 du 22 septembre 2016 relatif au protocole de mise en œuvre et de coordination des actions de prévention menées en direction de l'enfant et de sa famille — `JORFTEXT000033141460`
+- Décret n° 2016-1243 du 23 septembre 2016 relatif aux transports des moyens nécessaires à la mise en œuvre de la politique de dissuasion et modifiant le code de la défense — `JORFTEXT000033140820`
+- Décret n° 2016-1247 du 23 septembre 2016 relatif à la dérogation aux conditions d'exercice de l'activité professionnelle à titre exclusif et à temps complet dans les groupements agricoles d'exploitation en commun — `JORFTEXT000033141452`
+- Décret n° 2016-1249 du 26 septembre 2016 relatif à l'action de groupe en matière de santé — `JORFTEXT000033156394`
+- Décret n° 2016-1250 du 26 septembre 2016 modifiant le décret n° 2003-929 du 29 septembre 2003 relatif à l'Ecole centrale de Marseille — `JORFTEXT000033158822`
+- Décret n° 2016-1253 du 26 septembre 2016 relatif aux opérations funéraires et à la reconnaissance des qualifications professionnelles nécessaires à leur exercice — `JORFTEXT000033158940`
+- Décret n° 2016-1254 du 27 septembre 2016 portant relèvement des droits de chancellerie — `JORFTEXT000033160605`
+- Décret n° 2016-1256 du 27 septembre 2016 modifiant le décret n° 78-1297 du 28 décembre 1978 relatif à l'exercice du droit de transaction en matière d'infractions douanières, d'infractions relatives aux relations financières avec l'étranger ou d'infractions à l'obligation déclarative des sommes, titres ou valeurs en provenance ou à destination d'un Etat membre de l'Union européenne ou d'un Etat tiers à l'Union européenne — `JORFTEXT000033161043`
+- Décret n° 2016-1257 du 27 septembre 2016 relatif à l'obligation d'information de certains publics sur l'examen de santé gratuit prévu à l'article L. 321-3 du code de la sécurité sociale modifié — `JORFTEXT000033161271`
+- Décret n° 2016-1258 du 27 septembre 2016 relatif aux opérations de saisie de biens à caractère mobilier par les forces armées françaises — `JORFTEXT000033161326`
+- Décret n° 2016-1259 du 27 septembre 2016 relatif à l'indemnité de sujétion spécifique de la police technique et scientifique des fonctionnaires des corps ou emplois de police technique et scientifique de la police nationale — `JORFTEXT000033161370`
+- Décret n° 2016-1260 du 27 septembre 2016 modifiant le décret n° 54-538 du 26 mai 1954 instituant une prime à certains militaires de la gendarmerie — `JORFTEXT000033161382`
+- Décret n° 2016-1261 du 27 septembre 2016 relatif à l'attribution d'une prime liée à l'exercice des attributions d'officier de police judiciaire aux fonctionnaires actifs de la police nationale — `JORFTEXT000033161399`
+- Décret n° 2016-1262 du 28 septembre 2016 portant fixation du nom de la région Grand Est — `JORFTEXT000033161418`
+- Décret n° 2016-1263 du 28 septembre 2016 portant fixation du nom et du chef-lieu de la région Normandie — `JORFTEXT000033161427`
+- Décret n° 2016-1264 du 28 septembre 2016 portant fixation du nom et du chef-lieu de la région Occitanie — `JORFTEXT000033161437`
+- Décret n° 2016-1265 du 28 septembre 2016 portant fixation du nom et du chef-lieu de la région Hauts-de-France — `JORFTEXT000033161447`
+- Décret n° 2016-1266 du 28 septembre 2016 portant fixation du nom et du chef-lieu de la région Auvergne-Rhône-Alpes — `JORFTEXT000033161457`
+- Décret n° 2016-1267 du 28 septembre 2016 portant fixation du nom et du chef-lieu de la région Nouvelle-Aquitaine — `JORFTEXT000033161467`
+- Décret n° 2016-1268 du 28 septembre 2016 portant fixation du nom et du chef-lieu de la région Bourgogne-Franche-Comté — `JORFTEXT000033161477`
+- Décret n° 2016-1269 du 28 septembre 2016 pris pour l'application des articles L. 225-1 et suivants du code de la sécurité intérieure et relatif au contrôle administratif des retours sur le territoire national — `JORFTEXT000033161487`
+- Décret n° 2016-1273 du 28 septembre 2016 relatif à la réalisation des études nationales de coûts mentionnées à l'article L. 6113-11 du code de la santé publique — `JORFTEXT000033166160`
+- Décret n° 2016-1274 du 28 septembre 2016 relatif à la commission d'interrégion du troisième cycle long des études odontologiques et aux modalités d'agrément des stages — `JORFTEXT000033166175`
+- Décret n° 2016-1281 du 28 septembre 2016 modifiant le décret n° 2007-1322 du 7 septembre 2007 relatif à l'exercice des missions des services internes de sécurité de la SNCF et de la Régie autonome des transports parisiens et pris pour l'application des articles 11-1 et 11-3 de la loi n° 83-629 du 12 juillet 1983 — `JORFTEXT000033166384`
+- Décret n° 2016-1283 du 28 septembre 2016 relatif au référentiel fixant le contenu du projet pour l'enfant prévu à l'article L. 223-1-1 du code de l'action sociale et des familles — `JORFTEXT000033166528`
+- Décret n° 2016-1270 du 29 septembre 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033165859`
+- Décret n° 2016-1271 du 29 septembre 2016 instituant une indemnité différentielle en faveur de certains personnels du Conservatoire national des arts et métiers — `JORFTEXT000033166049`
+- Décret n° 2016-1272 du 29 septembre 2016 relatif aux investissements participatifs dans les projets de production d'énergie renouvelable — `JORFTEXT000033166066`
+- Décret n° 2016-1275 du 29 septembre 2016 relatif aux déchets d'activités de soins à risques infectieux produits par les utilisateurs d'autotests mentionnés à l'article L. 3121-2-2 du code de la santé publique — `JORFTEXT000033166185`
+- Décret n° 2016-1276 du 29 septembre 2016 portant revalorisation du montant forfaitaire du revenu de solidarité active — `JORFTEXT000033166207`
+- Décret n° 2016-1277 du 29 septembre 2016 portant revalorisation du montant forfaitaire du revenu de solidarité active à Mayotte — `JORFTEXT000033166214`
+- Décret n° 2016-1278 du 29 septembre 2016 portant coordination des textes réglementaires avec l'ordonnance n° 2016-131 portant réforme du droit des contrats, du régime général et de la preuve des obligations — `JORFTEXT000033166292`
+- Décret n° 2016-1279 du 29 septembre 2016 portant dissolution du Centre d'études de l'emploi et transfert de ses activités au Conservatoire national des arts et métiers — `JORFTEXT000033166320`
+- Décret n° 2016-1280 du 29 septembre 2016 modifiant le décret n° 84-346 du 10 mai 1984 relatif au Conseil supérieur de la fonction publique territoriale — `JORFTEXT000033166357`
+- Décret n° 2016-1282 du 29 septembre 2016 relatif aux travaux d'adaptation du logement aux personnes en situation de handicap ou de perte d'autonomie réalisés aux frais du locataire — `JORFTEXT000033166515`
+- Décret n° 2016-1284 du 29 septembre 2016 pris en application de l'article L. 112-3 du code de l'action sociale et des familles et relatif aux missions, à la composition et aux modalités de fonctionnement du Conseil national de la protection de l'enfance — `JORFTEXT000033166541`
+- Décret n° 2016-1285 du 29 septembre 2016 pris en application de l'article L. 226-3-1 du code de l'action sociale et des familles et relatif à la composition pluri-institutionnelle de l'observatoire départemental de la protection de l'enfance (ODPE) — `JORFTEXT000033166550`
+- Décret n° 2016-1286 du 29 septembre 2016 relatif au sport de haut niveau — `JORFTEXT000033166569`
+- Décret n° 2016-1287 du 29 septembre 2016 relatif à l'accompagnement et à la formation des sportifs de haut niveau et professionnels — `JORFTEXT000033166631`
+- Décret n° 2016-1288 du 29 septembre 2016 pris pour l'application de l'article 223 quinquies C du code général des impôts — `JORFTEXT000033171592`
+- Décret n° 2016-1289 du 30 septembre 2016 relatif à la réquisition par les agents de l'autorité compétente d'un document attestant que le véhicule est équipé d'un dispositif homologué d'antidémarrage par éthylotest électronique et à la décision de mainlevée d'une prescription de mise en fourrière d'un véhicule — `JORFTEXT000033171784`
+- Décret n° 2016-1296 du 30 septembre 2016 modifiant diverses dispositions du code de la défense relatives à la protection et au contrôle des matières nucléaires — `JORFTEXT000033172575`
+- Décret n° 2016-1299 du 30 septembre 2016 portant application du II de l'article 80-1 de la loi n° 2002-2 du 2 janvier 2002 créé par l'article 67 de la loi n° 2015-1776 du 28 décembre 2015 relative à l'adaptation de la société au vieillissement — `JORFTEXT000033172776`
+- Décret n° 2016-1305 du 3 octobre 2016 modifiant les articles D. 185-1 et D. 185-2 du code de la sécurité sociale — `JORFTEXT000033189632`
+- Décret n° 2016-1306 du 3 octobre 2016 relatif au report des crédits versés au titre de l'année 2015 par le Fonds paritaire national pour le financement du dialogue social — `JORFTEXT000033189748`
+- Décret n° 2016-1307 du 3 octobre 2016 fixant les compétences adaptées à la réalisation d'actes de médecine vétérinaire par les techniciens sanitaires apicoles — `JORFTEXT000033189776`
+- Décret n° 2016-1302 du 4 octobre 2016 relatif au soutien matériel et en personnel apporté aux anciens Présidents de la République — `JORFTEXT000033189352`
+- Décret n° 2016-1303 du 4 octobre 2016 relatif aux travaux de recherches par forage et d'exploitation par puits de substances minières, et abrogeant l'annexe intitulée « Titre Recherche par forage, exploitation de fluides par puits et traitement de ces fluides » du décret n° 80-331 du 7 mai 1980 portant règlement général des industries extractives — `JORFTEXT000033189378`
+- Décret n° 2016-1304 du 4 octobre 2016 relatif aux travaux miniers conduits à terre et en mer — `JORFTEXT000033189487`
+- Décret n° 2016-1308 du 4 octobre 2016 modifiant le décret n° 2014-1665 du 30 décembre 2014 fixant l'échelonnement indiciaire du corps des secrétaires des systèmes d'information et de communication du ministère des affaires étrangères et du développement international — `JORFTEXT000033192923`
+- Décret n° 2016-1309 du 4 octobre 2016 modifiant le décret n° 2002-1259 du 9 octobre 2002 fixant le régime disciplinaire des ouvriers d'Etat de la direction générale de l'aviation civile et de l'établissement public Météo-France — `JORFTEXT000033192938`
+- Décret n° 2016-1310 du 4 octobre 2016 portant suppression de la commission relative à la procédure de la dation en paiement par remise d'immeubles en nature de bois et forêts ou espaces naturels pouvant être incorporés au domaine forestier de l'Etat — `JORFTEXT000033193201`
+- Décret n° 2016-1311 du 4 octobre 2016 modifiant le décret n° 95-260 du 8 mars 1995 relatif à la commission consultative départementale de sécurité et d'accessibilité — `JORFTEXT000033193221`
+- Décret n° 2016-1316 du 5 octobre 2016 fixant le barème des indemnités dues en cas de dépassement du délai de raccordement d'une installation de production d'électricité à partir de sources d'énergie renouvelable d'une puissance installée supérieure à trois kilovoltampères — `JORFTEXT000033197489`
+- Décret n° 2016-1317 du 5 octobre 2016 relatif à l'attribution de missions dans le cadre du développement professionnel continu des professions de santé en l'absence de conseils nationaux professionnels — `JORFTEXT000033197618`
+- Décret n° 2016-1318 du 5 octobre 2016 relatif aux opérations sur les installations électriques ou dans leur voisinage — `JORFTEXT000033197741`
+- Décret n° 2016-1319 du 5 octobre 2016 modifiant le décret n° 2014-148 du 13 février 2014 portant délimitation des cantons dans le département de l'Ardèche et portant correction d'erreurs matérielles dans les décrets délimitant les cantons de l'Aude et de la Loire-Atlantique — `JORFTEXT000033197752`
+- Décret n° 2016-1320 du 5 octobre 2016 modifiant le décret n° 2012-148 du 30 janvier 2012 relatif au Conseil commun de la fonction publique — `JORFTEXT000033197821`
+- Décret n° 2016-1326 du 6 octobre 2016 relatif aux catégories de jeux de cercle mentionnées au II de l'article 14 de la loi n° 2010-476 du 12 mai 2010 modifiée relative à l'ouverture à la concurrence et à la régulation du secteur des jeux d'argent et de hasard en ligne — `JORFTEXT000033203639`
+- Décret n° 2016-1327 du 6 octobre 2016 relatif à l'organisation de la réponse du système de santé (dispositif « ORSAN ») et au réseau national des cellules d'urgence médico-psychologique pour la gestion des situations sanitaires exceptionnelles — `JORFTEXT000033203698`
+- Décret n° 2016-1328 du 6 octobre 2016 prorogeant les mandats des membres du Conseil national et de la chambre disciplinaire nationale de l'ordre des infirmiers ainsi que des membres des conseils départementaux, du Conseil national et de la chambre disciplinaire nationale de l'ordre des masseurs-kinésithérapeutes — `JORFTEXT000033203750`
+- Décret n° 2016-1329 du 6 octobre 2016 déterminant les objets incitant directement à la consommation excessive d'alcool et dont la vente ou l'offre est interdite aux mineurs — `JORFTEXT000033203757`
+- Décret n° 2016-1330 du 6 octobre 2016 relatif au gage des stocks — `JORFTEXT000033203815`
+- Décret n° 2016-1331 du 6 octobre 2016 relatif aux obligations des entreprises en matière de vestiaires et de restauration sur les lieux de travail — `JORFTEXT000033203836`
+- Décret n° 2016-1332 du 6 octobre 2016 relatif aux personnels enseignants et de documentation mentionnés à l'article L. 813-8 du code rural et de la pêche maritime — `JORFTEXT000033203848`
+- Décret n° 2016-1335 du 7 octobre 2016 relatif aux fonctions en milieux hospitalier et extrahospitalier des étudiants en maïeutique — `JORFTEXT000033204668`
+- Décret n° 2016-1336 du 7 octobre 2016 modifiant diverses dispositions du code de la défense relatives aux commandements maritimes à compétence territoriale — `JORFTEXT000033204700`
+- Décret n° 2016-1337 du 7 octobre 2016 portant changement d'appellation de la direction de la protection et de la sécurité de la défense — `JORFTEXT000033204719`
+- Décret n° 2016-1338 du 7 octobre 2016 modifiant le code de procédure pénale et relatif au répertoire des données collectées dans le cadre d'une procédure judiciaire — `JORFTEXT000033204726`
+- Décret n° 2016-1339 du 7 octobre 2016 modifiant le décret n° 2015-1261 du 9 octobre 2015 fixant la liste des vins rouges tranquilles et des vins blancs tranquilles bénéficiant d'une appellation d'origine protégée pour lesquels un volume complémentaire individuel peut être constitué — `JORFTEXT000033204875`
+- Décret n° 2016-1340 du 7 octobre 2016 modifiant le périmètre des conseils de bassin viticole — `JORFTEXT000033204886`
+- Décret n° 2016-1347 du 10 octobre 2016 relatif aux périodes de mise en situation en milieu professionnel en établissement et service d'aide par le travail — `JORFTEXT000033224855`
+- Décret n° 2016-1348 du 10 octobre 2016 relatif à la représentation des associations d'usagers du système de santé agréées dans les conseils d'administration de l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM), de l'Etablissement français du sang (EFS) et de l'Agence de biomédecine (ABM) — `JORFTEXT000033224868`
+- Décret n° 2016-1349 du 10 octobre 2016 relatif au consentement préalable au partage d'informations entre des professionnels ne faisant pas partie de la même équipe de soins — `JORFTEXT000033224892`
+- Décret n° 2016-1352 du 10 octobre 2016 relatif à l'accueil durable et bénévole d'un enfant par un tiers, prévu à l'article L. 221-2-1 du code de l'action sociale et des familles — `JORFTEXT000033225061`
+- Décret n° 2016-1342 du 11 octobre 2016 modifiant le décret n° 2014-11 du 8 janvier 2014 instituant le conseil de la simplification pour les entreprises — `JORFTEXT000033224509`
+- Décret n° 2016-1350 du 11 octobre 2016 relatif au transfert à l'Etablissement public national Antoine-Koenigswarter de l'activité, des biens, droits et obligations des écoles de reconversion professionnelle et du centre de préorientation relevant de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000033224954`
+- Décret n° 2016-1351 du 11 octobre 2016 relatif au transfert de l'activité, des biens, droits et obligations des établissements d'hébergement pour personnes âgées dépendantes relevant de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000033224972`
+- Décret n° 2016-1354 du 11 octobre 2016 relatif au ressort territorial des centres régionaux des œuvres universitaires et scolaires — `JORFTEXT000033227242`
+- Décret n° 2016-1355 du 11 octobre 2016 fixant le ressort territorial des centres régionaux des œuvres universitaires et scolaires — `JORFTEXT000033227255`
+- Décret n° 2016-1356 du 11 octobre 2016 relatif aux centres de gestion, associations et organismes mixtes de gestion agréés, aux professionnels de l'expertise comptable et aux certificateurs à l'étranger — `JORFTEXT000033227277`
+- Décret n° 2016-1357 du 11 octobre 2016 instituant une prime d'intéressement à la performance collective dans les services de l'Agence publique pour l'immobilier de la justice — `JORFTEXT000033227547`
+- Décret n° 2016-1358 du 11 octobre 2016 relatif aux conditions d'exercice des collaborateurs médecins dans les services de santé au travail — `JORFTEXT000033227572`
+- Décret n° 2016-1359 du 11 octobre 2016 relatif à la désignation des conseillers prud'hommes — `JORFTEXT000033227584`
+- Décret n° 2016-1361 du 12 octobre 2016 modifiant le contenu et les modalités de dépôt de la déclaration prévue à l'article 87 du code général des impôts — `JORFTEXT000033234434`
+- Décret n° 2016-1362 du 12 octobre 2016 relatif à la simplification du régime des affections de longue durée — `JORFTEXT000033234535`
+- Décret n° 2016-1363 du 12 octobre 2016 fixant les règles applicables aux études portant sur des médicaments vétérinaires bénéficiant déjà d'une autorisation de mise sur le marché — `JORFTEXT000033234570`
+- Décret n° 2016-1367 du 12 octobre 2016 relatif à la mise en œuvre du compte personnel d'activité — `JORFTEXT000033234755`
+- Décret n° 2016-1368 du 12 octobre 2016 prorogeant la mission du coordonnateur national de la réforme des services déconcentrés de l'Etat — `JORFTEXT000033241386`
+- Décret n° 2016-1369 du 12 octobre 2016 modifiant le titre IV bis du livre IV de la partie réglementaire du code de commerce — `JORFTEXT000033241468`
+- Décret n° 2016-1371 du 12 octobre 2016 modifiant le décret n° 2013-727 du 12 août 2013 portant création, organisation et attributions d'un secrétariat général des ministères chargés des affaires sociales — `JORFTEXT000033241596`
+- Décret n° 2016-1372 du 12 octobre 2016 modifiant, pour la fonction publique territoriale, certains dispositions générales relatives aux fonctionnaires de catégorie C et divers statuts particuliers de cadres d'emplois de fonctionnaires de catégorie C et B — `JORFTEXT000033241606`
+- Décret n° 2016-1373 du 12 octobre 2016 définissant les produits considérés comme relevant de la même production en application de l'article L. 631-24 du code rural et de la pêche maritime — `JORFTEXT000033241967`
+- Décret n° 2016-1374 du 12 octobre 2016 fixant les compétences adaptées à la réalisation d'actes de dentisterie sur les équidés — `JORFTEXT000033241977`
+- Décret n° 2016-1375 du 12 octobre 2016 relatif à la constitution, à l'attribution et au versement, à partir de l'allocation de rentrée scolaire, du pécule mentionné à l'article L. 543-3 du code de la sécurité sociale — `JORFTEXT000033242018`
+- Décret n° 2016-1376 du 12 octobre 2016 portant diverses dispositions relatives à des commissions administratives consultatives de l'Etat dans le domaine de la jeunesse et de l'éducation populaire — `JORFTEXT000033242038`
+- Décret n° 2016-1377 du 12 octobre 2016 portant création du Conseil d'orientation des politiques de jeunesse — `JORFTEXT000033242072`
+- Décret n° 2016-1381 du 12 octobre 2016 relatif aux conditions de délivrance de verres correcteurs ou de lentilles de contact oculaire correctrices et aux règles d'exercice de la profession d'opticien-lunetier — `JORFTEXT000033243582`
+- Décret n° 2016-1382 du 12 octobre 2016 modifiant le décret n° 88-547 du 6 mai 1988 portant statut particulier du cadre d'emplois des agents de maîtrise territoriaux — `JORFTEXT000033243657`
+- Décret n° 2016-1383 du 12 octobre 2016 modifiant le décret n° 88-548 du 6 mai 1988 portant échelonnement indiciaire applicable aux agents de maîtrise territoriaux — `JORFTEXT000033243707`
+- Décret n° 2016-1384 du 12 octobre 2016 modifiant le décret n° 2015-1479 du 13 novembre 2015 instituant un médiateur des normes applicables aux collectivités territoriales — `JORFTEXT000033243718`
+- Décret n° 2016-1385 du 12 octobre 2016 relatif à la prise en compte du patrimoine dans le calcul des aides personnelles au logement — `JORFTEXT000033243725`
+- Décret n° 2016-1386 du 12 octobre 2016 modifiant le décret n° 2001-1234 du 20 décembre 2001 portant création de l'établissement public foncier de Provence-Alpes-Côte d'Azur — `JORFTEXT000033243748`
+- Décret n° 2016-1387 du 12 octobre 2016 modifiant les conditions de renouvellement du certificat médical attestant de l'absence de contre-indication à la pratique du sport — `JORFTEXT000033243775`
+- Décret n° 2016-1364 du 13 octobre 2016 relatif à la garde nationale — `JORFTEXT000033234627`
+- Décret n° 2016-1370 du 13 octobre 2016 autorisant l'Etat à souscrire à l'augmentation de capital réalisée par la société nationale de programmes Radio France et portant approbation de la modification apportée aux statuts — `JORFTEXT000033241491`
+- Décret n° 2016-1388 du 17 octobre 2016 modifiant le décret n° 90-675 du 18 juillet 1990 portant statuts particuliers des inspecteurs d'académie - inspecteurs pédagogiques régionaux et des inspecteurs de l'éducation nationale — `JORFTEXT000033253508`
+- Décret n° 2016-1389 du 17 octobre 2016 modifiant les conditions d'accès aux centres régionaux de formation professionnelle d'avocats — `JORFTEXT000033253529`
+- Décret n° 2016-1390 du 17 octobre 2016 modifiant le décret n° 2009-1303 du 26 octobre 2009 fixant l'échelonnement indiciaire applicable à certains corps relevant du ministère chargé de l'éducation nationale — `JORFTEXT000033253551`
+- Décret n° 2016-1391 du 17 octobre 2016 relatif à la composition du conseil d'administration de la Caisse nationale d'assurance vieillesse des professions libérales — `JORFTEXT000033253644`
+- Décret n° 2016-1392 du 17 octobre 2016 relatif à la reconnaissance des qualifications professionnelles et modifiant le décret n° 72-678 du 20 juillet 1972 modifié fixant les conditions d'application de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce — `JORFTEXT000033259774`
+- Décret n° 2016-1393 du 17 octobre 2016 modifiant l'article 8 du décret n° 2012-1459 du 26 décembre 2012 relatif aux accords annuels de modération de prix de produits de grande consommation de l'article L. 410-5 du code de commerce — `JORFTEXT000033259864`
+- Décret n° 2016-1394 du 17 octobre 2016 modifiant l'article D. 910-1 C relatif aux modalités de désignation des membres de l'observatoire des prix, des marges et des revenus en Guadeloupe, en Guyane, à la Martinique, à La Réunion, à Mayotte, à Saint-Pierre-et-Miquelon et aux îles Wallis et Futuna — `JORFTEXT000033259874`
+- Décret n° 2016-1395 du 18 octobre 2016 fixant les conditions dans lesquelles est donnée l'information sur le droit de désigner la personne de confiance mentionnée à l'article L. 311-5-1 du code de l'action sociale et des familles — `JORFTEXT000033273861`
+- Décret n° 2016-1396 du 18 octobre 2016 modifiant divers décrets relatifs à l'organisation des carrières de certains corps paramédicaux de la catégorie A du ministère de la défense — `JORFTEXT000033273979`
+- Décret n° 2016-1397 du 18 octobre 2016 modifiant le décret n° 2010-309 du 22 mars 2010 fixant l'échelonnement indiciaire des corps civils et de certains emplois du ministère de la défense — `JORFTEXT000033274044`
+- Décret n° 2016-1398 du 18 octobre 2016 modifiant le décret n° 2011-338 du 29 mars 2011 portant modification de l'organisation judiciaire dans le Département de Mayotte — `JORFTEXT000033274091`
+- Décret n° 2016-1400 du 18 octobre 2016 modifiant le décret n° 2013-593 du 5 juillet 2013 relatif aux conditions générales de recrutement et d'avancement de grade et portant dispositions statutaires diverses applicables aux fonctionnaires de la fonction publique territoriale — `JORFTEXT000033274119`
+- Décret n° 2016-1401 du 18 octobre 2016 modifiant le titre II du livre V du code rural et de la pêche maritime relatif aux sociétés coopératives agricoles — `JORFTEXT000033274193`
+- Décret n° 2016-1402 du 18 octobre 2016 portant abrogation de l'article D. 521-4 du code rural et de la pêche maritime — `JORFTEXT000033274300`
+- Décret n° 2016-1403 du 18 octobre 2016 relatif à la formation des membres représentants du personnel des instances compétentes en matière d'hygiène, de sécurité et de conditions de travail — `JORFTEXT000033274357`
+- Décret n° 2016-1399 du 19 octobre 2016 relatif à la procédure de restructuration des branches professionnelles — `JORFTEXT000033274112`
+- Décret n° 2016-1409 du 19 octobre 2016 relatif à la Cité de l'architecture et du patrimoine — `JORFTEXT000033279943`
+- Décret n° 2016-1405 du 20 octobre 2016 relatif au régime des décisions de nomination d'une société et de ses associés dans un office d'avocat au Conseil d'Etat et à la Cour de cassation ou dans un office d'huissier de justice, de notaire ou de commissaire-priseur judiciaire — `JORFTEXT000033279104`
+- Décret n° 2016-1407 du 20 octobre 2016 modifiant le décret n° 2016-1203 du 7 septembre 2016 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000033279688`
+- Décret n° 2016-1410 du 20 octobre 2016 portant classement au titre des monuments historiques de la parcelle ZI 47, avec les vestiges archéologiques qu'elle contient, à Mâlain (Côte-d'Or) — `JORFTEXT000033279974`
+- Décret n° 2016-1411 du 20 octobre 2016 relatif aux modalités de saisine de l'administration par voie électronique — `JORFTEXT000033283792`
+- Décret n° 2016-1413 du 20 octobre 2016 relatif aux emplois fonctionnels des services déconcentrés de l'éducation nationale — `JORFTEXT000033283857`
+- Décret n° 2016-1415 du 20 octobre 2016 relatif aux changements de régime d'imposition en matière de bénéfices agricoles — `JORFTEXT000033283955`
+- Décret n° 2016-1416 du 20 octobre 2016 relatif à la composition du conseil de la Caisse nationale de solidarité pour l'autonomie — `JORFTEXT000033284034`
+- Décret n° 2016-1417 du 20 octobre 2016 relatif à la simplification des obligations des entreprises en matière d'affichage et de transmission de documents à l'administration — `JORFTEXT000033284091`
+- Décret n° 2016-1418 du 20 octobre 2016 relatif à la simplification des obligations des entreprises en matière d'affichage et de transmission de documents à l'administration — `JORFTEXT000033284144`
+- Décret n° 2016-1419 du 20 octobre 2016 modifiant les dispositions relatives à la mise en œuvre de la réforme de la représentativité patronale — `JORFTEXT000033284177`
+- Décret n° 2016-1420 du 20 octobre 2016 relatif aux modalités d'adhésion d'une organisation de producteurs à plusieurs associations d'organisations de producteurs dans le secteur du lait de vache — `JORFTEXT000033284255`
+- Décret n° 2016-1421 du 20 octobre 2016 relatif au certificat d'aptitude aux fonctions de professeur de danse — `JORFTEXT000033284283`
+- Décret n° 2016-1412 du 21 octobre 2016 relatif au convoyage de la clientèle vers les établissements touristiques d'altitude offrant un service de restauration par des engins motorisés conçus pour la progression sur neige — `JORFTEXT000033283832`
+- Décret n° 2016-1426 du 21 octobre 2016 relatif à la limite d'âge et à la prolongation d'activité des personnels médicaux, pharmaceutiques et odontologiques hospitaliers — `JORFTEXT000033285571`
+- Décret n° 2016-1427 du 21 octobre 2016 relatif à l'Ecole navale — `JORFTEXT000033285614`
+- Décret n° 2016-1429 du 24 octobre 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033293798`
+- Décret n° 2016-1430 du 24 octobre 2016 relatif aux modalités d'accréditation des laboratoires de biologie médicale — `JORFTEXT000033294130`
+- Décret n° 2016-1431 du 24 octobre 2016 relatif à l'organisation de l'enseignement militaire supérieur des administrateurs des affaires maritimes et des professeurs de l'enseignement maritime et modifiant le code de la défense — `JORFTEXT000033306080`
+- Décret n° 2016-1432 du 24 octobre 2016 relatif aux conditions de consultation par les personnes détenues poursuivies en commission de discipline du dossier de la procédure et des éléments utiles à l'exercice des droits de la défense — `JORFTEXT000033306111`
+- Décret n° 2016-1433 du 24 octobre 2016 relatif à la garantie mentionnée à l'article L. 200-9 du code de la construction et de l'habitation — `JORFTEXT000033306185`
+- Décret n° 2016-1434 du 24 octobre 2016 relatif aux distinctions de mécène et de donateur de la culture — `JORFTEXT000033306294`
+- Décret n° 2016-1435 du 25 octobre 2016 portant application de l'ordonnance n° 2015-1628 du 10 décembre 2015 relative aux garanties consistant en une prise de position formelle, opposable à l'administration, sur l'application d'une norme à la situation de fait ou au projet du demandeur — `JORFTEXT000033309380`
+- Décret n° 2016-1437 du 25 octobre 2016 relatif à l'appréciation du franchissement du seuil de 300 salariés en matière d'information-consultation et de fonctionnement du comité d'entreprise — `JORFTEXT000033309501`
+- Décret n° 2016-1441 du 25 octobre 2016 relatif à la composition et au fonctionnement du Haut Conseil de la famille, de l'enfance et de l'âge — `JORFTEXT000033309667`
+- Décret n° 2016-1436 du 26 octobre 2016 reconduisant le Conseil de l'immobilier de l'Etat — `JORFTEXT000033309458`
+- Décret n° 2016-1438 du 26 octobre 2016 modifiant le décret n° 2015-871 du 16 juillet 2015 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs et le décret n° 2016-1203 du 7 septembre 2016 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000033309563`
+- Décret n° 2016-1439 du 26 octobre 2016 déclarant d'intérêt national l'opération de requalification de copropriétés dégradées du quartier dit « Grigny 2 » à Grigny — `JORFTEXT000033309626`
+- Décret n° 2016-1440 du 26 octobre 2016 relatif aux instances de concertation permettant d'assurer la participation des personnes prises en charge par le dispositif d'accueil, d'hébergement et d'accompagnement vers l'insertion et le logement des personnes sans domicile — `JORFTEXT000033309650`
+- Décret n° 2016-1445 du 26 octobre 2016 relatif aux communautés psychiatriques de territoire — `JORFTEXT000033312923`
+- Décret n° 2016-1446 du 26 octobre 2016 relatif aux résidences-services en copropriété — `JORFTEXT000033312988`
+- Décret n° 2016-1447 du 26 octobre 2016 autorisant un traitement automatisé de données à caractère personnel dénommé « Informatisation de la gestion des gardes à vue » — `JORFTEXT000033313052`
+- Décret n° 2016-1448 du 26 octobre 2016 modifiant le décret n° 48-1881 du 10 décembre 1948 déterminant les prix de base au mètre carré des locaux d'habitation ou à usage professionnel — `JORFTEXT000033313103`
+- Décret n° 2016-1449 du 26 octobre 2016 portant abrogation des décrets portant statuts particuliers des corps de fonctionnaires hors catégorie des administrations de l'Etat à Mayotte et accordant une reprise d'ancienneté aux fonctionnaires ayant appartenu à ces corps — `JORFTEXT000033313143`
+- Décret n° 2016-1442 du 27 octobre 2016 relatif à la programmation pluriannuelle de l'énergie — `JORFTEXT000033312688`
+- Décret n° 2016-1452 du 28 octobre 2016 relatif au contrôle de l'instruction dans la famille ou des établissements d'enseignement privés hors contrat — `JORFTEXT000033317329`
+- Décret n° 2016-1453 du 28 octobre 2016 relatif aux titres et aux prêts proposés dans le cadre du financement participatif — `JORFTEXT000033317337`
+- Décret n° 2016-1454 du 28 octobre 2016 portant adaptation aux départements d'outre-mer et à des collectivités d'outre-mer des dispositions relatives à l'allocation personnalisée d'autonomie et à la conférence des financeurs de la prévention de la perte d'autonomie des personnes âgées — `JORFTEXT000033317408`
+- Décret n° 2016-1455 du 28 octobre 2016 portant renforcement des garanties de la procédure pénale et relatif à l'application des peines en matière de terrorisme — `JORFTEXT000033317483`
+- Décret n° 2016-1456 du 28 octobre 2016 pris pour l'application de la loi n° 2016-274 du 7 mars 2016 et portant diverses dispositions relatives à l'entrée, au séjour et au travail des étrangers en France — `JORFTEXT000033317557`
+- Décret n° 2016-1457 du 28 octobre 2016 pris pour l'application de la loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France et portant diverses dispositions relatives à la lutte contre l'immigration irrégulière — `JORFTEXT000033318061`
+- Décret n° 2016-1458 du 28 octobre 2016 pris pour l'application du titre II de la loi n° 2016-274 du 7 mars 2016 relative au droit des étrangers en France et portant notamment modification du code de justice administrative (partie réglementaire) — `JORFTEXT000033318259`
+- Décret n° 2016-1459 du 28 octobre 2016 relatif à la contribution spéciale instituée par l'article L. 330-6-1 du code du travail applicable à Mayotte — `JORFTEXT000033318336`
+- Décret n° 2016-1460 du 28 octobre 2016 autorisant la création d'un traitement de données à caractère personnel relatif aux passeports et aux cartes nationales d'identité — `JORFTEXT000033318345`
+- Décret n° 2016-1461 du 28 octobre 2016 pris pour l'application de l'article L. 5221-2-1 du code du travail et fixant la liste des domaines pour lesquels l'étranger qui entre en France afin d'y exercer une activité salariée pour une durée inférieure ou égale à trois mois est dispensé d'autorisation de travail — `JORFTEXT000033318464`
+- Décret n° 2016-1462 du 28 octobre 2016 relatif aux taxes prévues aux articles L. 311-13 et L. 311-14 du code de l'entrée et du séjour des étrangers et du droit d'asile — `JORFTEXT000033318476`
+- Décret n° 2016-1463 du 28 octobre 2016 fixant la liste des diplômes prévue aux articles L. 311-11, L. 313-10 et au 1° de l'article L. 313-20 du code de l'entrée et du séjour des étrangers et du droit d'asile ainsi que le seuil de rémunération prévu à l'article L. 311-11 du même code — `JORFTEXT000033318493`
+- Décret n° 2016-1464 du 28 octobre 2016 relatif aux opérations de protection de l'environnement dans les espaces ruraux — `JORFTEXT000033318734`
+- Décret n° 2016-1465 du 28 octobre 2016 relatif à la prorogation du mandat du conseil d'administration de l'Office de développement de l'économie agricole d'outre-mer (ODEADOM) — `JORFTEXT000033318756`
+- Décret n° 2016-1466 du 28 octobre 2016 fixant les modalités d'organisation des jeux et concours des publications de presse — `JORFTEXT000033318799`
+- Décret n° 2016-1467 du 28 octobre 2016 relatif au parcours de sortie de la prostitution et d'insertion sociale et professionnelle et à l'agrément des associations participant à son élaboration et à sa mise en œuvre — `JORFTEXT000033318834`
+- Décret n° 2016-1468 du 28 octobre 2016 relatif à l'accès aux installations de service reliées au réseau ferroviaire et aux services et prestations fournis par les exploitants d'installations de service et portant diverses dispositions en matière de transport ferroviaire — `JORFTEXT000033328678`
+- Décret n° 2016-1469 du 28 octobre 2016 modifiant le décret n° 2008-547 du 10 juin 2008 relatif à l'emploi de conseiller d'administration des affaires sociales — `JORFTEXT000033335070`
+- Décret n° 2016-1470 du 28 octobre 2016 fixant l'échelonnement indiciaire applicable à l'emploi de conseiller d'administration des affaires sociales — `JORFTEXT000033335104`
+- Décret n° 2016-1471 du 28 octobre 2016 relatif à l'information du patient sur le coût des prestations délivrées par un établissement de santé — `JORFTEXT000033335118`
+- Décret n° 2016-1472 du 28 octobre 2016 relatif aux retenues sur la part disponible du compte nominatif des personnes détenues et versements au profit du Trésor des sommes trouvées en possession irrégulière des personnes détenues — `JORFTEXT000033335170`
+- Décret n° 2016-1473 du 28 octobre 2016 relatif aux modalités de prise en compte des actions conduites par anticipation dans le cadre de l'obligation de revitalisation des bassins d'emploi — `JORFTEXT000033335187`
+- Décret n° 2016-1474 du 28 octobre 2016 relatif à la prise en compte, pour la mesure de la représentativité patronale, des organisations professionnelles d'employeurs adhérant à plusieurs organisations de niveau national et interprofessionnel — `JORFTEXT000033335197`
+- Décret n° 2016-1476 du 28 octobre 2016 pris en application de l'article L. 226-3 du code de l'action sociale et des familles et relatif à l'évaluation de la situation de mineurs à partir d'une information préoccupante, réalisée par une équipe pluridisciplinaire de professionnels — `JORFTEXT000033335412`
+- Décret n° 2016-1475 du 2 novembre 2016 portant création de la capacité nationale de renfort pour les interventions à bord des navires — `JORFTEXT000033335276`
+- Décret n° 2016-1477 du 2 novembre 2016 relatif aux modalités temporaires d'accès aux corps des techniciens supérieurs du développement durable et des techniciens de l'environnement — `JORFTEXT000033338388`
+- Décret n° 2016-1479 du 2 novembre 2016 relatif aux modalités de mise en œuvre de l'expérimentation de mise en place systématique d'une consultation et d'un suivi spécialisés destinés à toute femme enceinte consommant régulièrement des produits du tabac — `JORFTEXT000033338541`
+- Décret n° 2016-1480 du 2 novembre 2016 portant modification du code de justice administrative (partie réglementaire) — `JORFTEXT000033338556`
+- Décret n° 2016-1481 du 2 novembre 2016 relatif à l'utilisation des téléprocédures devant le Conseil d'Etat, les cours administratives d'appel et les tribunaux administratifs — `JORFTEXT000033338703`
+- Décret n° 2016-1482 du 2 novembre 2016 relatif à la création de la chambre interdépartementale des notaires du Nord - Pas-de-Calais — `JORFTEXT000033338748`
+- Décret n° 2016-1483 du 2 novembre 2016 relatif à l'autorisation de sortie du territoire d'un mineur non accompagné par un titulaire de l'autorité parentale — `JORFTEXT000033338774`
+- Décret n° 2016-1484 du 2 novembre 2016 inscrivant l'opération d'aménagement de Grigny parmi les opérations d'intérêt national mentionnées à l'article R. 102-3 du code de l'urbanisme — `JORFTEXT000033338825`
+- Décret n° 2016-1485 du 2 novembre 2016 relatif aux subventions accordées aux collectivités territoriales en compensation des travaux engagés pour les opérations de diagnostic d'archéologie préventive — `JORFTEXT000033338840`
+- Décret n° 2016-1487 du 3 novembre 2016 relatif à l'affectation à la Fondation du patrimoine d'une fraction du produit des successions appréhendées par l'Etat à titre de déshérence — `JORFTEXT000033341518`
+- Décret n° 2016-1488 du 3 novembre 2016 relatif à l'observatoire des jeux, à la commission consultative des jeux de cercles et de casinos et à la commission consultative des jeux et paris sous droits exclusifs — `JORFTEXT000033341526`
+- Décret n° 2016-1489 du 3 novembre 2016 portant modifications statutaires de divers corps militaires pour la promotion au grade de commandant ou à un grade équivalent — `JORFTEXT000033341767`
+- Décret n° 2016-1490 du 3 novembre 2016 fixant les conditions d'application de la loi n° 76-371 du 27 avril 1976 relative aux contrôleurs généraux des armées en mission extraordinaire — `JORFTEXT000033341782`
+- Décret n° 2016-1491 du 4 novembre 2016 relatif aux exceptions à l'application du droit des usagers de saisir l'administration par voie électronique concernant les démarches effectuées auprès des collectivités territoriales, de leurs établissements publics ou des établissements publics de coopération intercommunale — `JORFTEXT000033342129`
+- Décret n° 2016-1494 du 4 novembre 2016 relatif aux exceptions à l'application du droit des usagers de saisir l'administration par voie électronique concernant les démarches effectuées auprès des organismes de sécurité sociale — `JORFTEXT000033342215`
+- Décret n° 2016-1496 du 4 novembre 2016 relatif aux laboratoires réalisant des analyses sur les semences et plants — `JORFTEXT000033342479`
+- Décret n° 2016-1497 du 4 novembre 2016 relatif aux modalités de prêts et dépôts de certaines collections publiques — `JORFTEXT000033342497`
+- Décret n° 2016-1498 du 7 novembre 2016 créant la commission nationale de conciliation pour la mise à disposition des services ou parties de service des centres de ressources, d'expertise et de performance sportive qui participent à l'exercice des compétences de l'Etat transférées aux régions dans le cadre de l'article 28 de la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République — `JORFTEXT000033357002`
+- Décret n° 2016-1499 du 7 novembre 2016 créant la commission nationale de conciliation pour la mise à disposition des services ou parties de services de l'Etat chargés des compétences transférées aux régions prévue à l'article 27 de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale — `JORFTEXT000033357015`
+- Décret n° 2016-1501 du 7 novembre 2016 autorisant AREVA NC à modifier l'installation nucléaire de base n° 116 dénommée « UP3-A » implantée dans l'établissement de La Hague (Manche) — `JORFTEXT000033359010`
+- Décret n° 2016-1503 du 7 novembre 2016 relatif au médecin référent « protection de l'enfance » pris en application de l'article L. 221-2 du code de l'action sociale et des familles — `JORFTEXT000033359294`
+- Décret n° 2016-1505 du 8 novembre 2016 relatif aux établissements de santé assurant le service public hospitalier — `JORFTEXT000033361470`
+- Décret n° 2016-1506 du 8 novembre 2016 portant simplification des procédures administratives relevant de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail dans le domaine des médicaments vétérinaires — `JORFTEXT000033361526`
+- Décret n° 2016-1507 du 8 novembre 2016 relatif à l'application de l'article L. 171-7 du code de la sécurité sociale — `JORFTEXT000033361580`
+- Décret n° 2016-1511 du 8 novembre 2016 relatif au Conseil national de la sécurité routière et modifiant le décret n° 75-360 du 15 mai 1975 relatif au comité interministériel de la sécurité routière — `JORFTEXT000033362339`
+- Décret n° 2016-1512 du 8 novembre 2016 relatif à la déclaration de chantiers forestiers et sylvicoles — `JORFTEXT000033362393`
+- Décret n° 2016-1513 du 8 novembre 2016 relatif aux circonscriptions des centres régionaux de la propriété forestière — `JORFTEXT000033362406`
+- Décret n° 2016-1514 du 8 novembre 2016 relatif aux associations foncières urbaines — `JORFTEXT000033362448`
+- Décret n° 2016-1515 du 8 novembre 2016 relatif aux places de stationnement adaptées incluses dans les parties communes des copropriétés à usage principal d'habitation — `JORFTEXT000033362495`
+- Décret n° 2016-1516 du 8 novembre 2016 portant attribution de produits au budget du ministère de la ville, de la jeunesse et des sports — `JORFTEXT000033362506`
+- Décret n° 2016-1508 du 9 novembre 2016 relatif aux sociétés constituées pour l'exercice de la profession d'huissier de justice — `JORFTEXT000033361605`
+- Décret n° 2016-1509 du 9 novembre 2016 relatif aux sociétés constituées pour l'exercice de la profession de notaire — `JORFTEXT000033361839`
+- Décret n° 2016-1510 du 9 novembre 2016 relatif aux sociétés constituées pour l'exercice de la profession de commissaire-priseur judiciaire — `JORFTEXT000033362079`
+- Décret n° 2016-1518 du 9 novembre 2016 relatif aux sites fortement consommateurs de gaz naturel éligibles à une réduction de tarif d'utilisation des réseaux de transport et de distribution — `JORFTEXT000033367675`
+- Décret n° 2016-1517 du 10 novembre 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033367669`
+- Décret n° 2016-1520 du 10 novembre 2016 relatif aux modalités de nomination du directeur général de l'établissement public chargé de la formation professionnelle des adultes — `JORFTEXT000033367849`
+- Décret n° 2016-1521 du 10 novembre 2016 relatif à la circulation des véhicules agricoles ou forestiers, des dépanneuses et des véhicules d'intérêt général prioritaires de lutte contre l'incendie — `JORFTEXT000033369556`
+- Décret n° 2016-1522 du 10 novembre 2016 relatif à la composition du Conseil supérieur de l'éducation et aux modalités d'élection des représentants des lycéens en son sein — `JORFTEXT000033369624`
+- Décret n° 2016-1523 du 10 novembre 2016 relatif à la lutte contre le financement du terrorisme — `JORFTEXT000033369651`
+- Décret n° 2016-1527 du 14 novembre 2016 modifiant le décret n° 2012-279 du 28 février 2012 relatif à l'Institut Mines-Télécom — `JORFTEXT000033389750`
+- Décret n° 2016-1531 du 15 novembre 2016 relatif à la composition et à l'étiquetage des produits brassicoles — `JORFTEXT000033393675`
+- Décret n° 2016-1532 du 15 novembre 2016 pris en application de l'article 18-III-B de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 — `JORFTEXT000033393709`
+- Décret n° 2016-1535 du 15 novembre 2016 relatif aux modalités d'attribution et de versement des éléments de la prestation de compensation prévus à l'article L. 245-3 du code de l'action sociale et des familles — `JORFTEXT000033394036`
+- Décret n° 2016-1536 du 15 novembre 2016 relatif aux médicaments de thérapie innovante — `JORFTEXT000033394050`
+- Décret n° 2016-1539 du 15 novembre 2016 relatif à l'établissement public chargé au sein du service public de l'emploi de la formation professionnelle des adultes — `JORFTEXT000033394500`
+- Décret n° 2016-1540 du 15 novembre 2016 relatif aux critères de priorité des opérations de restructuration des branches professionnelles — `JORFTEXT000033394555`
+- Décret n° 2016-1541 du 15 novembre 2016 relatif au corps des ingénieurs de l'agriculture et de l'environnement — `JORFTEXT000033394643`
+- Décret n° 2016-1529 du 16 novembre 2016 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033393608`
+- Décret n° 2016-1530 du 16 novembre 2016 modifiant le décret n° 2011-886 du 27 juillet 2011 autorisant Electricité de France à procéder aux opérations de démantèlement partiel de l'installation nucléaire de base n° 162 dénommée EL4-D, installation d'entreposage de matériels de la centrale nucléaire des monts d'Arrée, située sur le territoire de la commune de Loqueffret (département du Finistère) — `JORFTEXT000033393620`
+- Décret n° 2016-1537 du 16 novembre 2016 relatif aux recherches impliquant la personne humaine — `JORFTEXT000033394083`
+- Décret n° 2016-1538 du 16 novembre 2016 relatif à la convention unique pour la mise en œuvre des recherches à finalité commerciale impliquant la personne humaine dans les établissements de santé, les maisons et les centres de santé — `JORFTEXT000033394438`
+- Décret n° 2016-1546 du 16 novembre 2016 modifiant plusieurs décrets fixant les indices de solde applicables à certains militaires — `JORFTEXT000033415753`
+- Décret n° 2016-1549 du 17 novembre 2016 relatif à certaines dispositions de la partie réglementaire du code des transports — `JORFTEXT000033419089`
+- Décret n° 2016-1550 du 17 novembre 2016 relatif à certaines dispositions de la partie réglementaire du code des transports — `JORFTEXT000033419103`
+- Décret n° 2016-1557 du 17 novembre 2016 relatif au référentiel fixant le contenu et les modalités d'élaboration du rapport de situation prévu à l'article L. 223-5 du code de l'action sociale et des familles — `JORFTEXT000033421351`
+- Décret n° 2016-1551 du 18 novembre 2016 portant diverses mesures relatives à la durée du travail, aux repos et aux congés — `JORFTEXT000033420377`
+- Décret n° 2016-1552 du 18 novembre 2016 relatif aux congés autres que les congés payés — `JORFTEXT000033420690`
+- Décret n° 2016-1553 du 18 novembre 2016 portant diverses mesures relatives à la durée du travail, aux repos et aux congés — `JORFTEXT000033420866`
+- Décret n° 2016-1554 du 18 novembre 2016 relatif au congé de proche aidant — `JORFTEXT000033421088`
+- Décret n° 2016-1555 du 18 novembre 2016 relatif aux congés autres que les congés payés — `JORFTEXT000033421142`
+- Décret n° 2016-1556 du 18 novembre 2016 relatif à la procédure de transmission des conventions et accords d'entreprise aux commissions paritaires permanentes de négociation et d'interprétation — `JORFTEXT000033421298`
+- Décret n° 2016-1559 du 18 novembre 2016 relatif aux conditions de résiliation d'un contrat d'assurance emprunteur pour cause d'aggravation du risque — `JORFTEXT000033423314`
+- Décret n° 2016-1560 du 18 novembre 2016 portant simplification des procédures de notification de l'article R. 612-29-3 du code monétaire et financier — `JORFTEXT000033423325`
+- Décret n° 2016-1564 du 21 novembre 2016 relatif aux délégations accordées par la commission d'accès aux documents administratifs à son président — `JORFTEXT000033451352`
+- Décret n° 2016-1567 du 21 novembre 2016 relatif à la généralisation de la déclaration sociale nominative — `JORFTEXT000033451485`
+- Décret n° 2016-1569 du 22 novembre 2016 relatif aux enquêtes sur les accidents et incidents ferroviaires — `JORFTEXT000033463533`
+- Décret n° 2016-1570 du 22 novembre 2016 relatif à l'autorisation d'exercer l'activité d'achat d'électricité pour revente — `JORFTEXT000033463562`
+- Décret n° 2016-1573 du 22 novembre 2016 relatif à la restitution des biens culturels ayant quitté illicitement le territoire d'un Etat membre de l'Union européenne — `JORFTEXT000033463827`
+- Décret n° 2016-1574 du 23 novembre 2016 relatif aux représentants des parents d'élèves siégeant dans les conseils départementaux, régionaux, académiques et nationaux — `JORFTEXT000033471622`
+- Décret n° 2016-1576 du 23 novembre 2016 modifiant le décret n° 70-1285 du 23 décembre 1970 relatif à la taxe spéciale sur certains véhicules routiers — `JORFTEXT000033471679`
+- Décret n° 2016-1581 du 23 novembre 2016 portant fixation du référentiel indicatif d'indemnisation prévu à l'article L. 1235-1 du code du travail — `JORFTEXT000033472038`
+- Décret n° 2016-1582 du 23 novembre 2016 modifiant le barème de l'indemnité forfaitaire de conciliation fixé à l'article D. 1235-21 du code du travail — `JORFTEXT000033472046`
+- Décret n° 2016-1583 du 24 novembre 2016 relatif à l'application à Mayotte de l'aide à l'activité partielle et du contrat de génération — `JORFTEXT000033472053`
+- Décret n° 2016-1584 du 24 novembre 2016 relatif aux documents d'accompagnement requis pour la circulation des alcools, boissons alcooliques et tabacs manufacturés soumis à droits d'accise — `JORFTEXT000033478077`
+- Décret n° 2016-1585 du 24 novembre 2016 relatif au jaugeage à des fins fiscales des récipients destinés à la production ou au stockage de certains alcools et boissons alcooliques — `JORFTEXT000033478102`
+- Décret n° 2016-1586 du 24 novembre 2016 abrogeant l'article 267 octies de l'annexe II au code général des impôts — `JORFTEXT000033478123`
+- Décret n° 2016-1587 du 24 novembre 2016 fixant les conditions dans lesquelles certains fonds d'investissement peuvent octroyer des prêts aux entreprises — `JORFTEXT000033478133`
+- Décret n° 2016-1590 du 24 novembre 2016 modifiant le code de la santé publique et relatif aux déchets assimilés à des déchets d'activités de soins à risques infectieux et aux appareils de prétraitement par désinfection — `JORFTEXT000033478370`
+- Décret n° 2016-1591 du 24 novembre 2016 portant modification du code de déontologie des pédicures-podologues — `JORFTEXT000033478395`
+- Décret n° 2016-1592 du 24 novembre 2016 portant modification des dispositions relatives au remboursement des prestations indûment versées par l'opérateur France Travail — `JORFTEXT000033478473`
+- Décret n° 2016-1593 du 24 novembre 2016 pris pour l'application des dispositions du IV de l'article 3 de la loi n° 2014-856 du 31 juillet 2014 relative à l'économie sociale et solidaire — `JORFTEXT000033478484`
+- Décret n° 2016-1594 du 24 novembre 2016 modifiant le décret n° 2016-1193 du 1er septembre 2016 fixant la période durant laquelle se déroule le scrutin visant à la mesure de l'audience des organisations syndicales auprès des salariés des entreprises de moins de onze salariés — `JORFTEXT000033478495`
+- Décret n° 2016-1595 du 24 novembre 2016 relatif à la phytopharmacovigilance et modifiant diverses autres dispositions du code rural et de la pêche maritime relatives à la protection des végétaux — `JORFTEXT000033478559`
+- Décret n° 2016-1596 du 24 novembre 2016 relatif au renouvellement des conseils économiques, sociaux et environnementaux régionaux et des conseils de la culture, de l'éducation et de l'environnement en Guyane, en Guadeloupe, en Martinique, à Mayotte et à La Réunion — `JORFTEXT000033478730`
+- Décret n° 2016-1597 du 25 novembre 2016 relatif à l'organisation du troisième cycle des études de médecine et modifiant le code de l'éducation — `JORFTEXT000033479390`
+- Décret n° 2016-1598 du 25 novembre 2016 relatif aux caséines et caséinates destinés à l'alimentation humaine — `JORFTEXT000033479505`
+- Décret n° 2016-1605 du 25 novembre 2016 portant code de déontologie des infirmiers — `JORFTEXT000033479578`
+- Décret n° 2016-1606 du 25 novembre 2016 relatif à la déclaration des événements indésirables graves associés à des soins et aux structures régionales d'appui à la qualité des soins et à la sécurité des patients — `JORFTEXT000033479591`
+- Décret n° 2016-1607 du 25 novembre 2016 portant création d'un traitement automatisé de données à caractère personnel pour les besoins du service militaire volontaire, dénommé « LAGON SMV » — `JORFTEXT000033479602`
+- Décret n° 2016-1608 du 25 novembre 2016 attribuant compétence à des tribunaux de grande instance en matière de procédures prévues par le livre VI du code de commerce applicables aux personnes qui ne sont ni commerçants ni artisans — `JORFTEXT000033479624`
+- Décret n° 2016-1609 du 25 novembre 2016 modifiant l'article D. 76 du code de procédure pénale — `JORFTEXT000033479643`
+- Décret n° 2016-1611 du 25 novembre 2016 relatif au Comité national de gestion des risques en agriculture, aux comités départementaux d'expertise et à la procédure de reconnaissance des calamités agricoles — `JORFTEXT000033479670`
+- Décret n° 2016-1612 du 25 novembre 2016 fixant pour l'année 2015 les modalités d'application de l'article L. 361-4 du code rural et de la pêche maritime en vue de favoriser le développement de l'assurance contre certains risques agricoles — `JORFTEXT000033479722`
+- Décret n° 2016-1613 du 25 novembre 2016 portant modification de diverses dispositions, résultant de la recodification du livre Ier du code de l'urbanisme — `JORFTEXT000033479754`
+- Décret n° 2016-1614 du 25 novembre 2016 modifiant le code des transports — `JORFTEXT000033479848`
+- Décret n° 2016-1616 du 28 novembre 2016 relatif aux conventions locales de sûreté des transports collectifs et aux conditions d'armement des agents de police municipale, des gardes champêtres et des agents des services internes de sécurité de la SNCF et de la RATP — `JORFTEXT000033498590`
+- Décret n° 2016-1621 du 28 novembre 2016 relatif à la stratégie nationale de santé — `JORFTEXT000033501153`
+- Décret n° 2016-1617 du 29 novembre 2016 relatif aux catégories d'informations publiques de l'Etat et de ses établissements publics administratifs susceptibles d'être soumises au paiement d'une redevance de réutilisation — `JORFTEXT000033500726`
+- Décret n° 2016-1619 du 29 novembre 2016 relatif aux modalités de contribution obligatoire à l'inventaire du patrimoine naturel et modifiant le code de l'environnement — `JORFTEXT000033500786`
+- Décret n° 2016-1622 du 29 novembre 2016 relatif aux dispositifs de biovigilance et de vigilance en assistance médicale à la procréation — `JORFTEXT000033501185`
+- Décret n° 2016-1623 du 29 novembre 2016 relatif à la mise en œuvre des titres-restaurant à Mayotte — `JORFTEXT000033501330`
+- Décret n° 2016-1624 du 29 novembre 2016 relatif à la formation et aux autorisations d'absence des membres représentants du personnel de la fonction publique territoriale des instances compétentes en matière d'hygiène, de sécurité et de conditions de travail — `JORFTEXT000033501364`
+- Décret n° 2016-1625 du 29 novembre 2016 relatif aux dispositions statutaires applicables aux agents et ouvriers territoriaux de Mayotte — `JORFTEXT000033501394`
+- Décret n° 2016-1626 du 29 novembre 2016 pris en application de l'article 61-1 du décret n° 85-603 du 10 juin 1985 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la médecine professionnelle et préventive dans la fonction publique territoriale — `JORFTEXT000033501432`
+- Décret n° 2016-1627 du 29 novembre 2016 modifiant le décret n° 2009-1165 du 30 septembre 2009 portant échelonnement indiciaire applicable au cadre d'emplois des agents territoriaux de Mayotte et au cadre d'emplois des ouvriers territoriaux de Mayotte — `JORFTEXT000033501442`
+- Décret n° 2016-1628 du 29 novembre 2016 relatif aux opérations de croisement de fichiers destinées à améliorer l'exhaustivité des listes électorales de Nouvelle-Calédonie — `JORFTEXT000033501517`
+- Décret n° 2016-1630 du 29 novembre 2016 relatif aux modalités de recouvrement du montant dû à l'Etat par les fournisseurs assurant la continuité de fourniture, à la fin des offres de marché transitoires de gaz et d'électricité — `JORFTEXT000033507369`
+- Décret n° 2016-1631 du 29 novembre 2016 instituant les conseils de la vie collégienne — `JORFTEXT000033507415`
+- Décret n° 2016-1632 du 29 novembre 2016 portant suppression de l'attribution d'une indemnité au bénéfice du président de la commission interministérielle de coordination des salaires — `JORFTEXT000033507433`
+- Décret n° 2016-1633 du 29 novembre 2016 modifiant le ressort des tribunaux d'instance de Fougères et de Rennes à la suite de la création de la commune de Châteaugiron — `JORFTEXT000033507751`
+- Décret n° 2016-1637 du 30 novembre 2016 relatif à la composition de la commission de l'écolabel des produits de la pêche maritime et à l'accréditation des organismes certifiant les produits bénéficiant de l'écolabel des produits de la pêche maritime — `JORFTEXT000033511723`
+- Décret n° 2016-1638 du 30 novembre 2016 relatif au délai de placement prévu à l'article L. 227-2-1 du code de l'action sociale et des familles — `JORFTEXT000033511800`
+- Décret n° 2016-1639 du 30 novembre 2016 relatif à la commission pluridisciplinaire et pluri-institutionnelle d'examen de la situation des enfants confiés à l'aide sociale à l'enfance prévue à l'article L. 223-1 du code de l'action sociale et des familles — `JORFTEXT000033511811`
+- Décret n° 2016-1640 du 30 novembre 2016 fixant le montant de la contribution financière des départements au fonctionnement du groupement d'intérêt public « Enfance en danger » au titre de l'année 2016 — `JORFTEXT000033511817`
+- Décret n° 2016-1634 du 1er décembre 2016 relatif à l'entrée en vigueur immédiate d'arrêtés — `JORFTEXT000033511159`
+- Décret n° 2016-1641 du 1er décembre 2016 portant création d'une indemnité pour travaux sous-marins au bénéfice des agents affectés aux ministères chargés du développement durable et du logement ainsi que dans leurs établissements publics — `JORFTEXT000033519033`
+- Décret n° 2016-1644 du 1er décembre 2016 relatif à l'organisation territoriale de la veille et de la sécurité sanitaire — `JORFTEXT000033519195`
+- Décret n° 2016-1645 du 1er décembre 2016 relatif à la permanence des soins et à diverses modifications de dispositions réglementaires applicables au service public hospitalier — `JORFTEXT000033519206`
+- Décret n° 2016-1646 du 1er décembre 2016 relatif aux modalités d'exercice de la profession d'assistant dentaire — `JORFTEXT000033519363`
+- Décret n° 2016-1648 du 1er décembre 2016 relatif à la situation des fonctionnaires de l'Etat affectés à Mayotte — `JORFTEXT000033519529`
+- Décret n° 2016-1647 du 2 décembre 2016 réformant une disposition du fonds d'aide au portage de la presse — `JORFTEXT000033519504`
+- Décret n° 2016-1655 du 2 décembre 2016 modifiant le décret n° 2015-871 du 16 juillet 2015 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000033521583`
+- Décret n° 2016-1656 du 2 décembre 2016 portant adaptation des comités locaux de suivi des victimes d'actes de terrorisme et des espaces d'information et d'accompagnement des victimes d'actes de terrorisme en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna — `JORFTEXT000033521612`
+- Décret n° 2016-1659 du 5 décembre 2016 relatif à l'entrée en vigueur immédiate d'arrêtés — `JORFTEXT000033537475`
+- Décret n° 2016-1660 du 5 décembre 2016 relatif à des dispositions du livre Ier de la cinquième partie réglementaire du code des transports — `JORFTEXT000033537509`
+- Décret n° 2016-1661 du 5 décembre 2016 modifiant le code de l'environnement et la nomenclature des installations classées pour la protection de l'environnement — `JORFTEXT000033537539`
+- Décret n° 2016-1662 du 5 décembre 2016 relatif à la mise en œuvre de dispositifs de comptage et de tarification sur les réseaux de transport et les réseaux publics de distribution de gaz naturel en application de l'article L. 452-2-1 du code de l'énergie — `JORFTEXT000033537554`
+- Décret n° 2016-1663 du 5 décembre 2016 relatif aux modalités de déclaration des transferts de sommes d'un montant supérieur à 50 000 euros en application de l'article L. 152-1 du code monétaire et financier — `JORFTEXT000033537714`
+- Décret n° 2016-1664 du 5 décembre 2016 portant application de l'article 27 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 — `JORFTEXT000033537729`
+- Décret n° 2016-1670 du 5 décembre 2016 relatif à la définition des actes d'orthoptie et aux modalités d'exercice de la profession d'orthoptiste — `JORFTEXT000033537899`
+- Décret n° 2016-1671 du 5 décembre 2016 portant création d'un fonds de lutte contre le tabac — `JORFTEXT000033537906`
+- Décret n° 2016-1672 du 5 décembre 2016 relatif aux actes et activités réalisés par les manipulateurs d'électroradiologie médicale — `JORFTEXT000033537927`
+- Décret n° 2016-1673 du 5 décembre 2016 relatif à la fiabilité des copies et pris pour l'application de l'article 1379 du code civil — `JORFTEXT000033538124`
+- Décret n° 2016-1674 du 5 décembre 2016 portant application de l'article 706-62-2 du code de procédure pénale et modifiant le décret n° 2014-346 du 17 mars 2014 — `JORFTEXT000033538142`
+- Décret n° 2016-1675 du 5 décembre 2016 portant création de l'inspection générale de la justice — `JORFTEXT000033538164`
+- Décret n° 2016-1676 du 5 décembre 2016 relatif au vote par voie électronique pour l'élection des délégués du personnel et des représentants du personnel au comité d'entreprise — `JORFTEXT000033538273`
+- Décret n° 2016-1677 du 5 décembre 2016 portant statut particulier du corps des techniciens de police technique et scientifique de la police nationale — `JORFTEXT000033538303`
+- Décret n° 2016-1678 du 5 décembre 2016 relatif aux règles d'hygiène et de sécurité sur les chantiers forestiers et sylvicoles — `JORFTEXT000033538410`
+- Décret n° 2016-1679 du 5 décembre 2016 relatif aux modalités d'option pour le calcul des cotisations sociales des chefs d'exploitation ou d'entreprise agricole — `JORFTEXT000033538487`
+- Décret n° 2016-1680 du 5 décembre 2016 relatif aux modalités d'opposition à la création des filiales dédiées au logement intermédiaire par les organismes d'habitations à loyer modéré ou à leur augmentation de capital et à la participation de ces organismes aux sociétés ayant le même objet — `JORFTEXT000033538525`
+- Décret n° 2016-1681 du 5 décembre 2016 relatif à l'approbation des statuts d'Action Logement Groupe et à la nomination des commissaires du Gouvernement auprès d'Action Logement Groupe, Action Logement Services et Action Logement Immobilier — `JORFTEXT000033538556`
+- Décret n° 2016-1682 du 5 décembre 2016 relatif aux modalités du réexamen périodique de la rémunération des agents non titulaires prévu à l'article 75 de l'ordonnance n° 2005-10 du 4 janvier 2005 — `JORFTEXT000033538670`
+- Décret n° 2016-1683 du 5 décembre 2016 fixant les règles et procédures concernant l'échange automatique de renseignements relatifs aux comptes financiers, dites « norme commune de déclaration » — `JORFTEXT000033545152`
+- Décret n° 2016-1684 du 5 décembre 2016 portant modification du décret n° 2006-1139 du 12 septembre 2006 sur le Fonds de solidarité pour le développement — `JORFTEXT000033545244`
+- Décret n° 2016-1688 du 8 décembre 2016 modifiant le décret n° 2005-326 du 7 avril 2005 portant création du Conseil d'orientation pour l'emploi — `JORFTEXT000033553516`
+- Décret n° 2016-1689 du 8 décembre 2016 fixant le nom, la composition et le chef-lieu des circonscriptions administratives régionales — `JORFTEXT000033553530`
+- Décret n° 2016-1693 du 9 décembre 2016 portant modification du décret n° 84-810 du 30 août 1984 relatif à la sauvegarde de la vie humaine en mer, à l'habitabilité à bord des navires et à la prévention de la pollution — `JORFTEXT000033558877`
+- Décret n° 2016-1696 du 12 décembre 2016 relatif au contrôle des juridictions financières sur les établissements sociaux et médicaux-sociaux et les établissements de santé de droit privé — `JORFTEXT000033584736`
+- Décret n° 2016-1697 du 12 décembre 2016 fixant les dispositions particulières applicables aux agents non titulaires de certains établissements publics de l'environnement — `JORFTEXT000033584784`
+- Décret n° 2016-1698 du 12 décembre 2016 fixant les dispositions de reclassement applicables aux agents non titulaires de certains établissements publics de l'environnement — `JORFTEXT000033584916`
+- Décret n° 2016-1699 du 12 décembre 2016 relatif au régime indemnitaire des agents non titulaires de certains établissements publics de l'environnement — `JORFTEXT000033584958`
+- Décret n° 2016-1700 du 12 décembre 2016 portant extension et modification de la réglementation de la réserve naturelle nationale des Terres australes françaises — `JORFTEXT000033584987`
+- Décret n° 2016-1701 du 12 décembre 2016 relatif à l'octroi de la garantie de l'Etat pour les opérations concourant au développement du commerce extérieur de la France — `JORFTEXT000033585347`
+- Décret n° 2016-1703 du 12 décembre 2016 relatif à la mise en œuvre de l'expérimentation des hébergements temporaires non médicalisés de patients — `JORFTEXT000033585567`
+- Décret n° 2016-1704 du 12 décembre 2016 portant statut particulier des corps des personnels administratifs de la catégorie C de la fonction publique hospitalière — `JORFTEXT000033585590`
+- Décret n° 2016-1705 du 12 décembre 2016 portant statut particulier des personnels de la filière ouvrière et technique de la catégorie C de la fonction publique hospitalière — `JORFTEXT000033585656`
+- Décret n° 2016-1706 du 12 décembre 2016 relatif au plasma à finalité transfusionnelle dans la production duquel intervient un processus industriel — `JORFTEXT000033585836`
+- Décret n° 2016-1707 du 12 décembre 2016 portant statut particulier des personnels de la filière ouvrière et technique de la catégorie C de l'Assistance publique-hôpitaux de Paris — `JORFTEXT000033585874`
+- Décret n° 2016-1708 du 12 décembre 2016 modifiant le décret n° 2016-1139 du 22 août 2016 complétant les dispositions relatives à la fabrication, à la présentation, à la vente et à l'usage des produits du tabac, des produits du vapotage et des produits à fumer à base de plantes autres que le tabac — `JORFTEXT000033586062`
+- Décret n° 2016-1709 du 12 décembre 2016 relatif au stage de responsabilisation pour la prévention et la lutte contre les violences au sein du couple ou sexistes et au stage de sensibilisation à la lutte contre l'achat d'actes sexuels — `JORFTEXT000033586137`
+- Décret n° 2016-1710 du 12 décembre 2016 fixant le nombre des conseillers d'Etat en service extraordinaire — `JORFTEXT000033586167`
+- Décret n° 2016-1711 du 12 décembre 2016 relatif à l'aménagement de l'apprentissage pour les travailleurs handicapés et les sportifs de haut niveau — `JORFTEXT000033586181`
+- Décret n° 2016-1712 du 12 décembre 2016 fixant les modalités d'indemnisation des pertes économiques ayant résulté de certaines mesures de police sanitaire relatives à la fièvre catarrhale ovine prises en 2015 — `JORFTEXT000033586293`
+- Décret n° 2016-1713 du 12 décembre 2016 relatif aux associations d'information sur le logement — `JORFTEXT000033586353`
+- Décret n° 2016-1714 du 13 décembre 2016 relatif aux conditions de nomination et d'avancement dans certains emplois fonctionnels de la fonction publique hospitalière — `JORFTEXT000033607116`
+- Décret n° 2016-1715 du 13 décembre 2016 relatif aux conditions de fonctionnement des unions mentionnées à l'article L. 111-4-3 du code de la mutualité — `JORFTEXT000033607167`
+- Décret n° 2016-1717 du 13 décembre 2016 modifiant le décret n° 2005-927 du 2 août 2005 relatif au classement indiciaire applicable aux emplois fonctionnels des établissements mentionnés à l'article 2 (1° et 7°) de la loi n° 86-33 du 9 janvier 1986 modifiée portant diverses dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000033607185`
+- Décret n° 2016-1718 du 13 décembre 2016 modifiant le décret n° 2005-931 du 2 août 2005 portant attribution de la nouvelle bonification indiciaire à certains emplois des établissements mentionnés à l'article 2 (1° et 7°) de la loi n° 86-33 du 9 janvier 1986 modifiée portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000033607196`
+- Décret n° 2016-1719 du 13 décembre 2016 modifiant le décret n° 2001-1017 du 5 novembre 2001 instituant la nouvelle bonification indiciaire en faveur des titulaires d'un emploi d'encadrement supérieur au sein du Conseil d'Etat — `JORFTEXT000033607335`
+- Décret n° 2016-1721 du 13 décembre 2016 fixant les critères de prise en charge par les organismes paritaires collecteurs agréés des dépenses des établissements privés à but non lucratif habilités à recevoir des boursiers nationaux ou reconnus par l'Etat — `JORFTEXT000033607421`
+- Décret n° 2016-1723 du 13 décembre 2016 relatif à la représentation territoriale de l'Office de développement de l'économie agricole d'outre-mer — `JORFTEXT000033607497`
+- Décret n° 2016-1724 du 13 décembre 2016 relatif à l'organisation des élections des conseillers des centres régionaux de la propriété forestière — `JORFTEXT000033607510`
+- Décret n° 2016-1720 du 14 décembre 2016 relatif au conseil de l'ordre des avocats au Conseil d'Etat et à la Cour de cassation — `JORFTEXT000033607347`
+- Décret n° 2016-1722 du 14 décembre 2016 portant mesures transitoires à l'égard de certains fonctionnaires de police bénéficiaires de l'avantage spécifique d'ancienneté — `JORFTEXT000033607447`
+- Décret n° 2016-1726 du 14 décembre 2016 relatif à la mise en service, aux contrôles et aux sanctions applicables à certaines installations de production d'électricité — `JORFTEXT000033616372`
+- Décret n° 2016-1727 du 14 décembre 2016 modifiant le code des transports en ce qui concerne notamment la navigation des bateaux en aval de la limite transversale de la mer — `JORFTEXT000033616468`
+- Décret n° 2016-1730 du 14 décembre 2016 modifiant le décret n° 2014-1585 du 23 décembre 2014 portant statut particulier des sages-femmes des hôpitaux de la fonction publique hospitalière — `JORFTEXT000033616697`
+- Décret n° 2016-1732 du 14 décembre 2016 relatif à la formation professionnelle tout au long de la vie et au compte personnel d'activité des fonctionnaires et des agents contractuels de la direction générale de la sécurité extérieure — `JORFTEXT000033616882`
+- Décret n° 2016-1733 du 14 décembre 2016 portant application de l'article 113 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels — `JORFTEXT000033617046`
+- Décret n° 2016-1734 du 14 décembre 2016 modifiant le décret n° 87-1103 du 30 décembre 1987 portant statut particulier du cadre d'emplois des secrétaires de mairie — `JORFTEXT000033617078`
+- Décret n° 2016-1735 du 14 décembre 2016 modifiant le décret n° 87-1104 du 30 décembre 1987 portant échelonnement indiciaire applicable aux secrétaires de mairie — `JORFTEXT000033617102`
+- Décret n° 2016-1736 du 14 décembre 2016 inscrivant l'aménagement des principaux pôles urbains de Guyane parmi les opérations d'intérêt national mentionnées à l'article R. 102-3 du code de l'urbanisme — `JORFTEXT000033617405`
+- Décret n° 2016-1737 du 14 décembre 2016 déterminant les catégories de services spécifiques non individualisables pouvant bénéficier aux occupants des résidences-services prévue à l'article L. 631-13 du code de la construction et de l'habitation — `JORFTEXT000033617419`
+- Décret n° 2016-1738 du 14 décembre 2016 relatif à des dispenses de recours à un architecte — `JORFTEXT000033617430`
+- Décret n° 2016-1728 du 15 décembre 2016 relatif aux autorisations d'exploitation commerciale — `JORFTEXT000033616570`
+- Décret n° 2016-1739 du 15 décembre 2016 relatif à la commission professionnelle consultative du spectacle vivant — `JORFTEXT000033617450`
+- Décret n° 2016-1740 du 15 décembre 2016 modifiant les articles R. 543-76 et R. 543-77-1 du code de l'environnement — `JORFTEXT000033623198`
+- Décret n° 2016-1741 du 15 décembre 2016 portant intégration de l'Ecole nationale supérieure de céramique industrielle à l'université de Limoges — `JORFTEXT000033623226`
+- Décret n° 2016-1742 du 15 décembre 2016 relatif au plafonnement des cartes prépayées — `JORFTEXT000033623267`
+- Décret n° 2016-1743 du 15 décembre 2016 relatif à l'annexe au contrat de séjour dans les établissements d'hébergement sociaux et médico-sociaux pour personnes âgées — `JORFTEXT000033623436`
+- Décret n° 2016-1744 du 15 décembre 2016 relatif au transfert de la toxicovigilance à l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail — `JORFTEXT000033623473`
+- Décret n° 2016-1745 du 15 décembre 2016 modifiant le décret n° 2016-636 du 19 mai 2016 relatif à l'organisation des carrières des fonctionnaires de la catégorie C de la fonction publique hospitalière et divers décrets portant statuts particuliers de personnels de la catégorie C de la fonction publique hospitalière — `JORFTEXT000033623536`
+- Décret n° 2016-1746 du 15 décembre 2016 relatif au classement indiciaire applicable aux corps des moniteurs d'atelier de la fonction publique hospitalière — `JORFTEXT000033623649`
+- Décret n° 2016-1747 du 15 décembre 2016 pris en application de l'article 148 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 et portant mise en œuvre de la mesure dite du « transfert primes/points » aux fonctionnaires civils de la direction générale de la sécurité extérieure — `JORFTEXT000033623689`
+- Décret n° 2016-1748 du 15 décembre 2016 relatif à l'interopérabilité du système d'information des prestations de services internationales (SIPSI) et du système d'information de la carte d'identification professionnelle des salariés du bâtiment et des travaux publics (SI-CIP) ainsi qu'à la dématérialisation de la déclaration subsidiaire de détachement effectuée par les maîtres d'ouvrage et donneurs d'ordre — `JORFTEXT000033623728`
+- Décret n° 2016-1750 du 15 décembre 2016 organisant la publication des résultats des contrôles officiels en matière de sécurité sanitaire des aliments — `JORFTEXT000033623846`
+- Décret n° 2016-1752 du 15 décembre 2016 relatif au comité d'hygiène, de sécurité et des conditions de travail de l'Agence nationale de contrôle du logement social — `JORFTEXT000033623916`
+- Décret n° 2016-1753 du 15 décembre 2016 portant convocation des électeurs pour l'élection des conseillers territoriaux de Saint-Barthélemy — `JORFTEXT000033623961`
+- Décret n° 2016-1754 du 15 décembre 2016 portant convocation des électeurs pour l'élection des conseillers territoriaux de Saint-Martin — `JORFTEXT000033623966`
+- Décret n° 2016-1755 du 15 décembre 2016 portant convocation des électeurs pour l'élection des conseillers territoriaux de Saint-Pierre-et-Miquelon — `JORFTEXT000033623971`
+- Décret n° 2016-1756 du 15 décembre 2016 fixant la date des élections en vue du renouvellement de l'assemblée territoriale des îles Wallis et Futuna en 2017 — `JORFTEXT000033623976`
+- Décret n° 2016-1749 du 16 décembre 2016 modifiant le décret n° 2016-961 du 13 juillet 2016 relatif au régime d'assurance chômage des travailleurs involontairement privés d'emploi — `JORFTEXT000033623758`
+- Décret n° 2016-1757 du 16 décembre 2016 relatif à l'étiquetage des boissons spiritueuses, à leur composition et à leurs conditions d'élaboration — `JORFTEXT000033624709`
+- Décret n° 2016-1758 du 16 décembre 2016 relatif à la vaccination contre l'hépatite B des thanatopracteurs — `JORFTEXT000033624929`
+- Décret n° 2016-1759 du 16 décembre 2016 relatif à la transmission d'actes d'autorisation du président du conseil départemental en matière sociale — `JORFTEXT000033624954`
+- Décret n° 2016-1760 du 16 décembre 2016 modifiant le comité interministériel du handicap — `JORFTEXT000033624969`
+- Décret n° 2016-1761 du 16 décembre 2016 relatif aux modalités selon lesquelles s'exercent les contestations relatives aux experts agréés auxquels le comité d'hygiène, de sécurité et des conditions de travail peut faire appel — `JORFTEXT000033625090`
+- Décret n° 2016-1762 du 16 décembre 2016 relatif à la dématérialisation des bulletins de paie et à leur accessibilité dans le cadre du compte personnel d'activité — `JORFTEXT000033625104`
+- Décret n° 2016-1763 du 16 décembre 2016 relatif à l'accès des groupements d'employeurs aux aides publiques en matière d'emploi et de formation professionnelle au titre de leurs entreprises adhérentes — `JORFTEXT000033625116`
+- Décret n° 2016-1764 du 16 décembre 2016 instituant une aide à l'embauche d'un premier salarié en contrat à durée indéterminée pour les entreprises relevant des branches du spectacle — `JORFTEXT000033625204`
+- Décret n° 2016-1765 du 16 décembre 2016 instituant une prime à l'emploi pérenne de salariés du spectacle — `JORFTEXT000033625216`
+- Décret n° 2016-1766 du 16 décembre 2016 instituant une prime aux contrats de longue durée dans le secteur du spectacle — `JORFTEXT000033625228`
+- Décret n° 2016-1768 du 19 décembre 2016 relatif au financement de la formation de base des représentants des usagers du système de santé — `JORFTEXT000033651998`
+- Décret n° 2016-1769 du 19 décembre 2016 relatif à l'approbation des statuts d'Action Logement Services — `JORFTEXT000033652104`
+- Décret n° 2016-1770 du 19 décembre 2016 relatif à l'approbation des statuts d'Action Logement Immobilier — `JORFTEXT000033652214`
+- Décret n° 2016-1781 du 19 décembre 2016 modifiant le décret n° 2007-243 du 23 février 2007 relatif à la sécurisation du financement des charges nucléaires — `JORFTEXT000033658852`
+- Décret n° 2016-1782 du 19 décembre 2016 relatif à l'Ecole nationale supérieure de mécanique et d'aérotechnique de Poitiers — `JORFTEXT000033658895`
+- Décret n° 2016-1783 du 19 décembre 2016 modifiant le décret n° 2016-33 du 20 janvier 2016 fixant la liste des pièces justificatives des dépenses des collectivités territoriales, des établissements publics locaux et des établissements publics de santé — `JORFTEXT000033658982`
+- Décret n° 2016-1785 du 19 décembre 2016 relatif à l'agrément des accueillants familiaux — `JORFTEXT000033659118`
+- Décret n° 2016-1786 du 19 décembre 2016 relatif à l'accréditation des laboratoires où sont exécutées les missions de recherche et d'exploitation de traces et empreintes digitales et palmaires dans le cadre d'une procédure judiciaire ou de la procédure extrajudiciaire d'identification des personnes décédées — `JORFTEXT000033659472`
+- Décret n° 2016-1788 du 19 décembre 2016 relatif à la transmission de données de cession des médicaments utilisés en médecine vétérinaire comportant une ou plusieurs substances antibiotiques — `JORFTEXT000033659554`
+- Décret n° 2016-1789 du 19 décembre 2016 relatif aux aides animales relevant de la politique agricole commune — `JORFTEXT000033659565`
+- Décret n° 2016-1790 du 19 décembre 2016 relatif aux régimes de déclaration et d'autorisation préalable de mise en location — `JORFTEXT000033659587`
+- Décret n° 2016-1791 du 19 décembre 2016 aménageant l'aide à la continuité territoriale en cas d'obsèques — `JORFTEXT000033659650`
+- Décret n° 2016-1772 du 20 décembre 2016 portant création d'un service à compétence nationale dénommé « groupement interministériel de contrôle » — `JORFTEXT000033658686`
+- Décret n° 2016-1780 du 20 décembre 2016 relatif aux attributions déléguées au secrétaire d'Etat chargé du développement et de la francophonie — `JORFTEXT000033658821`
+- Décret n° 2016-1792 du 20 décembre 2016 relatif à la complicité des contraventions du code de l'environnement — `JORFTEXT000033664627`
+- Décret n° 2016-1795 du 20 décembre 2016 relatif aux conventions passées entre les membres des professions vétérinaires ou pharmaceutiques et les entreprises visées à l'article L. 5142-1 du code de la santé publique — `JORFTEXT000033664997`
+- Décret n° 2016-1797 du 20 décembre 2016 relatif aux modalités d'approbation par consultation des salariés de certains accords d'entreprise — `JORFTEXT000033665160`
+- Décret n° 2016-1798 du 20 décembre 2016 modifiant le décret n° 87-1099 du 30 décembre 1987 portant statut particulier du cadre d'emplois des attachés territoriaux — `JORFTEXT000033665668`
+- Décret n° 2016-1799 du 20 décembre 2016 modifiant le décret n° 87-1100 du 30 décembre 1987 portant échelonnement indiciaire applicable aux attachés territoriaux — `JORFTEXT000033665785`
+- Décret n° 2016-1801 du 20 décembre 2016 adaptant les dispositions du code rural et de la pêche maritime relatives à l'Agence de services et de paiement aux dispositions du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique — `JORFTEXT000033665845`
+- Décret n° 2016-1803 du 20 décembre 2016 relatif à la date et aux modalités complémentaires de transfert définitif des services ou parties de services des centres de ressources, d'expertise et de performance sportive qui participent à l'exercice des compétences transférées aux régions par la loi n° 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République — `JORFTEXT000033666086`
+- Décret n° 2016-1793 du 21 décembre 2016 relatif à la désignation par le service TRACFIN des personnes ou opérations présentant un risque important de blanchiment et de financement du terrorisme — `JORFTEXT000033664854`
+- Décret n° 2016-1794 du 21 décembre 2016 pris en application du deuxième alinéa du VII de l'article 885-0 V bis du code général des impôts — `JORFTEXT000033664873`
+- Décret n° 2016-1796 du 21 décembre 2016 relatif à la mutualisation des pensions de réversion ayant un faible montant — `JORFTEXT000033665007`
+- Décret n° 2016-1800 du 21 décembre 2016 relatif à l'obligation de porter un casque pour les conducteurs et les passagers de cycle âgés de moins de douze ans — `JORFTEXT000033665805`
+- Décret n° 2016-1802 du 21 décembre 2016 relatif au programme d'aide national au secteur de l'apiculture — `JORFTEXT000033665904`
+- Décret n° 2016-1806 du 21 décembre 2016 relatif aux informations fiscales communiquées à l'Agence nationale pour la garantie des droits des mineurs — `JORFTEXT000033670549`
+- Décret n° 2016-1807 du 21 décembre 2016 modifiant le décret n° 2012-103 relatif à l'utilisation des ressources issues de la taxe instituée par l'article 1519 B du code général des impôts — `JORFTEXT000033670563`
+- Décret n° 2016-1810 du 21 décembre 2016 portant fixation pour l'année 2016 du taux des abattements des bases d'impositions directes locales dont bénéficie La Poste au titre de sa mission d'aménagement du territoire — `JORFTEXT000033670757`
+- Décret n° 2016-1813 du 21 décembre 2016 relatif à l'obligation de signalement des structures sociales et médico-sociales — `JORFTEXT000033670880`
+- Décret n° 2016-1814 du 21 décembre 2016 relatif aux principes généraux de la tarification, au forfait global de soins, au forfait global dépendance et aux tarifs journaliers des établissements hébergeant des personnes âgées dépendantes relevant du I et du II de l'article L. 313-12 du code de l'action sociale et des familles — `JORFTEXT000033670895`
+- Décret n° 2016-1815 du 21 décembre 2016 modifiant les dispositions financières applicables aux établissements et services sociaux et médico-sociaux mentionnés au I de l'article L. 312-1 du code de l'action sociale et des familles — `JORFTEXT000033674725`
+- Décret n° 2016-1816 du 21 décembre 2016 relatif aux enquêtes administratives préalables prévues à l'article L. 2381-1 du code de la défense — `JORFTEXT000033675031`
+- Décret n° 2016-1820 du 21 décembre 2016 modifiant le titre II du livre V du code rural et de la pêche maritime relatif aux sociétés coopératives agricoles — `JORFTEXT000033675339`
+- Décret n° 2016-1821 du 21 décembre 2016 relatif aux constructions à énergie positive et à haute performance environnementale sous maîtrise d'ouvrage de l'Etat, de ses établissements publics ou des collectivités territoriales — `JORFTEXT000033675388`
+- Décret n° 2016-1822 du 21 décembre 2016 fixant le contenu de la fiche synthétique de la copropriété prévue par l'article 8-2 de la loi du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis — `JORFTEXT000033675402`
+- Décret n° 2016-1824 du 21 décembre 2016 modifiant le décret n° 2016-1640 du 30 novembre 2016 fixant le montant de la contribution financière des départements au fonctionnement du groupement d'intérêt public « Enfance en danger » au titre de l'année 2016 — `JORFTEXT000033675500`
+- Décret n° 2016-1825 du 21 décembre 2016 portant modification du décret n° 2006-1019 du 11 août 2006 portant attribution d'une indemnité de performance en faveur des secrétaires généraux et des directeurs d'administrations centrales — `JORFTEXT000033675511`
+- Décret n° 2016-1826 du 21 décembre 2016 relatif aux modalités de déclaration de l'engagement associatif bénévole dans le cadre du compte d'engagement citoyen — `JORFTEXT000033675522`
+- Décret n° 2016-1804 du 22 décembre 2016 relatif à la direction générale de l'administration et de la fonction publique et à la politique de ressources humaines dans la fonction publique — `JORFTEXT000033670465`
+- Décret n° 2016-1805 du 22 décembre 2016 modifiant le décret n° 2003-1164 du 8 décembre 2003 portant création du comité interministériel de lutte contre le racisme et l'antisémitisme — `JORFTEXT000033670521`
+- Décret n° 2016-1811 du 22 décembre 2016 relatif à l'accès à un compte de paiement assorti de prestations de base — `JORFTEXT000033670766`
+- Décret n° 2016-1817 du 22 décembre 2016 relatif aux élections aux conseils de l'ordre des avocats et au Conseil national des barreaux — `JORFTEXT000033675081`
+- Décret n° 2016-1818 du 22 décembre 2016 portant relèvement du salaire minimum de croissance — `JORFTEXT000033675194`
+- Décret n° 2016-1819 du 22 décembre 2016 relatif à l'élection du Président de la République — `JORFTEXT000033675208`
+- Décret n° 2016-1829 du 22 décembre 2016 relatif à certaines exceptions à l'application du droit des usagers de saisir l'administration par voie électronique et modifiant le décret n° 2015-1405 du 5 novembre 2015 — `JORFTEXT000033680914`
+- Décret n° 2016-1831 du 22 décembre 2016 relatif aux zones d'exploitation des navires de pêche immatriculés au registre international français — `JORFTEXT000033681011`
+- Décret n° 2016-1833 du 22 décembre 2016 modifiant le décret n° 2005-36 du 17 janvier 2005 portant création du service historique de la défense — `JORFTEXT000033681270`
+- Décret n° 2016-1834 du 22 décembre 2016 relatif à l'organisation, aux missions, à la composition et au fonctionnement du Conseil d'orientation des conditions de travail et des comités régionaux — `JORFTEXT000033681392`
+- Décret n° 2016-1838 du 22 décembre 2016 modifiant le décret n° 72-770 du 17 août 1972 et relatif à l'établissement public d'aménagement EPAMARNE — `JORFTEXT000033681727`
+- Décret n° 2016-1839 du 22 décembre 2016 fixant pour les années 2014 et 2016 la quote-part des ressources du budget de la Polynésie française destinée à alimenter le fonds intercommunal de péréquation — `JORFTEXT000033681793`
+- Décret n° 2016-1830 du 23 décembre 2016 modifiant le décret n° 2005-297 du 31 mars 2005 relatif à l'allocation de responsabilité et de résultats allouée à certains personnels des services du Premier ministre — `JORFTEXT000033680942`
+- Décret n° 2016-1835 du 23 décembre 2016 modifiant le décret n° 48-1366 du 27 août 1948 déterminant les indemnités diverses susceptibles d'être payées au titre de la solde aux militaires des armées de terre, de mer et de l'air — `JORFTEXT000033681431`
+- Décret n° 2016-1836 du 23 décembre 2016 modifiant le décret n° 98-1059 du 24 novembre 1998 relatif à l'attribution d'une indemnité spéciale aux volontaires dans les armées servant dans la gendarmerie nationale — `JORFTEXT000033681445`
+- Décret n° 2016-1837 du 23 décembre 2016 modifiant le décret n° 2002-187 du 14 février 2002 portant création d'une allocation de mission judiciaire de la gendarmerie nationale — `JORFTEXT000033681459`
+- Décret n° 2016-1840 du 23 décembre 2016 relatif au recyclage et au traitement des déchets issus des bateaux et navires de plaisance ou de sport — `JORFTEXT000033691469`
+- Décret n° 2016-1841 du 23 décembre 2016 précisant les modalités de recouvrement de la taxe sur les installations nucléaires de base et des taxes et contributions additionnelles à cette taxe et fixant les coefficients multiplicateurs de la taxe additionnelle « recherche » — `JORFTEXT000033691481`
+- Décret n° 2016-1843 du 23 décembre 2016 abrogeant le IV de l'article 6 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 — `JORFTEXT000033691738`
+- Décret n° 2016-1844 du 23 décembre 2016 relatif aux délégations de signature à la Banque de France — `JORFTEXT000033691746`
+- Décret n° 2016-1846 du 23 décembre 2016 fixant le montant des versements dus aux régimes de sécurité sociale par le Fonds de solidarité vieillesse en application du III de l'article L. 135-2 du code de la sécurité sociale — `JORFTEXT000033691780`
+- Décret n° 2016-1847 du 23 décembre 2016 autorisant la création de traitements automatisés de données à caractère personnel relatifs à la carte mobilité inclusion — `JORFTEXT000033691828`
+- Décret n° 2016-1848 du 23 décembre 2016 relatif à la formation des professionnels qui mettent un appareil de bronzage à disposition du public ou qui participent à cette mise à disposition — `JORFTEXT000033691846`
+- Décret n° 2016-1849 du 23 décembre 2016 relatif à la carte mobilité inclusion pris en application de l'article 107 de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique et en application de l'article 2 de la loi n° 93-1419 du 31 décembre 1993 relative à l'Imprimerie nationale — `JORFTEXT000033691882`
+- Décret n° 2016-1850 du 23 décembre 2016 relatif à l'insertion par l'activité économique des personnes détenues — `JORFTEXT000033692098`
+- Décret n° 2016-1851 du 23 décembre 2016 relatif à la désignation des huissiers de justice et des commissaires-priseurs judiciaires dans certaines procédures relatives aux entreprises en difficulté et modifiant le code de commerce — `JORFTEXT000033692110`
+- Décret n° 2016-1852 du 23 décembre 2016 modifiant le décret n° 2014-1162 du 9 octobre 2014 relatif à la création de la « Plate-forme nationale des interceptions judiciaires » — `JORFTEXT000033692595`
+- Décret n° 2016-1853 du 23 décembre 2016 relatif à l'implantation de structures d'insertion par l'activité économique en milieu pénitentiaire permettant l'accès des personnes détenues à l'insertion par l'activité économique — `JORFTEXT000033692603`
+- Décret n° 2016-1855 du 23 décembre 2016 relatif au parcours contractualisé d'accompagnement vers l'emploi et l'autonomie et à la garantie jeunes — `JORFTEXT000033692654`
+- Décret n° 2016-1856 du 23 décembre 2016 portant fixation du taux de la cotisation obligatoire versée par les collectivités territoriales et leurs établissements publics pour la formation des bénéficiaires des contrats d'accompagnement dans l'emploi — `JORFTEXT000033692688`
+- Décret n° 2016-1857 du 23 décembre 2016 fixant les plafonds et les montants maximum garantis par l'association pour la gestion du régime d'assurance des créances des salariés pour les salariés relevant du code du travail applicable à Mayotte — `JORFTEXT000033692704`
+- Décret n° 2016-1859 du 23 décembre 2016 modifiant l'article R. 40-29 du code de procédure pénale et relatif aux destinataires du traitement d'antécédents judiciaires — `JORFTEXT000033692827`
+- Décret n° 2016-1860 du 23 décembre 2016 relatif à la mise en œuvre de traitements de données à caractère personnel provenant des caméras individuelles des agents de la police nationale et des militaires de la gendarmerie nationale — `JORFTEXT000033692847`
+- Décret n° 2016-1863 du 23 décembre 2016 pris pour l'application de l'article 82 de la loi n° 2013-1203 du 23 décembre 2013 de financement de la sécurité sociale pour 2014 — `JORFTEXT000033693314`
+- Décret n° 2016-1864 du 23 décembre 2016 relatif à la mise en œuvre de la conditionnalité des aides de la politique agricole commune — `JORFTEXT000033693328`
+- Décret n° 2016-1865 du 23 décembre 2016 relatif à l'Etablissement public foncier et d'aménagement de la Guyane — `JORFTEXT000033693467`
+- Décret n° 2016-1866 du 23 décembre 2016 relatif au délai au-delà duquel un demandeur reconnu prioritaire au titre du droit au logement opposable peut faire un recours devant la juridiction administrative en l'absence de proposition adaptée dans les départements comportant au moins une agglomération, ou une partie d'une agglomération, de plus de 300 000 habitants — `JORFTEXT000033693543`
+- Décret n° 2016-1842 du 26 décembre 2016 relatif à l'Agence française pour la biodiversité — `JORFTEXT000033691496`
+- Décret n° 2016-1869 du 26 décembre 2016 fixant le régime indemnitaire applicable aux corps techniques de la direction générale de l'aviation civile — `JORFTEXT000033702339`
+- Décret n° 2016-1870 du 26 décembre 2016 relatif au service universel des communications électroniques — `JORFTEXT000033702687`
+- Décret n° 2016-1871 du 26 décembre 2016 relatif au traitement de données à caractère personnel dénommé « système national des données de santé » — `JORFTEXT000033702840`
+- Décret n° 2016-1872 du 26 décembre 2016 modifiant le décret n° 2005-1309 du 20 octobre 2005 pris pour l'application de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés — `JORFTEXT000033702868`
+- Décret n° 2016-1873 du 26 décembre 2016 fixant le cahier des charges et la procédure de labellisation des maisons départementales de l'autonomie — `JORFTEXT000033702929`
+- Décret n° 2016-1874 du 26 décembre 2016 modifiant le décret n° 50-1258 du 6 octobre 1950 fixant à compter du 1er janvier 1950 le régime de solde et d'indemnités des militaires entretenus au compte du budget de la France outre-mer dans les départements de la Guadeloupe, de la Guyane française, de la Martinique et de La Réunion — `JORFTEXT000033703093`
+- Décret n° 2016-1875 du 26 décembre 2016 relatif à la compétence territoriale des huissiers de justice — `JORFTEXT000033703135`
+- Décret n° 2016-1878 du 26 décembre 2016 relatif aux dates et aux modalités de transfert définitif des services ou parties de services de l'Etat chargés des compétences transférées aux régions par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale — `JORFTEXT000033703495`
+- Décret n° 2016-1879 du 26 décembre 2016 pris en application de l'article L. 1251-50 du code du travail et relatif au montant minimum de la garantie financière des entreprises de travail temporaire — `JORFTEXT000033703510`
+- Décret n° 2016-1880 du 26 décembre 2016 modifiant le décret n° 92-364 du 1er avril 1992 portant statut particulier du cadre d'emplois des conseillers territoriaux des activités physiques et sportives — `JORFTEXT000033703530`
+- Décret n° 2016-1881 du 26 décembre 2016 modifiant le décret n° 2007-767 du 9 mai 2007 portant statut particulier du corps des attachés d'administrations parisiennes — `JORFTEXT000033703576`
+- Décret n° 2016-1882 du 26 décembre 2016 modifiant le décret n° 92-366 du 1er avril 1992 portant échelonnement indiciaire applicable aux conseillers territoriaux des activités physiques et sportives — `JORFTEXT000033703677`
+- Décret n° 2016-1883 du 26 décembre 2016 fixant l'échelonnement indiciaire applicable au corps des attachés d'administrations parisiennes — `JORFTEXT000033703688`
+- Décret n° 2016-1884 du 26 décembre 2016 relatif aux conditions de réalisation et de financement d'opérations immobilières par les offices publics de l'habitat et les sociétés d'habitations à loyer modéré financées par des prêts garantis par les collectivités territoriales et leurs groupements, destinées aux unités de gendarmerie nationale, aux forces de police nationale, aux services départementaux d'incendie et de secours et aux services pénitentiaires — `JORFTEXT000033703701`
+- Décret n° 2016-1885 du 26 décembre 2016 relatif aux commissions de la forêt et du bois pour les collectivités d'outre-mer et modifiant certaines dispositions du code forestier — `JORFTEXT000033703833`
+- Décret n° 2016-1886 du 26 décembre 2016 précisant les modalités d'application de l'article L. 112-1-1 du code rural et de la pêche maritime relatif à la réduction substantielle des surfaces affectées à des productions bénéficiant d'une appellation d'origine protégée et à l'atteinte substantielle aux conditions de production de l'appellation — `JORFTEXT000033703863`
+- Décret du 27 décembre 2016 portant déclassement de la catégorie des autoroutes, dans le département du Rhône, de sections des autoroutes A 6 et A 7 traversant l'agglomération lyonnaise — `JORFTEXT000033718834`
+- Décret n° 2016-1876 du 27 décembre 2016 portant diverses dispositions relatives à l'aide juridique — `JORFTEXT000033703200`
+- Décret n° 2016-1889 du 27 décembre 2016 modifiant le décret n° 2012-1511 du 28 décembre 2012 portant organisation de l'administration centrale du ministère des affaires étrangères — `JORFTEXT000033718004`
+- Décret n° 2016-1890 du 27 décembre 2016 portant diverses dispositions d'adaptation et de simplification dans le domaine de la prévention et de la gestion des déchets — `JORFTEXT000033718058`
+- Décret n° 2016-1891 du 27 décembre 2016 relatif au programme national visant à la réduction de l'usage des pesticides dans l'agriculture — `JORFTEXT000033718119`
+- Décret n° 2016-1892 du 27 décembre 2016 relatif au versement et à la gestion du complément individuel temporaire susceptible d'être attribué aux ingénieurs du contrôle de la navigation aérienne — `JORFTEXT000033718127`
+- Décret n° 2016-1894 du 27 décembre 2016 relatif à l'organisation et au fonctionnement des chambres de commerce et d'industrie — `JORFTEXT000033718955`
+- Décret n° 2016-1896 du 27 décembre 2016 portant diverses dispositions relatives aux mandataires judiciaires à la protection des majeurs — `JORFTEXT000033719191`
+- Décret n° 2016-1897 du 27 décembre 2016 relatif au Conseil supérieur de la fonction publique hospitalière et supprimant l'Observatoire national des emplois et des métiers de la fonction publique hospitalière — `JORFTEXT000033719233`
+- Décret n° 2016-1898 du 27 décembre 2016 portant diverses dispositions relatives aux mandataires judiciaires à la protection des majeurs — `JORFTEXT000033719255`
+- Décret n° 2016-1899 du 27 décembre 2016 relatif à la mise en œuvre du dispositif d'emploi accompagné et au financement du compte personnel de formation des travailleurs handicapés — `JORFTEXT000033719277`
+- Décret n° 2016-1900 du 27 décembre 2016 relatif aux conditions d'élaboration des guides des stratégies diagnostiques et thérapeutiques les plus efficientes et des listes de médicaments correspondants prévus à l'article L. 161-37 du code de la sécurité sociale — `JORFTEXT000033719297`
+- Décret n° 2016-1902 du 27 décembre 2016 relatif au transfert de l'activité, des biens, droits et obligations d'un établissement d'hébergement pour personnes âgées dépendantes relevant de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000033719470`
+- Décret n° 2016-1905 du 27 décembre 2016 portant dispositions statutaires relatives à la magistrature pris en application de la loi organique n° 2016-1090 du 8 août 2016 — `JORFTEXT000033723382`
+- Décret n° 2016-1908 du 27 décembre 2016 relatif à la modernisation de la médecine du travail — `JORFTEXT000033723789`
+- Décret n° 2016-1910 du 27 décembre 2016 pris pour l'application de l'article L. 1611-10 du code général des collectivités territoriales — `JORFTEXT000033724043`
+- Décret n° 2016-1911 du 27 décembre 2016 modifiant le décret n° 2010-791 du 12 juillet 2010 instituant la nouvelle bonification indiciaire pour les fonctionnaires du ministère de l'intérieur occupant certains postes relevant de la gendarmerie nationale — `JORFTEXT000033724063`
+- Décret n° 2016-1913 du 27 décembre 2016 relatif au cahier des charges technique des dispositifs d'authentification unitaire des contenants de vins et de boissons spiritueuses bénéficiant d'une appellation d'origine — `JORFTEXT000033724149`
+- Décret n° 2016-1914 du 27 décembre 2016 modifiant le décret n° 2005-240 du 14 mars 2005 relatif aux comptes du syndicat des copropriétaires — `JORFTEXT000033724160`
+- Décret n° 2016-1915 du 27 décembre 2016 portant dissolution de l'Etablissement public d'aménagement de la Plaine de France et transfert de ses droits et obligations à l'Etablissement public Grand Paris Aménagement — `JORFTEXT000033724174`
+- Décret n° 2016-1916 du 27 décembre 2016 modifiant diverses dispositions de nature indemnitaire et le décret n° 2014-513 du 20 mai 2014 portant création d'un régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel dans la fonction publique de l'Etat — `JORFTEXT000033724374`
+- Décret n° 2016-1893 du 28 décembre 2016 relatif aux dispositions du livre Ier, du livre IV, à l'exception de son titre IV, ainsi que des chapitres Ier et IV des titres Ier à IX du livre VII de la cinquième partie réglementaire du code des transports, et portant diverses mesures d'adaptation relatives à l'outre-mer — `JORFTEXT000033740739`
+- Décret n° 2016-1895 du 28 décembre 2016 relatif aux activités de services à la personne — `JORFTEXT000033719045`
+- Décret n° 2016-1901 du 28 décembre 2016 relatif aux bourses accordées aux étudiants inscrits dans les instituts et écoles de formation de certaines professions de santé — `JORFTEXT000033719306`
+- Décret n° 2016-1903 du 28 décembre 2016 relatif à la partie réglementaire du code des pensions militaires d'invalidité et des victimes de guerre — `JORFTEXT000033719487`
+- Décret n° 2016-1904 du 28 décembre 2016 modifiant l'article D. 321-1 du code des pensions militaires d'invalidité et des victimes de guerre — `JORFTEXT000033723254`
+- Décret n° 2016-1906 du 28 décembre 2016 relatif à la procédure d'homologation judiciaire des conventions parentales prévue à l'article 373-2-7 du code civil — `JORFTEXT000033723509`
+- Décret n° 2016-1907 du 28 décembre 2016 relatif au divorce prévu à l'article 229-1 du code civil et à diverses dispositions en matière successorale — `JORFTEXT000033723532`
+- Décret n° 2016-1909 du 28 décembre 2016 relatif aux accords de préservation ou de développement de l'emploi mentionnés à l'article L. 2254-2 et suivants du code du travail et au parcours d'accompagnement personnalisé — `JORFTEXT000033724021`
+- Décret n° 2016-1912 du 28 décembre 2016 portant modification des limites territoriales de cantons, d'arrondissements, de départements et de régions dans la Marne et l'Aisne — `JORFTEXT000033724076`
+- Décret n° 2016-1921 du 28 décembre 2016 relatif à l'obligation de transmission de la déclaration d'intérêts mentionnée aux articles L. 120-9 et L. 220-6 du code des juridictions financières — `JORFTEXT000033734697`
+- Décret n° 2016-1922 du 28 décembre 2016 relatif à la publication en ligne des documents administratifs — `JORFTEXT000033734710`
+- Décret n° 2016-1924 du 28 décembre 2016 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France — `JORFTEXT000033734794`
+- Décret n° 2016-1925 du 28 décembre 2016 relatif au suivi en service des appareils à pression — `JORFTEXT000033734813`
+- Décret n° 2016-1926 du 28 décembre 2016 relatif aux modalités temporaires d'accès aux corps des secrétaires d'administration et de contrôle du développement durable et des ingénieurs des travaux publics de l'Etat — `JORFTEXT000033734918`
+- Décret n° 2016-1927 du 28 décembre 2016 fixant les conditions dans lesquelles est acquittée l'obligation de capacité de transport établie par l'article L. 631-1 du code de l'énergie — `JORFTEXT000033734931`
+- Décret n° 2016-1928 du 28 décembre 2016 portant modification du décret n° 2015-1087 du 28 août 2015 portant régime indemnitaire spécifique en faveur des personnels exerçant dans les écoles ou établissements relevant des programmes « Réseau d'éducation prioritaire renforcé » et « Réseau d'éducation prioritaire » — `JORFTEXT000033735123`
+- Décret n° 2016-1929 du 28 décembre 2016 portant modification du décret n° 2015-1088 du 28 août 2015 modifiant le décret n° 2002-828 du 3 mai 2002 relatif à la nouvelle bonification indiciaire au titre de la mise en œuvre de la politique de la ville dans les services du ministère de l'éducation nationale — `JORFTEXT000033735130`
+- Décret n° 2016-1930 du 28 décembre 2016 portant simplification des formalités préalables relatives à des traitements à finalité statistique ou de recherche — `JORFTEXT000033735139`
+- Décret n° 2016-1931 du 28 décembre 2016 modifiant le décret n° 2004-384 du 29 avril 2004 instituant la nouvelle bonification indiciaire en faveur des personnels exerçant des fonctions de responsabilité supérieure dans les services centraux, les services à compétence nationale et les services déconcentrés du ministère de l'économie, des finances et de l'industrie — `JORFTEXT000033735162`
+- Décret n° 2016-1932 du 28 décembre 2016 relatif au taux des cotisations d'assurance maladie du régime général et de divers régimes de sécurité sociale — `JORFTEXT000033735173`
+- Décret n° 2016-1933 du 28 décembre 2016 modifiant l'annexe II au décret n° 2007-1665 du 26 novembre 2007 relatif à l'organisation des services déconcentrés de la direction générale des douanes et droits indirects — `JORFTEXT000033735206`
+- Décret n° 2016-1934 du 28 décembre 2016 modifiant le décret n° 63-1104 du 30 octobre 1963 relatif au régime d'allocations viagères des gérants de débits de tabac — `JORFTEXT000033735217`
+- Décret n° 2016-1935 du 28 décembre 2016 fixant le taux de la redevance due par les opérateurs agréés de paris hippiques en ligne — `JORFTEXT000033735223`
+- Décret n° 2016-1939 du 28 décembre 2016 relatif à la déclaration publique d'intérêts prévue à l'article L. 1451-1 du code de la santé publique et à la transparence des avantages accordés par les entreprises produisant ou commercialisant des produits à finalité sanitaire et cosmétique destinés à l'homme — `JORFTEXT000033735450`
+- Décret n° 2016-1940 du 28 décembre 2016 relatif aux dispositifs d'appartements de coordination thérapeutique « Un chez-soi d'abord » — `JORFTEXT000033735512`
+- Décret n° 2016-1941 du 28 décembre 2016 portant attribution d'une aide exceptionnelle de fin d'année spécifique à Mayotte destinée aux bénéficiaires du revenu de solidarité active et aux bénéficiaires de l'allocation de solidarité spécifique — `JORFTEXT000033735537`
+- Décret n° 2016-1942 du 28 décembre 2016 fixant le taux de la contribution due au fonds pour l'emploi hospitalier par les établissements énumérés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000033735557`
+- Décret n° 2016-1946 du 28 décembre 2016 relatif à la protection de données à caractère personnel de militaires prévue à l'article L. 4123-9-1 du code de la défense — `JORFTEXT000033735943`
+- Décret n° 2016-1947 du 28 décembre 2016 relatif au compte de commerce « Approvisionnement de l'Etat et des forces armées en produits pétroliers, biens et services complémentaires » — `JORFTEXT000033735961`
+- Décret n° 2016-1948 du 28 décembre 2016 relatif à la déontologie et à la discipline des conseillers prud'hommes — `JORFTEXT000033735985`
+- Décret n° 2016-1949 du 28 décembre 2016 modifiant le décret n° 99-528 du 25 juin 1999 relatif aux garanties collectives en matière de prévoyance complémentaire et de retraite supplémentaire des agents de droit public de l'opérateur France Travail — `JORFTEXT000033736015`
+- Décret n° 2016-1950 du 28 décembre 2016 relatif aux traitements de données à caractère personnel liés au compte personnel d'activité — `JORFTEXT000033736069`
+- Décret n° 2016-1951 du 28 décembre 2016 relatif au parcours contractualisé d'accompagnement vers l'emploi et l'autonomie et à la garantie jeunes à Mayotte — `JORFTEXT000033736109`
+- Décret n° 2016-1952 du 28 décembre 2016 modifiant le décret n° 2016-40 du 25 janvier 2016 instituant une aide à l'embauche dans les petites et moyennes entreprises — `JORFTEXT000033736140`
+- Décret n° 2016-1953 du 28 décembre 2016 modifiant le décret n° 2016-1122 du 11 août 2016 instituant une aide à l'embauche dans les petites et moyennes entreprises établies à Mayotte — `JORFTEXT000033736148`
+- Décret n° 2016-1954 du 28 décembre 2016 précisant les modalités de mise en œuvre des traitements automatisés de données à caractère personnel relatives au non-respect des dispositions des conditions générales de vente ou du règlement intérieur concernant la sécurité des manifestations sportives à but lucratif — `JORFTEXT000033736211`
+- Décret n° 2016-1955 du 28 décembre 2016 portant application des dispositions des articles L. 121-3 et L. 130-9 du code de la route — `JORFTEXT000033736222`
+- Décret n° 2016-1956 du 28 décembre 2016 relatif à la partie nationale du système d'information Schengen de deuxième génération (N-SIS II) — `JORFTEXT000033736248`
+- Décret n° 2016-1957 du 28 décembre 2016 modifiant les compétences de l'Office central pour la répression de l'immigration irrégulière et de l'emploi d'étrangers sans titre et de l'office central de lutte contre le crime organisé — `JORFTEXT000033736319`
+- Décret n° 2016-1958 du 28 décembre 2016 relatif à la fixation du taux des primes d'alimentation des compagnies républicaines de sécurité et des structures de formation de la police nationale — `JORFTEXT000033736337`
+- Décret n° 2016-1961 du 28 décembre 2016 fixant pour les années 2016 à 2018 les modalités de financement du régime de retraite complémentaire obligatoire pour les non-salariés agricoles — `JORFTEXT000033736444`
+- Décret n° 2016-1962 du 28 décembre 2016 relatif aux dons de denrées alimentaires entre un commerce de détail alimentaire et une association d'aide alimentaire habilitée en application de l'article L. 230-6 du code rural et de la pêche maritime — `JORFTEXT000033736460`
+- Décret n° 2016-1963 du 28 décembre 2016 modifiant le décret n° 2015-871 du 16 juillet 2015 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000033736474`
+- Décret n° 2016-1964 du 28 décembre 2016 relatif à la révision des sociétés coopératives de production d'habitations à loyer modéré — `JORFTEXT000033736583`
+- Décret n° 2016-1965 du 28 décembre 2016 relatif aux modalités de réalisation du diagnostic technique global des immeubles à destination partielle ou totale d'habitation relevant du statut de la copropriété — `JORFTEXT000033736598`
+- Décret n° 2016-1966 du 28 décembre 2016 organisant la transmission d'informations sous forme anonyme aux observatoires départementaux de la protection de l'enfance et à l'Observatoire national de la protection de l'enfance — `JORFTEXT000033736636`
+- Décret n° 2016-1970 du 28 décembre 2016 relatif au compte d'engagement citoyen du compte personnel d'activité — `JORFTEXT000033736787`
+- Décret n° 2016-1971 du 28 décembre 2016 précisant les caractéristiques du formulaire unique de demande de subvention des associations — `JORFTEXT000033736810`
+- Décret n° 2016-1972 du 28 décembre 2016 modifiant le décret n° 2008-1311 du 11 décembre 2008 relatif à l'attribution d'une prime spécifique de fonctions aux agents exerçant les fonctions de délégué du préfet dans les quartiers de la politique de la ville — `JORFTEXT000033736829`
+- Décret n° 2016-1936 du 29 décembre 2016 relatif à l'émission des valeurs du Trésor — `JORFTEXT000033735234`
+- Décret n° 2016-1937 du 29 décembre 2016 portant répartition des crédits et découverts autorisés par la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 — `JORFTEXT000033735246`
+- Décret n° 2016-1938 du 29 décembre 2016 portant répartition des crédits ouverts et annulés par la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 — `JORFTEXT000033735258`
+- Décret n° 2016-1959 du 29 décembre 2016 portant suppression des arrondissements de Châteaubriant et d'Ancenis et création de l'arrondissement de Châteaubriant-Ancenis (département de la Loire-Atlantique) — `JORFTEXT000033736348`
+- Décret n° 2016-1960 du 29 décembre 2016 fixant la liste des intempéries exceptionnelles ouvrant droit aux attributions du fonds de compensation pour la TVA l'année de la dépense — `JORFTEXT000033736358`
+- Décret n° 2016-1978 du 30 décembre 2016 relatif aux modalités d'entrée et de sortie de flotte des navires de pêche professionnelle et modifiant la composition du Comité national des pêches maritimes et des élevages marins — `JORFTEXT000033748269`
+- Décret n° 2016-1979 du 30 décembre 2016 relatif au surclassement de catégorie de marins en tant que président des comités des pêches maritimes et des élevages marins et des comités de la conchyliculture — `JORFTEXT000033748378`
+- Décret n° 2016-1980 du 30 décembre 2016 relatif aux aides à l'achat ou à la location des véhicules peu polluants — `JORFTEXT000033748388`
+- Décret n° 2016-1981 du 30 décembre 2016 relatif à la commission régionale des pêches maritimes et de l'aquaculture marine et à la commission consultative de la gestion de la ressource halieutique — `JORFTEXT000033748429`
+- Décret n° 2016-1982 du 30 décembre 2016 portant modification de l'article D. 313-20 et abrogation des articles D. 313-34 et D. 313-36 du code de l'éducation — `JORFTEXT000033748575`
+- Décret n° 2016-1984 du 30 décembre 2016 modifiant le décret n° 2006-1795 du 23 décembre 2006 portant création d'un comptable spécialisé du domaine — `JORFTEXT000033748649`
+- Décret n° 2016-1985 du 30 décembre 2016 relatif au plafonnement du paiement en espèces des opérations de prêts sur gages corporels et des paiements effectués au moyen de monnaie électronique — `JORFTEXT000033748659`
+- Décret n° 2016-1986 du 30 décembre 2016 authentifiant les chiffres des populations de métropole, des départements d'outre-mer de la Guadeloupe, de la Guyane, de la Martinique et de La Réunion, de Saint-Barthélemy, de Saint-Martin, et de Saint-Pierre-et-Miquelon — `JORFTEXT000033748679`
+- Décret n° 2016-1987 du 30 décembre 2016 relatif aux modalités de calcul et de versement du complément de remise — `JORFTEXT000033748692`
+- Décret n° 2016-1988 du 30 décembre 2016 modifiant l'annexe II au décret n° 2007-1665 du 26 novembre 2007 relatif à l'organisation des services déconcentrés de la direction générale des douanes et droits indirects — `JORFTEXT000033748712`
+- Décret n° 2016-1989 du 30 décembre 2016 fixant les missions et les modalités de désignation des laboratoires de biologie médicale de référence — `JORFTEXT000033748978`
+- Décret n° 2016-1990 du 30 décembre 2016 relatif aux conditions de dispensation de l'activité physique adaptée prescrite par le médecin traitant à des patients atteints d'une affection de longue durée — `JORFTEXT000033748987`
+- Décret n° 2016-1991 du 30 décembre 2016 relatif au régime invalidité-décès des notaires — `JORFTEXT000033749010`
+- Décret n° 2016-1992 du 30 décembre 2016 fixant les conditions de reclassement des agents contractuels pyrotechniciens en ouvriers de l'Etat — `JORFTEXT000033749098`
+- Décret n° 2016-1993 du 30 décembre 2016 fixant la liste des professions ouvertes au recrutement en qualité d'ouvrier de l'Etat du ministère de la défense — `JORFTEXT000033749122`
+- Décret n° 2016-1994 du 30 décembre 2016 relatif à certains éléments de rémunération des personnels à statut ouvrier relevant du ministère de la défense — `JORFTEXT000033749127`
+- Décret n° 2016-1995 du 30 décembre 2016 relatif à la rémunération des personnels à statut ouvrier relevant du ministère de la défense — `JORFTEXT000033749169`
+- Décret n° 2016-1996 du 30 décembre 2016 modifiant le ressort de certaines juridictions à la suite de la création de communes nouvelles — `JORFTEXT000033749306`
+- Décret n° 2016-1997 du 30 décembre 2016 relatif au compte personnel de formation des salariés de droit privé employés dans les collectivités territoriales — `JORFTEXT000033749360`
+- Décret n° 2016-1998 du 30 décembre 2016 fixant la liste des collectivités territoriales autorisées à participer aux expérimentations prévues aux articles 76 et 77 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels — `JORFTEXT000033749370`
+- Décret n° 2016-1999 du 30 décembre 2016 relatif à la mise en œuvre du compte personnel d'activité pour les travailleurs indépendants, les membres des professions libérales et des professions non salariées, leurs conjoints collaborateurs et les artistes auteurs — `JORFTEXT000033749382`
+- Décret n° 2016-2001 du 30 décembre 2016 modifiant plusieurs décrets relatifs aux sapeurs-pompiers professionnels — `JORFTEXT000033749475`
+- Décret n° 2016-2002 du 30 décembre 2016 portant statut particulier du cadre d'emplois de conception et de direction des sapeurs-pompiers professionnels — `JORFTEXT000033758808`
+- Décret n° 2016-2003 du 30 décembre 2016 relatif à l'emploi de directeur départemental, directeur départemental adjoint et sous-directeur des services d'incendie et de secours — `JORFTEXT000033758909`
+- Décret n° 2016-2004 du 30 décembre 2016 modifiant certaines dispositions du code général des collectivités territoriales relatives aux services départementaux d'incendie et de secours — `JORFTEXT000033758957`
+- Décret n° 2016-2005 du 30 décembre 2016 portant échelonnement indiciaire applicable au cadre d'emplois de conception et de direction des sapeurs-pompiers professionnels — `JORFTEXT000033758969`
+- Décret n° 2016-2006 du 30 décembre 2016 portant échelonnement indiciaire applicable aux emplois de directeur et directeur adjoint des services départementaux d'incendie et de secours — `JORFTEXT000033758981`
+- Décret n° 2016-2007 du 30 décembre 2016 portant échelonnement indiciaire applicable au cadre d'emplois des capitaines, commandants et lieutenants-colonels de sapeurs-pompiers professionnels — `JORFTEXT000033758997`
+- Décret n° 2016-2008 du 30 décembre 2016 portant statut particulier du cadre d'emplois des capitaines, commandants et lieutenants-colonels de sapeurs-pompiers professionnels — `JORFTEXT000033759014`
+- Décret n° 2016-2009 du 30 décembre 2016 fixant au titre des années couvertes par la programmation du Fonds européen agricole pour le développement rural débutée en 2014 et jusqu'à son terme les modalités d'application de l'article L. 361-4 du code rural et de la pêche maritime en vue de favoriser le développement de l'assurance contre certains risques agricoles — `JORFTEXT000033759114`
+- Décret n° 2016-2010 du 30 décembre 2016 fixant les modalités de financement du régime de retraite complémentaire obligatoire des non-salariés agricoles pour les années 2016 à 2018 en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy et à Saint-Martin — `JORFTEXT000033759134`
+- Décret n° 2016-2011 du 30 décembre 2016 relatif à la certification environnementale des exploitations agricoles — `JORFTEXT000033759145`
+- Décret n° 2016-2012 du 30 décembre 2016 modifiant le décret n° 2014-625 du 16 juin 2014 fixant l'échelonnement indiciaire de certains corps et emplois du ministère de l'agriculture, de l'agroalimentaire et de la forêt — `JORFTEXT000033759155`
+- Décret n° 2016-2013 du 30 décembre 2016 relatif au transport postal des suppléments et hors-série — `JORFTEXT000033759254`
+- Décret n° 2016-2014 du 30 décembre 2016 fixant les conditions de recrutement et d'emploi des assistants d'éducation dans les établissements publics de formation régis par le code du sport — `JORFTEXT000033759613`
+
+## 2017
+
+- Décret n° 2017-2 du 4 janvier 2017 relatif à l'entrée en vigueur immédiate d'arrêtés — `JORFTEXT000033793542`
+- Décret n° 2017-11 du 5 janvier 2017 portant création d'une circonscription interdépartementale de sécurité publique dans les départements du Doubs et de la Haute-Saône — `JORFTEXT000033825714`
+- Décret n° 2017-12 du 5 janvier 2017 relatif à l'obligation de transmission de la déclaration d'intérêts mentionnée aux articles L. 131-7 et L. 231-4-1 du code de justice administrative — `JORFTEXT000033834962`
+- Décret n° 2017-13 du 5 janvier 2017 désignant une cour d'appel spécialisée pour connaître du contentieux de la tarification de l'assurance des accidents du travail — `JORFTEXT000033834975`
+- Décret n° 2017-14 du 6 janvier 2017 modifiant le décret n° 97-766 du 22 juillet 1997 modifié portant création du Conseil d'analyse économique — `JORFTEXT000033836235`
+- Décret n° 2017-15 du 6 janvier 2017 relatif à la circulation des bateaux amphibies sur le domaine public routier — `JORFTEXT000033836335`
+- Décret n° 2017-16 du 6 janvier 2017 relatif à la circulation des transports exceptionnels — `JORFTEXT000033836356`
+- Décret n° 2017-17 du 6 janvier 2017 modifiant le code des pensions civiles et militaires de retraite — `JORFTEXT000033836473`
+- Décret n° 2017-18 du 9 janvier 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033842861`
+- Décret n° 2017-19 du 9 janvier 2017 relatif aux modalités de désignation et d'habilitation des agents de la Haute Autorité pour la transparence de la vie publique autorisés à consulter le traitement automatisé dénommé « Estimer un bien » (Patrim), le fichier national des comptes bancaires (FICOBA), le fichier des contrats de capitalisation et d'assurance vie (FICOVIE) et le traitement automatisé d'informations nominatives dénommé « Base nationale des données patrimoniales » (BNDP) — `JORFTEXT000033850689`
+- Décret n° 2017-20 du 9 janvier 2017 relatif aux établissements pharmaceutiques et à l'inspection par l'Agence nationale de sécurité du médicament et des produits de santé et portant simplification de procédures mises en œuvre par cette agence — `JORFTEXT000033850698`
+- Décret n° 2017-25 du 10 janvier 2017 portant modification des règles de quorum du Conseil national des opérations funéraires — `JORFTEXT000033857738`
+- Décret n° 2017-21 du 11 janvier 2017 relatif aux obligations d'achat ou d'utilisation de véhicules à faibles émissions par les gestionnaires de flottes de véhicules, les loueurs de véhicules automobiles, les exploitants de taxis et exploitants de voitures de transport avec chauffeur — `JORFTEXT000033857481`
+- Décret n° 2017-22 du 11 janvier 2017 pris pour l'application du premier alinéa de l'article L. 224-8 du code de l'environnement définissant les critères caractérisant les véhicules à faibles émissions dont le poids total autorisé en charge excède 3,5 tonnes — `JORFTEXT000033857502`
+- Décret n° 2017-23 du 11 janvier 2017 pris pour l'application de l'article L. 224-8 du code de l'environnement définissant les critères caractérisant les autobus et autocars à faibles émissions — `JORFTEXT000033857515`
+- Décret n° 2017-24 du 11 janvier 2017 pris pour l'application des articles L. 224-7 du code de l'environnement et L. 318-1 du code de la route définissant les critères caractérisant les véhicules à faibles et très faibles niveaux d'émissions de moins de 3,5 tonnes — `JORFTEXT000033857529`
+- Décret du 12 janvier 2017 authentifiant la population des Français établis hors de France au 1er janvier 2017 — `JORFTEXT000033865838`
+- Décret n° 2017-26 du 12 janvier 2017 relatif aux infrastructures de recharge pour véhicules électriques et portant diverses mesures de transposition de la directive 2014/94/UE du Parlement européen et du Conseil du 22 octobre 2014 sur le déploiement d'une infrastructure pour carburants alternatifs — `JORFTEXT000033860620`
+- Décret n° 2017-32 du 12 janvier 2017 pris pour l'application de l'article L. 132-15-1 du code minier — `JORFTEXT000033865925`
+- Décret n° 2017-33 du 13 janvier 2017 instituant une prime d'intéressement à la performance collective dans les services de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués — `JORFTEXT000033867052`
+- Décret n° 2017-34 du 13 janvier 2017 portant création de la commission d'évaluation des innovations techniques dans le domaine de la détection et du traitement de l'amiante dans le bâtiment — `JORFTEXT000033867085`
+- Décret n° 2017-35 du 16 janvier 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033876677`
+- Décret n° 2017-36 du 16 janvier 2017 relatif à la désignation des services relevant du ministère de la justice, autorisés à recourir aux techniques mentionnées au titre V du livre VIII du code de la sécurité intérieure, pris en application de l'article L. 811-4 du code de la sécurité intérieure — `JORFTEXT000033876862`
+- Décret n° 2017-37 du 16 janvier 2017 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la justice — `JORFTEXT000033876942`
+- Décret n° 2017-40 du 16 janvier 2017 pris pour l'application des articles L. 213-37 et L. 251-13 du code du cinéma et de l'image animée et relatif à la transparence des comptes de production et d'exploitation des œuvres cinématographiques et audiovisuelles — `JORFTEXT000033888809`
+- Décret n° 2017-42 du 19 janvier 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033893258`
+- Décret n° 2017-56 du 19 janvier 2017 fixant les seuils prévus aux articles L. 42-1 et L. 44 du code des postes et des communications électroniques relatifs à l'attribution d'autorisations d'utilisation de fréquences, de ressources de numérotation et de codes à des fins expérimentales — `JORFTEXT000033897640`
+- Décret n° 2017-57 du 19 janvier 2017 instituant une aide à l'embauche des jeunes artistes diplômés — `JORFTEXT000033897755`
+- Décret n° 2017-59 du 23 janvier 2017 modifiant le décret n° 2016-1377 du 12 octobre 2016 portant création du Conseil d'orientation des politiques de jeunesse — `JORFTEXT000033909667`
+- Décret n° 2017-60 du 23 janvier 2017 instaurant une redevance pour service rendu au titre des missions de coordination et de facilitation horaires sur les aérodromes — `JORFTEXT000033912872`
+- Décret n° 2017-61 du 23 janvier 2017 relatif à la gestion budgétaire et comptable publique — `JORFTEXT000033912899`
+- Décret n° 2017-62 du 23 janvier 2017 modifiant le décret n° 2011-1600 du 21 novembre 2011 relatif au régime d'habillement du personnel militaire des armées, des services et directions du ministère de la défense et de certaines formations spécialisées de la gendarmerie nationale — `JORFTEXT000033913138`
+- Décret n° 2017-63 du 23 janvier 2017 relatif à l'appréciation de la valeur professionnelle de certains fonctionnaires territoriaux — `JORFTEXT000033913243`
+- Décret n° 2017-65 du 24 janvier 2017 relatif au rattachement des parcs nationaux à l'Office français de la biodiversité — `JORFTEXT000033922563`
+- Décret n° 2017-66 du 24 janvier 2017 modifiant le décret n° 2011-1680 du 29 novembre 2011 portant classement hiérarchique de certains grades de fonctionnaires de France Télécom et le décret n° 2013-1069 du 27 novembre 2013 portant classement hiérarchique de certains grades des personnels de France Télécom — `JORFTEXT000033922820`
+- Décret n° 2017-67 du 24 janvier 2017 modifiant le décret n° 2011-1681 du 29 novembre 2011 fixant l'échelonnement indiciaire des grades des fonctionnaires de France Télécom et le décret n° 2013-1070 du 27 novembre 2013 fixant l'échelonnement indiciaire de certains grades de France Télécom — `JORFTEXT000033922833`
+- Décret n° 2017-64 du 25 janvier 2017 relatif à l'entrée en vigueur d'un arrêté — `JORFTEXT000033922557`
+- Décret n° 2017-69 du 25 janvier 2017 abrogeant le décret du 26 janvier 2015 relatif au coordonnateur national de la réforme des services déconcentrés de l'Etat — `JORFTEXT000033926727`
+- Décret n° 2017-83 du 25 janvier 2017 relatif aux conditions dans lesquelles les titulaires du diplôme national de licence non admis en première année d'une formation de leur choix conduisant au diplôme national de master se voient proposer l'inscription dans une formation du deuxième cycle — `JORFTEXT000033927512`
+- Décret n° 2017-81 du 26 janvier 2017 relatif à l'autorisation environnementale — `JORFTEXT000033926994`
+- Décret n° 2017-82 du 26 janvier 2017 relatif à l'autorisation environnementale — `JORFTEXT000033927468`
+- Décret n° 2017-85 du 26 janvier 2017 portant modification du décret n° 82-1105 du 23 décembre 1982 relatif aux indices de la fonction publique et du décret n° 85-1148 du 24 octobre 1985 modifié relatif à la rémunération des personnels civils et militaires de l'Etat, des personnels des collectivités territoriales et des personnels des établissements publics d'hospitalisation — `JORFTEXT000033927793`
+- Décret n° 2017-87 du 26 janvier 2017 relatif au diplôme « un des meilleurs ouvriers de France » — `JORFTEXT000033935449`
+- Décret n° 2017-88 du 26 janvier 2017 relatif à l'Institut d'émission des départements d'outre-mer (IEDOM) — `JORFTEXT000033935498`
+- Décret n° 2017-89 du 26 janvier 2017 relatif à la transparence des avantages accordés par les entreprises produisant ou commercialisant des médicaments vétérinaires — `JORFTEXT000033935563`
+- Décret n° 2017-90 du 26 janvier 2017 relatif à l'Union nationale des associations agréées d'usagers du système de santé — `JORFTEXT000033935576`
+- Décret n° 2017-91 du 26 janvier 2017 relatif à la restriction de la vente, revente ou de l'utilisation des échographes destinés à l'imagerie fœtale humaine — `JORFTEXT000033935588`
+- Décret n° 2017-92 du 26 janvier 2017 pris pour l'application de l'ordonnance n° 2017-46 du 19 janvier 2017 relative à la prise en charge de la rémunération des personnels des établissements de santé mis à disposition des inspections générales interministérielles et abrogeant les dispositions relatives aux conseillers généraux des établissements de santé — `JORFTEXT000033935602`
+- Décret n° 2017-93 du 26 janvier 2017 relatif aux mandats des membres des conseils départementaux, des conseils régionaux et des chambres disciplinaires de première instance de l'ordre des infirmiers — `JORFTEXT000033935632`
+- Décret n° 2017-94 du 26 janvier 2017 portant attribution de la nouvelle bonification indiciaire à certains personnels de la fonction publique territoriale — `JORFTEXT000033935662`
+- Décret n° 2017-95 du 26 janvier 2017 autorisant la Société d'aménagement foncier et d'établissement rural de l'Ile-de-France à exercer le droit de préemption et à bénéficier de l'offre amiable avant adjudication volontaire — `JORFTEXT000033935691`
+- Décret n° 2017-100 du 27 janvier 2017 modifiant le décret n° 92-621 du 7 juillet 1992 portant diverses dispositions relatives à la protection sociale des sapeurs-pompiers volontaires en cas d'accident survenu ou de maladie contractée en service — `JORFTEXT000033936581`
+- Décret n° 2017-101 du 27 janvier 2017 modifiant le décret n° 2013-728 du 12 août 2013 portant organisation de l'administration centrale du ministère de l'intérieur et du ministère des outre-mer — `JORFTEXT000033936593`
+- Décret n° 2017-103 du 27 janvier 2017 modifiant le décret n° 96-478 du 31 mai 1996 portant règlement de la profession de géomètre expert et code des devoirs professionnels — `JORFTEXT000033936723`
+- Décret n° 2017-104 du 27 janvier 2017 relatif à l'aide aux propriétaires d'équipements auxiliaires sonores de conception de programmes et de radiodiffusion à usage professionnel instituée par le troisième alinéa de l'article 99 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication — `JORFTEXT000033936766`
+- Décret n° 2017-96 du 27 janvier 2017 modifiant la composition du Conseil national de la protection de l'enfance — `JORFTEXT000033935706`
+- Décret n° 2017-98 du 27 janvier 2017 modifiant le décret n° 2007-930 du 15 mai 2007 portant statut particulier du corps des directeurs des services pénitentiaires — `JORFTEXT000033936485`
+- Décret n° 2017-106 du 30 janvier 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033955487`
+- Décret n° 2017-107 du 30 janvier 2017 relatif à la codification du titre VI du livre II de la première partie ainsi que des chapitres IV et V du titre Ier du livre Ier de la troisième partie du code des transports et comportant diverses dispositions en matière de transport public routier de personnes — `JORFTEXT000033955597`
+- Décret n° 2017-108 du 30 janvier 2017 portant modification du décret n° 2010-1641 du 23 décembre 2010 portant classement hiérarchique des grades et emplois des personnels placés sous statut spécial des services déconcentrés de l'administration pénitentiaire — `JORFTEXT000033955949`
+- Décret n° 2017-109 du 30 janvier 2017 modifiant le décret n° 2002-1279 du 23 octobre 2002 portant dérogations aux garanties minimales de durée du travail et de repos applicables aux personnels de la police nationale — `JORFTEXT000033956123`
+- Décret n° 2017-110 du 30 janvier 2017 relatif aux délais de règlement des différends mentionnés aux articles L. 34-8-2-1, L. 34-8-2-2 et L. 49 du code des postes et des communications électroniques et au fonctionnement du guichet unique mentionné à l'article L. 50 du même code — `JORFTEXT000033963428`
+- Décret n° 2017-111 du 30 janvier 2017 pris en application de l'article L. 49 du code des postes et des communications électroniques et modifiant les articles D. 407-4 et D. 407-5 — `JORFTEXT000033963441`
+- Décret n° 2017-113 du 31 janvier 2017 prolongeant l'aide à l'embauche dans les petites et moyennes entreprises établies à Mayotte — `JORFTEXT000033963686`
+- Décret n° 2017-119 du 31 janvier 2017 portant association de l'Ecole de design Nantes Atlantique à Nantes Université — `JORFTEXT000033968070`
+- Décret n° 2017-121 du 31 janvier 2017 relatif à l'expérimentation permettant à des conseils territoriaux de santé d'être saisis par les usagers du système de santé de demandes de médiation en santé, de plaintes et de réclamations — `JORFTEXT000033968312`
+- Décret n° 2017-120 du 1er février 2017 portant dispositions statutaires relatives aux psychologues de l'éducation nationale — `JORFTEXT000033968083`
+- Décret n° 2017-122 du 1er février 2017 relatif à la réforme des minima sociaux — `JORFTEXT000033968328`
+- Décret n° 2017-123 du 1er février 2017 relatif à la réforme des minima sociaux — `JORFTEXT000033968396`
+- Décret n° 2017-125 du 1er février 2017 relatif au Laboratoire national de métrologie et d'essais — `JORFTEXT000033976980`
+- Décret n° 2017-126 du 2 février 2017 relatif à l'obligation d'information en matière fiscale et de prélèvements sociaux des utilisateurs de plates-formes de mise en relation par voie électronique — `JORFTEXT000033977007`
+- Décret n° 2017-127 du 2 février 2017 modifiant l'article R. 323-18-1 du code de la route — `JORFTEXT000033980287`
+- Décret n° 2017-129 du 3 février 2017 relatif à la prévention des infections associées aux soins — `JORFTEXT000033982071`
+- Décret n° 2017-130 du 3 février 2017 relatif au congé du blessé et modifiant le code de la défense — `JORFTEXT000033982120`
+- Décret n° 2017-131 du 3 février 2017 modifiant le décret n° 2003-770 du 20 août 2003 portant statut particulier du corps de l'inspection du travail — `JORFTEXT000033982168`
+- Décret n° 2017-132 du 3 février 2017 fixant l'échelonnement indiciaire applicable au corps de l'inspection du travail — `JORFTEXT000033982186`
+- Décret n° 2017-133 du 3 février 2017 relatif à l'Etablissement public du musée national Jean-Jacques Henner et du musée national Gustave Moreau — `JORFTEXT000033991598`
+- Décret n° 2017-134 du 6 février 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000033995462`
+- Décret n° 2017-135 du 6 février 2017 relatif à l'Ecole nationale supérieure d'ingénieurs de Caen — `JORFTEXT000034010781`
+- Décret n° 2017-136 du 6 février 2017 fixant les conditions particulières requises pour conclure un contrat de coopération pour les soins visuels — `JORFTEXT000034010827`
+- Décret n° 2017-138 du 6 février 2017 modifiant le décret n° 2010-1693 du 30 décembre 2010 relatif aux dispositions statutaires applicables aux corps et emplois de direction, de conception et d'encadrement supérieur de la direction générale de la sécurité extérieure — `JORFTEXT000034010877`
+- Décret n° 2017-139 du 6 février 2017 modifiant le décret n° 2002-670 du 24 avril 2002 portant dérogation aux garanties minimales de durée du travail et de repos applicables à certains agents en fonction au ministère de la défense — `JORFTEXT000034010925`
+- Décret n° 2017-137 du 7 février 2017 relatif aux informations nécessaires à l'élaboration des plans d'accompagnement globaux des personnes handicapées — `JORFTEXT000034010837`
+- Décret n° 2017-144 du 7 février 2017 relatif à la création d'un concours externe spécial ouvert aux titulaires d'un doctorat pour l'accès au corps des conservateurs des bibliothèques — `JORFTEXT000034015164`
+- Décret n° 2017-146 du 7 février 2017 transposant la directive 2013/55/UE du Parlement européen et du Conseil du 20 novembre 2013 modifiant la directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles et portant application des articles 6 à 8 de l'ordonnance n° 2016-1809 du 22 décembre 2016 — `JORFTEXT000034015203`
+- Décret n° 2017-147 du 7 février 2017 relatif aux sanctions applicables aux organismes assureurs pour non-respect des dispositions de l'article L. 1141-5 du code de la santé publique — `JORFTEXT000034015469`
+- Décret n° 2017-148 du 7 février 2017 portant diverses dispositions de procédure en matière d'autorité parentale — `JORFTEXT000034015526`
+- Décret n° 2017-149 du 7 février 2017 portant changement du nom de communes — `JORFTEXT000034015602`
+- Décret n° 2017-143 du 8 février 2017 portant création du comité interministériel de l'aide aux victimes — `JORFTEXT000034015035`
+- Décret n° 2017-150 du 8 février 2017 relatif au visa d'exploitation cinématographique — `JORFTEXT000034015623`
+- Décret n° 2017-151 du 8 février 2017 relatif aux procédures d'organisation et de contrôle interne en matière d'exportations et de transferts d'armement et à l'application outre-mer de certaines dispositions de la deuxième partie du code de la défense — `JORFTEXT000034019978`
+- Décret n° 2017-152 du 8 février 2017 modifiant le décret n° 90-360 du 23 avril 1990 portant statuts particuliers de certains personnels hospitaliers de l'Institution nationale des invalides — `JORFTEXT000034020362`
+- Décret n° 2017-153 du 8 février 2017 modifiant le décret n° 2010-309 du 22 mars 2010 fixant l'échelonnement indiciaire des corps civils et de certains emplois du ministère de la défense — `JORFTEXT000034020377`
+- Décret n° 2017-154 du 8 février 2017 modifiant le décret n° 2007-914 du 15 mai 2007 pris pour l'application du I de l'article 30 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés — `JORFTEXT000034020393`
+- Décret n° 2017-155 du 8 février 2017 portant approbation du programme national de la forêt et du bois — `JORFTEXT000034020467`
+- Décret n° 2017-156 du 8 février 2017 relatif au Conseil national de la recherche archéologique et aux commissions territoriales de la recherche archéologique — `JORFTEXT000034020479`
+- Décret n° 2017-158 du 9 février 2017 relatif à l'application des articles 34, 35 et 42 de la loi n° 2016-816 du 20 juin 2016 pour l'économie bleue et relatif à la composition de la Commission nationale de la négociation collective maritime — `JORFTEXT000034024189`
+- Décret n° 2017-159 du 9 février 2017 relatif aux prestations de publicité digitale — `JORFTEXT000034024418`
+- Décret n° 2017-161 du 9 février 2017 relatif aux droits à congés et aux conditions d'exercice de certains personnels médicaux et pharmaceutiques des établissements publics de santé, sociaux et médico-sociaux — `JORFTEXT000034024455`
+- Décret n° 2017-162 du 9 février 2017 relatif au financement et à la gestion de façon mutualisée des prestations mentionnées au IV de l'article L. 912-1 du code de la sécurité sociale — `JORFTEXT000034024560`
+- Décret n° 2017-163 du 9 février 2017 modifiant le décret n° 2012-522 du 20 avril 2012 portant statut particulier du cadre d'emplois des lieutenants de sapeurs-pompiers professionnels — `JORFTEXT000034024834`
+- Décret n° 2017-164 du 9 février 2017 modifiant le décret n° 2012-520 du 20 avril 2012 portant statut particulier du cadre d'emplois des sapeurs et caporaux de sapeurs-pompiers professionnels — `JORFTEXT000034024859`
+- Décret n° 2017-165 du 9 février 2017 modifiant le décret n° 2012-521 du 20 avril 2012 portant statut particulier du cadre d'emplois des sous-officiers de sapeurs-pompiers professionnels — `JORFTEXT000034024933`
+- Décret n° 2017-166 du 9 février 2017 modifiant le décret n° 2012-524 du 20 avril 2012 fixant les indices de rémunération pour certains grades des cadres d'emplois de sapeurs-pompiers professionnels — `JORFTEXT000034024975`
+- Décret n° 2017-167 du 9 février 2017 relatif aux modalités d'inscription et de retrait des vétérinaires sur une liste départementale en vue de réaliser des évaluations comportementales des chiens susceptibles d'être dangereux — `JORFTEXT000034025030`
+- Décret n° 2017-168 du 10 février 2017 modifiant le décret n° 2011-1171 du 23 septembre 2011 relatif à la rémunération des ouvriers de l'Etat relevant de la direction générale de l'aviation civile et de l'établissement public Météo-France — `JORFTEXT000034026120`
+- Décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive et à la formation professionnelle spécialisée — `JORFTEXT000034026196`
+- Décret n° 2017-170 du 10 février 2017 modifiant le décret n° 2008-284 du 26 mars 2008 relatif aux règles de provisionnement de certains régimes de retraite complémentaire constitués au profit des fonctionnaires et agents des collectivités locales et des établissements publics auprès d'entreprises régies par le code des assurances — `JORFTEXT000034026252`
+- Décret n° 2017-171 du 10 février 2017 modifiant et fixant l'échelonnement indiciaire afférent à divers corps et emplois de catégorie A de la fonction publique de l'Etat — `JORFTEXT000034026392`
+- Décret n° 2017-172 du 10 février 2017 portant application de l'article 23 de la loi n° 2015-1541 du 27 novembre 2015 visant à protéger les sportifs de haut niveau et professionnels et à sécuriser leur situation juridique et sociale — `JORFTEXT000034026931`
+- Décret n° 2017-173 du 13 février 2017 précisant les modalités d'information des candidats à l'assurance-emprunteur lorsqu'ils présentent du fait de leur état de santé ou de leur handicap un risque aggravé — `JORFTEXT000034031760`
+- Décret n° 2017-176 du 13 février 2017 relatif aux zones prioritaires pour la biodiversité — `JORFTEXT000034035272`
+- Décret n° 2017-178 du 13 février 2017 modifiant le décret n° 90-957 du 25 octobre 1990 relatif à l'indemnité allouée à certains fonctionnaires ou agents non titulaires exerçant les fonctions de délégué régional à la recherche et à la technologie — `JORFTEXT000034035363`
+- Décret n° 2017-179 du 13 février 2017 rendant applicables en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna diverses dispositions relatives aux placements collectifs — `JORFTEXT000034035381`
+- Décret n° 2017-180 du 13 février 2017 portant dispositions statutaires relatives aux corps des personnels civils de rééducation et médico-techniques de catégorie A du ministère de la défense — `JORFTEXT000034035533`
+- Décret n° 2017-181 du 13 février 2017 portant statut particulier des attachés de la direction générale de la sécurité extérieure — `JORFTEXT000034035601`
+- Décret n° 2017-182 du 13 février 2017 relatif à l'organisation des carrières des fonctionnaires de catégorie B de la direction générale de la sécurité extérieure — `JORFTEXT000034035674`
+- Décret n° 2017-183 du 13 février 2017 portant diverses dispositions relatives aux corps des adjoints administratifs, des agents techniques et du personnel de surveillance de la direction générale de la sécurité extérieure — `JORFTEXT000034035701`
+- Décret n° 2017-184 du 13 février 2017 relatif aux modalités de classement d'échelon lors de la nomination dans un corps de la direction générale de la sécurité extérieure — `JORFTEXT000034035832`
+- Décret n° 2017-185 du 13 février 2017 modifiant le décret n° 2010-309 du 22 mars 2010 fixant l'échelonnement indiciaire des corps civils et de certains emplois du ministère de la défense et modifiant le décret n° 2016-588 du 11 mai 2016 portant mise en œuvre de la mesure dite du « transfert primes/points » — `JORFTEXT000034035839`
+- Décret n° 2017-175 du 14 février 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034035266`
+- Décret n° 2017-186 du 14 février 2017 déclarant d'utilité publique et urgents les travaux nécessaires à la réalisation du tronçon de métro automatique du réseau de transport public du Grand Paris reliant les gares du Bourget RER et du Mesnil-Amelot, Le Bourget RER non incluse (tronçon inclus dans la ligne dite « rouge » et correspondant à la ligne 17 nord), dans les départements de la Seine-Saint-Denis, du Val-d'Oise et de Seine-et-Marne et emportant mise en compatibilité des documents d'urbanisme des communes de Dugny, du Blanc-Mesnil, de Bonneuil-en-France, Gonesse, Aulnay-sous-Bois, Villepinte, Tremblay-en-France et du Mesnil-Amelot — `JORFTEXT000034049866`
+- Décret n° 2017-187 du 14 février 2017 précisant les conventions internationales applicables au titre de l'article L. 5522-2 du code des transports — `JORFTEXT000034049897`
+- Décret n° 2017-190 du 14 février 2017 relatif à la composition du conseil d'administration de l'Institut français du cheval et de l'équitation — `JORFTEXT000034050171`
+- Décret n° 2017-193 du 15 février 2017 portant modification du régime du parrainage télévisé — `JORFTEXT000034053308`
+- Décret n° 2017-194 du 15 février 2017 modifiant plusieurs décrets portant statuts particuliers de corps d'ingénieurs de la fonction publique de l'Etat — `JORFTEXT000034053325`
+- Décret n° 2017-195 du 15 février 2017 fixant l'échelonnement indiciaire de divers corps d'ingénieurs de la fonction publique de l'Etat — `JORFTEXT000034053764`
+- Décret n° 2017-191 du 16 février 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034052989`
+- Décret n° 2017-196 du 16 février 2017 relatif aux aides à l'achat ou à la location des véhicules peu polluants — `JORFTEXT000034061077`
+- Décret n° 2017-197 du 16 février 2017 modifiant le décret n° 2009-659 du 9 juin 2009 instituant la nouvelle bonification indiciaire en faveur du personnel militaire exerçant des fonctions de responsabilité supérieure — `JORFTEXT000034061221`
+- Décret n° 2017-198 du 16 février 2017 relatif à l'interdiction de conduire un véhicule non équipé d'un dispositif d'antidémarrage par éthylotest électronique — `JORFTEXT000034061253`
+- Décret n° 2017-199 du 16 février 2017 relatif à l'exécution du contrat d'apprentissage dans le secteur public non industriel et commercial — `JORFTEXT000034061473`
+- Décret n° 2017-200 du 17 février 2017 relatif au régime de travail des personnels navigants des entreprises de navigation intérieure — `JORFTEXT000034062182`
+- Décret n° 2017-201 du 17 février 2017 modifiant le décret n° 2016-247 du 3 mars 2016 créant la direction des achats de l'Etat et relatif à la gouvernance des achats de l'Etat — `JORFTEXT000034062275`
+- Décret n° 2017-202 du 17 février 2017 relatif au fonds d'appui aux politiques d'insertion — `JORFTEXT000034062293`
+- Décret n° 2017-206 du 20 février 2017 relatif à l'organe central du réseau composé par les sociétés ou caisses d'assurances et de réassurances mutuelles agricoles — `JORFTEXT000034070853`
+- Décret n° 2017-207 du 20 février 2017 relatif à la désignation des autorités correspondantes du ministre de la justice auprès du préfet de zone de défense et de sécurité et modifiant le code de la sécurité intérieure — `JORFTEXT000034070925`
+- Décret n° 2017-208 du 20 février 2017 relatif à la nomenclature des véhicules figurant à l'article R. 311-1 du code de la route et à la modification des règles relatives au contrôle technique des véhicules de collection — `JORFTEXT000034073921`
+- Décret n° 2017-209 du 20 février 2017 pris pour l'application de dispositions du code des transports fixant certaines obligations des entités recourant aux services privés de recrutement et de placement des gens de mer — `JORFTEXT000034073947`
+- Décret n° 2017-210 du 20 février 2017 relatif aux instances consultatives dans le domaine de la prévention et de la gestion des déchets — `JORFTEXT000034073970`
+- Décret n° 2017-211 du 20 février 2017 modifiant diverses dispositions du code de l'environnement relatives au fonctionnement de l'Observatoire national sur les effets du réchauffement climatique — `JORFTEXT000034073999`
+- Décret n° 2017-212 du 20 février 2017 modifiant le décret n° 2009-1303 du 26 octobre 2009 fixant l'échelonnement indiciaire applicable à certains corps et emplois relevant du ministère chargé de l'éducation nationale — `JORFTEXT000034074076`
+- Décret n° 2017-213 du 20 février 2017 modifiant la composition du conseil scientifique en pharmacie — `JORFTEXT000034074090`
+- Décret n° 2017-215 du 20 février 2017 modifiant le décret n° 97-702 du 31 mai 1997 relatif au régime indemnitaire des fonctionnaires du cadre d'emplois des agents de police municipale et du cadre d'emplois des gardes champêtres — `JORFTEXT000034074247`
+- Décret n° 2017-216 du 20 février 2017 modifiant le décret n° 2005-716 du 29 juin 2005 portant statut particulier du corps de commandement de la police nationale — `JORFTEXT000034074258`
+- Décret n° 2017-217 du 20 février 2017 relatif à l'emploi de commandant divisionnaire fonctionnel de la police nationale — `JORFTEXT000034074359`
+- Décret n° 2017-218 du 20 février 2017 modifiant le décret n° 2016-1259 du 27 septembre 2016 relatif à l'indemnité de sujétion spécifique de la police technique et scientifique des fonctionnaires des corps ou emplois de police technique et scientifique de la police nationale — `JORFTEXT000034074389`
+- Décret n° 2017-219 du 20 février 2017 portant création du Centre d'études des nabis et du symbolisme au sein de l'Etablissement public du musée d'Orsay et du musée de l'Orangerie-Valéry Giscard d'Estaing — `JORFTEXT000034074510`
+- Décret n° 2017-205 du 21 février 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034070833`
+- Décret n° 2017-222 du 23 février 2017 Stratégie nationale pour la mer et le littoral — `JORFTEXT000034078457`
+- Décret n° 2017-230 du 23 février 2017 relatif aux conditions d'identification et de cession des animaux d'espèces non domestiques détenus en captivité — `JORFTEXT000034080266`
+- Décret n° 2017-231 du 23 février 2017 pris pour application de l'article L. 542-1-2 du code de l'environnement et établissant les prescriptions du plan national de gestion des matières et des déchets radioactifs — `JORFTEXT000034080281`
+- Décret n° 2017-232 du 23 février 2017 relatif à l'exercice de l'activité d'expertise comptable par les ressortissants des Etats membres de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen — `JORFTEXT000034080462`
+- Décret n° 2017-233 du 23 février 2017 modifiant le décret n° 90-973 du 30 octobre 1990 portant statut particulier du corps des ingénieurs du génie sanitaire — `JORFTEXT000034080592`
+- Décret n° 2017-234 du 23 février 2017 fixant l'échelonnement indiciaire applicable au corps des ingénieurs du génie sanitaire — `JORFTEXT000034080672`
+- Décret n° 2017-235 du 23 février 2017 modifiant le décret n° 2015-934 du 30 juillet 2015 fixant les plafonds de l'indemnité de mobilité attribuée à certains agents de la fonction publique territoriale — `JORFTEXT000034080814`
+- Décret n° 2017-221 du 24 février 2017 relatif à la composition et au siège de la Commission nationale de contrôle instituée par le décret n° 2001-213 du 8 mars 2001 — `JORFTEXT000034078433`
+- Décret n° 2017-223 du 24 février 2017 portant convocation des électeurs pour l'élection du Président de la République — `JORFTEXT000034078580`
+- Décret n° 2017-236 du 24 février 2017 portant création de l'Observatoire national des transports publics particuliers de personnes, du Comité national des transports publics particuliers de personnes et des commissions locales des transports publics particuliers de personnes — `JORFTEXT000034081894`
+- Décret n° 2017-237 du 24 février 2017 fixant le montant de l'amende pour émissions excédentaires prononcée à l'encontre des exploitants des établissements hospitaliers exclus du système d'échange de quotas d'émission de gaz à effet de serre — `JORFTEXT000034081940`
+- Décret n° 2017-238 du 24 février 2017 modifiant la période de réalisation des mesures prévues par le décret n° 2016-812 du 17 juin 2016 portant application de l'article 65 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte — `JORFTEXT000034081945`
+- Décret n° 2017-239 du 24 février 2017 relatif à la création du label qualité « EDUFORM » — `JORFTEXT000034082097`
+- Décret n° 2017-240 du 24 février 2017 relatif au contrôle des conditions permettant de bénéficier de la protection universelle maladie — `JORFTEXT000034082165`
+- Décret n° 2017-241 du 24 février 2017 modifiant le seuil d'assujettissement à la contribution exceptionnelle de solidarité — `JORFTEXT000034082235`
+- Décret n° 2017-243 du 27 février 2017 portant statut particulier de garde juré — `JORFTEXT000034096740`
+- Décret n° 2017-244 du 27 février 2017 portant diverses dispositions relatives aux parcs nationaux et aux réserves naturelles — `JORFTEXT000034096764`
+- Décret n° 2017-245 du 27 février 2017 relatif aux obligations d'assurance de responsabilité civile professionnelle des intermédiaires en financement participatif qui ne proposent que des opérations de dons — `JORFTEXT000034096949`
+- Décret n° 2017-246 du 27 février 2017 relatif à la procédure et aux commissions d'autorisations d'exercice pour la profession de médecin, prévues aux articles L. 4131-4 et L. 4131-4-1 du code de la santé publique — `JORFTEXT000034097078`
+- Décret n° 2017-247 du 27 février 2017 relatif à l'adaptation des règles de financement des établissements de santé — `JORFTEXT000034097103`
+- Décret n° 2017-248 du 27 février 2017 relatif aux modalités de fixation des tarifs des actes prescrits dans le domaine de la médecine légale, de la psychologie légale, de la toxicologie, de la biologie et de la radiologie et relevant des frais de justice — `JORFTEXT000034097238`
+- Décret n° 2017-249 du 27 février 2017 relatif aux seuils d'assujettissement aux obligations de participation au développement de la formation professionnelle continue des employeurs — `JORFTEXT000034097349`
+- Décret n° 2017-250 du 27 février 2017 relatif à la procédure d'agrément de sécurité civile — `JORFTEXT000034097376`
+- Décret n° 2017-251 du 27 février 2017 pris pour l'application des articles 9 et 9-1 de la loi n° 88-227 du 11 mars 1988 modifiée relative à la transparence financière de la vie politique — `JORFTEXT000034097433`
+- Décret n° 2017-252 du 27 février 2017 relatif à l'établissement du projet architectural, paysager et environnemental d'un lotissement — `JORFTEXT000034097563`
+- Décret n° 2017-253 du 27 février 2017 relatif à l'exception au droit d'auteur, aux droits voisins et au droit des producteurs de bases de données en faveur de personnes atteintes d'un handicap — `JORFTEXT000034097575`
+- Décret n° 2017-254 du 27 février 2017 portant application des dispositions des articles L. 151-29-1 et L. 152-6 du code de l'urbanisme — `JORFTEXT000034097600`
+- Décret n° 2017-255 du 27 février 2017 relatif à l'observatoire de l'économie de la filière musicale — `JORFTEXT000034097626`
+- Décret n° 2017-259 du 28 février 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034104072`
+- Décret n° 2017-264 du 28 février 2017 relatif à l'agrément des sites naturels de compensation — `JORFTEXT000034111861`
+- Décret n° 2017-265 du 28 février 2017 relatif à l'agrément des sites naturels de compensation — `JORFTEXT000034111878`
+- Décret n° 2017-266 du 28 février 2017 portant création d'un traitement automatisé de données à caractère personnel pour le dépôt et la gestion des candidatures aux fonctions de conseiller prud'homme — `JORFTEXT000034112113`
+- Décret n° 2017-267 du 28 février 2017 instituant une aide financière en faveur des jeunes apprentis — `JORFTEXT000034112135`
+- Décret n° 2017-263 du 1er mars 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034111840`
+- Décret n° 2017-268 du 1er mars 2017 modifiant le décret n° 88-413 du 22 avril 1988 relatif au Conservatoire national des arts et métiers — `JORFTEXT000034128315`
+- Décret n° 2017-270 du 1er mars 2017 relatif à la délégation des fonctions d'officier de l'état civil exercées par le maire et au lieu de célébration des mariages — `JORFTEXT000034128626`
+- Décret n° 2017-272 du 1er mars 2017 relatif à l'exercice des attributions des agents de contrôle de l'inspection du travail par des agents de contrôle assimilés relevant du ministre de la défense — `JORFTEXT000034128693`
+- Décret n° 2017-274 du 1er mars 2017 relatif à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du brevet professionnel agricole dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience — `JORFTEXT000034128815`
+- Décret n° 2017-275 du 1er mars 2017 relatif à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du certificat d'aptitude professionnelle agricole dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience — `JORFTEXT000034128840`
+- Décret n° 2017-276 du 1er mars 2017 relatif au règlement général du brevet professionnel délivré par le ministère chargé de l'agriculture et modifiant le règlement général du brevet professionnel délivré par le ministère de l'agriculture et de la forêt — `JORFTEXT000034128866`
+- Décret n° 2017-271 du 2 mars 2017 portant dispositions statutaires concernant le Conseil d'Etat — `JORFTEXT000034128658`
+- Décret n° 2017-273 du 2 mars 2017 relatif aux conditions d'éligibilité au compte personnel de formation des préparations à l'épreuve théorique du code de la route et à l'épreuve pratique du permis de conduire — `JORFTEXT000034128700`
+- Décret n° 2017-278 du 2 mars 2017 relatif au délai de déclaration de naissance — `JORFTEXT000034133589`
+- Décret n° 2017-279 du 2 mars 2017 relatif à la transparence des dépenses liées aux activités d'influence ou de représentation d'intérêts des fabricants, importateurs, distributeurs de produits du tabac et de leurs représentants — `JORFTEXT000034134308`
+- Décret n° 2017-280 du 2 mars 2017 relatif à l'organisation financière des établissements de santé privés mentionnés aux b et c de l'article L. 162-22-6 du code de la sécurité sociale — `JORFTEXT000034134318`
+- Décret n° 2017-281 du 2 mars 2017 approuvant le référentiel national de réduction des risques en direction des personnes prostituées et complétant le code de la santé publique — `JORFTEXT000034134336`
+- Décret n° 2017-282 du 2 mars 2017 relatif aux installations d'importance vitale relevant du ministre de la défense et modifiant certaines dispositions du code de la défense — `JORFTEXT000034134378`
+- Décret n° 2017-283 du 2 mars 2017 relatif à la reconnaissance de l'acquisition de blocs de compétences par les candidats préparant l'examen du certificat de spécialisation agricole dans le cadre de la formation professionnelle continue ou de la validation des acquis de l'expérience — `JORFTEXT000034134781`
+- Décret n° 2017-284 du 2 mars 2017 pris pour l'application des articles L. 123-7 et L. 311-6 du code de la propriété intellectuelle — `JORFTEXT000034134807`
+- Décret n° 2017-287 du 6 mars 2017 modifiant le décret n° 2007-425 du 25 mars 2007 créant un observatoire de la laïcité — `JORFTEXT000034150681`
+- Décret n° 2017-288 du 6 mars 2017 modifiant le décret n° 2010-655 du 11 juin 2010 relatif au préfet délégué pour la sécurité et la sûreté des plates-formes aéroportuaires de Roissy - Charles-de-Gaulle et du Bourget — `JORFTEXT000034150938`
+- Décret n° 2017-291 du 6 mars 2017 relatif aux conditions de mise en œuvre de l'interdiction de mise sur le marché des produits cosmétiques rincés à usage d'exfoliation ou de nettoyage comportant des particules plastiques solides et des bâtonnets ouatés à usage domestique dont la tige est en plastique — `JORFTEXT000034154540`
+- Décret n° 2017-293 du 6 mars 2017 relatif aux procédures de transfert de portefeuilles de contrats d'assurance — `JORFTEXT000034154777`
+- Décret n° 2017-290 du 7 mars 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034154534`
+- Décret n° 2017-297 du 7 mars 2017 modifiant le décret n° 2015-576 du 27 mai 2015 portant statut particulier du corps des ingénieurs des systèmes d'information et de communication — `JORFTEXT000034157494`
+- Décret n° 2017-298 du 7 mars 2017 modifiant le décret n° 2009-369 du 1er avril 2009 fixant l'échelonnement indiciaire de certains personnels relevant du ministère de l'intérieur, de l'outre-mer et des collectivités territoriales — `JORFTEXT000034157550`
+- Décret n° 2017-296 du 8 mars 2017 relatif aux modalités de tirage au sort préalable à la désignation des membres de la Haute Autorité de santé — `JORFTEXT000034157394`
+- Décret n° 2017-299 du 8 mars 2017 portant application de la loi n° 2014-774 du 7 juillet 2014 visant à répartir les responsabilités et les charges financières concernant les ouvrages d'art de rétablissement de voies et modifiant le code général de la propriété des personnes publiques — `JORFTEXT000034159863`
+- Décret n° 2017-300 du 8 mars 2017 relatif aux dispositifs de partage des positions visant à éviter les collisions des navires avec les cétacés dans les aires marines protégées Pelagos (Méditerranée) et Agoa (Antilles) — `JORFTEXT000034159881`
+- Décret n° 2017-301 du 8 mars 2017 relatif aux modalités de calcul et aux dispositifs d'exonération des cotisations de sécurité sociale des travailleurs indépendants non agricoles — `JORFTEXT000034159956`
+- Décret n° 2017-302 du 8 mars 2017 fixant le délai pendant lequel le créancier peut s'opposer à la proposition de plan conventionnel de redressement — `JORFTEXT000034160008`
+- Décret n° 2017-304 du 8 mars 2017 fixant les seuils d'ouverture par un administrateur judiciaire ou un mandataire judiciaire d'un compte distinct par procédure de sauvegarde, de redressement judiciaire ou de liquidation judiciaire — `JORFTEXT000034160242`
+- Décret n° 2017-305 du 9 mars 2017 relatif aux actions en dommages et intérêts du fait des pratiques anticoncurrentielles — `JORFTEXT000034160256`
+- Décret n° 2017-307 du 9 mars 2017 relatif à l'affiliation des gens de mer marins, résidant en France et embarqués sur un navire battant pavillon d'un Etat étranger, mentionnés à l'article L. 5551-1 du code des transports, aux régimes gérés par l'Etablissement national des invalides de la marine — `JORFTEXT000034165297`
+- Décret n° 2017-308 du 9 mars 2017 modifiant les dispositions relatives au statut d'électro-intensif et à la réduction de tarif d'utilisation du réseau public de transport accordée aux sites fortement consommateurs d'électricité — `JORFTEXT000034165318`
+- Décret n° 2017-310 du 9 mars 2017 modifiant le décret n° 2016-201 du 26 février 2016 portant statut particulier du cadre d'emplois des ingénieurs territoriaux — `JORFTEXT000034165549`
+- Décret n° 2017-311 du 9 mars 2017 modifiant le décret n° 2016-203 du 26 février 2016 portant échelonnement indiciaire applicable aux ingénieurs territoriaux — `JORFTEXT000034165609`
+- Décret n° 2017-312 du 9 mars 2017 modifiant le décret n° 2002-120 du 30 janvier 2002 relatif aux caractéristiques du logement décent pris pour application de l'article 187 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains — `JORFTEXT000034165655`
+- Décret n° 2017-313 du 9 mars 2017 relatif aux modalités de compensation des surcoûts identifiables et spécifiques des prestations assurées par les opérateurs de communications électroniques à la demande de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet — `JORFTEXT000034165676`
+- Décret n° 2017-314 du 9 mars 2017 modifiant le décret n° 2009-506 du 6 mai 2009 relatif au Comité pour la mémoire et l'histoire de l'esclavage — `JORFTEXT000034165694`
+- Décret n° 2017-306 du 10 mars 2017 relatif à l'élection de députés par les Français établis hors de France — `JORFTEXT000034165256`
+- Décret n° 2017-309 du 10 mars 2017 relatif à la réalisation de l'entretien préalable au don du sang par les personnes qui satisfont aux conditions d'exercice de la profession d'infirmier ou d'infirmière — `JORFTEXT000034165439`
+- Décret n° 2017-316 du 10 mars 2017 relatif aux actes infirmiers relevant de la compétence des infirmiers anesthésistes diplômés d'Etat — `JORFTEXT000034166859`
+- Décret n° 2017-317 du 10 mars 2017 relatif à l'instruction et à la signature des contrats de crédit-bail mentionnés à l'article L. 6148-7-1 du code de la santé publique conclus pour le compte des établissements publics de santé et des structures de coopération sanitaire dotées de la personnalité morale publique — `JORFTEXT000034166877`
+- Décret n° 2017-318 du 10 mars 2017 relatif à la modification du service hebdomadaire des praticiens contractuels à temps partiel recrutés pour des missions spécifiques — `JORFTEXT000034166886`
+- Décret n° 2017-319 du 10 mars 2017 relatif aux élections des membres des conseils de l'ordre des infirmiers et de l'ordre des masseurs-kinésithérapeutes — `JORFTEXT000034166895`
+- Décret n° 2017-320 du 10 mars 2017 modifiant et abrogeant diverses dispositions relatives aux zones protégées — `JORFTEXT000034166988`
+- Décret n° 2017-321 du 10 mars 2017 relatif à la liste de fonctions prévue à l'article 3 du décret n° 2016-961 du 13 juillet 2016 modifié relatif à l'indemnisation du chômage — `JORFTEXT000034167101`
+- Décret n° 2017-322 du 13 mars 2017 relatif à la durée des mandats des membres des conseils d'administration des caisses de base du régime social des indépendants et du conseil d'orientation de l'Union des caisses nationales de sécurité sociale — `JORFTEXT000034183130`
+- Décret n° 2017-323 du 13 mars 2017 relatif au Haut Conseil de la santé publique — `JORFTEXT000034183160`
+- Décret n° 2017-325 du 13 mars 2017 relatif aux arômes alimentaires — `JORFTEXT000034187285`
+- Décret n° 2017-326 du 14 mars 2017 relatif à l'activité partagée de certains personnels médicaux, odontologiques et pharmaceutiques et créant la convention d'engagement de carrière hospitalière pour les praticiens contractuels et les assistants des hôpitaux — `JORFTEXT000034187366`
+- Décret n° 2017-327 du 14 mars 2017 portant création d'une prime d'exercice territorial et d'une prime d'engagement de carrière hospitalière — `JORFTEXT000034187414`
+- Décret n° 2017-328 du 14 mars 2017 portant création d'une prime de fidélité et d'autres mesures d'encouragement au profit des réservistes de la garde nationale — `JORFTEXT000034187583`
+- Décret n° 2017-329 du 14 mars 2017 relatif à l'Agence française anticorruption — `JORFTEXT000034187670`
+- Décret n° 2017-330 du 14 mars 2017 relatif aux droits des personnes faisant l'objet de décisions individuelles prises sur le fondement d'un traitement algorithmique — `JORFTEXT000034194929`
+- Décret n° 2017-331 du 14 mars 2017 relatif au service public de mise à disposition des données de référence — `JORFTEXT000034194946`
+- Décret n° 2017-334 du 14 mars 2017 relatif aux traitements de données à caractère personnel pour la mise en œuvre des échanges d'informations entre organismes de sécurité sociale en vue de prévenir la perte d'autonomie des personnes âgées — `JORFTEXT000034195062`
+- Décret n° 2017-335 du 14 mars 2017 relatif à la prise en charge des dispositifs médicaux prescrits par les orthophonistes et les orthoptistes — `JORFTEXT000034195087`
+- Décret n° 2017-336 du 14 mars 2017 fixant les modalités selon lesquelles la Caisse nationale d'assurance maladie des travailleurs salariés peut négocier les conditions d'acquisition des vaccins pour le compte de tiers — `JORFTEXT000034195107`
+- Décret n° 2017-337 du 14 mars 2017 modifiant les règles de tarification au titre des accidents du travail et des maladies professionnelles du régime général — `JORFTEXT000034195124`
+- Décret n° 2017-332 du 15 mars 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034194973`
+- Décret n° 2017-338 du 15 mars 2017 relatif au médiateur de la musique — `JORFTEXT000034195269`
+- Décret n° 2017-339 du 15 mars 2017 relatif au Comité national de la biodiversité — `JORFTEXT000034203247`
+- Décret n° 2017-341 du 15 mars 2017 relatif à l'Etablissement public de reconstruction et de développement de Mayotte — `JORFTEXT000034203625`
+- Décret n° 2017-340 du 16 mars 2017 relatif à la rémunération des dirigeants et des membres des conseils de surveillance des sociétés anonymes cotées — `JORFTEXT000034203291`
+- Décret n° 2017-343 du 16 mars 2017 modifiant les modalités d'organisation et de fonctionnement du réseau des chambres de métiers et de l'artisanat — `JORFTEXT000034207920`
+- Décret n° 2017-344 du 16 mars 2017 relatif aux transmissions de données sur l'allocation personnalisée d'autonomie et l'aide sociale à l'hébergement — `JORFTEXT000034208180`
+- Décret n° 2017-342 du 17 mars 2017 relatif au Conseil national de la protection de la nature — `JORFTEXT000034207858`
+- Décret n° 2017-345 du 17 mars 2017 relatif aux conditions d'indemnisation du médiateur de la musique — `JORFTEXT000034208343`
+- Décret n° 2017-346 du 17 mars 2017 relatif au recrutement des travailleurs handicapés dans certains corps recrutant par la voie de l'Institut national du service public — `JORFTEXT000034209564`
+- Décret n° 2017-349 du 20 mars 2017 relatif à la procédure d'accès sécurisé aux bases de données publiques — `JORFTEXT000034228129`
+- Décret n° 2017-350 du 20 mars 2017 pris pour l'application de l'article L. 441-6-1 du code de commerce — `JORFTEXT000034228166`
+- Décret n° 2017-351 du 20 mars 2017 portant création du traitement de données à caractère personnel dénommé « portail numérique des droits sociaux » — `JORFTEXT000034228208`
+- Décret n° 2017-352 du 20 mars 2017 portant création de la métropole dénommée « Tours Métropole Val de Loire » — `JORFTEXT000034228293`
+- Décret n° 2017-354 du 20 mars 2017 relatif à l'exercice en commun de la profession de pharmacien d'officine sous forme de société d'exercice libéral et aux sociétés de participations financières de profession libérale de pharmacien d'officine — `JORFTEXT000034251291`
+- Décret n° 2017-355 du 20 mars 2017 complétant la liste des collectivités territoriales autorisées à participer à l'expérimentation prévue à l'article 77 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels — `JORFTEXT000034251408`
+- Décret n° 2017-356 du 20 mars 2017 modifiant le décret n° 2006-1392 du 17 novembre 2006 portant statut particulier du cadre d'emplois des directeurs de police municipale — `JORFTEXT000034251429`
+- Décret n° 2017-357 du 20 mars 2017 modifiant le décret n° 2006-1393 du 17 novembre 2006 portant échelonnement indiciaire applicable aux directeurs de police municipale — `JORFTEXT000034251461`
+- Décret n° 2017-358 du 20 mars 2017 modifiant le décret n° 2004-1073 du 11 octobre 2004 portant création d'une prime de résultats exceptionnels dans la gendarmerie nationale — `JORFTEXT000034251479`
+- Décret n° 2017-364 du 20 mars 2017 modifiant le décret n° 2002-53 du 10 janvier 2002 portant statut particulier du corps de l'inspection générale de la jeunesse et des sports — `JORFTEXT000034251712`
+- Décret n° 2017-366 du 20 mars 2017 établissant les limites extérieures de la mer territoriale et de la zone économique exclusive au large de l'archipel Crozet (Terres australes et antarctiques françaises) — `JORFTEXT000034251793`
+- Décret n° 2017-367 du 20 mars 2017 établissant les limites extérieures de la mer territoriale et de la zone économique exclusive au large des îles Saint-Paul et Amsterdam (Terres australes et antarctiques françaises) — `JORFTEXT000034251810`
+- Décret n° 2017-368 du 20 mars 2017 établissant les limites extérieures de la mer territoriale et de la zone économique exclusive au large des Kerguelen (Terres australes et antarctiques françaises) — `JORFTEXT000034251830`
+- Décret n° 2017-359 du 21 mars 2017 modifiant le décret n° 2004-1439 du 23 décembre 2004 portant statut particulier du corps d'encadrement et d'application de la police nationale — `JORFTEXT000034251493`
+- Décret n° 2017-360 du 21 mars 2017 modifiant le décret n° 2005-1622 du 22 décembre 2005 instituant des emplois fonctionnels de responsable d'unité locale de police — `JORFTEXT000034251533`
+- Décret n° 2017-361 du 21 mars 2017 modifiant le décret n° 2015-1897 du 30 décembre 2015 fixant les règles particulières applicables à certains frais auxquels sont directement exposés les services actifs de la police nationale et les unités de la gendarmerie nationale et leurs agents dans le cadre de leurs missions — `JORFTEXT000034251559`
+- Décret n° 2017-362 du 21 mars 2017 modifiant le décret n° 2016-1203 du 7 septembre 2016 relatif à un apport de trésorerie remboursable au bénéfice des agriculteurs — `JORFTEXT000034251625`
+- Décret n° 2017-363 du 21 mars 2017 portant modification des cahiers des charges des sociétés nationales de programme France Télévisions, Radio France et de la société en charge de l'audiovisuel extérieur de la France — `JORFTEXT000034251696`
+- Décret n° 2017-369 du 21 mars 2017 relatif aux modalités d'accès régulé à l'électricité nucléaire historique — `JORFTEXT000034258476`
+- Décret n° 2017-370 du 21 mars 2017 relatif aux comités régionaux de la biodiversité — `JORFTEXT000034258507`
+- Décret n° 2017-371 du 21 mars 2017 modifiant le décret n° 2014-1680 du 30 décembre 2014 portant approbation des statuts de la communauté d'universités et établissements « Université Sorbonne Paris Cité » — `JORFTEXT000034258649`
+- Décret n° 2017-372 du 21 mars 2017 relatif à l'application de l'article 4 de la loi n° 89-1009 du 31 décembre 1989 renforçant les garanties offertes aux personnes assurées contre certains risques — `JORFTEXT000034258687`
+- Décret n° 2017-373 du 21 mars 2017 portant modification du régime de contribution à la production d'œuvres audiovisuelles applicable aux éditeurs de services de télévision diffusés par voie hertzienne terrestre et aux éditeurs de services de médias audiovisuels à la demande — `JORFTEXT000034258840`
+- Décret n° 2017-374 du 22 mars 2017 relatif aux agents publics exerçant les missions de directeur technique national auprès des fédérations sportives — `JORFTEXT000034258877`
+- Décret n° 2017-380 du 22 mars 2017 portant dispositions relatives aux conventions de mandat conclues par l'Etat en application du III de l'article 40 de la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises — `JORFTEXT000034265032`
+- Décret n° 2017-381 du 22 mars 2017 relatif à la dispense de signature des avis de mise en recouvrement — `JORFTEXT000034265055`
+- Décret n° 2017-382 du 22 mars 2017 relatif aux parcours de formation, aux forfaits de prise en charge des actions de professionnalisation et aux justificatifs d'assiduité d'une personne en formation — `JORFTEXT000034265142`
+- Décret n° 2017-383 du 22 mars 2017 modifiant l'attribution des compétences au sein de la juridiction administrative en matière de représentativité des organisations professionnelles d'employeurs — `JORFTEXT000034265163`
+- Décret n° 2017-384 du 22 mars 2017 modifiant le décret n° 2008-1086 du 23 octobre 2008 relatif à l'immatriculation et à l'inscription des droits en matière immobilière à Mayotte — `JORFTEXT000034265446`
+- Décret n° 2017-379 du 23 mars 2017 modifiant le décret n° 2007-534 du 10 avril 2007 autorisant la création de l'installation nucléaire de base dénommée Flamanville 3, comportant un réacteur nucléaire de type EPR, sur le site de Flamanville (Manche) — `JORFTEXT000034264985`
+- Décret n° 2017-387 du 23 mars 2017 portant association de l'Ecole nationale supérieure d'architecture de Paris-Val de Seine à l'université Paris Cité — `JORFTEXT000034270874`
+- Décret n° 2017-388 du 23 mars 2017 modifiant le décret n° 2016-180 du 23 février 2016 portant association d'établissements publics du site lyonnais — `JORFTEXT000034270885`
+- Décret n° 2017-389 du 23 mars 2017 relatif aux conditions d'entrée et de sortie du territoire national des tissus, leurs dérivés, des cellules issus du corps humain et des préparations de thérapie cellulaire — `JORFTEXT000034270980`
+- Décret n° 2017-390 du 23 mars 2017 relatif au financement des services d'aide médicale urgente (SAMU) et des structures mobiles d'urgence et de réanimation (SMUR) — `JORFTEXT000034270995`
+- Décret n° 2017-391 du 23 mars 2017 relatif aux services de soutien et modifiant le code de la défense — `JORFTEXT000034271007`
+- Décret n° 2017-385 du 24 mars 2017 relatif à l'entrée en vigueur immédiate d'un arrêté — `JORFTEXT000034270803`
+- Décret n° 2017-392 du 24 mars 2017 modifiant le décret n° 2013-333 du 22 avril 2013 portant création du Commissariat général à la stratégie et à la prospective — `JORFTEXT000034272799`
+- Décret n° 2017-393 du 24 mars 2017 relatif au régime de la durée du travail du personnel roulant effectuant des services d'interopérabilité transfrontalière — `JORFTEXT000034272832`
+- Décret n° 2017-394 du 24 mars 2017 relatif au conseil des questions statutaires d'Orange SA — `JORFTEXT000034272937`
+- Décret n° 2017-395 du 24 mars 2017 relatif aux pays européens de comparaison pour la fixation du prix des produits de santé remboursables par l'assurance maladie — `JORFTEXT000034273036`
+- Décret n° 2017-396 du 24 mars 2017 portant diverses dispositions relatives à la Cour de cassation — `JORFTEXT000034273087`
+- Décret n° 2017-397 du 24 mars 2017 modifiant le décret n° 2006-1391 du 17 novembre 2006 portant statut particulier du cadre d'emplois des agents de police municipale — `JORFTEXT000034273128`
+- Décret n° 2017-398 du 24 mars 2017 modifiant l'échelonnement indiciaire applicable aux agents de police municipale — `JORFTEXT000034273172`
+- Décret n° 2017-400 du 27 mars 2017 relatif aux véhicules de maintenance des infrastructures de transport public réalisées par la Société du Grand Paris — `JORFTEXT000034297740`
+- Décret n° 2017-401 du 27 mars 2017 relatif à la gouvernance de l'eau et de la biodiversité dans les départements d'outre-mer — `JORFTEXT000034297754`
+- Décret n° 2017-402 du 27 mars 2017 relatif aux établissements publics de coopération environnementale — `JORFTEXT000034297792`
+- Décret n° 2017-403 du 27 mars 2017 portant extension et modification du décret n° 95-738 du 10 mai 1995 créant la réserve naturelle des landes de Versigny (Aisne) — `JORFTEXT000034297813`
+- Décret n° 2017-404 du 27 mars 2017 relatif aux emplois d'agent comptable et de directeur général des services des établissements publics à caractère scientifique, culturel et professionnel — `JORFTEXT000034297860`
+- Décret n° 2017-405 du 27 mars 2017 relatif aux emplois d'agent comptable de centre régional des œuvres universitaires et scolaires et de directeur général de centre régional des œuvres universitaires et scolaires — `JORFTEXT000034297957`
+- Décret n° 2017-406 du 27 mars 2017 relatif aux conditions de nomination et d'avancement dans l'emploi de sous-directeur du Centre national des œuvres universitaires et scolaires — `JORFTEXT000034298018`
+- Décret n° 2017-407 du 27 mars 2017 modifiant le décret n° 2003-1073 du 14 novembre 2003 relatif aux conditions de délivrance de l'autorisation de faire usage professionnel du titre de psychologue — `JORFTEXT000034298050`
+- Décret n° 2017-408 du 27 mars 2017 modifiant l'échelonnement indiciaire des emplois de directeur général des services d'établissement public à caractère scientifique, culturel et professionnel ou d'école nationale d'ingénieurs et d'agent comptable d'établissement public à caractère scientifique, culturel et professionnel — `JORFTEXT000034298058`
+- Décret n° 2017-409 du 27 mars 2017 modifiant l'échelonnement indiciaire des emplois fonctionnels de directeur général ou d'agent comptable de centre régional des œuvres universitaires et scolaires et de sous-directeur du Centre national des œuvres universitaires et scolaires — `JORFTEXT000034298083`
+- Décret n° 2017-410 du 27 mars 2017 portant extension et adaptation à Mayotte, dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie de dispositions réglementaires des livres Ier, II, VI et VII du code de l'éducation — `JORFTEXT000034298154`
+- Décret n° 2017-412 du 27 mars 2017 relatif à l'utilisation du numéro d'inscription au répertoire national d'identification des personnes physiques comme identifiant national de santé — `JORFTEXT000034298418`
+- Décret n° 2017-413 du 27 mars 2017 relatif aux conditions d'exercice de la profession d'assistant de service social — `JORFTEXT000034298440`
+- Décret n° 2017-414 du 27 mars 2017 relatif aux sanctions administratives applicables en matière de biologie médicale — `JORFTEXT000034298462`
+- Décret n° 2017-415 du 27 mars 2017 relatif aux modalités d'information de la commission des usagers sur les événements indésirables graves associés aux soins — `JORFTEXT000034298470`
+- Décret n° 2017-416 du 27 mars 2017 relatif au plafonnement du cumul d'une activité rémunérée et d'une pension de retraite — `JORFTEXT000034298477`
+- Décret n° 2017-417 du 27 mars 2017 modifiant diverses dispositions du code de la défense relatives à l'organisation de l'armée de terre — `JORFTEXT000034298596`
+- Décret n° 2017-418 du 27 mars 2017 portant statut particulier du corps des chefs de travaux d'art — `JORFTEXT000034298929`
+- Décret n° 2017-419 du 27 mars 2017 fixant l'échelonnement indiciaire applicable au corps des chefs de travaux d'art — `JORFTEXT000034299020`
+- Décret n° 2017-420 du 27 mars 2017 modifiant le décret n° 89-259 du 24 avril 1989 modifié relatif à la prime spéciale d'installation attribuée à certains personnels débutants — `JORFTEXT000034299054`
+- Décret n° 2017-421 du 27 mars 2017 relatif au bureau de la communication de la jeunesse et des sports — `JORFTEXT000034299064`
+- Décret n° 2017-422 du 28 mars 2017 portant notamment modification du décret n° 84-810 du 30 août 1984 relatif à la sauvegarde de la vie humaine en mer, à la prévention de la pollution, à la sûreté et à la certification sociale des navires — `JORFTEXT000034307240`
+- Décret n° 2017-423 du 28 mars 2017 portant application de la loi pour l'économie bleue et modifiant le code des transports — `JORFTEXT000034307304`
+- Décret n° 2017-424 du 28 mars 2017 relatif aux compétences du Conseil d'Etat — `JORFTEXT000034307364`
+- Décret n° 2017-425 du 28 mars 2017 déclarant d'utilité publique et urgents les travaux nécessaires à la réalisation du tronçon de métro automatique du réseau de transport public du Grand Paris reliant les gares Aéroport d'Orly à Versailles Chantiers, gare Aéroport d'Orly non incluse (tronçon inclus dans la ligne dite « verte » et correspondant à la ligne 18) et à la réalisation du site de maintenance des infrastructures, de maintenance et de remisage du matériel roulant et du poste de commandement centralisé de Palaiseau ainsi que du raccordement de ce site au réseau de transport public du Grand Paris, dans les départements de l'Essonne, des Hauts-de-Seine et des Yvelines et emportant mise en compatibilité des documents d'urbanisme des communes d'Antony, Châteaufort, Gif-sur-Yvette, Guyancourt, Magny-les-Hameaux, Massy, Palaiseau, Orsay, Saclay, Versailles, Villiers-le-Bâcle et Wissous — `JORFTEXT000034307376`
+- Décret n° 2017-426 du 28 mars 2017 portant création de la réserve naturelle des îles du Cap Corse (Haute-Corse) — `JORFTEXT000034307410`
+- Décret n° 2017-428 du 28 mars 2017 relatif à la confidentialité des correspondances électroniques privées — `JORFTEXT000034307602`
+- Décret n° 2017-429 du 28 mars 2017 pris pour l'application des articles 495-25 et 706-111-1 du code de procédure pénale — `JORFTEXT000034307785`
+- Décret n° 2017-431 du 28 mars 2017 relatif au registre public d'accessibilité et modifiant diverses dispositions relatives à l'accessibilité aux personnes handicapées des établissements recevant du public et des installations ouvertes au public — `JORFTEXT000034307896`
+- Décret n° 2017-432 du 28 mars 2017 relatif aux labels et au conventionnement dans les domaines du spectacle vivant et des arts plastiques — `JORFTEXT000034307944`
+- Décret n° 2017-433 du 28 mars 2017 relatif au label « Architecture contemporaine remarquable » pris en application de l'article L. 650-1 du code du patrimoine — `JORFTEXT000034308019`
+- Décret n° 2017-434 du 28 mars 2017 relatif au label « centre culturel de rencontre » — `JORFTEXT000034308032`
+- Décret n° 2017-435 du 28 mars 2017 relatif à la cessation anticipée d'activité des agents de la fonction publique reconnus atteints d'une maladie professionnelle provoquée par l'amiante — `JORFTEXT000034308063`
+- Décret n° 2017-427 du 29 mars 2017 relatif à la Société du Canal Seine-Nord Europe — `JORFTEXT000034307467`
+- Décret n° 2017-430 du 29 mars 2017 portant diverses dispositions relatives à l'allocation pour demandeur d'asile — `JORFTEXT000034307842`
+- Décret n° 2017-436 du 29 mars 2017 fixant la liste des emplois et types d'emplois des établissements publics administratifs de l'Etat prévue au 2° de l'article 3 de la loi n° 84-16 du 11 janvier 1984 — `JORFTEXT000034308126`
+- Décret n° 2017-437 du 29 mars 2017 relatif à la valorisation des effacements de consommation d'électricité conduisant à des économies d'énergie significatives — `JORFTEXT000034315106`
+- Décret n° 2017-438 du 29 mars 2017 relatif aux enquêtes administratives en matière de sûreté portuaire — `JORFTEXT000034315117`
+- Décret n° 2017-444 du 29 mars 2017 relatif aux obligations de service et aux missions des personnels enseignants du premier degré — `JORFTEXT000034315959`
+- Décret n° 2017-448 du 29 mars 2017 modifiant le décret n° 2010-282 du 16 mars 2010 autorisant la mise en œuvre, par la Caisse nationale militaire de sécurité sociale, d'un traitement automatisé de données à caractère personnel dénommé « soins médicaux gratuits » — `JORFTEXT000034316375`
+- Décret n° 2017-449 du 29 mars 2017 portant transposition de la directive 2013/55/UE modifiant la directive 2005/36/CE du Parlement européen et du Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles aux opérateurs de ventes volontaires — `JORFTEXT000034316390`
+- Décret n° 2017-450 du 29 mars 2017 relatif aux procédures de changement de prénom et de modification de la mention du sexe à l'état civil — `JORFTEXT000034316416`
+- Décret n° 2017-452 du 29 mars 2017 relatif aux emplois fonctionnels d'inspecteur général et de contrôleur général des services actifs de la police nationale — `JORFTEXT000034316589`
+- Décret n° 2017-453 du 29 mars 2017 portant suppression de l'arrondissement de Sainte-Menehould (département de la Marne) — `JORFTEXT000034316637`
+- Décret n° 2017-456 du 29 mars 2017 relatif au patrimoine mondial, aux monuments historiques et aux sites patrimoniaux remarquables — `JORFTEXT000034316810`
+- Décret n° 2017-439 du 30 mars 2017 relatif à la sécurité des circulations ferroviaires sur certaines voies ferrées locales supportant du transport de marchandises — `JORFTEXT000034315166`
+- Décret n° 2017-440 du 30 mars 2017 relatif à la sécurité des transports publics guidés — `JORFTEXT000034315240`
+- Décret n° 2017-441 du 30 mars 2017 relatif à l'aptitude médicale à la navigation et au rapatriement des gens de mer — `JORFTEXT000034315481`
+- Décret n° 2017-442 du 30 mars 2017 modifiant le décret n° 97-444 du 5 mai 1997 relatif aux missions et aux statuts de SNCF Réseau — `JORFTEXT000034315525`
+- Décret n° 2017-445 du 30 mars 2017 relatif à la formation professionnelle des artisans — `JORFTEXT000034316008`
+- Décret n° 2017-446 du 30 mars 2017 relatif aux conditions de publication du taux moyen de rendement des obligations des sociétés privées pour l'application de l'article 14 de la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération — `JORFTEXT000034316029`
+- Décret n° 2017-447 du 30 mars 2017 relevant le plafond des ressources prises en compte pour l'attribution de la protection complémentaire en matière de santé — `JORFTEXT000034316282`
+- Décret n° 2017-451 du 30 mars 2017 portant dispositions statutaires concernant les magistrats des tribunaux administratifs et des cours administratives d'appel — `JORFTEXT000034316451`
+- Décret n° 2017-454 du 30 mars 2017 modifiant le décret n° 2013-1144 du 11 décembre 2013 portant création d'une indemnité de responsabilité et de performance allouée aux fonctionnaires du corps de commandement de la police nationale — `JORFTEXT000034316644`
+- Décret n° 2017-455 du 30 mars 2017 modifiant le décret n° 99-1055 du 15 décembre 1999 portant attribution d'une indemnité de fidélisation en secteur difficile aux fonctionnaires actifs de la police nationale — `JORFTEXT000034316661`
+- Décret n° 2017-457 du 30 mars 2017 relatif à la programmation pluriannuelle de l'énergie de la Guyane — `JORFTEXT000034328710`
+- Décret n° 2017-460 du 30 mars 2017 autorisant la société d'aménagement foncier et d'établissement rural de Guadeloupe à exercer le droit de préemption et à bénéficier de l'offre amiable avant adjudication volontaire — `JORFTEXT000034329015`
+- Décret n° 2017-461 du 31 mars 2017 relatif à l'annexe II à la partie 3 réglementaire du code des transports concernant le contrat type applicable aux transports publics routiers de marchandises pour lesquels il n'existe pas de contrat type spécifique — `JORFTEXT000034330431`
+- Décret n° 2017-462 du 31 mars 2017 modifiant le décret n° 2014-189 du 20 février 2014 tendant à l'expérimentation de modalités particulières d'admission dans les études médicales, odontologiques, pharmaceutiques et maïeutiques — `JORFTEXT000034330482`
+- Décret n° 2017-463 du 31 mars 2017 portant application de l'article 3 bis de la loi du 7 juin 1951 relative à l'obligation, la coordination et le secret en matière de statistique — `JORFTEXT000034330490`
+- Décret n° 2017-464 du 31 mars 2017 relatif au centre gratuit d'information, de dépistage et de diagnostic des infections par les virus de l'immunodéficience humaine et des hépatites virales et des infections sexuellement transmissibles des îles Wallis et Futuna — `JORFTEXT000034330536`
+- Décret n° 2017-465 du 31 mars 2017 relatif aux déclarations de situation patrimoniale des membres du Conseil supérieur de la magistrature — `JORFTEXT000034330625`
+- Décret n° 2017-466 du 31 mars 2017 modifiant le décret n° 97-1017 du 30 octobre 1997 relatif au statut particulier du corps des délégués au permis de conduire et à la sécurité routière et le décret n° 2013-422 du 22 mai 2013 portant statut particulier du corps des inspecteurs du permis de conduire et de la sécurité routière — `JORFTEXT000034330651`
+- Décret n° 2017-467 du 31 mars 2017 modifiant le décret n° 2009-369 du 1er avril 2009 fixant l'échelonnement indiciaire de certains personnels relevant du ministère de l'intérieur, de l'outre-mer et des collectivités territoriales — `JORFTEXT000034330755`
+- Décret n° 2017-469 du 31 mars 2017 relatif aux labels « Pôle national de référence » et « Pôle national de référence numérique » — `JORFTEXT000034330833`
+- Décret n° 2017-470 du 3 avril 2017 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000034356805`
+- Décret n° 2017-471 du 3 avril 2017 relatif à la mise en œuvre du Règlement sanitaire international — `JORFTEXT000034365559`
+- Décret n° 2017-472 du 3 avril 2017 modifiant les durées d'exonération de la participation des assurés relevant d'une affection de longue durée — `JORFTEXT000034365680`
+- Décret n° 2017-473 du 3 avril 2017 modifiant le décret n° 2016-1899 relatif à la mise en œuvre du dispositif d'emploi accompagné et au financement du compte personnel de formation des travailleurs handicapés — `JORFTEXT000034365720`
+- Décret n° 2017-474 du 3 avril 2017 modifiant certaines dispositions financières relatives au droit individuel à la formation des titulaires de mandats locaux — `JORFTEXT000034365777`
+- Décret n° 2017-475 du 3 avril 2017 modifiant certaines dispositions financières relatives au recouvrement de la cotisation due au titre du droit individuel à la formation des titulaires de mandats locaux — `JORFTEXT000034365816`
+- Décret n° 2017-476 du 5 avril 2017 complétant les attributions du secrétaire d'Etat chargé des affaires européennes — `JORFTEXT000034371796`
+- Décret n° 2017-477 du 5 avril 2017 complétant les attributions du secrétaire d'Etat chargé du développement et de la francophonie — `JORFTEXT000034371804`
+- Décret n° 2017-478 du 5 avril 2017 modifiant le décret n° 2013-728 du 12 août 2013 portant organisation de l'administration centrale du ministère de l'intérieur et du ministère des outre-mer — `JORFTEXT000034372062`
+- Décret n° 2017-479 du 5 avril 2017 fixant les modalités de renouvellement par moitié du collège de la commission d'accès aux documents administratifs — `JORFTEXT000034378584`
+- Décret n° 2017-485 du 5 avril 2017 modifiant le cadre juridique de la gestion d'actifs — `JORFTEXT000034379192`
+- Décret n° 2017-486 du 5 avril 2017 relatif au traitement et à la mise à disposition du public des données détaillées de comptage des gestionnaires des réseaux de transport et de distribution d'électricité et de gaz naturel — `JORFTEXT000034379228`
+- Décret n° 2017-489 du 5 avril 2017 modifiant plusieurs décrets fixant les indices de solde applicables à certains militaires — `JORFTEXT000034379331`
+- Décret n° 2017-490 du 5 avril 2017 modifiant plusieurs décrets fixant les indices de solde applicables à certains militaires officiers — `JORFTEXT000034379353`
+- Décret n° 2017-491 du 5 avril 2017 portant majoration de l'indice de solde de certains militaires bénéficiaires de la conservation de leur indice à titre personnel — `JORFTEXT000034379374`
+- Décret n° 2017-492 du 5 avril 2017 portant mise en œuvre de la mesure dite du « transfert primes/points » pour les militaires — `JORFTEXT000034379383`
+- Décret n° 2017-494 du 5 avril 2017 relatif à la composition et au fonctionnement du Conseil national des opérations funéraires — `JORFTEXT000034379490`
+- Décret n° 2017-487 du 6 avril 2017 abrogeant l'article 654 bis du code général des impôts — `JORFTEXT000034379239`
+- Décret n° 2017-488 du 6 avril 2017 relatif aux modalités de délivrance de la carte mobilité inclusion — `JORFTEXT000034379261`
+- Décret n° 2017-493 du 6 avril 2017 modifiant le code de justice administrative (partie réglementaire) — `JORFTEXT000034379405`
+- Décret n° 2017-495 du 6 avril 2017 portant diverses dispositions relatives à l'organisation de la profession d'architecte — `JORFTEXT000034379606`
+- Décret n° 2017-497 du 6 avril 2017 relatif à l'Observatoire de la sécurité des moyens de paiement — `JORFTEXT000034390233`
+- Décret n° 2017-498 du 6 avril 2017 rendant applicables dans les collectivités du Pacifique et en Nouvelle-Calédonie diverses dispositions en matière de placements collectifs — `JORFTEXT000034390250`
+- Décret n° 2017-499 du 6 avril 2017 portant application de la loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie dans le territoire des îles Wallis-et-Futuna et modifiant les décrets n° 2016-1066 et n° 2016-1067 du 3 août 2016 — `JORFTEXT000034390380`
+- Décret n° 2017-500 du 6 avril 2017 relatif à la réforme du financement des établissements de soins de suite et de réadaptation — `JORFTEXT000034390458`
+- Décret n° 2017-501 du 6 avril 2017 relatif aux conditions de délégation des agents des greffes — `JORFTEXT000034390660`
+- Décret n° 2017-502 du 6 avril 2017 modifiant les dispositions statutaires applicables aux attachés territoriaux de conservation du patrimoine et aux bibliothécaires territoriaux — `JORFTEXT000034390713`
+- Décret n° 2017-503 du 6 avril 2017 modifiant l'échelonnement indiciaire applicable aux bibliothécaires territoriaux et aux attachés territoriaux de conservation du patrimoine — `JORFTEXT000034390775`
+- Décret n° 2017-504 du 6 avril 2017 modifiant le décret n° 2012-728 du 7 mai 2012 fixant les modalités d'organisation des concours prévus à l'article 5 du décret n° 2012-520 du 20 avril 2012 portant statut particulier du cadre d'emplois des sapeurs et caporaux de sapeurs-pompiers professionnels — `JORFTEXT000034390796`
+- Décret n° 2017-505 du 6 avril 2017 modifiant le décret n° 2012-729 du 7 mai 2012 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 11 du décret n° 2012-520 du 20 avril 2012 portant statut particulier du cadre d'emplois des sapeurs et caporaux de sapeurs-pompiers professionnels — `JORFTEXT000034390812`
+- Décret n° 2017-506 du 6 avril 2017 relatif à des modalités exceptionnelles de recrutement dans certains corps relevant du ministre chargé de l'agriculture — `JORFTEXT000034390866`
+- Décret n° 2017-507 du 6 avril 2017 relatif à l'Institut national du sport, de l'expertise et de la performance — `JORFTEXT000034390887`
+- Décret n° 2017-509 du 7 avril 2017 modifiant l'article D. 1611-1 du code général des collectivités territoriales — `JORFTEXT000034392194`
+- Décret n° 2017-511 du 7 avril 2017 relatif à la décision d'enquête européenne en matière pénale — `JORFTEXT000034392301`
+- Décret n° 2017-512 du 7 avril 2017 modifiant diverses dispositions du code forestier et du code rural et de la pêche maritime — `JORFTEXT000034392358`
+- Décret n° 2017-513 du 7 avril 2017 relatif à la reconnaissance des qualifications professionnelles pour les professions réglementées par le code rural et de la pêche maritime — `JORFTEXT000034392396`
+- Décret n° 2017-514 du 10 avril 2017 relatif à la réforme de l'ordre des vétérinaires — `JORFTEXT000034401884`
+- Décret n° 2017-516 du 10 avril 2017 portant diverses dispositions en matière de commande publique — `JORFTEXT000034410634`
+- Décret n° 2017-518 du 10 avril 2017 relatif aux dotations de l'Etat aux collectivités territoriales et à la péréquation des ressources fiscales — `JORFTEXT000034410867`
+- Décret n° 2017-520 du 10 avril 2017 relatif au certificat médical d'absence de contre-indication à la pratique des disciplines sportives aéronautiques — `JORFTEXT000034411047`
+- Décret n° 2017-521 du 11 avril 2017 relatif aux informations communicables dans le cadre du service « Rechercher des transactions immobilières » — `JORFTEXT000034413616`
+- Décret n° 2017-522 du 11 avril 2017 modifiant le décret n° 2016-1012 du 22 juillet 2016 relatif à la mise en place d'un numéro d'appel national d'accès à la permanence des soins ambulatoires — `JORFTEXT000034413670`
+- Décret n° 2017-523 du 11 avril 2017 modifiant les dispositions relatives à l'exercice d'une activité libérale dans les établissements publics de santé — `JORFTEXT000034413682`
+- Décret n° 2017-524 du 11 avril 2017 relatif aux commissions de réforme des pensions militaires d'invalidité — `JORFTEXT000034413854`
+- Décret n° 2017-525 du 11 avril 2017 modifiant le décret n° 2013-252 du 25 mars 2013 fixant la liste des biens pouvant être aliénés en application de l'article L. 3211-5-1 du code général de la propriété des personnes publiques — `JORFTEXT000034413909`
+- Décret n° 2017-526 du 11 avril 2017 relatif au taux de contribution des chambres d'agriculture au Fonds national de solidarité et de péréquation du réseau des chambres d'agriculture — `JORFTEXT000034413922`
+- Décret n° 2017-529 du 12 avril 2017 relatif à l'installation nucléaire de base n° 168 et modifiant le décret n° 2007-631 du 27 avril 2007 autorisant la Société d'enrichissement du Tricastin (SET) à créer une installation nucléaire de base dénommée Georges Besse-II sur le site du Tricastin (départements de la Drôme et de Vaucluse) — `JORFTEXT000034419689`
+- Décret n° 2017-531 du 12 avril 2017 modifiant le décret n° 2016-1986 du 30 décembre 2016 authentifiant les chiffres des populations de métropole, des départements d'outre-mer de la Guadeloupe, de la Guyane, de la Martinique et de La Réunion, de Saint-Barthélemy, de Saint-Martin, et de Saint-Pierre-et-Miquelon — `JORFTEXT000034419945`
+- Décret n° 2017-532 du 12 avril 2017 relatif à la revalorisation de l'allocation de soutien familial et du montant majoré du complément familial — `JORFTEXT000034419976`
+- Décret n° 2017-533 du 12 avril 2017 portant simplification de l'accès à la protection complémentaire en matière de santé et de l'aide au paiement d'une assurance complémentaire de santé — `JORFTEXT000034420021`
+- Décret n° 2017-534 du 12 avril 2017 relatif à la revalorisation du montant majoré du complément familial servi en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy et à Saint-Martin — `JORFTEXT000034420040`
+- Décret n° 2017-535 du 12 avril 2017 relatif aux conditions d'accès des médecins en exercice au troisième cycle des études de médecine — `JORFTEXT000034420050`
+- Décret n° 2017-540 du 12 avril 2017 modifiant le code de déontologie de la profession de commissaire aux comptes — `JORFTEXT000034420363`
+- Décret n° 2017-541 du 12 avril 2017 portant code de déontologie du service public de l'inspection du travail — `JORFTEXT000034420489`
+- Décret n° 2017-536 du 13 avril 2017 relatif aux inspecteurs généraux en service extraordinaire à l'inspection générale des affaires sociales — `JORFTEXT000034420065`
+- Décret n° 2017-537 du 13 avril 2017 relatif à l'agrément des établissements de formation pour dispenser une formation préparant à un diplôme de travail social — `JORFTEXT000034420074`
+- Décret n° 2017-538 du 13 avril 2017 relatif à l'Ordre de la Libération (Conseil national des communes " Compagnon de la Libération ") — `JORFTEXT000034420172`
+- Décret n° 2017-539 du 13 avril 2017 modifiant diverses dispositions relatives aux installations et activités nucléaires intéressant la défense — `JORFTEXT000034420196`
+- Décret n° 2017-542 du 13 avril 2017 relatif à l'aide financière à l'insertion sociale et professionnelle (AFIS) — `JORFTEXT000034420613`
+- Décret n° 2017-544 du 13 avril 2017 relatif à la mise en œuvre du code européen unique des tissus et des cellules d'origine humaine et modifiant certaines dispositions relatives à l'assistance médicale à la procréation — `JORFTEXT000034427656`
+- Décret n° 2017-545 du 13 avril 2017 modifiant le décret n° 92-853 du 28 août 1992 portant statut particulier du cadre d'emplois des psychologues territoriaux — `JORFTEXT000034427822`
+- Décret n° 2017-546 du 13 avril 2017 modifiant le décret n° 92-854 du 28 août 1992 portant échelonnement indiciaire applicable aux psychologues territoriaux — `JORFTEXT000034427866`
+- Décret n° 2017-547 du 13 avril 2017 relatif à la gestion des instruments financiers détenus par les fonctionnaires ou les agents occupant certains emplois civils — `JORFTEXT000034427984`
+- Décret n° 2017-548 du 14 avril 2017 relatif à l'aide accordée aux personnes inscrites dans une formation labellisée par la Grande Ecole du numérique — `JORFTEXT000034429379`
+- Décret n° 2017-549 du 14 avril 2017 modifiant le décret n° 2016-1049 du 1er août 2016 autorisant des dérogations à l'organisation de la semaine scolaire dans les écoles maternelles et élémentaires publiques — `JORFTEXT000034429398`
+- Décret n° 2017-550 du 14 avril 2017 relatif à l'apposition d'un pictogramme sur le conditionnement extérieur de certains médicaments ou produits — `JORFTEXT000034429407`
+- Décret n° 2017-551 du 14 avril 2017 relatif au complément familial et au montant majoré du complément familial mentionnés aux articles L. 755-16 et L. 755-16-1 du code de la sécurité sociale — `JORFTEXT000034429420`
+- Décret n° 2017-552 du 14 avril 2017 relatif à la formation des accueillants familiaux — `JORFTEXT000034429447`
+- Décret n° 2017-553 du 14 avril 2017 relatif à l'obligation de déclaration de dépôt des demandes de brevet d'invention concernant certains biens et matériels — `JORFTEXT000034429466`
+- Décret n° 2017-554 du 14 avril 2017 modifiant l'annexe 7-4 du livre VII du code de commerce (partie réglementaire) fixant le nombre des juges élus dans les tribunaux mixtes de commerce — `JORFTEXT000034429487`
+- Décret n° 2017-555 du 14 avril 2017 modifiant les décrets portant statut particulier des cadres d'emplois des conservateurs du patrimoine, des conservateurs des bibliothèques, des médecins et des biologistes, vétérinaires et pharmaciens de la fonction publique territoriale — `JORFTEXT000034429511`
+- Décret n° 2017-556 du 14 avril 2017 portant modification des dispositions statutaires applicables aux administrateurs territoriaux, aux ingénieurs en chef territoriaux et aux emplois administratifs et techniques de direction des collectivités territoriales — `JORFTEXT000034429597`
+- Décret n° 2017-557 du 14 avril 2017 modifiant les décrets portant échelonnement indiciaire applicable aux conservateurs du patrimoine, aux conservateurs des bibliothèques, aux médecins et aux biologistes, aux vétérinaires et aux pharmaciens de la fonction publique territoriale — `JORFTEXT000034429746`
+- Décret n° 2017-558 du 14 avril 2017 modifiant les dispositions indiciaires applicables aux administrateurs territoriaux, aux ingénieurs en chef territoriaux et aux emplois administratifs et techniques de direction des collectivités territoriales — `JORFTEXT000034429777`
+- Décret n° 2017-559 du 14 avril 2017 relatif à l'organisation des services territoriaux de la police judiciaire de la police nationale — `JORFTEXT000034429804`
+- Décret n° 2017-560 du 14 avril 2017 inscrivant l'opération d'aménagement dite de la Porte Sud du Grand Paris, sur les communes de Bondoufle, Courcouronnes, Corbeil-Essonnes, Evry, Fleury-Mérogis et Ris-Orangis, parmi les opérations d'intérêt national mentionnées à l'article R. 102-3 du code de l'urbanisme — `JORFTEXT000034429810`
+- Décret n° 2017-561 du 18 avril 2017 fixant l'échelonnement indiciaire de certains corps de fonctionnaires régis par le décret n° 85-1534 du 31 décembre 1985 fixant les dispositions statutaires applicables aux ingénieurs et aux personnels techniques et administratifs de recherche et de formation du ministère chargé de l'enseignement supérieur et modifiant divers décrets fixant les échelonnements indiciaires de certains corps relevant du ministère chargé de l'enseignement supérieur et de la recherche — `JORFTEXT000034443172`
+- Décret n° 2017-565 du 18 avril 2017 relatif à la preuve d'arrivée à destination ou de réimportation de matériels de guerre ou de matériels assimilés exportés sous couvert d'une licence individuelle — `JORFTEXT000034443474`
+- Décret n° 2017-566 du 18 avril 2017 relatif à la médiation dans les litiges relevant de la compétence du juge administratif — `JORFTEXT000034443537`
+- Décret n° 2017-567 du 19 avril 2017 relatif aux compétences du préfet de police sur les emprises des aérodromes de Paris-Charles de Gaulle, du Bourget et de Paris-Orly — `JORFTEXT000034443573`
+- Décret n° 2017-568 du 19 avril 2017 relatif aux zones de conservation halieutiques — `JORFTEXT000034449686`
+- Décret n° 2017-570 du 19 avril 2017 relatif à la programmation pluriannuelle de l'énergie de la Guadeloupe — `JORFTEXT000034449718`
+- Décret n° 2017-571 du 19 avril 2017 portant suppression de la mission interministérielle des anniversaires des deux Guerres mondiales — `JORFTEXT000034449904`
+- Décret n° 2017-572 du 19 avril 2017 relatif aux règles de déontologie applicables aux personnes réalisant des actes d'ostéopathie animale et aux modalités de leur inscription sur la liste tenue par l'ordre des vétérinaires — `JORFTEXT000034450108`
+- Décret n° 2017-573 du 19 avril 2017 relatif aux compétences exigées des personnes réalisant des actes d'ostéopathie animale — `JORFTEXT000034450115`
+- Décret n° 2017-574 du 19 avril 2017 relatif à la labellisation des structures « Information Jeunesse », pris pour l'application de la loi relative à l'égalité et à la citoyenneté n° 2017-86 du 27 janvier 2017 — `JORFTEXT000034450243`
+- Décret n° 2017-577 du 19 avril 2017 relatif à la programmation pluriannuelle de l'énergie de Mayotte — `JORFTEXT000034453591`
+- Décret n° 2017-582 du 20 avril 2017 modifiant les statuts de l'Agence française de développement — `JORFTEXT000034453858`
+- Décret n° 2017-583 du 20 avril 2017 fixant le montant de la fraction des dépenses au titre de la majoration mentionnée à l'article L. 351-10 du code de la sécurité sociale prise en charge par le fonds de solidarité vieillesse — `JORFTEXT000034453887`
+- Décret n° 2017-584 du 20 avril 2017 fixant les modalités d'application du contrat d'amélioration de la qualité et de l'efficience des soins — `JORFTEXT000034453909`
+- Décret n° 2017-585 du 20 avril 2017 modifiant le décret n° 2007-640 du 30 avril 2007 fixant les conditions et les modalités de règlement des frais occasionnés par les changements de résidence des militaires — `JORFTEXT000034453933`
+- Décret n° 2017-586 du 20 avril 2017 modifiant le décret n° 2007-639 du 30 avril 2007 instituant une allocation d'accompagnement à la mobilité géographique dans les armées — `JORFTEXT000034453949`
+- Décret n° 2017-587 du 20 avril 2017 pris pour l'application de l'article L. 211-11-1 du code de la sécurité intérieure et relatif aux autorisations d'accès aux établissements et installations accueillant des grands événements — `JORFTEXT000034454061`
+- Décret n° 2017-588 du 20 avril 2017 portant création d'un service à compétence nationale dénommé « Commandement spécialisé pour la sécurité nucléaire » — `JORFTEXT000034454084`
+- Décret n° 2017-589 du 20 avril 2017 pris pour l'application de l'article L. 311-2 du code de la route — `JORFTEXT000034454126`
+- Décret n° 2017-590 du 20 avril 2017 relatif à la mise en œuvre du dispositif expérimental de certificats d'économie de produits phytopharmaceutiques — `JORFTEXT000034454158`
+- Décret n° 2017-591 du 20 avril 2017 relatif au fonds d'accompagnement institué par l'article 33 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 — `JORFTEXT000034454187`
+- Décret n° 2017-592 du 20 avril 2017 relatif aux prêts ne portant pas intérêt consentis pour financer la primo-accession à la propriété — `JORFTEXT000034454212`
+- Décret n° 2017-575 du 21 avril 2017 modifiant le décret n° 2014-394 du 31 mars 2014 portant création du Commissariat général à l'égalité des territoires — `JORFTEXT000034453550`
+- Décret n° 2017-593 du 21 avril 2017 modifiant le décret n° 69-222 du 6 mars 1969 relatif au statut particulier des agents diplomatiques et consulaires — `JORFTEXT000034455184`
+- Décret n° 2017-594 du 21 avril 2017 modifiant la nomenclature des installations classées pour la protection de l'environnement — `JORFTEXT000034455270`
+- Décret n° 2017-595 du 21 avril 2017 relatif au contrôle et à la gestion de l'introduction et de la propagation de certaines espèces animales et végétales — `JORFTEXT000034455279`
+- Décret n° 2017-596 du 21 avril 2017 portant création de l'université Sorbonne Université — `JORFTEXT000034455357`
+- Décret n° 2017-597 du 21 avril 2017 portant expérimentation d'une procédure d'orientation des élèves dérogeant à l'article L. 331-8 du code de l'éducation — `JORFTEXT000034455399`
+- Décret n° 2017-598 du 21 avril 2017 portant association d'établissements du site Paris-Saclay — `JORFTEXT000034455414`
+- Décret n° 2017-599 du 21 avril 2017 relatif à la mise à disposition sur le marché des équipements radioélectriques — `JORFTEXT000034455439`
+- Décret n° 2017-600 du 21 avril 2017 relatif à l'indemnité de fonctions allouée au directeur de l'Agence française anticorruption — `JORFTEXT000034455485`
+- Décret n° 2017-602 du 21 avril 2017 relatif au certificat de décès — `JORFTEXT000034455561`
+- Décret n° 2017-603 du 21 avril 2017 modifiant le décret n° 88-976 du 13 octobre 1988 relatif à certaines positions des fonctionnaires hospitaliers et à certaines modalités de mise à disposition — `JORFTEXT000034455598`
+- Décret n° 2017-604 du 21 avril 2017 portant création d'un traitement automatisé de données à caractère personnel dénommé « Evaluation clinique et économique de l'intervention de conseillers en environnement intérieur » (ECENVIR) relatif au suivi des patients asthmatiques — `JORFTEXT000034455660`
+- Décret n° 2017-605 du 21 avril 2017 relatif à la procédure d'autorisation temporaire d'utilisation des médicaments et à la continuité de la prise en charge mentionnée à l'article L. 162-16-5-2 du code de la sécurité sociale — `JORFTEXT000034455675`
+- Décret n° 2017-606 du 21 avril 2017 relatif aux conditions d'exercice des activités privées de sécurité — `JORFTEXT000034455773`
+- Décret n° 2017-607 du 21 avril 2017 portant statut particulier du corps des inspecteurs de santé publique vétérinaire — `JORFTEXT000034455856`
+- Décret n° 2017-608 du 21 avril 2017 relatif à l'extension du champ des dispenses de formalités au titre du code de l'urbanisme — `JORFTEXT000034455964`
+- Décret n° 2017-609 du 24 avril 2017 modifiant le décret du 12 novembre 2010 relatif aux prescriptions applicables à certaines exploitations de mines et aux installations de gestion de déchets inertes et des terres non polluées résultant de leur fonctionnement et modifiant l'article D. 181-15-2 du code de l'environnement — `JORFTEXT000034474757`
+- Décret n° 2017-610 du 24 avril 2017 modifiant les dispositions du code de l'éducation relatives aux médiateurs et aux conditions d'exercice du droit de suffrage, à la composition des collèges électoraux et aux modalités d'assimilation et d'équivalence de niveau pour la représentation des personnels et des étudiants aux conseils des établissements publics à caractère scientifique culturel et professionnel — `JORFTEXT000034474813`
+- Décret n° 2017-611 du 24 avril 2017 relatif aux sociétés constituées pour l'exercice de la profession de greffier de tribunal de commerce et aux sociétés de participations financières dans ces sociétés — `JORFTEXT000034474864`
+- Décret n° 2017-612 du 24 avril 2017 relatif aux prestations en espèces versées en cas de maladie et de maternité pour les assurés affiliés au régime social des indépendants — `JORFTEXT000034474976`
+- Décret n° 2017-613 du 24 avril 2017 relatif à l'exercice de la profession de greffier de tribunal de commerce sous forme de société civile professionnelle et en qualité de salarié — `JORFTEXT000034475147`
+- Décret n° 2017-614 du 24 avril 2017 portant création d'un service à compétence nationale dénommé « Agence nationale des techniques d'enquêtes numériques judiciaires » et d'un comité d'orientation des techniques d'enquêtes numériques judiciaires — `JORFTEXT000034475225`
+- Décret n° 2017-615 du 24 avril 2017 pris en application de l'article 131 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 fixant les montants des enveloppes et les parts du fonds exceptionnel à destination des collectivités territoriales — `JORFTEXT000034475254`
+- Décret n° 2017-617 du 24 avril 2017 abrogeant le décret n° 2014-385 du 29 mars 2014 portant création d'un délégué interministériel à l'égalité républicaine et à l'intégration — `JORFTEXT000034484841`
+- Décret n° 2017-619 du 24 avril 2017 relatif à la mise à disposition d'enseignements à distance dans les établissements d'enseignement supérieur — `JORFTEXT000034485233`
+- Décret n° 2017-620 du 24 avril 2017 relatif au fonctionnement des établissements et services médico-sociaux en dispositif intégré prévu à l'article 91 de la loi n° 2016-41 du 26 janvier 2016 relative à la modernisation de notre système de santé — `JORFTEXT000034485262`
+- Décret n° 2017-621 du 24 avril 2017 modifiant le code de procédure pénale (troisième partie : Décrets) applicable en Polynésie française — `JORFTEXT000034485333`
+- Décret n° 2017-622 du 24 avril 2017 autorisant la création d'un traitement automatisé de données à caractère personnel dénommé « système d'information SYNERGIE » pour les fonds européens 2014-2020 — `JORFTEXT000034485358`
+- Décret n° 2017-618 du 25 avril 2017 relatif aux comités locaux d'aide aux victimes — `JORFTEXT000034484849`
+- Décret n° 2017-626 du 25 avril 2017 relatif aux procédures destinées à assurer l'information et la participation du public à l'élaboration de certaines décisions susceptibles d'avoir une incidence sur l'environnement et modifiant diverses dispositions relatives à l'évaluation environnementale de certains projets, plans et programmes — `JORFTEXT000034491833`
+- Décret n° 2017-629 du 25 avril 2017 prorogeant le Conseil national de la culture scientifique, technique et industrielle — `JORFTEXT000034492366`
+- Décret n° 2017-630 du 25 avril 2017 relatif à la simplification du droit des sociétés et au statut de l'entrepreneur individuel à responsabilité limitée — `JORFTEXT000034492422`
+- Décret n° 2017-631 du 25 avril 2017 relatif à la constitution et au fonctionnement des groupements de coopération sanitaire — `JORFTEXT000034492649`
+- Décret n° 2017-632 du 25 avril 2017 relatif aux conditions de détermination des zones caractérisées par une offre de soins insuffisante ou par des difficultés dans l'accès aux soins ou dans lesquelles le niveau de l'offre est particulièrement élevé — `JORFTEXT000034492913`
+- Décret n° 2017-633 du 25 avril 2017 relatif aux conditions d'application de l'interdiction de vapoter dans certains lieux à usage collectif — `JORFTEXT000034492950`
+- Décret n° 2017-634 du 25 avril 2017 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la justice et le décret n° 2016-1675 du 5 décembre 2016 portant création de l'inspection générale de la justice — `JORFTEXT000034493140`
+- Décret n° 2017-635 du 25 avril 2017 portant création de la métropole dénommée « Dijon Métropole » — `JORFTEXT000034493328`
+- Décret n° 2017-636 du 25 avril 2017 relatif aux conditions de l'expérimentation de l'enregistrement des contrôles d'identité par les agents de la police nationale et les militaires de la gendarmerie nationale équipés d'une caméra mobile — `JORFTEXT000034493353`
+- Décret n° 2017-637 du 25 avril 2017 modifiant le décret n° 2010-790 du 12 juillet 2010 relatif à l'alimentation des militaires de la gendarmerie déplacés hors de la commune ou de la localité d'implantation de leur unité pour assurer certaines missions — `JORFTEXT000034493369`
+- Décret n° 2017-627 du 26 avril 2017 relatif au régime assurantiel des installations d'énergies marines renouvelables — `JORFTEXT000034492155`
+- Décret n° 2017-628 du 26 avril 2017 fixant le barème d'indemnisation en cas de dépassement du délai de raccordement au réseau de transport d'une installation de production d'électricité à partir de sources d'énergie renouvelable en mer — `JORFTEXT000034492168`
+- Décret n° 2017-639 du 26 avril 2017 relatif à l'information sur la quantité de gaz à effet de serre émise à l'occasion d'une prestation de transport — `JORFTEXT000034502581`
+- Décret n° 2017-642 du 26 avril 2017 relatif à la parité entre les femmes et les hommes parmi les représentants des lycéens au Conseil national de la vie lycéenne et aux conseils académiques de la vie lycéenne — `JORFTEXT000034502820`
+- Décret n° 2017-645 du 26 avril 2017 relatif à la lutte contre l'ambroisie à feuilles d'armoise, l'ambroisie trifide et l'ambroisie à épis lisses — `JORFTEXT000034503018`
+- Décret n° 2017-646 du 26 avril 2017 relatif à certaines enquêtes préalables prévues par l'article L. 2362-1 du code de la défense — `JORFTEXT000034503139`
+- Décret n° 2017-648 du 26 avril 2017 modifiant le décret n° 2014-758 du 2 juillet 2014 relatif aux zones d'aide à finalité régionale et aux zones d'aide à l'investissement des petites et moyennes entreprises pour la période 2014-2020 — `JORFTEXT000034503194`
+- Décret n° 2017-649 du 26 avril 2017 relatif à l'aide à la réinsertion professionnelle des agriculteurs en difficulté appelés à cesser leur activité — `JORFTEXT000034503301`
+- Décret n° 2017-653 du 26 avril 2017 relatif à la composition de l'Instance nationale du supportérisme — `JORFTEXT000034503472`
+- Décret n° 2017-638 du 27 avril 2017 relatif aux licences de réutilisation à titre gratuit des informations publiques et aux modalités de leur homologation — `JORFTEXT000034502557`
+- Décret n° 2017-643 du 27 avril 2017 relatif au Fonds de garantie des victimes des actes de terrorisme et d'autres infractions — `JORFTEXT000034502916`
+- Décret n° 2017-652 du 27 avril 2017 modifiant le décret n° 94-111 du 5 février 1994 fixant le statut de l'Opéra national de Paris — `JORFTEXT000034503413`
+- Décret n° 2017-654 du 27 avril 2017 portant abrogation du décret n° 2010-85 du 22 janvier 2010 instituant un délégué interministériel pour l'éducation numérique en Afrique — `JORFTEXT000034512405`
+- Décret n° 2017-655 du 27 avril 2017 modifiant le décret n° 76-832 du 24 août 1976 relatif à l'organisation financière de certains établissements ou organismes de diffusion culturelle dépendant du ministère des affaires étrangères et du ministère de la coopération — `JORFTEXT000034512445`
+- Décret n° 2017-656 du 27 avril 2017 relatif aux délégations d'opérations de gestion pour la prise en charge des frais de santé de certaines catégories d'assurés — `JORFTEXT000034512598`
+- Décret n° 2017-657 du 27 avril 2017 relatif à la prévention des risques sanitaires liés aux systèmes collectifs de brumisation d'eau — `JORFTEXT000034512653`
+- Décret n° 2017-658 du 27 avril 2017 modifiant le décret n° 91-129 du 31 janvier 1991 portant statut particulier des psychologues de la fonction publique hospitalière — `JORFTEXT000034512664`
+- Décret n° 2017-659 du 27 avril 2017 relatif au classement indiciaire applicable aux corps des psychologues de la fonction publique hospitalière — `JORFTEXT000034512706`
+- Décret n° 2017-660 du 27 avril 2017 relatif à la convention judiciaire d'intérêt public et au cautionnement judiciaire — `JORFTEXT000034512810`
+- Décret n° 2017-662 du 27 avril 2017 portant mise en œuvre de la mesure dite « du transfert primes/points » aux magistrats de l'ordre judiciaire — `JORFTEXT000034512837`
+- Décret n° 2017-663 du 27 avril 2017 relatif aux modalités de mise en place et de fonctionnement des commissions paritaires régionales interprofessionnelles pour les salariés et les employeurs des entreprises de moins de onze salariés — `JORFTEXT000034512869`
+- Décret n° 2017-664 du 27 avril 2017 modifiant le décret n° 2012-1019 du 3 septembre 2012 fixant les modalités d'organisation des concours pour le recrutement des assistants territoriaux d'enseignement artistique et le décret n° 2012-1017 du 3 septembre 2012 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 16-II du décret n° 2012-437 du 29 mars 2012 portant statut particulier du cadre d'emplois des assistants territoriaux d'enseignement artistique — `JORFTEXT000034512884`
+- Décret n° 2017-665 du 27 avril 2017 relatif au traitement de données à caractère personnel de gestion des conditions matérielles d'accueil des demandeurs d'asile, dénommé DNA — `JORFTEXT000034512966`
+- Décret n° 2017-666 du 27 avril 2017 modifiant le décret n° 2012-328 du 6 mars 2012 relatif à l'organisation territoriale de la direction centrale de la police aux frontières — `JORFTEXT000034512998`
+- Décret n° 2017-667 du 27 avril 2017 modifiant le décret n° 2013-728 du 12 août 2013 portant organisation de l'administration centrale du ministère de l'intérieur et du ministère des outre-mer — `JORFTEXT000034513010`
+- Décret n° 2017-668 du 27 avril 2017 portant création d'un service à compétence nationale dénommé « service national des enquêtes administratives de sécurité » — `JORFTEXT000034513043`
+- Décret n° 2017-669 du 27 avril 2017 modifiant le décret n° 2014-625 du 16 juin 2014 fixant l'échelonnement indiciaire de certains corps et emplois du ministère chargé de l'agriculture, de l'agroalimentaire et de la forêt — `JORFTEXT000034513157`
+- Décret n° 2017-670 du 27 avril 2017 modifiant le décret n° 2016-610 du 13 mai 2016 relatif au réseau des chambres d'agriculture — `JORFTEXT000034513166`
+- Décret n° 2017-671 du 28 avril 2017 modifiant la partie réglementaire du code des juridictions financières — `JORFTEXT000034514992`
+- Décret n° 2017-673 du 28 avril 2017 relatif à l'utilisation du titre de paysagiste concepteur — `JORFTEXT000034517176`
+- Décret n° 2017-675 du 28 avril 2017 relatif à la gestion des véhicules hors d'usage — `JORFTEXT000034517239`
+- Décret n° 2017-676 du 28 avril 2017 relatif à l'autoconsommation d'électricité et modifiant les articles D. 314-15 et D. 314-23 à D. 314-25 du code de l'énergie — `JORFTEXT000034517272`
+- Décret n° 2017-677 du 28 avril 2017 portant diverses dispositions relatives à la régulation des jeux en ligne — `JORFTEXT000034517680`
+- Décret n° 2017-678 du 28 avril 2017 relatif à la déclaration prévue au II de l'article L. 324-1-1 du code du tourisme et modifiant les articles D. 324-1 et D. 324-1-1 du même code — `JORFTEXT000034517689`
+- Décret n° 2017-682 du 28 avril 2017 relatif à la coordination de la lutte contre les infections sexuellement transmissibles et le virus de l'immunodéficience humaine — `JORFTEXT000034517788`
+- Décret n° 2017-683 du 28 avril 2017 tirant les conséquences de la suppression des juridictions de proximité et des juges de proximité — `JORFTEXT000034517850`
+- Décret n° 2017-684 du 28 avril 2017 relatif à la formation initiale et continue des conseillers prud'hommes — `JORFTEXT000034518404`
+- Décret n° 2017-685 du 28 avril 2017 modifiant le décret n° 94-932 du 25 octobre 1994 relatif aux conditions d'accès et aux modalités d'organisation du concours pour le recrutement des agents de police municipale — `JORFTEXT000034518464`
+- Décret n° 2017-686 du 28 avril 2017 portant création de la métropole dénommée « Orléans Métropole » — `JORFTEXT000034518489`
+- Décret n° 2017-688 du 28 avril 2017 relatif aux places de stationnement adaptées dans les parties communes des copropriétés — `JORFTEXT000034518646`
+- Décret n° 2017-689 du 28 avril 2017 modifiant la partie réglementaire du code du service national relative au service civique — `JORFTEXT000034518674`
+- Décret n° 2017-690 du 2 mai 2017 modifiant les dispositions de la partie réglementaire du code de l'énergie relatives aux certificats d'économies d'énergie — `JORFTEXT000034539594`
+- Décret n° 2017-691 du 2 mai 2017 modifiant le décret n° 2007-1056 du 28 juin 2007 relatif aux ressources de la caisse de prévoyance et de retraite du personnel de la Société nationale des chemins de fer français — `JORFTEXT000034539736`
+- Décret n° 2017-692 du 2 mai 2017 relatif à la durée minimale d'indemnisation des demandeurs d'emploi par le régime d'assurance chômage — `JORFTEXT000034539849`
+- Décret n° 2017-694 du 2 mai 2017 relatif à la protection des travailleurs intervenant sur les systèmes de transport ferroviaire ou guidé et de chemins de fer à crémaillère ou contribuant à leur exploitation — `JORFTEXT000034565884`
+- Décret n° 2017-696 du 2 mai 2017 relatif aux procédures de reconnaissance par voie électronique des qualifications professionnelles de professions réglementées — `JORFTEXT000034566317`
+- Décret n° 2017-697 du 2 mai 2017 précisant les modalités de présentation des réclamations relatives au prélèvement à la source de l'impôt sur le revenu ainsi que les modalités de recouvrement forcé de l'acompte prévu à l'article 1663 C du code général des impôts — `JORFTEXT000034566336`
+- Décret n° 2017-698 du 2 mai 2017 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code — `JORFTEXT000034566359`
+- Décret n° 2017-699 du 2 mai 2017 portant incorporation au livre des procédures fiscales de divers textes modifiant et complétant certaines dispositions de ce livre — `JORFTEXT000034566652`
+- Décret n° 2017-700 du 2 mai 2017 relatif à la dématérialisation des déclarations et des paiements des cotisations et contributions de sécurité sociale des travailleurs indépendants non agricoles — `JORFTEXT000034566700`
+- Décret n° 2017-701 du 2 mai 2017 relatif aux modalités de mise en œuvre des activités, fonctions et missions mentionnées à l'article L. 6132-3 du code de la santé publique, au sein des groupements hospitaliers de territoire — `JORFTEXT000034566831`
+- Décret n° 2017-702 du 2 mai 2017 relatif à la réalisation des échographies obstétricales et fœtales et à la vente, revente et utilisation des échographes destinés à l'imagerie fœtale humaine — `JORFTEXT000034566855`
+- Décret n° 2017-703 du 2 mai 2017 relatif aux contrats de praticien territorial de médecine ambulatoire et de praticien territorial médical de remplacement — `JORFTEXT000034566872`
+- Décret n° 2017-704 du 2 mai 2017 relatif aux organismes dispensant la formation des professionnels qui mettent un appareil de bronzage à disposition du public ou qui participent à cette mise à disposition — `JORFTEXT000034566906`
+- Décret n° 2017-705 du 2 mai 2017 relatif aux évaluations des activités et de la qualité des services d'aide et d'accompagnement à domicile relevant du 6°, 7° ou 16° du I de l'article L. 312-1 du code de l'action sociale et des familles — `JORFTEXT000034566920`
+- Décret n° 2017-706 du 2 mai 2017 relatif aux expérimentations visant à prévenir l'obésité chez le jeune enfant de trois à huit ans — `JORFTEXT000034566947`
+- Décret n° 2017-707 du 2 mai 2017 relatif à la valeur maximale du délai de dépôt d'une demande d'autorisation de mise sur le marché faisant suite à une autorisation temporaire d'utilisation d'une ou plusieurs indications d'un médicament — `JORFTEXT000034566979`
+- Décret n° 2017-708 du 2 mai 2017 modifiant le référentiel d'accès à la prestation de compensation fixé à l'annexe 2-5 du code de l'action sociale et des familles — `JORFTEXT000034566986`
+- Décret n° 2017-709 du 2 mai 2017 relatif au Fonds national pour la démocratie sanitaire — `JORFTEXT000034567017`
+- Décret n° 2017-711 du 2 mai 2017 relatif au notariat à Saint-Pierre-et-Miquelon — `JORFTEXT000034567147`
+- Décret n° 2017-712 du 2 mai 2017 relatif à l'exercice du droit syndical dans la magistrature et pris pour l'application de l'article 10-1 de l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature — `JORFTEXT000034567232`
+- Décret n° 2017-713 du 2 mai 2017 relatif à la déclaration d'intérêts des magistrats de l'ordre judiciaire — `JORFTEXT000034567260`
+- Décret n° 2017-714 du 2 mai 2017 relatif aux formations visant à améliorer les pratiques du dialogue social communes aux salariés, aux employeurs, à leurs représentants, aux magistrats judiciaires ou administratifs et aux agents de la fonction publique — `JORFTEXT000034567360`
+- Décret n° 2017-715 du 2 mai 2017 modifiant le décret n° 2016-596 du 12 mai 2016 relatif à l'organisation des carrières des fonctionnaires de catégorie C de la fonction publique territoriale — `JORFTEXT000034567409`
+- Décret n° 2017-716 du 2 mai 2017 relatif au régime de retraite complémentaire obligatoire des non-salariés agricoles — `JORFTEXT000034567505`
+- Décret n° 2017-718 du 2 mai 2017 relatif aux établissements d'enseignement de la création artistique — `JORFTEXT000034567665`
+- Décret n° 2017-719 du 2 mai 2017 relatif aux services publics d'archives, aux conditions de mutualisation des archives numériques et aux conventions de dépôt d'archives communales — `JORFTEXT000034567704`
+- Décret n° 2017-720 du 2 mai 2017 fixant la liste et le périmètre de domaines nationaux — `JORFTEXT000034567733`
+- Décret n° 2017-721 du 2 mai 2017 relatif aux catégories de spectacles et critères d'affectation des taxes perçues en application des articles 76 et 77 de la loi de finances rectificative pour 2003 — `JORFTEXT000034567747`
+- Décret n° 2017-722 du 2 mai 2017 relatif aux modalités d'appréciation de la valeur et de l'expérience professionnelles de certains fonctionnaires éligibles à un avancement de grade — `JORFTEXT000034567778`
+- Décret n° 2017-723 du 2 mai 2017 relatif aux conditions d'agrément et de fonctionnement des antennes médicales de prévention du dopage — `JORFTEXT000034567813`
+- Décret n° 2017-693 du 3 mai 2017 créant un conseil scientifique sur les processus de radicalisation — `JORFTEXT000034565872`
+- Décret n° 2017-695 du 3 mai 2017 relatif aux activités réalisées par l'Agence française pour la biodiversité avec l'appui du Muséum national d'histoire naturelle — `JORFTEXT000034566047`
+- Décret n° 2017-710 du 3 mai 2017 relatif à la revalorisation de l'allocation aux adultes handicapés — `JORFTEXT000034567036`
+- Décret n° 2017-724 du 3 mai 2017 intégrant la planification maritime et le plan d'action pour le milieu marin dans le document stratégique de façade — `JORFTEXT000034579398`
+- Décret n° 2017-725 du 3 mai 2017 relatif aux principes et modalités de calcul des émissions de gaz à effet de serre des projets publics — `JORFTEXT000034579419`
+- Décret n° 2017-726 du 3 mai 2017 modifiant le décret n° 2014-1674 du 29 décembre 2014 portant approbation des statuts de la communauté d'universités et établissements « Université Paris-Saclay » et approbation de ses statuts et portant dissolution de l'établissement public à caractère scientifique, culturel et professionnel « UniverSud Paris » — `JORFTEXT000034579500`
+- Décret n° 2017-727 du 3 mai 2017 abrogeant les dispositions réglementaires relatives au régime des sociétés mères prévu aux articles 145 et 216 du code général des impôts — `JORFTEXT000034579563`
+- Décret n° 2017-728 du 3 mai 2017 portant modification du décret n° 2007-687 du 4 mai 2007 pris en application de l'article 28 de la loi organique n° 2001-692 modifiée du 1er août 2001 relative aux lois de finances et en ce qui concerne la période complémentaire à l'année civile — `JORFTEXT000034579584`
+- Décret n° 2017-730 du 3 mai 2017 fixant pour les années 2017 et 2018 les cotisations aux régimes d'assurance vieillesse complémentaire et d'assurance invalidité-décès des professions libérales et pour l'année 2017 le coefficient de référence du régime d'assurance vieillesse complémentaire des artistes et auteurs — `JORFTEXT000034579602`
+- Décret n° 2017-732 du 3 mai 2017 modifiant l'annexe au décret n° 2003-561 du 23 juin 2003 portant répartition des communes pour les besoins du recensement de la population — `JORFTEXT000034579645`
+- Décret n° 2017-735 du 3 mai 2017 relatif à la mise en œuvre de la liquidation unique des pensions de retraite de base des pensionnés affiliés au régime général de sécurité sociale, au régime des salariés agricoles et au régime social des indépendants — `JORFTEXT000034579826`
+- Décret n° 2017-736 du 3 mai 2017 relatif aux règles d'identification, d'affiliation et de rattachement des bénéficiaires des prestations de sécurité sociale et portant modifications de diverses dispositions relatives à l'assurance maladie — `JORFTEXT000034579887`
+- Décret n° 2017-737 du 3 mai 2017 relatif à la mise en œuvre de la liquidation unique des pensions de retraite de base des pensionnés affiliés au régime général de sécurité sociale, au régime des salariés agricoles et au régime social des indépendants — `JORFTEXT000034580106`
+- Décret n° 2017-749 du 3 mai 2017 relatif à la désignation des services relevant du ministère de la justice pris en application de l'article L. 855-1 du code de la sécurité intérieure — `JORFTEXT000034581450`
+- Décret n° 2017-750 du 3 mai 2017 relatif à la mise en œuvre de techniques de renseignement par l'administration pénitentiaire pris pour l'application de l'article 727-1 du code de procédure pénale — `JORFTEXT000034581464`
+- Décret n° 2017-751 du 3 mai 2017 relatif à la contribution destinée à compenser les coûts de mise en place du système dématérialisé de déclaration et de contrôle des détachements de travailleurs — `JORFTEXT000034581500`
+- Décret n° 2017-752 du 3 mai 2017 relatif à la publicité des accords collectifs — `JORFTEXT000034581517`
+- Décret n° 2017-753 du 3 mai 2017 relatif à l'expérimentation visant à adapter le dispositif de l'activité partielle aux régies dotées de l'autonomie financière gérant un service public à caractère industriel et commercial de remontées mécaniques ou de pistes de ski — `JORFTEXT000034581529`
+- Décret n° 2017-754 du 3 mai 2017 relatif à la composition et au fonctionnement du Conseil national de la montagne — `JORFTEXT000034581549`
+- Décret n° 2017-755 du 3 mai 2017 relatif à la composition et au fonctionnement des comités pour le développement, l'aménagement et la protection du massif des Alpes, du Massif central, du massif du Jura, du massif des Pyrénées et du massif des Vosges — `JORFTEXT000034581591`
+- Décret n° 2017-756 du 3 mai 2017 relatif aux aumôniers militaires, hospitaliers et pénitentiaires et à leur formation civile et civique — `JORFTEXT000034581631`
+- Décret n° 2017-757 du 3 mai 2017 relatif aux enquêtes administratives prévues par l'article L. 114-2 du code de la sécurité intérieure concernant les affectations et les recrutements dans certaines entreprises de transport — `JORFTEXT000034581667`
+- Décret n° 2017-758 du 3 mai 2017 relatif à la création d'un service commun dénommé « Valorisation du bois et territoire » au sein des chambres régionales d'agriculture — `JORFTEXT000034581712`
+- Décret n° 2017-759 du 3 mai 2017 relatif à la composition du comité de suivi de la mise en œuvre du droit au logement opposable et modifiant le décret n° 2007-295 du 5 mars 2007 instituant le comité de suivi de la mise en œuvre du droit au logement opposable — `JORFTEXT000034581740`
+- Décret n° 2017-760 du 3 mai 2017 pris pour application de l'article 20 de la loi n° 2015-1776 du 28 décembre 2015 relative à l'adaptation de la société au vieillissement et portant diverses dispositions relatives aux modalités d'instruction des demandes de décision favorable pour le financement de logements sociaux — `JORFTEXT000034581759`
+- Décret n° 2017-763 du 3 mai 2017 relatif au Haut Conseil à l'égalité entre les femmes et les hommes — `JORFTEXT000034581922`
+- Décret n° 2017-733 du 4 mai 2017 relatif à l'approbation des règles relatives à un marché réglementé, un système multilatéral de négociation ou un système organisé de négociation — `JORFTEXT000034579678`
+- Décret n° 2017-738 du 4 mai 2017 relatif aux photographies à usage commercial de mannequins dont l'apparence corporelle a été modifiée — `JORFTEXT000034580217`
+- Décret n° 2017-739 du 4 mai 2017 portant revalorisation du montant forfaitaire du revenu de solidarité active — `JORFTEXT000034580234`
+- Décret n° 2017-740 du 4 mai 2017 portant revalorisation du montant forfaitaire de la prime d'activité — `JORFTEXT000034580242`
+- Décret n° 2017-741 du 4 mai 2017 portant revalorisation du montant forfaitaire de la prime d'activité à Mayotte — `JORFTEXT000034580250`
+- Décret n° 2017-742 du 4 mai 2017 portant revalorisation du montant forfaitaire du revenu de solidarité active à Mayotte — `JORFTEXT000034580257`
+- Décret n° 2017-743 du 4 mai 2017 relatif aux attributions du chef d'état-major des armées — `JORFTEXT000034580618`
+- Décret n° 2017-744 du 4 mai 2017 relatif aux forces armées et aux formations rattachées et modifiant le code de la défense — `JORFTEXT000034580649`
+- Décret n° 2017-745 du 4 mai 2017 relatif aux forces armées et aux formations rattachées — `JORFTEXT000034581136`
+- Décret n° 2017-746 du 4 mai 2017 relatif au Conseil général de l'armement — `JORFTEXT000034581318`

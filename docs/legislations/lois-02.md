@@ -1,0 +1,227 @@
+# Lois — 2023 à 2026, et sans date
+
+## 2023
+
+- LOI n° 2023-425 du 2 juin 2023 autorisant l'approbation de la convention d'entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République du Sénégal, et de la convention d'extradition entre le Gouvernement de la République française et le Gouvernement de la République du Sénégal (1) — `JORFTEXT000047623751`
+- LOI n° 2023-426 du 2 juin 2023 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la Principauté d'Andorre concernant l'amélioration de la résilience climatique et de la viabilité des routes nationales 116, 20, 320 et 22 liées aux risques naturels entre Prades et la frontière franco-andorrane (1) — `JORFTEXT000047623754`
+- LOI n° 2023-427 du 2 juin 2023 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la Principauté d'Andorre relatif à l'exercice des activités professionnelles des membres de la famille du personnel diplomatique, consulaire, technique et administratif des missions officielles (1) — `JORFTEXT000047623756`
+- LOI n° 2023-451 du 9 juin 2023 visant à encadrer l'influence commerciale et à lutter contre les dérives des influenceurs sur les réseaux sociaux (1) — `JORFTEXT000047663185`
+- LOI n° 2023-479 du 21 juin 2023 visant à faciliter le passage et l'obtention de l'examen du permis de conduire (1) — `JORFTEXT000047709059`
+- LOI n° 2023-491 du 22 juin 2023 relative à l'accélération des procédures liées à la construction de nouvelles installations nucléaires à proximité de sites nucléaires existants et au fonctionnement des installations existantes (1) — `JORFTEXT000047715784`
+- LOI n° 2023-565 du 7 juillet 2023 autorisant l'approbation de l'accord de sécurité sociale du 6 novembre 2014 entre le Gouvernement de la République française et le Gouvernement de la République de Serbie (1) — `JORFTEXT000047799531`
+- LOI n° 2023-566 du 7 juillet 2023 visant à instaurer une majorité numérique et à lutter contre la haine en ligne (1) — `JORFTEXT000047799533`
+- LOI n° 2023-567 du 7 juillet 2023 visant à favoriser l'accompagnement des couples confrontés à une interruption spontanée de grossesse dite fausse couche (1) — `JORFTEXT000047799541`
+- LOI n° 2023-568 du 7 juillet 2023 maintenant provisoirement un dispositif de plafonnement de revalorisation de la variation annuelle des indices locatifs (1) — `JORFTEXT000047799547`
+- LOI n° 2023-580 du 10 juillet 2023 visant à renforcer la prévention et la lutte contre l'intensification et l'extension du risque incendie (1) — `JORFTEXT000047805414`
+- LOI n° 2023-594 du 13 juillet 2023 ratifiant les ordonnances relatives à la partie législative du livre VII du code monétaire et financier et portant diverses dispositions relatives à l'outre-mer (1) — `JORFTEXT000047825968`
+- LOI n° 2023-610 du 18 juillet 2023 visant à donner à la douane les moyens de faire face aux nouvelles menaces (1) — `JORFTEXT000047858021`
+- LOI n° 2023-622 du 19 juillet 2023 visant à renforcer la protection des familles d'enfants atteints d'une maladie ou d'un handicap ou victimes d'un accident d'une particulière gravité (1) — `JORFTEXT000047862209`
+- LOI n° 2023-623 du 19 juillet 2023 visant à renforcer l'accès des femmes aux responsabilités dans la fonction publique (1) — `JORFTEXT000047862217`
+- LOI n° 2023-629 du 20 juillet 2023 autorisant la ratification de la résolution A.1152 (32) relative aux amendements à la convention du 6 mars 1948 portant création de l'Organisation maritime internationale (1) — `JORFTEXT000047866731`
+- LOI n° 2023-630 du 20 juillet 2023 visant à faciliter la mise en œuvre des objectifs de lutte contre l'artificialisation des sols et à renforcer l'accompagnement des élus locaux (1) — `JORFTEXT000047866733`
+- LOI n° 2023-649 du 21 juillet 2023 visant à régulariser le plan local d'urbanisme intercommunal de la communauté de communes du Bas Chablais (1) — `JORFTEXT000047873054`
+- LOI n° 2023-650 du 22 juillet 2023 relative à la restitution des biens culturels ayant fait l'objet de spoliations dans le contexte des persécutions antisémites perpétrées entre 1933 et 1945 (1) — `JORFTEXT000047874541`
+- LOI n° 2023-652 du 23 juillet 2023 autorisant l'approbation du premier amendement à la convention adoptée à Espoo le 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière et du protocole à la convention adoptée à Espoo le 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière relatif à l'évaluation stratégique environnementale (1) — `JORFTEXT000047879048`
+- LOI n° 2023-653 du 23 juillet 2023 autorisant la ratification du protocole du 30 avril 2010 à la convention internationale de 1996 sur la responsabilité et l'indemnisation pour les dommages liés au transport par mer de substances nocives et potentiellement dangereuses (1) — `JORFTEXT000047879051`
+- LOI n° 2023-654 du 23 juillet 2023 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République du Sénégal sur l'octroi de l'autorisation d'exercer une activité professionnelle aux personnes à charge des agents des missions officielles de chaque Etat dans l'autre, signé à Paris le 7 septembre 2021, et de l'accord entre le Gouvernement de la République française et le Gouvernement de la République démocratique socialiste de Sri Lanka relatif à l'autorisation d'exercice d'une activité professionnelle salariée par les membres de la famille des agents des missions officielles de chaque Etat dans l'autre, signé à Paris le 23 février 2022 (1) — `JORFTEXT000047879053`
+- LOI n° 2023-656 du 25 juillet 2023 relative à l'accélération de la reconstruction et de la réfection des bâtiments dégradés ou détruits au cours des violences urbaines survenues du 27 juin au 5 juillet 2023 (1) — `JORFTEXT000047881941`
+- LOI n° 2023-659 du 26 juillet 2023 visant à lutter contre le dumping social sur le transmanche et à renforcer la sécurité du transport maritime (1) — `JORFTEXT000047887525`
+- LOI n° 2023-668 du 27 juillet 2023 visant à protéger les logements contre l'occupation illicite (1) — `JORFTEXT000047897040`
+- LOI n° 2023-703 du 1er août 2023 relative à la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (1) — `JORFTEXT000047914986`
+- LOI n° 2023-973 du 23 octobre 2023 relative à l'industrie verte (1) — `JORFTEXT000048242288`
+- LOI n° 2023-1023 du 6 novembre 2023 autorisant l'approbation du protocole entre le Gouvernement de la République française et le Gouvernement de la République de Macédoine du Nord portant application de l'accord du 18 septembre 2007 concernant la réadmission des personnes en séjour irrégulier, signé à Skopje le 5 juillet 2021 (1) — `JORFTEXT000048368151`
+- LOI n° 2023-1041 du 17 novembre 2023 portant mesures d'urgence pour lutter contre l'inflation concernant les produits de grande consommation (1) — `JORFTEXT000048423101`
+- LOI n° 2023-1059 du 20 novembre 2023 d'orientation et de programmation du ministère de la justice 2023-2027 (1) — `JORFTEXT000048430512`
+- LOI organique n° 2023-1058 du 20 novembre 2023 relative à l'ouverture, à la modernisation et à la responsabilité du corps judiciaire (1) — `JORFTEXT000048430497`
+- LOI n° 2023-1107 du 29 novembre 2023 portant transposition de l'accord national interprofessionnel relatif au partage de la valeur au sein de l'entreprise (1) — `JORFTEXT000048480565`
+- LOI n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 (1) — `JORFTEXT000048493365`
+- LOI n° 2023-1177 du 14 décembre 2023 visant à assurer la pérennité des établissements de spectacles cinématographiques et l'accès au cinéma dans les outre mer (1) — `JORFTEXT000048566885`
+- LOI n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques pour les années 2023 à 2027 (1) — `JORFTEXT000048581885`
+- LOI n° 2023-1196 du 18 décembre 2023 pour le plein emploi (1) — `JORFTEXT000048581935`
+- LOI n° 2023-1232 du 22 décembre 2023 autorisant l'approbation de la convention entre le Gouvernement de la République française et le Gouvernement du Royaume du Danemark pour l'élimination de la double imposition en matière d'impôts sur le revenu et la prévention de l'évasion et de la fraude fiscales et la ratification de la convention entre la République française et la République hellénique pour l'élimination de la double imposition en matière d'impôts sur le revenu et pour la prévention de l'évasion et de la fraude fiscales (1) — `JORFTEXT000048657925`
+- LOI n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024 (1) — `JORFTEXT000048668665`
+- LOI n° 2023-1251 du 26 décembre 2023 relative à la restitution de restes humains appartenant aux collections publiques (1) — `JORFTEXT000048668800`
+- LOI n° 2023-1252 du 26 décembre 2023 visant à prolonger en 2024 l'utilisation des titres restaurant pour des achats de produits alimentaires non directement consommables (1) — `JORFTEXT000048668803`
+- LOI n° 2023-1264 du 27 décembre 2023 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République du Panama relatif à l'exercice d'activités professionnelles rémunérées par les membres des familles des agents des missions officielles de chaque Etat dans l'autre (1) — `JORFTEXT000048678290`
+- LOI n° 2023-1265 du 27 décembre 2023 autorisant l'approbation de l'avenant entre le Gouvernement de la République française et le Gouvernement du Grand-Duché de Luxembourg au protocole d'accord du 20 mars 2018 relatif au renforcement de la coopération en matière de transports transfrontaliers et à la convention du 23 octobre 2020 relative au financement d'aménagements visant à renforcer la desserte ferroviaire et favoriser les mobilités durables (1) — `JORFTEXT000048678292`
+- LOI n° 2023-1266 du 27 décembre 2023 autorisant l'approbation de l'accord entre le Gouvernement de la République française et la Banque internationale pour la reconstruction et le développement, l'Association internationale de développement, la Société financière internationale, l'Agence multilatérale de garantie des investissements et le Centre international pour le règlement des différends relatifs aux investissements (1) — `JORFTEXT000048678294`
+- LOI n° 2023-1267 du 27 décembre 2023 visant à faciliter la mobilité internationale des alternants, pour un « Erasmus de l'apprentissage » (1) — `JORFTEXT000048678296`
+- LOI n° 2023-1268 du 27 décembre 2023 visant à améliorer l'accès aux soins par l'engagement territorial des professionnels (1) — `JORFTEXT000048678304`
+- LOI n° 2023-1269 du 27 décembre 2023 relative aux services express régionaux métropolitains (1) — `JORFTEXT000048678343`
+- LOI n° 2023-1270 du 27 décembre 2023 relative à l'ouverture à la concurrence du réseau de bus francilien de la RATP (1) — `JORFTEXT000048678366`
+- LOI n° 2023-1289 du 28 décembre 2023 relative à la prévisibilité de l'organisation des services de la navigation aérienne en cas de mouvement social et à l'adéquation entre l'ampleur de la grève et la réduction du trafic (1) — `JORFTEXT000048706102`
+- LOI n° 2023-1322 du 29 décembre 2023 de finances pour 2024 (1) — `JORFTEXT000048727345`
+- LOI n° 2023-1380 du 30 décembre 2023 visant à revaloriser le métier de secrétaire de mairie (1) — `JORFTEXT000048734585`
+
+## 2024
+
+- LOI n° 2024-42 du 26 janvier 2024 pour contrôler l'immigration, améliorer l'intégration (1) — `JORFTEXT000049040245`
+- LOI n° 2024-84 du 6 février 2024 autorisant l'approbation de la convention d'entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République de Maurice et la convention d'extradition entre le Gouvernement de la République française et le Gouvernement de la République de Maurice (1) — `JORFTEXT000049097485`
+- LOI n° 2024-120 du 19 février 2024 visant à garantir le respect du droit à l'image des enfants (1) — `JORFTEXT000049163317`
+- LOI n° 2024-174 du 6 mars 2024 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la Principauté d'Andorre concernant la démarcation et l'entretien de la frontière (1) — `JORFTEXT000049241383`
+- LOI constitutionnelle n° 2024-200 du 8 mars 2024 relative à la liberté de recourir à l'interruption volontaire de grossesse (1) — `JORFTEXT000049251463`
+- LOI n° 2024-201 du 8 mars 2024 visant à renforcer la protection des mineurs et l'honorabilité dans le sport (1) — `JORFTEXT000049251465`
+- LOI n° 2024-233 du 18 mars 2024 visant à mieux protéger et accompagner les enfants victimes et covictimes de violences intrafamiliales (1) — `JORFTEXT000049291163`
+- LOI n° 2024-245 du 21 mars 2024 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement du Canada relatif au déploiement d'agents de sûreté en vol (1) — `JORFTEXT000049309563`
+- LOI n° 2024-246 du 21 mars 2024 autorisant l'approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Moldavie pour l'élimination de la double imposition en matière d'impôts sur le revenu et pour la prévention de l'évasion et de la fraude fiscales (1) — `JORFTEXT000049309565`
+- LOI n° 2024-247 du 21 mars 2024 renforçant la sécurité et la protection des maires et des élus locaux (1) — `JORFTEXT000049309567`
+- LOI n° 2024-250 du 22 mars 2024 visant à faciliter la mise à disposition aux régions du réseau routier national non concédé (1) — `JORFTEXT000049314103`
+- LOI n° 2024-279 du 29 mars 2024 tendant à tenir compte de la capacité contributive des collectivités territoriales dans l'attribution des subventions et dotations destinées aux investissements relatifs à la transition écologique des bâtiments scolaires (1) — `JORFTEXT000049343003`
+- LOI n° 2024-300 du 2 avril 2024 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement du Land du Bade-Wurtemberg relatif à la création d'une compagnie de gendarmerie fluviale franco-allemande sur le Rhin (1) — `JORFTEXT000049358003`
+- LOI n° 2024-301 du 2 avril 2024 visant à pérenniser les jardins d'enfants gérés par une collectivité publique ou bénéficiant de financements publics (1) — `JORFTEXT000049358005`
+- LOI n° 2024-309 du 5 avril 2024 relative à la mise en place et au fonctionnement de la commission d'évaluation de l'aide publique au développement instituée par la loi n° 2021-1031 du 4 août 2021 (1) — `JORFTEXT000049373323`
+- LOI n° 2024-310 du 5 avril 2024 visant à favoriser le réemploi des véhicules, au service des mobilités durables et solidaires sur les territoires (1) — `JORFTEXT000049373326`
+- LOI n° 2024-317 du 8 avril 2024 portant mesures pour bâtir la société du bien-vieillir et de l'autonomie (1) — `JORFTEXT000049385823`
+- LOI n° 2024-321 du 9 avril 2024 autorisant la ratification du traité d'entraide judiciaire en matière pénale entre la République française et la République du Kazakhstan (1) — `JORFTEXT000049392423`
+- LOI n° 2024-322 du 9 avril 2024 visant à l'accélération et à la simplification de la rénovation de l'habitat dégradé et des grandes opérations d'aménagement (1) — `JORFTEXT000049392425`
+- LOI n° 2024-330 du 11 avril 2024 visant à protéger le groupe Électricité de France d'un démembrement (1) — `JORFTEXT000049405323`
+- LOI n° 2024-344 du 15 avril 2024 visant à soutenir l'engagement bénévole et à simplifier la vie associative (1) — `JORFTEXT000049418388`
+- LOI n° 2024-345 du 15 avril 2024 ratifiant l'ordonnance n° 2023-389 du 24 mai 2023 modifiant les dispositions du code général de la propriété des personnes publiques relatives à la Polynésie française (1) — `JORFTEXT000049418430`
+- LOI n° 2024-346 du 15 avril 2024 visant à adapter le droit de la responsabilité civile aux enjeux actuels (1) — `JORFTEXT000049418434`
+- LOI organique n° 2024-343 du 15 avril 2024 portant report du renouvellement général des membres du congrès et des assemblées de province de la Nouvelle-Calédonie (1) — `JORFTEXT000049418383`
+- LOI n° 2024-353 du 17 avril 2024 autorisant l'approbation de l'accord global dans le domaine du transport aérien entre les Etats membres de l'Association des nations de l'Asie du sud-est, et l'Union européenne et ses Etats membres (1) — `JORFTEXT000049429503`
+- LOI n° 2024-364 du 22 avril 2024 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière d'économie, de finances, de transition écologique, de droit pénal, de droit social et en matière agricole (1) — `JORFTEXT000049453263`
+- LOI n° 2024-420 du 10 mai 2024 visant à renforcer la lutte contre les dérives sectaires et à améliorer l'accompagnement des victimes (1) — `JORFTEXT000049523123`
+- LOI n° 2024-449 du 21 mai 2024 visant à sécuriser et à réguler l'espace numérique (1) — `JORFTEXT000049563368`
+- LOI n° 2024-450 du 21 mai 2024 relative à l'organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire (1) — `JORFTEXT000049563783`
+- LOI organique n° 2024-448 du 21 mai 2024 modifiant la loi organique n° 2010-837 du 23 juillet 2010 relative à l'application du cinquième alinéa de l'article 13 de la Constitution (1) — `JORFTEXT000049563363`
+- LOI n° 2024-456 du 23 mai 2024 ratifiant l'ordonnance n° 2023-285 du 19 avril 2023 portant extension et adaptation à la Polynésie française, à la Nouvelle-Calédonie et aux îles Wallis et Futuna de diverses dispositions législatives relatives à la santé (1) — `JORFTEXT000049583373`
+- LOI n° 2024-475 du 27 mai 2024 visant la prise en charge par l'Etat de l'accompagnement humain des élèves en situation de handicap durant le temps de pause méridienne (1) — `JORFTEXT000049602933`
+- LOI n° 2024-494 du 31 mai 2024 visant à assurer une justice patrimoniale au sein de la famille (1) — `JORFTEXT000049629693`
+- LOI n° 2024-536 du 13 juin 2024 renforçant l'ordonnance de protection et créant l'ordonnance provisoire de protection immédiate (1) — `JORFTEXT000049707555`
+- LOI n° 2024-537 du 13 juin 2024 visant à accroître le financement des entreprises et l'attractivité de la France (1) — `JORFTEXT000049707573`
+- LOI n° 2024-538 du 13 juin 2024 visant à poursuivre la dématérialisation de l'état civil du ministère de l'Europe et des affaires étrangères (1) — `JORFTEXT000049707721`
+- LOI n° 2024-582 du 24 juin 2024 améliorant l'efficacité des dispositifs de saisie et de confiscation des avoirs criminels (1) — `JORFTEXT000049775573`
+- LOI n° 2024-850 du 25 juillet 2024 visant à prévenir les ingérences étrangères en France (1) — `JORFTEXT000050052193`
+- LOI n° 2024-1017 du 13 novembre 2024 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de l'Etat indépendant de Papouasie-Nouvelle-Guinée relatif à la coopération en matière de défense et au statut des forces (1) — `JORFTEXT000050490636`
+- LOI n° 2024-1018 du 13 novembre 2024 autorisant la ratification de l'accord se rapportant à la convention des Nations unies sur le droit de la mer et portant sur la conservation et l'utilisation durable de la diversité biologique marine des zones ne relevant pas de la juridiction nationale (1) — `JORFTEXT000050490638`
+- LOI n° 2024-1028 du 15 novembre 2024 visant à améliorer le repérage et l'accompagnement des personnes présentant des troubles du neuro-développement et à favoriser le répit des proches aidants (1) — `JORFTEXT000050500482`
+- LOI organique n° 2024-1026 du 15 novembre 2024 visant à reporter le renouvellement général des membres du congrès et des assemblées de province de la Nouvelle-Calédonie (1) — `JORFTEXT000050500464`
+- LOI n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (1) — `JORFTEXT000050612711`
+- LOI n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour 2024 (1) — `JORFTEXT000050754939`
+- LOI n° 2024-1188 du 20 décembre 2024 spéciale prévue par l'article 45 de la loi organique du 1er août 2001 relative aux lois de finances (1) — `JORFTEXT000050805059`
+
+## 2025
+
+- LOI n° 2025-74 du 29 janvier 2025 relative à l'instauration d'un nombre minimum de soignants par patient hospitalisé (1) — `JORFTEXT000051058565`
+- LOI n° 2025-106 du 5 février 2025 visant à améliorer la prise en charge des soins et dispositifs spécifiques au traitement du cancer du sein par l'assurance maladie (1) — `JORFTEXT000051138764`
+- LOI n° 2025-115 du 7 février 2025 visant à proroger la loi n° 2017-285 du 6 mars 2017 relative à l'assainissement cadastral et à la résorption du désordre de la propriété (1) — `JORFTEXT000051144918`
+- LOI n° 2025-127 du 14 février 2025 de finances pour 2025 (1) — `JORFTEXT000051168007`
+- LOI n° 2025-128 du 14 février 2025 visant à permettre l'élection du maire d'une commune nouvelle en cas de conseil municipal incomplet (1) — `JORFTEXT000051169614`
+- LOI n° 2025-136 du 15 février 2025 visant à adapter le fonctionnement des instances de gouvernance des chambres d'agriculture et de la mutualité sociale agricole (1) — `JORFTEXT000051171077`
+- LOI n° 2025-139 du 17 février 2025 autorisant l'approbation de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement du Grand-duché de Luxembourg en vue d'éviter les doubles impositions et de prévenir l'évasion et la fraude fiscales en matière d'impôts sur le revenu et la fortune (1) — `JORFTEXT000051186802`
+- LOI n° 2025-140 du 17 février 2025 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République fédérale d'Allemagne relatif à l'apprentissage transfrontalier (1) — `JORFTEXT000051186804`
+- LOI n° 2025-176 du 24 février 2025 d'urgence pour Mayotte (1) — `JORFTEXT000051244562`
+- LOI n° 2025-188 du 27 février 2025 visant à protéger la population des risques liés aux substances perfluoroalkylées et polyfluoroalkylées (1) — `JORFTEXT000051260902`
+- LOI n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025 (1) — `JORFTEXT000051269481`
+- LOI n° 2025-250 du 20 mars 2025 autorisant la ratification du traité sur la coopération dans le domaine de la défense entre la République française et le Royaume d'Espagne (1) — `JORFTEXT000051357514`
+- LOI n° 2025-268 du 24 mars 2025 d'orientation pour la souveraineté alimentaire et le renouvellement des générations en agriculture (1) — `JORFTEXT000051368091`
+- LOI n° 2025-269 du 24 mars 2025 visant à proroger le dispositif d'expérimentation favorisant l'égalité des chances pour l'accès à certaines écoles de service public (1) — `JORFTEXT000051368383`
+- LOI n° 2025-272 du 25 mars 2025 autorisant l'approbation de l'accord sur la création d'un espace aérien commun entre l'Union européenne et ses Etats membres, d'une part, et la République d'Arménie, d'autre part, et de l'accord sur la création d'un espace aérien commun entre l'Union européenne et ses Etats membres, d'une part, et l'Ukraine, d'autre part (1) — `JORFTEXT000051376542`
+- LOI n° 2025-273 du 25 mars 2025 autorisant l'approbation de la convention d'extradition entre le Gouvernement de la République française et le Gouvernement du Royaume du Cambodge (1) — `JORFTEXT000051376545`
+- LOI n° 2025-274 du 25 mars 2025 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République d'Indonésie relatif à la coopération dans le domaine de la défense (1) — `JORFTEXT000051376547`
+- LOI n° 2025-327 du 11 avril 2025 visant à assouplir la gestion des compétences « eau » et « assainissement » (1) — `JORFTEXT000051451755`
+- LOI n° 2025-336 du 14 avril 2025 visant à convertir des centrales à charbon vers des combustibles moins émetteurs en dioxyde de carbone pour permettre une transition écologique plus juste socialement (1) — `JORFTEXT000051465651`
+- LOI n° 2025-337 du 14 avril 2025 visant à renforcer la stabilité économique et la compétitivité du secteur agroalimentaire (1) — `JORFTEXT000051465667`
+- LOI n° 2025-339 du 15 avril 2025 autorisant l'approbation de la résolution n° 259 portant modification de l'article 1er de l'Accord portant création de la Banque européenne pour la reconstruction et le développement afin de permettre l'élargissement limité et progressif du champ d'action géographique de la Banque à l'Afrique subsaharienne et à l'Irak (1) — `JORFTEXT000051468800`
+- LOI n° 2025-379 du 28 avril 2025 relative au renforcement de la sûreté dans les transports (1) — `JORFTEXT000051528207`
+- LOI n° 2025-391 du 30 avril 2025 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, environnementale, énergétique, de transport, de santé et de circulation des personnes (1) — `JORFTEXT000051538879`
+- LOI n° 2025-415 du 13 mai 2025 visant à réduire et à encadrer les frais bancaires sur succession (1) — `JORFTEXT000051586300`
+- LOI n° 2025-444 du 21 mai 2025 visant à harmoniser le mode de scrutin aux élections municipales afin de garantir la vitalité démocratique, la cohésion municipale et la parité (1) — `JORFTEXT000051643176`
+- LOI organique n° 2025-443 du 21 mai 2025 visant à harmoniser le mode de scrutin aux élections municipales afin de garantir la vitalité démocratique, la cohésion municipale et la parité (1) — `JORFTEXT000051643172`
+- LOI n° 2025-449 du 23 mai 2025 autorisant l'approbation de l'accord-cadre entre le Gouvernement de la République française et les Nations unies portant sur les arrangements relatifs aux privilèges et immunités ainsi que d'autres questions afférentes aux réunions des Nations unies tenues sur le territoire français (1) — `JORFTEXT000051655987`
+- LOI n° 2025-474 du 30 mai 2025 autorisant l'approbation de l'accord portant création du Centre de développement des capacités cyber dans les Balkans occidentaux (C3BO) (1) — `JORFTEXT000051672385`
+- LOI n° 2025-486 du 2 juin 2025 relative au transfert à l'Etat des personnels enseignants de l'enseignement du premier degré dans les îles Wallis et Futuna (1) — `JORFTEXT000051680907`
+- LOI n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (1) — `JORFTEXT000051734851`
+- LOI n° 2025-534 du 13 juin 2025 expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer (1) — `JORFTEXT000051734927`
+- LOI organique n° 2025-531 du 13 juin 2025 fixant le statut du procureur de la République anti-criminalité organisée (1) — `JORFTEXT000051734847`
+- LOI n° 2025-566 du 23 juin 2025 autorisant la ratification de la résolution LP.3(4) portant amendement de l'article 6 du Protocole de Londres de 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et autres matières (1) — `JORFTEXT000051782992`
+- LOI n° 2025-567 du 23 juin 2025 autorisant l'approbation de l'avenant à la convention entre la France et la Suisse du 9 septembre 1966 modifiée, en vue d'éliminer les doubles impositions en matière d'impôts sur le revenu et sur la fortune et de prévenir la fraude et l'évasion fiscales (1) — `JORFTEXT000051782994`
+- LOI n° 2025-568 du 23 juin 2025 visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (1) — `JORFTEXT000051782996`
+- LOI n° 2025-579 du 27 juin 2025 autorisant la ratification du traité de coopération en matière de défense entre la République française et la République de Djibouti (1) — `JORFTEXT000051806011`
+- LOI n° 2025-580 du 27 juin 2025 visant à améliorer l'accès aux soins par la territorialisation et la formation (1) — `JORFTEXT000051806013`
+- LOI n° 2025-581 du 27 juin 2025 sur la profession d'infirmier (1) — `JORFTEXT000051806032`
+- LOI n° 2025-594 du 30 juin 2025 contre toutes les fraudes aux aides publiques (1) — `JORFTEXT000051824277`
+- LOI n° 2025-622 du 9 juillet 2025 créant l'homicide routier et visant à lutter contre la violence routière (1) — `JORFTEXT000051871463`
+- LOI n° 2025-640 du 15 juillet 2025 portant création de l'établissement public du commerce et de l'industrie de la collectivité de Corse (1) — `JORFTEXT000051894691`
+- LOI n° 2025-644 du 16 juillet 2025 relative à la restitution d'un bien culturel à la République de Côte d'Ivoire (1) — `JORFTEXT000051900012`
+- LOI n° 2025-658 du 18 juillet 2025 relative au droit de vote par correspondance des personnes détenues (1) — `JORFTEXT000051919380`
+- LOI n° 2025-677 du 21 juillet 2025 autorisant l'approbation de la convention d'entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République du Panama et de la convention d'extradition entre le Gouvernement de la République française et le Gouvernement de la République du Panama (1) — `JORFTEXT000051934845`
+- LOI n° 2025-794 du 11 août 2025 visant à lever les contraintes à l'exercice du métier d'agriculteur (1) — `JORFTEXT000052075814`
+- LOI n° 2025-795 du 11 août 2025 visant à réformer le mode d'élection des membres du conseil de Paris et des conseils municipaux de Lyon et de Marseille (1) — `JORFTEXT000052075863`
+- LOI n° 2025-796 du 11 août 2025 visant à faciliter le maintien en rétention des personnes condamnées pour des faits d'une particulière gravité et présentant de forts risques de récidive (1) — `JORFTEXT000052075884`
+- LOI n° 2025-797 du 11 août 2025 de programmation pour la refondation de Mayotte (1) — `JORFTEXT000052075903`
+- LOI organique n° 2025-793 du 11 août 2025 relative au Département-Région de Mayotte (1) — `JORFTEXT000052075804`
+- LOI n° 2025-983 du 22 octobre 2025 autorisant la ratification de la convention n° 155 sur la sécurité et la santé des travailleurs, 1981 (1) — `JORFTEXT000052415520`
+- LOI n° 2025-989 du 24 octobre 2025 portant transposition des accords nationaux interprofessionnels en faveur de l'emploi des salariés expérimentés et relatif à l'évolution du dialogue social (1) — `JORFTEXT000052430940`
+- LOI n° 2025-1044 du 3 novembre 2025 visant à garantir un cadre fiscal stable, juste et lisible pour nos micro-entrepreneurs et nos petites entreprises (1) — `JORFTEXT000052485808`
+- LOI n° 2025-1056 du 6 novembre 2025 autorisant l'approbation de l'accord de coopération dans le domaine de la défense entre le Gouvernement de la République française et le Gouvernement de la République de Macédoine du Nord (1) — `JORFTEXT000052533256`
+- LOI n° 2025-1058 du 6 novembre 2025 visant à renforcer la lutte contre la fraude bancaire (1) — `JORFTEXT000052533262`
+- LOI organique n° 2025-1055 du 6 novembre 2025 visant à reporter le renouvellement général des membres du congrès et des assemblées de province de la Nouvelle-Calédonie afin de permettre la poursuite de la discussion en vue d'un accord consensuel sur l'avenir institutionnel de la Nouvelle-Calédonie (1) — `JORFTEXT000052533249`
+- LOI n° 2025-1079 du 17 novembre 2025 élevant Alfred Dreyfus au grade de général de brigade (1) — `JORFTEXT000052587493`
+- LOI n° 2025-1129 du 26 novembre 2025 de simplification du droit de l'urbanisme et du logement (1) — `JORFTEXT000052857880`
+- LOI n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 (1) — `JORFTEXT000053000635`
+- LOI n° 2025-1225 du 16 décembre 2025 autorisant la ratification de plusieurs conventions-cadres relatives aux bureaux à contrôles nationaux juxtaposés, aux contrôles en cours de route et aux gares communes ou d'échange (1) — `JORFTEXT000053035678`
+- LOI n° 2025-1249 du 22 décembre 2025 portant création d'un statut de l'élu local (1) — `JORFTEXT000053142169`
+- LOI n° 2025-1316 du 26 décembre 2025 spéciale prévue par l'article 45 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (1) — `JORFTEXT000053173986`
+- LOI n° 2025-1317 du 26 décembre 2025 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République de Chypre sur la coopération lors des opérations d'évacuation à partir de la région du Moyen-Orient via le territoire de la République de Chypre dans le cadre d'une situation de crise (1) — `JORFTEXT000053173990`
+- LOI n° 2025-1374 du 29 décembre 2025 visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortement et par toutes les femmes avant la loi n° 75-17 du 17 janvier 1975 relative à l'interruption volontaire de la grossesse (1) — `JORFTEXT000053201475`
+- LOI n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026 (1) — `JORFTEXT000053226384`
+
+## 2026
+
+- LOI n° 2026-28 du 28 janvier 2026 autorisant l'approbation de l'accord sous forme d'échange de notes verbales entre le Gouvernement de la République française et le Gouvernement de la République de Moldavie relatif à l'échange de permis de conduire (1) — `JORFTEXT000053411278`
+- LOI n° 2026-34 du 29 janvier 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et l'Observatoire du réseau d'antennes d'un kilomètre carré (SKAO) relatif à l'adhésion de la France à l'Observatoire (1) — `JORFTEXT000053416861`
+- LOI n° 2026-103 du 19 février 2026 de finances pour 2026 (1) — `JORFTEXT000053508155`
+- LOI n° 2026-122 du 23 février 2026 relative à la confidentialité des consultations des juristes d'entreprise (1) — `JORFTEXT000053568123`
+- LOI n° 2026-145 du 2 mars 2026 autorisant l'approbation de la résolution n° F/BG/2023/04 relative aux amendements à l'accord portant création du Fonds africain de développement (1) — `JORFTEXT000053607699`
+- LOI n° 2026-148 du 3 mars 2026 autorisant l'approbation de l'avenant à la convention d'entraide judiciaire en matière pénale du 28 mai 1996 entre le Gouvernement de la République française et le Gouvernement de la République fédérative du Brésil (1) — `JORFTEXT000053613040`
+- LOI n° 2026-167 du 6 mars 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement du Monténégro relatif à la coopération dans le domaine de la défense (1) — `JORFTEXT000053634518`
+- LOI n° 2026-201 du 20 mars 2026 relative à l'organisation des jeux Olympiques et Paralympiques de 2030 (1) — `JORFTEXT000053707088`
+- LOI n° 2026-246 du 7 avril 2026 autorisant l'approbation de la convention de coopération judiciaire internationale entre le Gouvernement de la République française et l'Organisation des Nations unies représentée par le Mécanisme d'enquête indépendant pour le Myanmar (1) — `JORFTEXT000053773134`
+- LOI n° 2026-247 du 7 avril 2026 relative aux missions des professionnels de santé, vétérinaires, psychothérapeutes et psychologues des services d'incendie et de secours (1) — `JORFTEXT000053773136`
+- LOI n° 2026-248 du 7 avril 2026 visant à simplifier la sortie de l'indivision et la gestion des successions vacantes (1) — `JORFTEXT000053773159`
+- LOI n° 2026-257 du 9 avril 2026 autorisant l'approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République italienne relative à l'entretien courant et à l'exploitation de la section située en territoire français de la ligne ferroviaire Coni-Breil-Vintimille (1) — `JORFTEXT000053787427`
+- LOI n° 2026-300 du 21 avril 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et l'Agence spatiale européenne concernant les installations de l'Agence spatiale européenne en France (1) — `JORFTEXT000053925334`
+- LOI n° 2026-325 du 29 avril 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et la Communauté des Caraïbes relatif à l'adhésion au protocole sur les privilèges et immunités de la Communauté des Caraïbes du 14 janvier 1985 (1) — `JORFTEXT000053980953`
+- LOI n° 2026-351 du 9 mai 2026 relative à la restitution de biens culturels ayant fait l'objet d'une appropriation illicite (1) — `JORFTEXT000054049788`
+- LOI n° 2026-381 du 19 mai 2026 visant à soutenir les collectivités territoriales dans la prévention et la gestion des inondations (1) — `JORFTEXT000054113360`
+- LOI n° 2026-403 du 26 mai 2026 de simplification de la vie économique (1) — `JORFTEXT000054131304`
+- LOI n° 2026-404 du 26 mai 2026 visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (1) — `JORFTEXT000054131776`
+- LOI organique n° 2026-410 du 28 mai 2026 portant régularisation des natifs dans le corps électoral pour les élections au congrès et aux assemblées de province de Nouvelle-Calédonie (1) — `JORFTEXT000054148972`
+- LOI n° 2026-441 du 4 juin 2026 portant pérennisation du contrat de professionnalisation expérimental (1) — `JORFTEXT000054199669`
+- LOI n° 2026-442 du 4 juin 2026 visant à étendre à toutes les communes la compensation financière prévue pour les communes de plus de 3 500 habitants pour l'exercice de l'ensemble des compétences du service public de la petite enfance (1) — `JORFTEXT000054199673`
+- LOI n° 2026-491 du 12 juin 2026 visant à reconnaître la responsabilité de l'Etat et à indemniser les victimes du chlordécone (1) — `JORFTEXT000054245243`
+- LOI n° 2026-492 du 12 juin 2026 visant à améliorer la protection et l'accompagnement des parents d'enfants atteints d'un cancer, d'une maladie grave ou d'un handicap (1) — `JORFTEXT000054245251`
+- LOI n° 2026-510 du 15 juin 2026 autorisant l'approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Finlande pour l'élimination de la double imposition en matière d'impôts sur le revenu et la prévention de l'évasion et de la fraude fiscales et l'approbation de l'avenant à la convention entre le Gouvernement de la République française et le Gouvernement du Royaume de Suède en vue d'éviter les doubles impositions et de prévenir l'évasion fiscale en matière d'impôts sur le revenu et sur la fortune (1) — `JORFTEXT000054256628`
+- LOI n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales (1) — `JORFTEXT000054309429`
+- LOI n° 2026-542 du 26 juin 2026 relative à la sortie des collections publiques de restes humains kali'nas et arawaks en vue de funérailles sur le territoire de la Guyane (1) — `JORFTEXT000054321342`
+- LOI n° 2026-554 du 29 juin 2026 visant à relancer les investissements dans le secteur de l'hydroélectricité pour contribuer à la transition énergétique (1) — `JORFTEXT000054340720`
+- LOI n° 2026-555 du 29 juin 2026 visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France hexagonale de 1962 à 1984 (1) — `JORFTEXT000054340930`
+- LOI n° 2026-574 du 30 juin 2026 portant habilitation de l'assemblée de Martinique à fixer des règles applicables sur son territoire en application de l'article 73 de la Constitution en matière d'énergie, d'eau et d'assainissement (1) — `JORFTEXT000054360963`
+- LOI n° 2026-586 du 1er juillet 2026 autorisant l'approbation de la convention d'entraide judiciaire en matière pénale entre le Gouvernement de la République française et le Gouvernement de la République du Suriname (1) — `JORFTEXT000054371309`
+- LOI n° 2026-587 du 1er juillet 2026 autorisant l'approbation de l'accord de partenariat et de coopération renforcé entre l'Union européenne et ses Etats membres, d'une part, et la République kirghize, d'autre part (1) — `JORFTEXT000054371311`
+- LOI n° 2026-602 du 8 juillet 2026 visant à réduire l'impact environnemental de l'industrie textile (1) — `JORFTEXT000054399113`
+- LOI n° 2026-630 du 13 juillet 2026 visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance (1) — `JORFTEXT000054423823`
+- LOI n° 2026-645 du 22 juillet 2026 autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement du Royaume des Pays-Bas portant délimitation de la frontière entre la République française (Saint-Martin) et le Royaume des Pays-Bas (Sint Maarten) (1) — `JORFTEXT000054456158`
+- LOI n° 2026-651 du 23 juillet 2026 sur la justice criminelle et le respect des victimes (1) — `JORFTEXT000054470584`
+- LOI organique n° 2026-650 du 23 juillet 2026 relative au renforcement des juridictions criminelles (1) — `JORFTEXT000054470570`
+- LOI n° 2026-668 du 27 juillet 2026 visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires (1) — `JORFTEXT000054496977`
+- LOI n° 2026-725 du 3 août 2026 relative à l'organisation, à la gestion et au financement du sport professionnel (1) — `JORFTEXT000054608060`
+- LOI n° 2026-791 du 16 août 2026 actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (1) — `JORFTEXT000054694832`
+- LOI n° 2026-794 du 18 août 2026 relative au droit à l'aide à mourir (1) — `JORFTEXT000054706877`
+- LOI n° 2026-795 du 18 août 2026 visant à moderniser la gestion du patrimoine immobilier de l'Etat (1) — `JORFTEXT000054706983`
+- LOI n° 2026-796 du 18 août 2026 d'urgence pour la protection et la souveraineté agricoles (1) — `JORFTEXT000054707007`
+- LOI n° 2026-797 du 18 août 2026 pour une montagne vivante et souveraine (1) — `JORFTEXT000054707261`
+- LOI n° 2026-798 du 18 août 2026 visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (1) — `JORFTEXT000054707332`
+- LOI n° 2026-813 du 24 août 2026 visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (1) — `JORFTEXT000054743001`
+- LOI n° 2026-962 du 19 octobre 2026 autorisant l'approbation de la convention d'extradition entre le Gouvernement de la République française et le Gouvernement de la République de Colombie (1) — `JORFTEXT000054999122`
+- LOI n° 2026-963 du 19 octobre 2026 autorisant l'approbation de l'accord multilatéral entre autorités compétentes portant sur l'échange des informations GloBE (1) — `JORFTEXT000054999124`
+- LOI n° 2026-992 du 26 octobre 2026 relative à l'expérimentation d'une gouvernance territoriale unifiée pour le centre de ressources, d'expertise et de performance sportive (CREPS) de Vichy (1) — `JORFTEXT000055017965`
+- LOI n° 2026-1008 du 29 octobre 2026 portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français (1) — `JORFTEXT000055029360`
+- LOI n° 2026-1015 du 2 novembre 2026 portant abrogation du « code noir » (1) — `JORFTEXT000055047268`
+
+## sans date
+
+- LOI n° 2025-1251 du 22 décembre 2025 relative à la protection sociale complémentaire des agents publics territoriaux (1) — `JORFTEXT000053142418`
+- Loi du 4 juillet 1837 relative aux poids et mesures. — `JORFTEXT000053561797`

@@ -1,0 +1,2205 @@
+# Décrets et décrets-lois — 2010 à 2012
+
+## 2010
+
+- Décret n° 2010-1300 du 29 octobre 2010 relatif aux dispositions du code général des collectivités territoriales concernant les modalités d'encaissement, de recouvrement et de contrôle des prélèvements spécifiques aux jeux de casinos exploités en application de la loi du 15 juin 1907 — `JORFTEXT000022972470`
+- Décret n° 2010-1304 du 29 octobre 2010 relatif aux procédures de traitement des situations de surendettement des particuliers — `JORFTEXT000022973008`
+- Décret n° 2010-1305 du 29 octobre 2010 relatif au mode de calcul des indemnités journalières dues au titre de la maladie, de la maternité et des accidents du travail et maladies professionnelles — `JORFTEXT000022973201`
+- Décret n° 2010-1306 du 29 octobre 2010 relatif au mode de calcul des indemnités journalières dues au titre de la maladie, de la maternité et des accidents du travail et maladies professionnelles — `JORFTEXT000022973222`
+- Décret n° 2010-1308 du 2 novembre 2010 portant création du Comité national de soutien à la parentalité — `JORFTEXT000022991181`
+- Décret n° 2010-1309 du 2 novembre 2010 relatif à l'établissement public d'aménagement Euroméditerranée — `JORFTEXT000022992738`
+- Décret n° 2010-1310 du 2 novembre 2010 relatif au registre spécial des agents commerciaux — `JORFTEXT000022992790`
+- Décret n° 2010-1314 du 2 novembre 2010 relatif aux obligations de service public incombant aux sociétés de courses de chevaux et aux modalités d'intervention des sociétés mères — `JORFTEXT000022993043`
+- Décret n° 2010-1317 du 3 novembre 2010 relatif à la Commission nationale de conciliation prévue par l'article 5 de la loi n° 2009-1291 du 26 octobre 2009 relative au transfert aux départements des parcs de l'équipement et à l'évolution de la situation des ouvriers des parcs et ateliers — `JORFTEXT000023001862`
+- Décret n° 2010-1319 du 3 novembre 2010 relatif au calendrier des évaluations et aux modalités de restitution des résultats des évaluations des établissements sociaux et médico-sociaux — `JORFTEXT000023001910`
+- Décret n° 2010-1316 du 4 novembre 2010 relatif au Centre d'études prospectives et d'informations internationales — `JORFTEXT000023001713`
+- Décret n° 2010-1318 du 4 novembre 2010 portant création d'une brigade nationale de répression de la délinquance fiscale — `JORFTEXT000023001867`
+- Décret n° 2010-1322 du 4 novembre 2010 portant suppression du contrôle économique et financier de l'Etat sur l'Union financière pour le développement de l'économie céréalière (UNIGRAINS) — `JORFTEXT000023008423`
+- Décret n° 2010-1323 du 4 novembre 2010 portant modification de divers statuts particuliers de la fonction publique hospitalière — `JORFTEXT000023008521`
+- Décret n° 2010-1324 du 5 novembre 2010 relatif au fonctionnement de la commission des infractions fiscales — `JORFTEXT000023009023`
+- Décret n° 2010-1325 du 5 novembre 2010 relatif à la conférence médicale d'établissement des établissements de santé privés et à diverses modifications du code de la santé publique — `JORFTEXT000023009097`
+- Décret n° 2010-1326 du 5 novembre 2010 relatif au montant du plafond de cotisations de sécurité sociale à Mayotte — `JORFTEXT000023009108`
+- Décret n° 2010-1327 du 5 novembre 2010 relatif aux modalités d'agrément des opérateurs et de certification des vins ne bénéficiant pas d'une appellation d'origine protégée ou d'une indication géographique protégée et portant une mention de cépage ou de millésime — `JORFTEXT000023009118`
+- Décret n° 2010-1328 du 5 novembre 2010 relatif à la mise en œuvre du régime d'aides spécifiques pour le secteur des fruits et légumes dans le cadre de la politique agricole commune — `JORFTEXT000023009143`
+- Décret n° 2010-1329 du 8 novembre 2010 relatif à la commercialisation des matériels de multiplication des plantes fruitières et des plantes fruitières destinées à la production de fruits — `JORFTEXT000023108361`
+- Décret n° 2010-1331 du 8 novembre 2010 relatif aux conditions d'actualisation des plafonds de ressources des bénéficiaires de la législation sur les habitations à loyer modéré et des nouvelles aides de l'Etat en secteur locatif — `JORFTEXT000023022741`
+- Décret n° 2010-1334 du 8 novembre 2010 modifiant l'article D. 1221-29 du code du travail relatif aux déclarations mensuelles de mouvements de main-d'œuvre — `JORFTEXT000023023040`
+- Décret n° 2010-1340 du 9 novembre 2010 modifiant diverses dispositions relatives à l'Institut français du cheval et de l'équitation — `JORFTEXT000023023184`
+- Décret n° 2010-1342 du 9 novembre 2010 fixant l'échelonnement indiciaire applicable au corps des ingénieurs des sciences géographiques et du numérique de l'Institut national de l'information géographique et forestière — `JORFTEXT000023032657`
+- Décret n° 2010-1344 du 9 novembre 2010 modifiant le décret n° 2006-1779 du 23 décembre 2006 portant dispositions statutaires relatives au corps des attachés d'administration de l'intérieur et de l'outre-mer — `JORFTEXT000023032741`
+- Décret n° 2010-1345 du 9 novembre 2010 modifiant le décret n° 2007-1488 du 17 octobre 2007 relatif à l'emploi de conseiller d'administration de l'intérieur et de l'outre-mer — `JORFTEXT000023032754`
+- Décret n° 2010-1346 du 9 novembre 2010 portant statut particulier du corps des secrétaires administratifs de l'intérieur et de l'outre-mer et relatif aux modalités temporaires d'accès au corps des attachés d'administration de l'intérieur et de l'outre-mer — `JORFTEXT000023032766`
+- Décret n° 2010-1347 du 9 novembre 2010 portant création du peloton de surveillance et d'intervention de la gendarmerie de Saint-Paul-lès-Durance (Bouches-du-Rhône) — `JORFTEXT000023032834`
+- Décret n° 2010-1348 du 9 novembre 2010 fixant les conditions de prise en charge des dépenses obligatoires des communes participant à un regroupement pédagogique intercommunal en application de l'article L. 442-5-1 du code de l'éducation — `JORFTEXT000023032902`
+- Décret n° 2010-1349 du 9 novembre 2010 modifiant le décret n° 2008-950 du 12 septembre 2008 portant statut particulier des corps des commissaires de l'armée de terre, des commissaires de la marine et des commissaires de l'air — `JORFTEXT000023032907`
+- Décret n° 2010-1351 du 9 novembre 2010 relatif à la subvention pour surcharge foncière — `JORFTEXT000023033024`
+- Décret n° 2010-1352 du 9 novembre 2010 fixant pour l'année 2010 la quote-part des ressources du budget du Département de Mayotte destinée à alimenter le fonds intercommunal de péréquation — `JORFTEXT000023033030`
+- Décret n° 2010-1357 du 9 novembre 2010 portant statut particulier du cadre d'emplois des techniciens territoriaux — `JORFTEXT000023036671`
+- Décret n° 2010-1358 du 9 novembre 2010 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 17-II du décret n° 2010-1357 du 9 novembre 2010 portant statut particulier du cadre d'emplois des techniciens territoriaux — `JORFTEXT000023036811`
+- Décret n° 2010-1359 du 9 novembre 2010 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 17-III du décret n° 2010-1357 du 9 novembre 2010 portant statut particulier du cadre d'emplois des techniciens territoriaux — `JORFTEXT000023036829`
+- Décret n° 2010-1360 du 9 novembre 2010 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 11 du décret n° 2010-1357 du 9 novembre 2010 portant statut particulier du cadre d'emplois des techniciens territoriaux — `JORFTEXT000023036847`
+- Décret n° 2010-1361 du 9 novembre 2010 fixant les modalités d'organisation des concours pour le recrutement des techniciens territoriaux — `JORFTEXT000023036865`
+- Décret n° 2010-1353 du 10 novembre 2010 modifiant le décret n° 2001-128 du 7 février 2001 relatif aux conditions de nomination et d'avancement dans l'emploi de chef d'unité opérationnelle des travaux géographiques et cartographiques de l'Etat — `JORFTEXT000023036389`
+- Décret n° 2010-1354 du 10 novembre 2010 fixant l'échelonnement indiciaire applicable à l'emploi de chef d'unité opérationnelle des sciences géographiques et du numérique de l'Institut national de l'information géographique et forestière — `JORFTEXT000023036410`
+- Décret n° 2010-1355 du 10 novembre 2010 modifiant le décret n° 2007-1849 du 26 décembre 2007 portant création du comité d'éthique du ministère des affaires étrangères — `JORFTEXT000023036474`
+- Décret n° 2010-1362 du 10 novembre 2010 relatif au régime de prévoyance du personnel de la société nationale SNCF et ses filiales et groupements d'intérêt économique relevant du champ du I de l'article L. 2101-2 du code des transports — `JORFTEXT000023036935`
+- Décret n° 2010-1363 du 10 novembre 2010 relatif aux modalités d'élections et de renouvellement des conseils de l'ordre national des pharmaciens — `JORFTEXT000023037048`
+- Décret n° 2010-1366 du 10 novembre 2010 relatif à la labellisation des offres des services de communication au public en ligne et à la régulation des mesures techniques de protection et d'identification des œuvres et des objets protégés par le droit d'auteur — `JORFTEXT000023037200`
+- Décret n° 2010-1368 du 10 novembre 2010 relatif à la zone de protection naturelle, agricole et forestière du plateau de Saclay — `JORFTEXT000023037345`
+- Décret n° 2010-1367 du 11 novembre 2010 relatif à l'Etablissement public du château, du musée et du domaine national de Versailles — `JORFTEXT000023037218`
+- Décret n° 2010-1369 du 12 novembre 2010 portant modification du tableau VI annexé à l'article D. 211-6-1 du code de l'organisation judiciaire — `JORFTEXT000023037830`
+- Décret n° 2010-1372 du 12 novembre 2010 portant création de la délégation générale au pilotage des directions régionales de l'économie, de l'emploi, du travail et des solidarités et des directions de l'économie, de l'emploi, du travail et des solidarités — `JORFTEXT000023037877`
+- Décret n° 2010-1373 du 12 novembre 2010 modifiant le décret n° 2008-945 du 12 septembre 2008 portant statut particulier des officiers des corps techniques et administratifs de l'armée de terre, de la marine, de la gendarmerie, du service de santé des armées et du service des essences des armées — `JORFTEXT000023037887`
+- Décret n° 2010-1374 du 12 novembre 2010 modifiant le décret n° 2008-946 du 12 septembre 2008 portant statut particulier du corps des officiers de gendarmerie — `JORFTEXT000023037897`
+- Décret n° 2010-1375 du 12 novembre 2010 modifiant le décret n° 2008-952 du 12 septembre 2008 portant statut particulier du corps des sous-officiers de gendarmerie — `JORFTEXT000023037959`
+- Décret n° 2010-1376 du 12 novembre 2010 modifiant le décret n° 2008-953 du 12 septembre 2008 portant statut particulier des corps de sous-officiers et officiers mariniers de carrière des armées et du soutien technique et administratif de la gendarmerie nationale — `JORFTEXT000023037998`
+- Décret n° 2010-1377 du 12 novembre 2010 relatif aux modalités d'attribution de la carte du combattant — `JORFTEXT000023038050`
+- Décret n° 2010-1378 du 12 novembre 2010 relatif à l'Ecole nationale des sports de montagne — `JORFTEXT000023038124`
+- Décret n° 2010-1388 du 12 novembre 2010 portant application de l'article 29-1 de la loi n° 82-1153 du 30 décembre 1982 d'orientation des transports intérieurs — `JORFTEXT000023081148`
+- Décret n° 2010-1389 du 12 novembre 2010 relatif à l'obligation de constituer des garanties financières avant l'ouverture de travaux de recherche ou d'exploitation de mines — `JORFTEXT000023081203`
+- Décret n° 2010-1390 du 12 novembre 2010 portant diverses mesures de sécurité routière — `JORFTEXT000023081235`
+- Décret n° 2010-1391 du 12 novembre 2010 fixant la liste des ouvrages hydroélectriques mentionnée au I de l'article L. 214-18 du code de l'environnement — `JORFTEXT000023081413`
+- Décret n° 2010-1392 du 12 novembre 2010 relatif aux conditions d'attribution et de renouvellement du contrat de location prévu à l'article L. 442-8-4 du code de la construction et de l'habitation — `JORFTEXT000023081427`
+- Décret n° 2010-1394 du 12 novembre 2010 relatif aux prescriptions applicables à certaines exploitations de mines et aux installations de gestion de déchets inertes et des terres non polluées résultant de leur fonctionnement — `JORFTEXT000023081467`
+- Décret n° 2010-1395 du 12 novembre 2010 relatif à la médiation et à l'activité judiciaire en matière familiale — `JORFTEXT000023082541`
+- Décret n° 2010-1396 du 12 novembre 2010 relatif aux emplois hors hiérarchie, aux fonctions du premier grade et aux fonctions de premier substitut à l'administration centrale du ministère de la justice — `JORFTEXT000023082575`
+- Décret n° 2010-1397 du 12 novembre 2010 portant simplification des régimes d'entrepôts fiscaux suspensifs de taxe sur la valeur ajoutée — `JORFTEXT000023082691`
+- Décret n° 2010-1398 du 12 novembre 2010 modifiant le décret n° 92-866 du 28 août 1992 portant statut particulier du cadre d'emplois des auxiliaires de soins territoriaux — `JORFTEXT000023085829`
+- Décret n° 2010-1399 du 12 novembre 2010 portant convocation des collèges électoraux pour procéder au renouvellement de la série sortante des conseillers généraux et pour pourvoir aux sièges vacants — `JORFTEXT000023085850`
+- Décret n° 2010-1400 du 12 novembre 2010 relatif à l'allocation d'éducation de l'enfant handicapé et à l'allocation pour adulte handicapé de Mayotte — `JORFTEXT000023085875`
+- Décret n° 2010-1403 du 12 novembre 2010 modifiant les modalités d'évaluation des ressources prises en compte pour le calcul des droits à l'allocation aux adultes handicapés — `JORFTEXT000023086051`
+- Décret n° 2010-1404 du 12 novembre 2010 fixant le barème national de l'indemnité complémentaire allouée à titre exceptionnel aux mandataires judiciaires à la protection des majeurs — `JORFTEXT000023086116`
+- Décret n° 2010-1406 du 12 novembre 2010 relatif au diplôme de géomètre-expert foncier délivré par le Gouvernement — `JORFTEXT000023086292`
+- Décret n° 2010-1407 du 12 novembre 2010 modifiant le décret n° 2009-1216 du 9 octobre 2009 relatif à la création et aux missions de la Commission nationale de la naissance — `JORFTEXT000023086396`
+- Décret n° 2010-1408 du 12 novembre 2010 relatif à la lutte contre les événements indésirables associés aux soins dans les établissements de santé — `JORFTEXT000023086417`
+- Décret n° 2010-1409 du 12 novembre 2010 relatif aux diplômes d'Etat des métiers d'enseignement, d'encadrement et d'entraînement des sports de montagne — `JORFTEXT000023086443`
+- Décret n° 2010-1415 du 12 novembre 2010 modifiant l'article R. 253-1 du code rural et de la pêche maritime — `JORFTEXT000023086995`
+- Décret n° 2010-1416 du 12 novembre 2010 relatif au financement du régime de protection sociale des personnes non salariées des professions agricoles — `JORFTEXT000023087005`
+- Décret n° 2010-1417 du 12 novembre 2010 modifiant le décret n° 2009-178 du 16 février 2009 définissant conformément au règlement n° 555/2008 de la Commission du 27 juin 2008 les modalités de mise en œuvre des mesures retenues au titre du plan national d'aide au secteur vitivinicole financé par les enveloppes nationales définies par le règlement (CE) n° 479/2008 du Conseil de l'Union européenne du 29 avril 2008 — `JORFTEXT000023087021`
+- Décret n° 2010-1418 du 12 novembre 2010 relatif à la transmission par voie électronique des actes de la Nouvelle-Calédonie, des provinces de la Nouvelle-Calédonie et de leurs établissements publics et groupements d'intérêt public soumis au contrôle de légalité — `JORFTEXT000023087060`
+- Décret n° 2010-1419 du 16 novembre 2010 modifiant le décret n° 2009-1243 du 14 octobre 2009 relatif aux appellations d'origine contrôlées « Arbois », « L'Etoile », « Côtes du Jura », « Macvin du Jura », « Côtes de Bergerac », « Côtes du Rhône », « Ventoux », « Pacherenc du Vic-Bilh » et « Coteaux du Tricastin » — `JORFTEXT000023093809`
+- Décret n° 2010-1426 du 18 novembre 2010 modifiant le décret n° 71-376 du 13 mai 1971 relatif à l'inscription des étudiants dans les universités et les établissements publics à caractère scientifique et culturel indépendants des universités et abrogeant le décret du 21 mars 1959 modifiant le début et la fin de l'année universitaire — `JORFTEXT000023108692`
+- Décret n° 2010-1431 du 19 novembre 2010 portant abrogation du décret du 16 janvier 1934 réglementant la pêche à la crevette dans la région littorale comprise entre la rade de Lorient et la pointe Saint-Gildas — `JORFTEXT000023108966`
+- Décret n° 2010-1432 du 19 novembre 2010 modifiant le décret n° 95-110 du 2 février 1995 relatif au soutien financier à la production, à la préparation et à la distribution d'œuvres audiovisuelles — `JORFTEXT000023108994`
+- Décret n° 2010-1437 du 22 novembre 2010 portant création du corps des secrétaires administratifs des juridictions financières — `JORFTEXT000023123978`
+- Décret n° 2010-1438 du 22 novembre 2010 modifiant les chapitres IV et V du titre IV du livre VI du code rural et de la pêche maritime — `JORFTEXT000023124067`
+- Décret n° 2010-1446 du 24 novembre 2010 authentifiant les résultats du recensement de la population effectué en Nouvelle-Calédonie en 2009 — `JORFTEXT000023137393`
+- Décret n° 2010-1448 du 25 novembre 2010 approuvant les modifications des statuts de la société anonyme d'économie mixte Adoma — `JORFTEXT000023137424`
+- Décret n° 2010-1449 du 25 novembre 2010 relatif aux attributions du ministre du travail, de l'emploi et de la santé — `JORFTEXT000023137441`
+- Décret n° 2010-1455 du 25 novembre 2010 relatif aux attributions du ministre des solidarités et de la cohésion sociale — `JORFTEXT000023137611`
+- Décret n° 2010-1456 du 25 novembre 2010 relatif aux attributions du ministre de la ville — `JORFTEXT000023137648`
+- Décret n° 2010-1459 du 30 novembre 2010 portant modification du décret n° 2009-747 du 22 juin 2009 relatif aux enveloppes minimales et maximales des emplois de la participation des employeurs à l'effort de construction — `JORFTEXT000023152722`
+- Décret n° 2010-1460 du 30 novembre 2010 relatif aux conditions d'utilisation du titre-restaurant — `JORFTEXT000023152756`
+- Décret n° 2010-1461 du 30 novembre 2010 fixant la liste des pièces justificatives prévues à l'article L. 311-10 du code de la consommation — `JORFTEXT000023152769`
+- Décret n° 2010-1462 du 30 novembre 2010 fixant les seuils nécessaires à l'application des articles 6 et 11 de la loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la consommation — `JORFTEXT000023152783`
+- Décret n° 2010-1464 du 30 novembre 2010 relatif à la consolidation des cahiers des charges des appellations d'origine contrôlées laitières ou agroalimentaires — `JORFTEXT000023153168`
+- Décret n° 2010-1463 du 1er décembre 2010 mettant en œuvre la réforme du réseau des chambres de commerce et d'industrie — `JORFTEXT000023152806`
+- Décret n° 2010-1465 du 1er décembre 2010 relatif aux attributions déléguées au ministre auprès du Premier ministre, chargé des relations avec le Parlement — `JORFTEXT000023153182`
+- Décret n° 2010-1466 du 1er décembre 2010 modifiant le décret n° 92-1466 du 31 décembre 1992 soumettant à contrôle et à répartition les produits visés à l'article 1er de la loi n° 74-908 du 29 octobre 1974 relative aux économies d'énergie — `JORFTEXT000023153187`
+- Décret n° 2010-1468 du 2 décembre 2010 relatif aux attributions déléguées au secrétaire d'Etat auprès de la ministre de l'économie, des finances et de l'industrie, chargé du commerce extérieur — `JORFTEXT000023161095`
+- Décret n° 2010-1469 du 2 décembre 2010 relatif aux attributions déléguées au secrétaire d'Etat auprès de la ministre de l'économie, des finances et de l'industrie, chargé du commerce, de l'artisanat, des petites et moyennes entreprises, du tourisme, des services, des professions libérales et de la consommation — `JORFTEXT000023161102`
+- Décret n° 2010-1470 du 2 décembre 2010 relatif aux attributions déléguées à la secrétaire d'Etat auprès du ministre du travail, de l'emploi et de la santé, chargée de la santé — `JORFTEXT000023161110`
+- Décret n° 2010-1471 du 2 décembre 2010 relatif aux attributions déléguées à la secrétaire d'Etat auprès du ministre de l'éducation nationale, de la jeunesse et de la vie associative, chargée de la jeunesse et de la vie associative — `JORFTEXT000023161186`
+- Décret n° 2010-1478 du 2 décembre 2010 relatif aux attributions déléguées à la secrétaire d'Etat auprès de la ministre des solidarités et de la cohésion sociale — `JORFTEXT000023161329`
+- Décret n° 2010-1489 du 6 décembre 2010 relatif à l'attribution d'une indemnité horaire pour travail du dimanche et des jours fériés en faveur des personnels du ministère de l'économie, des finances et de l'industrie et du ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat exerçant des fonctions d'entretien, de gardiennage et de restauration — `JORFTEXT000023175088`
+- Décret n° 2010-1496 du 7 décembre 2010 relatif aux attributions déléguées au secrétaire d'Etat auprès du ministre du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat, chargé de la fonction publique — `JORFTEXT000023175188`
+- Décret n° 2010-1499 du 7 décembre 2010 relatif aux attributions du ministre auprès de la ministre de l'économie, des finances et de l'industrie, chargé de l'industrie, de l'énergie et de l'économie numérique — `JORFTEXT000023175309`
+- Décret n° 2010-1500 du 7 décembre 2010 relatif aux attributions du ministre auprès de la ministre d'Etat, ministre des affaires étrangères et européennes, chargé de la coopération — `JORFTEXT000023175317`
+- Décret n° 2010-1501 du 7 décembre 2010 relatif aux attributions du ministre auprès de la ministre d'Etat, ministre des affaires étrangères et européennes, chargé des affaires européennes — `JORFTEXT000023175330`
+- Décret n° 2010-1504 du 7 décembre 2010 relatif aux modalités d'application du chapitre III du titre VI du livre V du code monétaire et financier portant obligations relatives à la lutte contre les loteries, jeux et paris prohibés — `JORFTEXT000023182549`
+- Décret n° 2010-1505 du 7 décembre 2010 relatif aux indemnités susceptibles d'être allouées au président, aux présidents des commissions permanentes et aux personnalités qualifiées du Conseil de normalisation des comptes publics — `JORFTEXT000023182563`
+- Décret n° 2010-1502 du 8 décembre 2010 relatif aux attributions déléguées au secrétaire d'Etat auprès de la ministre de l'écologie, du développement durable, des transports et du logement, chargé du logement — `JORFTEXT000023182383`
+- Décret n° 2010-1503 du 8 décembre 2010 relatif aux attributions déléguées au secrétaire d'Etat auprès de la ministre de l'écologie, du développement durable, des transports et du logement, chargé des transports — `JORFTEXT000023182389`
+- Décret n° 2010-1507 du 8 décembre 2010 relatif aux attributions déléguées à la ministre auprès du ministre du travail, de l'emploi et de la santé, chargée de l'apprentissage et de la formation professionnelle — `JORFTEXT000023182622`
+- Décret n° 2010-1508 du 8 décembre 2010 relatif aux attributions de la ministre auprès du ministre de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration, chargée de l'outre-mer — `JORFTEXT000023182629`
+- Décret n° 2010-1516 du 8 décembre 2010 modifiant le décret n° 83-975 du 10 novembre 1983 relatif à l'organisation et au fonctionnement de l'Institut national de la santé et de la recherche médicale — `JORFTEXT000023213160`
+- Décret n° 2010-1519 du 8 décembre 2010 portant création d'un traitement automatisé de données à caractère personnel dénommé « Rhapsodie » du personnel de la marine nationale — `JORFTEXT000023217308`
+- Décret n° 2010-1524 du 8 décembre 2010 portant modification de la procédure de sanction de l'Autorité des marchés financiers — `JORFTEXT000023217403`
+- Décret n° 2010-1526 du 8 décembre 2010 modifiant le décret n° 91-259 du 7 mars 1991 relatif au congé dont peuvent bénéficier, pour exercer les fonctions d'attaché temporaire d'enseignement et de recherche ou de moniteur, les professeurs stagiaires relevant de certains corps de personnels enseignants du second degré — `JORFTEXT000023217567`
+- Décret n° 2010-1527 du 8 décembre 2010 autorisant la cession d'ensembles immobiliers domaniaux reconnus inutiles par le ministre de la défense sis à Provins (77) — `JORFTEXT000023217595`
+- Décret n° 2010-1528 du 8 décembre 2010 autorisant la cession d'un ensemble immobilier domanial reconnu inutile par le ministre de la défense sis à Saint-Brice (77) — `JORFTEXT000023217602`
+- Décret n° 2010-1510 du 9 décembre 2010 suspendant l'obligation d'achat de l'électricité produite par certaines installations utilisant l'énergie radiative du soleil — `JORFTEXT000023212761`
+- Décret n° 2010-1518 du 9 décembre 2010 relatif aux attributions déléguées au ministre auprès du ministre de l'intérieur, de l'outre-mer, des collectivités territoriales et de l'immigration, chargé des collectivités territoriales — `JORFTEXT000023213286`
+- Décret n° 2010-1535 du 10 décembre 2010 portant renouvellement de classement du parc naturel régional de la Narbonnaise en Méditerranée (Languedoc-Roussillon) — `JORFTEXT000023218041`
+- Décret n° 2010-1540 du 13 décembre 2010 modifiant le décret n° 2009-1249 du 16 octobre 2009 portant création du traitement de données à caractère personnel relatif à la prévention des atteintes à la sécurité publique — `JORFTEXT000023229606`
+- Décret n° 2010-1544 du 13 décembre 2010 relatif à la déclaration d'échanges de biens entre Etats membres de la Communauté européenne (DEB) — `JORFTEXT000023233721`
+- Décret n° 2010-1543 du 14 décembre 2010 relatif au corps des secrétaires administratifs du Conseil d'Etat et de la Cour nationale du droit d'asile — `JORFTEXT000023233583`
+- Décret n° 2010-1562 du 14 décembre 2010 modifiant, pour l'outre-mer, le code de justice administrative (partie réglementaire) — `JORFTEXT000023236852`
+- Décret n° 2010-1552 du 15 décembre 2010 modifiant le décret n° 2007-651 du 30 avril 2007 portant statut de l'Ecole nationale de l'aviation civile — `JORFTEXT000023236509`
+- Décret n° 2010-1564 du 15 décembre 2010 relatif aux conditions d'examen périodique contradictoire de la situation des sous-locataires — `JORFTEXT000023239888`
+- Décret n° 2010-1565 du 15 décembre 2010 révisant le barème des saisies et cessions des rémunérations — `JORFTEXT000023240019`
+- Décret n° 2010-1566 du 15 décembre 2010 modifiant le décret n° 85-1057 du 2 octobre 1985 relatif à l'organisation de l'administration centrale du ministère de l'intérieur et de la décentralisation — `JORFTEXT000023240043`
+- Décret n° 2010-1568 du 15 décembre 2010 relatif à l'indemnité mensuelle de technicité des personnels des ministères économique et financier — `JORFTEXT000023240125`
+- Décret n° 2010-1569 du 15 décembre 2010 fixant les cotisations des régimes d'assurance invalidité-décès des professions libérales pour l'année 2010 — `JORFTEXT000023240213`
+- Décret n° 2010-1570 du 15 décembre 2010 modifiant le décret n° 2003-1260 du 23 décembre 2003 fixant les dispositions statutaires applicables aux professeurs des écoles du corps de l'Etat créé pour la Polynésie française — `JORFTEXT000023240264`
+- Décret n° 2010-1571 du 15 décembre 2010 pris en application du 3° de l'article L. 6332-19 du code du travail — `JORFTEXT000023240318`
+- Décret n° 2010-1572 du 15 décembre 2010 autorisant la cession d'ensembles immobiliers domaniaux reconnus inutiles par le ministre de la défense, sis à Langres (52) — `JORFTEXT000023240327`
+- Décret n° 2010-1581 du 16 décembre 2010 portant modification de certaines dispositions relatives au stationnement — `JORFTEXT000023246353`
+- Décret n° 2010-1583 du 16 décembre 2010 modifiant le décret n° 89-662 du 12 septembre 1989 relatif à la prévention des risques résultant de l'usage des jouets — `JORFTEXT000023246563`
+- Décret n° 2010-1585 du 16 décembre 2010 relatif à certains régimes de soutien direct dans le cadre de la politique agricole commune et modifiant le code rural et de la pêche maritime — `JORFTEXT000023246695`
+- Décret n° 2010-1586 du 16 décembre 2010 relatif à l'intégration d'aides couplées dans le régime de paiement unique — `JORFTEXT000023246817`
+- Décret n° 2010-1587 du 16 décembre 2010 relatif à l'octroi de dotations issues de la réserve de droits à paiement unique — `JORFTEXT000023246884`
+- Décret n° 2010-1580 du 17 décembre 2010 relatif au service technique des remontées mécaniques et des transports guidés — `JORFTEXT000023246282`
+- Décret n° 2010-1582 du 17 décembre 2010 relatif à l'organisation et aux missions des services de l'Etat dans les départements et les régions d'outre-mer, à Mayotte et à Saint-Pierre-et-Miquelon — `JORFTEXT000023246361`
+- Décret n° 2010-1588 du 17 décembre 2010 modifiant le décret n° 83-1033 du 3 décembre 1983 portant statuts particuliers des corps de l'administration scolaire et universitaire et fixant les dispositions applicables à l'emploi de secrétaire général d'administration scolaire et universitaire — `JORFTEXT000023247424`
+- Décret n° 2010-1589 du 17 décembre 2010 fixant l'échelonnement indiciaire applicable au corps des conseillers d'administration scolaire et universitaire — `JORFTEXT000023247453`
+- Décret n° 2010-1590 du 17 décembre 2010 fixant les modalités de financement du régime de retraite complémentaire obligatoire pour les non-salariés agricoles pour l'année 2010 — `JORFTEXT000023247514`
+- Décret n° 2010-1591 du 17 décembre 2010 autorisant pour une nouvelle période de cinq années la Société d'aménagement foncier et d'établissement rural de Corse à exercer le droit de préemption et à bénéficier de l'offre amiable avant adjudication volontaire — `JORFTEXT000023247528`
+- Décret n° 2010-1592 du 17 décembre 2010 fixant les modalités de financement du régime de retraite complémentaire obligatoire pour les non-salariés agricoles pour l'année 2010 dans les départements d'outre-mer — `JORFTEXT000023247545`
+- Décret n° 2010-1595 du 17 décembre 2010 relatif à la répartition de la première section du Fonds national de développement et de modernisation de l'apprentissage entre les conseils régionaux — `JORFTEXT000023261683`
+- Décret n° 2010-1603 du 17 décembre 2010 relatif aux règles d'hygiène et de sécurité sur les chantiers forestiers et sylvicoles — `JORFTEXT000023269280`
+- Décret n° 2010-1596 du 20 décembre 2010 relatif aux modalités de fonctionnement du Conseil supérieur de la mutualité et au Fonds national de solidarité et d'action mutualistes — `JORFTEXT000023261689`
+- Décret n° 2010-1597 du 20 décembre 2010 modifiant le décret n° 2009-1179 du 5 octobre 2009 fixant les attributions et l'organisation du secrétariat général pour l'administration du ministère de la défense — `JORFTEXT000023269032`
+- Décret n° 2010-1600 du 20 décembre 2010 relatif au guichet unique créé en application de l'article L. 554-2 du code de l'environnement — `JORFTEXT000023269079`
+- Décret n° 2010-1601 du 20 décembre 2010 relatif aux plafonds de loyer et de ressources des locataires applicables à certains dispositifs d'aide à l'investissement locatif — `JORFTEXT000023269092`
+- Décret n° 2010-1602 du 20 décembre 2010 modifiant l'article D. 324-6-1 du code du tourisme — `JORFTEXT000023269181`
+- Décret n° 2010-1604 du 21 décembre 2010 modifiant le décret n° 89-406 du 20 juin 1989 relatif aux contrats liant l'Etat et les personnels enseignants et de documentation des établissements mentionnés à l'article L. 813-8 du code rural et le décret n° 2007-557 relatif aux personnels enseignants et de documentation mentionnés à l'article L. 813-8 du code rural — `JORFTEXT000023269306`
+- Décret n° 2010-1605 du 21 décembre 2010 modifiant le décret n° 90-89 du 24 janvier 1990 relatif au statut particulier des conseillers principaux d'éducation des établissements d'enseignement agricole — `JORFTEXT000023269328`
+- Décret n° 2010-1606 du 21 décembre 2010 modifiant le décret n° 90-90 du 24 janvier 1990 relatif au statut particulier des professeurs de lycée professionnel agricole — `JORFTEXT000023269364`
+- Décret n° 2010-1607 du 21 décembre 2010 modifiant le décret n° 92-778 du 3 août 1992 relatif au statut particulier des professeurs certifiés de l'enseignement agricole — `JORFTEXT000023269409`
+- Décret n° 2010-1611 du 21 décembre 2010 modifiant le décret n° 2009-1619 du 18 décembre 2009 modifié relatif à la création, à titre expérimental, du certificat « certiphyto 2009-2010 » — `JORFTEXT000023274268`
+- Décret n° 2010-1610 du 22 décembre 2010 relatif à l'hôpital national de Saint-Maurice et au Centre hospitalier national d'ophtalmologie des Quinze-Vingts — `JORFTEXT000023274220`
+- Décret n° 2010-1614 du 22 décembre 2010 relatif à la revalorisation de l'allocation spéciale pour les personnes âgées dans le régime de retraite de Mayotte — `JORFTEXT000023278467`
+- Décret n° 2010-1612 du 23 décembre 2010 relatif à l'ordonnancement de la dépense par les chefs des cours d'appel — `JORFTEXT000023278367`
+- Décret n° 2010-1616 du 23 décembre 2010 relatif à l'entrée en vigueur d'un décret et d'arrêtés — `JORFTEXT000023281075`
+- Décret n° 2010-1617 du 23 décembre 2010 fixant les règles d'organisation et de fonctionnement de l' Agence nationale de contrôle du logement social — `JORFTEXT000023281108`
+- Décret n° 2010-1618 du 23 décembre 2010 modifiant le décret n° 2007-1873 du 26 décembre 2007 instituant une aide à l'acquisition des véhicules propres — `JORFTEXT000023281122`
+- Décret n° 2010-1619 du 23 décembre 2010 relatif aux droits des actionnaires de sociétés cotées — `JORFTEXT000023281163`
+- Décret n° 2010-1620 du 23 décembre 2010 relatif à l'armement des agents des services internes de sécurité de la Société nationale des chemins de fer français et de la Régie autonome des transports parisiens — `JORFTEXT000023281258`
+- Décret n° 2010-1623 du 23 décembre 2010 relatif à la composition des commissions régionales des accidents du travail et des maladies professionnelles — `JORFTEXT000023281378`
+- Décret n° 2010-1624 du 23 décembre 2010 relatif au directeur de la Caisse nationale des industries électriques et gazières — `JORFTEXT000023281382`
+- Décret n° 2010-1625 du 23 décembre 2010 relatif aux règles de sécurité sanitaire portant sur le prélèvement et l'utilisation des éléments et produits du corps humain — `JORFTEXT000023281391`
+- Décret n° 2010-1626 du 23 décembre 2010 modifiant l'article D. 242-6-4 du code de la sécurité sociale — `JORFTEXT000023294919`
+- Décret n° 2010-1627 du 23 décembre 2010 fixant les conditions de la dissolution de l'Agence française d'information et de communication agricole et rurale — `JORFTEXT000023295117`
+- Décret n° 2010-1628 du 23 décembre 2010 modifiant le décret n° 2007-732 du 7 mai 2007 modifié relatif aux zones d'aide à finalité régionale et aux zones d'aide à l'investissement des petites et moyennes entreprises — `JORFTEXT000023295128`
+- Décret n° 2010-1630 du 23 décembre 2010 relatif à la procédure d'évaluation et de labellisation des moyens de sécurisation destinés à prévenir l'utilisation illicite de l'accès à un service de communication au public en ligne — `JORFTEXT000023295302`
+- Décret n° 2010-1631 du 23 décembre 2010 relatif aux aides exceptionnelles de fin d'année attribuées à certains allocataires du revenu de solidarité active, du revenu minimum d'insertion et de l'allocation de parent isolé — `JORFTEXT000023295322`
+- Décret n° 2010-1634 du 23 décembre 2010 portant application de la loi pénitentiaire et modifiant le code de procédure pénale (deuxième partie : Décrets en Conseil d'Etat) — `JORFTEXT000023304792`
+- Décret n° 2010-1635 du 23 décembre 2010 portant application de la loi pénitentiaire et modifiant le code de procédure pénale (troisième partie : Décrets) — `JORFTEXT000023304857`
+- Décret n° 2010-1636 du 23 décembre 2010 modifiant le décret n° 93-1114 du 21 septembre 1993 relatif au statut particulier du personnel d'insertion et de probation de l'administration pénitentiaire — `JORFTEXT000023305146`
+- Décret n° 2010-1637 du 23 décembre 2010 modifiant le décret n° 94-199 du 9 mars 1994 relatif au Conseil supérieur de la magistrature — `JORFTEXT000023305161`
+- Décret n° 2010-1638 du 23 décembre 2010 relatif aux emplois de directeur fonctionnel des services pénitentiaires d'insertion et de probation — `JORFTEXT000023305206`
+- Décret n° 2010-1640 du 23 décembre 2010 portant statut particulier du corps des directeurs pénitentiaires d'insertion et de probation — `JORFTEXT000023305323`
+- Décret n° 2010-1641 du 23 décembre 2010 portant classement hiérarchique des grades et emplois des personnels placés sous statut spécial des services déconcentrés de l'administration pénitentiaire — `JORFTEXT000023305415`
+- Décret n° 2010-1642 du 23 décembre 2010 relatif à l'organisation et à la labellisation d'actions de conseil et d'accompagnement au bénéfice des créateurs et repreneurs d'entreprise — `JORFTEXT000023305560`
+- Décret n° 2010-1643 du 23 décembre 2010 pris en application de l'article L. 1251-50 du code du travail et relatif au montant minimum de la garantie financière des entreprises de travail temporaire — `JORFTEXT000023305574`
+- Décret n° 2010-1644 du 23 décembre 2010 définissant les modalités du système de cotation des vins — `JORFTEXT000023305780`
+- Décret n° 2010-1646 du 28 décembre 2010 modifiant le décret n° 2008-955 du 12 septembre 2008 relatif aux volontariats militaires — `JORFTEXT000023310925`
+- Décret n° 2010-1647 du 28 décembre 2010 modifiant la procédure d'appel avec représentation obligatoire en matière civile — `JORFTEXT000023311032`
+- Décret n° 2010-1649 du 28 décembre 2010 portant dissolution de l'Institut national de recherche pédagogique — `JORFTEXT000023311546`
+- Décret n° 2010-1650 du 28 décembre 2010 relatif au Centre national de documentation pédagogique — `JORFTEXT000023311557`
+- Décret n° 2010-1651 du 28 décembre 2010 relatif à la direction des impôts des non-résidents — `JORFTEXT000023311590`
+- Décret n° 2010-1652 du 28 décembre 2010 modifiant les décrets n° 94-39 du 14 janvier 1994 et n° 2008-618 du 27 juin 2008 relatifs au budget et au régime financier des établissements publics à caractère scientifique, culturel et professionnel — `JORFTEXT000023311743`
+- Décret n° 2010-1653 du 28 décembre 2010 modifiant le décret n° 2001-426 du 11 mai 2001 réglementant l'exercice de la pêche maritime à pied à titre professionnel — `JORFTEXT000023311821`
+- Décret n° 2010-1654 du 28 décembre 2010 relatif à l'administration et à la gestion des coopératives agricoles — `JORFTEXT000023311846`
+- Décret n° 2010-1655 du 28 décembre 2010 modifiant le décret n° 2007-181 du 9 février 2007 portant création de la Commission images de la diversité — `JORFTEXT000023311918`
+- Décret n° 2010-1656 du 28 décembre 2010 portant majoration des plafonds des dépenses électorales applicables à Mayotte et à l'élection des membres du congrès et des assemblées de provinces de la Nouvelle-Calédonie — `JORFTEXT000023311962`
+- Décret n° 2010-1662 du 28 décembre 2010 relatif à la mention du classement énergétique des bâtiments dans les annonces immobilières — `JORFTEXT000023317142`
+- Décret n° 2010-1665 du 28 décembre 2010 portant modification du tableau XVI annexé à l'article D. 311-8 du code de l'organisation judiciaire — `JORFTEXT000023317325`
+- Décret n° 2010-1670 du 28 décembre 2010 relatif au Groupe des écoles nationales d'économie et statistique — `JORFTEXT000023317481`
+- Décret n° 2010-1671 du 28 décembre 2010 modifiant le décret n° 2010-1150 du 29 septembre 2010 portant suppression du service commun aux chambres de métiers et de l'artisanat de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne dit « maison de retraite des artisans de Bellefontaine » — `JORFTEXT000023317634`
+- Décret n° 2010-1672 du 28 décembre 2010 approuvant les statuts de la société anonyme OSEO et portant diverses dispositions relatives à son fonctionnement — `JORFTEXT000023317639`
+- Décret n° 2010-1659 du 29 décembre 2010 relatif à l'organisation du Conseil économique, social et environnemental — `JORFTEXT000023317030`
+- Décret n° 2010-1664 du 29 décembre 2010 relatif aux certificats d'économies d'énergie — `JORFTEXT000023317192`
+- Décret n° 2010-1666 du 29 décembre 2010 modifiant le décret n° 67-1044 du 30 novembre 1967 relatif à l'organisation des secrétariats-greffes des juridictions civiles et pénales — `JORFTEXT000023317337`
+- Décret n° 2010-1667 du 29 décembre 2010 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la justice — `JORFTEXT000023317348`
+- Décret n° 2010-1669 du 29 décembre 2010 relatif à l'intervention d'un commissaire aux apports dans les sociétés à responsabilité limitée — `JORFTEXT000023317402`
+- Décret n° 2010-1673 du 29 décembre 2010 portant modification du décret n° 2007-243 du 23 février 2007 relatif à la sécurisation du financement des charges nucléaires — `JORFTEXT000023317677`
+- Décret n° 2010-1674 du 29 décembre 2010 modifiant le décret n° 97-379 du 21 avril 1997 relatif au mécanisme d'incitation à la cessation anticipée d'activité des médecins — `JORFTEXT000023317774`
+- Décret n° 2010-1675 du 29 décembre 2010 relatif au régime des prestations supplémentaires de vieillesse des médecins conventionnés — `JORFTEXT000023317784`
+- Décret n° 2010-1677 du 29 décembre 2010 portant attribution d'une aide exceptionnelle de fin d'année aux bénéficiaires de l'allocation de solidarité spécifique et de l'allocation équivalent retraite — `JORFTEXT000023317811`
+- Décret n° 2010-1678 du 29 décembre 2010 relatif au rachat, par les professionnels libéraux, de trimestres exonérés de cotisations au début de leur exercice professionnel — `JORFTEXT000023317823`
+- Décret n° 2010-1679 du 29 décembre 2010 pris pour l'application de l'article 108 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `JORFTEXT000023328771`
+- Décret n° 2010-1683 du 29 décembre 2010 fixant les conditions de participation des chambres départementales d'agriculture à la politique d'installation en agriculture — `JORFTEXT000023328823`
+- Décret n° 2010-1684 du 29 décembre 2010 attribuant le label de pôle d'excellence rurale — `JORFTEXT000023328837`
+- Décret n° 2010-1685 du 29 décembre 2010 relatif à la nouvelle bonification indiciaire en faveur des personnels exerçant des fonctions de responsabilité supérieure dans les services du ministère de la culture et de la communication — `JORFTEXT000023328844`
+- Décret n° 2010-1686 du 29 décembre 2010 portant dissolution du centre d'éducation populaire et de sport de Dinard — `JORFTEXT000023328877`
+- Décret n° 2010-1697 du 29 décembre 2010 approuvant la convention et le cahier des charges de concession par l'Etat à Electricité de France SA de l'aménagement et de l'exploitation de la chute de Gavet sur la rivière Romanche dans le département de l'Isère, déclarant d'utilité publique cette opération et portant mise en compatibilité du plan d'occupation des sols de la commune de Livet-et-Gavet — `JORFTEXT000023332407`
+- Décret n° 2010-1698 du 29 décembre 2010 approuvant la convention et le cahier des charges de concession par l'Etat à Electricité de France SA de l'exploitation des six chutes de Moyenne Romanche dans le département de l'Isère — `JORFTEXT000023332456`
+- Décret n° 2010-1699 du 29 décembre 2010 approuvant la convention passée entre l'Etat et la société concessionnaire Aéroports du Grand Ouest pour la concession des aérodromes de Notre-Dame-des-Landes, Nantes-Atlantique et Saint-Nazaire - Montoir et le cahier des charges annexé à cette convention — `JORFTEXT000023332491`
+- Décret n° 2010-1706 du 29 décembre 2010 relatif à l'entrepreneur individuel à responsabilité limitée — `JORFTEXT000023333026`
+- Décret n° 2010-1715 du 29 décembre 2010 relatif à la mise en œuvre de l'article L. 632-17 du code monétaire et financier — `JORFTEXT000023333448`
+- Décret n° 2010-1688 du 30 décembre 2010 relatif à l'entrée en vigueur d'un arrêté — `JORFTEXT000023331985`
+- Décret n° 2010-1690 du 30 décembre 2010 relatif aux procédures financières et comptables spécifiques des forces armées — `JORFTEXT000023332015`
+- Décret n° 2010-1691 du 30 décembre 2010 pris en application de l'article 211 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000023332073`
+- Décret n° 2010-1692 du 30 décembre 2010 relatif aux trésoreries militaires — `JORFTEXT000023332089`
+- Décret n° 2010-1693 du 30 décembre 2010 relatif aux dispositions statutaires applicables à l'emploi fonctionnel de conseiller d'administration de la direction générale de la sécurité extérieure — `JORFTEXT000023332111`
+- Décret n° 2010-1694 du 30 décembre 2010 modifiant diverses dispositions d'administration financière des formations militaires — `JORFTEXT000023332167`
+- Décret n° 2010-1695 du 30 décembre 2010 relatif à l'Institut français — `JORFTEXT000023332301`
+- Décret n° 2010-1700 du 30 décembre 2010 modifiant la colonne A de l'annexe à l'article R. 511-9 du code de l'environnement relative à la nomenclature des installations classées pour la protection de l'environnement — `JORFTEXT000023332614`
+- Décret n° 2010-1701 du 30 décembre 2010 portant application de l'article L. 514-6 du code de l'environnement et relatif aux délais de recours en matière d'installations classées et d'installations, ouvrages, travaux et activités visés à l'article L. 214-1 du code de l'environnement — `JORFTEXT000023332633`
+- Décret n° 2010-1703 du 30 décembre 2010 relatif aux redevances dues à l'Etat en raison de l'occupation de son domaine public par des ouvrages des services d'eau et d'assainissement — `JORFTEXT000023332754`
+- Décret n° 2010-1704 du 30 décembre 2010 relatif aux prêts ne portant pas intérêt consentis pour financer la primo-accession à la propriété — `JORFTEXT000023332765`
+- Décret n° 2010-1707 du 30 décembre 2010 modifiant le décret n° 72-678 du 20 juillet 1972 fixant les conditions d'application de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et fonds de commerce — `JORFTEXT000023333170`
+- Décret n° 2010-1708 du 30 décembre 2010 modifiant le décret n° 97-3 du 7 janvier 1997 portant déconcentration de la gestion de certains personnels relevant du ministère de la justice — `JORFTEXT000023333212`
+- Décret n° 2010-1709 du 30 décembre 2010 modifiant le décret n° 2006-441 du 14 avril 2006 portant statut particulier des corps du personnel de surveillance de l'administration pénitentiaire — `JORFTEXT000023333233`
+- Décret n° 2010-1710 du 30 décembre 2010 modifiant les articles R. 121-11 et R. 222-11 du code de justice administrative et l'article R. 732-3 du code de l'entrée et du séjour des étrangers et du droit d'asile — `JORFTEXT000023333245`
+- Décret n° 2010-1713 du 30 décembre 2010 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000023333378`
+- Décret n° 2010-1714 du 30 décembre 2010 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000023333391`
+- Décret n° 2010-1717 du 30 décembre 2010 modifiant le décret n° 2007-119 du 30 janvier 2007 portant statut des agents de catégorie A des services déconcentrés de la direction générale de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000023333477`
+- Décret n° 2010-1718 du 30 décembre 2010 relatif au fonctionnement de la réserve de capitalisation prévue aux articles R. 331-3, R. 331-6 et R. 331-36 du code des assurances — `JORFTEXT000023333533`
+- Décret n° 2010-1719 du 30 décembre 2010 portant statut particulier du corps des contrôleurs de l'Institut national de la statistique et des études économiques — `JORFTEXT000023333539`
+- Décret n° 2010-1720 du 30 décembre 2010 portant statut particulier du corps des contrôleurs de la concurrence, de la consommation et de la répression des fraudes — `JORFTEXT000023333639`
+- Décret n° 2010-1721 du 30 décembre 2010 fixant la date d'entrée en vigueur des dispositions de l'article 77 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 — `JORFTEXT000023333742`
+- Décret n° 2010-1722 du 30 décembre 2010 relatif à l'émission des valeurs du Trésor — `JORFTEXT000023333747`
+- Décret n° 2010-1723 du 30 décembre 2010 authentifiant les chiffres des populations de métropole, des départements d'outre-mer, de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon — `JORFTEXT000023333756`
+- Décret n° 2010-1724 du 30 décembre 2010 relatif aux montants et aux taux des taxes perçues par l'Autorité des marchés financiers — `JORFTEXT000023333766`
+- Décret n° 2010-1725 du 30 décembre 2010 pris pour l'application de l'article 266 quinquies C du code des douanes — `JORFTEXT000023333786`
+- Décret n° 2010-1726 du 30 décembre 2010 fixant les modalités statistiques d'échanges de biens en matière de taxe sur la valeur ajoutée ainsi que les lieux de dépôt des déclarations de taxe sur la valeur ajoutée et de paiement du droit fixe dû par les opérateurs de jeux ou de paris en ligne pour les assujettis établis dans un autre Etat membre de l'Union européenne — `JORFTEXT000023333817`
+- Décret n° 2010-1728 du 30 décembre 2010 relatif aux obligations déclaratives et aux modalités de détermination et d'imputation du crédit d'impôt en faveur des établissements de crédit qui consentent des prêts ne portant pas intérêt pour financer la primo-accession à la propriété — `JORFTEXT000023333871`
+- Décret n° 2010-1729 du 30 décembre 2010 relatif au contrat unique d'insertion dans les départements d'outre-mer, à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon — `JORFTEXT000023334045`
+- Décret n° 2010-1730 du 30 décembre 2010 relatif à la retraite progressive du régime général — `JORFTEXT000023334090`
+- Décret n° 2010-1731 du 30 décembre 2010 relatif à l'intervention des professionnels de santé exerçant à titre libéral dans les établissements d'hébergement pour personnes âgées dépendantes — `JORFTEXT000023334101`
+- Décret n° 2010-1732 du 30 décembre 2010 relatif au Haut Conseil de la santé publique — `JORFTEXT000023334117`
+- Décret n° 2010-1733 du 30 décembre 2010 relatif aux comités d'agence, à la représentation syndicale, aux délégués du personnel et aux emplois de direction des agences régionales de santé et modifiant diverses dispositions du code de la santé publique — `JORFTEXT000023334129`
+- Décret n° 2010-1734 du 30 décembre 2010 relatif à l'âge d'ouverture du droit à pension de retraite et portant application des articles 17, 20 (III) et 21 (III) de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites — `JORFTEXT000023334246`
+- Décret n° 2010-1735 du 30 décembre 2010 modifiant le décret n° 65-1139 du 23 décembre 1965 relatif au régime d'invalidité-décès des vétérinaires — `JORFTEXT000023334368`
+- Décret n° 2010-1736 du 30 décembre 2010 modifiant le décret n° 2009-1708 du 30 décembre 2009 fixant la date du transfert du recouvrement de cotisations et contributions aux organismes mentionnés à l'article L. 5427-1 du code du travail — `JORFTEXT000023334375`
+- Décret n° 2010-1737 du 30 décembre 2010 relatif au versement pour la retraite au titre de certaines périodes d'études supérieures et d'activité — `JORFTEXT000023334387`
+- Décret n° 2010-1738 du 30 décembre 2010 relatif à l'assurance volontaire vieillesse et au rachat de cotisations — `JORFTEXT000023334433`
+- Décret n° 2010-1739 du 30 décembre 2010 relatif à la retraite progressive des artisans, des commerçants et des chefs d'exploitation ou d'entreprise agricole — `JORFTEXT000023334462`
+- Décret n° 2010-1740 du 30 décembre 2010 portant application de diverses dispositions de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites aux fonctionnaires, aux militaires et aux ouvriers des établissements industriels de l'Etat — `JORFTEXT000023334613`
+- Décret n° 2010-1741 du 30 décembre 2010 portant application aux fonctionnaires, aux militaires et aux ouvriers des établissements industriels de l'Etat des articles 44 et 52 de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites — `JORFTEXT000023334792`
+- Décret n° 2010-1742 du 30 décembre 2010 modifiant le décret du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique — `JORFTEXT000023334857`
+- Décret n° 2010-1743 du 30 décembre 2010 relatif à la prorogation et à la réduction de la durée des mandats des membres de certaines instances représentatives du personnel de la fonction publique de l'Etat — `JORFTEXT000023334883`
+- Décret n° 2010-1744 du 30 décembre 2010 relatif aux conditions d'attribution du minimum garanti dans les régimes de retraite des fonctionnaires et des ouvriers de l'Etat — `JORFTEXT000023334909`
+- Décret n° 2010-1745 du 30 décembre 2010 portant répartition des crédits et découverts autorisés par la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000023334949`
+- Décret n° 2010-1746 du 30 décembre 2010 portant répartition des crédits ouverts et annulés par la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 — `JORFTEXT000023334961`
+- Décret n° 2010-1747 du 30 décembre 2010 portant prorogation du décret n° 2001-1226 du 20 décembre 2001 portant création d'une indemnité particulière de sujétion et d'installation — `JORFTEXT000023334975`
+- Décret n° 2010-1748 du 30 décembre 2010 pris pour l'application de l'article L. 25 bis du code des pensions civiles et militaires de retraite — `JORFTEXT000023334982`
+- Décret n° 2010-1749 du 30 décembre 2010 portant relèvement du taux de cotisation des fonctionnaires, des militaires et des ouvriers des établissements industriels de l'Etat — `JORFTEXT000023335006`
+- Décret n° 2010-1750 du 30 décembre 2010 modifiant le décret n° 63-1104 du 30 octobre 1963 relatif au régime d'allocations viagères des gérants de débits de tabac — `JORFTEXT000023335026`
+- Décret n° 2010-1753 du 30 décembre 2010 pris pour l'application de l'article L. 631-24 du code rural et de la pêche maritime dans le secteur laitier — `JORFTEXT000023335184`
+- Décret n° 2010-1754 du 30 décembre 2010 pris pour l'application de l'article L. 631-24 du code rural et de la pêche maritime dans le secteur des fruits et légumes — `JORFTEXT000023335203`
+- Décret n° 2010-1755 du 30 décembre 2010 relatif à la cession des produits phytopharmaceutiques aux utilisateurs non professionnels et aux conditions de vente et d'emploi de ces produits — `JORFTEXT000023335222`
+- Décret n° 2010-1756 du 30 décembre 2010 relatif aux modalités de transfert à des collectivités territoriales des services ou parties de services du ministère de l'agriculture, de l'alimentation, de la pêche, de la ruralité et de l'aménagement du territoire qui participent à l'exercice des compétences dans le domaine des voies d'eau dont la propriété a été transférée à la région Alsace, au département du Bas-Rhin et à la communauté urbaine de Strasbourg — `JORFTEXT000023335236`
+- Décret n° 2010-1757 du 30 décembre 2010 portant extension du régime de retraite complémentaire obligatoire aux collaborateurs d'exploitation ou d'entreprise agricole et aux aides familiaux — `JORFTEXT000023335247`
+- Décret n° 2010-1758 du 30 décembre 2010 relatif au rétablissement de l'assurance veuvage pour les conjoints de non-salariés agricoles — `JORFTEXT000023335268`
+- Décret n° 2010-1759 du 30 décembre 2010 relatif à la majoration des pensions de retraite de base des personnes non salariées des professions agricoles — `JORFTEXT000023335292`
+- Décret n° 2010-1761 du 30 décembre 2010 modifiant le décret n° 2010-1247 du 20 octobre 2010 relatif à l'échelonnement indiciaire des corps des ingénieurs de l'agriculture et de l'environnement, des techniciens supérieurs des services du ministère chargé de l'agriculture, des attachés d'administration du ministère de l'agriculture et de la pêche et des secrétaires administratifs du ministère de l'agriculture et de la pêche — `JORFTEXT000023335327`
+- Décret n° 2010-1762 du 30 décembre 2010 modifiant le décret n° 2004-1311 du 26 novembre 2004 relatif au fonds d'aide à la distribution et à la promotion de la presse française à l'étranger — `JORFTEXT000023335428`
+- Décret n° 2010-1763 du 30 décembre 2010 modifiant le décret n° 2004-236 du 16 mars 2004 relatif au régime indemnitaire de certains agents de l'Institut national de recherches archéologiques préventives — `JORFTEXT000023335441`
+- Décret n° 2010-1764 du 30 décembre 2010 portant création du comité interministériel de la dépendance — `JORFTEXT000023335465`
+- Décret n° 2010-1765 du 30 décembre 2010 relatif à la revalorisation de l'allocation de logement — `JORFTEXT000023335470`
+- Décret n° 2010-1766 du 30 décembre 2010 relatif à la revalorisation des bases mensuelles de calcul des prestations familiales à compter du 1er janvier 2011 — `JORFTEXT000023335483`
+- Décret n° 2010-1767 du 30 décembre 2010 relatif aux emplois de directeur général des services et de directeur général adjoint des services de mairie d'arrondissement de Paris — `JORFTEXT000023335635`
+- Décret n° 2010-1768 du 30 décembre 2010 fixant les échelonnements indiciaires des emplois de directeur général des services et de directeur général adjoint des services de mairie d'arrondissement de Paris — `JORFTEXT000023335664`
+- Décret n° 2010-1769 du 30 décembre 2010 modifiant le décret n° 92-162 du 20 février 1992 relatif à l'exécution du budget des collectivités publiques et de leurs établissements en Nouvelle-Calédonie, à la mise en état d'examen et à la production des comptes de gestion des comptables — `JORFTEXT000023335679`
+- Décret n° 2010-1770 du 30 décembre 2010 fixant pour les années 2007, 2008 et 2010 la quote-part des ressources du budget de la Polynésie française destinée à alimenter le fonds intercommunal de péréquation — `JORFTEXT000023335702`
+- Décret n° 2010-1771 du 30 décembre 2010 pris pour l'application de la loi n° 2010-241 du 10 mars 2010 relative au service civique dans les départements et collectivités d'outre-mer, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises — `JORFTEXT000023335714`
+- Décret n° 2010-1773 du 31 décembre 2010 modifiant diverses dispositions relatives à la pêche en eau douce — `JORFTEXT000023336550`
+- Décret n° 2010-1774 du 31 décembre 2010 modifiant le siège et le ressort des tribunaux de commerce — `JORFTEXT000023336571`
+- Décret n° 2010-1775 du 31 décembre 2010 modifiant le ressort du tribunal de commerce de Salon-de-Provence et celui du tribunal de commerce d'Aix-en-Provence — `JORFTEXT000023336582`
+- Décret n° 2010-1776 du 31 décembre 2010 relatif à l'assurance volontaire vieillesse et invalidité et au rachat de cotisations — `JORFTEXT000023336674`
+- Décret n° 2010-1777 du 31 décembre 2010 portant diverses dispositions relatives à l'application de l'article 27 de la loi n° 2008-1258 du 3 décembre 2008 en faveur des revenus du travail — `JORFTEXT000023336732`
+- Décret n° 2010-1778 du 31 décembre 2010 relatif au rétablissement de l'assurance veuvage pour les conjoints de salariés et de salariés agricoles — `JORFTEXT000023336739`
+- Décret n° 2010-1779 du 31 décembre 2010 relatif aux modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale et pris pour l'application de l'article L. 241-13 du code de la sécurité sociale — `JORFTEXT000023336753`
+- Décret n° 2010-1780 du 31 décembre 2010 instaurant un dispositif d'initiation aux métiers en alternance — `JORFTEXT000023336836`
+- Décret n° 2010-1781 du 31 décembre 2010 fixant le niveau de qualification prévu à l'article L. 313-7 du code de l'éducation — `JORFTEXT000023336852`
+- Décret n° 2010-1782 du 31 décembre 2010 portant extension du régime de retraite complémentaire obligatoire aux collaborateurs d'exploitation ou d'entreprise agricole et aux aides familiaux dans les départements d'outre-mer — `JORFTEXT000023336963`
+- Décret n° 2010-1783 du 31 décembre 2010 portant extension et adaptation du revenu de solidarité active dans les départements d'outre-mer, à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon — `JORFTEXT000023337149`
+- Décret n° 2010-1784 du 31 décembre 2010 portant modification du décret n° 2009-602 du 27 mai 2009 modifié relatif au revenu supplémentaire temporaire d'activité — `JORFTEXT000023346740`
+- Décret n° 2010-1785 du 31 décembre 2010 modifiant le décret n° 2000-376 du 28 avril 2000 relatif à la protection des transports de fonds — `JORFTEXT000023355732`
+
+## 2011
+
+- Décret n° 2011-10 du 3 janvier 2011 relatif au financement et au recouvrement des cotisations du régime de protection sociale des personnes non salariées des professions agricoles dans les départements d'outre-mer et dans les collectivités de Saint-Barthélemy et de Saint-Martin — `JORFTEXT000023355801`
+- Décret n° 2011-15 du 4 janvier 2011 relatif à l'intégration et au classement dans des corps de la fonction publique de l'Etat des personnels du service technique interdépartemental d'inspection des installations classées de la préfecture de police de Paris — `JORFTEXT000023368023`
+- Décret n° 2011-16 du 4 janvier 2011 modifiant le décret n° 89-259 du 24 avril 1989 relatif à la prime spéciale d'installation attribuée à certains personnels débutants — `JORFTEXT000023368119`
+- Décret n° 2011-17 du 5 janvier 2011 approuvant des avenants aux conventions passées entre l'Etat et les sociétés des autoroutes Paris-Rhin-Rhône (SAPRR) et des autoroutes Rhône-Alpes (AREA) et aux cahiers des charges annexés à ces conventions — `JORFTEXT000023375399`
+- Décret n° 2011-18 du 5 janvier 2011 relatif aux collèges de superviseurs mentionnés à l'article L. 613-20-2 du code monétaire et financier — `JORFTEXT000023375520`
+- Décret n° 2011-19 du 5 janvier 2011 autorisant la privatisation de l'une des filiales d'EMC SA — `JORFTEXT000023375531`
+- Décret n° 2011-20 du 5 janvier 2011 fixant les modalités de reprise par la Caisse d'amortissement de la dette sociale des déficits cumulés prévisionnels des branches maladie, vieillesse et famille du régime général ainsi que du Fonds de solidarité vieillesse — `JORFTEXT000023375560`
+- Décret n° 2011-21 du 5 janvier 2011 relatif à l'Ecole normale supérieure Paris-Saclay — `JORFTEXT000023375575`
+- Décret n° 2011-24 du 6 janvier 2011 modifiant le décret n° 99-1055 du 15 décembre 1999 portant attribution d'une indemnité de fidélisation en secteur difficile aux fonctionnaires actifs de la police nationale — `JORFTEXT000023386623`
+- Décret n° 2011-25 du 6 janvier 2011 modifiant le décret n° 2004-455 du 27 mai 2004 portant création d'une allocation de service allouée aux fonctionnaires du corps de conception et de direction de la police nationale et aux commandants de police chefs de circonscription de sécurité publique, de service ou d'unité organique — `JORFTEXT000023386630`
+- Décret n° 2011-26 du 6 janvier 2011 modifiant le décret n° 2010-1372 du 12 novembre 2010 portant création de la délégation générale au pilotage des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi — `JORFTEXT000023386674`
+- Décret n° 2011-27 du 6 janvier 2011 relatif à la cotisation sur la valeur ajoutée des entreprises due par les entreprises de navigation maritime ou aérienne qui exercent des activités conjointement en France et à l'étranger — `JORFTEXT000023386688`
+- Décret n° 2011-23 du 7 janvier 2011 relatif à l'attribution d'une indemnité au rapporteur du comité interministériel de la dépendance — `JORFTEXT000023386505`
+- Décret n° 2011-28 du 7 janvier 2011 relatif à l'organisation et aux modalités de fonctionnement du service à compétence nationale TRACFIN — `JORFTEXT000023386695`
+- Décret n° 2011-32 du 7 janvier 2011 relatif aux actes et aux conditions d'exercice de la chiropraxie — `JORFTEXT000023387301`
+- Décret n° 2011-36 du 10 janvier 2011 relatif à l'installation de détecteurs de fumée dans tous les lieux d'habitation — `JORFTEXT000023398099`
+- Décret n° 2011-37 du 10 janvier 2011 relatif à l'attribution d'une mission de recouvrement à une union faisant fonction d'interlocuteur unique — `JORFTEXT000023398292`
+- Décret n° 2011-38 du 10 janvier 2011 relatif à la prise en compte du pacte civil de solidarité dans le régime indemnitaire des militaires et modifiant diverses dispositions relatives à la délégation de solde des militaires — `JORFTEXT000023405304`
+- Décret n° 2011-39 du 10 janvier 2011 relatif aux compétences et à la formation des coordonnateurs de sécurité et de protection de la santé — `JORFTEXT000023405535`
+- Décret n° 2011-40 du 10 janvier 2011 relatif à la rémunération des stagiaires des cycles préparatoires organisés par l'Ecole des hautes études en santé publique — `JORFTEXT000023405554`
+- Décret n° 2011-41 du 10 janvier 2011 relatif au comité des abus de droit et à la procédure de répression des abus de droit en matière de prélèvements de sécurité sociale — `JORFTEXT000023405662`
+- Décret n° 2011-45 du 11 janvier 2011 relatif à la protection des travailleurs intervenant en milieu hyperbare — `JORFTEXT000023413027`
+- Décret n° 2011-46 du 11 janvier 2011 portant attribution d'une prime spéciale à certains personnels infirmiers de la fonction publique hospitalière — `JORFTEXT000023413080`
+- Décret n° 2011-47 du 11 janvier 2011 relatif à l'application transnationale des dispositions de l'article L. 333-7 du code du sport et de l'article 20-4 de la loi n° 86-1067 du 30 septembre 1986 — `JORFTEXT000023413239`
+- Décret n° 2011-50 du 11 janvier 2011 relatif au service de l'allocation journalière d'accompagnement d'une personne en fin de vie et au congé de solidarité familiale — `JORFTEXT000023417811`
+- Décret n° 2011-49 du 12 janvier 2011 relatif au régime indemnitaire du président, des membres du collège et des membres des commissions spécialisées de l'Autorité des normes comptables — `JORFTEXT000023417757`
+- Décret n° 2011-48 du 13 janvier 2011 portant réforme de l'arbitrage — `JORFTEXT000023417517`
+- Décret n° 2011-51 du 13 janvier 2011 portant relèvement du minimum de traitement dans la fonction publique et attribution de points d'indice majoré à certains personnels civils et militaires de l'Etat, personnels des collectivités territoriales et des établissements publics de santé — `JORFTEXT000023417934`
+- Décret n° 2011-52 du 13 janvier 2011 relatif à l'Etablissement public de la Réunion des musées nationaux et du Grand Palais des Champs-Elysées — `JORFTEXT000023417985`
+- Décret n° 2011-53 du 13 janvier 2011 conférant la qualité d'ordonnateur à certains responsables de service du ministère de la défense et des anciens combattants en matière de programmes aéronautiques civils — `JORFTEXT000023427989`
+- Décret n° 2011-54 du 13 janvier 2011 modifiant le décret n° 2009-285 du 12 mars 2009 relatif aux enquêteurs sociaux et à la tarification des enquêtes sociales en matière civile — `JORFTEXT000023428064`
+- Décret n° 2011-55 du 13 janvier 2011 dispensant de l'obligation d'établir un rapport de gestion les sociétés à responsabilité limitée et les sociétés par actions simplifiées dont l'associé unique, personne physique, assume personnellement la gérance ou la présidence — `JORFTEXT000023428086`
+- Décret n° 2011-57 du 13 janvier 2011 relatif aux contrôles en matière de lutte contre le dopage — `JORFTEXT000023428330`
+- Décret n° 2011-58 du 13 janvier 2011 relatif aux sanctions disciplinaires en matière de lutte contre le dopage — `JORFTEXT000023446050`
+- Décret n° 2011-59 du 13 janvier 2011 portant diverses dispositions relatives à la lutte contre le dopage — `JORFTEXT000023428445`
+- Décret n° 2011-56 du 14 janvier 2011 relatif à la participation de l'assuré prévue à l'article L. 322-2 du code de la sécurité sociale — `JORFTEXT000023428168`
+- Décret n° 2011-61 du 14 janvier 2011 modifiant le décret n° 46-2769 du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines — `JORFTEXT000023428726`
+- Décret n° 2011-62 du 14 janvier 2011 modifiant le régime d'assurance vieillesse de base des professions libérales — `JORFTEXT000023428734`
+- Décret n° 2011-63 du 17 janvier 2011 relatif au regroupement et à la modernisation de certaines installations classées d'élevage — `JORFTEXT000023442873`
+- Décret n° 2011-64 du 17 janvier 2011 relatif au poids total roulant autorisé des véhicules terrestres à moteur — `JORFTEXT000023442879`
+- Décret n° 2011-65 du 17 janvier 2011 relatif aux indemnités susceptibles d'être allouées aux membres du Haut Conseil de la science et de la technologie — `JORFTEXT000023448612`
+- Décret n° 2011-66 du 17 janvier 2011 modifiant la réglementation relative au soutien financier de l'industrie cinématographique — `JORFTEXT000023448642`
+- Décret n° 2011-67 du 18 janvier 2011 relatif au régime particulier de certaines positions des fonctionnaires hospitaliers et à certaines modalités de mise à disposition — `JORFTEXT000023452315`
+- Décret n° 2011-68 du 18 janvier 2011 relatif à l'indemnisation des victimes d'accidents médicaux, d'affections iatrogènes ou d'infections nosocomiales survenus dans le cadre de mesures sanitaires d'urgence — `JORFTEXT000023452370`
+- Décret n° 2011-71 du 18 janvier 2011 portant adaptation à l'outre-mer du décret n° 2009-1670 du 28 décembre 2009 relatif à l'aide aux téléspectateurs permettant la continuité de la réception des services de télévision en clair diffusés par voie hertzienne terrestre en mode analogique — `JORFTEXT000023452719`
+- Décret n° 2011-69 du 19 janvier 2011 modifiant le décret n° 97-364 du 18 avril 1997 portant statut particulier du corps des contrôleurs du travail — `JORFTEXT000023452389`
+- Décret n° 2011-70 du 19 janvier 2011 fixant les conditions de désignation des inspecteurs et contrôleurs des agences régionales de santé et relatif au contrôle des établissements et services médico-sociaux et de certains lieux de vie et d'accueil — `JORFTEXT000023452416`
+- Décret n° 2011-72 du 19 janvier 2011 relatif à l'indemnisation du chômage des militaires de carrière involontairement privés d'emploi — `JORFTEXT000023455040`
+- Décret n° 2011-73 du 19 janvier 2011 modifiant le décret n° 2007-830 du 11 mai 2007 relatif à la nomenclature des installations nucléaires de base — `JORFTEXT000023455094`
+- Décret n° 2011-74 du 19 janvier 2011 relatif à la suppression de la participation de l'assuré pour les actes médicaux et examens biologiques nécessaires au suivi de l'affection au titre de laquelle l'assuré s'était vu reconnaître le bénéfice des dispositions du 3° de l'article L. 322-3 du code de la sécurité sociale — `JORFTEXT000023456230`
+- Décret n° 2011-75 du 19 janvier 2011 relatif à la suppression de la participation de l'assuré pour les actes médicaux et examens biologiques nécessaires au suivi de l'affection au titre de laquelle l'assuré s'était vu reconnaître le bénéfice des dispositions du 3° de l'article L. 322-3 du code de la sécurité sociale — `JORFTEXT000023456236`
+- Décret n° 2011-76 du 19 janvier 2011 relatif au caractère de gravité des accidents médicaux, des affections iatrogènes et des infections nosocomiales prévu à l'article L. 1142-1 du code de la santé publique — `JORFTEXT000023456241`
+- Décret n° 2011-77 du 19 janvier 2011 portant actualisation de la liste et des critères médicaux utilisés pour la définition des affections ouvrant droit à la suppression de la participation de l'assuré — `JORFTEXT000023456250`
+- Décret n° 2011-80 du 20 janvier 2011 supprimant la commission de sécurité du transport, de la distribution et de l'utilisation du gaz — `JORFTEXT000023459285`
+- Décret n° 2011-81 du 20 janvier 2011 relatif à la dissolution de la caisse de crédit municipal du Havre — `JORFTEXT000023459361`
+- Décret n° 2011-82 du 20 janvier 2011 modifiant le décret n° 2007-658 du 2 mai 2007 relatif au cumul d'activités des fonctionnaires, des agents non titulaires de droit public et des ouvriers des établissements industriels de l'Etat — `JORFTEXT000023459425`
+- Décret n° 2011-86 du 21 janvier 2011 modifiant le décret n° 2001-1017 du 5 novembre 2001 instituant la nouvelle bonification indiciaire en faveur des membres du Conseil d'Etat exerçant des responsabilités supérieures — `JORFTEXT000023459872`
+- Décret n° 2011-87 du 21 janvier 2011 modifiant le décret n° 2010-1361 du 9 novembre 2010 fixant les modalités d'organisation des concours pour le recrutement des techniciens territoriaux — `JORFTEXT000023459891`
+- Décret n° 2011-88 du 21 janvier 2011 modifiant le décret n° 2009-1561 du 14 décembre 2009 relatif au livret A en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna — `JORFTEXT000023459903`
+- Décret n° 2011-89 du 21 janvier 2011 relatif aux modalités de calcul de la part des allocations familiales suspendues ou supprimées en cas d'absentéisme scolaire — `JORFTEXT000023460076`
+- Décret n° 2011-92 du 21 janvier 2011 modifiant le décret n° 2007-1303 du 3 septembre 2007 fixant les règles nationales d'éligibilité des dépenses des programmes cofinancés par les fonds structurels pour la période 2007-2013 — `JORFTEXT000023471236`
+- Décret n° 2011-100 du 24 janvier 2011 portant création du comité pour les métaux stratégiques (COMES) — `JORFTEXT000023474859`
+- Décret n° 2011-90 du 24 janvier 2011 portant intégration des activités aériennes dans le système communautaire d'échange de quotas d'émission de gaz à effet de serre — `JORFTEXT000023470766`
+- Décret n° 2011-93 du 24 janvier 2011 relatif à l'Observatoire de la formation des prix et des marges des produits alimentaires — `JORFTEXT000023471294`
+- Décret n° 2011-95 du 24 janvier 2011 portant prorogation du classement du parc naturel régional du Pilat (région Rhône-Alpes) — `JORFTEXT000023474486`
+- Décret n° 2011-98 du 24 janvier 2011 fixant le montant en deçà duquel l'intervention d'un commissaire aux apports pour l'évaluation des apports en nature à une exploitation agricole à responsabilité limitée n'est pas obligatoire — `JORFTEXT000023474795`
+- Décret n° 2011-99 du 24 janvier 2011 relatif au recouvrement des indus de prestations à caractère social ou familial et d'aides personnelles au logement — `JORFTEXT000023474824`
+- Décret n° 2011-102 du 25 janvier 2011 pris en application de l'article 192 de la loi organique n° 2004-192 du 27 février 2004 modifiée portant statut d'autonomie de la Polynésie française et portant approbation d'un projet d'arrêté, pris en application de l'article LP 39 de la loi du pays n° 2009-12 du 3 août 2009 relative à la recherche et à la constatation des infractions en matière économique, relatif aux modalités de règlement transactionnel — `JORFTEXT000023477747`
+- Décret n° 2011-97 du 25 janvier 2011 modifiant le décret n° 2005-732 du 30 juin 2005 portant statuts de l'établissement public OSEO — `JORFTEXT000023474608`
+- Décret n° 2011-107 du 27 janvier 2011 relatif à la désignation des ordonnateurs secondaires pour les missions et organismes à caractère juridictionnel — `JORFTEXT000023488019`
+- Décret n° 2011-110 du 27 janvier 2011 autorisant la création d'un traitement automatisé de données à caractère personnel dénommé Logiciel de rédaction des procédures de la police nationale (LRPPN) — `JORFTEXT000023491308`
+- Décret n° 2011-111 du 27 janvier 2011 autorisant la mise en œuvre par le ministère de l'intérieur (direction générale de la gendarmerie nationale) d'un traitement automatisé de données à caractère personnel d'aide à la rédaction des procédures (LRPGN) — `JORFTEXT000023491324`
+- Décret n° 2011-112 du 27 janvier 2011 relatif à la composition et au renouvellement des conseils économiques, sociaux et environnementaux régionaux — `JORFTEXT000023491341`
+- Décret n° 2011-113 du 27 janvier 2011 pris pour l'application des articles 9 et 9-1 de la loi n° 88-227 du 11 mars 1988 relative à la transparence financière de la vie politique — `JORFTEXT000023491353`
+- Décret n° 2011-114 du 27 janvier 2011 pris pour l'application de l'article L. 112-6 du code monétaire et financier relatif à l'interdiction du paiement en espèces des créances portant sur les transactions de métaux ferreux et non ferreux — `JORFTEXT000023491375`
+- Décret n° 2011-115 du 27 janvier 2011 pris pour l'application de l'article 298 septies du code général des impôts et fixant la proportion du montant de l'offre composite à laquelle s'appliquent les taux réduits de taxe sur la valeur ajoutée prévus au premier alinéa de cet article — `JORFTEXT000023491381`
+- Décret n° 2011-116 du 27 janvier 2011 relatif au contrôle de l'Etat sur la société anonyme OSEO — `JORFTEXT000023491389`
+- Décret n° 2011-117 du 27 janvier 2011 relatif à la composition des commissions médicales d'établissement des établissements publics de santé — `JORFTEXT000023491418`
+- Décret n° 2011-119 du 27 janvier 2011 pris pour l'application de l'article 4 de la loi n° 96-1241 du 30 décembre 1996 relative à l'aménagement, la protection et la mise en valeur de la zone dite des cinquante pas géométriques dans les départements d'outre-mer — `JORFTEXT000023491554`
+- Décret n° 2011-118 du 28 janvier 2011 relatif à la mise en œuvre des prélèvements prévus à l'article 207 de la loi de finances pour 2011 — `JORFTEXT000023491429`
+- Décret n° 2011-120 du 28 janvier 2011 approuvant des avenants à des conventions de concession autoroutière et aux cahiers des charges annexés à ces conventions et relatif aux péages autoroutiers — `JORFTEXT000023491770`
+- Décret n° 2011-121 du 28 janvier 2011 relatif aux opérations funéraires — `JORFTEXT000023491838`
+- Décret n° 2011-122 du 28 janvier 2011 relatif à la composition et au fonctionnement de la commission départementale de la coopération intercommunale — `JORFTEXT000023492070`
+- Décret n° 2011-124 du 28 janvier 2011 modifiant le décret n° 2010-110 du 29 janvier 2010 relatif au régime de sanctions du programme POSEI — `JORFTEXT000023492132`
+- Décret n° 2011-126 du 28 janvier 2011 relatif aux conditions de rémunération du président de la commission prévue à l'article L. 132-44 du code de la propriété intellectuelle — `JORFTEXT000023492196`
+- Décret n° 2011-123 du 29 janvier 2011 revalorisant l'allocation temporaire d'attente, l'allocation de solidarité spécifique et l'allocation équivalent retraite — `JORFTEXT000023492110`
+- Décret n° 2011-127 du 31 janvier 2011 relatif au Conseil national de l'information géolocalisée — `JORFTEXT000023492390`
+- Décret n° 2011-128 du 31 janvier 2011 relatif à l'expérimentation d'un revenu contractualisé d'autonomie — `JORFTEXT000023492723`
+- Décret n° 2011-129 du 31 janvier 2011 modifiant le décret n° 2007-1056 du 28 juin 2007 relatif aux ressources de la caisse de prévoyance et de retraite du personnel de la Société nationale des chemins de fer français — `JORFTEXT000023492740`
+- Décret n° 2011-130 du 31 janvier 2011 modifiant le décret n° 2004-963 du 9 septembre 2004 portant création du service à compétence nationale « Agence des participations de l'Etat » — `JORFTEXT000023493125`
+- Décret n° 2011-134 du 1er février 2011 relatif à l'Agence de gestion et de recouvrement des avoirs saisis et confisqués — `JORFTEXT000023502846`
+- Décret n° 2011-135 du 1er février 2011 relatif aux modalités de calcul du taux effectif global — `JORFTEXT000023502888`
+- Décret n° 2011-136 du 1er février 2011 relatif à l'information précontractuelle et aux conditions contractuelles en matière de crédit à la consommation — `JORFTEXT000023502920`
+- Décret n° 2011-138 du 1er février 2011 relatif à la transmission dématérialisée à l'opérateur France Travail de l'attestation d'assurance chômage délivrée par l'employeur au moment de l'expiration ou de la rupture du contrat de travail — `JORFTEXT000023503020`
+- Décret n° 2011-139 du 1er février 2011 relatif aux professions de prothésiste et d'orthésiste pour l'appareillage des personnes handicapées — `JORFTEXT000023503030`
+- Décret n° 2011-133 du 2 février 2011 relatif à la création d'une aide exceptionnelle en faveur des agents de l'Etat et de ses établissements publics victimes du séisme du 12 janvier 2010 en Haïti — `JORFTEXT000023502792`
+- Décret n° 2011-146 du 2 février 2011 modifiant le décret n° 70-1277 du 23 décembre 1970 modifié portant création d'un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques — `JORFTEXT000023513221`
+- Décret n° 2011-141 du 3 février 2011 relatif aux conditions de prise en charge des frais de déplacement des membres du Gouvernement — `JORFTEXT000023513065`
+- Décret n° 2011-142 du 3 février 2011 fixant les conditions d'indemnisation des personnes chargées d'une mission par les membres du Gouvernement — `JORFTEXT000023513068`
+- Décret n° 2011-145 du 3 février 2011 relatif à la composition du comité consultatif du secteur financier — `JORFTEXT000023513164`
+- Décret n° 2011-149 du 3 février 2011 relatif à l'inscription au répertoire des groupes génériques des spécialités qui se présentent sous une forme pharmaceutique orale à libération modifiée différente de celle de la spécialité de référence — `JORFTEXT000023528170`
+- Décret n° 2011-153 du 4 février 2011 portant diverses dispositions d'adaptation au droit communautaire en matière de gestion des véhicules hors d'usage et des déchets d'équipements électriques et électroniques — `JORFTEXT000023528513`
+- Décret n° 2011-154 du 4 février 2011 portant modification du décret n° 2009-1548 du 11 décembre 2009 relatif à la création du comité national de suivi et de prospective du plan national de lutte contre les hépatites B et C 2009-2012 — `JORFTEXT000023528580`
+- Décret n° 2011-155 du 4 février 2011 modifiant le décret n° 99-130 du 24 février 1999 relatif au soutien financier de l'industrie cinématographique — `JORFTEXT000023528729`
+- Décret n° 2011-157 du 7 février 2011 modifiant le décret n° 87-249 du 8 avril 1987 relatif au fichier automatisé des empreintes digitales géré par le ministère de l'intérieur — `JORFTEXT000023560638`
+- Décret n° 2011-158 du 7 février 2011 relatif à la protection sociale contre les accidents du travail et les maladies professionnelles des personnes mentionnées aux 8°, 9°, 10° et 11° de l'article L. 751-1 du code rural et de la pêche maritime — `JORFTEXT000023560992`
+- Décret n° 2011-159 du 8 février 2011 fixant l'ordre d'affectation des sommes versées par les bénéficiaires du régime de l'auto-entrepreneur entre les cotisations de sécurité sociale — `JORFTEXT000023564985`
+- Décret n° 2011-163 du 9 février 2011 relatif au montant des taxes prévues aux articles L. 311-13, L. 311-14 et L. 311-15 du code de l'entrée et du séjour des étrangers et du droit d'asile — `JORFTEXT000023567140`
+- Décret n° 2011-164 du 10 février 2011 relatif aux écoles françaises à l'étranger — `JORFTEXT000023567250`
+- Décret n° 2011-167 du 10 février 2011 instituant une procédure de vérification sécurisée des données à caractère personnel contenues dans les actes de l'état civil — `JORFTEXT000023570855`
+- Décret n° 2011-168 du 10 février 2011 modifiant l'article 267 quater F de l'annexe II au code général des impôts — `JORFTEXT000023570923`
+- Décret n° 2011-169 du 10 février 2011 modifiant l'article 3 de la loi n° 2010-476 du 12 mai 2010 relative à l'ouverture à la concurrence et à la régulation du secteur des jeux d'argent et de hasard en ligne — `JORFTEXT000023571040`
+- Décret n° 2011-170 du 11 février 2011 modifiant le décret n° 2009-834 du 7 juillet 2009 portant création d'un service à compétence nationale dénommé « Agence nationale de la sécurité des systèmes d'information » — `JORFTEXT000023571320`
+- Décret n° 2011-171 du 11 février 2011 modifiant le décret n° 2000-1088 du 10 novembre 2000 relatif à la direction des services administratifs et financiers du Premier ministre — `JORFTEXT000023571330`
+- Décret n° 2011-172 du 11 février 2011 modifiant l'article R. 743-140 du code de commerce relatif au tarif général des greffiers des tribunaux de commerce — `JORFTEXT000023571409`
+- Décret n° 2011-173 du 11 février 2011 modifiant le décret n° 2010-69 du 18 janvier 2010 relatif au conseil d'orientation de la lutte contre le blanchiment de capitaux et le financement du terrorisme — `JORFTEXT000023571425`
+- Décret n° 2011-175 du 14 février 2011 modifiant l'article R. 41 du code de procédure pénale — `JORFTEXT000023586968`
+- Décret n° 2011-176 du 15 février 2011 relatif à la procédure d'attribution des logements sociaux et au droit au logement opposable — `JORFTEXT000023589174`
+- Décret n° 2011-177 du 15 février 2011 portant renouvellement de classement du parc naturel régional de Camargue (région Provence-Alpes-Côte d'Azur) — `JORFTEXT000023589205`
+- Décret n° 2011-180 du 15 février 2011 relatif à la mise en œuvre de l'article L. 213-1-A du code monétaire et financier — `JORFTEXT000023592367`
+- Décret n° 2011-181 du 15 février 2011 modifiant le décret n° 2003-770 du 20 août 2003 portant statut particulier du corps de l'inspection du travail et relatif à certains emplois des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi — `JORFTEXT000023592408`
+- Décret n° 2011-183 du 15 février 2011 modifiant le décret n° 82-451 du 28 mai 1982 relatif aux commissions administratives paritaires — `JORFTEXT000023592495`
+- Décret n° 2011-185 du 16 février 2011 relatif aux autorisations temporaires de prélèvement en eau — `JORFTEXT000023596442`
+- Décret n° 2011-186 du 16 février 2011 relatif à la procédure d'indemnisation par l'Etat des victimes de préjudices imputables à une vaccination obligatoire — `JORFTEXT000023596652`
+- Décret n° 2011-189 du 16 février 2011 relatif à la commission départementale de la consommation des espaces agricoles — `JORFTEXT000023603149`
+- Décret n° 2011-190 du 16 février 2011 relatif aux modalités de production et de commercialisationagricoles de biogaz, d'électricité et de chaleur par la méthanisation — `JORFTEXT000023603159`
+- Décret n° 2011-188 du 17 février 2011 modifiant le décret n° 78-262 du 8 mars 1978 portant fixation du tarif des notaires — `JORFTEXT000023602968`
+- Décret n° 2011-191 du 17 février 2011 relatif à l'enseignement et à la formation professionnelle aux métiers de l'agriculture, de la forêt, de la nature et des territoires — `JORFTEXT000023603167`
+- Décret n° 2011-192 du 18 février 2011 relatif aux cotisations versées à la Caisse nationale de retraites des agents des collectivités locales — `JORFTEXT000023603560`
+- Décret n° 2011-195 du 21 février 2011 relatif au Conservatoire de l'espace littoral et des rivages lacustres — `JORFTEXT000023619073`
+- Décret n° 2011-198 du 21 février 2011 fixant la liste des intempéries exceptionnelles ouvrant droit aux attributions du fonds de compensation pour la TVA l'année de la dépense — `JORFTEXT000023620485`
+- Décret n° 2011-200 du 21 février 2011 portant création de l'observatoire national des professions libérales — `JORFTEXT000023620504`
+- Décret n° 2011-201 du 21 février 2011 relatif à la participation de l'assuré prévue au 1° de l'article L. 322-3 du code de la sécurité sociale — `JORFTEXT000023620542`
+- Décret n° 2011-199 du 22 février 2011 relatif à la coordination de l'action des services de l'Etat contre le trafic de drogue — `JORFTEXT000023620489`
+- Décret n° 2011-202 du 22 février 2011 modifiant le décret n° 2001-1174 du 11 décembre 2001 portant statut particulier du corps des personnels de direction d'établissement d'enseignement ou de formation relevant du ministre de l'éducation nationale — `JORFTEXT000023620601`
+- Décret n° 2011-203 du 22 février 2011 relatif au fonctionnement de la Banque de France — `JORFTEXT000023623297`
+- Décret n° 2011-205 du 23 février 2011 relatif aux sociétés de crédit foncier et aux sociétés de financement de l'habitat — `JORFTEXT000023628333`
+- Décret n° 2011-206 du 23 février 2011 relatif aux comptes combinés des communautés hospitalières de territoire — `JORFTEXT000023628388`
+- Décret n° 2011-208 du 24 février 2011 relatif aux plans de prévention des risques technologiques — `JORFTEXT000023631063`
+- Décret n° 2011-210 du 24 février 2011 tirant les conséquences de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires dans le code de l'environnement — `JORFTEXT000023631241`
+- Décret n° 2011-211 du 24 février 2011 relatif au contrôle de la Caisse nationale d'assurance vieillesse des professions libérales et de la Caisse nationale des barreaux français — `JORFTEXT000023631266`
+- Décret n° 2011-209 du 25 février 2011 relatif aux comptes et plans d'épargne-logement — `JORFTEXT000023631194`
+- Décret n° 2011-214 du 25 février 2011 autorisant le transfert au secteur privé de la société Transdev — `JORFTEXT000023631764`
+- Décret n° 2011-215 du 25 février 2011 portant statut particulier du corps des rédacteurs-techniciens du Conseil économique, social et environnemental — `JORFTEXT000023631790`
+- Décret n° 2011-216 du 25 février 2011 relatif aux actions de développement agricole et rural — `JORFTEXT000023631912`
+- Décret n° 2011-220 du 25 février 2011 relatif aux plans particuliers d'intervention concernant la gestion des déchets de l'industrie extractive — `JORFTEXT000023646057`
+- Décret n° 2011-218 du 28 février 2011 relatif à l'entrée en vigueur d'un décret et d'arrêtés — `JORFTEXT000023645779`
+- Décret n° 2011-221 du 28 février 2011 portant diverses dispositions relatives au financement des établissements de santé — `JORFTEXT000023646184`
+- Décret n° 2011-225 du 28 février 2011 fixant les conditions d'application du 4 bis des articles 200 et 238 bis et du I de l'article 885-0 V bis A du code général des impôts pour les dons et versements effectués au profit d'organismes dont le siège est situé dans un Etat membre de l'Union européenne ou partie à l'Espace économique européen — `JORFTEXT000023650958`
+- Décret n° 2011-223 du 1er mars 2011 pris pour l'application de l'article L. 127-10 du code de l'environnement — `JORFTEXT000023650909`
+- Décret n° 2011-228 du 1er mars 2011 relatif à la cotisation sur les avantages de retraite servis par la caisse de retraite et de prévoyance des clercs et employés de notaires — `JORFTEXT000023654807`
+- Décret n° 2011-230 du 1er mars 2011 portant revalorisation du montant forfaitaire du revenu de solidarité active et de l'allocation de revenu minimum d'insertion — `JORFTEXT000023654931`
+- Décret n° 2011-227 du 2 mars 2011 relatif à l'évaluation et à la gestion des risques d'inondation — `JORFTEXT000023654727`
+- Décret n° 2011-229 du 2 mars 2011 organisant la transmission d'informations par la Caisse centrale de mutualité sociale agricole aux ministres chargés de l'agriculture et de la sécurité sociale — `JORFTEXT000023654893`
+- Décret n° 2011-231 du 2 mars 2011 portant modification du décret n° 65-184 du 5 mars 1965 relatif au statut particulier des ingénieurs des travaux de la météorologie — `JORFTEXT000023657955`
+- Décret n° 2011-232 du 2 mars 2011 portant modification du décret n° 96-931 du 22 octobre 1996 relatif aux conditions de nomination et d'avancement dans l'emploi de chef d'unité technique de Météo-France — `JORFTEXT000023657986`
+- Décret n° 2011-233 du 2 mars 2011 relatif à la liste des départements prévus au 2° de l'article 275 du code des douanes — `JORFTEXT000023658008`
+- Décret n° 2011-234 du 2 mars 2011 relatif aux catégories de véhicules soumis à la taxe nationale sur les véhicules de transport de marchandises — `JORFTEXT000023658015`
+- Décret n° 2011-235 du 2 mars 2011 modifiant le décret n° 2010-390 du 19 avril 2010 fixant l'échelonnement indiciaire applicable à certains personnels de l'établissement public Météo-France — `JORFTEXT000023658023`
+- Décret n° 2011-238 du 2 mars 2011 modifiant le décret n° 98-819 du 8 septembre 1998 relatif aux indemnités susceptibles d'être allouées aux présidents, aux membres et aux rapporteurs de la commission des infractions fiscales, du comité consultatif pour la répression des abus de droit et du comité du contentieux fiscal, douanier et des changes — `JORFTEXT000023658183`
+- Décret n° 2011-236 du 3 mars 2011 pris pour l'application des articles 57 et 58 de la loi n° 2010-1249 du 22 octobre 2010 de régulation bancaire et financière — `JORFTEXT000023658078`
+- Décret n° 2011-237 du 3 mars 2011 relatif aux indemnités journalières de stage allouées aux auditeurs de justice lorsque le lieu de stage se situe à l'étranger — `JORFTEXT000023658110`
+- Décret n° 2011-239 du 3 mars 2011 relatif aux modalités d'agrément des centres de rassemblement et de déclaration des opérateurs commerciaux prévus à l'article L. 233-3 du code rural et de la pêche maritime — `JORFTEXT000023658285`
+- Décret n° 2011-240 du 4 mars 2011 modifiant le décret n° 2001-410 relatif aux conditions d'achat de l'électricité produite par des producteurs bénéficiant de l'obligation d'achat — `JORFTEXT000023661531`
+- Décret n° 2011-242 du 4 mars 2011 fixant en application de l'article L. 445-4 du code de la construction et de l'habitation la part minimum et la part maximum des ressources pour la modulation à titre expérimental des loyers — `JORFTEXT000023662060`
+- Décret n° 2011-243 du 4 mars 2011 portant modification des dispositions du code monétaire et financier relatives aux incidents de paiement de chèques — `JORFTEXT000023662098`
+- Décret n° 2011-244 du 4 mars 2011 relatif aux obligations foncières — `JORFTEXT000023662118`
+- Décret n° 2011-245 du 4 mars 2011 modifiant le décret n° 2006-720 du 21 juin 2006 relatif au statut d'emploi de conseiller général des établissements de santé — `JORFTEXT000023662153`
+- Décret n° 2011-246 du 4 mars 2011 relatif à l'hébergement de données de santé à caractère personnel sur support papier et modifiant le code de la santé publique — `JORFTEXT000023662163`
+- Décret n° 2011-247 du 4 mars 2011 relatif aux conditions de communication, par les sociétés d'aménagement foncier et d'établissement rural, des informations sur l'évolution des prix et l'ampleur des changements de destination des terres agricoles aux services de l'Etat et à l'extension du concours technique qu'elles exercent pour le compte de l'Etat — `JORFTEXT000023662362`
+- Décret n° 2011-248 du 7 mars 2011 portant prorogation du mandat des membres du conseil d'administration de l'Office national d'information sur les enseignements et les professions — `JORFTEXT000023677561`
+- Décret n° 2011-249 du 7 mars 2011 modifiant le décret n° 78-1297 du 28 décembre 1978 relatif à l'exercice du droit de transaction en matière d'infractions douanières ou relatives aux relations financières avec l'étranger — `JORFTEXT000023679525`
+- Décret n° 2011-251 du 8 mars 2011 portant prorogation du classement du parc naturel régional des monts d'Ardèche (région Rhône-Alpes) — `JORFTEXT000023682313`
+- Décret n° 2011-254 du 9 mars 2011 portant prorogation du classement du parc naturel régional des boucles de la Seine normande (région Haute-Normandie) — `JORFTEXT000023685526`
+- Décret n° 2011-255 du 9 mars 2011 modifiant le chapitre IV du titre Ier du livre II du code de la consommation et le décret n° 94-1212 du 26 décembre 1994 pris pour l'application du code de la consommation en ce qui concerne le mode de production biologique des produits agricoles et sa mention sur les produits agricoles et les denrées alimentaires — `JORFTEXT000023685606`
+- Décret n° 2011-256 du 9 mars 2011 relatif à des dispositions budgétaires et financières concernant la Banque de France — `JORFTEXT000023685949`
+- Décret n° 2011-257 du 9 mars 2011 portant modification du décret n° 91-155 du 6 février 1991 relatif aux dispositions générales applicables aux agents contractuels des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000023685970`
+- Décret n° 2011-258 du 10 mars 2011 portant modification des conditions de prise en charge des frais de transport pour les malades reconnus atteints d'une affection de longue durée — `JORFTEXT000023685986`
+- Décret n° 2011-259 du 10 mars 2011 relatif à la coordination de l'action de l'Etat dans les bassins laitiers — `JORFTEXT000023686119`
+- Décret n° 2011-260 du 10 mars 2011 portant création des conférences de bassin laitier — `JORFTEXT000023686128`
+- Décret n° 2011-261 du 10 mars 2011 relatif aux conditions de reconnaissance et de fonctionnement des groupements agricoles d'exploitation en commun — `JORFTEXT000023689652`
+- Décret n° 2011-262 du 11 mars 2011 relatif à la gestion de la sécurité des infrastructures routières — `JORFTEXT000023689934`
+- Décret n° 2011-263 du 11 mars 2011 fixant les modalités d'application des exonérations de taxe de publicité foncière ou de droits d'enregistrement lors de l'acquisition d'un bien immobilier en cas d'engagement de production d'un immeuble neuf — `JORFTEXT000023690087`
+- Décret n° 2011-264 du 11 mars 2011 modifiant le décret n° 2010-236 du 5 mars 2010 relatif au traitement automatisé de données à caractère personnel autorisé par l'article L. 331-29 du code de la propriété intellectuelle dénommé « Système de gestion des mesures pour la protection des œuvres sur internet » — `JORFTEXT000023690143`
+- Décret n° 2011-268 du 14 mars 2011 instituant une action spécifique de l'Etat au capital de SNPE Matériaux Energétiques — `JORFTEXT000023708332`
+- Décret n° 2011-270 du 14 mars 2011 pris pour l'application de l'article L. 173-2 du code de la sécurité sociale et relatif aux conditions d'attribution du minimum contributif — `JORFTEXT000023714016`
+- Décret n° 2011-271 du 14 mars 2011 fixant la composition du Comité national de la gestion des risques en forêt — `JORFTEXT000023714093`
+- Décret n° 2011-269 du 15 mars 2011 pris pour l'application de l'article L. 362-3 du code de l'environnement et relatif aux épreuves et compétitions de sports motorisés sur les voies non ouvertes à la circulation publique — `JORFTEXT000023713689`
+- Décret n° 2011-272 du 15 mars 2011 portant diverses dispositions en matière d'aide juridictionnelle et d'aide à l'intervention de l'avocat — `JORFTEXT000023720304`
+- Décret n° 2011-273 du 15 mars 2011 pris pour l'application de l'article 968 E du code général des impôts relatif à l'aide médicale de l'Etat — `JORFTEXT000023720466`
+- Décret n° 2011-274 du 16 mars 2011 relatif aux frais de poursuite réclamés aux redevables — `JORFTEXT000023720480`
+- Décret n° 2011-275 du 16 mars 2011 relatif à la rémunération des réseaux collecteurs du livret A et du livret de développement durable et solidaire, au régime de centralisation des dépôts collectés ainsi qu'à la rémunération du livret d'épargne populaire — `JORFTEXT000023720488`
+- Décret n° 2011-276 du 16 mars 2011 relatif aux procédures de recouvrement et de remises — `JORFTEXT000023720532`
+- Décret n° 2011-279 du 16 mars 2011 modifiant le décret n° 2007-914 du 15 mai 2007 pris pour l'application du I de l'article 30 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés — `JORFTEXT000023724350`
+- Décret n° 2011-280 du 16 mars 2011 relatif à certaines dispositions de la cinquième partie réglementaire du code de la défense — `JORFTEXT000023750869`
+- Décret n° 2011-278 du 17 mars 2011 modifiant le décret n° 2010-191 du 26 février 2010 fixant les statuts initiaux de La Poste et portant diverses dispositions relatives à La Poste — `JORFTEXT000023724339`
+- Décret n° 2011-282 du 17 mars 2011 modifiant les dispositions réglementaires relatives aux comités de sélection à certains emplois de direction d'établissements mentionnés aux 1° à 6° de l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000023728131`
+- Décret n° 2011-285 du 18 mars 2011 modifiant le décret n° 84-822 du 6 septembre 1984 relatif à l'organisation du Conseil économique et social — `JORFTEXT000023728518`
+- Décret n° 2011-286 du 18 mars 2011 relatif aux marchés d'intérêt national — `JORFTEXT000023728543`
+- Décret n° 2011-287 du 18 mars 2011 portant dispositions pénales applicables aux infractions relatives à certains produits de santé — `JORFTEXT000023728573`
+- Décret n° 2011-288 du 18 mars 2011 relatif à la limite d'âge des agents de la SNCF, SNCF Réseau, SNCF Voyageurs et de la Régie autonome des transports parisiens — `JORFTEXT000023728583`
+- Décret n° 2011-289 du 18 mars 2011 modifiant le statut national du personnel des industries électriques et gazières approuvé par le décret n° 46-1541 du 22 juin 1946 — `JORFTEXT000023728593`
+- Décret n° 2011-290 du 18 mars 2011 relatif au régime spécial de retraite du personnel des industries électriques et gazières — `JORFTEXT000023728605`
+- Décret n° 2011-291 du 18 mars 2011 relatif au régime spécial du personnel de la Société nationale des chemins de fer français — `JORFTEXT000023728702`
+- Décret n° 2011-292 du 18 mars 2011 relatif au régime spécial de retraite du personnel de la Régie autonome des transports parisiens — `JORFTEXT000023728790`
+- Décret n° 2011-293 du 18 mars 2011 pris pour l'application des articles L. 723-43 et L. 725-2 du code rural et de la pêche maritime — `JORFTEXT000023728892`
+- Décret n° 2011-294 du 21 mars 2011 modifiant le décret n° 2004-1439 du 23 décembre 2004 portant statut particulier du corps d'encadrement et d'application de la police nationale — `JORFTEXT000023734112`
+- Décret n° 2011-295 du 21 mars 2011 modifiant le décret n° 2005-1622 du 22 décembre 2005 instituant des emplois fonctionnels de responsable d'unité locale de police — `JORFTEXT000023734148`
+- Décret n° 2011-296 du 21 mars 2011 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000023734165`
+- Décret n° 2011-303 du 21 mars 2011 relatif à l'homologation des rôles et à l'établissement des avis de mise en recouvrement des impositions résultant de l'engagement par la direction nationale des vérifications de situations fiscales d'une procédure de rectification ou d'une procédure d'imposition d'office — `JORFTEXT000023751614`
+- Décret n° 2011-305 du 21 mars 2011 relatif à la régulation des dépenses de transports résultant de prescriptions médicales effectuées dans les établissements de santé et remboursées sur l'enveloppe des soins de ville — `JORFTEXT000023751666`
+- Décret n° 2011-306 du 21 mars 2011 relatif au comité de suivi de la loi relative à l'équipement numérique des établissements de spectacles cinématographiques — `JORFTEXT000023751696`
+- Décret n° 2011-304 du 22 mars 2011 déterminant les modalités du remboursement minimal du capital emprunté à chaque échéance pour les crédits renouvelables — `JORFTEXT000023751625`
+- Décret n° 2011-310 du 22 mars 2011 modifiant le décret n° 2007-1873 du 26 décembre 2007 instituant une aide à l'acquisition des véhicules propres — `JORFTEXT000023755914`
+- Décret n° 2011-311 du 22 mars 2011 portant changement du nom de communes — `JORFTEXT000023755960`
+- Décret n° 2011-312 du 22 mars 2011 relatif à l'organisation économique dans le secteur de la banane — `JORFTEXT000023756058`
+- Décret n° 2011-314 du 22 mars 2011 relatif à l'organisation et au fonctionnement de l'établissement public d'incendie et de secours de la Nouvelle-Calédonie — `JORFTEXT000023756106`
+- Décret n° 2011-315 du 22 mars 2011 pris en application de l'article 32 de la loi organique n° 2004-192 du 27 février 2004 modifiée portant statut d'autonomie de la Polynésie française et portant approbation de deux projets d'arrêtés relatifs respectivement au contrôle officiel des œufs en matière de consommation et aux méthodes de prélèvement d'échantillons pour le contrôle officiel des résidus de pesticides sur et dans les produits d'origine végétale pris en application des articles LP 10 à LP 13 de la loi du pays n° 2009-12 du 3 août 2009 relative à la recherche et à la constatation des infractions en matière économique — `JORFTEXT000023756221`
+- Décret n° 2011-316 du 22 mars 2011 portant revalorisation du revenu de solidarité dans les départements d'outre-mer, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon — `JORFTEXT000023756226`
+- Décret n° 2011-320 du 23 mars 2011 relatif aux missions de gestionnaire d'infrastructure exercées par la Régie autonome des transports parisiens (RATP) et aux transferts patrimoniaux entre l'Etat, le Syndicat des transports d'Ile-de-France et la RATP — `JORFTEXT000023759647`
+- Décret n° 2011-321 du 23 mars 2011 relatif à l'étiquetage des produits de construction ou de revêtement de mur ou de sol et des peintures et vernis sur leurs émissions de polluants volatils — `JORFTEXT000023759679`
+- Décret n° 2011-323 du 24 mars 2011 portant changement d'appellation du collège interarmées de défense — `JORFTEXT000023761509`
+- Décret n° 2011-324 du 24 mars 2011 relatif aux études de sécurité publique — `JORFTEXT000023761517`
+- Décret n° 2011-325 du 24 mars 2011 modifiant le décret n° 96-1080 du 12 décembre 1996 portant fixation du tarif des huissiers de justice en matière civile et commerciale — `JORFTEXT000023761543`
+- Décret n° 2011-327 du 24 mars 2011 relatif au registre de l'agriculture et fixant le tarif des chambres d'agriculture pour les actes et formalités effectués au registre de l'agriculture — `JORFTEXT000023761692`
+- Décret n° 2011-328 du 25 mars 2011 modifiant le décret n° 96-576 du 27 juin 1996 fixant les attributions du service du matériel de l'armée de terre et le décret n° 2000-585 du 28 juin 2000 fixant les attributions du service de soutien de la flotte — `JORFTEXT000023762068`
+- Décret n° 2011-329 du 25 mars 2011 modifiant le décret n° 2006-352 du 20 mars 2006 relatif aux compléments alimentaires — `JORFTEXT000023762197`
+- Décret n° 2011-330 du 25 mars 2011 pris pour l'application de la loi n° 2010-1487 du 7 décembre 2010 relative au Département de Mayotte — `JORFTEXT000023762230`
+- Décret n° 2011-335 du 28 mars 2011 relatif à l'accompagnement des transports exceptionnels — `JORFTEXT000023781362`
+- Décret n° 2011-339 du 28 mars 2011 portant création du détachement aérien de gendarmerie de Pamiers (Ariège) — `JORFTEXT000023781829`
+- Décret n° 2011-343 du 28 mars 2011 modifiant le décret n° 2010-1723 du 30 décembre 2010 authentifiant les chiffres des populations de métropole, des départements d'outre-mer, de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon — `JORFTEXT000023781904`
+- Décret n° 2011-344 du 28 mars 2011 relatif à la participation des professionnels de santé libéraux aux missions de service public et aux activités de soins de certains établissements de santé privés — `JORFTEXT000023781930`
+- Décret n° 2011-345 du 28 mars 2011 relatif à la participation des professionnels de santé libéraux aux missions des établissements publics de santé — `JORFTEXT000023781936`
+- Décret n° 2011-346 du 28 mars 2011 pris pour l'application de la loi n° 2010-1487 du 7 décembre 2010 relative au Département de Mayotte — `JORFTEXT000023782077`
+- Décret n° 2011-336 du 29 mars 2011 relatif aux redevances des agences de l'eau et aux modalités de déclaration et de recouvrement de certaines de ces redevances — `JORFTEXT000023781379`
+- Décret n° 2011-338 du 29 mars 2011 portant modification de l'organisation judiciaire dans le Département de Mayotte — `JORFTEXT000023781609`
+- Décret n° 2011-347 du 29 mars 2011 portant modification du décret n° 2009-877 du 17 juillet 2009 portant règlement général de police dans les ports maritimes de commerce et de pêche — `JORFTEXT000023791661`
+- Décret n° 2011-348 du 29 mars 2011 portant création de l'Agence nationale de traitement automatisé des infractions — `JORFTEXT000023791865`
+- Décret n° 2011-349 du 29 mars 2011 relatif à l'Agence nationale pour la garantie des droits des mineurs — `JORFTEXT000023791964`
+- Décret n° 2011-351 du 29 mars 2011 modifiant des dispositions du code de la santé publique et l'article 2 du décret n° 2010-337 du 31 mars 2010 relatifs au conseil de surveillance de l'agence régionale de santé — `JORFTEXT000023792033`
+- Décret n° 2011-350 du 30 mars 2011 portant diverses dispositions d'application de la réforme des chambres de métiers et de l'artisanat — `JORFTEXT000023791977`
+- Décret n° 2011-352 du 30 mars 2011 pris pour l'application des articles L. 351-1-4 du code de la sécurité sociale et L. 732-18-3 du code rural et de la pêche maritime — `JORFTEXT000023792055`
+- Décret n° 2011-353 du 30 mars 2011 relatif à certaines dispositions d'application des articles 79, 81, 83 et 84 de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites — `JORFTEXT000023792092`
+- Décret n° 2011-354 du 30 mars 2011 relatif à la définition des facteurs de risques professionnels — `JORFTEXT000023792126`
+- Décret n° 2011-355 du 30 mars 2011 portant création du fonds mahorais de développement économique, social et culturel — `JORFTEXT000023792512`
+- Décret n° 2011-356 du 30 mars 2011 relatif aux conventions conclues en application de l'article L. 351-2 du code de la construction et de l'habitation pour les logements-foyers — `JORFTEXT000023797308`
+- Décret n° 2011-357 du 31 mars 2011 approuvant la convention passée entre l'Etat et la Société d'exploitation de l'aéroport de Mayotte (SEAM) pour la concession de l'aérodrome de Dzaoudzi-Pamandzi à Mayotte et le cahier des charges annexé à cette convention — `JORFTEXT000023797430`
+- Décret n° 2011-359 du 1er avril 2011 portant classement du parc naturel régional du Haut-Jura (régions Franche-Comté et Rhône-Alpes) — `JORFTEXT000023800809`
+- Décret n° 2011-360 du 1er avril 2011 portant prorogation du classement du parc naturel régional de Brière (région Pays de la Loire) — `JORFTEXT000023800815`
+- Décret n° 2011-362 du 1er avril 2011 modifiant le décret n° 2005-143 du 17 février 2005 relatif au statut du corps des surveillants pénitentiaires de l'Etat pour l'administration de Mayotte et fixant les conditions d'intégration des agents titulaires et de titularisation des agents non titulaires de la collectivité départementale de Mayotte mis à disposition des services pénitentiaires dans des corps de la fonction publique de l'Etat — `JORFTEXT000023800850`
+- Décret n° 2011-363 du 1er avril 2011 portant modification du décret n° 2010-1641 du 23 décembre 2010 portant classement hiérarchique des grades et emplois des personnels placés sous statut spécial des services déconcentrés de l'administration pénitentiaire — `JORFTEXT000023800880`
+- Décret n° 2011-364 du 1er avril 2011 modifiant la réglementation relative au soutien financier de l'industrie audiovisuelle — `JORFTEXT000023800959`
+- Décret n° 2011-366 du 4 avril 2011 portant autorisation d'un traitement automatisé de données à caractère personnel dénommé « Orchestra » relatif à la gestion des ressources humaines du ministère des affaires étrangères et européennes — `JORFTEXT000023819904`
+- Décret n° 2011-367 du 4 avril 2011 authentifiant la population des Français établis hors de France au 1er janvier 2011 — `JORFTEXT000023819929`
+- Décret n° 2011-368 du 4 avril 2011 relatif aux sanctions applicables à certaines infractions du code de la route et modifiant le décret n° 2009-780 du 23 juin 2009 relatif au transport de bois ronds — `JORFTEXT000023819968`
+- Décret n° 2011-369 du 4 avril 2011 relatif à l'imposition forfaitaire sur les entreprises de réseaux prévue à l'article 1635-0 quinquies du code général des impôts — `JORFTEXT000023820120`
+- Décret n° 2011-370 du 4 avril 2011 relatif au financement par le fonds de solidarité vieillesse des validations gratuites de trimestres au titre des périodes d'arrêt maladie, maternité, accident du travail et maladie professionnelle et invalidité ainsi que de la prise en compte des indemnités maternité dans le salaire annuel de référence pour le calcul des pensions — `JORFTEXT000023820173`
+- Décret n° 2011-371 du 4 avril 2011 relatif à la prise en charge des pertes sur créances d'indus enregistrées par les organismes de sécurité sociale servant des prestations pour le compte de l'Etat au titre de l'année 2010 — `JORFTEXT000023820217`
+- Décret n° 2011-372 du 5 avril 2011 relatif au médiateur des contrats agricoles — `JORFTEXT000023820274`
+- Décret n° 2011-374 du 5 avril 2011 portant création du fichier national des personnes interdites d'acquisition et de détention d'armes (FINIADA) — `JORFTEXT000023823077`
+- Décret n° 2011-375 du 5 avril 2011 relatif aux missions des pharmaciens d'officine correspondants — `JORFTEXT000023823152`
+- Décret n° 2011-376 du 5 avril 2011 modifiant le décret n° 2001-424 du 14 mai 2001 fixant le régime indemnitaire, à l'Ecole nationale de la santé publique, des élèves directeurs stagiaires de 3e classe et des directeurs stagiaires (directeurs d'établissements sanitaires et sociaux et directeurs d'établissements sociaux et médico-sociaux) des établissements mentionnés à l'article 2 (1°, 2°, 3°, 4°, 5° et 6°) de la loi n° 86-33 du 9 janvier 1986 — `JORFTEXT000023823160`
+- Décret n° 2011-378 du 5 avril 2011 relatif aux bourses et aides attribuées aux étudiants des établissements d'enseignement supérieur relevant du ministère de la culture — `JORFTEXT000023823334`
+- Décret n° 2011-377 du 6 avril 2011 portant modification de divers décrets relatifs aux primes et indemnités perçues par les personnels infirmiers de la fonction publique hospitalière — `JORFTEXT000023823187`
+- Décret n° 2011-379 du 7 avril 2011 modifiant le décret n° 99-487 du 11 juin 1999 relatif aux indemnités susceptibles d'être allouées aux membres de la Commission nationale de l'informatique et des libertés et aux personnes qui lui prêtent leur concours — `JORFTEXT000023829647`
+- Décret n° 2011-380 du 7 avril 2011 fixant la liste des associations reconnues d'utilité publique de financement et d'accompagnement de la création et de la reprise d'entreprises prévue au 9° de l'article 885-0 V bis A du code général des impôts — `JORFTEXT000023829877`
+- Décret n° 2011-382 du 11 avril 2011 relatif à l'interdiction de la pratique d'actes de lyse adipocytaire à visée esthétique — `JORFTEXT000023845272`
+- Décret n° 2011-384 du 11 avril 2011 portant modification du code de procédure pénale (partie réglementaire) — `JORFTEXT000023850444`
+- Décret n° 2011-385 du 11 avril 2011 tirant les conséquences, au niveau réglementaire, de l'intervention de l'ordonnance n° 2010-18 du 7 janvier 2010 portant création d'une agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail — `JORFTEXT000023850479`
+- Décret n° 2011-386 du 11 avril 2011 relatif aux indicateurs de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet — `JORFTEXT000023850881`
+- Décret n° 2011-387 du 12 avril 2011 portant modification de la composition et du fonctionnement de la Commission nationale contre les violences envers les femmes — `JORFTEXT000023850897`
+- Décret n° 2011-389 du 12 avril 2011 portant modification du code des assurances et modifiant le décret n° 2008-284 du 26 mars 2008 relatif aux règles de provisionnement de certains régimes de retraite complémentaire constitués au profit des fonctionnaires et agents des collectivités locales et des établissements publics auprès d'entreprises régies par le code des assurances — `JORFTEXT000023855176`
+- Décret n° 2011-390 du 12 avril 2011 modifiant l'article 75 de la loi n° 2002-303 du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé — `JORFTEXT000023855215`
+- Décret n° 2011-388 du 13 avril 2011 fixant les indices de solde applicables aux corps militaires de la gendarmerie nationale — `JORFTEXT000023855144`
+- Décret n° 2011-391 du 13 avril 2011 modifiant le décret n° 2007-732 du 7 mai 2007 modifié relatif aux zones d'aide à finalité régionale et aux zones d'aide à l'investissement des petites et moyennes entreprises — `JORFTEXT000023855310`
+- Décret n° 2011-393 du 13 avril 2011 modifiant le décret du 23 septembre 2004 portant attribution du bénéfice de la campagne simple aux militaires en service sur le territoire de l'Afghanistan, pays et eaux avoisinants — `JORFTEXT000023860883`
+- Décret n° 2011-394 du 13 avril 2011 modifiant le décret du 23 septembre 2004 portant attribution du bénéfice de la campagne simple aux militaires en service sur le territoire de la République de Haïti, pays et eaux avoisinants — `JORFTEXT000023860888`
+- Décret n° 2011-395 du 13 avril 2011 modifiant le décret du 23 septembre 2004 portant attribution du bénéfice de la campagne simple aux militaires en service sur le territoire de la République démocratique du Congo et de l'Ouganda — `JORFTEXT000023860893`
+- Décret n° 2011-396 du 13 avril 2011 relatif à des substances appauvrissant la couche d'ozone et à certains gaz à effet de serre fluorés, aux biocides et au contrôle des produits chimiques — `JORFTEXT000023860912`
+- Décret n° 2011-397 du 13 avril 2011 autorisant la création d'un traitement de données à caractère personnel dénommé "Exécution des services commandés pour la réalisation des transfèrements et extractions" (ESCORTE) — `JORFTEXT000023861032`
+- Décret n° 2011-400 du 13 avril 2011 modifiant le décret n° 2007-923 du 15 mai 2007 relatif à l'indemnité susceptible d'être allouée à certains personnels mis à disposition ou placés en délégation auprès de l'Agence d'évaluation de la recherche et de l'enseignement supérieur — `JORFTEXT000023861179`
+- Décret n° 2011-401 du 13 avril 2011 portant dissolution des instituts universitaires de formation des maîtres dans les académies de la Guadeloupe, de la Guyane et de la Martinique — `JORFTEXT000023861191`
+- Décret n° 2011-413 du 13 avril 2011 relatif à la durée de validité du diagnostic de performance énergétique — `JORFTEXT000023877326`
+- Décret n° 2011-399 du 14 avril 2011 relatif aux taux des cotisations de la caisse de retraite et de prévoyance des clercs et employés de notaires — `JORFTEXT000023861116`
+- Décret n° 2011-404 du 14 avril 2011 modifiant le décret n° 2001-1207 du 19 décembre 2001 portant statut particulier du corps des attachés d'administration hospitalière — `JORFTEXT000023865807`
+- Décret n° 2011-405 du 14 avril 2011 relatif aux maisons de santé pour personnes atteintes de troubles mentaux — `JORFTEXT000023865850`
+- Décret n° 2011-406 du 15 avril 2011 désignant les préfets coordonnateurs pour l'élaboration des plans de gêne sonore des aérodromes de Beauvais-Tillé et de Paris-Le Bourget — `JORFTEXT000023866243`
+- Décret n° 2011-407 du 15 avril 2011 modifiant diverses dispositions relatives au congé spécial institué par l'article 89 de la loi n° 86-33 du 9 janvier 1986 — `JORFTEXT000023866264`
+- Décret n° 2011-408 du 15 avril 2011 relatif à la prise en compte des indemnités journalières d'assurance maternité pour la détermination du salaire annuel de base — `JORFTEXT000023866281`
+- Décret n° 2011-415 du 15 avril 2011 modifiant les articles D. 1271-10, D. 1271-12, D. 1271-21, D. 1271-25, D. 7234-3, D. 7234-4, D. 7234-6, D. 7234-9, D. 7234-11 et D. 7234-24 du code du travail et l'article 2 du décret n° 2009-37 du 12 janvier 2009 relatif à la direction générale de la compétitivité, de l'industrie et des services — `JORFTEXT000023877387`
+- Décret n° 2011-414 du 18 avril 2011 inscrivant l'opération d'aménagement dite d'Alzette-Belval parmi les opérations d'intérêt national mentionnées à l'article R.\* 121-4-1 du code de l'urbanisme — `JORFTEXT000023877337`
+- Décret n° 2011-419 du 18 avril 2011 relatif aux modalités de fonctionnement du fonds d'indemnisation de la profession d'avoué prévu par la loi n° 2011-94 du 25 janvier 2011 portant réforme de la représentation devant les cours d'appel — `JORFTEXT000023883332`
+- Décret n° 2011-421 du 18 avril 2011 relatif à la procédure d'admission à la retraite pour invalidité des fonctionnaires civils de l'Etat — `JORFTEXT000023883537`
+- Décret n° 2011-418 du 19 avril 2011 modifiant le décret n° 2004-1317 du 26 novembre 2004 relatif à l'Agence de financement des infrastructures de transport de France — `JORFTEXT000023883304`
+- Décret n° 2011-420 du 19 avril 2011 portant suppression du régime de la police d'Etat dans la commune de Fourmies (Nord) — `JORFTEXT000023883359`
+- Décret n° 2011-431 du 19 avril 2011 modifiant le décret n° 2006-1370 du 10 novembre 2006 relatif à la composition et au fonctionnement du Haut Conseil pour l'avenir de l'assurance maladie — `JORFTEXT000023888425`
+- Décret n° 2011-432 du 19 avril 2011 fixant le seuil de déclenchement de l'alerte en cas de risque sérieux de dépassement de l'objectif national des dépenses d'assurance maladie — `JORFTEXT000023888445`
+- Décret n° 2011-434 du 20 avril 2011 relatif à l'horodatage des courriers expédiés ou reçus par voie électronique pour la conclusion ou l'exécution d'un contrat — `JORFTEXT000023888744`
+- Décret n° 2011-439 du 20 avril 2011 portant extension et modification de la réserve naturelle nationale des sites géologiques du département de l'Essonne — `JORFTEXT000023893982`
+- Décret n° 2011-440 du 20 avril 2011 modifiant le décret n° 84-932 du 17 octobre 1984 relatif aux diplômes nationaux de l'enseignement supérieur — `JORFTEXT000023894152`
+- Décret n° 2011-442 du 20 avril 2011 relatif à la mise en œuvre du prélèvement exceptionnel prévu à l'article 35 de la loi de finances pour 2011 — `JORFTEXT000023894241`
+- Décret n° 2011-443 du 21 avril 2011 pris pour l'application de la loi n° 2011-94 du 25 janvier 2011 portant réforme de la représentation devant les cours d'appel et relatif aux conditions d'inscription des avoués près les cours d'appel aux tableaux des barreaux ainsi qu'aux modalités pour y renoncer — `JORFTEXT000023896424`
+- Décret n° 2011-444 du 21 avril 2011 portant statut particulier du cadre d'emplois des chefs de service de police municipale — `JORFTEXT000023896613`
+- Décret n° 2011-445 du 21 avril 2011 fixant les modalités d'organisation des concours pour le recrutement des chefs de service de police municipale — `JORFTEXT000023896689`
+- Décret n° 2011-446 du 21 avril 2011 fixant les modalités d'organisation de l'examen professionnel prévu au II de l'article 10 du décret n° 2011-444 du 21 avril 2011 portant statut particulier du cadre d'emplois des chefs de service de police municipale — `JORFTEXT000023896745`
+- Décret n° 2011-447 du 21 avril 2011 fixant les modalités d'organisation de l'examen professionnel prévu au III de l'article 10 du décret n° 2011-444 du 21 avril 2011 portant statut particulier du cadre d'emplois des chefs de service de police municipale — `JORFTEXT000023896764`
+- Décret n° 2011-448 du 21 avril 2011 fixant les modalités d'organisation de l'examen professionnel prévu par l'article 6 du décret n° 2011-444 du 21 avril 2011 portant statut particulier du cadre d'emplois des chefs de service de police municipale — `JORFTEXT000023896785`
+- Décret n° 2011-451 du 22 avril 2011 pris pour l'application de la loi n° 2011-94 du 25 janvier 2011 portant réforme de la représentation devant les cours d'appel — `JORFTEXT000023897197`
+- Décret n° 2011-452 du 22 avril 2011 relatif au régime de garantie de l'Etat en faveur des sociétés du secteur de la construction navale — `JORFTEXT000023897285`
+- Décret n° 2011-453 du 22 avril 2011 relatif à la régulation des dépenses de médicaments et de la liste des produits et prestations résultant de prescriptions médicales effectuées dans les établissements de santé et remboursées sur l'enveloppe des soins de ville — `JORFTEXT000023897308`
+- Décret n° 2011-454 du 22 avril 2011 relatif au calendrier de consultation du comité d'entreprise en matière de formation professionnelle — `JORFTEXT000023897319`
+- Décret n° 2011-455 du 22 avril 2011 modifiant et complétant les règles et prescriptions applicables aux tracteurs agricoles ou forestiers et à leurs dispositifs — `JORFTEXT000023897385`
+- Décret n° 2011-456 du 22 avril 2011 relatif au régime de financement de la collecte des céréales avec l'aval de FranceAgriMer — `JORFTEXT000023897408`
+- Décret n° 2011-457 du 26 avril 2011 fixant les conditions d'application progressive de la réforme du crédit à la consommation aux contrats de crédit renouvelable en cours — `JORFTEXT000023909733`
+- Décret n° 2011-458 du 26 avril 2011 relatif à la composition du conseil d'administration de la Caisse d'amortissement de la dette sociale — `JORFTEXT000023909891`
+- Décret n° 2011-462 du 26 avril 2011 fixant les conditions de transmission d'informations certifiées relatives aux titres de formation délivrés aux professionnels de santé et aux personnes susceptibles de concourir au système de soins — `JORFTEXT000023912459`
+- Décret n° 2011-459 du 27 avril 2011 abrogeant le décret n° 2008-335 du 14 avril 2008 instituant un délégué interministériel à la communication — `JORFTEXT000023912362`
+- Décret n° 2011-461 du 27 avril 2011 portant prorogation du mandat des membres du conseil d'administration de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000023912387`
+- Décret n° 2011-465 du 27 avril 2011 portant renouvellement de classement du parc naturel régional du Gâtinais français (région Ile-de-France) — `JORFTEXT000023915616`
+- Décret n° 2011-467 du 27 avril 2011 relatif aux états statistiques des entreprises d'assurances, des mutuelles et des institutions de prévoyance en matière de protection sociale complémentaire — `JORFTEXT000023915729`
+- Décret n° 2011-468 du 27 avril 2011 relatif à l'enseignement professionnel agricole du second degré — `JORFTEXT000023926290`
+- Décret n° 2011-466 du 28 avril 2011 fixant les modalités d'accès régulé à l'électricité nucléaire historique — `JORFTEXT000023915642`
+- Décret n° 2011-469 du 28 avril 2011 relatif à la rémunération et au classement des militaires détachés et intégrés dans un corps ou cadre d'emplois au titre des articles L. 4139-1 à L. 4139-3 du code de la défense — `JORFTEXT000023928462`
+- Décret n° 2011-470 du 28 avril 2011 abrogeant le décret n° 2003-1294 du 26 décembre 2003 relatif aux conditions de rémunération des collaborateurs extérieurs du ministère de l'équipement, des transports, du logement, du tourisme et de la mer chargés de la réalisation des métrés — `JORFTEXT000023928511`
+- Décret n° 2011-474 du 28 avril 2011 modifiant le décret n° 2008-539 du 6 juin 2008 relatif à l'instauration d'une indemnité dite de garantie individuelle du pouvoir d'achat — `JORFTEXT000023928689`
+- Décret n° 2011-475 du 28 avril 2011 relatif au diplôme d'Etat de professeur de musique — `JORFTEXT000023928703`
+- Décret n° 2011-471 du 29 avril 2011 relatif à l'information précontractuelle et aux conditions contractuelles en matière de prêts sur gage corporel octroyés par les caisses de crédit municipal — `JORFTEXT000023928572`
+- Décret n° 2011-472 du 29 avril 2011 modifiant le décret n° 2002-1569 du 24 décembre 2002 portant statut particulier du corps de l'inspection de l'action sanitaire et sociale et modifiant le décret n° 97-157 du 20 février 1997 relatif aux emplois de directeur régional, de directeur départemental et de directeur adjoint des affaires sanitaires et sociales — `JORFTEXT000023928612`
+- Décret n° 2011-478 du 29 avril 2011 relatif aux demandes de remboursement de la taxe intérieure de consommation sur les produits pétroliers et sur le gaz naturel mentionnées à l'article 76 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 — `JORFTEXT000023941327`
+- Décret n° 2011-477 du 2 mai 2011 relatif aux modalités d'opposition à la réutilisation, à des fins commerciales, des informations contenues dans le système d'immatriculation des véhicules — `JORFTEXT000023941297`
+- Décret n° 2011-480 du 2 mai 2011 modifiant les dispositions du décret n° 2001-1067 du 16 novembre 2001 instituant la nouvelle bonification indiciaire en faveur des personnels exerçant des responsabilités supérieures dans les services du Premier ministre — `JORFTEXT000023943746`
+- Décret n° 2011-484 du 3 mai 2011 modifiant les dispositions du code de l'aviation civile relatives à la discipline du personnel navigant non professionnel de l'aéronautique civile — `JORFTEXT000023943800`
+- Décret n° 2011-486 du 3 mai 2011 modifiant le décret n° 2008-941 du 12 septembre 2008 portant statut particulier du corps militaire des ingénieurs de l'armement et le décret n° 2008-944 du 12 septembre 2008 portant statut particulier de corps d'officiers de l'armement — `JORFTEXT000023946878`
+- Décret n° 2011-487 du 4 mai 2011 portant application de l'article L. 6111-5 du code du travail pour la mise en œuvre du service public de l'orientation tout au long de la vie et création du label national « Orientation pour tous - pôle information et orientation sur les formations et les métiers » — `JORFTEXT000023946975`
+- Décret n° 2011-489 du 4 mai 2011 portant statut particulier du corps des techniciens supérieurs du ministère chargé de l'agriculture — `JORFTEXT000023947061`
+- Décret n° 2011-490 du 4 mai 2011 modifiant le décret n° 2004-119 du 5 février 2004 portant attribution d'une indemnité de charges administratives aux inspecteurs de l'enseignement agricole — `JORFTEXT000023947150`
+- Décret n° 2011-491 du 4 mai 2011 modifiant le décret n° 2010-1247 du 20 octobre 2010 relatif à l'échelonnement indiciaire des corps des ingénieurs de l'agriculture et de l'environnement, des techniciens supérieurs des services du ministère chargé de l'agriculture, des attachés d'administration du ministère de l'agriculture et de la pêche et des secrétaires administratifs du ministère de l'agriculture et de la pêche — `JORFTEXT000023947164`
+- Décret n° 2011-500 du 4 mai 2011 relatif à la définition de certaines catégories de tabacs manufacturés — `JORFTEXT000023950889`
+- Décret n° 2011-492 du 5 mai 2011 relatif au plan d'action pour le milieu marin — `JORFTEXT000023950589`
+- Décret n° 2011-494 du 5 mai 2011 pris en application des articles L. 127-8 et L. 127-9 du code de l'environnement — `JORFTEXT000023950641`
+- Décret n° 2011-495 du 5 mai 2011 modifiant le décret n° 2009-639 du 8 juin 2009 relatif à l'administration centrale des ministères chargés de la santé, des affaires sociales, de la protection sociale, des sports, de la jeunesse et de la vie associative et complétant le décret n° 2005-1795 du 30 décembre 2005 portant organisation de l'administration centrale du ministère de la jeunesse, des sports et de la vie associative — `JORFTEXT000023950735`
+- Décret n° 2011-497 du 5 mai 2011 relatif à la maîtrise des risques et à l'audit interne au sein des ministères chargés des affaires sociales — `JORFTEXT000023950756`
+- Décret n° 2011-501 du 6 mai 2011 portant diverses dispositions en matière portuaire — `JORFTEXT000023956397`
+- Décret n° 2011-502 du 6 mai 2011 fixant les dispositions applicables aux personnels navigants techniques de la direction générale de l'aviation civile — `JORFTEXT000023956432`
+- Décret n° 2011-505 du 9 mai 2011 relatif à certaines attributions des commandants de zone maritime en matière d'action de l'Etat en mer — `JORFTEXT000023976436`
+- Décret n° 2011-507 du 10 mai 2011 pris en application de l'article 83 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 — `JORFTEXT000023981921`
+- Décret n° 2011-508 du 10 mai 2011 modifiant le décret n° 2006-106 du 3 février 2006 relatif à l'interopérabilité des réseaux de communication radioélectriques des services publics qui concourent aux missions de sécurité civile — `JORFTEXT000023981932`
+- Décret n° 2011-509 du 10 mai 2011 fixant les conditions d'autorisation et d'utilisation des auxiliaires technologiques pouvant être employés dans la fabrication des denrées destinées à l'alimentation humaine — `JORFTEXT000023982083`
+- Décret n° 2011-510 du 10 mai 2011 modifiant le décret n° 2003-1272 du 23 décembre 2003 fixant le régime indemnitaire des directeurs des soins stagiaires des établissements mentionnés à l'article 2 (1°, 2° et 3°) de la loi n° 86-33 du 9 janvier 1986 — `JORFTEXT000023982145`
+- Décret n° 2011-511 du 10 mai 2011 portant dispositions relatives aux mandats confiés par les collectivités territoriales et leurs établissements publics en application de l'article L. 1611-7 du code général des collectivités territoriales — `JORFTEXT000023982177`
+- Décret n° 2011-512 du 10 mai 2011 portant coordination entre les régimes de sécurité sociale en vigueur dans les départements métropolitains ou d'outre-mer ou de Saint-Barthélemy et Saint-Martin et les régimes de sécurité sociale en vigueur à Saint-Pierre-et-Miquelon — `JORFTEXT000023982191`
+- Décret n° 2011-514 du 10 mai 2011 relatif aux dotations de l'Etat aux collectivités territoriales et à la péréquation des ressources fiscales des départements — `JORFTEXT000023982439`
+- Décret n° 2011-515 du 10 mai 2011 relatif au calcul des modalités de remboursement des frais de fonctionnement des services mis à disposition dans le cadre de l'article L. 5211-4-1 du code général des collectivités territoriales — `JORFTEXT000023982504`
+- Décret n° 2011-517 du 11 mai 2011 relatif aux agents artistiques — `JORFTEXT000023992198`
+- Décret n° 2011-518 du 11 mai 2011 modifiant le décret n° 2010-1405 du 12 novembre 2010 portant création d'une indemnité de responsabilité attribuée aux recteurs d'académie — `JORFTEXT000023992283`
+- Décret n° 2011-519 du 13 mai 2011 modifiant le décret n° 95-589 du 6 mai 1995 relatif à l'application du décret du 18 avril 1939 fixant le régime des matériels de guerre, armes et munitions — `JORFTEXT000023995318`
+- Décret n° 2011-520 du 13 mai 2011 pris pour l'application de l'article 105 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000023995355`
+- Décret n° 2011-521 du 13 mai 2011 portant création de comités d'hygiène et de sécurité régionaux et spéciaux au sein des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi — `JORFTEXT000023995406`
+- Décret n° 2011-522 du 13 mai 2011 modifiant la participation mensuelle du département au financement de l'aide versée à l'employeur au titre des contrats initiative emploi — `JORFTEXT000023995419`
+- Décret n° 2011-523 du 16 mai 2011 relatif à l'aide à l'embauche d'un jeune sous contrat d'apprentissage ou de professionnalisation supplémentaire dans les petites et moyennes entreprises — `JORFTEXT000024009276`
+- Décret n° 2011-524 du 16 mai 2011 relatif à l'aide à l'embauche des demandeurs d'emploi de quarante-cinq ans et plus en contrat de professionnalisation — `JORFTEXT000024009297`
+- Décret n° 2011-531 du 16 mai 2011 relatif au plan régional de l'agriculture durable — `JORFTEXT000024022950`
+- Décret n° 2011-534 du 17 mai 2011 modifiant le siège et le ressort du tribunal de grande instance de Rennes et portant création d'un tribunal d'instance à Fougères — `JORFTEXT000024027908`
+- Décret n° 2011-535 du 17 mai 2011 relatif au dépôt des contrats de professionnalisation — `JORFTEXT000024027960`
+- Décret n° 2011-537 du 17 mai 2011 relatif à la modernisation des missions d'inspection et de contrôle et à la mise en cohérence de diverses dispositions du livre II du code rural et de la pêche maritime — `JORFTEXT000024028152`
+- Décret n° 2011-538 du 17 mai 2011 relatif à la composition de la commission consultative paritaire interdépartementale des baux ruraux de la région d'Ile-de-France (Essonne, Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Val-d'Oise et Yvelines) — `JORFTEXT000024028411`
+- Décret n° 2011-540 du 17 mai 2011 modifiant le décret n° 91-875 du 6 septembre 1991 pris pour l'application du premier alinéa de l'article 88 de la loi du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale — `JORFTEXT000024028460`
+- Décret n° 2011-541 du 17 mai 2011 modifiant certaines dispositions relatives au recrutement et aux positions des fonctionnaires territoriaux — `JORFTEXT000024028470`
+- Décret n° 2011-544 du 18 mai 2011 relatif aux attestations de prise en compte de la réglementation thermique et de réalisation d'une étude de faisabilité relative aux approvisionnements en énergie pour les bâtiments neufs ou les parties nouvelles de bâtiments — `JORFTEXT000024034561`
+- Décret n° 2011-545 du 18 mai 2011 pris pour l'application des réductions d'impôt sur le revenu au titre des investissements locatifs dans le secteur du tourisme prévues aux articles 199 decies E à 199 decies G du code général des impôts — `JORFTEXT000024034632`
+- Décret n° 2011-546 du 18 mai 2011 modifiant le décret n° 2010-1142 du 29 septembre 2010 relatif à l'assiette des cotisations de certains membres du corps médical des établissements publics de santé au régime de retraites complémentaire des assurances sociales institué par le décret n° 70-1277 du 23 décembre 1970 modifié — `JORFTEXT000024034650`
+- Décret n° 2011-542 du 19 mai 2011 modifiant le décret n° 89-655 du 13 septembre 1989 modifié relatif aux cérémonies publiques, préséances, honneurs civils et militaires — `JORFTEXT000024034492`
+- Décret n° 2011-548 du 19 mai 2011 relatif aux ayants cause des affiliés au fonds de prévoyance de l'aéronautique — `JORFTEXT000024042792`
+- Décret n° 2011-549 du 19 mai 2011 relatif aux ayants cause des affiliés au fonds de prévoyance militaire — `JORFTEXT000024042799`
+- Décret n° 2011-550 du 19 mai 2011 relatif à la vente d'immeubles à construire — `JORFTEXT000024042881`
+- Décret n° 2011-551 du 19 mai 2011 relatif aux procédures de fixation d'un objectif de réduction des prescriptions ou de mise sous accord préalable des médecins — `JORFTEXT000024043201`
+- Décret n° 2011-552 du 19 mai 2011 relatif aux taux annuels de la contribution obligatoire versée par les professionnels de santé exerçant à titre libéral dans le régime conventionnel aux unions régionales de professionnels de santé — `JORFTEXT000024043219`
+- Décret n° 2011-553 du 20 mai 2011 relatif aux accords de modération des marges de distribution dans le secteur des fruits et légumes frais — `JORFTEXT000024043243`
+- Décret n° 2011-555 du 20 mai 2011 modifiant certaines dispositions réglementaires du code de la défense relatives à l'Etablissement public d'insertion de la défense — `JORFTEXT000024043553`
+- Décret n° 2011-556 du 20 mai 2011 relatif à la suspension des avantages fiscaux attachés aux dons, legs et versements effectués au profit de certains organismes — `JORFTEXT000024043599`
+- Décret n° 2011-557 du 20 mai 2011 portant statut du Conservatoire national supérieur d'art dramatique — `JORFTEXT000024043676`
+- Décret n° 2011-558 du 20 mai 2011 portant statut particulier du cadre d'emplois des animateurs territoriaux — `JORFTEXT000024043777`
+- Décret n° 2011-559 du 20 mai 2011 fixant les modalités d'organisation des concours pour le recrutement des animateurs territoriaux — `JORFTEXT000024043895`
+- Décret n° 2011-560 du 20 mai 2011 fixant les modalités d'organisation de l'examen professionnel prévu au II de l'article 16 du décret n° 2011-558 du 20 mai 2011 portant statut particulier du cadre d'emplois des animateurs territoriaux — `JORFTEXT000024043948`
+- Décret n° 2011-561 du 20 mai 2011 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 10 du décret n° 2011-558 du 20 mai 2011 portant statut particulier du cadre d'emplois des animateurs territoriaux — `JORFTEXT000024043966`
+- Décret n° 2011-562 du 20 mai 2011 fixant les modalités d'organisation de l'examen professionnel prévu au III de l'article 16 du décret n° 2011-558 du 20 mai 2011 portant statut particulier du cadre d'emplois des animateurs territoriaux — `JORFTEXT000024043984`
+- Décret n° 2011-564 du 23 mai 2011 modifiant le décret n° 87-997 du 10 décembre 1987 relatif au statut particulier du corps des inspecteurs du permis de conduire et de la sécurité routière — `JORFTEXT000024060863`
+- Décret n° 2011-566 du 24 mai 2011 relatif à l'aide pour la rénovation des hôtels de tourisme situés dans les départements d'outre-mer, à Saint-Martin et à Saint-Pierre-et-Miquelon — `JORFTEXT000024063496`
+- Décret n° 2011-570 du 24 mai 2011 relatif au Conseil supérieur de l'éducation routière — `JORFTEXT000024063628`
+- Décret n° 2011-571 du 24 mai 2011 relatif à l'indemnité de risques allouée aux agents de la direction générale des douanes et droits indirects qui exercent des fonctions de surveillance — `JORFTEXT000024063699`
+- Décret n° 2011-572 du 24 mai 2011 portant application de l'article 127 de la loi de finances pour 1990 — `JORFTEXT000024063715`
+- Décret n° 2011-573 du 24 mai 2011 relatif à la partie réglementaire du code du patrimoine (Décrets en Conseil d'Etat et en conseil des ministres) — `JORFTEXT000024063794`
+- Décret n° 2011-574 du 24 mai 2011 relatif à la partie réglementaire du code du patrimoine (livres Ier à VI) Les dispositions réglementaires du code du patrimoine font l'objet d'une publication spéciale annexée au Journal officiel de ce jour. — `JORFTEXT000024063807`
+- Décret n° 2011-576 du 25 mai 2011 modifiant le décret n° 95-1232 du 22 novembre 1995 relatif au comité interministériel de la mer et au secrétariat général de la mer — `JORFTEXT000024072765`
+- Décret n° 2011-579 du 25 mai 2011 instituant une redevance pour les prestations fournies par le greffe du tribunal mixte de commerce de Nouméa — `JORFTEXT000024072925`
+- Décret n° 2011-586 du 25 mai 2011 portant attribution de produits au greffe du tribunal mixte de commerce de Nouméa — `JORFTEXT000024073494`
+- Décret n° 2011-587 du 25 mai 2011 relatif aux conditions d'établissement d'un plan simple de gestion — `JORFTEXT000024073516`
+- Décret n° 2011-596 du 25 mai 2011 relatif aux fusions de chambres d'agriculture — `JORFTEXT000024079844`
+- Décret n° 2011-577 du 26 mai 2011 relatif à la réutilisation des informations publiques détenues par l'Etat et ses établissements publics administratifs — `JORFTEXT000024072772`
+- Décret n° 2011-581 du 26 mai 2011 modifiant le décret n° 91-790 du 14 août 1991 relatif aux commissions administratives paritaires nationales de la fonction publique hospitalière — `JORFTEXT000024073066`
+- Décret n° 2011-582 du 26 mai 2011 modifiant le décret n° 2003-655 du 18 juillet 2003 modifié relatif aux commissions administratives paritaires locales et départementales de la fonction publique hospitalière — `JORFTEXT000024073157`
+- Décret n° 2011-583 du 26 mai 2011 modifiant le décret n° 2003-761 du 1er août 2003 relatif aux commissions administratives paritaires de l'Assistance publique-hôpitaux de Paris — `JORFTEXT000024073232`
+- Décret n° 2011-584 du 26 mai 2011 relatif au comité technique d'établissement des établissements publics de santé — `JORFTEXT000024073319`
+- Décret n° 2011-585 du 26 mai 2011 relatif au comité technique d'établissement institué dans certains établissements publics sociaux et médico-sociaux — `JORFTEXT000024073392`
+- Décret n° 2011-591 du 26 mai 2011 relatif au droit à l'avantage spécifique d'ancienneté accordé à certains militaires de la gendarmerie nationale affectés dans les quartiers urbains particulièrement difficiles — `JORFTEXT000024079684`
+- Décret n° 2011-597 du 26 mai 2011 relatif à la composition de la commission nationale technique du Conseil supérieur d'orientation et de coordination de l'économie agricole et alimentaire — `JORFTEXT000024079868`
+- Décret n° 2011-594 du 27 mai 2011 relatif à la composition et à l'organisation du comité de pilotage des régimes de retraite — `JORFTEXT000024079774`
+- Décret n° 2011-598 du 27 mai 2011 portant abrogation du décret n° 2009-113 du 30 janvier 2009 relatif au Conseil de la création artistique — `JORFTEXT000024079876`
+- Décret n° 2011-600 du 27 mai 2011 relatif aux juridictions des pensions — `JORFTEXT000024080379`
+- Décret n° 2011-601 du 27 mai 2011 relatif aux majorations de durée d'assurance pour enfants des assurés sociaux du régime général, du régime agricole et des régimes de retraite des artisans, commerçants, professions libérales, avocats et ministres des cultes et membres des congrégations et collectivités religieuses — `JORFTEXT000024080441`
+- Décret n° 2011-602 du 27 mai 2011 relatif aux modalités de comptabilisation des opérations financières de l'Agence centrale des organismes de sécurité sociale et de répartition du solde de celles-ci — `JORFTEXT000024080483`
+- Décret n° 2011-603 du 27 mai 2011 relatif à la transmission de données sanitaires par les établissements d'équarrissage — `JORFTEXT000024080489`
+- Décret n° 2011-604 du 30 mai 2011 relatif à l'attestation de prise en compte de la réglementation acoustique à établir à l'achèvement des travaux de bâtiments d'habitation neufs — `JORFTEXT000024095355`
+- Décret n° 2011-605 du 30 mai 2011 portant statut particulier du cadre d'emplois des éducateurs territoriaux des activités physiques et sportives — `JORFTEXT000024096055`
+- Décret n° 2011-607 du 30 mai 2011 relatif au comité technique Euratom — `JORFTEXT000024099219`
+- Décret n° 2011-609 du 30 mai 2011 relatif aux études de dangers des ouvrages d'infrastructures de stationnement, chargement ou déchargement de matières dangereuses portant application des articles L. 551-2 et suivants du code de l'environnement — `JORFTEXT000024099248`
+- Décret n° 2011-613 du 30 mai 2011 relatif aux fêtes et foires mentionnées par l'article L. 3322-9 du code de la santé publique — `JORFTEXT000024099446`
+- Décret n° 2011-614 du 30 mai 2011 relatif aux campagnes d'information menées dans le cadre de la prévention de l'obésité et du surpoids — `JORFTEXT000024099455`
+- Décret n° 2011-616 du 30 mai 2011 modifiant diverses dispositions de la partie réglementaire du code des pensions civiles et militaires de retraite et portant abrogation du décret n° 80-792 du 2 octobre 1980 tendant à accélérer le règlement des droits à pension de retraite de l'Etat — `JORFTEXT000024099563`
+- Décret du 31 mai 2011 portant classement au titre des monuments historiques des parcelles IN 66 et 67, avec les vestiges archéologiques qu'elles contiennent, au lieudit Port La Nautique à Narbonne (Aude) — `JORFTEXT000024110453`
+- Décret n° 2011-608 du 31 mai 2011 relatif à l'entrée en vigueur de décrets et d'un arrêté — `JORFTEXT000024099225`
+- Décret n° 2011-610 du 31 mai 2011 relatif au diagnostic portant sur la gestion des déchets issus de la démolition de catégories de bâtiments — `JORFTEXT000024099263`
+- Décret n° 2011-611 du 31 mai 2011 relatif aux dates spécifiques de chasse au sanglier en battue — `JORFTEXT000024099277`
+- Décret n° 2011-612 du 31 mai 2011 relatif aux prêts conventionnés des établissements de crédit pour la construction, l'acquisition et l'amélioration de logements — `JORFTEXT000024099285`
+- Décret n° 2011-615 du 31 mai 2011 relatif à la suspension du service de la pension d'invalidité en cas de reprise d'une activité professionnelle non salariée — `JORFTEXT000024099460`
+- Décret n° 2011-618 du 31 mai 2011 modifiant le régime des matériels de guerre, armes et munitions — `JORFTEXT000024109855`
+- Décret n° 2011-620 du 31 mai 2011 relatif à l'âge d'attribution d'une pension de retraite à taux plein — `JORFTEXT000024110091`
+- Décret n° 2011-622 du 31 mai 2011 modifiant certaines dispositions statutaires relatives aux ingénieurs et aux techniciens territoriaux — `JORFTEXT000024110460`
+- Décret n° 2011-623 du 31 mai 2011 portant transfert à la Nouvelle-Calédonie du centre de documentation pédagogique de Nouvelle-Calédonie — `JORFTEXT000024110496`
+- Décret n° 2011-624 du 1er juin 2011 relatif aux conditions d'actualisation des plafonds de ressources des bénéficiaires de la législation sur les habitations à loyer modéré et des nouvelles aides de l'Etat en secteur locatif — `JORFTEXT000024113738`
+- Décret n° 2011-625 du 1er juin 2011 relatif au Conseil national de l'air — `JORFTEXT000024113746`
+- Décret n° 2011-626 du 1er juin 2011 portant création d'une circonscription interdépartementale de sécurité publique dans les départements des Bouches-du-Rhône et du Gard — `JORFTEXT000024113909`
+- Décret n° 2011-627 du 3 juin 2011 relatif à un dispositif expérimental d'indemnisation des frais de changement de résidence pour les membres du corps de conception et de direction de la police nationale — `JORFTEXT000024113916`
+- Décret n° 2011-629 du 3 juin 2011 relatif à la protection de la population contre les risques sanitaires liés à une exposition à l'amiante dans les immeubles bâtis — `JORFTEXT000024114426`
+- Décret n° 2011-630 du 3 juin 2011 relatif aux centres de ressources, d'expertise et de performance sportives — `JORFTEXT000024114568`
+- Décret n° 2011-631 du 3 juin 2011 relatif à certains établissements publics de formation intervenant dans le domaine du sport — `JORFTEXT000024114592`
+- Décret n° 2011-632 du 7 juin 2011 portant création d'un traitement automatisé de données à caractère personnel, dénommé « Arhmonie », du personnel du service de santé des armées — `JORFTEXT000024145555`
+- Décret n° 2011-633 du 7 juin 2011 relatif à certaines commissions administratives paritaires de la direction générale des finances publiques — `JORFTEXT000024145796`
+- Décret n° 2011-634 du 8 juin 2011 instituant un dispositif de fin d'activité applicable aux ministres plénipotentiaires et aux conseillers des affaires étrangères hors classe — `JORFTEXT000024147548`
+- Décret n° 2011-636 du 8 juin 2011 portant dispositions relatives aux personnels des offices publics de l'habitat — `JORFTEXT000024147682`
+- Décret n° 2011-638 du 8 juin 2011 relatif à l'application de gestion des dossiers des ressortissants étrangers en France et aux titres de séjour et aux titres de voyage des étrangers — `JORFTEXT000024147941`
+- Décret n° 2011-637 du 9 juin 2011 relatif aux attributions, à la composition et au fonctionnement du Conseil national de la mer et des littoraux — `JORFTEXT000024147850`
+- Décret n° 2011-644 du 9 juin 2011 relatif à la composition des chambres de métiers et de l'artisanat de région et de leurs sections, des chambres régionales de métiers et de l'artisanat et des chambres de métiers et de l'artisanat départementales ainsi qu'à l'élection de leurs membres — `JORFTEXT000024151926`
+- Décret n° 2011-645 du 9 juin 2011 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code — `JORFTEXT000024152033`
+- Décret n° 2011-646 du 9 juin 2011 portant incorporation au livre des procédures fiscales de divers textes modifiant et complétant certaines dispositions de ce livre — `JORFTEXT000024152998`
+- Décret n° 2011-643 du 10 juin 2011 portant création du peloton spécialisé de protection de la gendarmerie de Penly (Seine-Maritime) placé auprès du centre nucléaire de production d'électricité de Penly — `JORFTEXT000024151915`
+- Décret n° 2011-654 du 10 juin 2011 modifiant le décret n° 2011-465 du 27 avril 2011 portant renouvellement de classement du parc naturel régional du Gâtinais français (région Ile-de-France) — `JORFTEXT000024153539`
+- Décret n° 2011-655 du 10 juin 2011 relatif aux modalités de signalement par les patients ou les associations agréées de patients d'effets indésirables susceptibles d'être liés aux médicaments et produits mentionnés à l'article L. 5121-1 du code de la santé publique — `JORFTEXT000024153599`
+- Décret n° 2011-656 du 10 juin 2011 relatif au Fonds national de l'aide médicale de l'Etat prévu à l'article L. 253-3-1 du code de l'action sociale et des familles — `JORFTEXT000024153613`
+- Décret n° 2011-657 du 10 juin 2011 relatif à la motivation des avis des conseils et conseils d'administration des caisses nationales et de l'Agence centrale du régime général sur les projets de loi — `JORFTEXT000024153617`
+- Décret n° 2011-658 du 10 juin 2011 relatif à la revalorisation de l'allocation aux adultes handicapés — `JORFTEXT000024153713`
+- Décret n° 2011-659 du 14 juin 2011 modifiant le décret n° 2007-1532 du 24 octobre 2007 modifié relatif aux redevances d'utilisation des fréquences radioélectriques dues par les titulaires d'autorisations d'utilisation de fréquences délivrées par l'Autorité de régulation des communications électroniques et des postes — `JORFTEXT000024169331`
+- Décret n° 2011-660 du 14 juin 2011 portant statuts particuliers des personnels administratifs de la catégorie B de la fonction publique hospitalière — `JORFTEXT000024169433`
+- Décret n° 2011-661 du 14 juin 2011 portant dispositions statutaires communes à divers corps de fonctionnaires de la catégorie B de la fonction publique hospitalière — `JORFTEXT000024169507`
+- Décret n° 2011-666 du 14 juin 2011 relatif au Centre scientifique et technique du bâtiment — `JORFTEXT000024185409`
+- Décret n° 2011-668 du 14 juin 2011 modifiant certaines dispositions réglementaires prises en application de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires — `JORFTEXT000024185542`
+- Décret n° 2011-669 du 14 juin 2011 relatif à la composition de la commission médicale d'établissement des établissements publics de santé et de certaines instances de l'Assistance publique-hôpitaux de Paris — `JORFTEXT000024185563`
+- Décret n° 2011-670 du 14 juin 2011 définissant les conditions de réalisation de l'inventaire des vergers exploités à titre professionnel — `JORFTEXT000024186193`
+- Décret n° 2011-671 du 14 juin 2011 relatif aux modalités de consultation sur les schémas relatifs aux personnes handicapées et aux personnes âgées mentionnés à l'article L. 312-5 du code de l'action sociale et des familles — `JORFTEXT000024186283`
+- Décret n° 2011-674 du 15 juin 2011 fixant pour l'année 2011 les cotisations aux régimes d'assurance vieillesse complémentaires des professions libérales et des artistes auteurs et portant diverses adaptations réglementaires aux régimes d'assurance vieillesse complémentaires obligatoires des professions libérales — `JORFTEXT000024192260`
+- Décret n° 2011-677 du 15 juin 2011 modifiant le décret n° 2010-1684 du 29 décembre 2010 attribuant le label de pôle d'excellence rurale — `JORFTEXT000024192552`
+- Décret n° 2011-678 du 16 juin 2011 relatif aux schémas régionaux du climat, de l'air et de l'énergie — `JORFTEXT000024198133`
+- Décret n° 2011-679 du 16 juin 2011 relatif à l'aide alimentaire — `JORFTEXT000024198155`
+- Décret n° 2011-680 du 16 juin 2011 relatif au recyclage des billets en euros — `JORFTEXT000024198266`
+- Décret n° 2011-681 du 16 juin 2011 relatif à la fusion de la déclaration préalable à l'embauche et de la déclaration unique d'embauche — `JORFTEXT000024198284`
+- Décret n° 2011-682 du 16 juin 2011 pris en application de l'article 55 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique et déterminant la liste des services sociaux mettant à la disposition des usagers des numéros d'appel spéciaux accessibles gratuitement depuis les téléphones fixes et mobiles — `JORFTEXT000024198350`
+- Décret n° 2011-684 du 16 juin 2011 relatif au retrait de reconnaissance en qualité d'organisation interprofessionnelle agricole — `JORFTEXT000024198369`
+- Décret n° 2011-686 du 16 juin 2011 encadrant la profession d'agent sportif — `JORFTEXT000024198403`
+- Décret n° 2011-687 du 17 juin 2011 relatif au rapport sur la situation en matière de développement durable dans les collectivités territoriales — `JORFTEXT000024198553`
+- Décret n° 2011-688 du 17 juin 2011 relatif aux modalités de déclaration du nombre des salarié employés par les contribuables assujettis à la cotisation sur la valeur ajoutée des entreprises — `JORFTEXT000024198589`
+- Décret n° 2011-694 du 20 juin 2011 relatif à la certification environnementale des exploitations agricoles — `JORFTEXT000024215031`
+- Décret n° 2011-695 du 20 juin 2011 relatif aux services de l'Office national des anciens combattants et victimes de guerre à l'étranger et dans les collectivités d'outre-mer — `JORFTEXT000024223428`
+- Décret n° 2011-696 du 20 juin 2011 relatif aux établissements publics fonciers locaux — `JORFTEXT000024223460`
+- Décret n° 2011-697 du 20 juin 2011 définissant la notion de petite pêche côtière mentionnée au 6° du II de l'article 262 du code général des impôts — `JORFTEXT000024223671`
+- Décret n° 2011-698 du 20 juin 2011 relatif au régime d'assurance invalidité-décès des avocats non salariés et des conjoints collaborateurs — `JORFTEXT000024223679`
+- Décret n° 2011-699 du 20 juin 2011 relatif aux régimes d'assurance invalidité-décès des professionnels libéraux et de leurs conjoints collaborateurs — `JORFTEXT000024223704`
+- Décret n° 2011-700 du 20 juin 2011 portant diverses dispositions relatives à la contribution sociale de solidarité des sociétés — `JORFTEXT000024223920`
+- Décret n° 2011-701 du 20 juin 2011 relatif à l'appellation d'origine contrôlée « Bleu de Gex haut Jura » ou « Bleu de Septmoncel » — `JORFTEXT000024223955`
+- Décret n° 2011-703 du 21 juin 2011 relatif aux relations entre la Cour des comptes et les commissaires aux comptes et pris pour l'application de l'article L. 141-3 du code des juridictions financières — `JORFTEXT000024228706`
+- Décret n° 2011-705 du 21 juin 2011 relatif à l'indemnité proportionnelle de reconversion — `JORFTEXT000024228736`
+- Décret n° 2011-706 du 21 juin 2011 portant reclassement de la réserve naturelle nationale du Haut-Vénéon (Isère) — `JORFTEXT000024228815`
+- Décret n° 2011-707 du 21 juin 2011 portant reclassement de la réserve naturelle nationale du Haut-Béranger (Isère) — `JORFTEXT000024228851`
+- Décret n° 2011-708 du 21 juin 2011 modifiant le code de la consommation en ce qui concerne la mise sur le marché et l'utilisation des aliments pour animaux — `JORFTEXT000024228903`
+- Décret n° 2011-709 du 21 juin 2011 modifiant le décret n° 2004-1119 du 19 octobre 2004 portant création de la mission d'appui à la réalisation des contrats de partenariat — `JORFTEXT000024228939`
+- Décret n° 2011-710 du 21 juin 2011 relatif à l'assiette et au versement de la participation des personnes protégées au financement de leur mesure de protection — `JORFTEXT000024229076`
+- Décret n° 2011-713 du 22 juin 2011 portant publication de la décision CM-I-10-2.3.6-2-1 du 8 juin 2010 relative à l'adoption d'amendements en conséquence de l'adoption de l'ADN aux articles 1.01, lettre aa) ; 1.10, chiffre 1, lettre t) ; 3.14, chiffre 1 ; 3.14, chiffre 2 ; 3.14, chiffre 3 ; 3.14, chiffre 7 ; 6.28, chiffre 10 ; 7.07, chiffre 2, lettre b) ; 9.05, chiffre 1 ; 9.05, chiffre 1, lettre l) ; 11.01, chiffre 3, lettre a) ; 11.01, chiffre 3, lettre b) ; 11.01, chiffre 3, lettre f) ; à l'annexe 3, croquis 27 a et b ; à l'annexe 3, croquis 28 a et b ainsi qu'à l'annexe 3, croquis 29 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024244033`
+- Décret n° 2011-714 du 22 juin 2011 relatif à l'instruction des demandes de carte de stationnement pour personnes handicapées formées par les personnes relevant du code des pensions militaires d'invalidité et des victimes de la guerre — `JORFTEXT000024244068`
+- Décret n° 2011-716 du 22 juin 2011 modifiant la composition de la commission consultative de retrait d'agrément des particuliers accueillant à titre onéreux des personnes âgées ou handicapées — `JORFTEXT000024244237`
+- Décret n° 2011-718 du 23 juin 2011 relatif à l'aptitude des auditeurs de sécurité routière — `JORFTEXT000024248478`
+- Décret n° 2011-719 du 23 juin 2011 portant instauration du régime de la police d'Etat dans les communes de Chassieu, Ecully et Rillieux-la-Pape (Rhône) — `JORFTEXT000024248550`
+- Décret n° 2011-720 du 23 juin 2011 autorisant la région Aquitaine à participer au capital de la Société de réalisation immobilière et d'aménagement de l'université de Bordeaux — `JORFTEXT000024248557`
+- Décret n° 2011-721 du 23 juin 2011 modifiant le décret n° 2009-1189 du 7 octobre 2009 relatif à des dispositions temporaires en matière d'assurance-crédit de court terme à l'exportation — `JORFTEXT000024248600`
+- Décret n° 2011-722 du 23 juin 2011 modifiant le décret n° 92-239 du 11 mars 1992 relatif aux indemnités susceptibles d'être allouées aux présidents, aux vice-présidents et aux rapporteurs du comité consultatif national et des comités consultatifs régionaux ou interrégionaux de règlement amiable des différends ou litiges relatifs aux marchés publics — `JORFTEXT000024248610`
+- Décret n° 2011-724 du 24 juin 2011 relatif aux contrats de développement territorial prévus par l'article 21 de la loi n° 2010-597 du 3 juin 2010 relative au Grand Paris — `JORFTEXT000024248724`
+- Décret n° 2011-726 du 24 juin 2011 supprimant l'hypertension artérielle sévère de la liste des affections ouvrant droit à la suppression de la participation de l'assuré mentionnée au 3° de l'article L. 322-3 du code de la sécurité sociale — `JORFTEXT000024249276`
+- Décret n° 2011-727 du 24 juin 2011 relatif au renouvellement du droit à la suppression de la participation de l'assuré relevant de l'hypertension artérielle sévère avant la suppression de cette affection de la liste des affections prévue au 3° de l'article L. 322-3 du code de la sécurité sociale — `JORFTEXT000024249289`
+- Décret n° 2011-728 du 24 juin 2011 relatif à la discipline dans les établissements d'enseignement du second degré — `JORFTEXT000024249428`
+- Décret n° 2011-729 du 24 juin 2011 relatif à la discipline dans les établissements d'enseignement du second degré et les établissements d'Etat relevant du ministère de l'éducation nationale — `JORFTEXT000024249469`
+- Décret n° 2011-730 du 24 juin 2011 modifiant le décret n° 2005-1429 du 18 novembre 2005 relatif aux missions, à l'organisation et aux emplois de direction des services de contrôle budgétaire et comptable ministériel — `JORFTEXT000024249490`
+- Décret n° 2011-731 du 24 juin 2011 relatif à l'obligation de formation en matière d'hygiène alimentaire de certains établissements de restauration commerciale — `JORFTEXT000024266465`
+- Décret n° 2011-733 du 27 juin 2011 modifiant les dispositions du code de la mutualité relatives au fonds national de garantie et aux systèmes fédéraux de garantie — `JORFTEXT000024267372`
+- Décret n° 2011-736 du 27 juin 2011 relatif à la chambre régionale des comptes de Mayotte et aux chambres territoriales des comptes de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon — `JORFTEXT000024269451`
+- Décret n° 2011-743 du 27 juin 2011 modifiant le code de la défense (partie réglementaire) — `JORFTEXT000024269761`
+- Décret n° 2011-744 du 27 juin 2011 portant statut particulier du corps des techniciens et techniciens supérieurs hospitaliers — `JORFTEXT000024269791`
+- Décret n° 2011-746 du 27 juin 2011 portant statuts particuliers des corps des personnels de rééducation de la catégorie B de la fonction publique hospitalière — `JORFTEXT000024269899`
+- Décret n° 2011-748 du 27 juin 2011 portant statuts particuliers des corps des personnels médico-techniques de la catégorie B de la fonction publique hospitalière — `JORFTEXT000024270062`
+- Décret n° 2011-751 du 27 juin 2011 fixant les conditions d'habilitation des agents des douanes visés à l'article 67 bis-1 du code des douanes — `JORFTEXT000024270383`
+- Décret n° 2011-755 du 27 juin 2011 relatif à l'Ecole nationale supérieure de paysage de Versailles — `JORFTEXT000024270507`
+- Décret n° 2011-737 du 28 juin 2011 pris pour l'application de la loi n° 2010-819 du 20 juillet 2010 tendant à l'élimination des armes à sous-munitions — `JORFTEXT000024269566`
+- Décret n° 2011-738 du 28 juin 2011 relatif au Comité national « trames verte et bleue » — `JORFTEXT000024269600`
+- Décret n° 2011-739 du 28 juin 2011 relatif aux comités régionaux « trames verte et bleue » et modifiant la partie réglementaire du code de l'environnement — `JORFTEXT000024269618`
+- Décret n° 2011-741 du 28 juin 2011 relatif au transfert du contentieux du surendettement du juge de l'exécution au juge du tribunal d'instance — `JORFTEXT000024269684`
+- Décret n° 2011-742 du 28 juin 2011 portant diverses dispositions applicables outre-mer relatives aux experts judiciaires et aux personnes habilitées à procéder à des identifications par empreintes génétiques — `JORFTEXT000024269703`
+- Décret n° 2011-750 du 28 juin 2011 prorogeant le mandat des membres du Conseil supérieur de la mutualité — `JORFTEXT000024270145`
+- Décret n° 2011-752 du 28 juin 2011 modifiant le décret n° 2010-481 du 12 mai 2010 relatif à l'organisation et au fonctionnement de l'Autorité de régulation des jeux en ligne — `JORFTEXT000024270393`
+- Décret n° 2011-753 du 28 juin 2011 prorogeant le décret n° 2001-1226 du 20 décembre 2001 portant création d'une indemnité particulière de sujétion et d'installation — `JORFTEXT000024270399`
+- Décret n° 2011-756 du 28 juin 2011 modifiant le décret n° 89-169 du 13 mars 1989 portant création d'un comité professionnel de développement économique dénommé Comité national routier — `JORFTEXT000024277234`
+- Décret n° 2011-757 du 28 juin 2011 modifiant le décret du 4 décembre 2002 relatif à la procédure d'appel d'offres pour les installations de production d'électricité — `JORFTEXT000024277267`
+- Décret n° 2011-759 du 28 juin 2011 portant diverses mesures réglementaires d'adaptation au droit de l'Union européenne dans le domaine de la reconnaissance des qualifications professionnelles et des services dans le marché intérieur — `JORFTEXT000024277434`
+- Décret n° 2011-760 du 28 juin 2011 relatif aux conditions à remplir pour exercer la profession d'expert en automobile et à la Commission nationale des experts en automobile — `JORFTEXT000024277513`
+- Décret n° 2011-762 du 28 juin 2011 fixant les modalités d'application de l'article L. 554-5 du code de l'environnement — `JORFTEXT000024277599`
+- Décret n° 2011-763 du 28 juin 2011 relatif à la gestion des déchets d'activités de soins à risques infectieux perforants produits par les patients en autotraitement — `JORFTEXT000024277614`
+- Décret n° 2011-764 du 28 juin 2011 relatif à la procédure de surveillance du marché national des produits ayant un impact sur la consommation d'énergie — `JORFTEXT000024277657`
+- Décret n° 2011-765 du 28 juin 2011 relatif à la procédure d'élaboration, de révision et de modification des plans de prévention des risques naturels prévisibles — `JORFTEXT000024277710`
+- Décret n° 2011-766 du 28 juin 2011 modifiant le décret n° 67-315 du 31 mars 1967 portant création du Conseil supérieur de la navigation de plaisance et des sports nautiques — `JORFTEXT000024277723`
+- Décret n° 2011-767 du 28 juin 2011 pris pour l'application du b du 1 octies du II de l'article 266 sexies du code des douanes — `JORFTEXT000024277736`
+- Décret n° 2011-768 du 28 juin 2011 relatif à l'observation du comportement canin — `JORFTEXT000024277795`
+- Décret n° 2011-769 du 28 juin 2011 relatif à certaines compétences de l'Autorité de contrôle prudentiel — `JORFTEXT000024277830`
+- Décret n° 2011-770 du 28 juin 2011 fixant pour l'année 2011 le montant des crédits nécessaires à la rémunération de la garantie de l'Etat en application de l'article R. 221-11 du code monétaire et financier — `JORFTEXT000024277878`
+- Décret n° 2011-771 du 28 juin 2011 relatif à la mesure de l'audience des organisations syndicales concernant les entreprises de moins de onze salariés — `JORFTEXT000024277925`
+- Décret n° 2011-772 du 28 juin 2011 pris pour l'application de l'article L. 173-2 du code de la sécurité sociale et relatif aux conditions d'attribution du minimum contributif — `JORFTEXT000024277944`
+- Décret n° 2011-773 du 28 juin 2011 relatif au Haut Conseil à la vie associative — `JORFTEXT000024277970`
+- Décret n° 2011-774 du 28 juin 2011 portant modification du décret n° 82-453 du 28 mai 1982 modifié relatif à l'hygiène et la sécurité du travail ainsi qu'à la prévention médicale dans la fonction publique — `JORFTEXT000024278018`
+- Décret n° 2011-777 du 28 juin 2011 modifiant le décret n° 92-376 du 1er avril 1992 fixant les modalités d'organisation et de tenue des consultations électorales prévues à l'article 4 de la loi n° 91-411 du 2 mai 1991 — `JORFTEXT000024278315`
+- Décret n° 2011-778 du 28 juin 2011 relatif au fonctionnement et à la composition de l'Observatoire de l'alimentation mentionné à l'article L. 230-3 du code rural et de la pêche maritime — `JORFTEXT000024278366`
+- Décret n° 2011-781 du 28 juin 2011 relatif à l'appellation d'origine contrôlée « Muscat du Cap Corse » — `JORFTEXT000024278429`
+- Décret n° 2011-783 du 28 juin 2011 relatif à l'appellation d'origine contrôlée « Côte roannaise » — `JORFTEXT000024278467`
+- Décret n° 2011-785 du 28 juin 2011 relatif à la gestion comptable et financière du Fonds national de gestion des risques en agriculture ainsi qu'au Comité national de gestion des risques en agriculture et à ses comités départementaux d'expertise — `JORFTEXT000024278511`
+- Décret n° 2011-786 du 28 juin 2011 relatif à l'Observatoire national de la consommation des espaces agricoles — `JORFTEXT000024278540`
+- Décret n° 2011-787 du 28 juin 2011 modifiant le décret n° 2004-1232 du 20 novembre 2004 fixant le statut du Théâtre national de l'Opéra-Comique — `JORFTEXT000024278628`
+- Décret n° 2011-789 du 28 juin 2011 fixant les modalités d'organisation des concours pour le recrutement des éducateurs territoriaux des activités physiques et sportives — `JORFTEXT000024278734`
+- Décret n° 2011-790 du 28 juin 2011 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 7 du décret n° 2011-605 du 30 mai 2011 portant statut particulier du cadre d'emplois des éducateurs territoriaux des activités physiques et sportives — `JORFTEXT000024278766`
+- Décret n° 2011-791 du 28 juin 2011 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 11 du décret n° 2011-605 du 30 mai 2011 portant statut particulier du cadre d'emplois des éducateurs territoriaux des activités physiques et sportives — `JORFTEXT000024278784`
+- Décret n° 2011-792 du 28 juin 2011 fixant les modalités d'organisation de l'examen professionnel prévu au II de l'article 17 du décret n° 2011-605 du 30 mai 2011 portant statut particulier du cadre d'emplois des éducateurs territoriaux des activités physiques et sportives — `JORFTEXT000024278802`
+- Décret n° 2011-793 du 28 juin 2011 fixant les modalités d'organisation de l'examen professionnel prévu au III de l'article 17 du décret n° 2011-605 du 30 mai 2011 portant statut particulier du cadre d'emplois des éducateurs territoriaux des activités physiques et sportives — `JORFTEXT000024278820`
+- Décret n° 2011-794 du 30 juin 2011 relatif à l'emploi de la force pour le maintien de l'ordre public — `JORFTEXT000024287098`
+- Décret n° 2011-796 du 30 juin 2011 relatif à la suppression du traitement continué dans les régimes de pension des fonctionnaires, des militaires et des ouvriers des établissements industriels de l'Etat — `JORFTEXT000024287381`
+- Décret n° 2011-797 du 30 juin 2011 modifiant certaines dispositions relatives aux recettes instituées au profit de Voies navigables de France et des collectivités territoriales et de leurs groupements et liées à l'occupation du domaine public fluvial — `JORFTEXT000024287417`
+- Décret n° 2011-798 du 1er juillet 2011 relatif au fonctionnement des services de sauvetage et de lutte contre l'incendie et des services de prévention du péril animalier sur les aérodromes — `JORFTEXT000024289623`
+- Décret n° 2011-802 du 4 juillet 2011 modifiant la composition de la Commission nationale contre les violences envers les femmes — `JORFTEXT000024310037`
+- Décret n° 2011-804 du 4 juillet 2011 relatif à la tutelle et à diverses mesures d'organisation de l'Institut national du service public — `JORFTEXT000024312967`
+- Décret n° 2011-805 du 4 juillet 2011 portant prorogation du classement du parc naturel régional des Vosges du Nord (régions Alsace et Lorraine) — `JORFTEXT000024313024`
+- Décret n° 2011-806 du 5 juillet 2011 portant extension en Nouvelle-Calédonie, en Polynésie française et à Wallis-et-Futuna des dispositions réglementaires relatives au don et à l'utilisation d'organes, de tissus ou de cellules à des fins thérapeutiques — `JORFTEXT000024313452`
+- Décret n° 2011-807 du 5 juillet 2011 relatif à la transmission des diagnostics de performance énergétique à l'Agence de l'environnement et de la maîtrise de l'énergie — `JORFTEXT000024317077`
+- Décret n° 2011-808 du 5 juillet 2011 relatif à la communication des informations concernant les sortants de prison — `JORFTEXT000024317183`
+- Décret n° 2011-809 du 5 juillet 2011 relatif à l'indemnisation des conseillers prud'hommes — `JORFTEXT000024317196`
+- Décret n° 2011-811 du 5 juillet 2011 modifiant les décrets n° 2009-1249 et n° 2009-1250 du 16 octobre 2009 portant création de traitements de données à caractère personnel relatifs à la prévention des atteintes à la sécurité publique et aux enquêtes administratives liées à la sécurité publique — `JORFTEXT000024317245`
+- Décret n° 2011-810 du 6 juillet 2011 relatif à l'aide à l'intervention de l'avocat au cours de la garde à vue et de la retenue douanière — `JORFTEXT000024317202`
+- Décret n° 2011-815 du 6 juillet 2011 relatif à la taxe pour la gestion des eaux pluviales urbaines — `JORFTEXT000024323381`
+- Décret n° 2011-816 du 6 juillet 2011 portant prorogation du classement du parc naturel régional Oise-Pays de France (régions Picardie et Ile-de-France) — `JORFTEXT000024323401`
+- Décret n° 2011-817 du 6 juillet 2011 portant création d'un traitement de données à caractère personnel relatif à la gestion informatisée des détenus en établissement (GIDE) — `JORFTEXT000024323430`
+- Décret n° 2011-818 du 7 juillet 2011 relatif à la prorogation des mandats de certains membres du conseil scientifique de l'Institut national de recherches archéologiques préventives — `JORFTEXT000024323650`
+- Décret n° 2011-822 du 7 juillet 2011 relatif à la mise en œuvre des obligations des entreprises pour l'égalité professionnelle entre les femmes et les hommes — `JORFTEXT000024326618`
+- Décret n° 2011-823 du 7 juillet 2011 relatif à la pénalité pour défaut d'accord ou de plan d'action relatif à la prévention de la pénibilité mentionnée à l'article L. 138-29 du code de la sécurité sociale — `JORFTEXT000024326645`
+- Décret n° 2011-824 du 7 juillet 2011 relatif aux accords conclus en faveur de la prévention de la pénibilité — `JORFTEXT000024355005`
+- Décret n° 2011-825 du 7 juillet 2011 pris pour l'application de l'article 36 de la loi n° 77-2 du 3 janvier 1977 sur l'architecture — `JORFTEXT000024326762`
+- Décret n° 2011-819 du 8 juillet 2011 pris pour l'application de la loi n° 2011-672 du 16 juin 2011 relative à l'immigration, à l'intégration et à la nationalité — `JORFTEXT000024326429`
+- Décret n° 2011-820 du 8 juillet 2011 pris pour l'application de la loi n° 2011-672 du 16 juin 2011 relative à l'immigration, à l'intégration et à la nationalité et portant sur les procédures d'éloignement des étrangers — `JORFTEXT000024326494`
+- Décret n° 2011-826 du 8 juillet 2011 relatif aux attributions du ministre de la fonction publique — `JORFTEXT000024326812`
+- Décret n° 2011-827 du 8 juillet 2011 modifiant le mode de nomination des membres de l'Union nationale des professionnels de santé — `JORFTEXT000024327377`
+- Décret n° 2011-828 du 11 juillet 2011 portant diverses dispositions relatives à la prévention et à la gestion des déchets — `JORFTEXT000024353443`
+- Décret n° 2011-829 du 11 juillet 2011 relatif au bilan des émissions de gaz à effet de serre et au plan climat-énergie territorial — `JORFTEXT000024353784`
+- Décret n° 2011-830 du 12 juillet 2011 pris pour l'application des articles L. 111-6-2, L. 128-1 et L. 128-2 du code de l'urbanisme — `JORFTEXT000024357913`
+- Décret n° 2011-831 du 12 juillet 2011 relatif à la prévention et à la limitation des nuisances lumineuses — `JORFTEXT000024357936`
+- Décret n° 2011-832 du 12 juillet 2011 relatif à la réforme de l'agrément au titre de la protection de l'environnement et à la désignation des associations agréées, organismes et fondations reconnues d'utilité publique au sein de certaines instances — `JORFTEXT000024357948`
+- Décret n° 2011-833 du 12 juillet 2011 fixant la liste des instances consultatives ayant vocation à examiner les politiques d'environnement et de développement durable — `JORFTEXT000024358021`
+- Décret n° 2011-836 du 13 juillet 2011 relatif aux attributions déléguées au secrétaire d'Etat auprès du ministre de la défense et des anciens combattants — `JORFTEXT000024361390`
+- Décret n° 2011-837 du 13 juillet 2011 relatif aux attributions déléguées à la secrétaire d'Etat auprès de la ministre des solidarités et de la cohésion sociale, chargée de la famille — `JORFTEXT000024361665`
+- Décret n° 2011-838 du 13 juillet 2011 relatif aux attributions du ministre auprès de la ministre de l'écologie, du développement durable, des transports et du logement, chargé des transports — `JORFTEXT000024361680`
+- Décret n° 2011-841 du 13 juillet 2011 relatif à la déclaration de mise en culture de végétaux génétiquement modifiés — `JORFTEXT000024363329`
+- Décret n° 2011-842 du 15 juillet 2011 modifiant la nomenclature des installations classées — `JORFTEXT000024363567`
+- Décret n° 2011-843 du 15 juillet 2011 relatif à l'élection de députés par les Français établis hors de France — `JORFTEXT000024363576`
+- Décret n° 2011-844 du 15 juillet 2011 relatif à la formation des aidants familiaux et des accueillants familiaux et aux actions de formation dans les établissements mentionnés à l'article L. 314-3-1 du code de l'action sociale et des familles qui ont conclu la convention prévue au I de l'article L. 313-12 du même code — `JORFTEXT000024363646`
+- Décret n° 2011-845 du 15 juillet 2011 relatif à l'homologation des chaînes de collecte et de contrôle de la taxe alsacienne et de la taxe nationale sur les véhicules de transport de marchandises — `JORFTEXT000024363672`
+- Décret n° 2011-846 du 18 juillet 2011 relatif à la procédure judiciaire de mainlevée ou de contrôle des mesures de soins psychiatriques — `JORFTEXT000024374011`
+- Décret n° 2011-847 du 18 juillet 2011 relatif aux droits et à la protection des personnes faisant l'objet de soins psychiatriques et aux modalités de leur prise en charge — `JORFTEXT000024374063`
+- Décret n° 2011-848 du 18 juillet 2011 relatif aux écoles nationales supérieures d'architecture et à la Cité de l'architecture et du patrimoine — `JORFTEXT000024377303`
+- Décret n° 2011-849 du 18 juillet 2011 précisant la méthode de calcul du coût net du maillage complémentaire permettant à La Poste d'assurer sa mission d'aménagement du territoire — `JORFTEXT000024377338`
+- Décret n° 2011-853 du 19 juillet 2011 portant création de la réserve naturelle nationale de La Désirade (Guadeloupe) — `JORFTEXT000024382106`
+- Décret n° 2011-860 du 20 juillet 2011 modifiant le décret n° 48-1881 du 10 décembre 1948 déterminant les prix de base au mètre carré des locaux d'habitation ou à usage professionnel — `JORFTEXT000024385971`
+- Décret n° 2011-868 du 22 juillet 2011 modifiant les conditions de recueil des photographies d'identité fournies à l'appui des demandes de passeport — `JORFTEXT000024389346`
+- Décret n° 2011-869 du 22 juillet 2011 relatif aux formations délivrées pour l'exploitation d'un débit de boissons à consommer sur place et pour la vente entre 22 heures et 8 heures de boissons alcooliques à emporter — `JORFTEXT000024389362`
+- Décret n° 2011-873 du 25 juillet 2011 relatif aux installations dédiées à la recharge des véhicules électriques ou hybrides rechargeables dans les bâtiments et aux infrastructures pour le stationnement sécurisé des vélos — `JORFTEXT000024400356`
+- Décret n° 2011-874 du 25 juillet 2011 portant classement du parc naturel régional du Livradois-Forez (régions Auvergne et Rhône-Alpes) — `JORFTEXT000024400378`
+- Décret n° 2011-876 du 25 juillet 2011 revalorisant le montant de l'amende forfaitaire pour certaines contraventions prévues par le code de la route en matière d'arrêt et de stationnement — `JORFTEXT000024400471`
+- Décret n° 2011-881 du 25 juillet 2011 modifiant le décret n° 2007-733 du 7 mai 2007 portant création et organisation provisoire de l'université de Nîmes — `JORFTEXT000024400770`
+- Décret n° 2011-872 du 26 juillet 2011 relatif aux attributions du secrétaire d'Etat auprès du ministre d'Etat, ministre des affaires étrangères et européennes, chargé des Français de l'étranger — `JORFTEXT000024400335`
+- Décret n° 2011-882 du 26 juillet 2011 relatif aux attributions du ministre auprès du ministre d'Etat, ministre des affaires étrangères et européennes, chargé des affaires européennes — `JORFTEXT000024400827`
+- Décret n° 2011-887 du 26 juillet 2011 portant renouvellement de l'Observatoire des territoires — `JORFTEXT000024404155`
+- Décret n° 2011-889 du 26 juillet 2011 modifiant le décret n° 2010-1129 du 28 septembre 2010 portant création de l'Ecole nationale supérieure maritime — `JORFTEXT000024404295`
+- Décret n° 2011-890 du 26 juillet 2011 pris pour l'application de l'article L. 571-10-1 du code de l'environnement — `JORFTEXT000024404302`
+- Décret n° 2011-886 du 27 juillet 2011 autorisant Electricité de France à procéder aux opérations de démantèlement partiel de l'installation nucléaire de base n° 162 dénommée EL4-D, installation d'entreposage de matériels de la centrale nucléaire des monts d'Arrée, située sur le territoire de la commune de Loqueffret (département du Finistère) — `JORFTEXT000024403916`
+- Décret n° 2011-896 du 27 juillet 2011 portant création du peloton spécialisé de protection de la gendarmerie de Paluel (Seine-Maritime) — `JORFTEXT000024409375`
+- Décret n° 2011-897 du 27 juillet 2011 relatif aux pouvoirs du ministre chargé de l'agriculture en matière d'agrément des organismes chargés de la certification environnementale des exploitations agricoles — `JORFTEXT000024409431`
+- Décret n° 2011-899 du 27 juillet 2011 relatif aux catégories de véhicules soumis en Alsace à la taxe sur les véhicules de transport de marchandises — `JORFTEXT000024409502`
+- Décret n° 2011-910 du 27 juillet 2011 relatif à la consistance du réseau routier local soumis à la taxe nationale sur les véhicules de transport de marchandises — `JORFTEXT000024414943`
+- Décret n° 2011-898 du 28 juillet 2011 relatif aux dispositions d'application en Nouvelle-Calédonie et en Polynésie française de la loi n° 2011-803 du 5 juillet 2011 relative aux droits et à la protection des personnes faisant l'objet de soins psychiatriques et aux modalités de leur prise en charge — `JORFTEXT000024409473`
+- Décret n° 2011-909 du 28 juillet 2011 complétant diverses dispositions des livres II et VI du code rural et de la pêche maritime relatives à la reconnaissance des qualifications professionnelles pour l'exercice d'activités et professions agricoles réglementées — `JORFTEXT000024414911`
+- Décret n° 2011-902 du 29 juillet 2011 modifiant le décret n° 2009-658 du 9 juin 2009 instituant la nouvelle bonification indiciaire en faveur du personnel exerçant des fonctions de responsabilité supérieure au ministère de la défense — `JORFTEXT000024414360`
+- Décret n° 2011-903 du 29 juillet 2011 modifiant le décret n° 2009-659 du 9 juin 2009 instituant la nouvelle bonification indiciaire en faveur du personnel militaire exerçant des fonctions de responsabilité supérieure — `JORFTEXT000024414382`
+- Décret n° 2011-904 du 29 juillet 2011 relatif à la procédure applicable devant le Défenseur des droits — `JORFTEXT000024414558`
+- Décret n° 2011-905 du 29 juillet 2011 relatif à l'organisation et au fonctionnement des services du Défenseur des droits — `JORFTEXT000024414634`
+- Décret n° 2011-906 du 29 juillet 2011 modifiant le décret n° 59-1489 du 22 décembre 1959 portant réglementation des jeux dans les casinos des stations balnéaires, thermales et climatiques — `JORFTEXT000024414735`
+- Décret n° 2011-912 du 29 juillet 2011 relatif à l'établissement public pour la gestion de l'eau et de la biodiversité du Marais poitevin — `JORFTEXT000024415194`
+- Décret n° 2011-913 du 29 juillet 2011 modifiant le décret n° 2003-1284 du 26 décembre 2003 relatif au régime indemnitaire de certains magistrats de l'ordre judiciaire — `JORFTEXT000024415276`
+- Décret n° 2011-914 du 29 juillet 2011 portant approbation de modifications du cahier des charges de la Société nationale des chemins de fer français — `JORFTEXT000024415429`
+- Décret n° 2011-916 du 1er août 2011 portant application de l'article 17 de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites relatif à la durée d'assurance nécessaire pour bénéficier d'une pension de retraite à taux plein et à la durée des services et bonifications nécessaire pour obtenir le pourcentage maximum d'une pension civile ou militaire de retraite applicable aux assurés nés en 1955 — `JORFTEXT000024419259`
+- Décret n° 2011-919 du 1er août 2011 relatif au centre opérationnel de la fonction garde-côtes — `JORFTEXT000024424608`
+- Décret n° 2011-920 du 1er août 2011 modifiant le décret n° 67-290 du 28 mars 1967 fixant les modalités de calcul des émoluments des personnels de l'Etat et des établissements publics de l'Etat à caractère administratif en service à l'étranger — `JORFTEXT000024424634`
+- Décret n° 2011-921 du 1er août 2011 modifiant le code de justice administrative (partie réglementaire) — `JORFTEXT000024424691`
+- Décret n° 2011-922 du 1er août 2011 pris pour l'application de l'ordonnance n° 2011-915 du 1er août 2011 relative aux organismes de placement collectif en valeurs mobilières et à la modernisation du cadre juridique de la gestion d'actifs — `JORFTEXT000024424850`
+- Décret n° 2011-923 du 1er août 2011 pris pour l'application de l'ordonnance n° 2011-915 du 1er août 2011 relative aux organismes de placement collectif en valeurs mobilières et à la modernisation du cadre juridique de la gestion d'actifs — `JORFTEXT000024425015`
+- Décret n° 2011-924 du 1er août 2011 relatif à l'encadrement et à la transparence des frais et commissions prélevés directement ou indirectement par les fonds et sociétés mentionnés aux articles 199 terdecies-0 A et 885-0 V bis du code général des impôts — `JORFTEXT000024425071`
+- Décret n° 2011-925 du 1er août 2011 portant attribution d'une prime aux agents de la fonction publique hospitalière exerçant les fonctions de collaborateur du praticien chef de pôle d'activité clinique ou médico-technique — `JORFTEXT000024425241`
+- Décret n° 2011-926 du 1er août 2011 relatif à la gestion des domaines de premier niveau de l'internet correspondant aux codes pays du territoire national — `JORFTEXT000024425287`
+- Décret n° 2011-929 du 1er août 2011 relatif aux convocations à la journée défense et citoyenneté — `JORFTEXT000024433573`
+- Décret n° 2011-930 du 1er août 2011 relatif aux personnes qualifiées pour la conduite de visites commentées dans les musées et monuments historiques — `JORFTEXT000024433748`
+- Décret n° 2011-931 du 1er août 2011 portant statut particulier du corps de l'inspection générale des affaires sociales — `JORFTEXT000024433820`
+- Décret n° 2011-932 du 1er août 2011 relatif à l'indemnisation des victimes du benfluorex — `JORFTEXT000024433917`
+- Décret n° 2011-934 du 1er août 2011 relatif à la comptabilisation des périodes de chômage involontaire non indemnisé comme périodes d'assurance pour l'ouverture du droit à pension d'assurance vieillesse — `JORFTEXT000024434008`
+- Décret n° 2011-935 du 1er août 2011 fixant l'échelonnement indiciaire applicable aux membres du corps de l'inspection générale des affaires sociales — `JORFTEXT000024434017`
+- Décret n° 2011-936 du 1er août 2011 relatif à la rémunération des mandataires judiciaires et à diverses mesures de simplification en matière de protection juridique des majeurs — `JORFTEXT000024434299`
+- Décret n° 2011-937 du 1er août 2011 modifiant l'annexe 2-8 du code de l'action sociale et des familles — `JORFTEXT000024434373`
+- Décret n° 2011-938 du 1er août 2011 modifiant le décret n° 93-555 du 26 mars 1993 relatif aux conditions d'accès et aux modalités d'organisation des concours pour le recrutement des conseillers territoriaux des activités physiques et sportives — `JORFTEXT000024434388`
+- Décret n° 2011-944 du 10 août 2011 relatif aux indemnités allouées aux personnels civils de recrutement local du ministère de la défense en Polynésie française en cas de rupture agréée de leur contrat de travail — `JORFTEXT000024462790`
+- Décret n° 2011-945 du 10 août 2011 relatif aux procédures de résiliation de baux d'habitation et de reprise des lieux en cas d'abandon — `JORFTEXT000024462943`
+- Décret n° 2011-946 du 10 août 2011 relatif aux réserves judiciaires instituées par l'article 164 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000024462981`
+- Décret n° 2011-947 du 10 août 2011 portant création de la brigade rapide d'intervention de Laon (Aisne) et dissolution de la brigade rapide d'intervention de Saint-Quentin (Aisne) — `JORFTEXT000024463011`
+- Décret n° 2011-948 du 10 août 2011 portant création du peloton spécialisé de protection de la gendarmerie de Dampierre-en-Burly (Loiret) — `JORFTEXT000024463020`
+- Décret n° 2011-949 du 10 août 2011 modifiant le code de la consommation en ce qui concerne les additifs, les enzymes et les arômes destinés à l'alimentation humaine — `JORFTEXT000024463044`
+- Décret n° 2011-950 du 10 août 2011 relatif au fonds de réserve pour les retraites — `JORFTEXT000024463131`
+- Décret n° 2011-951 du 10 août 2011 portant fixation du siège de la chambre de commerce et d'industrie de région Provence-Alpes-Côte d'Azur — `JORFTEXT000024463142`
+- Décret n° 2011-952 du 10 août 2011 relatif au statut des personnels de l'Opéra national de Paris — `JORFTEXT000024463178`
+- Décret n° 2011-953 du 10 août 2011 relatif au régime spécial de retraite des personnels de l'Opéra national de Paris — `JORFTEXT000024463189`
+- Décret n° 2011-954 du 10 août 2011 modifiant certaines dispositions relatives au troisième cycle des études médicales — `JORFTEXT000024463271`
+- Décret n° 2011-955 du 10 août 2011 relatif à la procédure contradictoire prévue à l'article L. 162-1-17 du code de la sécurité sociale — `JORFTEXT000024463326`
+- Décret n° 2011-956 du 10 août 2011 portant relèvement du taux de cotisation des assurés affiliés au régime spécial de retraite des personnels de l'Opéra national de Paris — `JORFTEXT000024463334`
+- Décret n° 2011-957 du 10 août 2011 relatif à la commission d'interrégion du troisième cycle long des études odontologiques et aux modalités d'agrément des stages — `JORFTEXT000024463342`
+- Décret n° 2011-958 du 10 août 2011 portant diverses dispositions relatives aux instances représentatives et aux statuts particuliers des personnels enseignants et d'éducation relevant du ministre chargé de l'éducation nationale — `JORFTEXT000024463419`
+- Décret n° 2011-959 du 10 août 2011 relatif aux modalités de répartition et de gestion de la dotation territoriale pour l'investissement des communes de la Polynésie française — `JORFTEXT000024464005`
+- Décret n° 2011-962 du 16 août 2011 modifiant le décret n° 89-750 du 18 octobre 1989 portant statut particulier du corps des ingénieurs d'études et de fabrications du ministère de la défense — `JORFTEXT000024476203`
+- Décret n° 2011-963 du 16 août 2011 modifiant le décret n° 2009-260 du 5 mars 2009 relatif aux modalités temporaires d'accès aux corps des secrétaires administratifs et des attachés d'administration du ministère de la défense — `JORFTEXT000024476245`
+- Décret n° 2011-964 du 16 août 2011 portant statut particulier du corps des techniciens supérieurs d'études et de fabrications du ministère de la défense — `JORFTEXT000024476275`
+- Décret n° 2011-965 du 16 août 2011 relatif à certaines indemnités attribuées à certains agents du ministère de la défense — `JORFTEXT000024476361`
+- Décret n° 2011-966 du 16 août 2011 relatif au régime d'autorisation administrative propre à Natura 2000 — `JORFTEXT000024476415`
+- Décret n° 2011-967 du 16 août 2011 relatif au prêt social de location-accession — `JORFTEXT000024476431`
+- Décret n° 2011-968 du 16 août 2011 relatif à la revente des dispositifs médicaux d'occasion — `JORFTEXT000024476540`
+- Décret n° 2011-969 du 16 août 2011 relatif aux modalités de déclaration et de communication des dispositifs médicaux à l'Agence française de sécurité sanitaire des produits de santé et permettant l'accès direct aux tests de grossesse et d'ovulation dans les officines de pharmacie — `JORFTEXT000024476559`
+- Décret n° 2011-970 du 16 août 2011 relatif au renouvellement des représentants des établissements mentionnés à l'article 2 de la loi du 9 janvier 1986 au conseil d'administration de la Caisse nationale de retraites des agents des collectivités locales — `JORFTEXT000024476588`
+- Décret n° 2011-971 du 16 août 2011 relatif à la revente des dispositifs médicaux de diagnostic in vitro d'occasion — `JORFTEXT000024476600`
+- Décret n° 2011-972 du 16 août 2011 modifiant le décret n° 2009-1708 du 30 décembre 2009 fixant la date du transfert du recouvrement de cotisations et contributions aux organismes mentionnés à l'article L. 5427-1 du code du travail — `JORFTEXT000024476623`
+- Décret n° 2011-973 du 16 août 2011 modifiant le décret n° 2007-924 du 15 mai 2007 relatif aux commissions professionnelles consultatives et au comité interprofessionnel consultatif institués auprès du ministre chargé de l'éducation nationale — `JORFTEXT000024476798`
+- Décret n° 2011-974 du 16 août 2011 relatif à l'attribution de l'allocation aux adultes handicapés aux personnes handicapées subissant une restriction substantielle et durable pour l'accès à l'emploi et à certaines modalités d'attribution de cette allocation — `JORFTEXT000024476895`
+- Décret n° 2011-975 du 16 août 2011 relatif aux prêts destinés à l'amélioration du lieu d'accueil de l'enfant — `JORFTEXT000024476913`
+- Décret n° 2011-977 du 16 août 2011 relatif aux pouvoirs de sanction de l'Autorité des marchés financiers et à la procédure de composition administrative — `JORFTEXT000024476483`
+- Décret n° 2011-978 du 16 août 2011 relatif aux exportations et aux importations de certains biens susceptibles d'être utilisés en vue d'infliger la peine capitale, la torture ou d'autres peines ou traitements cruels, inhumains ou dégradants — `JORFTEXT000024476814`
+- Décret n° 2011-979 du 16 août 2011 modifiant le décret n° 85-1534 du 31 décembre 1985 fixant les dispositions statutaires applicables aux ingénieurs et aux personnels techniques et administratifs de recherche et de formation du ministère de l'éducation nationale — `JORFTEXT000024476968`
+- Décret n° 2011-981 du 23 août 2011 relatif à la spécialisation de tribunaux d'instance dans le ressort de certains tribunaux de grande instance pour connaître des mesures de traitement des situations de surendettement des particuliers et des procédures de rétablissement personnel — `JORFTEXT000024493189`
+- Décret n° 2011-982 du 23 août 2011 portant création de la brigade fluviale et nautique de Port-Saint-Louis-du-Rhône (Bouches-du-Rhône) — `JORFTEXT000024493254`
+- Décret n° 2011-983 du 23 août 2011 relatif au régime indemnitaire des inspecteurs-élèves du travail — `JORFTEXT000024493343`
+- Décret n° 2011-984 du 23 août 2011 modifiant la nomenclature des installations classées — `JORFTEXT000024497202`
+- Décret n° 2011-985 du 23 août 2011 pris pour l'application de l'article L. 553-3 du code de l'environnement — `JORFTEXT000024497213`
+- Décret n° 2011-987 du 23 août 2011 relatif à l'organisation professionnelle des notaires dans le ressort de la cour d'appel de Caen — `JORFTEXT000024497251`
+- Décret n° 2011-988 du 23 août 2011 modifiant le décret n° 85-1057 du 2 octobre 1985 modifié relatif à l'organisation de l'administration centrale du ministère de l'intérieur et de la décentralisation — `JORFTEXT000024497281`
+- Décret n° 2011-990 du 23 août 2011 modifiant le décret n° 91-290 du 20 mars 1991 relatif au statut particulier des directeurs de centre d'information et d'orientation et conseillers d'orientation-psychologues — `JORFTEXT000024497437`
+- Décret n° 2011-992 du 23 août 2011 relatif à la transmission d'informations aux autorités organisatrices des transports urbains prévue aux articles L. 2333-70 et L. 2531-6 du code général des collectivités territoriales — `JORFTEXT000024497694`
+- Décret n° 2011-993 du 23 août 2011 relatif au label de librairie de référence et au label de librairie indépendante de référence — `JORFTEXT000024497718`
+- Décret n° 2011-994 du 23 août 2011 relatif à la licence d'entrepreneur de spectacles vivants — `JORFTEXT000024497752`
+- Décret n° 2011-1001 du 24 août 2011 portant application des articles L. 7123-11 à L. 7123-15 du code du travail — `JORFTEXT000024502159`
+- Décret n° 2011-1002 du 24 août 2011 relatif aux missions, à la composition et au fonctionnement du Conseil national de la formation professionnelle tout au long de la vie — `JORFTEXT000024502179`
+- Décret n° 2011-1003 du 24 août 2011 modifiant le décret n° 2006-572 fixant l'organisation de l'administration centrale des ministères de l'éducation nationale et de l'enseignement supérieur et de la recherche — `JORFTEXT000024502219`
+- Décret n° 2011-1004 du 24 août 2011 relatif aux missions de service civique réalisées par des mineurs — `JORFTEXT000024502245`
+- Décret n° 2011-1006 du 24 août 2011 relatif à l'institution d'une commission consultative paritaire unique au Conservatoire national supérieur d'art dramatique, au Conservatoire national supérieur de musique et de danse de Lyon et au Conservatoire national supérieur de musique et de danse de Paris — `JORFTEXT000024502421`
+- Décret n° 2011-1008 du 24 août 2011 modifiant le décret n° 85-59 du 18 janvier 1985 fixant les conditions d'exercice du droit de suffrage, la composition des collèges électoraux et les modalités d'assimilation et d'équivalence de niveau pour la représentation des personnels et des étudiants aux conseils des établissements publics à caractère scientifique, culturel et professionnel ainsi que les modalités de recours contre les élections — `JORFTEXT000024502516`
+- Décret n° 2011-1010 du 24 août 2011 portant création de l'université d'Aix-Marseille — `JORFTEXT000024502554`
+- Décret n° 2011-1011 du 24 août 2011 portant approbation du schéma d'ensemble du réseau de transport public du Grand Paris — `JORFTEXT000024502616`
+- Décret n° 2011-1013 du 24 août 2011 portant suppression de la Commission des archives constitutionnelles de la Ve République — `JORFTEXT000024507254`
+- Décret n° 2011-997 du 24 août 2011 modifiant le décret n° 92-1483 du 31 décembre 1992 relatif à l'organisation de la représentation du ministre de la défense au sein des missions diplomatiques françaises à l'étranger — `JORFTEXT000024501682`
+- Décret n° 2011-998 du 24 août 2011 portant classement du parc naturel régional Périgord-Limousin (régions Aquitaine et Limousin) — `JORFTEXT000024501739`
+- Décret n° 2011-999 du 24 août 2011 modifiant le décret n° 88-236 du 14 mars 1988 fixant les conditions d'accès et les modalités d'organisation des concours pour le recrutement des administrateurs territoriaux — `JORFTEXT000024501882`
+- Décret n° 2011-1000 du 25 août 2011 modifiant certaines dispositions applicables aux marchés et contrats relevant de la commande publique — `JORFTEXT000024501910`
+- Décret n° 2011-1007 du 25 août 2011 relatif à l'aide à la diffusion par voie hertzienne terrestre en mode numérique des services de télévision ultramarins en clair à vocation locale — `JORFTEXT000024502433`
+- Décret n° 2011-1018 du 25 août 2011 relatif à la rémunération des agents artistiques — `JORFTEXT000024507457`
+- Décret n° 2011-1019 du 25 août 2011 attribuant le label de pôle d'excellence rurale — `JORFTEXT000024507479`
+- Décret n° 2011-1021 du 25 août 2011 relatif à l'appellation d'origine contrôlée « Sancerre » — `JORFTEXT000024507499`
+- Décret n° 2011-1025 du 26 août 2011 relatif à la gestion du fonds prévu à l'article L. 452-1-1 du code de la construction et de l'habitation et à la mise en œuvre du prélèvement prévu à l'article L. 423-14 du même code — `JORFTEXT000024508122`
+- Décret n° 2011-1027 du 26 août 2011 adaptant certaines dispositions du code rural et de la pêche maritime et du code de la santé publique à l'évolution de la législation de l'Union européenne dans le domaine du médicament vétérinaire — `JORFTEXT000024508564`
+- Décret n° 2011-1028 du 26 août 2011 relevant le plafond des ressources prises en compte pour l'attribution de la protection complémentaire en matière de santé — `JORFTEXT000024508594`
+- Décret n° 2011-1029 du 26 août 2011 relatif au brevet des métiers d'art et modifiant le code de l'éducation (partie réglementaire) — `JORFTEXT000024508619`
+- Décret du 29 août 2011 autorisant pour une période de cinq années la Société d'aménagement foncier et d'établissement rural Aveyron-Lot-Tarn à exercer le droit de préemption et à bénéficier de l'offre amiable avant adjudication volontaire — `JORFTEXT000024519488`
+- Décret n° 2011-1030 du 29 août 2011 relatif aux chartes des parcs nationaux — `JORFTEXT000024518993`
+- Décret n° 2011-1031 du 29 août 2011 relatif aux conditions d'exercice du droit d'asile — `JORFTEXT000024519044`
+- Décret n° 2011-1032 du 29 août 2011 définissant les informations nominatives prévues à l'article L. 119 du livre des procédures fiscales et leurs modalités de transmission à l'Agence de services et de paiement — `JORFTEXT000024519076`
+- Décret n° 2011-1036 du 29 août 2011 relatif à la durée de conservation des échantillons prélevés lors de contrôles en matière de lutte contre le dopage — `JORFTEXT000024519570`
+- Décret n° 2011-1038 du 29 août 2011 instituant une prime d'intéressement à la performance collective des services dans les administrations de l'Etat — `JORFTEXT000024525064`
+- Décret n° 2011-1040 du 29 août 2011 fixant les règles communes applicables aux fonctionnaires des communes et des groupements de communes de la Polynésie française ainsi que de leurs établissements publics administratifs — `JORFTEXT000024525125`
+- Décret n° 2011-1034 du 30 août 2011 relatif au régime spécial de sécurité sociale dans les mines — `JORFTEXT000024519107`
+- Décret n° 2011-1039 du 30 août 2011 relatif à l'application à Mayotte des dispositions relatives à la dotation d'équipement des territoires ruraux — `JORFTEXT000024525107`
+- Décret n° 2011-1037 du 31 août 2011 portant rattachement des ouvriers des parcs et ateliers des ponts et chaussées et des bases aériennes au comité technique ministériel du ministère de l'écologie, du développement durable, des transports et du logement — `JORFTEXT000024524192`
+- Décret n° 2011-1041 du 31 août 2011 portant création de la réserve naturelle nationale de la casse de la Belle Henriette (Vendée) — `JORFTEXT000024529417`
+- Décret n° 2011-1042 du 31 août 2011 modifiant le nombre des assesseurs du tribunal supérieur d'appel de Saint-Pierre-et-Miquelon — `JORFTEXT000024529467`
+- Décret n° 2011-1043 du 1er septembre 2011 relatif aux mesures conservatoires prises après l'ouverture d'une succession et à la procédure en la forme des référés — `JORFTEXT000024529472`
+- Décret n° 2011-1044 du 1er septembre 2011 modifiant l'annexe 7-2 du livre VII du code de commerce (partie réglementaire) fixant le nombre des juges et le nombre des chambres des tribunaux de commerce — `JORFTEXT000024531357`
+- Décret n° 2011-1045 du 2 septembre 2011 modifiant le code de procédure pénale (troisième partie : Décrets) et relatif à l'exécution des translations et extractions requises par les autorités judiciaires — `JORFTEXT000024531365`
+- Décret n° 2011-1046 du 2 septembre 2011 portant modification du décret n° 2011-732 du 24 juin 2011 relatif aux comités techniques prévus à l'article 29-3 de la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication — `JORFTEXT000024532238`
+- Décret n° 2011-1047 du 2 septembre 2011 relatif au temps d'exercice et aux missions du médecin coordonnateur exerçant dans un établissement hébergeant des personnes âgées dépendantes mentionné au I de l'article L. 313-12 du code de l'action sociale et des familles — `JORFTEXT000024532249`
+- Décret n° 2011-1048 du 5 septembre 2011 relatif à la conduite sous l'influence de l'alcool — `JORFTEXT000024537093`
+- Décret n° 2011-1049 du 6 septembre 2011 pris pour l'application de la loi n° 2011-672 du 16 juin 2011 relative à l'immigration, l'intégration et la nationalité et relatif aux titres de séjour — `JORFTEXT000024537138`
+- Décret n° 2011-1050 du 6 septembre 2011 modifiant le décret n° 98-596 du 13 juillet 1998 relatif aux conditions de recrutement d'agents contractuels sous le régime des conventions collectives par la Caisse des dépôts et consignations et aux instances de concertation propres à cet établissement — `JORFTEXT000024537346`
+- Décret n° 2011-1051 du 6 septembre 2011 modifiant le décret n° 2004-272 du 24 mars 2004 relatif au statut particulier des conseillers techniques et pédagogiques supérieurs — `JORFTEXT000024537437`
+- Décret n° 2011-1060 du 6 septembre 2011 modifiant le décret n° 98-641 du 27 juillet 1998 portant création de la délégation à l'information et à la communication de la défense — `JORFTEXT000024540617`
+- Décret n° 2011-1064 du 6 septembre 2011 relatif au devoir de conseil et à certaines opérations de prévoyance collective et d'assurance réalisées par les mutuelles et unions de mutuelles relevant du code de la mutualité — `JORFTEXT000024540963`
+- Décret n° 2011-1061 du 7 septembre 2011 modifiant le décret n° 94-131 du 11 février 1994 relatif aux commissions administratives paritaires de France Télécom — `JORFTEXT000024540701`
+- Décret n° 2011-1062 du 7 septembre 2011 modifiant le décret n° 94-130 du 11 février 1994 relatif aux commissions administratives paritaires de La Poste — `JORFTEXT000024540772`
+- Décret n° 2011-1070 du 7 septembre 2011 relatif à l'entrée en vigueur des dispositions relatives aux taxes sur les titres de séjour et les titres de voyage prévues à l'article 77 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000024543533`
+- Décret n° 2011-1071 du 7 septembre 2011 modifiant l'article D. 1233-38 du code du travail — `JORFTEXT000024543586`
+- Décret n° 2011-1073 du 8 septembre 2011 relatif à la suppression de commissions et instances administratives — `JORFTEXT000024545701`
+- Décret n° 2011-1074 du 8 septembre 2011 modifiant le décret n° 73-979 du 22 octobre 1973 relatif à l'attribution d'une indemnité de panier en faveur de certains personnels des administrations de l'Etat — `JORFTEXT000024545845`
+- Décret n° 2011-1079 du 8 septembre 2011 portant création de conseils départementaux au sein des unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales dont la circonscription est régionale — `JORFTEXT000024545934`
+- Décret n° 2011-1081 du 8 septembre 2011 relatif à l'appellation d'origine contrôlée « Châteaumeillant » — `JORFTEXT000024545958`
+- Décret n° 2011-1082 du 8 septembre 2011 relatif à l'appellation d'origine contrôlée « Côtes du Forez » — `JORFTEXT000024545968`
+- Décret n° 2011-1083 du 8 septembre 2011 relatif à l'appellation d'origine contrôlée « Coteaux du Lyonnais » — `JORFTEXT000024545981`
+- Décret n° 2011-1084 du 8 septembre 2011 relatif à l'appellation d'origine contrôlée « Vin de Corse » ou « Corse » — `JORFTEXT000024545994`
+- Décret n° 2011-1085 du 8 septembre 2011 relatif à l'appellation d'origine contrôlée « Ajaccio » — `JORFTEXT000024546007`
+- Décret n° 2011-1086 du 8 septembre 2011 instituant une aide exceptionnelle au bénéfice des diffuseurs de presse spécialistes et indépendants — `JORFTEXT000024546085`
+- Décret n° 2011-1087 du 9 septembre 2011 portant statut particulier du corps des adjoints administratifs de la direction générale de la sécurité extérieure — `JORFTEXT000024546330`
+- Décret n° 2011-1088 du 9 septembre 2011 portant statut particulier du corps des agents techniques de la direction générale de la sécurité extérieure et relatif à l'emploi d'agent principal des services techniques — `JORFTEXT000024546387`
+- Décret n° 2011-1089 du 9 septembre 2011 portant statut particulier du corps du personnel de surveillance de la direction générale de la sécurité extérieure et relatif à l'emploi de chef de service intérieur — `JORFTEXT000024546461`
+- Décret n° 2011-1090 du 9 septembre 2011 portant extension et modification de la réserve naturelle nationale de Chérine (Indre) — `JORFTEXT000024546508`
+- Décret n° 2011-1091 du 9 septembre 2011 modifiant le décret n° 2006-595 du 23 mai 2006 relatif à l'attribution du label « entreprise du patrimoine vivant » — `JORFTEXT000024546634`
+- Décret n° 2011-1092 du 9 septembre 2011 modifiant le décret n° 2009-627 du 6 juin 2009 relatif à certaines commissions administratives à caractère consultatif relevant du ministère de l'éducation nationale — `JORFTEXT000024546706`
+- Décret n° 2011-1093 du 9 septembre 2011 relatif à l'appellation d'origine contrôlée « Pierrevert » — `JORFTEXT000024546761`
+- Décret n° 2011-1100 du 9 septembre 2011 modifiant le décret n° 2008-288 du 27 mars 2008 fixant les modalités d'organisation des concours pour le recrutement des conservateurs territoriaux du patrimoine — `JORFTEXT000024546886`
+- Décret n° 2011-1102 du 12 septembre 2011 modifiant le décret n° 99-770 du 6 septembre 1999 instituant une indemnité différentielle en faveur de certains personnels de direction d'établissements d'enseignement ou de formation relevant du ministre chargé de l'éducation nationale — `JORFTEXT000024556417`
+- Décret n° 2011-1104 du 14 septembre 2011 relatif à la passation et à l'exécution des marchés publics de défense ou de sécurité — `JORFTEXT000024560092`
+- Décret n° 2011-1107 du 14 septembre 2011 modifiant le décret n° 2007-386 du 21 mars 2007 portant création de l'établissement public de coopération scientifique « Université de Lyon » — `JORFTEXT000024563150`
+- Décret n° 2011-1108 du 15 septembre 2011 modifiant le décret n° 2010-1754 du 30 décembre 2010 pris pour l'application de l'article L. 631-24 du code rural et de la pêche maritime dans le secteur des fruits et légumes — `JORFTEXT000024564720`
+- Décret n° 2011-1110 du 16 septembre 2011 fixant le taux de la contribution additionnelle à l'imposition forfaitaire sur les entreprises de réseaux applicable aux stations radioélectriques — `JORFTEXT000024565283`
+- Décret n° 2011-1111 du 16 septembre 2011 relatif au répertoire national des certifications professionnelles et à la Commission nationale de la certification professionnelle — `JORFTEXT000024565306`
+- Décret n° 2011-1112 du 16 septembre 2011 relatif au régime spécial de retraite des clercs et employés de notaires — `JORFTEXT000024565335`
+- Décret n° 2011-1113 du 16 septembre 2011 relatif à l'exonération de cotisations sociales patronales applicable dans les zones de restructuration de la défense — `JORFTEXT000024565431`
+- Décret n° 2011-1114 du 16 septembre 2011 fixant les conditions d'application du chapitre III bis du titre V du code des douanes en y insérant des dispositions relatives aux exigences réglementaires concernant le mesurage des produits pétroliers — `JORFTEXT000024565461`
+- Décret n° 2011-1115 du 16 septembre 2011 relatif aux conditions de désignation des vétérinaires mandatés en application de l'article L. 203-9 du code rural et de la pêche maritime pour l'exercice de missions de certification officielle en matière d'échanges d'animaux vivants, de semences, ovules et embryons — `JORFTEXT000024565470`
+- Décret n° 2011-1116 du 16 septembre 2011 fixant pour l'année 2011 les modalités d'application de l'article L. 361-4 du code rural et de la pêche maritime en vue de favoriser le développement de l'assurance contre certains risques agricoles — `JORFTEXT000024565484`
+- Décret n° 2011-1118 du 19 septembre 2011 modifiant le décret n° 99-487 du 11 juin 1999 relatif aux indemnités susceptibles d'être allouées aux membres de la Commission nationale de l'informatique et des libertés et aux personnes qui lui prêtent leur concours — `JORFTEXT000024572944`
+- Décret n° 2011-1119 du 19 septembre 2011 modifiant le décret n° 2007-255 du 27 février 2007 fixant la liste des titres sécurisés relevant de l'Agence nationale des titres sécurisés — `JORFTEXT000024572988`
+- Décret n° 2011-1120 du 19 septembre 2011 relatif aux agréments des établissements de formation en ostéopathie — `JORFTEXT000024573000`
+- Décret n° 2011-1122 du 19 septembre 2011 modifiant le décret n° 2004-39 du 7 janvier 2004 portant attribution d'une prime d'activité au chef du service et aux membres du corps de l'inspection générale de la jeunesse et des sports — `JORFTEXT000024573119`
+- Décret n° 2011-1126 du 19 septembre 2011 modifiant le décret n° 97-1040 du 13 novembre 1997 créant le Fonds national de promotion et de communication de l'artisanat — `JORFTEXT000024574624`
+- Décret n° 2011-1128 du 19 septembre 2011 portant intégration de l'Institut pratique du journalisme à l'université de technologie en sciences des organisations et de la décision de Paris-Dauphine — `JORFTEXT000024574763`
+- Décret n° 2011-1130 du 20 septembre 2011 portant modification du décret n° 98-941 du 20 octobre 1998 relatif à l'indemnité de polyvalence allouée à certains personnels du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire — `JORFTEXT000024577451`
+- Décret n° 2011-1132 du 20 septembre 2011 modifiant certaines dispositions du code du travail relatives au chèque emploi-service universel et aux services à la personne — `JORFTEXT000024577637`
+- Décret n° 2011-1133 du 20 septembre 2011 modifiant certaines dispositions du code du travail relatives au chèque emploi-service universel et aux services à la personne — `JORFTEXT000024577695`
+- Décret n° 2011-1136 du 20 septembre 2011 portant modification de l'article R. 227-13 du code de l'action sociale et des familles — `JORFTEXT000024577882`
+- Décret n° 2011-1137 du 20 septembre 2011 modifiant le décret n° 2008-228 du 5 mars 2008 relatif à la constatation et à l'apurement des débets des comptables publics et assimilés — `JORFTEXT000024577897`
+- Décret n° 2011-1138 du 20 septembre 2011 relatif à la constatation et à l'apurement des débets des comptables publics chargés du recouvrement des impôts et assimilés — `JORFTEXT000024577907`
+- Décret n° 2011-1129 du 21 septembre 2011 modifiant le décret n° 2007-640 du 30 avril 2007 fixant les conditions et les modalités de règlement des frais occasionnés par les changements de résidence des militaires sur le territoire métropolitain de la France — `JORFTEXT000024577433`
+- Décret n° 2011-1134 du 21 septembre 2011 relatif au régime spécial de retraite du personnel de la Comédie-Française — `JORFTEXT000024577742`
+- Décret n° 2011-1135 du 21 septembre 2011 portant relèvement du taux de cotisation des assurés affiliés au régime spécial de retraite du personnel de la Comédie-Française — `JORFTEXT000024577819`
+- Décret n° 2011-1139 du 21 septembre 2011 portant statut particulier du corps des techniciens supérieurs de la météorologie — `JORFTEXT000024580227`
+- Décret n° 2011-1140 du 21 septembre 2011 portant statut particulier du corps des bibliothécaires assistants spécialisés — `JORFTEXT000024580517`
+- Décret n° 2011-1141 du 21 septembre 2011 modifiant le décret n° 82-1012 du 30 novembre 1982 relatif au Conseil supérieur de la recherche et de la technologie — `JORFTEXT000024580639`
+- Décret n° 2011-1151 du 22 septembre 2011 relatif aux modalités de déclaration des avances en compte courant prévues à l'article L. 423-15 du code de la construction et de l'habitation et des prêts participatifs prévus à l'article L. 423-16 du même code — `JORFTEXT000024583387`
+- Décret n° 2011-1152 du 22 septembre 2011 relatif au brevet de technicien supérieur agricole — `JORFTEXT000024583651`
+- Décret n° 2011-1153 du 22 septembre 2011 relatif au brevet de technicien supérieur agricole — `JORFTEXT000024583665`
+- Décret n° 2011-1160 du 22 septembre 2011 relatif à l'appellation d'origine contrôlée « Côtes du Vivarais » — `JORFTEXT000024583763`
+- Décret n° 2011-1165 du 22 septembre 2011 relatif à l'appellation d'origine contrôlée « Menetou-Salon » — `JORFTEXT000024583824`
+- Décret n° 2011-1169 du 22 septembre 2011 portant création de l'université de Lorraine — `JORFTEXT000024583895`
+- Décret n° 2011-1170 du 23 septembre 2011 relatif au congé de reclassement de certains agents contractuels du ministère de la défense dans le cadre de transferts d'activités — `JORFTEXT000024584223`
+- Décret n° 2011-1171 du 23 septembre 2011 relatif à la rémunération des ouvriers de l'Etat relevant de la direction générale de l'aviation civile et de l'établissement public Météo-France — `JORFTEXT000024584258`
+- Décret n° 2011-1172 du 23 septembre 2011 relatif à l'organisation professionnelle des huissiers de justice — `JORFTEXT000024584321`
+- Décret n° 2011-1173 du 23 septembre 2011 portant diverses dispositions relatives à certaines professions judiciaires et juridiques réglementées — `JORFTEXT000024584361`
+- Décret n° 2011-1174 du 23 septembre 2011 modifiant le décret du 22 juin 1946 approuvant le statut national du personnel des industries électriques et gazières — `JORFTEXT000024584546`
+- Décret n° 2011-1175 du 23 septembre 2011 relatif au classement des emplois en services actifs ou insalubres dans le régime spécial de retraite du personnel des industries électriques et gazières — `JORFTEXT000024584565`
+- Décret n° 2011-1177 du 23 septembre 2011 relatif à l'utilisation confinée d'organismes génétiquement modifiés — `JORFTEXT000024584737`
+- Décret n° 2011-1178 du 23 septembre 2011 relatif à l'appellation d'origine contrôlée « Cheverny » — `JORFTEXT000024597357`
+- Décret n° 2011-1183 du 23 septembre 2011 relatif à l'appellation d'origine contrôlée « Saussignac » — `JORFTEXT000024597422`
+- Décret n° 2011-1186 du 23 septembre 2011 relatif à l'appellation d'origine contrôlée « Bourgueil » — `JORFTEXT000024597461`
+- Décret n° 2011-1191 du 26 septembre 2011 relatif aux conventions conclues en application de l'article L. 351-2 du code de la construction et de l'habitation — `JORFTEXT000024600378`
+- Décret n° 2011-1192 du 26 septembre 2011 relatif à l'immatriculation des mutuelles, des unions et des fédérations — `JORFTEXT000024600453`
+- Décret n° 2011-1193 du 26 septembre 2011 modifiant la composition de la commission prévue à l'article D. 5143-8 du code de la santé publique — `JORFTEXT000024600495`
+- Décret n° 2011-1194 du 26 septembre 2011 relatif aux épreuves facultatives du baccalauréat technologique dans la série techniques de la musique et de la danse — `JORFTEXT000024600550`
+- Décret n° 2011-1195 du 26 septembre 2011 relatif aux épreuves facultatives du baccalauréat technologique dans la série hôtellerie — `JORFTEXT000024600561`
+- Décret n° 2011-1196 du 26 septembre 2011 relatif aux épreuves facultatives du baccalauréat technologique — `JORFTEXT000024600570`
+- Décret n° 2011-1199 du 26 septembre 2011 relatif à l'appellation d'origine contrôlée « Muscat de Mireval » — `JORFTEXT000024600621`
+- Décret n° 2011-1200 du 26 septembre 2011 relatif à l'appellation d'origine contrôlée « Cour-Cheverny » — `JORFTEXT000024600634`
+- Décret n° 2011-1203 du 27 septembre 2011 modifiant la procédure des pénalités financières prévue à l'article L. 162-1-14 du code de la sécurité sociale — `JORFTEXT000024602395`
+- Décret n° 2011-1204 du 27 septembre 2011 modifiant le décret n° 2008-926 du 12 septembre 2008 instituant une prime d'entrée dans les métiers d'enseignement, d'éducation et d'orientation — `JORFTEXT000024602472`
+- Décret n° 2011-1201 du 28 septembre 2011 relatif aux conventions d'utilité sociale « accession » des organismes d'habitations à loyer modéré — `JORFTEXT000024602233`
+- Décret n° 2011-1202 du 28 septembre 2011 relatif au droit affecté au fonds d'indemnisation de la profession d'avoué près les cours d'appel et à la contribution pour l'aide juridique — `JORFTEXT000024602249`
+- Décret n° 2011-1206 du 29 septembre 2011 modifiant l'article L. 6112-2 du code de la santé publique — `JORFTEXT000024611703`
+- Décret n° 2011-1207 du 29 septembre 2011 modifiant le décret n° 64-260 du 14 mars 1964 portant statut des sous-préfets — `JORFTEXT000024611827`
+- Décret n° 2011-1208 du 29 septembre 2011 modifiant le décret n° 64-805 du 29 juillet 1964 fixant les dispositions réglementaires applicables aux préfets — `JORFTEXT000024611874`
+- Décret n° 2011-1209 du 29 septembre 2011 modifiant les dispositions relatives au contrôle de la tarification à l'activité des établissements de santé — `JORFTEXT000024611900`
+- Décret n° 2011-1210 du 29 septembre 2011 relatif au cahier des charges des maisons pour l'autonomie et l'intégration des malades d'Alzheimer — `JORFTEXT000024612056`
+- Décret n° 2011-1211 du 29 septembre 2011 relatif à l'accueil de jour — `JORFTEXT000024612064`
+- Décret n° 2011-1214 du 29 septembre 2011 portant adaptation des dispositions du code de l'urbanisme relatives aux terrains de camping et aux parcs résidentiels de loisirs — `JORFTEXT000024613682`
+- Décret n° 2011-1216 du 29 septembre 2011 modifiant le décret n° 2001-654 du 19 juillet 2001 fixant les conditions et les modalités de règlements des frais occasionnés par les déplacements des personnels des collectivités locales et établissements publics mentionnés à l'article 2 de la loi n° 84-53 du 26 janvier 1984 modifiée portant dispositions relatives à la fonction publique territoriale et abrogeant le décret n° 91-573 du 19 juin 1991 — `JORFTEXT000024613895`
+- Décret n° 2011-1217 du 29 septembre 2011 relatif à l'expérimentation de la facturation individuelle des établissements de santé publics et privés visés aux b et c de l'article L. 162-22-6 du code de la sécurité sociale — `JORFTEXT000024613978`
+- Décret n° 2011-1218 du 29 septembre 2011 relatif aux enseignements du second degré des voies générale et technologique et modifiant le code de l'éducation (partie réglementaire, livre III) — `JORFTEXT000024614043`
+- Décret n° 2011-1219 du 29 septembre 2011 portant modification du décret n° 93-977 du 31 juillet 1993 relatif aux saisies et cessions notifiées aux comptables publics et aux centres de chèques postaux ou de la Caisse nationale d'épargne — `JORFTEXT000024614110`
+- Décret n° 2011-1220 du 29 septembre 2011 relatif au recouvrement des contributions et cotisations sociales dues par les employeurs qui ne sont pas établis en France — `JORFTEXT000024614125`
+- Décret n° 2011-1215 du 30 septembre 2011 relatif aux pouvoirs du ministre chargé de l'énergie en matière d'agrément de plans d'actions d'économies d'énergie et de délivrance de certificats d'économies d'énergie — `JORFTEXT000024613736`
+- Décret n° 2011-1223 du 30 septembre 2011 portant instauration du régime de la police d'Etat dans la commune de Marck (Pas-de-Calais) — `JORFTEXT000024614614`
+- Décret n° 2011-1224 du 30 septembre 2011 portant instauration du régime de la police d'Etat dans les communes de Cabriès et Septèmes-les-Vallons (Bouches-du-Rhône) — `JORFTEXT000024614619`
+- Décret n° 2011-1225 du 30 septembre 2011 portant suppression du régime de la police d'Etat dans la commune de Libourne (Gironde) — `JORFTEXT000024614624`
+- Décret n° 2011-1226 du 30 septembre 2011 portant suppression du régime de la police d'Etat dans la commune de Montbrison (Loire) — `JORFTEXT000024614629`
+- Décret n° 2011-1227 du 30 septembre 2011 relatif à la qualité nutritionnelle des repas servis dans le cadre de la restauration scolaire — `JORFTEXT000024614716`
+- Décret n° 2011-1228 du 30 septembre 2011 relatif à la commission d'établissement de l'Etablissement public du palais de la Découverte et de la Cité des sciences et de l'industrie — `JORFTEXT000024614774`
+- Décret n° 2011-1229 du 30 septembre 2011 relatif à la déconcentration de certaines opérations de gestion des personnels de recherche et de formation relevant du ministre chargé de l'enseignement supérieur et de la recherche en fonctions dans l'Etablissement public du palais de la Découverte et de la Cité des sciences et de l'industrie — `JORFTEXT000024614790`
+- Décret n° 2011-1230 du 3 octobre 2011 relatif à la formation professionnelle continue de certaines professions judiciaires ou juridiques réglementées — `JORFTEXT000024628930`
+- Décret n° 2011-1232 du 3 octobre 2011 relatif aux modalités de détermination, de répartition et de reversement du produit de la cotisation sur la valeur ajoutée des entreprises aux collectivités territoriales — `JORFTEXT000024629009`
+- Décret n° 2011-1234 du 4 octobre 2011 modifiant plusieurs décrets fixant les indices de solde applicables à certains militaires — `JORFTEXT000024631741`
+- Décret n° 2011-1235 du 4 octobre 2011 fixant les indices de solde applicables au corps militaire des ingénieurs de l'armement, aux corps d'officiers de l'armement et au corps des ingénieurs militaires d'infrastructure de la défense — `JORFTEXT000024631765`
+- Décret n° 2011-1236 du 4 octobre 2011 modifiant les dispositions de la partie réglementaire du code de l'environnement relatives à l'établissement des listes d'aptitude aux fonctions de commissaire enquêteur — `JORFTEXT000024631794`
+- Décret n° 2011-1237 du 4 octobre 2011 portant modification du décret n° 2006-1139 du 12 septembre 2006 sur le fonds de solidarité pour le développement — `JORFTEXT000024631923`
+- Décret n° 2011-1238 du 4 octobre 2011 pris en application du cinquième alinéa du III de l'article 1586 octies du code général des impôts relatif aux modalités de répartition de la valeur ajoutée pour le calcul de la cotisation sur la valeur ajoutée des entreprises ayant pour activité la production d'électricité d'origine photovoltaïque ou éolienne — `JORFTEXT000024631940`
+- Décret n° 2011-1239 du 4 octobre 2011 relatif à la gestion de la qualité des eaux de baignade — `JORFTEXT000024631957`
+- Décret n° 2011-1240 du 4 octobre 2011 modifiant le décret n° 90-94 du 25 janvier 1990 pris pour l'application des articles 3 et 13 du décret du 9 janvier 1852 modifié sur l'exercice de la pêche maritime — `JORFTEXT000024632135`
+- Décret n° 2011-1241 du 5 octobre 2011 relatif à l'exécution de travaux à proximité de certains ouvrages souterrains, aériens ou subaquatiques de transport ou de distribution — `JORFTEXT000024642532`
+- Décret n° 2011-1242 du 5 octobre 2011 modifiant le décret n° 2008-680 du 9 juillet 2008 portant organisation de l'administration centrale du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire — `JORFTEXT000024642604`
+- Décret n° 2011-1244 du 5 octobre 2011 relatif aux conditions dans lesquelles certaines personnes peuvent réaliser des actes de médecine et de chirurgie vétérinaires — `JORFTEXT000024642897`
+- Décret n° 2011-1245 du 5 octobre 2011 relatif à l'extension du bénéfice du maintien du demi-traitement à l'expiration des droits statutaires à congé de maladie, de longue maladie ou de longue durée des agents de la fonction publique de l'Etat, de la fonction publique territoriale et de la fonction publique hospitalière — `JORFTEXT000024642938`
+- Décret n° 2011-1248 du 6 octobre 2011 relatif aux barèmes de la taxe de séjour applicable aux hôtels de tourisme, aux résidences de tourisme, aux terrains de camping et de caravanage et aux villages de vacances classés cinq étoiles — `JORFTEXT000024645260`
+- Décret n° 2011-1249 du 6 octobre 2011 modifiant l'article 23 du statut national du personnel des industries électriques et gazières — `JORFTEXT000024645370`
+- Décret n° 2011-1250 du 7 octobre 2011 modifiant le décret n° 2001-963 du 23 octobre 2001 modifié relatif au fonds d'indemnisation des victimes de l'amiante — `JORFTEXT000024645376`
+- Décret n° 2011-1251 du 7 octobre 2011 relatif à l'agrément des conservatoires régionaux d'espaces naturels — `JORFTEXT000024645717`
+- Décret n° 2011-1252 du 7 octobre 2011 portant statut particulier des secrétaires administratifs relevant du ministère de la justice — `JORFTEXT000024645741`
+- Décret n° 2011-1253 du 7 octobre 2011 modifiant le régime des matériels de guerre, armes et munitions — `JORFTEXT000024645787`
+- Décret n° 2011-1254 du 7 octobre 2011 relatif aux recommandations d'investissement portant sur les actifs non financiers admis à la négociation sur un marché réglementé d'instruments financiers — `JORFTEXT000024645853`
+- Décret n° 2011-1255 du 7 octobre 2011 relatif aux comptes et plans d'épargne-logement en Nouvelle-Calédonie et en Polynésie française — `JORFTEXT000024645865`
+- Décret n° 2011-1256 du 7 octobre 2011 portant dispositions spécifiques à certaines spécialités du brevet de technicien supérieur pour les sessions d'examen 2013 à 2015 — `JORFTEXT000024645925`
+- Décret n° 2011-1261 du 7 octobre 2011 relatif à l'appellation d'origine contrôlée « Buzet » — `JORFTEXT000024655890`
+- Décret n° 2011-1257 du 10 octobre 2011 relatif aux programmes d'actions à mettre en œuvre en vue de la protection des eaux contre la pollution par les nitrates d'origine agricole — `JORFTEXT000024655612`
+- Décret n° 2011-1264 du 10 octobre 2011 modifiant le décret n° 2011-388 du 13 avril 2011 fixant les indices de solde applicables aux corps militaires de la gendarmerie nationale — `JORFTEXT000024659074`
+- Décret n° 2011-1263 du 11 octobre 2011 abrogeant le décret n° 2011-885 du 27 juillet 2011 instituant le commissaire au Forum mondial de l'eau — `JORFTEXT000024658986`
+- Décret n° 2011-1265 du 11 octobre 2011 relatif au niveau de connaissance de la langue française requis des postulants à la nationalité française au titre des articles 21-2 et 21-24 du code civil et à ses modalités d'évaluation — `JORFTEXT000024659084`
+- Décret n° 2011-1269 du 11 octobre 2011 portant création du parc naturel marin du golfe du Lion — `JORFTEXT000024662974`
+- Décret n° 2011-1270 du 11 octobre 2011 relatif aux greffiers des tribunaux de commerce salariés — `JORFTEXT000024662992`
+- Décret n° 2011-1274 du 11 octobre 2011 portant modification du décret n° 2005-119 du 14 février 2005 relatif au statut du corps des instituteurs de la fonction publique de l'Etat recrutés à Mayotte et fixant des modalités temporaires d'accès à ce corps — `JORFTEXT000024663130`
+- Décret n° 2011-1277 du 11 octobre 2011 relatif à l'appellation d'origine contrôlée « Montravel » — `JORFTEXT000024663188`
+- Décret n° 2011-1278 du 11 octobre 2011 relatif à l'appréciation de l'activité professionnelle pour le bénéfice de certaines prestations familiales et à l'assurance vieillesse du parent au foyer — `JORFTEXT000024663223`
+- Décret n° 2011-1271 du 12 octobre 2011 relatif à la participation des citoyens au fonctionnement de la justice pénale — `JORFTEXT000024663009`
+- Décret n° 2011-1290 du 12 octobre 2011 modifiant le décret n° 2005-1441 du 22 novembre 2005 relatif aux soins du service de santé des armées — `JORFTEXT000024665751`
+- Décret n° 2011-1297 du 12 octobre 2011 relatif à l'appellation d'origine contrôlée "Mazoyères-Chambertin" — `JORFTEXT000024665977`
+- Décret n° 2011-1298 du 12 octobre 2011 relatif à l'appellation d'origine contrôlée "Puligny-Montrachet" — `JORFTEXT000024665988`
+- Décret n° 2011-1291 du 13 octobre 2011 modifiant le décret n° 2010-1679 du 29 décembre 2010 pris pour l'application de l'article 108 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `JORFTEXT000024665898`
+- Décret n° 2011-1301 du 13 octobre 2011 modifiant le décret n° 99-614 du 8 juillet 1999 relatif à l'attribution de la nouvelle bonification indiciaire aux militaires occupant certains emplois au bataillon des marins-pompiers de Marseille — `JORFTEXT000024667905`
+- Décret n° 2011-1302 du 14 octobre 2011 portant modification de certaines dispositions relatives aux procédures de recouvrement mises en œuvre par la direction générale des finances publiques — `JORFTEXT000024667959`
+- Décret n° 2011-1303 du 14 octobre 2011 portant modification de certaines dispositions relatives aux procédures de recouvrement mises en œuvre par la direction générale des finances publiques — `JORFTEXT000024668028`
+- Décret n° 2011-1304 du 14 octobre 2011 relatif aux chambres funéraires, aux véhicules de transport de corps et aux crématoriums — `JORFTEXT000024668673`
+- Décret n° 2011-1305 du 14 octobre 2011 relatif aux modalités d'attribution et de calcul des bourses nationales de collège et au retrait des demandes de bourses nationales d'études du second degré de lycée à Mayotte — `JORFTEXT000024668709`
+- Décret n° 2011-1308 du 14 octobre 2011 remplaçant les références aux articles 21 et 21-1 de la loi n° 2003-239 du 18 mars 2003 pour la sécurité intérieure par les références aux dispositions correspondantes des articles 230-6 et suivants du code de procédure pénale — `JORFTEXT000024679711`
+- Décret du 17 octobre 2011 portant création de la métropole dénommée « Métropole Nice Côte d'Azur » — `JORFTEXT000024679767`
+- Décret n° 2011-1309 du 17 octobre 2011 relatif aux conditions d'accès aux fonctions de notaire — `JORFTEXT000024682748`
+- Décret n° 2011-1310 du 17 octobre 2011 relatif à l'habilitation d'organismes accueillant des personnes condamnées à la peine de travail d'intérêt général — `JORFTEXT000024682756`
+- Décret n° 2011-1311 du 17 octobre 2011 relatif aux autorités administratives et judiciaires avec lesquelles les personnes détenues peuvent correspondre sous pli fermé — `JORFTEXT000024682775`
+- Décret n° 2011-1314 du 17 octobre 2011 relatif à la prise en charge des frais de santé par l'aide médicale de l'Etat ainsi qu'au droit au service des prestations — `JORFTEXT000024682885`
+- Décret n° 2011-1315 du 17 octobre 2011 révisant et complétant les tableaux des maladies professionnelles annexés au livre IV du code de la sécurité sociale — `JORFTEXT000024682904`
+- Décret n° 2011-1316 du 17 octobre 2011 modifiant les dispositions réglementaires du chapitre IV du titre Ier du livre IX du code de l'éducation — `JORFTEXT000024682944`
+- Décret n° 2011-1317 du 17 octobre 2011 portant statut particulier du corps interministériel des attachés d'administration de l'Etat — `JORFTEXT000024683056`
+- Décret n° 2011-1318 du 17 octobre 2011 modifiant le décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics — `JORFTEXT000024683147`
+- Décret n° 2011-1319 du 18 octobre 2011 relatif à l'exercice de l'activité fiduciaire des avocats — `JORFTEXT000024685796`
+- Décret n° 2011-1325 du 18 octobre 2011 fixant les conditions de délivrance, de renouvellement, de suspension et de retrait des agréments des entreprises et des certificats individuels pour la mise en vente, la distribution à titre gratuit, l'application et le conseil à l'utilisation des produits phytopharmaceutiques — `JORFTEXT000024686203`
+- Décret n° 2011-1326 du 18 octobre 2011 modifiant le décret n° 2010-1441 du 22 novembre 2010 relatif à l'appellation d'origine contrôlée « Champagne » — `JORFTEXT000024686260`
+- Décret n° 2011-1329 du 20 octobre 2011 relatif à l'enseignement militaire supérieur au sein du service d'infrastructure de la défense et modifiant le code de la défense (partie réglementaire) — `JORFTEXT000024695175`
+- Décret n° 2011-1331 du 20 octobre 2011 relatif à l'appellation d'origine contrôlée « Clos Saint-Denis » — `JORFTEXT000024695478`
+- Décret n° 2011-1335 du 20 octobre 2011 relatif à l'appellation d'origine contrôlée « Saint-Georges-Saint-Emilion » — `JORFTEXT000024695529`
+- Décret n° 2011-1340 du 24 octobre 2011 modifiant le décret n° 2005-1095 du 1er septembre 2005 relatif à l'évaluation des personnels de direction des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 modifiée portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000024713235`
+- Décret n° 2011-1346 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Echezeaux » — `JORFTEXT000024713488`
+- Décret n° 2011-1347 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Marcillac » — `JORFTEXT000024713499`
+- Décret n° 2011-1348 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Marsannay » — `JORFTEXT000024713512`
+- Décret n° 2011-1349 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Romanée-Saint-Vivant » — `JORFTEXT000024713525`
+- Décret n° 2011-1352 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Coteaux du Vendômois » — `JORFTEXT000024713563`
+- Décret n° 2011-1354 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Lalande-de-Pomerol » — `JORFTEXT000024713589`
+- Décret n° 2011-1355 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Monbazillac » — `JORFTEXT000024713602`
+- Décret n° 2011-1364 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Clairette de Bellegarde » — `JORFTEXT000024718018`
+- Décret n° 2011-1366 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Tursan » — `JORFTEXT000024718044`
+- Décret n° 2011-1367 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Cahors » — `JORFTEXT000024718053`
+- Décret n° 2011-1369 du 24 octobre 2011 relatif à l'appellation d'origine contrôlée « Aloxe-Corton » — `JORFTEXT000024718076`
+- Décret n° 2011-1357 du 25 octobre 2011 modifiant l'annexe au décret n° 2003-561 du 23 juin 2003 portant répartition des communes pour les besoins du recensement de la population — `JORFTEXT000024717708`
+- Décret n° 2011-1358 du 25 octobre 2011 relatif à l'expérience professionnelle des maîtres d'apprentissage — `JORFTEXT000024717801`
+- Décret n° 2011-1359 du 25 octobre 2011 portant création d'un traitement de données à caractère personnel relatif au contrôle à titre expérimental des congés de maladie des fonctionnaires hospitaliers et territoriaux — `JORFTEXT000024717811`
+- Décret n° 2011-1373 du 25 octobre 2011 modifiant l'ordonnance n° 45-2675 du 2 novembre 1945 relative à la définition des appellations d'origine contrôlées des vins d'Alsace et homologuant les cahiers des charges des appellations d'origine contrôlées « Alsace » ou « Vin d'Alsace » et « Crémant d'Alsace » et des cinquante et une appellations « Alsace grand cru » — `JORFTEXT000024720611`
+- Décret n° 2011-1380 du 25 octobre 2011 relatif à l'appellation d'origine contrôlée « Corton-Charlemagne » — `JORFTEXT000024720699`
+- Décret n° 2011-1381 du 25 octobre 2011 relatif à l'appellation d'origine contrôlée « Gevrey-Chambertin » — `JORFTEXT000024720711`
+- Décret n° 2011-1382 du 25 octobre 2011 relatif à l'appellation d'origine contrôlée « Romanée-Conti » — `JORFTEXT000024720724`
+- Décret n° 2011-1383 du 25 octobre 2011 relatif à l'appellation d'origine contrôlée « Grands-Echezeaux » — `JORFTEXT000024720736`
+- Décret n° 2011-1384 du 25 octobre 2011 relatif à l'appellation d'origine contrôlée « Clos des Lambrays » — `JORFTEXT000024720748`
+- Décret n° 2011-1387 du 25 octobre 2011 relatif aux obligations déclaratives de la personne tierce à l'employeur mentionnée à l'article L. 242-1-4 du code de la sécurité sociale — `JORFTEXT000024725354`
+- Décret n° 2011-1389 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Clairette du Languedoc » — `JORFTEXT000024725421`
+- Décret n° 2011-1390 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Corton » — `JORFTEXT000024725433`
+- Décret n° 2011-1392 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Chapelle-Chambertin » — `JORFTEXT000024725458`
+- Décret n° 2011-1393 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Chambertin-Clos de Bèze » — `JORFTEXT000024725470`
+- Décret n° 2011-1394 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Chambertin » — `JORFTEXT000024725482`
+- Décret n° 2011-1395 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Mazis-Chambertin » — `JORFTEXT000024725494`
+- Décret n° 2011-1396 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « La Romanée » — `JORFTEXT000024725506`
+- Décret n° 2011-1397 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « La Tâche » — `JORFTEXT000024725518`
+- Décret n° 2011-1401 du 26 octobre 2011 relatif à l'appellation d'origine contrôlée « Rosette » — `JORFTEXT000024725565`
+- Décret n° 2011-1371 du 27 octobre 2011 relatif à l'Institut national de l'information géographique et forestière (IGN) — `JORFTEXT000024720351`
+- Décret n° 2011-1386 du 27 octobre 2011 relatif à la participation des mutuelles, institutions de prévoyance et entreprises régies par le code des assurances à la protection complémentaire en matière de santé — `JORFTEXT000024725301`
+- Décret n° 2011-1388 du 28 octobre 2011 modifiant le décret n° 2006-1267 du 16 octobre 2006 instituant un Conseil de l'immobilier de l'Etat — `JORFTEXT000024725365`
+- Décret n° 2011-1403 du 28 octobre 2011 modifiant le décret n° 2011-554 du 20 mai 2011 pris pour l'application de l'article 4-1 de la loi n° 2000-108 du 10 février 2000 relatif au décompte des droits d'accès régulé à l'électricité nucléaire historique des actionnaires des sociétés de capitaux agréées qui ont pour activité l'acquisition de contrats d'approvisionnement à long terme d'électricité, mentionnées à l'article 238 bis HV du code général des impôts — `JORFTEXT000024725607`
+- Décret n° 2011-1405 du 28 octobre 2011 portant création d'un comité d'hygiène, de sécurité et des conditions de travail des maisons d'éducation de la Légion d'honneur — `JORFTEXT000024726015`
+- Décret n° 2011-1406 du 28 octobre 2011 modifiant le décret n° 2008-633 du 27 juin 2008 relatif à l'organisation déconcentrée de la direction centrale de la sécurité publique — `JORFTEXT000024726038`
+- Décret n° 2011-1410 du 31 octobre 2011 modifiant le décret n° 93-34 du 11 janvier 1993 portant statut particulier des corps de fonctionnaires de l'Office français de protection des réfugiés et apatrides — `JORFTEXT000024737943`
+- Décret n° 2011-1411 du 31 octobre 2011 relatif au stockage géologique de dioxyde de carbone afin de lutter contre le réchauffement climatique — `JORFTEXT000024738062`
+- Décret n° 2011-1412 du 31 octobre 2011 modifiant le décret n° 96-342 du 22 avril 1996 relatif à l'attribution de la médaille d'honneur de la police nationale — `JORFTEXT000024738114`
+- Décret n° 2011-1413 du 31 octobre 2011 relatif au recrutement des conjoints de militaires de la gendarmerie nationale dont le décès est imputable au service et des partenaires liés à ces personnels par un pacte civil de solidarité — `JORFTEXT000024738119`
+- Décret n° 2011-1414 du 31 octobre 2011 relatif à la composition du groupe spécial de négociation et du comité d'entreprise européen — `JORFTEXT000024738201`
+- Décret n° 2011-1418 du 31 octobre 2011 modifiant les règles de représentation des engagements réglementés des organismes d'assurance — `JORFTEXT000024742102`
+- Décret n° 2011-1419 du 31 octobre 2011 portant modification du décret n° 67-1169 du 22 décembre 1967 modifié relatif au régime d'assurance vieillesse complémentaire des agents généraux d'assurance et du décret n° 2003-1273 du 26 décembre 2003 relatif au régime d'assurance invalidité-décès des agents généraux d'assurance — `JORFTEXT000024742187`
+- Décret n° 2011-1420 du 31 octobre 2011 portant application de l'article R. 1432-68 du code de la santé publique — `JORFTEXT000024742217`
+- Décret n° 2011-1421 du 2 novembre 2011 instituant à titre exceptionnel une allocation transitoire de solidarité pour certains demandeurs d'emploi — `JORFTEXT000024742239`
+- Décret n° 2011-1425 du 2 novembre 2011 portant application de l'article 413-7 du code pénal et relatif à la protection du potentiel scientifique et technique de la nation — `JORFTEXT000024749915`
+- Décret n° 2011-1427 du 2 novembre 2011 relatif aux conventions de délégation de mise en œuvre des décisions de gestion pouvant être conclues par un organisme collecteur paritaire agréé des fonds de la formation professionnelle continue — `JORFTEXT000024750044`
+- Décret n° 2011-1429 du 3 novembre 2011 relatif aux bénéfices de campagne accordés au titre des opérations qualifiées d'opérations extérieures — `JORFTEXT000024752716`
+- Décret n° 2011-1430 du 3 novembre 2011 portant classement du parc naturel régional de la haute vallée de Chevreuse (région Ile-de-France) — `JORFTEXT000024752730`
+- Décret n° 2011-1431 du 3 novembre 2011 portant modification du code de procédure pénale (partie réglementaire : Décrets simples) pris pour l'application de l'article 706-102-6 de ce code relatif à la captation des données informatiques — `JORFTEXT000024752774`
+- Décret n° 2011-1432 du 3 novembre 2011 modifiant les articles D. 4364-2, D. 4364-3 et D. 4364-6 du code de la santé publique — `JORFTEXT000024752836`
+- Décret n° 2011-1438 du 3 novembre 2011 relatif à l'appellation d'origine contrôlée « Musigny » — `JORFTEXT000024752938`
+- Décret n° 2011-1439 du 3 novembre 2011 relatif à l'appellation d'origine contrôlée « Entraygues -Le Fel » — `JORFTEXT000024752951`
+- Décret n° 2011-1440 du 3 novembre 2011 relatif à l'appellation d'origine contrôlée « Estaing » — `JORFTEXT000024752960`
+- Décret n° 2011-1442 du 3 novembre 2011 relatif à l'appellation d'origine contrôlée « Charmes-Chambertin » — `JORFTEXT000024752982`
+- Décret n° 2011-1443 du 3 novembre 2011 relatif à l'appellation d'origine contrôlée « Griotte-Chambertin » — `JORFTEXT000024752993`
+- Décret n° 2011-1445 du 3 novembre 2011 modifiant le décret n° 2005-1228 du 29 septembre 2005 relatif à l'organisation des carrières des fonctionnaires de catégorie C — `JORFTEXT000024753026`
+- Décret n° 2011-1451 du 4 novembre 2011 relatif à l'appellation d'origine contrôlée « Clos de la Roche » — `JORFTEXT000024765255`
+- Décret n° 2011-1452 du 4 novembre 2011 relatif à l'appellation d'origine contrôlée « Latricières-Chambertin » — `JORFTEXT000024765267`
+- Décret n° 2011-1455 du 4 novembre 2011 relatif à l'appellation d'origine contrôlée « Saint-Sardos » — `JORFTEXT000024765300`
+- Décret n° 2011-1456 du 4 novembre 2011 relatif à l'appellation d'origine contrôlée « Vougeot » — `JORFTEXT000024765309`
+- Décret n° 2011-1447 du 7 novembre 2011 portant création d'un traitement automatisé de données à caractère personnel dénommé « application des peines, probation et insertion » (APPI) — `JORFTEXT000024765126`
+- Décret n° 2011-1448 du 7 novembre 2011 relatif à la vigilance exercée sur les produits de santé mentionnés aux 18° et 19° de l'article L. 5311-1 du code de la santé publique — `JORFTEXT000024765163`
+- Décret n° 2011-1449 du 7 novembre 2011 portant sur l'alimentation et la gestion du plan d'épargne pour la retraite collectif et l'information des bénéficiaires — `JORFTEXT000024765181`
+- Décret n° 2011-1450 du 7 novembre 2011 portant sur l'information des bénéficiaires de la participation financière et la sécurité de leurs avoirs — `JORFTEXT000024765208`
+- Décret n° 2011-1457 du 7 novembre 2011 relatif à l'autorisation d'exercer l'activité d'achat d'électricité pour revente et à l'autorisation de fourniture de gaz — `JORFTEXT000024765439`
+- Décret n° 2011-1460 du 7 novembre 2011 modifiant les dispositions du code de l'environnement fixant les modalités du contrôle périodique de certaines catégories d'installations classées soumises à déclaration et modifiant le décret n° 2009-835 du 6 juillet 2009 relatif au premier contrôle périodique de certaines catégories d'installations classées soumises à déclaration — `JORFTEXT000024767871`
+- Décret n° 2011-1461 du 7 novembre 2011 relatif à l'évacuation des personnes handicapées des lieux de travail en cas d'incendie — `JORFTEXT000024768061`
+- Décret n° 2011-1462 du 7 novembre 2011 relatif à la représentation des élèves et étudiants dans les instances consultatives de l'enseignement agricole — `JORFTEXT000024768100`
+- Décret n° 2011-1464 du 7 novembre 2011 relatif à l'appellation d'origine contrôlée « La Grande Rue » — `JORFTEXT000024768129`
+- Décret n° 2011-1465 du 7 novembre 2011 relatif à l'appellation d'origine contrôlée « Ruchottes-Chambertin » — `JORFTEXT000024768141`
+- Décret n° 2011-1458 du 8 novembre 2011 relatif aux attributions du secrétaire d'Etat auprès du ministre d'Etat, ministre des affaires étrangères et européennes, chargé des Français de l'étranger — `JORFTEXT000024767851`
+- Décret n° 2011-1459 du 8 novembre 2011 portant attribution du bénéfice de la campagne double aux militaires en opération en Afghanistan — `JORFTEXT000024767859`
+- Décret n° 2011-1469 du 8 novembre 2011 modifiant l'indemnisation des huissiers de justice au titre de leur assistance aux audiences pénales — `JORFTEXT000024771975`
+- Décret n° 2011-1470 du 8 novembre 2011 relatif à l'assistance du greffier en chef en matière de vérification des comptes de tutelle par un huissier de justice — `JORFTEXT000024771986`
+- Décret n° 2011-1471 du 8 novembre 2011 relatif au comité interministériel de coordination de la santé — `JORFTEXT000024772003`
+- Décret n° 2011-1474 du 8 novembre 2011 relatif à la participation des collectivités territoriales et de leurs établissements publics au financement de la protection sociale complémentaire de leurs agents en matière de santé — `JORFTEXT000024772150`
+- Décret n° 2011-1477 du 8 novembre 2011 relatif à la condition d'aptitude professionnelle des opérateurs de vente de voyages et de séjours — `JORFTEXT000024772432`
+- Décret n° 2011-1481 du 8 novembre 2011 relatif à certaines modalités de détermination de l'assiette des cotisations sociales des entrepreneurs individuels à responsabilité limitée et pris en application des articles L. 131-6-3 du code de la sécurité sociale et L. 731-14-1 du code rural et de la pêche maritime — `JORFTEXT000024772559`
+- Décret n° 2011-1466 du 9 novembre 2011 modifiant le décret n° 56-371 du 11 avril 1956 portant création d'une croix de la Valeur militaire — `JORFTEXT000024771585`
+- Décret n° 2011-1472 du 9 novembre 2011 fixant des modalités exceptionnelles de recrutement de greffiers des services judiciaires — `JORFTEXT000024772019`
+- Décret n° 2011-1473 du 9 novembre 2011 relatif aux formalités de communication en matière de droit des sociétés — `JORFTEXT000024772037`
+- Décret n° 2011-1475 du 9 novembre 2011 portant diverses mesures réglementaires de transposition de la directive 2006/126/CE relative au permis de conduire — `JORFTEXT000024772215`
+- Décret n° 2011-1476 du 9 novembre 2011 relatif à l'agrément des armuriers — `JORFTEXT000024772276`
+- Décret n° 2011-1480 du 9 novembre 2011 relatif aux équipements de travail et aux équipements de protection individuelle — `JORFTEXT000024772526`
+- Décret n° 2011-1485 du 9 novembre 2011 relatif aux obligations d'assurance générale des navires — `JORFTEXT000024772858`
+- Décret n° 2011-1486 du 9 novembre 2011 portant attributions et organisation de l'Observatoire de la santé des vétérans — `JORFTEXT000024777847`
+- Décret n° 2011-1487 du 9 novembre 2011 relatif à la mise à disposition des ouvriers des parcs et ateliers du ministère de l'écologie, du développement durable, des transports et du logement — `JORFTEXT000024777928`
+- Décret n° 2011-1489 du 9 novembre 2011 portant création de la médaille d'honneur des services judiciaires — `JORFTEXT000024777992`
+- Décret n° 2011-1490 du 9 novembre 2011 relatif au traitement automatisé de données à caractère personnel relatives aux étrangers sollicitant la délivrance d'un visa — `JORFTEXT000024778019`
+- Décret n° 2011-1491 du 9 novembre 2011 modifiant les articles R. 4131-2 et R. 4141-2 du code de la santé publique — `JORFTEXT000024778080`
+- Décret n° 2011-1492 du 9 novembre 2011 relatif à l'appellation d'origine contrôlée « Bourgogne mousseux » — `JORFTEXT000024778107`
+- Décret n° 2011-1493 du 9 novembre 2011 relatif à l'appellation d'origine contrôlée « Chevalier-Montrachet » — `JORFTEXT000024778120`
+- Décret n° 2011-1496 du 9 novembre 2011 relatif à l'appellation d'origine contrôlée « Bouzeron » — `JORFTEXT000024778158`
+- Décret n° 2011-1497 du 9 novembre 2011 relatif à l'appellation d'origine contrôlée « Givry » — `JORFTEXT000024778171`
+- Décret n° 2011-1502 du 9 novembre 2011 portant création de la réserve naturelle nationale des marais du Vigueirat (Bouches-du-Rhône) — `JORFTEXT000024795854`
+- Décret n° 2011-1488 du 10 novembre 2011 relatif à la prorogation et à la réduction de la durée des mandats de certaines instances représentatives du personnel de l'Institut géographique national — `JORFTEXT000024777942`
+- Décret n° 2011-1499 du 10 novembre 2011 pris en application de la loi n° 2011-590 du 26 mai 2011 relative au prix du livre numérique — `JORFTEXT000024778333`
+- Décret n° 2011-1500 du 10 novembre 2011 relatif au régime complémentaire de retraite du personnel navigant professionnel de l'aviation civile et modifiant le code de l'aviation civile — `JORFTEXT000024778955`
+- Décret n° 2011-1501 du 10 novembre 2011 relatif à l'exercice des poursuites par les agents de la direction générale des finances publiques pour le recouvrement des créances publiques — `JORFTEXT000024779104`
+- Décret n° 2011-1510 du 10 novembre 2011 relatif à l'appellation d'origine contrôlée « Pommard » — `JORFTEXT000024796207`
+- Décret n° 2011-1503 du 14 novembre 2011 relatif à l'organisation administrative et financière de l'Office national d'information sur les enseignements et les professions — `JORFTEXT000024796016`
+- Décret n° 2011-1511 du 14 novembre 2011 modifiant le décret n° 2002-1105 du 30 août 2002 relatif à l'indemnité forfaitaire représentative de sujétions et de travaux supplémentaires attribuée aux personnels des corps de conseillers techniques de service social des administrations de l'Etat et d'assistants de service social des administrations de l'Etat — `JORFTEXT000024796318`
+- Décret n° 2011-1517 du 14 novembre 2011 relatif aux modalités de détachement de militaires auprès d'entreprises liées au ministère de la défense dans le cadre d'un transfert d'activités — `JORFTEXT000024799229`
+- Décret n° 2011-1519 du 14 novembre 2011 relatif aux modalités du recrutement de magistrats prévu par l'article 21-1 de l'ordonnance n° 58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature — `JORFTEXT000024799321`
+- Décret n° 2011-1521 du 14 novembre 2011 modifiant le décret n° 2009-63 du 16 janvier 2009 portant statut particulier du corps des ingénieurs des mines — `JORFTEXT000024799396`
+- Décret n° 2011-1522 du 14 novembre 2011 fixant des modalités exceptionnelles de nomination dans le corps de l'inspection générale des finances — `JORFTEXT000024799519`
+- Décret n° 2011-1523 du 14 novembre 2011 modifiant le décret n° 2009-64 du 16 janvier 2009 relatif au Conseil général de l'industrie, de l'énergie et des technologies — `JORFTEXT000024799530`
+- Décret n° 2011-1530 du 14 novembre 2011 relatif à l'appellation d'origine contrôlée « Montagny » — `JORFTEXT000024799673`
+- Décret n° 2011-1531 du 14 novembre 2011 relatif à l'appellation d'origine contrôlée « Montrachet » — `JORFTEXT000024799686`
+- Décret n° 2011-1534 du 14 novembre 2011 relatif à l'appellation d'origine contrôlée « Richebourg » — `JORFTEXT000024799720`
+- Décret n° 2011-1545 du 14 novembre 2011 relatif à l'appellation d'origine contrôlée « Chambolle-Musigny » — `JORFTEXT000024805047`
+- Décret n° 2011-1518 du 15 novembre 2011 relatif à la prorogation du mandat des membres du Conseil national du bruit — `JORFTEXT000024799274`
+- Décret n° 2011-1541 du 15 novembre 2011 pris pour l'application à la profession de greffier de tribunal de commerce de la loi du 31 décembre 1990 relative à l'exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé — `JORFTEXT000024804868`
+- Décret n° 2011-1542 du 15 novembre 2011 modifiant le décret n° 2010-735 du 29 juin 2010 relatif au contrat d'engagement de service public durant les études médicales — `JORFTEXT000024804941`
+- Décret n° 2011-1550 du 15 novembre 2011 modifiant l'article 70-1 du décret n° 2003-425 du 9 mai 2003 relatif à la sécurité des transports publics guidés — `JORFTEXT000024805323`
+- Décret n° 2011-1551 du 15 novembre 2011 portant diverses dispositions relatives à la fonction publique des communes et des groupements de communes de la Polynésie française ainsi que de leurs établissements publics administratifs — `JORFTEXT000024805334`
+- Décret n° 2011-1552 du 15 novembre 2011 portant dispositions applicables aux agents contractuels des communes et des groupements de communes de la Polynésie française ainsi que de leurs établissements publics administratifs — `JORFTEXT000024805508`
+- Décret n° 2011-1558 du 15 novembre 2011 relatif à l'appellation d'origine contrôlée « Gaillac premières côtes » — `JORFTEXT000024810279`
+- Décret n° 2011-1537 du 16 novembre 2011 relatif à la gestion patrimoniale des matières nucléaires nécessaires à la défense — `JORFTEXT000024804663`
+- Décret n° 2011-1538 du 16 novembre 2011 modifiant le décret n° 2011-836 du 13 juillet 2011 relatif aux attributions déléguées au secrétaire d'Etat auprès du ministre de la défense et des anciens combattants — `JORFTEXT000024804695`
+- Décret n° 2011-1549 du 16 novembre 2011 modifiant le décret n° 2010-1455 du 25 novembre 2010 relatif aux attributions du ministre des solidarités et de la cohésion sociale — `JORFTEXT000024805302`
+- Décret n° 2011-1553 du 16 novembre 2011 modifiant le décret n° 2008-933 du 12 septembre 2008 portant statut particulier des praticiens des armées — `JORFTEXT000024809969`
+- Décret n° 2011-1566 du 16 novembre 2011 relatif à l'appellation d'origine contrôlée « Béa du Roussillon » — `JORFTEXT000024813814`
+- Décret n° 2011-1567 du 16 novembre 2011 relatif à l'appellation d'origine contrôlée « Châteauneuf-du-Pape » — `JORFTEXT000024813822`
+- Décret n° 2011-1571 du 16 novembre 2011 relatif à l'appellation d'origine contrôlée « Tavel » — `JORFTEXT000024813870`
+- Décret n° 2011-1555 du 17 novembre 2011 modifiant le décret n° 2011-905 du 29 juillet 2011 relatif à l'organisation et au fonctionnement des services du Défenseur des droits — `JORFTEXT000024810084`
+- Décret n° 2011-1563 du 17 novembre 2011 modifiant la colonne B de l'annexe à l'article R. 511-9 du code de l'environnement relatif à la taxe générale sur les activités polluantes — `JORFTEXT000024813423`
+- Décret n° 2011-1576 du 17 novembre 2011 modifiant le code de procédure pénale applicable en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna et à Mayotte (troisième partie : Décrets) et relatif à la rémunération du travail des personnes détenues — `JORFTEXT000024814226`
+- Décret n° 2011-1577 du 17 novembre 2011 relatif à la limite d'âge des présidents des conseils d'administration de l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales, de l'Institut de veille sanitaire, de l'Agence française de sécurité sanitaire des produits de santé et du fonds d'indemnisation des victimes de l'amiante — `JORFTEXT000024814264`
+- Décret n° 2011-1578 du 17 novembre 2011 étendant les compétences de la commission chargée d'émettre un avis sur les qualifications professionnelles des personnes spécialisées en radiophysique médicale titulaires d'un diplôme délivré hors de France — `JORFTEXT000024814283`
+- Décret n° 2011-1584 du 17 novembre 2011 relatif à l'appellation d'origine contrôlée « Côte de Beaune-Villages » — `JORFTEXT000024814350`
+- Décret n° 2011-1585 du 17 novembre 2011 relatif à l'appellation d'origine contrôlée « Côtes de Blaye » — `JORFTEXT000024814363`
+- Décret n° 2011-1588 du 17 novembre 2011 portant transfert de l'Agence de développement de la culture kanak à la Nouvelle-Calédonie — `JORFTEXT000024814436`
+- Décret n° 2011-1598 du 21 novembre 2011 relatif à la création d'un centre hospitalier régional à La Réunion par fusion du centre hospitalier Félix Guyon et du groupe hospitalier Sud-Réunion — `JORFTEXT000024829938`
+- Décret n° 2011-1600 du 21 novembre 2011 relatif au régime d'habillement du personnel militaire des armées, des services et directions du ministère de la défense et de certaines formations spécialisées de la gendarmerie nationale — `JORFTEXT000024831599`
+- Décret n° 2011-1601 du 21 novembre 2011 relatif au contenu et aux modalités de délivrance de l'attestation prévue aux articles L. 8222-1 et L. 8222-4 du code du travail et L. 243-15 du code de la sécurité sociale — `JORFTEXT000024831730`
+- Décret n° 2011-1602 du 21 novembre 2011 relatif à la prise en charge des actes de dialyse péritonéale réalisés par les infirmiers libéraux en établissement d'hébergement pour personnes âgées dépendantes — `JORFTEXT000024831761`
+- Décret n° 2011-1603 du 21 novembre 2011 relatif au fonds d'appui aux expérimentations en faveur des jeunes — `JORFTEXT000024831776`
+- Décret n° 2011-1604 du 21 novembre 2011 relatif à l'appellation d'origine contrôlée « Selles-sur-Cher » — `JORFTEXT000024831801`
+- Décret n° 2011-1605 du 21 novembre 2011 relatif à l'appellation d'origine contrôlée « Pélardon » — `JORFTEXT000024831809`
+- Décret n° 2011-1607 du 22 novembre 2011 portant publication de la décision CM-I-10-2.3.4-1-1 du 8 juin 2010 relative à l'adoption d'amendements à l'annexe 7, section I, lettre E, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes), adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024833749`
+- Décret n° 2011-1608 du 22 novembre 2011 portant publication de la décision CM-I-10-2.3.4-2-1 du 8 juin 2010 relative à l'adoption d'amendements à l'annexe 7, section II, chiffre 3, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes), adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024833758`
+- Décret n° 2011-1609 du 22 novembre 2011 portant approbation du schéma d'aménagement régional de La Réunion — `JORFTEXT000024833793`
+- Décret n° 2011-1610 du 22 novembre 2011 portant approbation du schéma d'aménagement régional de la Guadeloupe — `JORFTEXT000024833811`
+- Décret n° 2011-1612 du 22 novembre 2011 relatif aux première, deuxième, troisième et quatrième parties réglementaires du code général de la propriété des personnes publiques — `JORFTEXT000024879866`
+- Décret n° 2011-1631 du 22 novembre 2011 portant publication de la décision CM-I-10-2.3.3-1-1 du 8 juin 2010 relative à l'adoption d'amendements à l'annexe 1 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024845948`
+- Décret n° 2011-1632 du 22 novembre 2011 portant publication de la décision CM-I-10-2.3.5-1-1 du 8 juin 2010 relative à l'adoption d'amendements à l'annexe 10 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024845956`
+- Décret n° 2011-1611 du 23 novembre 2011 relatif aux modalités d'élection et de renouvellement des conseils des professions médicales et paramédicales et de leurs chambres disciplinaires — `JORFTEXT000024833944`
+- Décret n° 2011-1620 du 23 novembre 2011 relatif à l'appellation d'origine contrôlée « Floc de Gascogne » — `JORFTEXT000024834527`
+- Décret n° 2011-1621 du 23 novembre 2011 relatif à l'appellation d'origine contrôlée « Gaillac » — `JORFTEXT000024834540`
+- Décret n° 2011-1622 du 23 novembre 2011 relatif à l'appellation d'origine contrôlée « Jurançon » — `JORFTEXT000024834553`
+- Décret n° 2011-1623 du 23 novembre 2011 relatif à l'appellation d'origine contrôlée « Maury » — `JORFTEXT000024834566`
+- Décret n° 2011-1624 du 23 novembre 2011 relatif à l'appellation d'origine contrôlée « Saint-Julien » — `JORFTEXT000024834578`
+- Décret n° 2011-1625 du 23 novembre 2011 relatif à l'appellation d'origine contrôlée "Coulée de Serrant" — `JORFTEXT000024834591`
+- Décret n° 2011-1628 du 23 novembre 2011 portant sur les dispositions particulières relatives aux vins bénéficiant d'une indication géographique protégée — `JORFTEXT000024834620`
+- Décret n° 2011-1629 du 23 novembre 2011 portant abrogation des décrets relatifs aux vins de pays — `JORFTEXT000024834631`
+- Décret n° 2011-1633 du 23 novembre 2011 portant suppression d'une direction d'administration centrale du ministère de la défense et abrogation de divers décrets relatifs aux services déconcentrés du ministère de la défense chargés des anciens combattants et victimes de guerre — `JORFTEXT000024845966`
+- Décret n° 2011-1634 du 23 novembre 2011 relatif aux droits de plaidoirie des avocats — `JORFTEXT000024846079`
+- Décret n° 2011-1635 du 23 novembre 2011 relatif au plan d'épargne retraite populaire — `JORFTEXT000024846146`
+- Décret n° 2011-1637 du 23 novembre 2011 modifiant le décret n° 2011-1002 du 24 août 2011 relatif aux missions, à la composition et au fonctionnement du Conseil national de la formation professionnelle tout au long de la vie — `JORFTEXT000024846320`
+- Décret n° 2011-1638 du 23 novembre 2011 relatif à la coordination interrégionale de la politique de santé publique dans le domaine de l'eau à l'échelle du bassin hydrographique — `JORFTEXT000024846326`
+- Décret n° 2011-1642 du 23 novembre 2011 portant statut particulier du cadre d'emplois des assistants territoriaux de conservation du patrimoine et des bibliothèques — `JORFTEXT000024846671`
+- Décret n° 2011-1645 du 24 novembre 2011 relatif à l'appellation d'origine contrôlée « Chevrotin » — `JORFTEXT000024851898`
+- Décret n° 2011-1646 du 24 novembre 2011 relatif à l'appellation d'origine contrôlée « Clos de Tart » — `JORFTEXT000024851906`
+- Décret n° 2011-1644 du 25 novembre 2011 relatif au régime des prestations complémentaires de vieillesse des médecins libéraux prévu à l'article L. 645-1 du code de la sécurité sociale — `JORFTEXT000024851756`
+- Décret n° 2011-1649 du 25 novembre 2011 inscrivant l'opération d'aménagement dite « Villages Nature » sur la commune de Villeneuve-le-Comte parmi les opérations d'intérêt national mentionnées à l'article R.\* 121-4-1 du code de l'urbanisme — `JORFTEXT000024852288`
+- Décret n° 2011-1650 du 25 novembre 2011 relatif aux modalités de déclaration et de reversement de la redevance pour pollutions diffuses et aux modalités de tenue des registres mentionnés aux articles L. 254-3-1 et L. 254-6 du code rural et de la pêche maritime — `JORFTEXT000024852300`
+- Décret n° 2011-1651 du 25 novembre 2011 portant prorogation du classement du parc naturel régional de Lorraine (région Lorraine) — `JORFTEXT000024852400`
+- Décret n° 2011-1655 du 28 novembre 2011 relatif à la limite d'âge pour exercer les fonctions de président et de membre du conseil d'administration du Port autonome de Paris et de président du conseil de surveillance d'un grand port maritime — `JORFTEXT000024871566`
+- Décret n° 2011-1657 du 28 novembre 2011 autorisant le ministre de la défense à déléguer ses pouvoirs en matière de décisions d'habilitation à connaître des informations et supports couverts par le secret de la défense nationale — `JORFTEXT000024873127`
+- Décret n° 2011-1661 du 28 novembre 2011 relatif aux dispositifs d'antidémarrage par éthylotest électronique — `JORFTEXT000024873348`
+- Décret n° 2011-1662 du 28 novembre 2011 relatif aux conditions d'approbation et de publication des comptes des établissements du réseau des chambres de métiers et de l'artisanat — `JORFTEXT000024873386`
+- Décret n° 2011-1663 du 28 novembre 2011 relatif au réseau du Crédit agricole — `JORFTEXT000024873427`
+- Décret n° 2011-1664 du 28 novembre 2011 fixant les obligations déclaratives en cas de cession de titres de participation détenus depuis moins de deux ans entre sociétés liées — `JORFTEXT000024873437`
+- Décret n° 2011-1684 du 28 novembre 2011 relatif à l'appellation d'origine contrôlée « Côtes de Millau » — `JORFTEXT000024874246`
+- Décret n° 2011-1685 du 28 novembre 2011 relatif à l'appellation d'origine contrôlée « Bonnes-Mares » — `JORFTEXT000024874255`
+- Décret n° 2011-1686 du 28 novembre 2011 relatif à l'appellation d'origine contrôlée « Côte de Beaune » — `JORFTEXT000024874267`
+- Décret n° 2011-1687 du 28 novembre 2011 relatif à l'appellation d'origine contrôlée « Criots-Bâtard-Montrachet » — `JORFTEXT000024874280`
+- Décret n° 2011-1688 du 28 novembre 2011 relatif à l'appellation d'origine contrôlée « Charlemagne » — `JORFTEXT000024874292`
+- Décret n° 2011-1658 du 29 novembre 2011 relatif au conseil d'administration de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000024873137`
+- Décret n° 2011-1659 du 29 novembre 2011 portant prorogation du mandat des membres du conseil d'administration de l'Office national des anciens combattants et victimes de guerre — `JORFTEXT000024873169`
+- Décret n° 2011-1660 du 29 novembre 2011 pris pour l'application des 1°, 2° et 4° de l'article 20 de la loi n° 2011-331 du 28 mars 2011 de modernisation des professions judiciaires ou juridiques et certaines professions réglementées — `JORFTEXT000024873315`
+- Décret n° 2011-1665 du 29 novembre 2011 modifiant le décret n° 2004-766 du 29 juillet 2004 relatif aux dispositions statutaires applicables au corps des agents professionnels qualifiés de France Télécom — `JORFTEXT000024873451`
+- Décret n° 2011-1666 du 29 novembre 2011 modifiant le décret n° 2004-765 du 29 juillet 2004 relatif aux dispositions statutaires applicables au corps des collaborateurs et agents de maîtrise de France Télécom — `JORFTEXT000024873469`
+- Décret n° 2011-1667 du 29 novembre 2011 relatif au statut particulier du corps des cadres d'exploitation de France Télécom — `JORFTEXT000024873496`
+- Décret n° 2011-1668 du 29 novembre 2011 modifiant le décret n° 2004-768 du 29 juillet 2004 relatif aux dispositions statutaires applicables au corps des cadres de France Télécom — `JORFTEXT000024873527`
+- Décret n° 2011-1669 du 29 novembre 2011 relatif au statut particulier du corps des agents d'exploitation du service général de France Télécom — `JORFTEXT000024873546`
+- Décret n° 2011-1670 du 29 novembre 2011 relatif au statut particulier du corps des aides-techniciens des installations de France Télécom — `JORFTEXT000024873574`
+- Décret n° 2011-1671 du 29 novembre 2011 relatif au statut particulier du corps des contrôleurs de France Télécom — `JORFTEXT000024873602`
+- Décret n° 2011-1672 du 29 novembre 2011 relatif au statut particulier du corps des contrôleurs divisionnaires de France Télécom — `JORFTEXT000024873635`
+- Décret n° 2011-1673 du 29 novembre 2011 relatif au statut particulier du corps des techniciens des installations de France Télécom — `JORFTEXT000024873669`
+- Décret n° 2011-1675 du 29 novembre 2011 relatif aux statuts particuliers des corps du service des lignes de France Télécom — `JORFTEXT000024873788`
+- Décret n° 2011-1676 du 29 novembre 2011 relatif aux statuts particuliers du corps des dessinateurs de France Télécom et du corps des dessinateurs-projeteurs de France Télécom — `JORFTEXT000024873843`
+- Décret n° 2011-1677 du 29 novembre 2011 relatif aux statuts particuliers des corps du service automobile de France Télécom — `JORFTEXT000024873893`
+- Décret n° 2011-1678 du 29 novembre 2011 relatif au statut particulier du corps des infirmiers et infirmières des services médicaux de France Télécom — `JORFTEXT000024873943`
+- Décret n° 2011-1679 du 29 novembre 2011 relatif au statut particulier du corps des inspecteurs de France Télécom — `JORFTEXT000024873994`
+- Décret n° 2011-1681 du 29 novembre 2011 fixant l'échelonnement indiciaire des grades des fonctionnaires de France Télécom — `JORFTEXT000024874044`
+- Décret n° 2011-1694 du 29 novembre 2011 portant incorporation au code des douanes de divers textes modifiant et complétant certaines dispositions de ce code — `JORFTEXT000024881286`
+- Décret n° 2011-1691 du 30 novembre 2011 portant abrogation de dispositions du code de la défense — `JORFTEXT000024880894`
+- Décret n° 2011-1692 du 30 novembre 2011 relatif à l'entrée en vigueur d'arrêtés — `JORFTEXT000024880903`
+- Décret n° 2011-1693 du 30 novembre 2011 relatif à la protection des droits sociaux et pécuniaires des étrangers sans titre et à la répression du travail illégal — `JORFTEXT000024881074`
+- Décret n° 2011-1703 du 30 novembre 2011 relatif à l'appellation d'origine contrôlée « Maranges » — `JORFTEXT000024892969`
+- Décret n° 2011-1704 du 30 novembre 2011 relatif à l'appellation d'origine contrôlée « Rully » — `JORFTEXT000024892982`
+- Décret n° 2011-1705 du 30 novembre 2011 relatif à l'appellation d'origine contrôlée « Pacherenc du Vic-Bilh » — `JORFTEXT000024892994`
+- Décret n° 2011-1706 du 30 novembre 2011 relatif à l'Ecole nationale supérieure des sciences agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro) — `JORFTEXT000024893007`
+- Décret n° 2011-1723 du 30 novembre 2011 relatif à l'appellation d'origine contrôlée « Bourgogne Passe-tout-grains » — `JORFTEXT000024908712`
+- Décret n° 2011-1724 du 30 novembre 2011 relatif à l'appellation d'origine contrôlée « Bâtard-Montrachet » — `JORFTEXT000024908725`
+- Décret n° 2011-1696 du 1er décembre 2011 relatif à la communication des informations portant sur l'identité des personnes faisant l'objet d'une interdiction judiciaire ou administrative de stade — `JORFTEXT000024892437`
+- Décret n° 2011-1713 du 1er décembre 2011 modifiant le décret n° 2003-1284 relatif au régime indemnitaire de certains magistrats de l'ordre judiciaire — `JORFTEXT000024908475`
+- Décret n° 2011-1714 du 1er décembre 2011 relatif aux modalités de prise en charge de certains appareillages médicaux — `JORFTEXT000024908558`
+- Décret n° 2011-1716 du 1er décembre 2011 relatif à l'organisation et au fonctionnement des établissements publics locaux d'enseignement — `JORFTEXT000024908618`
+- Décret n° 2011-1725 du 1er décembre 2011 portant modification du cahier des charges de la société nationale de programme France Télévisions — `JORFTEXT000024908746`
+- Décret n° 2011-1737 du 1er décembre 2011 relatif à l'appellation d'origine contrôlée « Bellet » ou « Vin de Bellet » — `JORFTEXT000024909650`
+- Décret n° 2011-1740 du 1er décembre 2011 relatif à l'appellation d'origine contrôlée « Grand Roussillon » — `JORFTEXT000024909686`
+- Décret du 2 décembre 2011 modifiant le décret n° 2007-255 du 27 février 2007 fixant la liste des titres sécurisés relevant de l'Agence nationale des titres sécurisés — `JORFTEXT000024908516`
+- Décret n° 2011-1712 du 2 décembre 2011 relatif au régime indemnitaire des personnels enseignants à temps incomplet de l'Ecole polytechnique — `JORFTEXT000024908297`
+- Décret n° 2011-1715 du 2 décembre 2011 relatif aux conditions d'inscription sur la liste d'aptitude des directeurs d'établissements de transfusion sanguine — `JORFTEXT000024908568`
+- Décret n° 2011-1726 du 2 décembre 2011 modifiant le décret n° 55-1297 du 3 octobre 1955 fixant les conditions de fonctionnement du régime complémentaire de retraite institué par le décret n° 54-953 du 14 septembre 1954 — `JORFTEXT000024908776`
+- Décret n° 2011-1727 du 2 décembre 2011 relatif aux valeurs-guides pour l'air intérieur pour le formaldéhyde et le benzène — `JORFTEXT000024909119`
+- Décret n° 2011-1728 du 2 décembre 2011 relatif à la surveillance de la qualité de l'air intérieur dans certains établissements recevant du public — `JORFTEXT000024909128`
+- Décret n° 2011-1729 du 2 décembre 2011 relatif au fichier judiciaire national automatisé des auteurs d'infractions sexuelles ou violentes et au casier judiciaire national automatisé — `JORFTEXT000024909200`
+- Décret n° 2011-1744 du 2 décembre 2011 relatif àl'appellation d'origine contrôlée « Muscat de Lunel » — `JORFTEXT000024909738`
+- Décret n° 2011-1748 du 2 décembre 2011 relatif aux indemnités susceptibles d'être allouées aux membres, au secrétaire général et aux rapporteurs de l'Autorité de régulation de la distribution de la presse — `JORFTEXT000024909802`
+- Décret n° 2011-1751 du 2 décembre 2011 relatif à l'appellation d'origine contrôlée « Beaune » — `JORFTEXT000024923948`
+- Décret n° 2011-1753 du 2 décembre 2011 relatif à l'appellation d'origine contrôlée « Chassagne-Montrachet » — `JORFTEXT000024923973`
+- Décret n° 2011-1758 du 2 décembre 2011 relatif à l'appellation d'origine contrôlée « Irancy » — `JORFTEXT000024924038`
+- Décret n° 2011-1764 du 2 décembre 2011 relatif à l'appellation d'origine contrôlée « Saint-Aubin » — `JORFTEXT000024924115`
+- Décret n° 2011-1765 du 2 décembre 2011 relatif à l'appellation d'origine contrôlée « Santenay » — `JORFTEXT000024924128`
+- Décret n° 2011-1767 du 5 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'annexe 8, section I, alinéa 1, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024927601`
+- Décret n° 2011-1768 du 5 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'article 6.23, chiffre 2, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024927608`
+- Décret n° 2011-1771 du 5 décembre 2011 relatif aux formalités à accomplir pour les travaux sur constructions existantes — `JORFTEXT000024927673`
+- Décret n° 2011-1772 du 5 décembre 2011 relatif aux magasins généraux — `JORFTEXT000024927786`
+- Décret n° 2011-1773 du 5 décembre 2011 relatif aux missions de l'association Centre pour le développement de l'information sur la formation permanente (Centre INFFO) — `JORFTEXT000024927895`
+- Décret n° 2011-1774 du 5 décembre 2011 portant changement de nom d'un établissement d'enseignement — `JORFTEXT000024928004`
+- Décret n° 2011-1775 du 5 décembre 2011 abrogeant les dispositions relatives à la commission de l'informatique, de la bureautique et de la télématique de la Mutualité sociale agricole — `JORFTEXT000024928165`
+- Décret n° 2011-1776 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Auxey-Duresses » — `JORFTEXT000024928171`
+- Décret n° 2011-1777 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Cabardès » — `JORFTEXT000024928184`
+- Décret n° 2011-1781 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Condrieu » — `JORFTEXT000024928233`
+- Décret n° 2011-1782 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Coteaux varois en Provence » — `JORFTEXT000024928246`
+- Décret n° 2011-1785 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Crémant de Limoux » — `JORFTEXT000024928282`
+- Décret n° 2011-1788 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Limoux » — `JORFTEXT000024928321`
+- Décret n° 2011-1789 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Muscat de Saint-Jean-de-Minervois » — `JORFTEXT000024928334`
+- Décret n° 2011-1790 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Pernand-Vergelesses » — `JORFTEXT000024928347`
+- Décret n° 2011-1792 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Savigny-lès-Beaune » — `JORFTEXT000024928372`
+- Décret n° 2011-1793 du 5 décembre 2011 relatif à l'appellation d'origine contrôlée « Vinsobres » — `JORFTEXT000024928385`
+- Décret n° 2011-1801 du 6 décembre 2011 relatif à l'appellation d'origine contrôlée « Pécharmant » — `JORFTEXT000024932683`
+- Décret n° 2011-1802 du 6 décembre 2011 relatif à l'appellation d'origine contrôlée « Faugères » — `JORFTEXT000024932696`
+- Décret n° 2011-1803 du 6 décembre 2011 relatif à l'appellation d'origine contrôlée « Morey-Saint-Denis » — `JORFTEXT000024932709`
+- Décret n° 2011-1830 du 6 décembre 2011 instituant un contrat pour la mixité des emplois et l'égalité professionnelle entre les femmes et les hommes — `JORFTEXT000024933083`
+- Décret n° 2011-1831 du 6 décembre 2011 relatif à l'intervention du fonds interministériel pour la prévention de la délinquance en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna — `JORFTEXT000024933145`
+- Décret n° 2011-1819 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Bourg » ou « Côtes de Bourg » ou « Bourgeais » — `JORFTEXT000024932910`
+- Décret n° 2011-1821 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Chorey-lès-Beaune » — `JORFTEXT000024932936`
+- Décret n° 2011-1822 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Bienvenues-Bâtard-Montrachet » — `JORFTEXT000024932949`
+- Décret n° 2011-1823 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Madiran » — `JORFTEXT000024932961`
+- Décret n° 2011-1826 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Collioure » — `JORFTEXT000024932995`
+- Décret n° 2011-1827 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Monthélie » — `JORFTEXT000024933008`
+- Décret n° 2011-1828 du 7 décembre 2011 relatif à l'appellation d'origine contrôlée « Banyuls grand cru » — `JORFTEXT000024933021`
+- Décret n° 2011-1833 du 7 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'article 8.11 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes), adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024937290`
+- Décret n° 2011-1836 du 7 décembre 2011 relatif aux radiations d'office du registre du commerce et des sociétés en matière de plans de sauvegarde et de redressement — `JORFTEXT000024937351`
+- Décret n° 2011-1840 du 7 décembre 2011 relatif à l'engagement d'une procédure civile aux fins de fixation de l'obligation d'entretien des enfants pour le bénéfice de l'allocation de soutien familial — `JORFTEXT000024937595`
+- Décret n° 2011-1841 du 7 décembre 2011 modifiant le décret n° 2008-1561 du 31 décembre 2008 portant création de l'établissement public de coopération scientifique « Université Nantes Angers Le Mans » — `JORFTEXT000024937603`
+- Décret n° 2011-1842 du 7 décembre 2011 modifiant le décret n° 2010-143 du 10 février 2010 portant création de l'établissement public de coopération scientifique « Université Paris Cité » — `JORFTEXT000024937620`
+- Décret n° 2011-1837 du 8 décembre 2011 relatif à l'élection du Président de la République — `JORFTEXT000024937372`
+- Décret n° 2011-1838 du 8 décembre 2011 relatif aux équipements spéciaux de taxi — `JORFTEXT000024937437`
+- Décret n° 2011-1839 du 8 décembre 2011 portant attribution d'une aide exceptionnelle de fin d'année aux bénéficiaires de l'allocation de solidarité spécifique, de l'allocation équivalent retraite et de l'allocation transitoire de solidarité — `JORFTEXT000024937464`
+- Décret n° 2011-1845 du 8 décembre 2011 relatif au directeur de la caisse de retraite et de prévoyance des clercs et employés de notaires — `JORFTEXT000024940385`
+- Décret n° 2011-1850 du 9 décembre 2011 modifiant le décret n° 84-1185 du 27 décembre 1984 relatif aux statuts particuliers des corps de fonctionnaires du Centre national de la recherche scientifique — `JORFTEXT000024940605`
+- Décret n° 2011-1851 du 9 décembre 2011 modifiant le décret n° 2010-1660 du 29 décembre 2010 suspendant l'effet de certaines dispositions réglementaires relatives à la détermination du taux des salaires des ouvriers et techniciens à statut ouvrier du ministère de la défense — `JORFTEXT000024941018`
+- Décret n° 2011-1853 du 9 décembre 2011 modifiant certains seuils du code des marchés publics — `JORFTEXT000024941156`
+- Décret n° 2011-1854 du 9 décembre 2011 relatif au droit au compte institué par l'article L. 52-6 du code électoral — `JORFTEXT000024941180`
+- Décret n° 2011-1863 du 12 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'article 11.05, chiffre 3, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024960935`
+- Décret n° 2011-1864 du 12 décembre 2011 autorisant le ministre de la défense et des anciens combattants à déléguer certains de ses pouvoirs en matière d'administration et de gestion du personnel civil du ministère de la défense — `JORFTEXT000024960943`
+- Décret n° 2011-1865 du 12 décembre 2011 fixant l'échelonnement indiciaire applicable aux sous-préfets — `JORFTEXT000024961281`
+- Décret n° 2011-1866 du 12 décembre 2011 portant adaptation des infractions contraventionnelles prévues par le livre II du code rural et de la pêche maritime aux règlements européens en matière de sécurité sanitaire des denrées alimentaires et des aliments pour animaux — `JORFTEXT000024961453`
+- Décret n° 2011-1867 du 12 décembre 2011 relatif à l'appellation d'origine contrôlée « Muscat du Ventoux » — `JORFTEXT000024961569`
+- Décret n° 2011-1868 du 13 décembre 2011 relatif aux aides exceptionnelles de fin d'année attribuées à certains allocataires du revenu de solidarité active — `JORFTEXT000024961616`
+- Décret n° 2011-1870 du 13 décembre 2011 modifiant le décret n° 87-191 du 24 mars 1987 portant création de l'Etablissement public chargé de l'aménagement du secteur IV de Marne-la-Vallée — `JORFTEXT000024968140`
+- Décret n° 2011-1871 du 13 décembre 2011 relatif aux exigences minimales auxquelles doit répondre la formation mentionnée au troisième alinéa de l'article L. 311-8 du code de la consommation — `JORFTEXT000024968274`
+- Décret n° 2011-1872 du 14 décembre 2011 relatif aux limites et réserves du recours à l'emprunt par les établissements publics de santé — `JORFTEXT000024968305`
+- Décret n° 2011-1873 du 14 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à la suppression des annexes 11 et 12 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000024978402`
+- Décret n° 2011-1874 du 14 décembre 2011 modifiant l'article R. 111-14 du code de la construction et de l'habitation — `JORFTEXT000024978418`
+- Décret n° 2011-1876 du 14 décembre 2011 relatif aux attributions respectives du juge de l'application des peines, des autres magistrats mandants et du service pénitentiaire d'insertion et de probation et à leurs relations — `JORFTEXT000024978738`
+- Décret n° 2011-1877 du 14 décembre 2011 modifiant l'organisation judiciaire en Guyane — `JORFTEXT000024978751`
+- Décret n° 2011-1878 du 14 décembre 2011 créant la cour d'appel de Cayenne — `JORFTEXT000024978809`
+- Décret n° 2011-1879 du 14 décembre 2011 fixant les modalités d'organisation de l'examen professionnel prévu à l'article 11 du décret n° 2011-1642 du 23 novembre 2011 portant statut particulier du cadre d'emplois des assistants territoriaux de conservation du patrimoine et des bibliothèques — `JORFTEXT000024978903`
+- Décret n° 2011-1880 du 14 décembre 2011 fixant les modalités d'organisation de l'examen professionnel prévu au II de l'article 17 du décret n° 2011-1642 du 23 novembre 2011 portant statut particulier du cadre d'emplois des assistants territoriaux de conservation du patrimoine et des bibliothèques — `JORFTEXT000024978920`
+- Décret n° 2011-1881 du 14 décembre 2011 fixant les modalités d'organisation de l'examen professionnel prévu au III de l'article 17 du décret n° 2011-1642 du 23 novembre 2011 portant statut particulier du cadre d'emplois des assistants territoriaux de conservation du patrimoine et des bibliothèques — `JORFTEXT000024978937`
+- Décret n° 2011-1882 du 14 décembre 2011 fixant les modalités d'organisation des concours pour le recrutement des assistants territoriaux de conservation du patrimoine et des bibliothèques — `JORFTEXT000024978962`
+- Décret n° 2011-1886 du 14 décembre 2011 relatif à l'organisation économique dans le secteur du plant de pommes de terre — `JORFTEXT000024982471`
+- Décret n° 2011-1887 du 14 décembre 2011 portant convocation des électeurs pour l'élection des conseillers territoriaux de Saint-Barthélemy — `JORFTEXT000024982495`
+- Décret n° 2011-1888 du 14 décembre 2011 portant convocation des électeurs pour l'élection des conseillers territoriaux de Saint-Martin — `JORFTEXT000024982500`
+- Décret n° 2011-1889 du 14 décembre 2011 portant convocation des électeurs pour l'élection des conseillers territoriaux de Saint-Pierre-et-Miquelon — `JORFTEXT000024982505`
+- Décret n° 2011-1890 du 14 décembre 2011 fixant la date des élections en vue du renouvellement de l'assemblée territoriale des îles Wallis et Futuna en 2012 — `JORFTEXT000024982510`
+- Décret n° 2011-1891 du 14 décembre 2011 relatif au livre V du code de l'environnement et modifiant les dispositions relatives au Conseil supérieur de la prévention des risques technologiques — `JORFTEXT000024982927`
+- Décret n° 2011-1892 du 14 décembre 2011 pris pour l'application à la profession de commissaire aux comptes de l'article 31-1 de la loi n° 90-1258 du 31 décembre 1990 relative à l'exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé et aux sociétés de participations financières de professions libérales — `JORFTEXT000024983015`
+- Décret n° 2011-1893 du 14 décembre 2011 modifiant le décret n° 2000-877 du 7 septembre 2000 relatif à l'autorisation d'exploiter les installations de production d'électricité — `JORFTEXT000024983044`
+- Décret n° 2011-1894 du 14 décembre 2011 modifiant le décret n° 81-605 du 18 mai 1981 pris pour l'application de la loi du 1er août 1905 sur la répression des fraudes en ce qui concerne le commerce des semences et plants — `JORFTEXT000024983269`
+- Décret n° 2011-1883 du 15 décembre 2011 relatif à la société des participations du CEA (AREVA), à la société AREVA NC et à la société AREVA Mines — `JORFTEXT000024979022`
+- Décret n° 2011-1899 du 19 décembre 2011 relatif à l'Institut des hautes études de défense nationale — `JORFTEXT000025001525`
+- Décret n° 2011-1901 du 19 décembre 2011 relatif à la composition de la commission interdépartementale de la consommation des espaces agricoles pour les départements de Paris, des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne — `JORFTEXT000025001861`
+- Décret n° 2011-1902 du 19 décembre 2011 relatif aux bonnes conditions agricoles et environnementales dans certains départements d'outre-mer — `JORFTEXT000025001871`
+- Décret n° 2011-1903 du 19 décembre 2011 relatif aux aires de mise en valeur de l'architecture et du patrimoine — `JORFTEXT000025001955`
+- Décret n° 2011-1904 du 19 décembre 2011 relatif au dépôt légal — `JORFTEXT000025002022`
+- Décret n° 2011-1905 du 19 décembre 2011 relatif aux commissions tripartites prévues à l'article 15 de la loi n° 2011-884 du 27 juillet 2011 relative aux collectivités territoriales de Guyane et de Martinique — `JORFTEXT000025002104`
+- Décret n° 2011-1900 du 20 décembre 2011 relatif aux établissements publics fonciers de l'Etat, aux établissements publics d'aménagement et à l'établissement public Grand Paris Aménagement — `JORFTEXT000025001548`
+- Décret n° 2011-1907 du 20 décembre 2011 fixant les modalités applicables à la transmission par le délégataire au délégant des supports techniques nécessaires pour la facturation de l'eau — `JORFTEXT000025006641`
+- Décret n° 2011-1908 du 20 décembre 2011 pris pour l'application du 3° de l'article 20 de la loi n° 2011-331 du 28 mars 2011 de modernisation des professions judiciaires ou juridiques et certaines professions réglementées — `JORFTEXT000025006930`
+- Décret n° 2011-1909 du 20 décembre 2011 révisant le barème des saisies et cessions des rémunérations — `JORFTEXT000025006945`
+- Décret n° 2011-1910 du 20 décembre 2011 autorisant l'Agence nationale pour la gestion des déchets radioactifs à exploiter sur le territoire de la commune de Bure (Meuse) un laboratoire souterrain destiné à étudier les formations géologiques profondes où pourraient être stockés des déchets radioactifs — `JORFTEXT000025006991`
+- Décret n° 2011-1911 du 20 décembre 2011 modifiant le décret du 17 juillet 1965 autorisant la construction et l'exploitation d'une conduite d'intérêt général destinée au transport d'hydrocarbures liquides — `JORFTEXT000025007012`
+- Décret n° 2011-1912 du 20 décembre 2011 relatif au Conseil national du tourisme — `JORFTEXT000025007021`
+- Décret n° 2011-1914 du 20 décembre 2011 relatif à la mention valorisante « issus d'une exploitation de haute valeur environnementale » — `JORFTEXT000025007177`
+- Décret n° 2011-1913 du 21 décembre 2011 portant fixation du siège de la chambre de commerce et d'industrie de Corse — `JORFTEXT000025007077`
+- Décret n° 2011-1917 du 21 décembre 2011 portant classement du parc naturel régional des Ardennes (région Champagne-Ardenne) — `JORFTEXT000025014920`
+- Décret n° 2011-1921 du 21 décembre 2011 modifiant le décret du 14 octobre 1959 autorisant la construction et l'exploitation d'une conduite d'intérêt général destinée au transport d'hydrocarbures liquides — `JORFTEXT000025015633`
+- Décret n° 2011-1924 du 21 décembre 2011 relatif à l'enregistrement des contrats d'apprentissage — `JORFTEXT000025016139`
+- Décret n° 2011-1930 du 21 décembre 2011 modifiant le décret n° 92-867 du 28 août 1992 portant statut particulier du cadre d'emplois des biologistes, vétérinaires et pharmaciens territoriaux — `JORFTEXT000025016545`
+- Décret n° 2011-1931 du 21 décembre 2011 portant échelonnement indiciaire applicable aux biologistes, vétérinaires et pharmaciens territoriaux — `JORFTEXT000025016621`
+- Décret n° 2011-1932 du 21 décembre 2011 fixant le plafond de prise en charge des honoraires d'avocat des anciens ordonnateurs et dirigeants en cas d'examen de l'exercice par la chambre régionale des comptes — `JORFTEXT000025016636`
+- Décret n° 2011-1919 du 22 décembre 2011 relatif au Conseil national des activités privées de sécurité et modifiant certains décrets portant application de la loi n° 83-629 du 12 juillet 1983 — `JORFTEXT000025015019`
+- Décret n° 2011-1927 du 22 décembre 2011 relatif à la mise en œuvre d'aides à la filière sucrière des départements de la Guadeloupe, de la Martinique et de La Réunion — `JORFTEXT000025016347`
+- Décret n° 2011-1933 du 22 décembre 2011 modifiant le décret n° 2007-741 du 9 mai 2007 fixant les conditions d'attribution de la croix du combattant volontaire avec barrette « missions extérieures » — `JORFTEXT000025023438`
+- Décret n° 2011-1934 du 22 décembre 2011 relatif aux mélanges de déchets dangereux — `JORFTEXT000025023455`
+- Décret n° 2011-1935 du 22 décembre 2011 modifiant le décret n° 2000-361 du 26 avril 2000 relatif à la taxe et aux taxes additionnelles auxquelles sont assujetties les installations nucléaires de base en application de l'article 43 de la loi de finances pour 2000 — `JORFTEXT000025023655`
+- Décret n° 2011-1938 du 22 décembre 2011 modifiant le décret n° 66-866 du 18 novembre 1966 portant réorganisation du conseil interprofessionnel du vin de Bordeaux — `JORFTEXT000025023804`
+- Décret n° 2011-1939 du 22 décembre 2011 modifiant le décret n° 92-1178 du 2 novembre 1992 portant statut du corps des professeurs du Muséum national d'histoire naturelle et du corps des maîtres de conférences du Muséum national d'histoire naturelle — `JORFTEXT000025023840`
+- Décret n° 2011-1936 du 23 décembre 2011 relatif au quota de la taxe d'apprentissage — `JORFTEXT000025023712`
+- Décret n° 2011-1941 du 23 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'article 3.22, chiffre 1, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000025030192`
+- Décret n° 2011-1942 du 23 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'article 6.29, chiffre 5, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000025030198`
+- Décret n° 2011-1943 du 23 décembre 2011 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'annexe 3, croquis 9 et 10, du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000025030205`
+- Décret n° 2011-1948 du 23 décembre 2011 relatif à l'aide à l'insonorisation des logements des riverains des aérodromes mentionnés au I de l'article 1609 quatervicies A du code général des impôts — `JORFTEXT000025030264`
+- Décret n° 2011-1949 du 23 décembre 2011 modifiant le décret n° 2007-631 du 27 avril 2007 autorisant la Société d'enrichissement du Tricastin (SET) à créer une installation nucléaire de base dénommée Georges Besse II sur le site du Tricastin (départements de la Drôme et de Vaucluse) — `JORFTEXT000025030271`
+- Décret n° 2011-1950 du 23 décembre 2011 modifiant le code de justice administrative — `JORFTEXT000025030363`
+- Décret n° 2011-1951 du 23 décembre 2011 relatif aux durées d'amortissement des subventions d'équipement versées par les communes — `JORFTEXT000025030423`
+- Décret n° 2011-1952 du 23 décembre 2011 modifiant le décret n° 92-1293 du 1er décembre 1992 instituant la nouvelle bonification indiciaire dans les services de la Caisse des dépôts et consignations — `JORFTEXT000025030444`
+- Décret n° 2011-1953 du 23 décembre 2011 relatif à l'agrément des experts auprès du comité d'hygiène, de sécurité et des conditions de travail — `JORFTEXT000025030514`
+- Décret n° 2011-1954 du 23 décembre 2011 modifiant le décret n° 97-379 du 21 avril 1997 relatif au mécanisme d'incitation à la cessation anticipée d'activité des médecins — `JORFTEXT000025030544`
+- Décret n° 2011-1955 du 23 décembre 2011 pris en application de l'article L. 1251-50 du code du travail et relatif au montant minimum de la garantie financière des entreprises de travail temporaire — `JORFTEXT000025030555`
+- Décret n° 2011-1956 du 23 décembre 2011 fixant les cotisations des régimes d'assurance invalidité-décès des professions libérales pour l'année 2011 — `JORFTEXT000025030562`
+- Décret n° 2011-1958 du 23 décembre 2011 fixant les modalités de financement du régime de retraite complémentaire obligatoire pour les non-salariés agricoles pour l'année 2011 — `JORFTEXT000025030905`
+- Décret n° 2011-1959 du 23 décembre 2011 fixant les modalités de financement du régime de retraite complémentaire obligatoire des non-salariés agricoles pour l'année 2011 dans les départements d'outre-mer et dans les collectivités de Saint-Barthélemy et de Saint-Martin — `JORFTEXT000025030916`
+- Décret n° 2011-1961 du 23 décembre 2011 relatif aux durées d'amortissement des subventions d'équipement versées par les départements, les régions, la collectivité de Saint-Barthélemy, la collectivité de Saint-Martin et les communes de la Nouvelle-Calédonie — `JORFTEXT000025030972`
+- Décret n° 2011-1962 du 23 décembre 2011 relatif à l'occupation du domaine public autoroutier par un ouvrage du réseau public de transport d'électricité — `JORFTEXT000025030994`
+- Décret n° 2011-1964 du 23 décembre 2011 relatif aux redevances et à la performance des services de navigation aérienne — `JORFTEXT000025031047`
+- Décret n° 2011-1965 du 23 décembre 2011 modifiant certaines dispositions relatives aux redevances pour services rendus sur les aérodromes — `JORFTEXT000025031072`
+- Décret n° 2011-1957 du 26 décembre 2011 relatif aux modalités d'attribution des indemnités journalières dues au titre de l'assurance maladie — `JORFTEXT000025030575`
+- Décret n° 2011-1966 du 26 décembre 2011 portant création d'un traitement automatisé de données à caractère personnel dénommé « Orchestra Air » du personnel de l'armée de l'air et de l'espace — `JORFTEXT000025037219`
+- Décret n° 2011-1967 du 26 décembre 2011 relatif à la tarification des établissements et services accueillant des mineurs ou des majeurs de moins de vingt et un ans confiés par l'autorité judiciaire — `JORFTEXT000025037369`
+- Décret n° 2011-1969 du 26 décembre 2011 relatif au Fonds national de soutien relatif à la pénibilité — `JORFTEXT000025037538`
+- Décret n° 2011-1970 du 26 décembre 2011 relatif au compte d'affectation spéciale « Financement national du développement et de la modernisation de l'apprentissage » — `JORFTEXT000025037559`
+- Décret n° 2011-1971 du 26 décembre 2011 relatif à la prorogation du 1er janvier 2012 jusqu'au 30 juin 2012 de l'aide à l'embauche d'un jeune sous contrat d'apprentissage ou de professionnalisation supplémentaire dans les petites et moyennes entreprises instituée par le décret n° 2011-523 du 16 mai 2011 — `JORFTEXT000025037584`
+- Décret n° 2011-1972 du 26 décembre 2011 relatif aux modalités de recouvrement sur les successions des sommes versées au titre de l'allocation de solidarité aux personnes âgées — `JORFTEXT000025037602`
+- Décret n° 2011-1973 du 26 décembre 2011 relatif aux obligations déclaratives des travailleurs indépendants ayant opté pour le régime prévu à l'article L. 133-6-8 du code de la sécurité sociale — `JORFTEXT000025037726`
+- Décret n° 2011-1974 du 26 décembre 2011 relatif au recouvrement des cotisations au régime de protection sociale des salariés agricoles — `JORFTEXT000025037750`
+- Décret n° 2011-1975 du 26 décembre 2011 relatif au recouvrement des cotisations au régime de protection sociale des salariés agricoles — `JORFTEXT000025037791`
+- Décret n° 2011-1976 du 26 décembre 2011 relatif à l'allocation de préretraite agricole — `JORFTEXT000025037801`
+- Décret n° 2011-1981 du 27 décembre 2011 modifiant le décret n° 74-671 du 31 juillet 1974 relatif à l'attribution d'une prime de risque aux personnels militaires ou civils participant en qualité d'expérimentateur aux essais effectués au laboratoire de médecine aérospatiale du centre d'essais en vol de Brétigny — `JORFTEXT000025046099`
+- Décret n° 2011-1982 du 27 décembre 2011 modifiant le décret n° 2001-297 du 4 avril 2001 portant attribution d'indemnités journalières de sujétions spécifiques pour l'exercice de fonctions sur un site isolé et d'accès réglementé au profit de certains personnels civils du ministère de la défense — `JORFTEXT000025046112`
+- Décret n° 2011-1987 du 27 décembre 2011 portant statut particulier du corps des techniciens des systèmes d'information et de communication du ministère de l'intérieur — `JORFTEXT000025046328`
+- Décret n° 2011-1988 du 27 décembre 2011 portant statut particulier du corps des contrôleurs des services techniques du ministère de l'intérieur — `JORFTEXT000025046447`
+- Décret n° 2011-1989 du 27 décembre 2011 modifiant le décret n° 2009-369 du 1er avril 2009 fixant l'échelonnement indiciaire de certains personnels relevant du ministère de l'intérieur, de l'outre-mer et des collectivités territoriales — `JORFTEXT000025046559`
+- Décret n° 2011-1992 du 27 décembre 2011 relatif au transport par voitures de tourisme avec chauffeur — `JORFTEXT000025046650`
+- Décret n° 2011-1993 du 27 décembre 2011 relatif au transport par voitures de tourisme avec chauffeur — `JORFTEXT000025046662`
+- Décret n° 2011-1994 du 27 décembre 2011 authentifiant les chiffres des populations de métropole, des départements d'outre-mer de la Guadeloupe, de la Guyane, de la Martinique et de La Réunion, de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon — `JORFTEXT000025046675`
+- Décret n° 2011-1995 du 27 décembre 2011 relatif aux seuils de concentration de produits chimiques soumis à déclaration annuelle — `JORFTEXT000025046687`
+- Décret n° 2011-1999 du 27 décembre 2011 modifiant la participation mensuelle du département au financement de l'aide versée à l'employeur au titre des contrats d'accompagnement dans l'emploi d'une durée hebdomadaire de sept heures — `JORFTEXT000025046772`
+- Décret n° 2011-2000 du 27 décembre 2011 relatif à la représentation des avoués près les cours d'appel à l'assemblée générale et au conseil d'administration de la Caisse nationale des barreaux français — `JORFTEXT000025046780`
+- Décret n° 2011-2010 du 27 décembre 2011 relatif aux comités techniques et aux commissions administratives paritaires des collectivités territoriales et de leurs établissements publics — `JORFTEXT000025047312`
+- Décret n° 2011-1983 du 28 décembre 2011 modifiant certaines dispositions réglementaires relatives aux aumôniers de la défense — `JORFTEXT000025046121`
+- Décret n° 2011-1985 du 28 décembre 2011 relatif au vice-bâtonnier, à l'arbitrage du bâtonnier et aux mentions de spécialisation des avocats — `JORFTEXT000025046191`
+- Décret n° 2011-1986 du 28 décembre 2011 modifiant le code de procédure pénale et relatif à l'application des peines — `JORFTEXT000025046240`
+- Décret n° 2011-1990 du 28 décembre 2011 modifiant le décret n° 2008-952 du 12 septembre 2008 portant statut particulier du corps des sous-officiers de gendarmerie — `JORFTEXT000025046572`
+- Décret n° 2011-1991 du 28 décembre 2011 modifiant le décret n° 2011-388 du 13 avril 2011 fixant les indices de solde applicables aux corps militaires de la gendarmerie nationale — `JORFTEXT000025046623`
+- Décret n° 2011-1996 du 28 décembre 2011 relatif aux modalités d'application des taxes locales sur la consommation finale d'électricité — `JORFTEXT000025046697`
+- Décret n° 2011-1997 du 28 décembre 2011 relatif au dispositif de « tiers de confiance » prévu à l'article 170 ter du code général des impôts — `JORFTEXT000025046717`
+- Décret n° 2011-1998 du 28 décembre 2011 autorisant le transfert au secteur privé de la société Alyzia, filiale d'Aéroports de Paris — `JORFTEXT000025046750`
+- Décret n° 2011-2001 du 28 décembre 2011 relatif à la carte d'étudiant des métiers — `JORFTEXT000025046791`
+- Décret n° 2011-2002 du 28 décembre 2011 relatif au régime des prestations complémentaires de vieillesse des sages-femmes prévu à l'article L. 645-1 du code de la sécurité sociale — `JORFTEXT000025046806`
+- Décret n° 2011-2006 du 28 décembre 2011 fixant les conditions d'autorisation des établissements d'abattage à déroger à l'obligation d'étourdissement des animaux — `JORFTEXT000025047078`
+- Décret n° 2011-2007 du 28 décembre 2011 relatif au médiateur des contrats agricoles — `JORFTEXT000025047090`
+- Décret n° 2011-2008 du 28 décembre 2011 modifiant le décret n° 2006-1388 du 16 novembre 2006 portant création de l'Etablissement public de la porte Dorée - Cité nationale de l'histoire de l'immigration — `JORFTEXT000025047132`
+- Décret n° 2011-2009 du 28 décembre 2011 portant dispositions statutaires applicables au corps des secrétaires administratifs du ministère de la culture et de la communication — `JORFTEXT000025047223`
+- Décret n° 2011-2022 du 28 décembre 2011 relatif à la convocation des personnes sous suivi socio-judiciaire et à l'appel des décisions du tribunal correctionnel pour mineurs — `JORFTEXT000025054671`
+- Décret n° 2011-2035 du 28 décembre 2011 modifiant le décret n° 85-1343 du 16 décembre 1985 instituant un système de transfert des données sociales — `JORFTEXT000025055675`
+- Décret n° 2011-2043 du 28 décembre 2011 fixant pour les années 2009 et 2011 la quote-part des ressources du budget de la Polynésie française destinée à alimenter le fonds intercommunal de péréquation — `JORFTEXT000025056454`
+- Décret n° 2011-2016 du 29 décembre 2011 modifiant le décret n° 2010-1695 du 30 décembre 2010 relatif à l'Institut français — `JORFTEXT000025053799`
+- Décret n° 2011-2017 du 29 décembre 2011 relatif aux modalités de transfert des services ou parties de services du ministère de l'écologie, du développement durable, des transports et du logement qui participent à l'exercice des compétences sur le domaine public fluvial non navigable de la Vire et du canal Vire-Taute dont la propriété a été transférée au syndicat pour le développement du Saint-Lois — `JORFTEXT000025053895`
+- Décret n° 2011-2018 du 29 décembre 2011 portant réforme de l'enquête publique relative aux opérations susceptibles d'affecter l'environnement — `JORFTEXT000025053908`
+- Décret n° 2011-2019 du 29 décembre 2011 portant réforme des études d'impact des projets de travaux, d'ouvrages ou d'aménagements — `JORFTEXT000025054134`
+- Décret n° 2011-2020 du 29 décembre 2011 relatif aux parcs nationaux — `JORFTEXT000025054282`
+- Décret n° 2011-2021 du 29 décembre 2011 déterminant la liste des projets, plans et programmes devant faire l'objet d'une communication au public par voie électronique dans le cadre de l'expérimentation prévue au II de l'article L. 123-10 du code de l'environnement — `JORFTEXT000025054387`
+- Décret n° 2011-2023 du 29 décembre 2011 relatif aux pouvoirs de contrôle et de sanction de la Commission nationale de l'informatique et des libertés — `JORFTEXT000025054696`
+- Décret n° 2011-2024 du 29 décembre 2011 modifiant certaines dispositions du décret n° 88-614 du 6 mai 1988 relatif au congé spécial de certains fonctionnaires territoriaux institué par l'article 99 de la loi n° 84-53 du 26 janvier 1984 — `JORFTEXT000025054776`
+- Décret n° 2011-2025 du 29 décembre 2011 modifiant le décret n° 2010-564 du 28 mai 2010 fixant l'échelonnement indiciaire des corps et des emplois des personnels des services actifs de la police nationale — `JORFTEXT000025054801`
+- Décret n° 2011-2026 du 29 décembre 2011 relatif aux modalités déclaratives en matière de taxe sur la valeur ajoutée des redevables soumis au régime simplifié d'imposition et dont l'exercice comptable ne coïncide pas avec l'année civile — `JORFTEXT000025054887`
+- Décret n° 2011-2027 du 29 décembre 2011 modifiant les seuils applicables aux marchés et contrats relevant de la commande publique — `JORFTEXT000025054903`
+- Décret n° 2011-2028 du 29 décembre 2011 relatif à l'indice des loyers des activités tertiaires — `JORFTEXT000025054980`
+- Décret n° 2011-2029 du 29 décembre 2011 relatif à la tarification des accidents du travail et des maladies professionnelles — `JORFTEXT000025055179`
+- Décret n° 2011-2030 du 29 décembre 2011 relatif aux plafonds de garantie mentionnés à l'article L. 1142-2 du code de la santé publique — `JORFTEXT000025055227`
+- Décret n° 2011-2031 du 29 décembre 2011 modifiant le décret n° 2010-30 du 8 janvier 2010 pris en application de l'article 77 de la loi n° 86-33 du 9 janvier 1986 modifiée portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000025055242`
+- Décret n° 2011-2032 du 29 décembre 2011 relatif au seuil maximum prévu à l'article D. 185-1 du code de la sécurité sociale et modifiant le code de la sécurité sociale — `JORFTEXT000025055251`
+- Décret n° 2011-2033 du 29 décembre 2011 relatif à la surveillance médicale postprofessionnelle des personnes exposées à des agents cancérogènes et à la prise en compte de la majoration destinée à financer la contribution de la branche accidents du travail et maladies professionnelles aux dépenses engendrées par les retraites à raison de la pénibilité dans le calcul des cotisations d'accidents du travail et de maladies professionnelles — `JORFTEXT000025055263`
+- Décret n° 2011-2034 du 29 décembre 2011 relatif à l'âge d'ouverture du droit à pension de retraite — `JORFTEXT000025055301`
+- Décret n° 2011-2036 du 29 décembre 2011 pris en application de l'article 55 de la loi n° 2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 et relatif aux modalités de recouvrement des produits locaux — `JORFTEXT000025055698`
+- Décret n° 2011-2038 du 29 décembre 2011 relatif à l'assiette forfaitaire des cotisations de sécurité sociale de début d'activité dues, à titre provisionnel, par les travailleurs indépendants non agricoles — `JORFTEXT000025055789`
+- Décret n° 2011-2039 du 29 décembre 2011 fixant les taux de cotisations complémentaires des régimes de protection sociale des personnes salariées et non salariées agricoles — `JORFTEXT000025056053`
+- Décret n° 2011-2041 du 29 décembre 2011 modifiant le décret n° 2010-888 du 28 juillet 2010 relatif aux conditions générales de l'appréciation de la valeur professionnelle des fonctionnaires de l'Etat — `JORFTEXT000025056275`
+- Décret n° 2011-2042 du 29 décembre 2011 portant suppression de la commission interministérielle chargée d'examiner les candidatures à un corps de l'Etat de fonctionnaires internationaux et suppression de la commission relative à la dérogation aux règles d'accès au corps des attachés — `JORFTEXT000025056295`
+- Décret n° 2011-2044 du 29 décembre 2011 portant suppression du dépôt des papiers publics des colonies — `JORFTEXT000025056465`
+- Décret n° 2011-2046 du 29 décembre 2011 modifiant certaines dispositions du code de la route relatives au contrôle technique — `JORFTEXT000025056645`
+- Décret n° 2011-2050 du 29 décembre 2011 modifiant l'article R. 351-2 du code de l'aviation civile — `JORFTEXT000025059636`
+- Décret n° 2011-2054 du 29 décembre 2011 pris pour l'application de l'ordonnance n° 2011-1539 du 16 novembre 2011 relative à la définition des surfaces de plancher prises en compte dans le droit de l'urbanisme — `JORFTEXT000025059730`
+- Décret n° 2011-2055 du 29 décembre 2011 modifiant le décret n° 2007-1873 du 26 décembre 2007 instituant une aide à l'acquisition des véhicules propres — `JORFTEXT000025059779`
+- Décret n° 2011-2056 du 29 décembre 2011 relatif aux plafonds de loyer des locataires applicables au dispositif d'aide à l'investissement locatif prévu à l'article 199 septvicies du code général des impôts — `JORFTEXT000025059803`
+- Décret n° 2011-2062 du 29 décembre 2011 relatif aux taxes prévues aux articles L. 311-13, L. 311-14 et L. 311-15 du code de l'entrée et du séjour des étrangers et du droit d'asile — `JORFTEXT000025060088`
+- Décret n° 2011-2076 du 29 décembre 2011 pris pour l'application des articles L. 5151-1, L. 5241-6 et L. 5342-13 du code général de la propriété des personnes publiques et du IV de l'article 169 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000025060599`
+- Décret n° 2011-2104 du 29 décembre 2011 modifiant le décret n° 95-665 du 9 mai 1995 portant règlement général du brevet de technicien supérieur — `JORFTEXT000025061618`
+- Décret n° 2011-2048 du 30 décembre 2011 relatif à Campus France — `JORFTEXT000025059513`
+- Décret n° 2011-2049 du 30 décembre 2011 portant statut particulier du corps des secrétaires de chancellerie — `JORFTEXT000025059587`
+- Décret n° 2011-2051 du 30 décembre 2011 modifiant diverses dispositions du code de la défense — `JORFTEXT000025059644`
+- Décret n° 2011-2052 du 30 décembre 2011 relatif à la rémunération des militaires en service à l'étranger — `JORFTEXT000025059678`
+- Décret n° 2011-2053 du 30 décembre 2011 relatif aux modalités de représentation et de participation des militaires — `JORFTEXT000025059718`
+- Décret n° 2011-2057 du 30 décembre 2011 modifiant la procédure d'enregistrement des demandes de logement locatif social — `JORFTEXT000025059812`
+- Décret n° 2011-2058 du 30 décembre 2011 relatif au contenu de l'annexe environnementale mentionnée à l'article L. 125-9 du code de l'environnement — `JORFTEXT000025059834`
+- Décret n° 2011-2059 du 30 décembre 2011 relatif aux prêts ne portant pas intérêt consentis pour financer la primo-accession à la propriété — `JORFTEXT000025059864`
+- Décret n° 2011-2060 du 30 décembre 2011 pris pour l'application de l'article 234 du code général des impôts relatif à la taxe sur les loyers élevés des logements de petite surface — `JORFTEXT000025059888`
+- Décret n° 2011-2061 du 30 décembre 2011 modifiant le décret n° 95-735 du 10 mai 1995 relatif à la rémunération des membres du Conseil supérieur de la magistrature ainsi que des membres du secrétariat administratif de ce conseil — `JORFTEXT000025060055`
+- Décret n° 2011-2063 du 30 décembre 2011 portant dissolution de la brigade rapide d'intervention de La Chaussée-Saint-Victor (Loir-et-Cher) et création corrélative de la brigade rapide d'intervention de Lucé (Eure-et-Loir) — `JORFTEXT000025060120`
+- Décret n° 2011-2064 du 30 décembre 2011 relatif aux modalités de détermination de la cotisation foncière des entreprises et de la cotisation sur la valeur ajoutée des entreprises et à la répartition du produit de la taxe sur les éoliennes maritimes — `JORFTEXT000025060146`
+- Décret n° 2011-2065 du 30 décembre 2011 relatif aux règles de passation des baux emphytéotiques administratifs — `JORFTEXT000025060174`
+- Décret n° 2011-2066 du 30 décembre 2011 pris pour l'application de l'article 1605 nonies du code général des impôts relatif à la taxe sur la cession à titre onéreux de terrains nus rendus constructibles — `JORFTEXT000025060198`
+- Décret n° 2011-2067 du 30 décembre 2011 fixant les obligations déclaratives liées à l'extension du champ de la réduction d'impôt au titre des investissements ou des travaux forestiers et pris pour l'application de l'article 199 decies H du code général des impôts — `JORFTEXT000025060224`
+- Décret n° 2011-2068 du 30 décembre 2011 relatif aux modalités de répartition entre les chambres de commerce et d'industrie de région de la taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises — `JORFTEXT000025060241`
+- Décret n° 2011-2069 du 30 décembre 2011 portant fixation pour l'année 2011 du taux des abattements des bases d'impositions directes locales dont bénéficie La Poste au titre de sa mission d'aménagement du territoire — `JORFTEXT000025060260`
+- Décret n° 2011-2070 du 30 décembre 2011 fixant le plafond des revenus du foyer fiscal pour l'éligibilité au crédit d'impôt sur le revenu en faveur du développement durable de dépenses de travaux financées par une avance remboursable ne portant pas intérêt — `JORFTEXT000025060273`
+- Décret n° 2011-2071 du 30 décembre 2011 relatif à l'émission des valeurs du Trésor — `JORFTEXT000025060285`
+- Décret n° 2011-2072 du 30 décembre 2011 relatif à la modification du calendrier de mise en œuvre du droit des assurés à l'information sur leur retraite — `JORFTEXT000025060337`
+- Décret n° 2011-2073 du 30 décembre 2011 relatif à la mise en œuvre des prestations du droit à l'information des assurés sur la retraite créées par l'article 6 de la loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites — `JORFTEXT000025060367`
+- Décret n° 2011-2074 du 30 décembre 2011 relatif à la gouvernance des régimes d'assurance vieillesse complémentaire des artistes et auteurs relevant de l'article L. 382-1 du code de la sécurité sociale — `JORFTEXT000025060405`
+- Décret n° 2011-2075 du 30 décembre 2011 relatif aux jeunes accueillis en centre de formation d'apprentis — `JORFTEXT000025060481`
+- Décret n° 2011-2077 du 30 décembre 2011 modifiant le décret n° 63-1104 du 30 octobre 1963 relatif au régime d'allocations viagères des gérants de débits de tabac — `JORFTEXT000025060657`
+- Décret n° 2011-2078 du 30 décembre 2011 modifiant le décret n° 2006-1795 du 23 décembre 2006 portant création d'un comptable spécialisé du domaine — `JORFTEXT000025060669`
+- Décret n° 2011-2079 du 30 décembre 2011 modifiant le décret n° 2008-1328 du 15 décembre 2008 relatif au taux des cotisations du régime des pensions des ouvriers des établissements industriels de l'Etat — `JORFTEXT000025060713`
+- Décret n° 2011-2081 du 30 décembre 2011 portant création d'une remise additionnelle en faveur des débitants de tabac — `JORFTEXT000025060753`
+- Décret n° 2011-2082 du 30 décembre 2011 relatif aux modalités de détermination du plafond de la sécurité sociale — `JORFTEXT000025060768`
+- Décret n° 2011-2083 du 30 décembre 2011 portant diverses dispositions relatives aux compensations généralisées et bilatérales — `JORFTEXT000025060784`
+- Décret n° 2011-2084 du 30 décembre 2011 modifiant les dispositions comptables relatives à l'Institution de retraite complémentaire des agents non titulaires de l'Etat et des collectivités publiques — `JORFTEXT000025060817`
+- Décret n° 2011-2085 du 30 décembre 2011 relatif à l'exonération générale sur les bas salaires et au taux des cotisations et de la contribution sociales applicables à Mayotte — `JORFTEXT000025060833`
+- Décret n° 2011-2086 du 30 décembre 2011 portant adaptation des modalités de calcul de la réduction générale de cotisations patronales de sécurité sociale — `JORFTEXT000025060852`
+- Décret n° 2011-2087 du 30 décembre 2011 relatif à la normalisation des taux et assiette de la cotisation maladie, maternité, accidents du travail et maladie professionnelle du personnel des industries électriques et gazières — `JORFTEXT000025060872`
+- Décret n° 2011-2088 du 30 décembre 2011 relatif à l'agrément des repères destinés à l'identification des animaux des espèces bovine, ovine, caprine, porcine et équine — `JORFTEXT000025060936`
+- Décret n° 2011-2089 du 30 décembre 2011 relatif aux fonds de mutualisation des risques sanitaires et environnementaux en agriculture — `JORFTEXT000025060957`
+- Décret n° 2011-2090 du 30 décembre 2011 relatif à la participation du personnel de l'abattoir au contrôle de la production de viande de volailles et de lagomorphes — `JORFTEXT000025060982`
+- Décret n° 2011-2091 du 30 décembre 2011 relatif aux conditions d'agrément des repères destinés à l'identification officielle des animaux des espèces bovine, ovine, caprine, porcine et équine — `JORFTEXT000025061006`
+- Décret n° 2011-2092 du 30 décembre 2011 relatif aux matériels destinés à l'application de produits phytopharmaceutiques et au contrôle périodique obligatoire des pulvérisateurs — `JORFTEXT000025061023`
+- Décret n° 2011-2093 du 30 décembre 2011 fixant les modalités de création de services communs entre les établissements du réseau des chambres d'agriculture — `JORFTEXT000025061037`
+- Décret n° 2011-2094 du 30 décembre 2011 relatif à l'intégration d'aides couplées dans le régime de paiement unique prévue par le règlement (CE) n° 73/2009 du 19 janvier 2009 — `JORFTEXT000025061050`
+- Décret n° 2011-2095 du 30 décembre 2011 relatif à l'octroi de dotations issues de la réserve de droits à paiement unique — `JORFTEXT000025061069`
+- Décret n° 2011-2096 du 30 décembre 2011 portant modification et création de traitements automatisés de données à caractère personnel relatifs au revenu de solidarité active et à l'allocation aux adultes handicapés — `JORFTEXT000025061238`
+- Décret n° 2011-2097 du 30 décembre 2011 portant extension et adaptation du revenu de solidarité active au Département de Mayotte — `JORFTEXT000025061291`
+- Décret n° 2011-2098 du 30 décembre 2011 portant diverses dispositions relatives aux prestations servies par les organismes débiteurs des prestations familiales — `JORFTEXT000025061387`
+- Décret n° 2011-2099 du 30 décembre 2011 relatif à la revalorisation de l'allocation de logement — `JORFTEXT000025061407`
+- Décret n° 2011-2100 du 30 décembre 2011 relatif aux prestations familiales dans le Département de Mayotte — `JORFTEXT000025061424`
+- Décret n° 2011-2101 du 30 décembre 2011 relatif au conseil d'orientation pour la gestion des prestations familiales à Mayotte — `JORFTEXT000025061461`
+- Décret n° 2011-2102 du 30 décembre 2011 modifiant le décret n° 2011-184 du 15 février 2011 relatif aux comités techniques dans les administrations et les établissements publics de l'Etat — `JORFTEXT000025061523`
+- Décret n° 2011-2103 du 30 décembre 2011 portant relèvement des bornes d'âge de la retraite des fonctionnaires, des militaires et des ouvriers de l'Etat — `JORFTEXT000025061534`
+- Décret n° 2011-2105 du 30 décembre 2011 portant approbation du schéma départemental d'orientation minière (SDOM) de la Guyane — `JORFTEXT000025061641`
+- Décret n° 2011-2106 du 30 décembre 2011 portant dispositions de mise en œuvre du schéma départemental d'orientation minière (SDOM) de la Guyane — `JORFTEXT000025061658`
+- Décret n° 2011-2107 du 30 décembre 2011 relatif à la transmission au contrôle de légalité par voie électronique des actes des établissements publics de la Polynésie française — `JORFTEXT000025061861`
+- Décret n° 2011-2108 du 30 décembre 2011 portant organisation de la surveillance de la navigation maritime — `JORFTEXT000025061871`
+- Décret n° 2011-2109 du 30 décembre 2011 portant création du Conseil supérieur des gens de mer — `JORFTEXT000025061915`
+- Décret n° 2011-2110 du 30 décembre 2011 modifiant le décret n° 2008-548 du 11 juin 2008 relatif à la commission interministérielle de coordination des contrôles portant sur les opérations cofinancées par les fonds européens — `JORFTEXT000025062283`
+- Décret n° 2011-2111 du 30 décembre 2011 portant dissolution du peloton de gendarmerie de montagne de Munster (Haut-Rhin) et création corrélative de celui d'Hohrod (Haut-Rhin) — `JORFTEXT000025062299`
+- Décret n° 2011-2112 du 30 décembre 2011 fixant les obligations déclaratives des redevables de la taxe bancaire de risque systémique — `JORFTEXT000025062349`
+- Décret n° 2011-2113 du 30 décembre 2011 relatif à l'Agence nationale du développement professionnel continu — `JORFTEXT000025062356`
+- Décret n° 2011-2114 du 30 décembre 2011 relatif au développement professionnel continu des professionnels de santé paramédicaux — `JORFTEXT000025062401`
+- Décret n° 2011-2115 du 30 décembre 2011 relatif au développement professionnel continu des chirurgiens-dentistes — `JORFTEXT000025062430`
+- Décret n° 2011-2116 du 30 décembre 2011 relatif au développement professionnel continu des médecins — `JORFTEXT000025062446`
+- Décret n° 2011-2117 du 30 décembre 2011 relatif au développement professionnel continu des sages-femmes — `JORFTEXT000025062464`
+- Décret n° 2011-2118 du 30 décembre 2011 relatif au développement professionnel continu des pharmaciens — `JORFTEXT000025062477`
+- Décret n° 2011-2119 du 30 décembre 2011 relatif aux modalités de transmission d'un échantillon biologique entre laboratoires de biologie médicale — `JORFTEXT000025062493`
+- Décret n° 2011-2120 du 30 décembre 2011 actualisant certains termes utilisés dans le code de la sécurité sociale — `JORFTEXT000025062524`
+- Décret n° 2011-2121 du 30 décembre 2011 relatif au fonds pour le développement de la vie associative — `JORFTEXT000025062552`
+- Décret n° 2011-2122 du 30 décembre 2011 relatif aux modalités d'arrêt de l'accès à une activité d'offre de paris ou de jeux d'argent et de hasard en ligne non autorisée — `JORFTEXT000025062583`
+
+## 2012
+
+- Décret n° 2012-1 du 2 janvier 2012 modifiant le décret n° 98-1057 du 16 novembre 1998 relatif au régime indemnitaire de certains personnels paramédicaux civils du ministère de la défense — `JORFTEXT000025083485`
+- Décret n° 2012-2 du 2 janvier 2012 relatif aux conventions types de coordination en matière de police municipale — `JORFTEXT000025083497`
+- Décret n° 2012-3 du 3 janvier 2012 portant diverses mesures de sécurité routière — `JORFTEXT000025083522`
+- Décret n° 2012-12 du 4 janvier 2012 relatif aux conventions d'utilité sociale des organismes d'habitations à loyer modéré pour les logements-foyers — `JORFTEXT000025105234`
+- Décret n° 2012-13 du 4 janvier 2012 relatif à la prévention et à la gestion des déchets ménagers issus de produits chimiques pouvant présenter un risque significatif pour la santé et l'environnement — `JORFTEXT000025105252`
+- Décret n° 2012-17 du 4 janvier 2012 relatif à diverses mesures de protection sociale agricole et pris en application de l'ordonnance n° 2010-104 du 28 janvier 2010 — `JORFTEXT000025105740`
+- Décret n° 2012-18 du 4 janvier 2012 pris en application de l'ordonnance n° 2010-104 du 28 janvier 2010 relatif à diverses mesures de protection sociale agricole — `JORFTEXT000025105789`
+- Décret n° 2012-19 du 4 janvier 2012 modifiant le décret n° 57-549 du 2 mai 1957 portant institution de l'ordre des Arts et des lettres — `JORFTEXT000025105875`
+- Décret n° 2012-4 du 4 janvier 2012 modifiant le décret du 23 septembre 2004 portant attribution du bénéfice de la campagne simple aux militaires en service sur le territoire de l'Afghanistan, pays et eaux avoisinants — `JORFTEXT000025104825`
+- Décret n° 2012-5 du 4 janvier 2012 portant attribution du bénéfice de la campagne simple aux militaires en service sur le territoire de la Jamahiriya arabe libyenne — `JORFTEXT000025104830`
+- Décret n° 2012-14 du 5 janvier 2012 relatif à l'évaluation des moyens d'aération et à la mesure des polluants effectuées au titre de la surveillance de la qualité de l'air intérieur de certains établissements recevant du public — `JORFTEXT000025105291`
+- Décret n° 2012-15 du 5 janvier 2012 relatif au régime d'assurance maladie, maternité, invalidité et décès en vigueur à Mayotte — `JORFTEXT000025105488`
+- Décret n° 2012-16 du 5 janvier 2012 relatif à l'organisation académique — `JORFTEXT000025105579`
+- Décret n° 2012-20 du 6 janvier 2012 relatif au passeport diplomatique et à l'authentification de son titulaire — `JORFTEXT000025114519`
+- Décret n° 2012-21 du 6 janvier 2012 relatif à certaines dérogations aux mesures de protection de la faune et de la flore — `JORFTEXT000025114572`
+- Décret n° 2012-22 du 6 janvier 2012 relatif à la gestion des déchets d'éléments d'ameublement — `JORFTEXT000025114585`
+- Décret n° 2012-23 du 6 janvier 2012 relatif aux contrôles et aux sanctions applicables dans le cadre du dispositif des certificats d'économies d'énergie — `JORFTEXT000025114619`
+- Décret n° 2012-24 du 6 janvier 2012 relatif aux modalités de versement et de recouvrement des contributions sur certains régimes de retraite à prestations définies à droits aléatoires — `JORFTEXT000025114696`
+- Décret n° 2012-25 du 9 janvier 2012 relatif au caractère collectif et obligatoire des garanties de protection sociale complémentaire — `JORFTEXT000025129853`
+- Décret n° 2012-26 du 9 janvier 2012 relatif à la commission scientifique indépendante des médecins — `JORFTEXT000025129871`
+- Décret n° 2012-27 du 9 janvier 2012 relatif à la commission scientifique indépendante des sages-femmes — `JORFTEXT000025129881`
+- Décret n° 2012-28 du 9 janvier 2012 relatif à la commission scientifique indépendante des chirurgiens-dentistes — `JORFTEXT000025129891`
+- Décret n° 2012-29 du 9 janvier 2012 relatif à la commission scientifique indépendante des pharmaciens — `JORFTEXT000025129901`
+- Décret n° 2012-30 du 9 janvier 2012 relatif à la commission scientifique du Haut Conseil des professions paramédicales — `JORFTEXT000025129914`
+- Décret n° 2012-31 du 9 janvier 2012 modifiant le décret n° 2010-1007 du 26 août 2010 fixant l'échelonnement indiciaire de certains personnels enseignants, d'éducation et d'orientation relevant du ministre de l'éducation nationale — `JORFTEXT000025129934`
+- Décret n° 2012-33 du 9 janvier 2012 modifiant le décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics — `JORFTEXT000025130011`
+- Décret n° 2012-35 du 10 janvier 2012 pris pour l'application des dispositions du quatrième alinéa de l'article L. 4311-1 du code de la santé publique — `JORFTEXT000025135341`
+- Décret n° 2012-37 du 11 janvier 2012 portant relèvement du minimum de traitement dans la fonction publique et attribution de points d'indice majoré à certains personnels civils et militaires de l'Etat, personnels des collectivités territoriales et des établissements publics de santé — `JORFTEXT000025135486`
+- Décret n° 2012-40 du 12 janvier 2012 portant création du label « LabelFrancEducation » — `JORFTEXT000025145183`
+- Décret n° 2012-41 du 12 janvier 2012 relatif aux installations de production d'électricité à partir de sources d'énergie renouvelable — `JORFTEXT000025145211`
+- Décret n° 2012-42 du 12 janvier 2012 modifiant les dispositions relatives à l'application de gestion des dossiers des ressortissants étrangers en France — `JORFTEXT000025145283`
+- Décret n° 2012-43 du 13 janvier 2012 relatif à la participation de l'assuré prévue à l'article L. 322-2 du code de la sécurité sociale — `JORFTEXT000025145365`
+- Décret n° 2012-45 du 13 janvier 2012 portant création de la Conférence nationale du sport — `JORFTEXT000025146295`
+- Décret n° 2012-46 du 16 janvier 2012 pris pour l'application des dispositions de l'article 210 E du code général des impôts — `JORFTEXT000025167219`
+- Décret n° 2012-47 du 16 janvier 2012 complétant la liste des maladies faisant l'objet d'une transmission obligatoire de données individuelles à l'autorité sanitaire — `JORFTEXT000025167238`
+- Décret n° 2012-48 du 16 janvier 2012 relatif à l'agrément des établissements procédant à des échanges d'animaux, de spermes, d'ovules ou d'embryons — `JORFTEXT000025167275`
+- Décret n° 2012-49 du 16 janvier 2012 relatif aux conditions de reconnaissance, d'évaluation et d'indemnisation des calamités agricoles — `JORFTEXT000025167289`
+- Décret n° 2012-50 du 17 janvier 2012 modifiant le décret n° 2010-1262 du 22 octobre 2010 relatif à l'impression par l'Imprimerie nationale de documents relevant du ministère de la défense — `JORFTEXT000025170824`
+- Décret n° 2012-52 du 17 janvier 2012 portant modification de certaines dispositions relatives à l'organisation de la commission d'examen des pratiques commerciales — `JORFTEXT000025170947`
+- Décret n° 2012-53 du 17 janvier 2012 relatif au répertoire national commun de la protection sociale (RNCPS) — `JORFTEXT000025170969`
+- Décret n° 2012-51 du 18 janvier 2012 portant convocation des électeurs sénatoriaux du département de la Lozère — `JORFTEXT000025170922`
+- Décret n° 2012-58 du 18 janvier 2012 relatif à la certification de conformité des équipements routiers — `JORFTEXT000025175131`
+- Décret n° 2012-59 du 18 janvier 2012 relatif à la délivrance au public de certaines informations cadastrales — `JORFTEXT000025175261`
+- Décret n° 2012-63 du 19 janvier 2012 relatif à l'aide alimentaire — `JORFTEXT000025178110`
+- Décret n° 2012-62 du 20 janvier 2012 relatif aux garanties d'origine de l'électricité produite à partir de sources renouvelables ou par cogénération — `JORFTEXT000025178026`
+- Décret n° 2012-65 du 20 janvier 2012 portant attribution du bénéfice de la campagne simple aux militaires en service sur le territoire du Kosovo — `JORFTEXT000025178815`
+- Décret n° 2012-66 du 20 janvier 2012 relatif à la résolution amiable des différends — `JORFTEXT000025179010`
+- Décret n° 2012-67 du 20 janvier 2012 fixant les seuils imposant la création d'un comité des rémunérations dans les établissements de crédit, entreprises d'investissement et sociétés de capital-risque — `JORFTEXT000025179160`
+- Décret n° 2012-68 du 20 janvier 2012 relatif à l'organisation financière et comptable de la Caisse nationale du régime social des indépendants — `JORFTEXT000025179179`
+- Décret n° 2012-69 du 20 janvier 2012 relatif à la protection sociale complémentaire des agents contractuels de droit public de l'opérateur France Travail — `JORFTEXT000025179215`
+- Décret n° 2012-70 du 20 janvier 2012 relatif aux installations de service du réseau ferroviaire — `JORFTEXT000025179313`
+- Décret n° 2012-71 du 23 janvier 2012 fixant les contingents de croix de la Légion d'honneur pour la période du 1er janvier 2012 au 31 décembre 2014 — `JORFTEXT000025193324`
+- Décret n° 2012-72 du 23 janvier 2012 fixant les contingents de croix de l'ordre national du Mérite pour la période du 1er janvier 2012 au 31 décembre 2014 — `JORFTEXT000025193330`
+- Décret n° 2012-73 du 23 janvier 2012 fixant le contingent de médailles militaires pour la période du 1er janvier 2012 au 31 décembre 2014 — `JORFTEXT000025193334`
+- Décret n° 2012-74 du 23 janvier 2012 fixant les contingents de croix de la Légion d'honneur et de médailles militaires destinées aux étrangers pour la période du 1er janvier 2012 au 31 décembre 2014 — `JORFTEXT000025193339`
+- Décret n° 2012-75 du 23 janvier 2012 fixant les contingents de croix de l'ordre national du Mérite destinées aux étrangers pour la période du 1er janvier 2012 au 31 décembre 2014 — `JORFTEXT000025193344`
+- Décret n° 2012-76 du 23 janvier 2012 modifiant l'article R. 162-52 du code de la sécurité sociale — `JORFTEXT000025193447`
+- Décret n° 2012-78 du 23 janvier 2012 portant statut particulier du corps des techniciens et techniciens supérieurs hospitaliers de l'Assistance publique-hôpitaux de Paris — `JORFTEXT000025195530`
+- Décret n° 2012-80 du 23 janvier 2012 relatif aux accords collectifs mentionnés à l'article L. 230-4 du code rural et de la pêche maritime — `JORFTEXT000025195679`
+- Décret n° 2012-81 du 23 janvier 2012 fixant les conditions d'intervention de la première section du Fonds national de gestion des risques en agriculture — `JORFTEXT000025195693`
+- Décret n° 2012-82 du 23 janvier 2012 relatif aux conditions d'exercice de l'activité d'évaluation externe des établissements et services sociaux et médico-sociaux par des prestataires établis dans un autre Etat membre de l'Union européenne ou partie à l'accord sur l'Espace économique européen — `JORFTEXT000025195789`
+- Décret n° 2012-83 du 24 janvier 2012 relatif aux parcs naturels régionaux et portant diverses dispositions relatives aux parcs naturels marins et aux réserves naturelles — `JORFTEXT000025199018`
+- Décret n° 2012-84 du 24 janvier 2012 relatif à la participation financière des préleveurs irrigants aux dépenses liées aux missions de l'organisme unique de gestion collective des prélèvements d'eau pour l'irrigation — `JORFTEXT000025199089`
+- Décret n° 2012-85 du 25 janvier 2012 fixant le cahier des charges de la société nationale de programme en charge de l'audiovisuel extérieur de la France — `JORFTEXT000025199244`
+- Décret n° 2012-87 du 25 janvier 2012 relatif aux exonérations de la taxe d'aménagement prévues par l'article L. 331-7 du code de l'urbanisme — `JORFTEXT000025202074`
+- Décret n° 2012-88 du 25 janvier 2012 pris pour la mise en œuvre de la réforme de la fiscalité de l'aménagement — `JORFTEXT000025202124`
+- Décret n° 2012-89 du 25 janvier 2012 relatif au jugement des recours devant la Cour nationale du droit d'asile et aux contentieux des mesures d'éloignement et des refus d'entrée sur le territoire français au titre de l'asile — `JORFTEXT000025202176`
+- Décret n° 2012-90 du 25 janvier 2012 relatif à la rétention administrative de longue durée de certains étrangers — `JORFTEXT000025202201`
+- Décret n° 2012-93 du 25 janvier 2012 relatif aux modalités de mise en œuvre des articles L. 612-1 à L. 612-6 et L. 621-13 et L. 621-14 du code rural et de la pêche maritime — `JORFTEXT000025202849`
+- Décret n° 2012-94 du 25 janvier 2012 relatif à l'identification des opérateurs souhaitant intervenir pour tout ou partie dans la production, la transformation, l'élaboration ou le conditionnement d'un produit bénéficiant d'un label rouge, d'une spécialité traditionnelle garantie ou d'une indication géographique protégée — `JORFTEXT000025202878`
+- Décret n° 2012-95 du 25 janvier 2012 relatif à l'organisation du contentieux général et technique de la sécurité sociale — `JORFTEXT000025202934`
+- Décret n° 2012-100 du 26 janvier 2012 relatif à l'immatriculation des intermédiaires en opérations de banque et en services de paiements, des conseillers en investissements financiers et des agents liés — `JORFTEXT000025208302`
+- Décret n° 2012-101 du 26 janvier 2012 relatif aux intermédiaires en opérations de banque et en services de paiements — `JORFTEXT000025208358`
+- Décret n° 2012-91 du 26 janvier 2012 relatif aux groupements d'intérêt public — `JORFTEXT000025202222`
+- Décret n° 2012-96 du 26 janvier 2012 relatif à la déconcentration de certaines mesures de nomination et de gestion des enseignants associés des établissements d'enseignement supérieur et de recherche relevant du ministre chargé de l'enseignement supérieur — `JORFTEXT000025202954`
+- Décret n° 2012-99 du 26 janvier 2012 relatif au registre tenu par les personnes dont l'activité professionnelle comporte la vente ou l'échange de certains objets mobiliers — `JORFTEXT000025208275`
+- Décret n° 2012-102 du 27 janvier 2012 pris pour l'application de l'article L. 165-3 du code de la sécurité sociale et relatif à la pénalité financière pouvant sanctionner la non-réalisation d'études de suivi par les fabricants ou distributeurs de dispositifs médicaux à usage individuel — `JORFTEXT000025208386`
+- Décret n° 2012-103 du 27 janvier 2012 relatif à l'utilisation des ressources issues de la taxe instituée par l'article 1519 B du code général des impôts — `JORFTEXT000025208555`
+- Décret n° 2012-104 du 27 janvier 2012 relatif à l'écolabel des produits de la pêche maritime — `JORFTEXT000025208585`
+- Décret n° 2012-105 du 27 janvier 2012 portant application du titre II de la loi n° 2011-884 du 27 juillet 2011 relative aux collectivités territoriales de Guyane et de Martinique — `JORFTEXT000025208629`
+- Décret n° 2012-106 du 27 janvier 2012 fixant la composition et les modalités de fonctionnement de l'observatoire de la fonction publique de Saint-Pierre-et-Miquelon — `JORFTEXT000025208645`
+- Décret n° 2012-110 du 27 janvier 2012 modifiant le décret n° 2008-936 du 12 septembre 2008 relatif aux élèves de l'école d'enseignement technique de l'armée de l'air — `JORFTEXT000025208935`
+- Décret n° 2012-111 du 27 janvier 2012 relatif à l'obligation de réalisation d'un audit énergétique pour les bâtiments à usage principal d'habitation en copropriété de cinquante lots ou plus et à la réglementation thermique des bâtiments neufs — `JORFTEXT000025208972`
+- Décret n° 2012-112 du 27 janvier 2012 modifiant le décret n° 96-926 du 17 octobre 1996 relatif à la vidéoprotection pris pour l'application des articles 10 et 10-1 de la loi n° 95-73 du 21 janvier 1995 et portant application de l'article L. 126-1-1 du code de la construction et de l'habitation — `JORFTEXT000025209001`
+- Décret n° 2012-113 du 27 janvier 2012 relatif au placement sous surveillance électronique mobile de certains étrangers assignés à résidence dans l'attente de leur éloignement — `JORFTEXT000025209057`
+- Décret n° 2012-114 du 27 janvier 2012 modifiant le décret n° 2007-94 du 24 janvier 2007 pris en application de l'article 6 de la loi n° 2005-157 du 23 février 2005 relative au développement des territoires ruraux — `JORFTEXT000025209167`
+- Décret n° 2012-115 du 27 janvier 2012 relatif à la transmission de données par les producteurs, transformateurs et distributeurs de produits alimentaires — `JORFTEXT000025209260`
+- Décret n° 2012-97 du 27 janvier 2012 relatif à la définition d'un descriptif détaillé des réseaux des services publics de l'eau et de l'assainissement et d'un plan d'actions pour la réduction des pertes d'eau du réseau de distribution d'eau potable — `JORFTEXT000025208197`
+- Décret n° 2012-98 du 27 janvier 2012 relatif à l'exécution par le procureur de la République des décisions de retour prises en application des instruments internationaux et européens relatifs au déplacement illicite international d'enfants — `JORFTEXT000025208238`
+- Décret n° 2012-117 du 30 janvier 2012 relatif à la contribution du service de santé des armées à la politique de santé publique — `JORFTEXT000025240775`
+- Décret n° 2012-118 du 30 janvier 2012 relatif à la publicité extérieure, aux enseignes et aux préenseignes — `JORFTEXT000025240851`
+- Décret n° 2012-119 du 30 janvier 2012 modifiant le décret n° 50-143 du 1er février 1950 pris pour l'exécution de la loi n° 49-956 du 16 juillet 1949 sur les publications destinées à la jeunesse — `JORFTEXT000025240989`
+- Décret n° 2012-120 du 30 janvier 2012 pris pour l'application de la loi n° 2011-850 du 20 juillet 2011 de libéralisation des ventes volontaires de meubles aux enchères publiques — `JORFTEXT000025241034`
+- Décret n° 2012-122 du 30 janvier 2012 relatif à l'entrepreneur individuel à responsabilité limitée — `JORFTEXT000025241174`
+- Décret n° 2012-123 du 30 janvier 2012 relatif à la compétence des officiers du ministère public en matière d'amendes forfaitaires concernant des contraventions commises au préjudice de certains exploitants de services de transport public de personnes — `JORFTEXT000025241199`
+- Décret n° 2012-124 du 30 janvier 2012 relatif à la mise en œuvre de diverses dispositions de la loi n° 2010-1563 du 16 décembre 2010 de réforme des collectivités territoriales — `JORFTEXT000025241210`
+- Décret n° 2012-125 du 30 janvier 2012 relatif à la procédure extrajudiciaire d'identification des personnes décédées — `JORFTEXT000025241330`
+- Décret n° 2012-126 du 30 janvier 2012 relatif au niveau et à l'évaluation de la connaissance de l'histoire, de la culture et de la société françaises requis des postulants à la nationalité française au titre de l'article 21-24 du code civil — `JORFTEXT000025241373`
+- Décret n° 2012-127 du 30 janvier 2012 approuvant la charte des droits et devoirs du citoyen français prévue à l'article 21-24 du code civil — `JORFTEXT000025241393`
+- Décret n° 2012-128 du 30 janvier 2012 relatif à l'étiquetage des denrées alimentaires issues de filières qualifiées « sans organismes génétiquement modifiés » — `JORFTEXT000025241412`
+- Décret n° 2012-129 du 30 janvier 2012 relatif à la mise sur le marché des truffes et des denrées alimentaires en contenant — `JORFTEXT000025241445`
+- Décret n° 2012-130 du 30 janvier 2012 relatif aux obligations déclaratives en matière d'options de souscription ou d'achat d'actions — `JORFTEXT000025241472`
+- Décret n° 2012-131 du 30 janvier 2012 relatif aux obligations déclaratives en matière d'attributions d'actions gratuites, d'options sur titres et de bons de souscription de parts de créateur d'entreprise — `JORFTEXT000025241492`
+- Décret n° 2012-133 du 30 janvier 2012 relatif au délai de la procédure contradictoire observée lors du contrôle de la contribution supplémentaire à l'apprentissage — `JORFTEXT000025241556`
+- Décret n° 2012-134 du 30 janvier 2012 tirant les conséquences de la création de la fiche prévue à l'article L. 4121-3-1 du code du travail — `JORFTEXT000025241565`
+- Décret n° 2012-135 du 30 janvier 2012 relatif à l'organisation de la médecine du travail — `JORFTEXT000025241584`
+- Décret n° 2012-136 du 30 janvier 2012 relatif à la fiche prévue à l'article L. 4121-3-1 du code du travail — `JORFTEXT000025241629`
+- Décret n° 2012-137 du 30 janvier 2012 relatif à l'organisation et au fonctionnement des services de santé au travail — `JORFTEXT000025241642`
+- Décret n° 2012-138 du 30 janvier 2012 relatif aux majorations de durée d'assurance pour enfants des assurés sociaux du régime général, du régime agricole et des régimes de retraite des artisans, commerçants, professions libérales, avocats, ministres des cultes et membres des congrégations et collectivités religieuses et de Saint-Pierre-et-Miquelon — `JORFTEXT000025241729`
+- Décret n° 2012-139 du 30 janvier 2012 relatif à la fusion des régimes complémentaires d'assurance vieillesse des professions industrielles, commerciales et artisanales — `JORFTEXT000025241814`
+- Décret n° 2012-140 du 30 janvier 2012 relatif aux conditions d'autorisation d'entrée sur le territoire et d'introduction dans l'environnement de macro-organismes non indigènes utiles aux végétaux, notamment dans le cadre de la lutte biologique — `JORFTEXT000025241913`
+- Décret n° 2012-141 du 30 janvier 2012 relatif à la qualité nutritionnelle des repas servis dans le cadre de la restauration universitaire — `JORFTEXT000025241949`
+- Décret n° 2012-142 du 30 janvier 2012 relatif à la qualité nutritionnelle des repas servis dans le cadre des services de restauration des établissements pénitentiaires — `JORFTEXT000025241964`
+- Décret n° 2012-143 du 30 janvier 2012 relatif à la qualité nutritionnelle des repas servis dans le cadre des services de restauration des établissements de santé — `JORFTEXT000025241976`
+- Décret n° 2012-144 du 30 janvier 2012 relatif à la qualité nutritionnelle des repas servis dans le cadre des services de restauration des établissements sociaux et médico-sociaux — `JORFTEXT000025241990`
+- Décret n° 2012-145 du 30 janvier 2012 relatif à la qualité nutritionnelle des repas servis dans le cadre des services de restauration des établissements d'accueil des enfants de moins de six ans — `JORFTEXT000025242002`
+- Décret n° 2012-146 du 30 janvier 2012 relatif aux infractions à la loi n° 2011-590 du 26 mai 2011 relative au prix du livre numérique — `JORFTEXT000025242055`
+- Décret n° 2012-147 du 30 janvier 2012 relatif aux conditions de prise en compte de la certification dans le cadre de l'évaluation externe des établissements et services sociaux et médico-sociaux — `JORFTEXT000025242073`
+- Décret n° 2012-149 du 30 janvier 2012 relatif aux modalités d'intégration des activités internationales du Centre national des œuvres universitaires et scolaires à l'établissement public Campus France — `JORFTEXT000025242180`
+- Décret n° 2012-155 du 30 janvier 2012 relatif à la consolidation des cahiers des charges des appellations d'origine contrôlées laitières ou agroalimentaires — `JORFTEXT000025263836`
+- Décret n° 2012-156 du 30 janvier 2012 modifiant des dispositions statutaires relatives à certains corps d'enseignants-chercheurs assimilés aux professeurs des universités et aux maîtres de conférences — `JORFTEXT000025263883`
+- Décret n° 2012-161 du 30 janvier 2012 modifiant le décret n° 84-810 du 30 août 1984 relatif à la sauvegarde de la vie humaine en mer, à l'habitabilité à bord des navires et à la prévention de la pollution — `JORFTEXT000025270367`
+- Décret n° 2012-160 du 31 janvier 2012 relatif aux activités physiques ou sportives s'exerçant dans un environnement spécifique — `JORFTEXT000025270334`
+- Décret n° 2012-162 du 1er février 2012 modifiant le décret n° 2009-82 du 21 janvier 2009 pris pour l'application de l'article 149 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 — `JORFTEXT000025277349`
+- Décret n° 2012-163 du 1er février 2012 modifiant le décret n° 2005-1225 du 29 septembre 2005 instituant une aide au financement de la formation à la conduite et à la sécurité routière — `JORFTEXT000025277434`
+- Décret n° 2012-164 du 1er février 2012 relatif au brevet professionnel de la jeunesse, de l'éducation populaire et du sport — `JORFTEXT000025277579`
+- Décret n° 2012-165 du 1er février 2012 relatif au brevet professionnel de la jeunesse, de l'éducation populaire et du sport — `JORFTEXT000025277594`
+- Décret n° 2012-166 du 2 février 2012 portant désignation des autorités administratives compétentes en matière d'accueil dans les ports des navires ayant besoin d'assistance — `JORFTEXT000025277619`
+- Décret n° 2012-168 du 2 février 2012 modifiant le décret n° 80-692 du 2 septembre 1980 modifié relatif aux conditions de classement dans le personnel sous-marinier — `JORFTEXT000025282698`
+- Décret n° 2012-169 du 2 février 2012 relatif à l'attribution de la médaille d'honneur de la santé et des affaires sociales — `JORFTEXT000025282819`
+- Décret n° 2012-170 du 3 février 2012 modifiant le décret n° 85-603 du 10 juin 1985 relatif à l'hygiène et à la sécurité du travail ainsi qu'à la médecine professionnelle et préventive dans la fonction publique territoriale — `JORFTEXT000025283229`
+- Décret n° 2012-171 du 3 février 2012 modifiant le décret n° 88-286 du 24 mars 1988 modifié relatif au commandement des formations militaires de la sécurité civile — `JORFTEXT000025283338`
+- Décret n° 2012-174 du 6 février 2012 modifiant le décret n° 2008-1309 du 11 décembre 2008 portant création d'une indemnité de fonctions et d'objectifs attribuée à différents personnels d'encadrement relevant de la protection judiciaire de la jeunesse — `JORFTEXT000025335340`
+- Décret n° 2012-175 du 6 février 2012 relatif au dispositif d'établissement des cotations pour les marchés des viandes et des œufs — `JORFTEXT000025335572`
+- Décret n° 2012-176 du 6 février 2012 relatif aux commissions interrégionales des abattoirs — `JORFTEXT000025335582`
+- Décret n° 2012-177 du 6 février 2012 portant dissolution de l'établissement public de coopération scientifique « Aix-Marseille Université » — `JORFTEXT000025335648`
+- Décret n° 2012-183 du 7 février 2012 relatif à la formation et à l'indemnisation des salariés pendant les périodes d'activité partielle de longue durée — `JORFTEXT000025338842`
+- Décret n° 2012-184 du 7 février 2012 instituant une aide à l'embauche de jeunes de moins de vingt-six ans pour les très petites entreprises — `JORFTEXT000025338853`
+- Décret n° 2012-189 du 7 février 2012 relatif aux commissions de suivi de site — `JORFTEXT000025344282`
+- Décret n° 2012-190 du 7 février 2012 relatif aux emplois de directeur de service et de chef de service au Conseil d'Etat et à la Cour nationale du droit d'asile — `JORFTEXT000025344366`
+- Décret n° 2012-191 du 7 février 2012 pris pour l'application des articles 9 et 9-1 de la loi n° 88-227 du 11 mars 1988 relative à la transparence financière de la vie politique — `JORFTEXT000025344404`
+- Décret n° 2012-192 du 7 février 2012 relatif aux objectifs quantifiés de l'offre de soins — `JORFTEXT000025344443`
+- Décret n° 2012-193 du 7 février 2012 relatif aux cotisations d'assurance vieillesse et invalidité-décès des experts-comptables salariés — `JORFTEXT000025344457`
+- Décret n° 2012-195 du 7 février 2012 modifiant le décret n° 93-1335 du 20 décembre 1993 relatif à la déconcentration de certaines opérations de gestion concernant les professeurs des universités, les maîtres de conférences, les assistants de l'enseignement supérieur et les enseignants-chercheurs assimilés aux professeurs des universités et aux maîtres de conférences — `JORFTEXT000025344609`
+- Décret n° 2012-197 du 8 février 2012 modifiant le code de l'éducation (partie réglementaire) pour l'application des articles L. 6222-5-1 et L. 6325-4-1 du code du travail — `JORFTEXT000025348188`
+- Décret n° 2012-196 du 9 février 2012 revalorisant l'allocation temporaire d'attente, l'allocation de solidarité spécifique, l'allocation équivalent retraite et l'allocation transitoire de solidarité — `JORFTEXT000025348057`
+- Décret n° 2012-198 du 9 février 2012 relatif à un projet pilote dans le domaine du contrôle de la production de viande dans les abattoirs de volailles et de lagomorphes — `JORFTEXT000025348219`
+- Décret n° 2012-199 du 10 février 2012 portant publication de la décision CM-II-10-2.2 du 3 décembre 2010 relative à l'adoption d'amendements à l'article 6.29 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la Commission de la Moselle CM/2008-I-6 du 19 juin 2008 (ensemble une annexe) (1) — `JORFTEXT000025350566`
+- Décret n° 2012-202 du 10 février 2012 modifiant les conditions techniques de fonctionnement des établissements de santé qui exercent l'activité de traitement de l'insuffisance rénale chronique par la pratique de l'épuration extrarénale — `JORFTEXT000025350652`
+- Décret n° 2012-204 du 10 février 2012 modifiant le décret n° 2010-1441 du 22 novembre 2010 relatif à l'appellation d'origine contrôlée « Champagne » — `JORFTEXT000025350701`
+- Décret n° 2012-205 du 10 février 2012 modifiant le décret n° 99-945 du 16 novembre 1999 portant statut particulier du corps des administrateurs civils — `JORFTEXT000025350711`
+- Décret n° 2012-206 du 10 février 2012 modifiant le décret n° 2008-836 du 22 août 2008 fixant l'échelonnement indiciaire des corps et des emplois communs aux administrations de l'Etat et de ses établissements publics ou afférent à plusieurs corps de fonctionnaires de l'Etat et de ses établissements publics — `JORFTEXT000025350744`
+- Décret n° 2012-207 du 10 février 2012 modifiant le décret n° 2001-125 du 6 février 2001 portant application des dispositions de l'article L. 951-3 du code de l'éducation et des articles 25-1 et 25-2 de la loi n° 82-610 du 15 juillet 1982 d'orientation et de programmation pour la recherche et le développement technologique de la France à certains personnels non fonctionnaires de l'enseignement supérieur et de la recherche — `JORFTEXT000025350757`
+- Décret n° 2012-209 du 13 février 2012 relatif à l'Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture (IRSTEA) — `JORFTEXT000025362424`
+- Décret n° 2012-211 du 14 février 2012 portant création de l'autorité de la qualité de service dans les transports et du haut comité de la qualité de service dans les transports — `JORFTEXT000025365287`
+- Décret n° 2012-215 du 14 février 2012 relatif à la mise en œuvre du régime d'aides spécifiques pour le secteur des fruits et légumes dans le cadre de la politique agricole commune — `JORFTEXT000025368006`
+- Décret n° 2012-213 du 15 février 2012 modifiant le décret n° 2011-905 du 29 juillet 2011 relatif à l'organisation et au fonctionnement des services du Défenseur des droits — `JORFTEXT000025367828`
+- Décret n° 2012-216 du 15 février 2012 modifiant le décret n° 2012-211 du 14 février 2012 portant création de l'autorité de la qualité de service dans les transports et du haut comité de la qualité de service dans les transports — `JORFTEXT000025368145`
+- Décret n° 2012-218 du 15 février 2012 modifiant le décret n° 2002-532 du 16 avril 2002 relatif à l'attribution d'une indemnité de sujétions horaires à certains personnels du ministère de l'équipement, des transports et du logement — `JORFTEXT000025372060`
+- Décret n° 2012-222 du 15 février 2012 relatif aux dispositifs d'alternance personnalisés durant les deux derniers niveaux de l'enseignement au collège — `JORFTEXT000025372252`
+- Décret n° 2012-223 du 15 février 2012 relatif à la dispense des épreuves de langues vivantes pour les candidats présentant une déficience auditive — `JORFTEXT000025372264`
+- Décret n° 2012-219 du 16 février 2012 relatif à la stratégie nationale pour la mer et le littoral et aux documents stratégiques de façade — `JORFTEXT000025372075`
+- Décret n° 2012-220 du 16 février 2012 portant diverses dispositions de droit électoral — `JORFTEXT000025372127`
+- Décret n° 2012-221 du 16 février 2012 instituant un délégué interministériel à la lutte contre le racisme et l'antisémitisme — `JORFTEXT000025372209`
+- Décret n° 2012-224 du 16 février 2012 modifiant le décret n° 82-447 du 28 mai 1982 relatif à l'exercice du droit syndical dans la fonction publique — `JORFTEXT000025372339`
+- Décret n° 2012-228 du 16 février 2012 relatif au fonds d'investissement pour la biodiversité et la restauration écologique — `JORFTEXT000025376431`
+- Décret n° 2012-229 du 16 février 2012 portant statut particulier du corps des techniciens des services culturels et des Bâtiments de France — `JORFTEXT000025376677`
+- Décret n° 2012-230 du 16 février 2012 portant statut particulier du corps des techniciens d'art — `JORFTEXT000025376765`
+- Décret n° 2012-231 du 17 février 2012 authentifiant la population des Français établis hors de France au 1er janvier 2012 — `JORFTEXT000025377232`
+- Décret n° 2012-232 du 17 février 2012 relatif à la déclaration annuelle des substances à l'état nanoparticulaire pris en application de l'article L. 523-4 du code de l'environnement — `JORFTEXT000025377246`
+- Décret n° 2012-233 du 17 février 2012 relatif à la désignation des organismes mentionnés à l'article L. 523-3 du code de l'environnement — `JORFTEXT000025377280`
+- Décret n° 2012-234 du 17 février 2012 portant prorogation des agréments des établissements de transfusion sanguine — `JORFTEXT000025377314`
+- Décret n° 2012-237 du 20 février 2012 relatif à la classification des véhicules et aux sanctions applicables en cas d'infraction à une mesure d'interdiction ou de restriction de la circulation dans les zones d'actions prioritaires pour l'air — `JORFTEXT000025391287`
+- Décret n° 2012-238 du 20 février 2012 relatif aux véhicules autorisés à circuler au sein des zones d'actions prioritaires pour l'air — `JORFTEXT000025391308`
+- Décret n° 2012-239 du 20 février 2012 relatif aux modalités d'application du régime optionnel de consolidation au sein d'un groupe du paiement de la taxe sur la valeur ajoutée et des taxes assimilées — `JORFTEXT000025391506`
+- Décret n° 2012-240 du 20 février 2012 modifiant le décret n° 88-262 du 18 mars 1988 relatif aux indemnités susceptibles d'être allouées aux membres et aux rapporteurs occasionnels de l'Autorité de la concurrence — `JORFTEXT000025391534`
+- Décret n° 2012-244 du 21 février 2012 abrogeant le décret n° 90-144 du 14 février 1990 relatif à la comptabilité des matériels de la défense et le décret n° 95-188 du 20 février 1995 relatif à la comptabilité des matériels des services du ministère chargé des armées assujettis à la tenue d'une comptabilité générale et d'une comptabilité analytique — `JORFTEXT000025394945`
+- Décret n° 2012-246 du 21 février 2012 relatif au financement des stages d'initiation à la gestion d'entreprises commerciales organisés par les chambres de commerce et d'industrie — `JORFTEXT000025395168`
+- Décret n° 2012-247 du 21 février 2012 relatif à la garantie du titre des ouvrages en métaux précieux — `JORFTEXT000025395176`
+- Décret n° 2012-248 du 22 février 2012 modifiant le décret n° 2011-660 du 14 juin 2011 portant statuts particuliers des personnels administratifs de la catégorie B de la fonction publique hospitalière et le décret n° 90-839 du 21 septembre 1990 portant statuts particuliers des personnels administratifs de la catégorie C de la fonction publique hospitalière — `JORFTEXT000025395294`
+- Décret n° 2012-254 du 22 février 2012 relatif à la composition et au siège de la Commission nationale de contrôle instituée par le décret n° 2001-213 du 8 mars 2001 — `JORFTEXT000025397979`
+- Décret n° 2012-256 du 22 février 2012 portant convocation des électeurs pour l'élection du Président de la République — `JORFTEXT000025398043`
+- Décret n° 2012-257 du 22 février 2012 relatif à la commission d'interrégion du troisième cycle des études spécialisées pharmaceutiques et de biologie médicale — `JORFTEXT000025398084`
+- Décret n° 2012-258 du 22 février 2012 relatif au transfert de quotas laitiers — `JORFTEXT000025398189`
+- Décret n° 2012-259 du 22 février 2012 modifiant le décret n° 2005-703 du 24 juin 2005 relatif à l'établissement public du domaine national de Chambord — `JORFTEXT000025398233`
+- Décret n° 2012-264 du 22 février 2012 approuvant la convention et le cahier des charges de concession par l'Etat à Electricité de France SA de l'exploitation des chutes d'Eguzon et de la Roche-au-Moine sur le territoire des départements de l'Indre et de la Creuse — `JORFTEXT000025400331`
+- Décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des chambres régionales des comptes — `JORFTEXT000025397989`
+- Décret n° 2012-261 du 23 février 2012 relatif à l'indemnisation des agents publics exerçant leurs fonctions dans un musée national du ministère de la défense — `JORFTEXT000025400206`
+- Décret n° 2012-262 du 24 février 2012 relatif aux attributions du ministre auprès du ministre de l'écologie, du développement durable, des transports et du logement, chargé des transports — `JORFTEXT000025400247`
+- Décret n° 2012-263 du 24 février 2012 relatif aux attributions du ministre auprès du ministre de l'écologie, du développement durable, des transports et du logement, chargé du logement — `JORFTEXT000025400253`
+- Décret n° 2012-268 du 24 février 2012 relatif à l'expérimentation d'un dispositif électronique destiné à assurer l'effectivité de l'interdiction faite à une personne condamnée ou mise en examen de rencontrer une personne protégée — `JORFTEXT000025401064`
+- Décret n° 2012-271 du 27 février 2012 relatif au fonds d'intervention régional des agences régionales de santé — `JORFTEXT000025411455`
+- Décret n° 2012-276 du 27 février 2012 modifiant le décret n° 89-406 du 20 juin 1989 relatif aux contrats liant l'Etat et les personnels enseignants et de documentation des établissements mentionnés à l'article L. 813-8 du code rural et de la pêche maritime et le décret n° 2006-941 du 28 juillet 2006 relatif aux conditions de cessation d'activité des personnels enseignants et de documentation mentionnés à l'article L. 813-8 du code rural et de la pêche maritime — `JORFTEXT000025413850`
+- Décret n° 2012-277 du 27 février 2012 relatif à la composition et à la compétence de la commission technique spécialisée du Conseil supérieur d'orientation et de coordination de l'économie agricole et alimentaire — `JORFTEXT000025413919`
+- Décret n° 2012-274 du 28 février 2012 relatif à certaines corrections à apporter au régime des autorisations d'urbanisme — `JORFTEXT000025413495`
+- Décret n° 2012-275 du 28 février 2012 portant modification des dispositions du code du travail relatives au chômage partiel — `JORFTEXT000025413752`
+- Décret n° 2012-279 du 28 février 2012 relatif à l'Institut Mines-Télécom — `JORFTEXT000025414042`
+- Décret n° 2012-280 du 28 février 2012 relatif au label « autopartage » — `JORFTEXT000025414236`
+- Décret n° 2012-284 du 28 février 2012 relatif à la possession obligatoire d'un éthylotest par le conducteur d'un véhicule terrestre à moteur — `JORFTEXT000025417826`
+- Décret n° 2012-282 du 29 février 2012 pris pour l'application de la loi n° 2011-1940 du 26 décembre 2011 visant à instaurer un service citoyen pour les mineurs délinquants — `JORFTEXT000025417761`
+- Décret n° 2012-283 du 29 février 2012 modifiant le décret n° 2005-888 du 2 août 2005 relatif à l'allocation et à la prime versées aux volontaires pour l'insertion — `JORFTEXT000025417795`
+- Décret n° 2012-285 du 29 février 2012 relatif à la répartition des sièges des représentants des personnels non médicaux au comité d'hygiène, de sécurité et des conditions de travail des établissements visés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000025417876`
+- Décret n° 2012-288 du 29 février 2012 relatif aux indemnités des personnalités associées désignées en application du deuxième alinéa de l'article 12 de l'ordonnance n° 58-1360 du 29 décembre 1958 portant loi organique relative au Conseil économique et social et environnemental — `JORFTEXT000025422773`
+- Décret n° 2012-290 du 29 février 2012 relatif aux documents d'urbanisme et pris pour l'application de l'article 51 de la loi n° 2010-874 du 27 juillet 2010 de modernisation de l'agriculture et de la pêche — `JORFTEXT000025422884`
+- Décret n° 2012-291 du 29 février 2012 relatif à l'harmonisation des consignes de tri des déchets d'emballages ménagers — `JORFTEXT000025423069`
+- Décret n° 2012-293 du 29 février 2012 instituant une indemnité de fonctions particulières en faveur des personnels enseignants exerçant les fonctions de conseiller pédagogique départemental pour l'éducation physique et sportive — `JORFTEXT000025423151`
+- Décret n° 2012-292 du 1er mars 2012 portant dissolution d'un groupement de fait — `JORFTEXT000025423089`
+- Décret n° 2012-294 du 1er mars 2012 relatif aux procédures d'orientation, de suspension et de radiation applicables aux bénéficiaires du revenu de solidarité active — `JORFTEXT000025423257`
+- Décret n° 2012-295 du 1er mars 2012 portant création d'un traitement automatisé de données à caractère personnel dénommé « pensions militaires d'invalidité » — `JORFTEXT000025431047`
+- Décret n° 2012-296 du 1er mars 2012 portant modification des articles R. 722-2 et R. 722-5 du code de l'entrée et du séjour des étrangers et du droit d'asile — `JORFTEXT000025431080`
+- Décret n° 2012-297 du 1er mars 2012 relatif à l'immatriculation des conseillers en investissements financiers — `JORFTEXT000025431102`
+- Décret n° 2012-298 du 2 mars 2012 modifiant le dispositif de règlement amiable des accidents médicaux, des affections iatrogènes et des infections nosocomiales — `JORFTEXT000025431170`
+- Décret n° 2012-299 du 2 mars 2012 portant transfert à la Nouvelle-Calédonie du service de l'Etat chargé des phares et balises — `JORFTEXT000025431911`
+- Décret n° 2012-302 du 5 mars 2012 portant abrogation du décret n° 2005-1057 du 30 août 2005 instituant un délégué interministériel à la lutte contre la grippe aviaire — `JORFTEXT000025441729`
+- Décret n° 2012-303 du 5 mars 2012 relatif à la mise en œuvre des prélèvements prévus à l'article 153 de la loi de finances pour 2012 — `JORFTEXT000025441855`
+- Décret n° 2012-305 du 5 mars 2012 fixant le niveau de performance énergétique globale et les plafonds de prix de revient par mètre carré de surface habitable pris en compte pour le calcul de la réduction d'impôt des logements éligibles à la réduction d'impôt sur le revenu en faveur de l'investissement locatif prévue à l'article 199 septvicies du code général des impôts — `JORFTEXT000025445927`
+- Décret n° 2012-311 du 5 mars 2012 modifiant le décret n° 89-406 du 20 juin 1989 relatif aux contrats liant l'Etat et les personnels enseignants et de documentation des établissements mentionnés à l'article L. 813-8 du code rural — `JORFTEXT000025446246`
+- Décret n° 2012-312 du 5 mars 2012 relatif aux manifestations sportives sur les voies publiques ou ouvertes à la circulation publique — `JORFTEXT000025446283`
+- Décret n° 2012-313 du 5 mars 2012 relatif aux obligations des percepteurs de péage, des prestataires et des utilisateurs du service européen de télépéage — `JORFTEXT000025446339`
+- Décret n° 2012-314 du 5 mars 2012 relatif aux modalités de perception du péage pour les véhicules de transport de marchandises par route non munis d'un équipement embarqué d'identification et de perception du péage — `JORFTEXT000025446351`
+- Décret n° 2012-315 du 5 mars 2012 relatif aux modalités de perception du péage pour les véhicules de transport de personnes par route — `JORFTEXT000025446365`
+- Décret n° 2012-309 du 6 mars 2012 relatif à l'automatisation des procédures d'attribution des tarifs sociaux de l'électricité et du gaz naturel — `JORFTEXT000025446030`
+- Décret n° 2012-310 du 6 mars 2012 relatif à l'aide versée aux organismes d'accueil de jeunes en service civique pour l'organisation de la formation civique et citoyenne — `JORFTEXT000025446204`
+- Décret n° 2012-327 du 6 mars 2012 portant création de l'Etablissement public d'aménagement d'Alzette-Belval — `JORFTEXT000025450996`
+- Décret n° 2012-330 du 6 mars 2012 relatif au concours particulier de la dotation générale de décentralisation pour l'établissement et la mise en œuvre des documents d'urbanisme dans le Département de Mayotte — `JORFTEXT000025451458`
+- Décret n° 2012-329 du 7 mars 2012 relatif aux transferts à la Caisse d'amortissement de la dette sociale des déficits du régime général et du Fonds de solidarité vieillesse effectués en 2012 en application de la loi de financement de la sécurité sociale pour 2011 — `JORFTEXT000025451394`
+- Décret n° 2012-332 du 7 mars 2012 relatif aux instances de suivi de la mise en œuvre de mesures environnementales concernant certaines infrastructures linéaires soumises à étude d'impact — `JORFTEXT000025454815`
+- Décret n° 2012-334 du 7 mars 2012 portant publication de la décision CM-I-11 du 21 juin 2011 relative à l'adoption d'amendements à l'article 3.32 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la commission de la Moselle CM/2008-I-6 du 19 juin 2008 (1) — `JORFTEXT000025455007`
+- Décret n° 2012-336 du 7 mars 2012 relatif à l'Office français de l'immigration et de l'intégration — `JORFTEXT000025455034`
+- Décret n° 2012-337 du 7 mars 2012 relatif à la Commission nationale des guides-conférenciers — `JORFTEXT000025455128`
+- Décret n° 2012-340 du 8 mars 2012 relatif aux modalités de rémunération des astreintes, des permanences et des interventions effectuées par certains personnels du Conseil d'Etat, de la Cour nationale du droit d'asile, des tribunaux administratifs et des cours administratives d'appel — `JORFTEXT000025467837`
+- Décret n° 2012-342 du 8 mars 2012 portant création d'un traitement automatisé de données à caractère personnel dénommé « SIRHEN » relatif à la gestion des ressources humaines du ministère de l'éducation nationale, de la jeunesse et de la vie associative et du ministère de l'enseignement supérieur et de la recherche — `JORFTEXT000025468033`
+- Décret n° 2012-341 du 9 mars 2012 portant modification des dispositions du code du travail relatives aux conditions d'attribution de l'allocation spécifique de chômage partiel — `JORFTEXT000025467960`
+- Décret n° 2012-343 du 9 mars 2012 modifiant l'article R. 48-1 du code de procédure pénale — `JORFTEXT000025468280`
+- Décret n° 2012-349 du 12 mars 2012 relatif aux rétributions des missions d'aide juridictionnelle accomplies par les avoués et les avocats devant la cour d'appel — `JORFTEXT000025490540`
+- Décret n° 2012-350 du 12 mars 2012 portant diverses dispositions en matière d'aide juridictionnelle et d'aide à l'intervention de l'avocat — `JORFTEXT000025490583`
+- Décret n° 2012-352 du 12 mars 2012 relatif aux emplois de la participation des employeurs à l'effort de construction pris pour l'application de l'article L. 313-3 du code de la construction et de l'habitation — `JORFTEXT000025495706`
+- Décret n° 2012-353 du 12 mars 2012 relatif aux enveloppes minimales et maximales des emplois de la participation des employeurs à l'effort de construction — `JORFTEXT000025495758`
+- Décret n° 2012-356 du 14 mars 2012 portant répartition des crédits ouverts et annulés par la loi n° 2012-354 du 14 mars 2012 de finances rectificative pour 2012 — `JORFTEXT000025510299`
+- Décret n° 2012-358 du 14 mars 2012 portant publication de la décision CM-I-11 du 21 juin 2011 relative à l'adoption d'amendements à l'article 3.31 du règlement de police pour la navigation de la Moselle (RPNM) (ensemble douze annexes) adopté le 24 mai 1995, tel que modifié par la décision de la Commission de la Moselle CM/2008-I-6 du 19 juin 2008 (1) — `JORFTEXT000025516759`
+- Décret n° 2012-359 du 14 mars 2012 fixant les obligations déclaratives en cas de cession de titres de participation détenus depuis moins de deux ans entre sociétés liées — `JORFTEXT000025516916`
+- Décret n° 2012-360 du 14 mars 2012 relatif aux procédés biologiques utilisés en assistance médicale à la procréation — `JORFTEXT000025516952`
+- Décret n° 2012-361 du 14 mars 2012 relatif à la suppression de la double inscription des marins professionnels demandeurs d'emploi — `JORFTEXT000025516973`
+- Décret n° 2012-362 du 14 mars 2012 tirant les conséquences dans le code du travail des dispositions de l'article 208 de la loi de finances pour 2011 — `JORFTEXT000025516981`
+- Décret n° 2012-363 du 14 mars 2012 modifiant certaines dispositions du code ruralet de la pêche maritime relatives aux sociétés d'aménagement foncier et d'établissement rural — `JORFTEXT000025517148`
+- Décret n° 2012-365 du 14 mars 2012 pris pour l'application des articles 19 et 20 de la loi du 3 juin 2010 relative au Grand Paris — `JORFTEXT000025517198`
+- Décret n° 2012-364 du 15 mars 2012 relatif au référentiel fixant les critères d'agrément des assistants maternels — `JORFTEXT000025517179`
+- Décret n° 2012-366 du 15 mars 2012 relatif à la signification des actes d'huissier de justice par voie électronique et aux notifications internationales — `JORFTEXT000025524395`
+- Décret n° 2012-367 du 15 mars 2012 pris pour l'application de l'article L. 712-1 du code rural et de la pêche maritime et relatif au « titre emploi simplifié agricole » — `JORFTEXT000025524534`
+- Décret n° 2012-368 du 15 mars 2012 relatif à la composition de la Commission nationale d'amélioration génétique — `JORFTEXT000025524543`
+- Décret n° 2012-369 du 15 mars 2012 relatif à la composition du conseil d'administration du Centre national du cinéma et de l'image animée — `JORFTEXT000025524609`
+- Décret n° 2012-371 du 16 mars 2012 portant modification des dispositions relatives aux propositions d'admission en non-valeur des comptables secondaires de la direction générale des finances publiques — `JORFTEXT000025525062`
+- Décret n° 2012-373 du 16 mars 2012 pris pour l'application des articles 18-12 et 18-13 de la loi n° 47-585 du 2 avril 1947 et relatif aux décisions de l'Autorité de régulation de la distribution de la presse et du Conseil supérieur des messageries de presse — `JORFTEXT000025525105`
+- Décret n° 2012-374 du 16 mars 2012 portant extension en Nouvelle-Calédonie de diverses dispositions relatives à l'ordre public, au droit électoral et à l'état civil — `JORFTEXT000025525205`
+- Décret n° 2012-377 du 19 mars 2012 relatif au régime des libéralités consenties aux Etats et aux établissements étrangers habilités par leur droit national à recevoir des libéralités — `JORFTEXT000025545317`
+- Décret n° 2012-378 du 19 mars 2012 fixant la liste des intempéries exceptionnelles ouvrant droit aux attributions du fonds de compensation pour la TVA l'année de la dépense — `JORFTEXT000025545360`
+- Décret n° 2012-379 du 19 mars 2012 portant statut particulier des techniciens de laboratoire relevant des ministres chargés de l'économie et du budget — `JORFTEXT000025545406`
+- Décret n° 2012-380 du 19 mars 2012 relatif au maintien des droits à la suppression de la participation de l'assuré lors d'un changement d'organisme d'assurance maladie — `JORFTEXT000025545495`
+- Décret n° 2012-381 du 19 mars 2012 fixant les montants de la taxe prévue par l'article 1600-0 R du code général des impôts et des droits prévus par l'article 1635 bis AE du code général des impôts et par l'article L. 5321-3 du code de la santé publique et relatif aux modalités d'application de la dérogation à la règle du secret professionnel au profit de l'agence mentionnée à l'article L. 5311-1 du code de la santé publique — `JORFTEXT000025545507`
+- Décret n° 2012-382 du 19 mars 2012 modifiant le décret n° 2008-1001 du 24 septembre 2008 pris pour l'application des dispositions des 2° et 3° du I et du II de l'article 265 C du code des douanes, du 2° du a du 4 de l'article 266 quinquies et des b et c du 1° du 4 de l'article 266 quinquies B du même code relatif aux produits énergétiques, mentionnés aux articles 265, 266 quinquies et 266 quinquies B du même code, qui font l'objet d'une utilisation placée en dehors du champ d'application de la taxe intérieure de consommation sur les produits énergétiques — `JORFTEXT000025545662`
+- Décret n° 2012-383 du 20 mars 2012 relatif aux attributions du haut fonctionnaire de défense et de sécurité auprès du Premier ministre — `JORFTEXT000025547949`
+- Décret n° 2012-384 du 20 mars 2012 modifiant la nomenclature des installations classées — `JORFTEXT000025547987`
+- Décret n° 2012-388 du 21 mars 2012 relatif à la chambre du conseil de la Cour des comptes — `JORFTEXT000025554219`
+- Décret n° 2012-390 du 21 mars 2012 relatif à l'hygiène des produits, denrées alimentaires et aliments pour animaux mentionnés au 5° de l'article L. 214-1 du code de la consommation — `JORFTEXT000025554309`
+- Décret n° 2012-391 du 21 mars 2012 relatif au certificat de formation générale — `JORFTEXT000025554430`
+- Décret n° 2012-392 du 22 mars 2012 relatif aux autorisations temporaires de prélèvement en eau — `JORFTEXT000025560420`
+- Décret n° 2012-393 du 22 mars 2012 attribuant une indemnité compensatoire exceptionnelle à certains agents du ministère de l'écologie, du développement durable, des transports et du logement — `JORFTEXT000025560426`
+- Décret n° 2012-398 du 22 mars 2012 relatif aux modalités d'option de l'entreprise individuelle à responsabilité limitée pour l'assimilation au régime de l'entreprise unipersonnelle à responsabilité limitée ou de l'exploitation agricole à responsabilité limitée — `JORFTEXT000025560939`
+- Décret n° 2012-399 du 22 mars 2012 relatif à l'Etablissement public du Centre national de la danse — `JORFTEXT000025561054`
+- Décret n° 2012-394 du 23 mars 2012 relatif au classement des réseaux de chaleur et de froid — `JORFTEXT000025560437`
+- Décret n° 2012-397 du 23 mars 2012 fixant les modalités particulières d'application à Mayotte de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique et la rétribution de l'avocat ou de la personne agréée intervenant sur désignation d'office au cours de la garde à vue ou de la retenue douanière en Nouvelle-Calédonie et dans les îles Wallis et Futuna — `JORFTEXT000025560760`
+- Décret n° 2012-400 du 23 mars 2012 modifiant le décret n° 2010-1567 du 15 décembre 2010 portant application de l'article 126 de la loi de finances pour 1990 — `JORFTEXT000025561616`
+- Décret n° 2012-401 du 23 mars 2012 relatif à l'indemnité mensuelle de technicité des magistrats et fonctionnaires des juridictions financières — `JORFTEXT000025561627`
+- Décret n° 2012-402 du 23 mars 2012 relatif aux espèces d'animaux classés nuisibles — `JORFTEXT000025561661`
+- Décret n° 2012-403 du 23 mars 2012 relatif aux sociétés civiles professionnelles et aux sociétés de participations financières des professions judiciaires et juridiques réglementées — `JORFTEXT000025561714`
+- Décret n° 2012-404 du 23 mars 2012 modifiant le décret n° 81-778 du 13 août 1981 modifié fixant le tarif des droits à percevoir dans les chancelleries diplomatiques et consulaires et, en territoire français, par le ministère des relations extérieures — `JORFTEXT000025561853`
+- Décret n° 2012-405 du 23 mars 2012 modifiant l'article D. 144-12 du code monétaire et financier — `JORFTEXT000025561888`
+- Décret n° 2012-406 du 23 mars 2012 modifiant le décret n° 2004-1224 du 17 novembre 2004 portant statuts de la société anonyme Electricité de France — `JORFTEXT000025561902`
+- Décret n° 2012-407 du 23 mars 2012 relatif aux sociétés interprofessionnelles de soins ambulatoires — `JORFTEXT000025561913`
+- Décret n° 2012-411 du 23 mars 2012 fixant les conditions permettant de justifier du respect de la réglementation thermique pour bénéficier de la réduction d'impôt au titre de l'investissement immobilier locatif prévue à l'article 199 septvicies du code général des impôts — `JORFTEXT000025582507`
+- Décret n° 2012-412 du 23 mars 2012 relatif à la sécurité des machines à laver et essoreuses mises à disposition du public — `JORFTEXT000025582566`
+- Décret n° 2012-413 du 23 mars 2012 relatif aux contributions des régimes d'assurance maladie au financement de l'assurance maladie et maternité des étudiants — `JORFTEXT000025582596`
+- Décret n° 2012-414 du 23 mars 2012 portant revalorisation du revenu de solidarité dans les départements d'outre-mer, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon — `JORFTEXT000025582657`
+- Décret n° 2012-415 du 23 mars 2012 relatif au Fonds national d'accompagnement vers et dans le logement prévu à l'article L. 300-2 du code de la construction et de l'habitation — `JORFTEXT000025586203`
+- Décret n° 2012-416 du 23 mars 2012 portant dissolution de l'office public de l'habitat de Champigny-sur-Marne — `JORFTEXT000025586221`
+- Décret n° 2012-418 du 23 mars 2012 portant modification de l'article R. 5221-48 du code du travail — `JORFTEXT000025586517`
+- Décret n° 2012-419 du 23 mars 2012 relatif à la modification de la durée de certains contrats d'apprentissage préparant au baccalauréat professionnel — `JORFTEXT000025586575`
+- Décret n° 2012-417 du 28 mars 2012 relatif à l'assistance internationale au recouvrement de certaines créances publiques — `JORFTEXT000025586416`
+- Décret n° 2012-421 du 28 mars 2012 portant classement du parc naturel régional des Préalpes d'Azur (région Provence-Alpes-Côte d'Azur) — `JORFTEXT000025592266`
+- Décret n° 2012-423 du 28 mars 2012 relatif aux professions de commissaire-priseur judiciaire, huissier de justice et greffier de tribunal de commerce — `JORFTEXT000025592526`
+- Décret n° 2012-425 du 28 mars 2012 modifiant le décret n° 2005-1150 du 13 septembre 2005 relatif à la prestation de fidélisation et de reconnaissance des sapeurs-pompiers volontaires — `JORFTEXT000025592586`
+- Décret n° 2012-426 du 28 mars 2012 portant adaptation d'une disposition relative au recouvrement des créances publiques pour faire suite à la fusion de la direction générale des impôts et de la direction générale de la comptabilité publique — `JORFTEXT000025592613`
+- Décret n° 2012-427 du 28 mars 2012 modifiant le décret n° 55-1323 du 4 octobre 1955 portant institution d'un ordre des Palmes académiques — `JORFTEXT000025592784`
+- Décret n° 2012-420 du 29 mars 2012 instituant une conférence pour le développement de la vallée de la Seine — `JORFTEXT000025592237`
+- Décret n° 2012-422 du 29 mars 2012 relatif à la santé et à la sécurité au travail au ministère de la défense — `JORFTEXT000025592384`
+- Décret n° 2012-428 du 29 mars 2012 instituant un Haut Conseil du financement de la protection sociale — `JORFTEXT000025592821`
+- Décret n° 2012-430 du 29 mars 2012 portant adaptation de dispositions pour faire suite à la fusion de la direction générale des impôts et de la direction générale de la comptabilité publique — `JORFTEXT000025595949`
+- Décret n° 2012-431 du 29 mars 2012 portant adaptation de dispositions pour faire suite à la fusion de la direction générale des impôts et de la direction générale de la comptabilité publique — `JORFTEXT000025596082`
+- Décret n° 2012-435 du 29 mars 2012 modifiant le décret n° 2004-186 du 26 février 2004 portant création de l'université de technologie en sciences des organisations et de la décision de Paris-Dauphine — `JORFTEXT000025596985`
+- Décret n° 2012-437 du 29 mars 2012 portant statut particulier du cadre d'emplois des assistants territoriaux d'enseignement artistique — `JORFTEXT000025597236`
+- Décret n° 2012-438 du 29 mars 2012 modifiant le décret n° 2010-330 du 22 mars 2010 fixant l'échelonnement indiciaire applicable aux membres des cadres d'emplois régis par le décret n° 2010-329 du 22 mars 2010 portant dispositions statutaires communes à plusieurs cadres d'emplois de fonctionnaires de la catégorie B de la fonction publique territoriale — `JORFTEXT000025597326`
+- Décret n° 2012-429 du 30 mars 2012 abrogeant le décret n° 98-829 du 14 septembre 1998 portant création du centre d'évaluation, de documentation et d'innovation pédagogiques — `JORFTEXT000025595664`
+- Décret n° 2012-432 du 30 mars 2012 relatif à l'exercice de l'activité d'expertise comptable — `JORFTEXT000025596222`
+- Décret n° 2012-433 du 30 mars 2012 relatif aux greffes des tribunaux interrégionaux de la tarification sanitaire et sociale et de la Cour nationale de la tarification sanitaire et sociale — `JORFTEXT000025596560`
+- Décret n° 2012-434 du 30 mars 2012 relatif au régime spécial de sécurité sociale dans les mines — `JORFTEXT000025596577`
+- Décret n° 2012-436 du 30 mars 2012 portant transposition du nouveau cadre réglementaire européen des communications électroniques — `JORFTEXT000025597103`
+- Décret n° 2012-439 du 30 mars 2012 relatif au greffe des tribunaux mixtes de commerce — `JORFTEXT000025598062`
+- Décret n° 2012-440 du 2 avril 2012 relatif à la dévolution de terrains non bâtis en cas de dissolution d'une association agréée pour la protection de l'environnement — `JORFTEXT000025626289`
+- Décret n° 2012-442 du 2 avril 2012 portant création d'une division des cabinets auprès des ministres chargés de la santé, de la sécurité sociale, des solidarités, de la cohésion sociale, du travail et de l'emploi — `JORFTEXT000025626577`
+- Décret n° 2012-444 du 2 avril 2012 relatif à l'appellation d'origine contrôlée « Coppa de Corse » ou « Coppa de Corse - Coppa di Corsica » — `JORFTEXT000025626789`
+- Décret n° 2012-445 du 2 avril 2012 relatif à l'appellation d'origine contrôlée « Jambon sec de Corse » ou « Jambon sec de Corse - Prisuttu » — `JORFTEXT000025626797`
+- Décret n° 2012-446 du 2 avril 2012 relatif à l'appellation d'origine contrôlée « Lonzo de Corse » ou « Lonzo de Corse - Lonzu » — `JORFTEXT000025626805`
+- Décret n° 2012-441 du 3 avril 2012 relatif aux conditions particulières d'accès à la profession d'avocat — `JORFTEXT000025626422`
+- Décret n° 2012-443 du 3 avril 2012 relatif aux cotisations de sécurité sociale dues par les travailleurs indépendants non agricoles — `JORFTEXT000025626696`
+- Décret n° 2012-448 du 3 avril 2012 pris pour l'application de l'article 95 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 — `JORFTEXT000025630690`
+- Décret n° 2012-453 du 4 avril 2012 modifiant le décret n° 2009-1555 du 14 décembre 2009 relatif aux dispositions statutaires applicables à certains corps de fonctionnaires de La Poste — `JORFTEXT000025634588`
+- Décret n° 2012-454 du 4 avril 2012 modifiant les états statistiques des entreprises d'assurances, des mutuelles et des institutions de prévoyance en matière de protection sociale complémentaire — `JORFTEXT000025634626`
+- Décret n° 2012-455 du 4 avril 2012 modifiant le décret n° 2008-974 du 18 septembre 2008 relatif aux bourses et aides financières accordées aux étudiants relevant du ministère de l'enseignement supérieur — `JORFTEXT000025634740`
+- Décret n° 2012-456 du 5 avril 2012 relatif à l'échange d'informations entre les services d'enquête français et ceux des Etats membres de l'Union européenne — `JORFTEXT000025641035`
+- Décret n° 2012-458 du 5 avril 2012 portant création du comité de suivi stratégique de la concession des aérodromes de Notre-Dame-des-Landes, Nantes-Atlantique et Saint-Nazaire - Montoir — `JORFTEXT000025641292`
+- Décret n° 2012-457 du 6 avril 2012 relatif à l'imposition des plus-values et créances en cas de transfert du domicile hors de France — `JORFTEXT000025641095`
+- Décret n° 2012-459 du 6 avril 2012 portant diverses dispositions relatives à la transparence financière de la vie politique — `JORFTEXT000025641756`
+- Décret n° 2012-460 du 6 avril 2012 relatif à l'utilisation des moyens de communication audiovisuelle pour la tenue des audiences devant la Cour nationale du droit d'asile — `JORFTEXT000025641787`
+- Décret n° 2012-461 du 6 avril 2012 relatif aux conditions de réalisation des prélèvements sanguins effectués par les techniciens de laboratoire médical — `JORFTEXT000025641807`
+- Décret n° 2012-462 du 6 avril 2012 relatif à l'Etablissement public Cité de la céramique - Sèvres et Limoges — `JORFTEXT000025641866`
+- Décret n° 2012-463 du 6 avril 2012 fixant la liste des communes mentionnée au 2° de l'article L. 2531-4 du code général des collectivités territoriales — `JORFTEXT000025641995`
+- Décret n° 2012-464 du 10 avril 2012 modifiant le décret n° 2007-1056 du 28 juin 2007 relatif aux ressources de la caisse de prévoyance et de retraite du personnel de la Société nationale des chemins de fer français — `JORFTEXT000025669070`
+- Décret n° 2012-465 du 10 avril 2012 relatif à l'encadrement et à la transparence des frais et commissions prélevés directement ou indirectement par les fonds et sociétés mentionnés aux articles 199 terdecies-0 A et 885-0 V bis du code général des impôts — `JORFTEXT000025673349`
+- Décret n° 2012-466 du 10 avril 2012 relatif au régime des prestations complémentaires de vieillesse des directeurs de laboratoires privés d'analyses médicales non médecins — `JORFTEXT000025677145`
+- Décret n° 2012-468 du 10 avril 2012 relatif à la commission consultative économique unique pour les aérodromes de Paris - Charles-de-Gaulle et de Paris-Orly — `JORFTEXT000025677421`
+- Décret n° 2012-467 du 11 avril 2012 relatif à la recherche sur l'embryon et les cellules souches embryonnaires et aux études sur l'embryon — `JORFTEXT000025677164`
+- Décret n° 2012-470 du 11 avril 2012 relatif aux centres de gestion agréés et aux associations agréées des professions libérales — `JORFTEXT000025684136`
+- Décret n° 2012-471 du 11 avril 2012 relatif à l'agrément et au contrôle des associations, fondations et sociétés autorisées à pratiquer certaines opérations de crédit — `JORFTEXT000025684172`
+- Décret n° 2012-472 du 11 avril 2012 relatif à l'apprentissage dans les entreprises de travail temporaire — `JORFTEXT000025684237`
+- Décret n° 2012-474 du 11 avril 2012 relatif aux missions du Centre national pour le développement du sport — `JORFTEXT000025684306`
+- Décret n° 2012-469 du 12 avril 2012 modifiant le décret n° 2012-188 du 7 février 2012 relatif à la tenue de listes électorales consulaires et à l'organisation d'opérations de vote hors de France — `JORFTEXT000025684015`
+- Décret n° 2012-475 du 12 avril 2012 modifiant l'article R. 125-24 du code de l'environnement et le décret n° 67-223 du 17 mars 1967 portant règlement d'administration publique pour l'application de la loi n° 65-557 du 10 juillet 1965 fixant le statut de la copropriété des immeubles bâtis — `JORFTEXT000025687389`
+- Décret n° 2012-477 du 12 avril 2012 modifiant la composition du conseil d'administration de la caisse d'assurance vieillesse, invalidité et maladie des cultes — `JORFTEXT000025687471`
+- Décret n° 2012-478 du 12 avril 2012 fixant pour l'année 2012 les cotisations aux régimes d'assurance vieillesse complémentaire des professions libérales ainsi qu'aux régimes d'assurance invalidité-décès des professions libérales — `JORFTEXT000025687484`
+- Décret n° 2012-479 du 12 avril 2012 relatif au délégué interministériel aux Archives de France et au comité interministériel aux Archives de France — `JORFTEXT000025687645`
+- Décret n° 2012-476 du 13 avril 2012 abrogeant le décret du 14 novembre 2011 relatif à la désignation des avocats pour intervenir au cours de la garde à vue en matière de terrorisme — `JORFTEXT000025687446`
+- Décret n° 2012-480 du 13 avril 2012 modifiant le périmètre de l'installation nucléaire de base n° 151 dénommée Mélox, exploitée par la société MELOX SA, implantée sur la commune de Chusclan (Gard), et modifiant le décret du 21 mai 1990 modifié autorisant la création de cette installation nucléaire de base — `JORFTEXT000025688303`
+- Décret n° 2012-481 du 13 avril 2012 portant création d'un Conseil supérieur du service d'infrastructure de la défense et d'un Conseil supérieur du service du commissariat des armées — `JORFTEXT000025688316`
+- Décret n° 2012-482 du 13 avril 2012 portant statut particulier des techniciens de physiothérapie relevant du ministre chargé de la santé — `JORFTEXT000025688360`
+- Décret n° 2012-483 du 13 avril 2012 portant statut particulier du corps des secrétaires administratifs relevant des ministres chargés des affaires sociales — `JORFTEXT000025688414`
+- Décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse, au fonds stratégique pour le développement de la presse et au fonds de soutien à l'émergence et à l'innovation dans la presse — `JORFTEXT000025688505`
+- Décret n° 2012-485 du 13 avril 2012 modifiant le décret n° 99-130 du 24 février 1999 relatif au soutien financier de l'industrie cinématographique — `JORFTEXT000025688724`
+- Décret n° 2012-486 du 13 avril 2012 relatif à la revalorisation de l'allocation aux adultes handicapés — `JORFTEXT000025688737`
+- Décret n° 2012-487 du 13 avril 2012 modifiant le décret n° 2007-382 du 21 mars 2007 portant création de l'établissement public de coopération scientifique « Université Paris-Est » — `JORFTEXT000025688746`
+- Décret n° 2012-488 du 13 avril 2012 modifiant les obligations des opérateurs de communications électroniques conformément au nouveau cadre réglementaire européen — `JORFTEXT000025688775`
+- Décret n° 2012-489 du 13 avril 2012 pris pour l'application des articles L. 142-4, L. 213-2 et L. 214-1 du code de l'urbanisme et relatif à la dématérialisation de la déclaration d'intention d'aliéner — `JORFTEXT000025688863`
+- Décret n° 2012-490 du 13 avril 2012 relatif à l'attestation à établir à l'achèvement des travaux de réhabilitation thermique de bâtiments existants et soumis à autorisation de construire — `JORFTEXT000025688909`
+- Décret n° 2012-493 du 13 avril 2012 relatif au dossier de demande d'admission dans les établissements d'hébergement pour personnes âgées dépendantes — `JORFTEXT000025703744`
+- Décret n° 2012-491 du 16 avril 2012 relatif à l'accès aux points d'importance vitale — `JORFTEXT000025703623`
+- Décret n° 2012-492 du 16 avril 2012 relatif aux indemnités des sapeurs-pompiers volontaires — `JORFTEXT000025703687`
+- Décret n° 2012-494 du 16 avril 2012 relatif au comité de normalisation des données sociales déclaratives et de leurs échanges — `JORFTEXT000025703754`
+- Décret n° 2012-497 du 16 avril 2012 relatif au recueil des images numérisées du visage dans certaines communes des départements et collectivités d'outre-mer et des empreintes digitales des demandeurs de passeport — `JORFTEXT000025705936`
+- Décret n° 2012-501 du 16 avril 2012 relatif à l'utilisation captive de produits chimiques relevant des sixième, septième et huitième parties de l'annexe sur la vérification de la convention du 13 janvier 1993 sur l'interdiction de la mise au point, de la fabrication, du stockage et de l'emploi des armes chimiques et sur leur destruction, et aux seuils de basse concentration des produits chimiques organiques définis, relevant de la neuvième partie de cette annexe — `JORFTEXT000025706013`
+- Décret n° 2012-502 du 16 avril 2012 relatif aux modalités d'attribution des indemnités journalières dues au titre de l'assurance maladie dans le régime des clercs et employés de notaires — `JORFTEXT000025706079`
+- Décret n° 2012-503 du 16 avril 2012 pris pour l'application du II de l'article L. 634-2-1 du code de la sécurité sociale et relatif à l'assurance vieillesse des travailleurs non salariés des professions artisanales, industrielles et commerciales — `JORFTEXT000025706092`
+- Décret n° 2012-506 du 16 avril 2012 modifiant le décret n° 2006-142 du 10 février 2006 relatif à la création du guichet unique prévu par la loi n° 2005-412 du 3 mai 2005 relative à la création du registre international français — `JORFTEXT000025706333`
+- Décret n° 2012-498 du 17 avril 2012 fixant les conditions d'attribution de l'indemnité de mise sous pli allouée à certains personnels de l'Etat à l'occasion des élections politiques — `JORFTEXT000025705952`
+- Décret n° 2012-499 du 17 avril 2012 relatif à la désignation et à l'indemnisation des commissaires enquêteurs en cas de sectionnement électoral — `JORFTEXT000025705975`
+- Décret n° 2012-500 du 17 avril 2012 fixant les conditions d'attribution de l'indemnité versée aux délégués des officiers de police judiciaire qui n'appartiennent ni à l'administration ni à l'armée et qui sont chargés de recueillir les procurations — `JORFTEXT000025705982`
+- Décret n° 2012-505 du 17 avril 2012 pris pour l'application de l'article 152 de la loi de finances pour 2011 (n° 2010-1657 du 29 décembre 2010) — `JORFTEXT000025706323`
+- Décret n° 2012-508 du 17 avril 2012 relatif à l'acquisition, la détention et l'utilisation des artifices de divertissement et des articles pyrotechniques destinés au théâtre — `JORFTEXT000025708671`
+- Décret n° 2012-507 du 18 avril 2012 créant le Parc national des Calanques — `JORFTEXT000025708543`
+- Décret n° 2012-509 du 18 avril 2012 pris en application de l'article 59-1 du décret n° 2004-374 du 29 avril 2004 modifié relatif aux pouvoirs des préfets, à l'organisation et à l'action de l'Etat dans les régions et départements — `JORFTEXT000025711384`
+- Décret n° 2012-511 du 18 avril 2012 relatif aux demandes en décharge de responsabilité solidaire et de remise totale ou partielle d'impositions prévues aux II et III de l'article 1691 bis du code général des impôts — `JORFTEXT000025711520`
+- Décret n° 2012-513 du 18 avril 2012 relatif à la communication d'informations à l'Etat et aux collectivités territoriales sur les infrastructures et réseaux établis sur leur territoire — `JORFTEXT000025711741`
+- Décret n° 2012-516 du 18 avril 2012 relatif aux transports exceptionnels — `JORFTEXT000025711881`
+- Décret n° 2012-512 du 19 avril 2012 relatif à l'organisation économique dans le secteur du lait de vache — `JORFTEXT000025711671`
+- Décret n° 2012-517 du 19 avril 2012 relatif à l'annexe environnementale mentionnée à l'article L. 125-9 du code de l'environnement — `JORFTEXT000025713583`
+- Décret n° 2012-518 du 19 avril 2012 relatif au label « bâtiment biosourcé » — `JORFTEXT000025713603`
+- Décret n° 2012-527 du 19 avril 2012 relatif aux conseils de la formation institués auprès des chambres de métiers et de l'artisanat de région, des chambres régionales de métiers et de l'artisanat et de la chambre de métiers et de l'artisanat de Mayotte — `JORFTEXT000025714160`
+- Décret n° 2012-528 du 19 avril 2012 relatif au fonds d'assurance formation des chefs d'entreprise exerçant une activité artisanale — `JORFTEXT000025714187`
+- Décret n° 2012-529 du 19 avril 2012 relatif aux modalités d'organisation des élections des membres des conseils d'administration des caisses de base du régime social des indépendants — `JORFTEXT000025714225`
+- Décret n° 2012-530 du 19 avril 2012 relatif à la mise sur le marché et au contrôle des substances et mélanges — `JORFTEXT000025714266`
+- Décret n° 2012-519 du 20 avril 2012 modifiant le décret n° 90-850 du 25 septembre 1990 portant dispositions communes à l'ensemble des sapeurs-pompiers professionnels — `JORFTEXT000025713788`
+- Décret n° 2012-520 du 20 avril 2012 portant statut particulier du cadre d'emplois des sapeurs et caporaux de sapeurs-pompiers professionnels — `JORFTEXT000025713832`
+- Décret n° 2012-521 du 20 avril 2012 portant statut particulier du cadre d'emplois des sous-officiers de sapeurs-pompiers professionnels — `JORFTEXT000025713896`
+- Décret n° 2012-522 du 20 avril 2012 portant statut particulier du cadre d'emplois des lieutenants de sapeurs-pompiers professionnels — `JORFTEXT000025713964`
+- Décret n° 2012-524 du 20 avril 2012 fixant les indices de rémunération pour certains grades des cadres d'emplois de sapeurs-pompiers professionnels — `JORFTEXT000025714088`
+- Décret n° 2012-525 du 20 avril 2012 modifiant le décret n° 95-1018 du 14 septembre 1995 fixant la répartition des fonctionnaires territoriaux en groupes hiérarchiques en application de l'article 90 de la loi du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale — `JORFTEXT000025714101`
+- Décret n° 2012-526 du 20 avril 2012 modifiant l'article R. 1424-23-1 du code général des collectivités territoriales — `JORFTEXT000025714121`
+- Décret n° 2012-535 du 20 avril 2012 fixant à compter du 1er janvier 2012 le montant du salaire prévu aux articles L. 19, L. 20, L. 54 et L. 57 du code des pensions militaires d'invalidité et des victimes de la guerre concernant les enfants et orphelins atteints d'une infirmité incurable — `JORFTEXT000025715167`
+- Décret n° 2012-536 du 20 avril 2012 pris pour l'application aux professions de greffier de tribunal de commerce, d'administrateur judiciaire et de mandataire judiciaire de la loi n° 90-1258 du 31 décembre 1990 relative à l'exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé et aux sociétés de participations financières de professions libérales — `JORFTEXT000025715184`
+- Décret n° 2012-537 du 20 avril 2012 relatif aux compétences de la commission départementale de la sécurité routière — `JORFTEXT000025715326`
+- Décret n° 2012-538 du 20 avril 2012 relatif à l'engagement de transformation en locaux à usage d'habitation de locaux à usage de bureau ou à usage commercial acquis sous le bénéfice de l'article 210 F du code général des impôts — `JORFTEXT000025715335`
+- Décret n° 2012-539 du 20 avril 2012 portant modification des dispositions réglementaires relatives à la déclaration préalable d'exercice d'une activité de placement — `JORFTEXT000025715361`
+- Décret n° 2012-540 du 20 avril 2012 relatif aux conditions d'attribution des indemnités compensatoires de handicaps naturels — `JORFTEXT000025730257`
+- Décret n° 2012-541 du 20 avril 2012 modifiant le décret n° 2008-1311 du 11 décembre 2008 relatif à l'attribution d'une prime spécifique de fonctions aux agents exerçant les fonctions de délégué du préfet dans les quartiers de la politique de la ville — `JORFTEXT000025730274`
+- Décret n° 2012-543 du 23 avril 2012 relatif aux aides aux cinémas du monde — `JORFTEXT000025740247`
+- Décret n° 2012-545 du 23 avril 2012 relatif à la répartition des frais de chauffage dans les immeubles collectifs — `JORFTEXT000025743279`
+- Décret n° 2012-547 du 23 avril 2012 pris pour l'application de l'article 83 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 — `JORFTEXT000025743483`
+- Décret n° 2012-548 du 23 avril 2012 relatif au fonds de garantie des dommages consécutifs à des actes de prévention, de diagnostic ou de soins dispensés par des professionnels de santé — `JORFTEXT000025743531`
+- Décret n° 2012-549 du 23 avril 2012 relatif à l'appellation d'origine contrôlée « Fourme d'Ambert » — `JORFTEXT000025743585`
+- Décret n° 2012-551 du 23 avril 2012 relatif au versement en capital ou selon une périodicité autre que mensuelle des pensions relevant de l'article L. 90 du code des pensions civiles et militaires de retraites — `JORFTEXT000025743619`
+- Décret n° 2012-552 du 23 avril 2012 relatif à l'échelon spécial de la catégorie C de la fonction publique territoriale — `JORFTEXT000025743668`
+- Décret n° 2012-553 du 23 avril 2012 modifiant le décret n° 83-1003 du 23 novembre 1983 relatif à la commémoration de l'abolition de l'esclavage — `JORFTEXT000025743756`
+- Décret n° 2012-554 du 23 avril 2012 modifiant le décret n° 2007-1377 du 21 septembre 2007 portant diverses dispositions relatives aux titres de formation professionnelle maritime — `JORFTEXT000025743773`
+- Décret n° 2012-556 du 23 avril 2012 relatif à l'organisation du contrôle médical des marins et des gens de mer — `JORFTEXT000025743802`
+- Décret n° 2012-557 du 24 avril 2012 relatif aux obligations de transparence des entreprises en matière sociale et environnementale — `JORFTEXT000025746900`
+- Décret n° 2012-559 du 24 avril 2012 pris en application de l'article 1528 du code général des impôts sur les conditions d'application et de recouvrement de la taxe de balayage — `JORFTEXT000025746981`
+- Décret n° 2012-560 du 24 avril 2012 modifiant l'article R. 351-26 du code de la sécurité sociale — `JORFTEXT000025747061`
+- Décret n° 2012-561 du 24 avril 2012 relatif aux missions de service public définies aux articles L. 6112-1 et suivants du code de la santé publique — `JORFTEXT000025747070`
+- Décret n° 2012-562 du 24 avril 2012 relatif à certains emplois fonctionnels de direction dans la fonction publique hospitalière — `JORFTEXT000025747098`
+- Décret n° 2012-563 du 24 avril 2012 modifiant le décret n° 2005-927 du 2 août 2005 relatif au classement indiciaire applicable aux emplois fonctionnels des établissements mentionnés à l'article 2 (1° et 7°) de la loi n° 86-33 du 9 janvier 1986 modifiée portant diverses dispositions statutaires relatives à la fonction publique hospitalière — `JORFTEXT000025747168`
+- Décret n° 2012-564 du 24 avril 2012 relatif à la durée minimale des périodes de professionnalisation prises en compte pour ouvrir droit aux versements au titre de la péréquation par le fonds paritaire de sécurisation des parcours professionnels — `JORFTEXT000025747188`
+- Décret n° 2012-565 du 24 avril 2012 relatif à la Commission nationale des formations aux soins d'urgence en situation sanitaire normale et exceptionnelle et aux centres d'enseignement des soins d'urgence — `JORFTEXT000025747196`
+- Décret n° 2012-566 du 24 avril 2012 relatif à l'accès au dispositif d'initiation aux métiers en alternance — `JORFTEXT000025747346`
+- Décret n° 2012-567 du 24 avril 2012 relatif au contrôle et à l'audit internes des ministères de l'éducation nationale, de la jeunesse et des sports et de l'enseignement supérieur, de la recherche et de l'innovation — `JORFTEXT000025747362`
+- Décret n° 2012-568 du 24 avril 2012 modifiant le décret n° 2006-572 du 17 mai 2006 fixant l'organisation de l'administration centrale des ministères de l'éducation nationale et de l'enseignement supérieur et de la recherche — `JORFTEXT000025747373`
+- Décret n° 2012-569 du 24 avril 2012 portant statut particulier du corps des secrétaires administratifs relevant du ministre chargé de l'agriculture — `JORFTEXT000025747478`
+- Décret n° 2012-558 du 25 avril 2012 portant convocation des électeurs pour l'élection des députés à l'Assemblée nationale — `JORFTEXT000025746924`
+- Décret n° 2012-577 du 25 avril 2012 modifiant le décret n° 2008-280 du 21 mars 2008 fixant le régime de la délégation de solde aux ayants cause des militaires participant à des opérations extérieures — `JORFTEXT000025752203`
+- Décret n° 2012-582 du 25 avril 2012 relatif à la Commission images de la diversité — `JORFTEXT000025753266`
+- Décret n° 2012-580 du 26 avril 2012 relatif à l'organisation des professions de notaire et d'huissier de justice outre-mer — `JORFTEXT000025752673`
+- Décret n° 2012-581 du 26 avril 2012 relatif aux conditions de mise en œuvre du repos compensateur des titulaires d'un contrat d'engagement éducatif — `JORFTEXT000025753093`
+- Décret n° 2012-583 du 26 avril 2012 portant création du peloton spécialisé de protection de la gendarmerie de Sury-près-Léré (Cher) — `JORFTEXT000025756573`
+- Décret n° 2012-584 du 26 avril 2012 modifiant le décret n° 2007-435 du 25 mars 2007 relatif aux actes et aux conditions d'exercice de l'ostéopathie — `JORFTEXT000025756602`
+- Décret n° 2012-585 du 26 avril 2012 modifiant le décret n° 95-380 du 10 avril 1995 fixant le statut particulier du corps des contrôleurs des douanes et droits indirects — `JORFTEXT000025756669`
+- Décret n° 2012-586 du 26 avril 2012 relatif aux emplois de direction de la direction générale des douanes et droits indirects — `JORFTEXT000025756692`
+- Décret n° 2012-587 du 26 avril 2012 modifiant le chapitre III du décret n° 2006-814 du 7 juillet 2006 relatif aux emplois de chef de service comptable au ministère de l'économie, des finances et de l'industrie — `JORFTEXT000025756735`
+- Décret n° 2012-588 du 26 avril 2012 modifiant le décret n° 2007-400 du 22 mars 2007 fixant le statut particulier des personnels de catégorie A des services déconcentrés de la direction générale des douanes et droits indirects — `JORFTEXT000025756776`
+- Décret n° 2012-589 du 26 avril 2012 modifiant le décret n° 2009-777 du 23 juin 2009 fixant l'échelonnement indiciaire applicable au corps de catégorie A des services déconcentrés de la direction générale des douanes et droits indirects — `JORFTEXT000025756848`
+- Décret n° 2012-591 du 26 avril 2012 autorisant la cession d'un ensemble immobilier domanial reconnu inutile par le ministère de la défense et des anciens combattants, sis au Plessis-Pâté (91) — `JORFTEXT000025756885`
+- Décret n° 2012-592 du 27 avril 2012 relatif à la reconversion des militaires — `JORFTEXT000025757481`
+- Décret n° 2012-593 du 27 avril 2012 modifiant le décret n° 2009-21 du 7 janvier 2009 fixant les indices de solde applicables à certains militaires non officiers — `JORFTEXT000025757506`
+- Décret n° 2012-594 du 27 avril 2012 pris pour l'application de l'article 99 de la loi n° 2011-267 du 14 mars 2011 d'orientation et de programmation pour la performance de la sécurité intérieure — `JORFTEXT000025757524`
+- Décret n° 2012-595 du 27 avril 2012 portant création de la chambre de commerce et d'industrie de région Paris - Ile-de-France — `JORFTEXT000025757574`
+- Décret n° 2012-596 du 27 avril 2012 réformant le mode de désignation des membres du Conseil supérieur de la mutualité — `JORFTEXT000025757593`
+- Décret n° 2012-597 du 27 avril 2012 relatif à l'Agence nationale de sécurité du médicament et des produits de santé — `JORFTEXT000025757625`
+- Décret n° 2012-598 du 27 avril 2012 relatif aux règles de coordination applicables en matière d'assurance vieillesse entre le régime général et les régimes spéciaux de retraite des fonctionnaires, des militaires et des ouvriers des établissements industriels de l'Etat — `JORFTEXT000025757633`
+- Décret n° 2012-599 du 27 avril 2012 modifiant le décret n° 2007-381 du 21 mars 2007 portant création de l'établissement public de coopération scientifique « Université européenne de Bretagne » — `JORFTEXT000025757786`
+- Décret n° 2012-600 du 27 avril 2012 modifiant le décret du 22 juin 2010 portant approbation des statuts de la fondation de coopération scientifique « Sorbonne Universités » — `JORFTEXT000025757803`
+- Décret n° 2012-602 du 30 avril 2012 relatif à la procédure de sortie du statut de déchet — `JORFTEXT000025789260`
+- Décret n° 2012-604 du 30 avril 2012 modifiant le décret n° 2010-653 du 11 juin 2010 pris en application de la loi relative à la reconnaissance et à l'indemnisation des victimes des essais nucléaires français — `JORFTEXT000025789450`
+- Décret n° 2012-605 du 30 avril 2012 portant dispositions statutaires relatives au corps des secrétaires administratifs spécialisés de la direction générale de la sécurité extérieure — `JORFTEXT000025789467`
+- Décret n° 2012-606 du 30 avril 2012 portant dispositions statutaires relatives au corps des contrôleurs spécialisés de la direction générale de la sécurité extérieure — `JORFTEXT000025789531`
+- Décret n° 2012-607 du 30 avril 2012 relatif aux procédures de contrôle, d'inscription, de discipline et de contestation d'honoraires applicables à la profession de commissaire aux comptes et à l'extension à la Nouvelle-Calédonie et aux îles Wallis et Futuna de certaines dispositions du titre II du livre VIII du code de commerce relatif à cette profession — `JORFTEXT000025789598`
+- Décret n° 2012-608 du 30 avril 2012 relatif aux diplômes dans le secteur funéraire — `JORFTEXT000025789710`
+- Décret n° 2012-609 du 30 avril 2012 relatif à l'information de l'emprunteur lors de la conclusion d'opérations de regroupement de crédits — `JORFTEXT000025789794`
+- Décret n° 2012-613 du 30 avril 2012 modifiant le décret n° 93-526 du 26 mars 1993 portant création d'une prime de technicité forfaitaire en faveur de certains personnels des bibliothèques — `JORFTEXT000025790053`
+- Décret n° 2012-611 du 2 mai 2012 relatif au commissaire à l'aménagement du domaine national de Rambouillet — `JORFTEXT000025789933`
+- Décret n° 2012-612 du 2 mai 2012 modifiant le décret n° 2006-502 du 3 mai 2006 portant création du comité stratégique pour le numérique — `JORFTEXT000025790031`
+- Décret n° 2012-615 du 2 mai 2012 relatif à la sécurité, l'autorisation et la déclaration d'utilité publique des canalisations de transport de gaz, d'hydrocarbures et de produits chimiques — `JORFTEXT000025794106`
+- Décret n° 2012-616 du 2 mai 2012 relatif à l'évaluation de certains plans et documents ayant une incidence sur l'environnement — `JORFTEXT000025794215`
+- Décret n° 2012-617 du 2 mai 2012 relatif à la gestion des déchets de piles et accumulateurs et d'équipements électriques et électroniques — `JORFTEXT000025794319`
+- Décret n° 2012-618 du 2 mai 2012 portant classement du parc naturel régional des ballons des Vosges (régions Alsace, Franche-Comté et Lorraine) — `JORFTEXT000025794373`
+- Décret n° 2012-623 du 2 mai 2012 modifiant le décret n° 92-1379 du 30 décembre 1992 relatif aux formations de pisteur-secouriste et de maître pisteur-secouriste — `JORFTEXT000025794645`
+- Décret n° 2012-626 du 2 mai 2012 relatif aux inspections par mise en demeure prévues par la convention du 13 janvier 1993 sur l'interdiction de la mise au point, de la fabrication, du stockage et de l'emploi des armes chimiques et sur leur destruction — `JORFTEXT000025794821`
+- Décret n° 2012-627 du 2 mai 2012 relatif à l'accueil des apprentis dans plusieurs entreprises — `JORFTEXT000025794854`
+- Décret n° 2012-628 du 2 mai 2012 relatif à l'information des centres de formation d'apprentis et des sections d'apprentissage sur les sommes versées par les redevables de la taxe d'apprentissage — `JORFTEXT000025794869`
+- Décret n° 2012-629 du 2 mai 2012 modifiant le décret n° 90-841 du 21 septembre 1990 relatif aux indemnités forfaitaires représentatives de travaux supplémentaires allouées à certains personnels de la fonction publique hospitalière — `JORFTEXT000025794877`
+- Décret n° 2012-630 du 2 mai 2012 relatif aux modalités de paiement du lait de vache — `JORFTEXT000025795031`
+- Décret n° 2012-632 du 2 mai 2012 portant prorogation du mandat des membres du Comité pour la mémoire et l'histoire de l'esclavage — `JORFTEXT000025795150`
+- Décret n° 2012-619 du 3 mai 2012 relatif aux périodes d'ouverture générale de la chasse — `JORFTEXT000025794379`
+- Décret n° 2012-620 du 3 mai 2012 relatif à l'usage des appeaux et des appelants pour la chasse de certains corvidés — `JORFTEXT000025794387`
+- Décret n° 2012-624 du 3 mai 2012 pris en application de l'article 88 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale et fixant les modalités et les limites de la prime d'intéressement à la performance collective des services dans les collectivités territoriales et leurs établissements publics — `JORFTEXT000025794685`
+- Décret n° 2012-625 du 3 mai 2012 fixant le plafond annuel de la prime d'intéressement à la performance collective des services dans les collectivités territoriales et leurs établissements publics — `JORFTEXT000025794699`
+- Décret n° 2012-631 du 3 mai 2012 relatif aux conditions d'éligibilité des candidats aux recrutements réservés pour l'accès aux corps de fonctionnaires de l'Etat des catégories A, B et C et fixant les conditions générales d'organisation de ces recrutements en application de la loi n° 2012-347 du 12 mars 2012 relative à l'accès à l'emploi titulaire et à l'amélioration des conditions d'emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique — `JORFTEXT000025795073`
+- Décret n° 2012-634 du 3 mai 2012 relatif à la fusion des professions d'avocat et d'avoué près les cours d'appel — `JORFTEXT000025802207`
+- Décret n° 2012-635 du 3 mai 2012 organisant le recensement de la population de Mayotte en 2012 — `JORFTEXT000025802422`
+- Décret n° 2012-636 du 3 mai 2012 organisant le recensement de la population de la Polynésie française en 2012 — `JORFTEXT000025802432`
+- Décret n° 2012-638 du 3 mai 2012 relatif au rachat de trimestres prévu au I de l'article L. 634-2-1 du code de la sécurité sociale pour les travailleurs non salariés des professions artisanales, industrielles et commerciales — `JORFTEXT000025802472`
+- Décret n° 2012-640 du 3 mai 2012 relatif à la procédure disciplinaire applicable aux candidats au baccalauréat — `JORFTEXT000025802635`
+- Décret n° 2012-646 du 3 mai 2012 portant création d'une zone d'aménagement différé sur les communes de Bordeaux, Bègles et Floirac (Gironde) — `JORFTEXT000025802974`
+- Décret n° 2012-639 du 4 mai 2012 relatif aux risques d'exposition à l'amiante — `JORFTEXT000025802482`
+- Décret n° 2012-647 du 4 mai 2012 relatif aux modalités d'application du décret n° 2011-513 du 10 mai 2011 relatif à l'indemnité d'accompagnement à la mobilité dans la fonction publique de l'Etat à certains magistrats et agents des chambres régionales des comptes — `JORFTEXT000025803283`
+- Décret n° 2012-648 du 4 mai 2012 instituant un complément spécifique de restructuration en faveur de magistrats et d'agents des juridictions financières — `JORFTEXT000025803297`
+- Décret n° 2012-649 du 4 mai 2012 portant modification du décret n° 2009-449 du 22 avril 2009 pris pour l'adaptation de la délimitation et de la réglementation du parc national de Port-Cros aux dispositions du code de l'environnement issues de la loi n° 2006-436 du 14 avril 2006 — `JORFTEXT000025803332`
+- Décret n° 2012-650 du 4 mai 2012 portant création d'un traitement automatisé de données à caractère personnel, dénommé Concerto, du personnel de l'armée de terre, du service de l'énergie opérationnelle, du service d'infrastructure de la défense et du personnel chargé de la mise en œuvre et de la gestion du service de la justice militaire — `JORFTEXT000025803399`
+- Décret n° 2012-651 du 4 mai 2012 portant retrait d'apport d'immeubles domaniaux au profit de l'établissement public d'insertion de la défense — `JORFTEXT000025803418`
+- Décret n° 2012-652 du 4 mai 2012 relatif au traitement d'antécédents judiciaires — `JORFTEXT000025803463`
+- Décret n° 2012-653 du 4 mai 2012 portant incorporation au code général des impôts de divers textes modifiant et complétant certaines dispositions de ce code — `JORFTEXT000025803650`
+- Décret n° 2012-654 du 4 mai 2012 portant incorporation au livre des procédures fiscales de divers textes modifiant et complétant certaines dispositions de ce livre — `JORFTEXT000025803992`
+- Décret n° 2012-655 du 4 mai 2012 relatif à l'étiquetage et à la traçabilité des produits vitivinicoles et à certaines pratiques œnologiques — `JORFTEXT000025804057`
+- Décret n° 2012-656 du 4 mai 2012 soumettant l'association Au-delà du cuir au contrôle économique et financier de l'Etat — `JORFTEXT000025804138`
+- Décret n° 2012-657 du 4 mai 2012 relatif au traitement de données à caractère personnel mis en œuvre pour la gestion du contrat unique d'insertion — `JORFTEXT000025804145`
+- Décret n° 2012-658 du 4 mai 2012 portant extension et adaptation du contrat unique d'insertion au Département de Mayotte — `JORFTEXT000025804168`
+- Décret n° 2012-661 du 4 mai 2012 portant extension et adaptation du contrat unique d'insertion au Département de Mayotte — `JORFTEXT000025804232`
+- Décret n° 2012-662 du 4 mai 2012 relatif à la valorisation de l'engagement des élèves en tant que jeune sapeur-pompier ou sapeur-pompier volontaire — `JORFTEXT000025804317`
+- Décret n° 2012-663 du 4 mai 2012 relatif aux modalités de gestion des biens des personnes protégées, dont la protection est confiée à un mandataire judiciaire, personne ou service préposé d'une personne morale de droit public — `JORFTEXT000025804328`
+- Décret n° 2012-664 du 4 mai 2012 relatif aux taux et aux modalités de calcul des cotisations d'allocations familiales et de la réduction générale de cotisations patronales de sécurité sociale — `JORFTEXT000025804364`
+- Décret n° 2012-665 du 4 mai 2012 révisant et complétant les tableaux des maladies professionnelles en agriculture annexés au livre VII du code rural et de la pêche maritime — `JORFTEXT000025804441`
+- Décret n° 2012-666 du 4 mai 2012 relatif au complément de libre choix du mode de garde pour les familles monoparentales et les familles dont l'un des parents perçoit l'allocation aux adultes handicapés — `JORFTEXT000025804474`
+- Décret n° 2012-667 du 4 mai 2012 modifiant le décret n° 2002-50 du 10 janvier 2002 relatif aux conditions d'accès et aux régimes de formation à l'Institut national du service public — `JORFTEXT000025804530`
+- Décret n° 2012-668 du 4 mai 2012 relatif aux enquêtes techniques après événement de mer, accident ou incident de transport terrestre — `JORFTEXT000025804562`
+- Décret n° 2012-669 du 4 mai 2012 relatif au Port autonome de Paris et portant diverses dispositions en matière portuaire — `JORFTEXT000025804596`
+- Décret n° 2012-670 du 4 mai 2012 relatif aux modalités de majoration du prix du transport liée à l'instauration de la taxe alsacienne et de la taxe nationale sur les véhicules de transport de marchandises — `JORFTEXT000025804707`
+- Décret n° 2012-671 du 4 mai 2012 instituant une indemnité journalière pour les inspecteurs de la sécurité des navires et de la prévention des risques professionnels maritimes effectuant des visites de sécurité des navires au titre du contrôle par l'Etat du port les samedis, dimanches et jours fériés — `JORFTEXT000025804729`
+- Décret n° 2012-672 du 7 mai 2012 relatif aux règles d'avancement d'échelon des magistrats des chambres régionales des comptes — `JORFTEXT000025822349`
+- Décret n° 2012-674 du 7 mai 2012 relatif à l'entretien et au contrôle technique des ascenseurs — `JORFTEXT000025822382`
+- Décret n° 2012-675 du 7 mai 2012 relatif au programme d'action à mettre en œuvre dans les bassins connaissant d'importantes marées vertes sur les plages — `JORFTEXT000025822412`
+- Décret n° 2012-676 du 7 mai 2012 relatif aux programmes d'actions régionaux en vue de la protection des eaux contre la pollution par les nitrates d'origine agricole — `JORFTEXT000025822427`
+- Décret n° 2012-677 du 7 mai 2012 relatif à une des dispenses de recours à un architecte — `JORFTEXT000025822442`
+- Décret n° 2012-678 du 7 mai 2012 autorisant la création de la phase 1 de l'extension SPIRAL2 de l'accélérateur de particules (INB n° 113) exploité par le groupement d'intérêt économique (GIE) GANIL (grand accélérateur national d'ions lourds) dans le département du Calvados — `JORFTEXT000025822450`
+- Décret n° 2012-679 du 7 mai 2012 modifiant la loi du 30 avril 1921 instituant une croix de guerre spéciale au titre des théâtres extérieurs d'opérations — `JORFTEXT000025822720`
+- Décret n° 2012-680 du 7 mai 2012 relatif au bureau d'ordre national automatisé des procédures judiciaires dénommé « Cassiopée » — `JORFTEXT000025822751`
+- Décret n° 2012-681 du 7 mai 2012 relatif aux bureaux d'aide aux victimes — `JORFTEXT000025822780`
+- Décret n° 2012-682 du 7 mai 2012 relatif aux conditions de diplôme pour exercer les fonctions d'assistant auprès du pôle spécialisé en matière de crimes contre l'humanité — `JORFTEXT000025822794`
+- Décret n° 2012-683 du 7 mai 2012 fixant le régime indemnitaire des auditeurs de justice — `JORFTEXT000025822813`
+- Décret n° 2012-684 du 7 mai 2012 modifiant le décret n° 93-552 du 27 mars 1993 relatif à l'attribution d'une indemnité forfaitaire mensuelle à certains auditeurs de justice et anciens auditeurs de justice — `JORFTEXT000025822833`
+- Décret n° 2012-685 du 7 mai 2012 modifiant le décret n° 59-1489 du 22 décembre 1959 portant réglementation des jeux dans les casinos des stations balnéaires, thermales et climatiques — `JORFTEXT000025822900`
+- Décret n° 2012-686 du 7 mai 2012 modifiant le décret n° 2000-800 du 24 août 2000 relatif aux adjoints de sécurité recrutés en application de l'article 36 de la loi n° 95-73 du 21 janvier 1995 d'orientation et de programmation relative à la sécurité — `JORFTEXT000025822914`
+- Décret n° 2012-687 du 7 mai 2012 relatif à la mise en œuvre de logiciels de rapprochement judiciaire à des fins d'analyse criminelle — `JORFTEXT000025822946`
+- Décret n° 2012-688 du 7 mai 2012 relatif à l'enseignement de la conduite et à l'animation de stages de sensibilisation à la sécurité routière — `JORFTEXT000025822965`
+- Décret n° 2012-689 du 7 mai 2012 relatif aux conditions de mise en œuvre des fichiers d'analyse sérielle et des logiciels de rapprochement judiciaire — `JORFTEXT000025823014`
+- Décret n° 2012-690 du 7 mai 2012 pris pour l'application aux professionnels de l'expertise comptable de la loi n° 90-1258 du 31 décembre 1990 relative à l'exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé et aux sociétés de participations financières de professions libérales — `JORFTEXT000025823593`
+- Décret n° 2012-691 du 7 mai 2012 relatif aux investissements étrangers soumis à autorisation préalable — `JORFTEXT000025823620`
+- Décret n° 2012-692 du 7 mai 2012 portant cession de titres de l'Etat de la Société concessionnaire française pour la construction et l'exploitation du tunnel routier sous le Mont-Blanc (ATMB) et de la Société française du tunnel routier du Fréjus (SFTRF) au profit du Fonds pour le développement d'une politique intermodale des transports dans le massif alpin — `JORFTEXT000025823650`
+- Décret n° 2012-693 du 7 mai 2012 relatif aux procédures de classement des hébergements touristiques marchands — `JORFTEXT000025823655`
+- Décret n° 2012-694 du 7 mai 2012 portant modification du code de déontologie médicale — `JORFTEXT000025823844`
+- Décret n° 2012-695 du 7 mai 2012 modifiant le décret n° 2010-534 du 20 mai 2010 relatif à l'usage du titre de psychothérapeute — `JORFTEXT000025823878`
+- Décret n° 2012-696 du 7 mai 2012 relatif à l'institution d'une procédure de conciliation préalable à la saisine des chambres de discipline de première instance de l'ordre national des pharmaciens et à la procédure disciplinaire applicable à cet ordre — `JORFTEXT000025823953`
+- Décret n° 2012-697 du 7 mai 2012 relatif à la limite d'âge du personnel de la Banque de France — `JORFTEXT000025823991`
+- Décret n° 2012-698 du 7 mai 2012 modifiant le montant de la taxe prévue à l'article L. 5211-5-1 du code de la santé publique — `JORFTEXT000025824001`
+- Décret n° 2012-699 du 7 mai 2012 complétant et modifiant la liste des membres bénévoles des organismes à objet social visés à l'article D. 412-79 du code de la sécurité sociale et modifiant ce code (troisième partie : Décrets) — `JORFTEXT000025824012`
+- Décret n° 2012-700 du 7 mai 2012 modifiant le décret n° 2011-1872 du 14 décembre 2011 relatif aux limites et réserves du recours à l'emprunt par les établissements publics de santé — `JORFTEXT000025824097`
+- Décret n° 2012-701 du 7 mai 2012 relatif au régime spécial de retraite des agents titulaires de la Banque de France — `JORFTEXT000025824107`
+- Décret n° 2012-705 du 7 mai 2012 relatif aux sanctions applicables en cas de non-respect des règles de transmission des informations nécessaires à la connaissance des productions et des marchés des viandes et des œufs prévues en application de l'article L. 621-8 du code rural et de la pêche maritime — `JORFTEXT000025824946`
+- Décret n° 2012-706 du 7 mai 2012 relatif aux services de santé au travail et à la prévention des risques professionnels en agriculture — `JORFTEXT000025824956`
+- Décret n° 2012-707 du 7 mai 2012 relatif aux commissions paritaires d'hygiène, de sécurité et des conditions de travail en agriculture — `JORFTEXT000025825082`
+- Décret n° 2012-708 du 7 mai 2012 relatif aux engagements agroenvironnementaux — `JORFTEXT000025825094`
+- Décret n° 2012-709 du 7 mai 2012 modifiant les taux de cotisations techniques et complémentaires relatives aux salariés agricoles titulaires d'une rente d'accident du travail — `JORFTEXT000025825117`
+- Décret n° 2012-710 du 7 mai 2012 relatif aux frais de garderie et d'administration des bois et forêts relevant du régime forestier — `JORFTEXT000025825125`
+- Décret n° 2012-711 du 7 mai 2012 relatif aux conditions d'exercice de la profession d'assistant de service social — `JORFTEXT000025825256`
+- Décret n° 2012-712 du 7 mai 2012 relatif au vote électronique pour l'élection des conseils d'administration de l'Union nationale et des unions départementales des associations familiales — `JORFTEXT000025825271`
+- Décret n° 2012-713 du 7 mai 2012 modifiant le décret n° 86-442 du 14 mars 1986 relatif à la désignation des médecins agréés, à l'organisation des comités médicaux et des commissions de réforme, aux conditions d'aptitude physique pour l'admission aux emplois publics et au régime des congés de maladie des fonctionnaires — `JORFTEXT000025825315`
+- Décret n° 2012-714 du 7 mai 2012 modifiant le décret n° 2006-21 du 6 janvier 2006 relatif à l'action sociale au bénéfice des personnels de l'Etat — `JORFTEXT000025825325`
+- Décret n° 2012-715 du 7 mai 2012 fixant les règles d'organisation et de fonctionnement de l'Ecole normale supérieure de Lyon — `JORFTEXT000025825344`
+- Décret n° 2012-716 du 7 mai 2012 pris pour l'application des articles L. 1111-8 et L. 1111-10 du code général des collectivités territoriales — `JORFTEXT000025825557`

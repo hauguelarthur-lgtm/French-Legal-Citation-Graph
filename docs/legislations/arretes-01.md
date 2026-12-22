@@ -1,0 +1,2468 @@
+# Arrêtés — 1199 à 1985
+
+## 1199
+
+- Arrêté du 27 janvier 1993 relatif à l'utilisation des combustibles minéraux solides dans les petites installations de combustion — `JORFTEXT000000529449`
+
+## 1796
+
+- Arrêté du 19 fructidor an IV (05/09/1796) du Directoire exécutif, qui charge la commission des contributions directes, de la délivrance des patentes dans la commune de Paris — `JORFTEXT000051490627`
+
+## 1797
+
+- Arrêté du 19 Pluviôse an V concernant la chasse des animaux nuisibles — `JORFTEXT000044339516`
+
+## 1799
+
+- Arrêté du 22 messidor an VII (10 juillet 1799) du Directoire exécutif concernant concernant la surveillance des étrangers non accrédités — `JORFTEXT000027989082`
+- Arrêté du 22 messidor an VII (10 juillet 1799) du Directoire exécutif, qui détermine le mode de rapports existants entre les étrangers accrédités et les autorités constituées de la République — `JORFTEXT000000794048`
+- Arrêté du 22 messidor an VII (10 juillet 1799) du Directoire exécutif, qui règle la marche à suivre pour les affaires dont sont chargés les officiers consulaires des nations ‎étrangères en France‎ — `JORFTEXT000027989090`
+
+## 1800
+
+- Arrêté du 12 messidor an VIII (1er juillet 1800) qui détermine les fonctions du préfet de police à Paris — `LEGITEXT000006070309`
+
+## 1801
+
+- Arrêté du 10 juin 1801 concernant l'enregistrement — `JORFTEXT000000248129`
+
+## 1802
+
+- Arrêté du 16 juin 1802 concernant les bourses de commerce — `JORFTEXT000000248035`
+
+## 1883
+
+- Arrêté du 24 juin 1993 fixant les taux moyens de l'indemnité spéciale attribuée aux techniciens, adjoints et agents sanitaires. — `JORFTEXT000000361901`
+- Arrêté du 9 août 1993 portant approbation des modifications apportées aux statuts du régime complémentaire d'assurance vieillesse de la section professionnelle des agents généraux et des mandataires non salariés de l'assurance et de la capitalisation — `JORFTEXT000000362936`
+
+## 1912
+
+- Arrêté du 28 juin 1912 relatif à la coloration, la conservation et l'emballage des denrées alimentaires — `LEGITEXT000006071519`
+
+## 1929
+
+- Arrêté du 11 juin 1929 concernant l'ajutage pour manomètre de contrôle — `LEGITEXT000006069394`
+
+## 1935
+
+- Arrêté du 8 mai 1935 relatif à la réception des betteraves dans les fabriques de sucre et les distilleries — `LEGITEXT000006069412`
+- Arrêté du 18 juin 1935 déterminant les indications à porter sur les colis de fruits et légumes pour permettre de les identifier — `LEGITEXT000006071540`
+
+## 1937
+
+- Arrêté du 14 octobre 1937 RELATIF AUX ANALYSES DES SOURCES D'EAUX MINERALES — `JORFTEXT000000473030`
+
+## 1938
+
+- Arrêté du 26 juillet 1938 approuvant les termes d'une affiche relative aux dangers de l'infection charbonneuse — `JORFTEXT000020795202`
+
+## 1941
+
+- Arrêté du 17 avril 1941 relatif au contrôle du gaz — `JORFTEXT000000618321`
+- Arrêté du 13 octobre 1941 RELATIF A L'APPLICATION AUX OUVRIERS A DOMICILE DE LA LEGISLATION SUR LES CONGES PAYES. — `JORFTEXT000000284638`
+- Arrêté du 15 décembre 1941 fixant les conditions d'application de la loi du 14 septembre 1941 portant révision des rapports financiers de l'Etat, des départements et des communes — `JORFTEXT000000826246`
+
+## 1942
+
+- Arrêté du 16 avril 1942 relatif à la gestion des titres appartenant à l'Etat, aux établissements publics et aux collectivités locales — `JORFTEXT000000825538`
+- Arrêté du 29 juin 1942 réglementant les conventions d'affrètement pour la navigation intérieure et organisant les chambres syndicales des courtiers de fret — `JORFTEXT000000651797`
+- Arrêté du 29 juin 1942 réglementant les conventions d'affrêtement pour la navigation intérieure, profession de courtier de frêt et chambres syndicales des courtiers de frêt. — `LEGITEXT000006075013`
+
+## 1943
+
+- Arrêté du 25 mars 1943 fixant la liste des travaux assujettis au décret du 16 octobre 1939 — `JORFTEXT000000469989`
+- Arrêté du 12 novembre 1943 relatif aux obligations des associations de pêche suivant la situation départementale de leurs lots — `JORFTEXT000000277247`
+- Arrêté du 8 décembre 1943 relatif à la liste des marchandises dont les pharmaciens peuvent faire le commerce dans leur officine — `JORFTEXT000000648512`
+
+## 1944
+
+- Arrêté du 15 mai 1944 relatif aux produits médicamenteux à base d'eau minérale — `JORFTEXT000000471343`
+- Arrêté du 1 décembre 1944 1081 du gouverneur de la Nouvelle-Calédonie, réglant la composition, les attributions et le fonctionnement du conseil général — `LEGITEXT000006070630`
+
+## 1945
+
+- Arrêté du 8 juin 1945 portant application de l'ordonnance du 22 février 1945 instituant des comités d'entreprises aux travailleurs à domicile. — `JORFTEXT000000827225`
+- Arrêté du 5 octobre 1945 relatif aux formalités du certificat d'origine pour les exportations de vins ayant droit à l'appellation contrôlée "Champagne" et de vins originaires de la Champagne viticole — `JORFTEXT000000830082`
+- Arrêté fixant la liste des matériaux susceptibles d'être utilisés sans inconvénient pour la santé publique dans la fabrication des instruments de mesure. — `JORFTEXT000000651669`
+
+## 1946
+
+- Arrêté du 7 janvier 1946 portant maintien de certaines primes prévues par les conventions ou usages. — `JORFTEXT000000281685`
+- Arrêté du 23 mai 1946 fixant la date d'entrée en application du décret du 23 avril 1945 relatif aux ascenseurs et monte-charge. — `LEGITEXT000006072506`
+- Arrêté du 31 mai 1946 relatif au régime des salaires. — `JORFTEXT000000426565`
+- Arrêté du 9 septembre 1946 PORTANT ASSIMILATION A DES PERIODES D'ASSURANCE OBLIGATOIRE DES PERIODES PENDANT LESQUELLES LES ASSURES SE SONT TROUVES EMPECHES DE COTISER PAR SUITE DE CIRCONSTANCES RESULTANT DE L'ETAT DE GUERRE — `JORFTEXT000000833079`
+- Arrêté du 30 septembre 1946 DETERMINANT LES CONDITIONS D'APPLICATION DE LA LOI DU 16 AVRIL 1946 AUX TRAVAILLEURS A DOMICILE ET LES MODALITES PARTICULIERES DE DESIGNATION DES DELEGUES DE CES TRAVAILLEURS. — `JORFTEXT000000654688`
+- Arrêté du 28 novembre 1946 fixant les conditions dans lesquelles les caisses primaires de sécurité sociale procèdent à l'immatriculation des assurés des professions non-agricoles. — `JORFTEXT000000470712`
+
+## 1947
+
+- Arrêté du 8 janvier 1947 fixant les conditions dans lesquelles les caisses primaires de sécurité sociale procèdent à l'immatriculation des bénéficiaires de la loi du 22 mai 1946. — `JORFTEXT000000467828`
+- Arrêté du 10 février 1947 FIXANT LES RESSORT ET SIEGE DES COMMISSIONS \*COMPETENTES\* CHARGEES DE CONNAITRE, EN PREMIERE INSTANCE, DES DIFFICULTES SURVENUES DANS L'APPLICATION DES LEGISLATIONS DE SECURITE SOCIALE ET DE MUTUALITE AGRICOLE. — `JORFTEXT000000468276`
+- Arrêté du 12 mars 1947 fixant les pièces à fournir par les institutions de prévoyance ou de sécurité sociale, établies dans le cadre d'une ou de plusieurs entreprises, en vue d'obtenir leur agrément. — `LEGITEXT000006073650`
+- Arrêté du 19 mars 1947 relatif à la recherche et à la constatation des infractions à la réglementation professionnelle de l'industrie cinématographique. — `JORFTEXT000000827492`
+- Arrêté du 4 avril 1947 relatif à la réglementation des associations tenant un livre généalogique — `JORFTEXT000000473084`
+- Arrêté du 19 juin 1947 FIXANT LE REGLEMENT INTERIEUR MODELE PROVISOIRE DES CAISSES PRIMAIRES D'ASSURANCE MALADIE POUR LE SERVICE DES PRESTATIONS. — `JORFTEXT000000470499`
+- Arrêté du 30 juin 1947 FIXANT LES RESSORT ET SIEGE DES COMMISSIONS \*COMPETENTES\* CHARGEES DE CONNAITRE, EN PREMIERE INSTANCE, DES DIFFICULTES SURVENUES DANS L'APPLICATION DES LEGISLATIONS DE SECURITE SOCIALE ET DE MUTUALITE AGRICOLE (BAS-RHIN, HAUT-RHIN, MOSELLE). — `LEGITEXT000006073522`
+- Arrêté du 23 juillet 1947 fixant les conditions dans lesquelles les douches doivent être mises à la disposition du personnel effectuant des travaux insalubres ou salissants — `JORFTEXT000000829884`
+- Arrêté du 6 août 1947 relatif à la valeur de rachat ou de conversion de certaines rentes d'accidents du travail — `JORFTEXT000000255505`
+- Arrêté du 9 août 1947 RELATIF A L'INSTITUTION D'UN ORGANISME PROFESSIONNEL DE PREVENTION DU BATIMENT ET DES TRAVAUX PUBLICS — `JORFTEXT000000255712`
+- Arrêté du 18 août 1947 relatif aux règles à observer pour la construction et l'exploitation des téléphériques de chantiers d'usines hydro-électriques, susceptibles d'être utilisés pour le transport des personnes. — `JORFTEXT000000252776`
+- Arrêté du 29 décembre 1947 fixant les modèles de statuts pour caisses régionales d'assurance vieillesse des travailleurs salariés — `LEGITEXT000006073775`
+
+## 1948
+
+- Arrêté du 15 mars 1948 RELATIF AUX LIAISONS ENTRE LES COMITES D'HYGIENE ET DE SECURITE ET LES COMITES TECHNIQUES DE SECURITE SOCIALE. — `LEGITEXT000006072392`
+- Arrêté du 10 mai 1948 FIXANT LES CONDITIONS AUXQUELLES DOIVENT SATISFAIRE LES CONTRATS INDIVIDUELS PASSES ENTRE LES MAISONS D'ALIMENTATION DE DETAIL OU LES COOPERATIVES ET LEURS GERANTS DE SUCCURSALES NON SALARIES. — `JORFTEXT000000657741`
+- Arrêté du 9 juin 1948 portant statut des ouvriers temporaires professionnels qualifiés de l’institut géographique national admis au bénéfice de la loi du 21 mars 1928. — `JORFTEXT000000474362`
+- Arrêté du 1 juillet 1948 RELATIF AUX PRESTATIONS SUPPLEMENTAIRES ET AUX SECOURS SERVIS PAR LES CAISSES D'ALLOCATIONS FAMILIALES. — `LEGITEXT000006073486`
+- Arrêté du 27 août 1948 portant constitution, dans le département de la Seine, des commissions de réforme des agents des collectivités locales. — `JORFTEXT000000621988`
+- Arrêté du 15 novembre 1948 fixant le montant de la double contribution ouvrière et patronale à verser pour les salariés relevant de l'article 65 du décret du 8 juin 1946 portant règlement d'administration publique, placés partiellement sous le régime général des assurances sociales. — `JORFTEXT000000622676`
+- Arrêté du 6 décembre 1948 pris en application du décret du 30 octobre 1948 fixant certaines caractéristiques des valeurs mobilières — `JORFTEXT000000800474`
+- Arrêté du 10 décembre 1948 relatif aux recommandations prévues pour les visites médicales effectuées en vertu des art. 11 et 12 du décret du 10 décembre 1948, pour les établissements dont le personnel est exposé à l'intoxication par le bromure de méthyle. — `JORFTEXT000000252998`
+- Arrêté du 10 décembre 1948 relatif à l'avis indiquant les dangers de l'intoxication par le bromure de méthyle, à afficher dans les établissements dont le personnel est exposé à cette intoxication. — `JORFTEXT000000252999`
+- Arrêté du 12 décembre 1948 relatif à la liste des travaux industriels soumis au décret du 11 décembre 1948. — `JORFTEXT000000800690`
+- Arrêté du 13 décembre 1948 RELATIF AU REMBOURSEMENT DES COTISATIONS LORSQUE LE MONTANT ANNUEL DE LA RENTE EST INFERIEUR A 1.000 F. — `JORFTEXT000000622907`
+- Arrêté du 31 décembre 1948 relatif à la participation de certains employeurs à l'alimentation des fonds énumérés à l'article 83 de la loi n° 46-2426 du 30 octobre 1946 sur les accidents du travail. — `LEGITEXT000006073651`
+
+## 1949
+
+- Arrêté du 1 juillet 1949 relatif à la coloration et aromatisation des denrées alimentaires au moyen de produits provenant de la carbonisation du bois — `JORFTEXT000000800303`
+- Arrêté du 1 août 1949 relatif à la composition et au fonctionnement de la commission régionale chargée de statuer sur l'état d'inaptitude au travail des candidats au bénéfice d'une pension de vieillesse. — `JORFTEXT000000800897`
+- Arrêté du 17 novembre 1949 fixant les termes de l'avis indiquant les dangers des affections arsenicales ainsi que les précautions à prendre pour les éviter. — `JORFTEXT000000282432`
+- Arrêté du 22 décembre 1949 portant création d'un comité d'étude et de classification des matériaux et éléments de construction par rapport au danger d'incendie. — `JORFTEXT000000833508`
+
+## 1950
+
+- Arrêté du 16 janvier 1950 INSTITUTION, A L'ADMINISTRATION CENTRALE DU MINISTERE DE L'INTERIEUR, D'UNE COMMISSION DE REPARATION DES ACCIDENTS DU TRAVAIL — `JORFTEXT000000657743`
+- Arrêté du 2 février 1950 relatif aux armoires-vestiaires individuelles — `JORFTEXT000000658008`
+- Arrêté du 1 mars 1950 fixant la liste des gaz toxiques dont l'emploi est interdit — `JORFTEXT000000833004`
+- Arrêté du 23 mars 1950 validant et modifiant divers arrêtés concernant les substances vénéneuses — `JORFTEXT000000432243`
+- Arrêté du 6 mai 1950 fixant les conditions dans lesquelles les établissements affiliés à la Société interprofessionnelle pour la compensation des valeurs mobilières (Sicovam) devront procéder à l'enregistrement des numéros des actions déposées en compte courant — `JORFTEXT000000250022`
+- Arrêté du 18 juillet 1950 relatif à l'utilisation de la nicotine et de ses sels pour le traitement des végétaux — `JORFTEXT000000434069`
+- Arrêté du 11 octobre 1950 relatif à la création d'un centre technique des conserves de produits agricoles — `JORFTEXT000000799949`
+- Arrêté du 17 octobre 1950 relatif à la réglementation de la pêche sur le Rhin frontière et le grand canal d'Alsace — `JORFTEXT000000434705`
+- Arrêté du 20 décembre 1950 fixant les termes de l'avis indiquant les sources et les dangers de l'intoxication par l'hydrogène arsénié et les moyens de prévenir cette intoxication. — `JORFTEXT000000800519`
+
+## 1951
+
+- Arrêté du 8 mars 1951 relatif à la définition de "l'emballage perdu" et à la réglementation de son emploi à l'expédition des fruits et légumes — `LEGITEXT000006071990`
+- Arrêté du 1 août 1951 relatif au régime de rémunération pour travaux supplémentaires accomplis par les agents des collectivités locales à compter du 1er janvier 1950 — `LEGITEXT000006070423`
+- Arrêté du 16 août 1951 fixant les conditions de vérification des appareils de levage autres que les ascenseurs et monte-charge. — `LEGITEXT000006072440`
+- Arrêté du 12 décembre 1951 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret n° 51-1445 du 12 décembre 1951. — `LEGITEXT000006070472`
+
+## 1952
+
+- Arrêté du 28 février 1952 relatif à l'emploi de mono et di-glycérides dans certains corps gras alimentaires — `LEGITEXT000006071505`
+- Arrêté du 20 mars 1952 relatif à l'Octroi de diverses indemnités aux fonctionnaires et agents des collectivités locales. — `LEGITEXT000006070427`
+- Arrêté du 8 avril 1952 fixant les conditions à remplir pour pêcher à la ligne flottante, les dimanches et jours fériés en période d'interdiction. — `LEGITEXT000006074586`
+- Arrêté du 9 octobre 1952 fixant les conditions d'exportation des produits agricoles soumis au label d'exportation ou à la marque nationale de qualité — `LEGITEXT000006071603`
+- Arrêté du 6 décembre 1952 instituant une commission consultative des marchés auprès du Commissariat à l'énergie atomique et aux énergies alternatives — `JORFTEXT000000835749`
+
+## 1953
+
+- Arrêté du 1 juin 1953 RELATIF AUX CONDITIONS D'ENTREE DES ETRANGERS SUR LE TERRITOIRE METROPOLITAIN FRANCAIS. — `LEGITEXT000006072258`
+- Arrêté du 16 juillet 1953 relatif à la destruction des poissons des espèces reconnues nuisibles — `LEGITEXT000006074614`
+- Arrêté du 10 août 1953 portant application du décret n° 53-380 du 28 avril 1953 (régime des valeurs mobilières émises par les sociétés ayant leur siège social dans les territoires d'outre-mer) — `LEGITEXT000006070641`
+- Arrêté du 5 novembre 1953 portant classement des emplois des agents des collectivités locales en catégories A et B — `LEGITEXT000006070521`
+
+## 1954
+
+- Arrêté du 7 janvier 1954 pris pour l'application du décret du 31 décembre 1953 relatif à l'exploitation en France des films cinématographiques impressionnés. — `LEGITEXT000006070877`
+- Arrêté du 11 janvier 1954 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel de l'Office Central des Chemins de fer de la France d'outre-mer. — `LEGITEXT000006070475`
+- Arrêté du 3 février 1954 portant création du comité technique central des systèmes d'information et de communication — `JORFTEXT000027381548`
+- Arrêté du 24 février 1954 EXTRACTION ET RAFFINAGE DU BEURRE DE CACAO — `JORFTEXT000000831517`
+- Arrêté du 30 avril 1954 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel de la Banque de Réescompte de la Sarre. — `LEGITEXT000006070476`
+- Arrêté du 22 mai 1954 relatif aux procédés de reproduction des actes par les officiers publics et ministériels — `LEGITEXT000006071084`
+- Arrêté du 5 juillet 1954 relatif au commerce des boutures, greffons, plants, scions et arbres fruitiers — `LEGITEXT000006072004`
+- Arrêté du 12 juillet 1954 relatif à la répression des fraudes dans le commerce des aliments du bétail — `LEGITEXT000006071569`
+- Arrêté du 16 juillet 1954 relatif à l'éclairage et à la signalisation des véhicules — `JORFTEXT000000283739`
+- Arrêté du 19 juillet 1954 relatif à la réception des véhicules automobiles — `JORFTEXT000000283741`
+- Arrêté du 25 août 1954 relatif à la classification du personnel navigant professionnel de l'aéronautique civile — `JORFTEXT000000662912`
+- Arrêté du 30 septembre 1954 portant délégation au préfet de la Réunion pour fixer forfaitairement les bases de calcul des cotisations de Sécurité Sociale afférentes à certaines catégories d'assurés sociaux. — `LEGITEXT000006073987`
+- Arrêté du 30 septembre 1954 portant délégation aux préfets de la Martinique, de la Guadeloupe et de la Guyane pour fixer forfaitairement les bases de calcul des cotisations de Sécurité Sociale afférentes à certaines catégories d'assurés sociaux. — `LEGITEXT000006073986`
+- Arrêté du 14 décembre 1954 relatif aux conditions d'occupation par des agents des communes et de certains établissements publics communaux, d'immeubles appartenant à ces collectivités ou détenus par elles. — `LEGITEXT000006070432`
+
+## 1955
+
+- Arrêté du 4 janvier 1955 relatif aux conditions d'utilisation de la dénomination "beurre pasteurisé" — `LEGITEXT000006071409`
+- Arrêté du 17 janvier 1955 ministériel fixant la liste des travaux industriels assujettis au décret n° 50-1289 du 16 octobre 1950 concernant les mesures particulières de prévention médicale de la silicose professionnelle. — `LEGITEXT000006072544`
+- Arrêté du 16 mars 1955 relatif à l'interdiction de la divagation des chiens — `LEGITEXT000006074488`
+- Arrêté du 16 mars 1955 relatif à la publicité aérienne — `LEGITEXT000006075094`
+- Arrêté du 2 juin 1955 portant description de méthodes d'analyse en vue du contrôle de la qualité bactériologique des laits destinés à la consommation humaine — `LEGITEXT000006071476`
+- Arrêté du 2 juin 1955 relatif à la vente du lait dans certaines agglomérations — `LEGITEXT000006071478`
+- Arrêté du 7 juin 1955 autorisant les banques à tenir des comptes de disponibilités courantes des organismes de sécurité sociale — `LEGITEXT000006073241`
+- Arrêté du 7 juin 1955 autorisant les banques à tenir des comptes de disponibilités courantes des organismes de sécurité sociale. — `LEGITEXT000006073656`
+- Arrêté du 24 juin 1955 relatif à l'apposition de vignette sur le conditionnement de boissons non alcooliques — `LEGITEXT000006071576`
+- Arrêté du 27 juin 1955 FIXANT LES CONDITIONS DANS LESQUELLES EST SUPPRIMEE LA PARTICIPATION DES ASSURES AUX FRAIS MEDICAUX, PHARMACEUTIQUES, D'HOSPITALISATION ET DE CURE. — `LEGITEXT000006073472`
+- Arrêté du 5 juillet 1955 relatif au statut du personnel ouvrier du service du cadastre — `JORFTEXT000000282978`
+- Arrêté du 18 août 1955 relatif au freinage des véhicules automobiles — `JORFTEXT000000283772`
+- Arrêté du 2 septembre 1955 RELATIF AU REMBOURSEMENT DES FRAIS DE TRANSPORT EXPOSES PAR LES ASSURES SOCIAUX. — `LEGITEXT000006073473`
+- Arrêté du 15 septembre 1955 relatif à la délivrance aux médecins et aux vétérinaires d'échantillons médicaux contenant des substances vénéneuses du tableau B (Stupéfiants) — `LEGITEXT000006072887`
+- Arrêté du 2 novembre 1955 relatif aux échanges de logements dans les immeubles d'habitations à loyer modéré. — `LEGITEXT000006074168`
+- Arrêté du 4 novembre 1955 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel des économats de l'Armée. — `LEGITEXT000006070477`
+- Arrêté du 9 novembre 1955 relatif à l'application des dispositions de l'article 103 du décret n° 55-683 du 20 mai 1955 portant statut général du personnel des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006072980`
+- Arrêté du 22 novembre 1955 fixant la composition et le mode de fonctionnement de la commission de la jeunesse au ministère de la défense nationale et des forces armées — `JORFTEXT000000616647`
+- Arrêté du 13 décembre 1955 fixant les modèles des carnets de reçus des notaires — `LEGITEXT000005627433`
+- Arrêté du 20 décembre 1955 relatif à l'attestation de régime matrimonial — `LEGITEXT000006069471`
+- Arrêté du 22 décembre 1955 relatif au montant minimum des indemnités journalières des assurances maladie et maternité. — `LEGITEXT000006073608`
+- Arrêté du 30 décembre 1955 relatif au calcul des cotisations patronales de sécurité sociale dues pour les voyageurs et représentants de commerce à cartes multiples et fixant les modalités de la régularisation de ces cotisations et des cotisations ouvrières correspondantes. — `LEGITEXT000006073643`
+
+## 1956
+
+- Arrêté du 11 janvier 1956 fixant les modalités d'exécution du décret n° 56-27 du 11 janvier 1956 relatif aux titres au porteur (procédure à suivre en cas de dépossession de titres au porteur ou de coupons) — `LEGITEXT000006070642`
+- Arrêté du 24 janvier 1956 fixant les conditions d'établissement et de perception des redevances d'atterrissage et d'usage des dispositifs d'éclairage à percevoir sur les aérodromes ouverts à la circulation aérienne publique — `JORFTEXT000000253291`
+- Arrêté du 13 mars 1956 relatif à la prévention des accidents survenant au personnel exceptionnellement transporté dans les véhicules de transport de marchandises. — `LEGITEXT000006072519`
+- Arrêté du 24 mai 1956 relatif à la prévention des accidents susceptibles d'être provoqués par des accumulateurs de matières. — `LEGITEXT000006072450`
+- Arrêté du 28 mai 1956 relatif à la garantie de la responsabilité professionnelle des notaires — `LEGITEXT000005627051`
+- Arrêté du 1 juin 1956 relatif à la pêche à la ligne du saumon — `LEGITEXT000006074587`
+- Arrêté du 16 juillet 1956 portant application du label d'exportation à différents fruits et légumes — `LEGITEXT000006071842`
+- Arrêté du 20 juillet 1956 relatif au commerce des fruits et légumes — `LEGITEXT000006071832`
+- Arrêté du 1 août 1956 relatif au commerce des raisins de table — `LEGITEXT000006071866`
+- Arrêté du 28 septembre 1956 portant règlement du comité de coordination des caisses mutuelles complémentaires et d'action sociale (CAS). — `LEGITEXT000006074056`
+- Arrêté du 30 novembre 1956 relatif aux mesures particulières de prévention médicale de la silicose professionnelle dans les mines, minières et carrières — `LEGITEXT000006072529`
+- Arrêté relatif à la création d'un brevet et d'une licence de parachutiste professionnel et d'une qualification d'instructeur. — `JORFTEXT000000657356`
+- Arrêté du 11 décembre 1956 relatif à l'interdiction de la pêche à la ligne en bateau dans le secteur flottable de la rivière la Moselle. — `LEGITEXT000006074596`
+
+## 1957
+
+- Arrêté du 5 janvier 1957 relatif à l'institution d'une commission d'étude du bruit — `LEGITEXT000006074552`
+- Arrêté du 15 avril 1957 fixant les conditions dans lesquelles les caisses primaires procèdent à l'immatriculation des étudiants bénéficiaires du livre VI, titre Ier, du Code de la sécurité sociale. — `LEGITEXT000006073633`
+- Arrêté du 10 mai 1957 relatif aux conditions financières des concessions d'eau dans les départements d'outre-mer — `LEGITEXT000006074502`
+- Arrêté du 7 juillet 1957 relatif aux conditions d'installation et de fonctionnement des établissements recevant des mineurs bénéficiaires du chapitre IV du titre III du code de la famille et de l'aide sociale — `LEGITEXT000006072660`
+- Arrêté du 17 juillet 1957 portant fixation de l'assiette à prendre pour base de calcul des cotisations d'assurances sociales pour les écrivains non-salariés. — `LEGITEXT000006073640`
+- Arrêté du 3 août 1957 relatif à la mesure du bruit produit par un véhicule automobile — `LEGITEXT000006074923`
+- Arrêté du 23 septembre 1957 tendant à rendre obligatoire l'envoi à la Caisse régionale de Sécurité Sociale d'une déclaration d'ouverture des chantiers temporaires. — `LEGITEXT000006072498`
+- Arrêté du 25 septembre 1957 portant application des dispositions de l'article 5 de la loi du 23 mars 1957 relative à la pêche fluviale. — `LEGITEXT000006074588`
+- Arrêté du 30 septembre 1957 relatif aux mesures de sécurité applicables aux chambres froides ou climatisées. — `JORFTEXT000039094170`
+- Arrêté du 10 octobre 1957 relatif au survol des agglomérations et des rassemblements de personnes ou d'animaux. — `LEGITEXT000006075110`
+- Arrêté du 24 décembre 1957 relatif à la constitution des conseils de discipline devant lesquels doivent être déférées les fonctionnaires communaux visés à l'article 527 du Code de l'administration communale. — `LEGITEXT000006070451`
+
+## 1958
+
+- Arrêté du 14 janvier 1958 fixant les spécifications auxquelles doivent répondre les avertisseurs sonores des véhicules automobiles — `LEGITEXT000006074924`
+- Arrêté du 17 janvier 1958 relatif à l'interdiction de la pêche à la ligne en bateau dans les lots 9 à 13 de la rivière la Moselle. — `LEGITEXT000006074597`
+- Arrêté du 18 mars 1958 fixant les termes des recommandations à faire au médecin chargé d'effectuer les visites de prévention médicale de la silicose professionnelle dans les mines, minières et carrières. — `LEGITEXT000006072528`
+- Arrêté du 21 mars 1958 fixant le modèle d'imprimé de déclaration d'ouverture de chantier. — `LEGITEXT000006072499`
+- Arrêté du 25 mars 1958 relatif à la rémunération des agents des départements et des agents titulaires à temps partiel et auxiliaires des communes et de leurs établissements publics. — `LEGITEXT000006070456`
+- Arrêté du 27 mars 1958 relatif aux tarifs de divers émoluments et indemnités alloués en application du livre IV du code de la sécurité sociale (accidents du travail et maladies professionnelles) — `LEGITEXT000006073982`
+- Arrêté du 5 avril 1958 portant interdiction de la pêche sur les rivières et canaux du domaine public — `JORFTEXT000000432693`
+- Arrêté du 15 avril 1958 fixant les règles d'établissement des statistiques permettant de suivre notamment l'évolution du risque de silicose et définissant les renseignements qui doivent être fournis par les exploitants de mines, minières ou carrières. — `LEGITEXT000006072527`
+- Arrêté du 5 mai 1958 portant création d'une mission de contrôle économique et financier auprès des entreprises bénéficiant d'une garantie de l'Etat pour leurs opérations d'exportation — `LEGITEXT000006074327`
+- Arrêté du 7 mai 1958 relatif à l'attribution de diverses indemnités aux agents des établissements d'hospitalisation, de soins ou de cure publics — `LEGITEXT000006073006`
+- Arrêté du 22 août 1958 relatif à l'attribution d'indemnités compensatrices aux agents des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006072959`
+- Arrêté du 30 août 1958 portant désignation des fonctionnaires des eaux et forêts qualifiés pour exercer les poursuites pénales en matière de pêche fluviale. — `LEGITEXT000006074577`
+- Arrêté du 3 septembre 1958 portant constitution d'un comité de sauvegarde du littoral Provence - Côte d'Azur. — `LEGITEXT000006074723`
+- Arrêté du 16 septembre 1958 fixant la liste des départements où les truites et saumons de fontaine peuvent être pêchés à partir d'une longueur de 18 centimètres. — `LEGITEXT000006074599`
+- Arrêté du 16 septembre 1958 relatif à la liste des cours d'eau à Saumon — `LEGITEXT000006074578`
+- Arrêté du 28 octobre 1958 fixant la constitution, le rôle et les conditions de fonctionnement de la commission départementale de réforme des agents des collectivités locales. — `LEGITEXT000006070519`
+- Arrêté du 3 novembre 1958 portant tableau indicatif des emplois communaux — `LEGITEXT000006070391`
+- Arrêté du 6 novembre 1958 portant application du label d'exportation aux fruits et légumes destinés à l'industrie — `LEGITEXT000006071604`
+- Arrêté du 17 novembre 1958 portant réglementation de la circulation aérienne des hélicoptères. — `LEGITEXT000006075111`
+- Arrêté du 17 novembre 1958 relatif aux conditions à remplir pour pêcher à la ligne flottante les dimanches et jours fériés dans les cours d'eau de deuxième catégorie en période d'interdiction générale. — `LEGITEXT000006074598`
+- Arrêté du 19 décembre 1958 relatif à l'aménagement des véhicules automobiles. — `JORFTEXT000000256909`
+
+## 1959
+
+- Arrêté du 7 janvier 1959 relatif à l'échelonnement indiciaire applicable à l'emploi de chargé de mission titulaire du secrétariat général du Gouvernement — `JORFTEXT000000434551`
+- Arrêté du 5 février 1959 portant agrément des laboratoires d'essais sur le comportement au feu des matériaux — `JORFTEXT000000285564`
+- Arrêté du 16 février 1959 Calcul des cotisations patronales de sécurité sociale dues pour les voyageurs, ‎représentants et placiers de commerce à cartes multiples et fixant les modalités de la régularisation de ‎ces cotisations et des cotisations ouvrières correspondantes‎ — `JORFTEXT000000841928`
+- Arrêté du 27 février 1959 RELATIF A LA COMPOSITION ET AU FONCTIONNEMENT DE LA COMMISSION PREVUE A L'ARTICLE 53 DU DECRET N° 58-1291 DU 22 DECEMBRE 1958 PORTANT APPLICATION DE L'ORDONNANCE N° 58-1275 DU 22 DECEMBRE 1958 RELATIVE AU CONTENTIEUX DE LA SECURITE SOCIALE. — `LEGITEXT000006073521`
+- Arrêté du 4 mars 1959 fixant les conditions de participation des caisses primaires de sécurité sociale aux frais de cures thermales. — `LEGITEXT000006072766`
+- Arrêté du 12 mars 1959 sur les conditions d'emploi des détonateurs à retard dans les mines autres que les mines de combustibles minéraux solides et les mines d'hydrocarbures exploitées par sondage — `LEGITEXT000006072616`
+- Arrêté du 8 avril 1959 relatif à l'institution de comités paritaires d'hygiène et de sécurité dans les ports maritimes et fluviaux. — `LEGITEXT000006072625`
+- Arrêté du 28 avril 1959 FIXANT LE TAUX ET LES MODALITES DE REGLEMENT DES FRAIS DE CONTENTIEUX GENERAL ET DU CONTENTIEUX TECHNIQUE DE LA SECURITE SOCIALE. — `LEGITEXT000006073520`
+- Arrêté du 4 mai 1959 relatif aux modalités de la compensation du supplément familial de traitement alloué aux agents communaux. — `LEGITEXT000006070409`
+- Arrêté du 20 mai 1959 fixant les modalités de règlement, en matière de contentieux de la sécurité sociale et de la mutualité sociale agricole, des frais des greffiers en chef des cours d'appel et des honoraires des avocats au Conseil d'Etat et à la Cour de cassation. — `LEGITEXT000006073653`
+- Arrêté du 4 juin 1959 portant indemnités aux administrateurs de la caisse nationale d'assurance vieillesse des professions libérales et des sections professionnelles — `JORFTEXT000000837405`
+- Arrêté du 8 juin 1959 relatif au classement et à l'échelonnement indiciaires des grades et emplois du personnel administratif des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006072934`
+- Arrêté du 18 juin 1959 portant modification du règlement intérieur des caisses mutuelles d'assurances sociales agricoles. — `LEGITEXT000006073623`
+- Arrêté du 22 juillet 1959 relatif aux conditions d'établissements et de perception des redevances de stationnement des aéronefs sur les aérodromes ouverts à la circulation aérienne publique. — `JORFTEXT000000803365`
+- Arrêté du 25 août 1959 relatif aux bandages métalliques des véhicules et appareils agricoles — `JORFTEXT000000804157`
+- Arrêté du 3 septembre 1959 relatif à l'autorisation de l'emploi de certains antioxygènes dans les matières grasses alimentaires, les huiles essentielles — `LEGITEXT000006071509`
+- Arrêté du 10 septembre 1959 fixant les modalités du concours ouvrant l'accès aux emplois de secrétaire médicale des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006073026`
+- Arrêté du 10 septembre 1959 fixant les modalités du concours ouvrant l'accès aux emplois de sténodactylographe et d'agent de bureau des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006073024`
+- Arrêté du 9 octobre 1959 relatif à l'extension au département de la Corse de la mission du comité de sauvegarde du littoral Provence-Côte d'Azur. — `LEGITEXT000006074724`
+- Arrêté du 5 novembre 1959 portant classement indiciaire des emplois communaux — `LEGITEXT000006070393`
+- Arrêté du 5 novembre 1959 relatif aux conditions d'avancement de grade des agents communaux — `LEGITEXT000006070445`
+- Arrêté du 17 décembre 1959 relatif à l'expertise médicale dans les régimes spéciaux de sécurité sociale. — `LEGITEXT000006073639`
+- Arrêté du 22 décembre 1959 relatif aux caractéristiques et types des nouvelles pièces de monnaie — `LEGITEXT000006073211`
+- Arrêté du 23 décembre 1959 portant réglementation des jeux dans les casinos — `LEGITEXT000006071187`
+
+## 1960
+
+- Arrêté du 4 janvier 1960 relatif aux conditions d'emploi des détonateurs à retard dans les carrières et minières — `JORFTEXT000000802843`
+- Arrêté du 9 janvier 1960 instituant un casier des contraventions de circulation — `JORFTEXT000000802849`
+- Arrêté du 1 février 1960 RELATIF A LA COMMUNICATION A LA BANQUE DE FRANCE DES CREANCES DE COTISATIONS DE SECURITE SOCIALE. — `JORFTEXT000000435533`
+- Arrêté du 17 février 1960 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret n° 59-1569 du 31 décembre 1959. — `JORFTEXT000000262782`
+- Arrêté du 22 février 1960 créant la commission interministérielle et interprofessionnelle de l'alimentation animale — `JORFTEXT000000262484`
+- Arrêté du 29 février 1960 fixant les caractéristiques et les modalités d'agrément dispositif de contrôle de la durée stationnement urbain (1) — `JORFTEXT000000436142`
+- Arrêté du 30 mars 1960 relatif aux périmètres définitifs prévus par le décret n° 59-768 du 26 juin 1959 tendant à préserver le caractère du littoral Provence-Côte-d'Azur. — `JORFTEXT000000435780`
+- Arrêté du 23 mai 1960 portant protection des bâtiments d'habitation contre l'incendie, sécurité et sauvegarde des personnes en cas d'incendie — `JORFTEXT000000437386`
+- Arrêté du 29 juin 1960 relatif aux mesures de prophylaxie, d'hygiène et de sécurité à prendre par les administrations hospitalières en vue de la protection médicale de leur personnel. — `JORFTEXT000000802666`
+- Arrêté du 19 juillet 1960 relatif aux raccordements des immeubles aux égouts (application de l'article L. 33 du Code de la santé publique) — `JORFTEXT000000438565`
+- Arrêté du 20 juillet 1960 portant création d'un connaissement fluvial négociable — `JORFTEXT000000616733`
+- Arrêté du 9 août 1960 relatif à la constitution des commissions nationales paritaires consultatives du personnel des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000617202`
+- Arrêté du 12 septembre 1960 relatif à la protection des artistes effectuant des exercices d'acrobatie aérienne. — `JORFTEXT000000656183`
+- Arrêté du 12 octobre 1960 portant interdiction des extincteurs d'incendie chargés en bromure de méthyle ou en tétrachlorure de carbone. — `JORFTEXT000000478542`
+- Arrêté du 21 décembre 1960 fixant les obligations de service des membres du personnel enseignant et hospitalier des centres hospitaliers et universitaires. — `JORFTEXT000000658612`
+
+## 1961
+
+- Arrêté du 5 janvier 1961 relatif aux indemnités de vacation allouées aux membres des commissions médicales chargées de l'examen des candidats aux emplois réservés. — `JORFTEXT000000659343`
+- Arrêté du 1 février 1961 relatif à l'éclairage des voitures isolées ou des convois circulant sur les sections de voies ferrées d'intérêt local établies sur les voies publiques. — `JORFTEXT000000286728`
+- Arrêté du 27 février 1961 portant application des dispositions de l'article 57 du décret n° 60-452 du 12 mai 1960 relatif à l'organisation et au fonctionnement de la sécurité sociale. — `JORFTEXT000000656620`
+- Arrêté du 21 mars 1961 relatif aux mesures complémentaires de sécurité visant les récipients — `JORFTEXT000000644579`
+- Arrêté du 31 mars 1961 relatif aux opérations d'immatriculation et d'affiliation au régime d'assurance maladie, invalidité et maternité des exploitants agricoles et des membres non-salariés de leur famille. — `JORFTEXT000000281358`
+- Arrêté du 8 avril 1961 relatif à la circulation par la poste, avec dispense d'affranchissement, des plis concernant l'application des législations sociales agricoles — `JORFTEXT000000478564`
+- Arrêté du 13 avril 1961 relatif à la circulation des convois et transports militaires routiers — `JORFTEXT000000657433`
+- Arrêté du 19 juillet 1961 FIXANT LA LISTE DES DOCUMENTS PROBANTS QUI DOIVENT FIGURER DANS TOUT DOSSIER DE DEMANDE D'AIDE SOCIALE. — `LEGITEXT000006072646`
+- Arrêté du 26 juillet 1961 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 - Economat de l'Armée. — `JORFTEXT000000655716`
+- Arrêté du 27 juillet 1961 relatif au type des pièces de 10 centimes et 50 centimes — `JORFTEXT000000618237`
+- Arrêté du 28 juillet 1961 RELATIF AUX MESURES PARTICULIERES DE SECURITE RELATIVES A L'UTILISATION DES MEULES ET MACHINES A MEULER — `JORFTEXT000000656198`
+- Arrêté du 11 août 1961 FIXANT LES CONDITIONS DANS LESQUELLES LES BOISSONS NON ALCOOLISEES DOIVENT ETRE MISES A LA DISPOSITION DES TRAVAILLEURS SOUMIS A DES CONDITIONS PARTICULIERES RESULTANT DE LA SECHERESSE OU DE LA COMPOSITION DE L'ATMOSPHERE, DU NIVEAU DE LA TEMPERATURE AMBIANTE, DE LA CHALEUR RAYONNEE OU DE L'EXPOSITION A DES INTEMPERIES. — `JORFTEXT000000838852`
+- Arrêté du 6 septembre 1961 relatif aux conditions d’aptitude du personnel navigant de l’aéronautique — `JORFTEXT000043860590`
+- Arrêté du 24 octobre 1961 relatif à la marque par qualité des viandes — `JORFTEXT000000804176`
+- Arrêté du 31 octobre 1961 relatif au commerce des pommes de terre (pommes de terre de primeur et de conservation) — `JORFTEXT000000436591`
+- Arrêté du 5 décembre 1961 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel de la Radiodiffusion-Télévision Française. — `JORFTEXT000000287232`
+- Arrêté du 5 décembre 1961 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel de la Radiodiffusion-Télévision Française. — `JORFTEXT000000656447`
+- Arrêté du 12 décembre 1961 fixant les modalités d'élection des membres des comités de gestion des unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales — `JORFTEXT000000616737`
+
+## 1962
+
+- Arrêté du 6 janvier 1962 fixant liste des actes médicaux ne pouvant être pratiqués que par des médecins ou pouvant être pratiqués également par des auxiliaires médicaux ou par des directeurs de laboratoires d'analyses médicales non médecins — `JORFTEXT000000802880`
+- Arrêté du 8 janvier 1962 FIXANT LES CONDITIONS DANS LESQUELLES LES BOISSONS NON ALCOOLISEES DEVRONT ETRE MISES A LA DISPOSITION DES TRAVAILLEURS EXPOSES D'UNE FACON HABITUELLE AUX INTEMPERIES. — `JORFTEXT000000260659`
+- Arrêté du 9 janvier 1962 relatif au marquage des récipients et emballages des laits secs destinés à la consommation humaine — `JORFTEXT000000438194`
+- Arrêté du 10 janvier 1962 fixant deux modèles d'imprimés "Accidents du travail". — `LEGITEXT000006072473`
+- Arrêté du 19 janvier 1962 relatif aux conditions auxquelles doivent répondre les contrats de certains commissionnaires de transport. — `JORFTEXT000000617631`
+- Arrêté du 2 février 1962 relatif au classement et à l'échelonnement indiciaires des grades et emplois des personnels des établissements d'hospitalisation, de soins ou de cure publics visés par le décret n° 62-132 du 2 février 1962. — `JORFTEXT000000438387`
+- Arrêté du 13 février 1962 relatif au classement indiciaire de certains emplois du personnel des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000260826`
+- Arrêté du 27 février 1962 relatif aux indemnités forfaitaires pour travaux supplémentaires susceptibles d'être allouées à certains fonctionnaires communaux. — `JORFTEXT000000621745`
+- Arrêté du 28 février 1962 relatif au fonctionnement du comité interministériel des parcs nationaux — `JORFTEXT000000439140`
+- Arrêté du 28 février 1962 relatif à la mise en vente, vente, achat, transport et colportage des animaux de mêmes espèces que les différents gibiers, nés et élevés en captivité. — `JORFTEXT000000622193`
+- Arrêté du 10 mars 1962 relatif aux prestations de retour — `JORFTEXT000000622190`
+- Arrêté du 10 mars 1962 relatif à l'allocation de subsistance — `JORFTEXT000000622191`
+- Arrêté du 13 avril 1962 relatif à l'étiquetage des récipients de grandes dimensions et l'étiquetage des récipients et enveloppes pouvant être dispensés de l'application d'une bande colorée — `JORFTEXT000000478799`
+- Arrêté du 25 avril 1962 relatif au programme et régime de l'examen pour l'obtention du brevet et de la licence de parachutiste professionnel — `JORFTEXT000000620063`
+- Arrêté du 12 mai 1962 relatif aux teneurs minima en matière grasse des laits concentrés et des laits secs destinés à la consommation humaine — `JORFTEXT000000619607`
+- Arrêté du 15 mai 1962 relatif au classement et à l'échelonnement indiciaires des grades et emplois du personnel infirmier des hôpitaux psychiatriques départementaux et interdépartementaux ainsi que des quartiers psychiatriques des hôpitaux et hospices publics. — `JORFTEXT000000623127`
+- Arrêté du 6 juin 1962 relatif à la composition des commissions spéciales consultatives pour la réglementation de la pêche dans les lacs du Bourget et d'Annecy. — `JORFTEXT000000260832`
+- Arrêté du 27 juin 1962 relatif aux conditions de recrutement du personnel administratif communal. — `JORFTEXT000000620776`
+- Arrêté du 12 juillet 1962 relatif au contrôle général de la société Air Inter — `JORFTEXT000000660172`
+- Arrêté du 27 juillet 1962 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel du Fonds d'Orientation et de Régularisation des Marchés agricoles — `LEGITEXT000006070479`
+- Arrêté du 27 juillet 1962 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel du Fonds d'orientation et de régularisation des marchés agricoles. — `JORFTEXT000000660169`
+- Arrêté du 22 août 1962 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel de la régie départementale des sports d'hiver et du tourisme du haut Jura — `LEGITEXT000006070500`
+- Arrêté du 23 août 1962 portant extension du bénéfice des dispositions du décret n° 55-773 du 9 juin 1955 au personnel de la Régie départementale des sports d'hiver et du tourisme du Haut Jura. — `JORFTEXT000000479284`
+- Arrêté du 23 août 1962 portant extension du bénéfice des dispositions du décret n° 55-773 du 9 juin 1955 au personnel du Syndicat mixte pour le développement industriel de Port-Jérôme (Seine-Maritime). — `LEGITEXT000006070488`
+- Arrêté du 23 août 1962 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel de la régie du funiculaire de Beauregard (Doubs) — `LEGITEXT000006070501`
+- Arrêté du 23 août 1962 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel du syndicat intercommunal des eaux de Lons-le-Saunier et du Revermont. — `LEGITEXT000006070502`
+- Arrêté du 9 octobre 1962 relatif au commerce des pommes de terre — `JORFTEXT000000297022`
+- Arrêté du 29 octobre 1962 relatif à la circulation par la poste, avec dispense d'affranchissement, des plis recommandés, avec ou sans avis de réception, concernant l'application des législations de sécurité sociale (régime général et régimes spéciaux), des législations sociales agricoles et du fonds national de solidarité. — `JORFTEXT000000662620`
+- Arrêté du 9 novembre 1962 relatif à la nouvelle unité monétaire instituée par l'ordonnance n° 58-1341 du 27 décembre 1958 — `JORFTEXT000000296792`
+- Arrêté du 23 novembre 1962 relatif au classement des aérodromes suivant leur usage aéronautique et les conditions de leur utilisation — `JORFTEXT000000436012`
+- Arrêté du 27 novembre 1962 fixant les conditions dans lesquelles les conducteurs titulaires d'un permis de conduire F peuvent être autorisés à conduire les voitures de place — `JORFTEXT000000663342`
+- Arrêté du 27 novembre 1962 relatif aux conditions dans lesquelles les pharmaciens des armées peuvent pratiquer certains actes médicaux — `JORFTEXT000000663581`
+- Arrêté du 11 décembre 1962 fixant la liste des interventions qui peuvent être effectuées par les médecins et sages-femmes autorisés à exercer dans les services de médecine et de maternité des hôpitaux ruraux. — `JORFTEXT000000267520`
+
+## 1963
+
+- Arrêté du 1 février 1963 FIXANT LE MONTANT DES COTISATIONS D'ASSURANCES SOCIALES A VERSER PAR LES ASSURES VOLONTAIRES. — `JORFTEXT000000623600`
+- Arrêté du 1 février 1963 relatif au classement et à l'échelonnement indiciaires de certains grades et emplois du personnel des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000804753`
+- Arrêté du 28 février 1963 relatif aux conditions de recrutement du personnel des services techniques communaux. — `JORFTEXT000000620106`
+- Arrêté du 2 mars 1963 relatif à l'attribution de la subvention d'installation. — `JORFTEXT000000272641`
+- Arrêté du 8 mars 1963 relatif au classement et à l'échelonnement indiciaires de certains emplois du personnel des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000270199`
+- Arrêté du 14 mai 1963 Autorisation de port d'armes aux magistrats de l'ordre judiciaire — `JORFTEXT000000625467`
+- Arrêté du 25 mai 1963 fixant le nombre des emplois que les organismes du régime général de la Sécurité Sociale sont tenus d'offrir aux anciens élèves du centre d'études supérieures de Sécurité Sociale à l'issue de leur scolarité et conditions d'affectation de ces agents. — `JORFTEXT000000436616`
+- Arrêté du 12 juin 1963 fixant les conditions auxquelles doit satisfaire le matériel de radiologie utilisé pour l'exécution des examens radiographiques ou radiophotographiques prévus par le décret n° 50-1289 du 16 octobre 1950 modifié. — `JORFTEXT000000625710`
+- Arrêté du 27 juin 1963 relatif aux mesures particulières de sécurité applicables dans les entreprises de maturation, mûrissage ou déverdissage de fruits et légumes par chauffage au gaz à flamme nue. — `JORFTEXT000000804766`
+- Arrêté du 8 juillet 1963 relatif au classement et à l'échelonnement indiciaires de certains agents des services de radiologie, de laboratoire et de pharmacie des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000626384`
+- Arrêté du 13 juillet 1963 RELATIF A LA FIXATION DES SALAIRES FORFAITAIRES CONSTITUANT L'ASSIETTE DES COTISATIONS DUES PAR LES PERSONNES ADMISES A FAIRE DES VERSEMENTS DE RACHAT AU TITRE DE LA LOI 62-789 DU 13 JUILLET 1962. — `JORFTEXT000000804769`
+- Arrêté du 30 juillet 1963 relatif à la durée de carrière des agents communaux. — `JORFTEXT000000272666`
+- Arrêté du 6 août 1963 relatif aux autorisations d'installation d'établissements dangereux insalubres ou incommodes sur le domaine concédé à la société nationale des chemins de fer français — `JORFTEXT000000272887`
+- Arrêté du 2 septembre 1963 relatif aux modalités d'application du décret n° 63-765 du 25 juillet 1963 portant règlement d'administration publique pour l'application, en ce qui concerne les rhums, de la loi modifiée du 1er août 1905 sur la répression des fraudes. — `JORFTEXT000000270214`
+- Arrêté du 12 septembre 1963 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel du syndicat mixte pour le développement industriel de Port-Jérôme. — `LEGITEXT000006070503`
+- Arrêté du 20 septembre 1963 RELATIF AU POURCENTAGE DE BENEFICIAIRES A EMPLOYER DANS LES ENTREPRISES ASSUJETTIES A LA LOI DU 23 NOVEMBRE 1957 SUR LE RECLASSEMENT DES TRAVAILLEURS HANDICAPES. — `LEGITEXT000006072104`
+- Arrêté du 25 septembre 1963 relatif aux conditions d'agrément des agents des organismes de sécurité sociale chargés du contrôle de l'application des législations de sécurité sociale visés aux articles L65 \*L216-6\* et L145 \*L243-8\* du code de la sécurité sociale. — `JORFTEXT000000621473`
+- Arrêté du 14 octobre 1963 déterminant le prix du loyer des logements construits par les organismes d'habitations à loyer modéré depuis le 3 septembre 1947. — `JORFTEXT000000439122`
+- Arrêté du 28 octobre 1963 autorisant la validation des services de non-titulaires accomplis dans les administrations, services et établissements relevant du ministère de la culture — `JORFTEXT000022997432`
+- Arrêté du 12 novembre 1963 relatif aux fumées produites par les véhicules automobiles — `JORFTEXT000000625718`
+- Arrêté du 13 novembre 1963 pris pour l'application du décret du 30 octobre 1963 modifié relatif au régime d'allocation viagère des gérants de débits de tabac. — `JORFTEXT000000625722`
+- Arrêté du 30 novembre 1963 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel de la régie communale des eaux de Cagnes-sur-Mer. — `LEGITEXT000006070504`
+- Arrêté du 2 décembre 1963 relatif au classement indiciaire de certains emplois du personnel des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000294616`
+
+## 1964
+
+- Arrêté du 10 janvier 1964 relatif au diplôme d'études comptables supérieures — `JORFTEXT000000842065`
+- Arrêté du 22 janvier 1964 portant institution d'un centre technique national pour l'enfance et l'adolescence inadaptées et de centres régionaux — `JORFTEXT000000624088`
+- Arrêté du 3 février 1964 fixant les plafonds de l'indemnité complémentaire allouées aux pharmaciens résidents des hôpitaux publics. — `JORFTEXT000000296578`
+- Arrêté du 2 mars 1964 relatif à la déclaration de coupe dans certaines forêts privées — `JORFTEXT000000623632`
+- Arrêté du 14 mars 1964 relatif aux primes susceptibles d'être allouées aux personnels des laboratoires municipaux. — `JORFTEXT000000807339`
+- Arrêté du 9 avril 1964 réglementation des conditions d'équipement, de surveillance et d'exploitation des installations de gaz carburant comprimé équipant les véhicules automobiles — `JORFTEXT000000807525`
+- Arrêté du 25 avril 1964 relatif à l'importation des viandes, abats, issues et produits dérivés destinés à la consommation humaine — `JORFTEXT000000805829`
+- Arrêté du 12 mai 1964 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel du syndicat intercommunal de distribution d'eau et d'assainissement du bassin minier (Bouches-du-Rhône). — `JORFTEXT000000267999`
+- Arrêté du 21 mai 1964 accordant une dérogation aux prescriptions de l'article 9 du décret du 14 novembre 1962 relatif à la protection des travailleurs dans les établissements qui mettent en oeuvre des courants électriques. — `JORFTEXT000000804975`
+- Arrêté du 27 mai 1964 1964 relatif à la fixation des indices de référence servant au calcul des rémunérations des agents sur contrat du ministère de la défense — `JORFTEXT000000806234`
+- Arrêté du 17 juillet 1964 relatif à la rémunération et à l'avancement des personnels d'encadrement et d'exécution des services de pharmacie, de laboratoire et d'électroradiologie dans les établissements d'hospitalisation de soins ou de cure publics. — `JORFTEXT000000806762`
+- Arrêté du 28 juillet 1964 relatif aux conditions de recrutement des inspecteurs de salubrité et des agents de désinfection — `JORFTEXT000000815322`
+- Arrêté du 14 août 1964 relatif au statut des congrégations hospitalières attachées au service des établissements d'hospitalisation, de soins ou de cure publics — `JORFTEXT000000815511`
+- Arrêté du 15 septembre 1964 relatif à l'incorporation de sels retardateurs de gélification dans certaines denrées alimentaires — `JORFTEXT000000482561`
+- Arrêté du 19 octobre 1964 relatif à la taille marchande des poissons et crustacés — `JORFTEXT000000270453`
+- Arrêté du 13 novembre 1964 relatif à la validation de titres pour l'exercice de la profession d'infirmier ou d'infirmière. — `JORFTEXT000000620397`
+- Arrêté du 10 décembre 1964 relatif au classement des aérodromes suivant leur usage aéronautique et conditions de leur utilisation — `JORFTEXT000000815005`
+- Arrêté du 16 décembre 1964 fixant les normes et la procédure de classement des hôtels, relais et motels de tourisme. — `JORFTEXT000000624166`
+
+## 1965
+
+- Arrêté du 7 janvier 1965 fixant la liste des diplômes ou brevets de spécialisation prévus pour l'accès au grade et à l'emploi d'infirmier et infirmière spécialisés. — `JORFTEXT000000439388`
+- Arrêté du 9 janvier 1965 relatif aux caractéristiques et type de la pièce de 10 F — `JORFTEXT000000815187`
+- Arrêté du 14 janvier 1965 modifié, accordant des dérogations aux prescriptions de certaines dispositions du décret du 14 novembre 1962 relatif à la protection des travailleurs dans les établissements qui mettent en oeuvre des courants électriques. — `JORFTEXT000000840870`
+- Arrêté du 4 février 1965 relatif aux épaves maritimes — `JORFTEXT000000272989`
+- Arrêté du 12 février 1965 relatif à l'émission d'un emprunt par Electricité de France — `JORFTEXT000000814990`
+- Arrêté du 17 février 1965 relatif à la réglementation de la pêche de la pibale et du saumon dans les estuaires — `LEGITEXT000006074583`
+- Arrêté du 24 février 1965 fixant le siège des chambres de commerce et d'industrie de région — `LEGITEXT000006071386`
+- Arrêté du 2 mars 1965 fixant les charges maximales auxquelles peuvent être soumis les câbles, les chaînes de charge et les cordages en fibres naturelles et en fibres synthétiques utilisées pour exécuter des travaux du bâtiment, des travaux publics et tous autres travaux concernant les immeubles. — `JORFTEXT000000821833`
+- Arrêté du 3 mars 1965 du ministre du Travail fixant un modèle d'attestation de mise hors tension du courant et d'avis de cessation de travail. — `JORFTEXT000000441210`
+- Arrêté du 19 mars 1965 RELATIF A L'ORGANISATION DES CENTRES AGREES DE VACCINATION VISES A L'ARTICLE L10-1 DU CODE DE LA SANTE PUBLIQUE — `JORFTEXT000000819109`
+- Arrêté du 19 mars 1965 RELATIF A LA VACCINATION ANTIPOLIOMYELITIQUE OBLIGATOIRE. — `JORFTEXT000000441414`
+- Arrêté du 23 mars 1965 portant approbation du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP) — `JORFTEXT000000441635`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Aide technique d'électroradiologie. — `LEGITEXT000006072948`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Aide technique d'électroradiologie. — `LEGITEXT000006072950`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Aide technique de laboratoire — `LEGITEXT000006072951`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Aide technique de laboratoire. — `LEGITEXT000006072949`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Aide-préparateur. — `LEGITEXT000006072952`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Manipulation d'électroradiologie — `LEGITEXT000006072947`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Préparateur en pharmacie — `LEGITEXT000006072953`
+- Arrêté du 14 avril 1965 relatif aux modalités de concours et d'examens professionnels pour l'accès à certains emplois des services de pharmacie, de laboratoire et d'électroradiologie des établissements d'hospitalisation, de soins ou de cure publics. Technicien de laboratoire. — `LEGITEXT000006072954`
+- Arrêté du 26 avril 1965 fixant les modalités d'examens professionnels pour l'accès aux emplois de chauffeur de chaudière à haute pression des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006073074`
+- Arrêté du 26 avril 1965 fixant les modalités d'examens professionnels pour l'accès aux emplois de conducteur de véhicule des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000267691`
+- Arrêté du 30 avril 1965 relatif à la composition et au fonctionnement des commissions régionales d'intégration prévues à l'article 25 du décret n° 64-748 du 17 juillet 1964 relatif au recrutement et à l'avancement des personnels d'encadrement et d'exécution des services de pharmacie, de laboratoire et d'électroradiologie dans les établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000442352`
+- Arrêté du 1 juin 1965 portant création d'une commission administrative paritaire compétente à l'égard des administratuers civils affectés ou rattachés au ministère des affaires culturelles. — `JORFTEXT000000621366`
+- Arrêté du 8 juin 1965 relatif aux caractéristiques et type des pièces d'un demi-franc et de 5 centimes — `JORFTEXT000000272069`
+- Arrêté du 10 juin 1965 portant désignation des organismes consultés sur le choix des experts dans les litiges civils en matière de brevets d'invention — `JORFTEXT000000442376`
+- Arrêté du 15 juin 1965 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel du Service d'Exploitation Industrielle des Tabacs et des Allumettes. — `JORFTEXT000000621532`
+- Arrêté du 15 juin 1965 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel du Service d'exploitation industrielle des tabacs et des allumettes. — `LEGITEXT000006070495`
+- Arrêté du 7 juillet 1965 fixant les mesures de prévention pour les opérations de chargement à bord des navires de mer — `JORFTEXT000000439436`
+- Arrêté du 23 juillet 1965 RELATIF AUX SERVICES MEDICAUX DU TRAVAIL DANS LES EXPLOITATIONS MINIERES ET ASSIMILEES. — `JORFTEXT000000439884`
+- Arrêté du 27 juillet 1965 portant création du centre technique des industries mécaniques — `JORFTEXT000000663856`
+- Arrêté du 27 juillet 1965 relatif aux dispositions prises pour l'application de la loi n° 64-1360 du 31 décembre 1964 sur les marques de fabrique, de commerce ou de service, modifiée par la loi n° 65-472 du 23 juin 1965 — `JORFTEXT000000819125`
+- Arrêté du 27 juillet 1965 relatif aux modalités de retrait des pièces de 50 centimes en cupro-aluminium au nickel — `JORFTEXT000000819135`
+- Arrêté du 27 juillet 1965 relatif à la fixation des taxes perçues en matière de brevets d'invention — `JORFTEXT000000623479`
+- Arrêté du 27 juillet 1965 relatif à la fixation des taxes perçues en matière de marques de fabrique, de commerce ou de service — `JORFTEXT000000623478`
+- Arrêté du 4 août 1965 relatif aux dates d'entrée en vigueur du décret n° 65-487 du 18 juin 1965 réglementant la catégorie d'instruments de mesure : instruments de pesage — `JORFTEXT000000819318`
+- Arrêté du 11 août 1965 portant modification des taux des indemnités forfaitaires représentatives de travaux supplémentaires allouées à certains fonctionnaires et agents des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006073078`
+- Arrêté du 22 septembre 1965 relatif aux conditions de recrutement des gardiens de police et des gardes-champêtre — `JORFTEXT000000441926`
+- Arrêté du 25 septembre 1965 fixant les conditions d'emploi en agriculture des substances vénéneuses — `JORFTEXT000000441912`
+- Arrêté du 28 octobre 1965 relatif à l'organisation et aux attributions des services régionaux d'aménagement forestier — `JORFTEXT000000481675`
+- Arrêté du 2 novembre 1965 portant délégation de pouvoirs aux préfets pour autoriser la pêche et le transport des poissons destinés à la propagation de l'espèce ainsi que l'exécution d'inventaires piscicoles. — `JORFTEXT000000272783`
+
+## 1966
+
+- Arrêté du 3 janvier 1966 portant classement indiciaire des assistantes sociales des services communaux. — `JORFTEXT000000661210`
+- Arrêté du 6 janvier 1966 relatif à la feuille de route pour les transports routiers de marchandises. — `JORFTEXT000000296593`
+- Arrêté du 19 janvier 1966 relatif aux modalités de retrait des pièces de 5 centimes en acier inoxydable — `JORFTEXT000000483080`
+- Arrêté du 24 janvier 1966 relatif aux conditions de recrutement des personnels de bibliothèques communales. — `JORFTEXT000000296605`
+- Arrêté du 31 mars 1966 relatif à la détermination des organisations appelées à la discussion et à la négociation des conventions collectives de travail. — `LEGITEXT000019235413`
+- Arrêté du 29 avril 1966 modifié instituant une commisison administrative paritaire (Inspection générale des finances) — `JORFTEXT000000664374`
+- Arrêté du 13 mai 1966 PORTANT ASSIMILATION A DES PERIODES D'ACTIVITE SALARIEE DE PERIODES DURANT LESQUELLES LES SALARIES FRANCAIS VISES PAR LA LOI N° 65-555 DU 10 JUILLET 1965 SE SONT TROUVES EMPECHES D'EXERCER UNE ACTIVITE SALARIEE. — `JORFTEXT000000664619`
+- Arrêté du 16 mai 1966 relatif aux conditions de recrutement du personnel des services municipaux des sports. — `JORFTEXT000000657108`
+- Arrêté du 20 mai 1966 relatif aux mesures destinées à lutter contre les bruits produits par les bateaux de navigation intérieure. — `JORFTEXT000000666365`
+- Arrêté du 1 juin 1966 relatif à la communication des créances de sécurité sociale à l'institut d'émission des départements d'outre-mer. — `JORFTEXT000000848565`
+- Arrêté du 15 juin 1966 DETERMINANT LE MONTANT DE LA COTISATION A VERSER POUR LA VALIDATION DES PERIODES D'ACTIVITES PROFESSIONNELLES EXERCEES HORS DU TERRITOIRE FRANCAIS PAR LES PERSONNES NON-SALARIEES BENEFICIAIRES DE LA LOI N° 65-555 DU 10 JUILLET 1965. — `JORFTEXT000000667083`
+- Arrêté du 29 juin 1966 relatif aux modalités d'application du décret n° 66-213 du 2 avril 1966 modifiant les dispositions du décret du 20 août 1946 modifié et complété fixant les conditions d'autorisation des établissements privés de cure et de prévention pour les soins aux assurés sociaux — `LEGITEXT000006072894`
+- Arrêté du 8 août 1966 PORTANT APPLICATION DE L'ARTICLE 15 DU DECRET N° 66-104 DU 18 FEVRIER 1966, CONTROLE DE LA FREQUENTATION ET DE L'ASSIDUITE SCOLAIRE ET SANCTIONS QUE COMPORTENT, AU REGARD DU VERSEMENT DES PRESTATIONS FAMILIALES, LES MANQUEMENTS A L'OBLIGATION SCOLAIRE DES ENFANTS SANS DOMICILE FIXE. — `JORFTEXT000000845394`
+- Arrêté du 16 août 1966 COORDONNANT L'APPLICATION DES DISPOSITIONS SOUMETTANT LE PERSONNEL DES ETABLISSEMENTS D'ENSEIGNEMENT SECONDAIRE PRIVES A UNE SURVEILLANCE MEDICALE. — `JORFTEXT000000478072`
+- Arrêté du 24 août 1966 relatif au classement et à l'échelonnement indiciaires de certains grades et emplois du personnel administratif des établissements d'hospitalisation de soins ou de cure publics. — `JORFTEXT000000478305`
+- Arrêté du 30 août 1966 relatif aux modalités de retrait des pièces de 5 anciens francs en alliage d'aluminium — `JORFTEXT000000845884`
+- Arrêté du 3 septembre 1966 portant extension du bénéfice des dispositions du décret n° 55-773 du 9 juin 1955 au personnel de la Régie municipale des sports de montagne de Cauterets. — `JORFTEXT000000266748`
+- Arrêté du 3 septembre 1966 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel de la régie municipale des sports de montagne de Cauterets. — `JORFTEXT000000623726`
+- Arrêté du 7 septembre 1966 relatif à l'agrément d'associations de propriétaires d'appareils à vapeur pour la délivrance des certificats visés à l'article 5 du décret du 2 avril 1926 et pour le contrôle des épreuves exécutées conformément à l'article 6 de ce décret — `JORFTEXT000000443105`
+- Arrêté du 8 septembre 1966 relatif à l'application du décret n° 763 du 3 septembre 1965 relatif au café et établissant la description des fèves défectueuses et le barème de calcul des défauts des cafés verts et torréfiés — `JORFTEXT000000626505`
+- Arrêté du 14 septembre 1966 portant désignation des personnes responsables des marchés passés par le Conseil d'Etat — `JORFTEXT000000626488`
+- Arrêté du 14 septembre 1966 relatif aux circonscriptions des agences financières de bassin — `JORFTEXT000000820479`
+- Arrêté du 14 septembre 1966 relatif aux circonscriptions des comités de bassin — `JORFTEXT000000442649`
+- Arrêté du 7 novembre 1966 fixant les formes et conditions de la publicité des décisions du ministre de l'équipement prises en application de l'article 15 du décret n° 66-827 du 7 novembre 1966 relatif à la participation des employeurs à l'effort de construction. — `LEGITEXT000006074171`
+- Arrêté du 7 novembre 1966 relatif au contrôle des organismes collecteurs de la participation des employeurs à l'effort de construction. — `LEGITEXT000006074170`
+- Arrêté du 7 novembre 1966 relatif aux déclarations d'existence à souscrire par certains organismes collectant la participation des employeurs à l'effort de construction. — `LEGITEXT000006074172`
+- Arrêté du 7 novembre 1966 relatif aux modalités de retrait des pièces de 5 anciens francs en alliage d'aluminium dans les départements de la Guadeloupe, de la Guyane et de la Martinique — `LEGITEXT000006073221`
+- Arrêté du 25 novembre 1966 relatif aux conditions auxquelles doivent satisfaire les installations d'antennes collectives de radiodiffusion sonore et visuelle en ondes métriques et décimétriques — `JORFTEXT000000620688`
+- Arrêté du 15 décembre 1966 portant extension des dispositions du décret n° 65-865 du 11 octobre 1965 aux personnels des services ouvriers et parcs automobiles des établissements hospitaliers publics. — `JORFTEXT000000829443`
+- Arrêté du 22 décembre 1966 relatif aux mesures de prophylaxie, d'hygiène et de sécurité à prendre par les administrations hospitalières en vue de la protection médicale des agents appelés à préparer ou à distribuer des repas. — `JORFTEXT000000847625`
+- Arrêté du 27 décembre 1966 portant extension du bénéfice des dispositions du décret n° 55-773 du 9 juin 1955 au personnel du syndicat d'adduction et de distribution d'eau potable de la Charente Maritime. — `JORFTEXT000000294931`
+- Arrêté du 27 décembre 1966 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel du Syndicat d'adduction d'eau et de distribution d'eau potable de la Charente-Maritime. — `JORFTEXT000000485251`
+- Arrêté du 27 décembre 1966 relatif aux modalités de retrait des pièces de 50 anciens francs en bronze d'aluminium et de 100 anciens francs en cupro-nickel — `JORFTEXT000000621397`
+- Arrêté du 28 décembre 1966 caractéristiques du pétrole lampant — `JORFTEXT000000847629`
+- Arrêté du 28 décembre 1966 caractéristiques du pétrole lampant désaromatisé — `JORFTEXT000000294689`
+- Arrêté du 28 décembre 1966 fixant les caractéristiques de l'essence — `LEGITEXT000006071917`
+- Arrêté du 28 décembre 1966 fixant les caractéristiques de l'essence H — `JORFTEXT000000485485`
+- Arrêté du 28 décembre 1966 fixant les caractéristiques du butane commercial — `JORFTEXT000000660974`
+- Arrêté du 28 décembre 1966 fixant les caractéristiques du propane commercial — `JORFTEXT000000660975`
+
+## 1967
+
+- Arrêté du 3 janvier 1967 FIXANT LES CONDITIONS D'APPLICATION DE L'ARTICLE 16 DU DECRET N. 64-972 DU 12 SEPTEMBRE 1964 RELATIF AUX SERVICES MEDICAUX DU TRAVAIL DANS LES EXPLOITATIONS MINIERES ET ASSIMILEES (PERSONNEL, LOCAUX ET MATERIEL). — `JORFTEXT000000849797`
+- Arrêté du 5 janvier 1967 portant indication de la date de l'opération de surgélation sur les emballages renfermant des produits surgelés — `JORFTEXT000000489155`
+- Arrêté du 10 janvier 1967 relatif à la rémunération d'élèves ingénieurs stagiaires. — `LEGITEXT000006070408`
+- Arrêté du 25 janvier 1967 PRIS POUR L'APPLICATION DES ARTICLES 65-1 ET 100-1 DU CODE DE LA FAMILLE ET DE L'AIDE SOCIALE RELATIFS A L'ADOPTION DES PUPILLES DE L'ETAT ET AU CONTROLE DES OEUVRES ET INTERMEDIAIRES D'ADOPTION. — `LEGITEXT000006072647`
+- Arrêté du 27 janvier 1967 fixant les modalités d'application du décret n° 67-78 du 27 janvier 1967 — `JORFTEXT000000657117`
+- Arrêté du 7 février 1967 relatif aux demandes d'acquisition de logements. — `JORFTEXT000000661975`
+- Arrêté du 17 mars 1967 RELATIF AU DELAI DE PRESENTATION DE CERTAINES PIECES PERMETTANT LE VERSEMENT DES PRESTATIONS FAMILIALES AFFERENTES AUX ENFANTS SOUMIS A L'OBLIGATION SCOLAIRE. — `JORFTEXT000000272095`
+- Arrêté du 24 mars 1967 relatif aux conditions d'attribution de primes de service aux personnels de certains établissements énumérés à l'article 2 de la loi du 9 janvier 1986. — `JORFTEXT000000668308`
+- Arrêté du 28 mars 1967 Conditions d'application aux agents du ministère des affaires étrangères en service dans les missions diplomatiques et les postes consulaires du décret n° 67-290 du 28 mars 1967 fixant les modalités de calcul des émoluments des personnels de l'État et des établissements publics de l'État à caractère administratif en service à l'étranger. — `JORFTEXT000000668307`
+- Arrêté du 28 mars 1967 relatif aux prescriptions techniques pour la construction des abattoirs publics — `JORFTEXT000000272096`
+- Arrêté du 17 avril 1967 relatif aux transferts de droits de replantation de vignes — `JORFTEXT000000621547`
+- Arrêté du 23 juin 1967 relatif au classement et à l'échelonnement indiciaire des emplois de bibliothécaire dans les établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000266794`
+- Arrêté du 26 juin 1967 relatif au diplôme d'Etat de manipulateur d'électroradiologie. — `JORFTEXT000000624403`
+- Arrêté du 30 juin 1967 relatif aux effectifs à bord des navires de commerce, de pêche et de plaisance — `LEGITEXT000006072214`
+- Arrêté du 28 juillet 1967 relatif au coefficient de majoration applicable aux rémunérations des magistrats et des fonctionnaires de l'Etat en service dans les territoires d'outre-mer — `JORFTEXT000000852726`
+- Arrêté du 4 septembre 1967 relatif aux règles d'aménagement et d'exploitation des usines de traitement de pétrole brut de ses dérivés et résidus - Annexe. — `LEGITEXT000006074417`
+- Arrêté du 18 septembre 1967 relatif aux caractéristiques du fioul lourd n° 1 — `JORFTEXT000000661974`
+- Arrêté du 18 septembre 1967 relatif aux caractéristiques du fioul lourd n° 2 — `JORFTEXT000000661747`
+- Arrêté du 3 octobre 1967 portant définition des catégories de sous-locataires ouvrant droit à l'exonération de la majoration de 50 p. 100 applicable aux loyers des locaux d'habitation ou à usage professionnel soumis aux dispositions de la loi du 1er septembre 1948 — `JORFTEXT000000850254`
+- Arrêté du 27 octobre 1967 relatif aux redevances perçues par l'office national interprofessionnel des vins — `JORFTEXT000000852247`
+- Arrêté du 8 novembre 1967 relatif au régime des contrats au tonnage pour l'exécution des transports par voie de navigation intérieure. — `JORFTEXT000000482083`
+- Arrêté du 13 novembre 1967 relatif aux régimes de retraite des employés des greffiers titulaires de charge — `JORFTEXT000000481805`
+- Arrêté du 13 novembre 1967 relatif aux régimes de retraite des greffiers titulaires de charge — `JORFTEXT000000852745`
+- Arrêté du 24 novembre 1967 relatif à la signalisation des routes et des autoroutes — `JORFTEXT000000829916`
+- Arrêté du 20 décembre 1967 relatif au commerce des pommes de terre, calibre minimum des pommes de terre de conservation — `JORFTEXT000000660265`
+- Arrêté du 22 décembre 1967 relatif à l'application du décret n° 67-1165 relatif aux titres-restaurant. — `JORFTEXT000000660275`
+
+## 1968
+
+- Arrêté du 3 janvier 1968 fixant les modèles de statuts des caisses d'allocations familiales — `JORFTEXT000000295430`
+- Arrêté du 3 janvier 1968 fixant les modèles de statuts des caisses primaires d'assurance maladie. — `JORFTEXT000000295431`
+- Arrêté du 8 janvier 1968 PORTANT INSTITUTION DE GROUPES DE TRAVAIL AU SEIN DES COMITES REGIONAUX DE LA FORMATION PROFESSIONNELLE, DE LA PROMOTION SOCIALE ET DE L'EMPLOI. — `JORFTEXT000000483860`
+- Arrêté du 16 janvier 1968 relatif aux conditions de recrutement des directeurs et des professeurs des écoles régionales et municipales des beaux-arts. — `JORFTEXT000000830396`
+- Arrêté du 19 janvier 1968 portant extension du champ d'application des régimes complémentaires de retraite de l'I.P.A.C.T.E. et de l'I.G.R.A.N.T.E. à certaines catégories de personnel des entreprises ou établissements ayant fait l'objet d'une mesure de nationalisation et des organismes de droit privé transformés en services publics. — `JORFTEXT000000267465`
+- Arrêté du 2 février 1968 relatif aux concours pour l'accès à l'emploi de laborantin dans les établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000829449`
+- Arrêté du 3 février 1968 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel du bureau pour le développement des migrations intéressant les départements d'outre-mer. — `JORFTEXT000000621163`
+- Arrêté du 3 février 1968 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel du Bureau pour le développement des migrations intéressant les départements d'outre-mer. — `JORFTEXT000000621391`
+- Arrêté du 9 février 1968 fixant les méthodes de mesure de la conductibilité du sol des salles d'opération et des salles d'anesthésie des établissements sanitaires publics ou privés. — `LEGITEXT000006072620`
+- Arrêté du 12 février 1968 portant extension des dispositions des décrets modifiés des 12 décembre 1951 et 31 décembre 1959 instituant des régimes complémentaires de retraites en faveur de certaines catégories d'agents non titulaires de l'Etat. — `JORFTEXT000000829217`
+- Arrêté du 12 février 1968 relatif à la durée de carrière des agents communaux. — `JORFTEXT000000271658`
+- Arrêté du 19 mars 1968 portant application de l'article 12 du décret n° 58-1291 du 22 décembre 1958 portant application de l'ordonnance n° 58-1275 du 22 décembre 1958 relative au contentieux de la sécurité sociale. — `JORFTEXT000000830643`
+- Arrêté du 21 mars 1968 fixant les règles techniques et de sécurité applicables au stockage et à l'utilisation de produits pétroliers dans les lieux non visés par la législation des établissements dangereux, insalubres ou incommodes et la réglementation des établissements recevant du public — `JORFTEXT000000625838`
+- Arrêté du 21 mars 1968 relatif aux modalités de publication de l'inventaire des valeurs mobilières détenues en portefeuille par les sociétés — `JORFTEXT000000442659`
+- Arrêté du 29 mars 1968 fixant les modalités du contrôle financier sur l'Office national de l'eau et des milieux aquatiques. — `JORFTEXT000000827299`
+- Arrêté du 9 avril 1968 relatif aux comités techniques mentionnés à l'article L. 215-4 du code de la sécurité sociale — `JORFTEXT000000485066`
+- Arrêté du 24 avril 1968 accordant au commissariat à l'énergie atomique des dérogations à certaines dispositions du décret du 15 mars 1967 relatif à la protection des travailleurs contre les dangers des rayonnements ionisants. — `JORFTEXT000000481815`
+- Arrêté du 9 mai 1968 portant extension des décrets modifiés des 12 décembre 1951 et 31 décembre 1959 instituant des régimes complémentaires de retraites en faveur de certaines catégories d'agents non titulaires de l'Etat. — `JORFTEXT000000852510`
+- Arrêté du 24 mai 1968 fixant le taux de l'assiette et les modalités de versement de la cotisation d'assurance volontaire maladie et maternité. — `JORFTEXT000000663441`
+- Arrêté du 10 juin 1968 fixant les conditions d'application du décret n° 57-1342 du 28 décembre 1957, modifié par le décret n° 68-528 du 30 mai 1968, aux fonds communs de placement formés pour l'emploi des sommes attribuées aux salariés au titre de la participation aux fruits de l'expansion des entreprises ou affectées à la réalisation d'un plan d'épargne d'entreprise — `JORFTEXT000000853011`
+- Arrêté du 26 juin 1968 fixant, par voie de dispositions générales, des mesures particulières de sécurité à mettre en oeuvre par les établissements utilisant des plans inclinés — `JORFTEXT000000483140`
+- Arrêté du 27 juin 1968 fixant, par voie de dispositions générales, des mesures de prévention à mettre en oeuvre pour l'exécution de travaux de nettoyage des cuves de basserie des tanneries. — `JORFTEXT000000290927`
+- Arrêté du 8 juillet 1968 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel de la Régie intercommunale d'électricité de Niederbronn et de Reichshoffen. — `LEGITEXT000006070508`
+- Arrêté du 8 juillet 1968 relatif à l'emploi d'exhausteur de goût dans les denrées alimentaires et les boissons — `JORFTEXT000000439465`
+- Arrêté du 10 juillet 1968 fixant les conditions de recrutement et de rémunération des personnels contractuels techniques et administratifs du ministère de l'équipement et du logement chargés d'études de haut niveau au service des affaires économiques et internationales et au service d'études techniques des routes et autoroutes — `JORFTEXT000000269488`
+- Arrêté du 10 juillet 1968 fixant les conditions de rémunération des contrôleurs et des délégués du service de la protection des végétaux chargés des opérations de contrôle phytosanitaire à l'importation. — `JORFTEXT000000295201`
+- Arrêté du 26 juillet 1968 fixant les conditions d'agrément pour la vérification des installations électriques — `JORFTEXT000000626530`
+- Arrêté du 19 août 1968 relatif aux étiquettes de garantie pour les emballages d'oeufs et les récipients de produits et d'oeufs destinés à la consommation — `JORFTEXT000000828762`
+- Arrêté du 22 août 1968 relatif à l'immatriculation des agents commerciaux au registre spécial des agents commerciaux — `JORFTEXT000000440170`
+- Arrêté du 30 août 1968 concernant l'emploi de certains agents conservateurs pour le traitement en surface des agrumes — `JORFTEXT000000267656`
+- Arrêté du 30 août 1968 relatif à la durée de carrière des agents communaux. — `JORFTEXT000000829221`
+- Arrêté du 1 octobre 1968 relatif aux méthodes officielles de recherches des résidus de pesticides dans le vin, les jus de raisins, la farine, les fruits, les légumes, le beurre, le lait et les agrumes. — `JORFTEXT000000625626`
+- Arrêté du 10 octobre 1968 rendant obligatoires des normes françaises relatives aux extincteurs mobiles d'incendie. — `JORFTEXT000000620718`
+- Arrêté du 14 octobre 1968 relatif aux indemnités allouées aux sapeurs-pompiers professionnels — `JORFTEXT000000829920`
+- Arrêté du 17 octobre 1968 relatif aux documents à établir pour la location des véhicules pour le transport routier de marchandises. — `JORFTEXT000000484100`
+- Arrêté du 21 octobre 1968 relatif aux modalités d'attribution des vignettes pour la commercialiation des noix de Grenoble — `JORFTEXT000000441741`
+- Arrêté du 25 octobre 1968 fixant les modèles de statuts des unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales. — `JORFTEXT000000849087`
+- Arrêté du 18 novembre 1968 relatif au régime d'indemnisation des membres des commissions instituées auprès du ministère de l'agriculture. — `JORFTEXT000000267266`
+- Arrêté du 5 décembre 1968 relatif à l'aromatisation et à la coloration du lait concentré sucré — `JORFTEXT000000625867`
+- Arrêté du 13 décembre 1968 donnant délégation de pouvoirs aux préfets — `JORFTEXT000000829479`
+
+## 1969
+
+- Arrêté du 10 janvier 1969 relatif à la modification des règles d'aménagement et d'exploitation des usines de traitement de pétrole brut, de ses dérivés et résidus \*raffinerie\*. — `LEGITEXT000006074420`
+- Arrêté du 29 janvier 1969 fixant le pourcentage des emplois réservés aux travailleurs handicapés dans les services communaux. — `LEGITEXT000006070458`
+- Arrêté du 5 février 1969 relatif à la protection du conducteur contre le dispositif de conduite en cas de choc. — `JORFTEXT000000620967`
+- Arrêté du 28 février 1969 fixant les modalités d'application du décret n° 69-216 relatif à la sécurité et à la navigation dans les eaux maritimes des navires de plaisance d'une longueur inférieure à 25 mètres. — `JORFTEXT000000852287`
+- Arrêté du 28 février 1969 relatif à l'application de l'article 1er du décret n° 67-875 du 6 octobre 1967 pris en application de l'article 24 de la loi n° 66-1069 du 31 décembre 1966 relative aux communautés urbaines. — `JORFTEXT000000296426`
+- Arrêté du 17 mars 1969 portant création d'une commission administrative paritaire compétente à l'égard des administrateurs civils — `JORFTEXT000000296664`
+- Arrêté du 24 mars 1969 relatif au classement et à l'échelonnement indiciaires des grades et emplois des personnels des établissements d'hospitalisation, de soins ou de cure publics visés par le décret n° 69-281 du 24 mars 1969. — `JORFTEXT000000485295`
+- Arrêté du 21 avril 1969 fixant la liste des établissements d'hospitalisation, de soins ou de cure publics dont l'effectif de personnel peut comprendre des techniciens de laboratoire. — `JORFTEXT000000297623`
+- Arrêté du 22 avril 1969 RELATIF A L'APPLICATION DE L'ARTICLE 72 DU DECRET 1230 DU 22 DECEMBRE 1967 PORTANT APPLICATION DES DISPOSITIONS DE L'ORDONNANCE 706 DU 21 AOUT 1967 RELATIVE A L'ORGANISATION FINANCIERE DE LA SECURITE SOCIALE. — `LEGITEXT000006073609`
+- Arrêté du 25 avril 1969 fixant les taux et modalités de versement de la cotisation d'assurance volontaire maladie et maternité dans les professions agricoles. — `LEGITEXT000006073963`
+- Arrêté du 22 mai 1969 relatif aux conditions de recrutement des archivistes et des sous-archivistes communaux. — `LEGITEXT000006070374`
+- Arrêté du 27 mai 1969 portant date d'effet du décret relatif à l'exécution des opérations financières françaises en Grande-Bretagne et aux Etats-Unis de l'Amérique du Nord — `JORFTEXT000000620974`
+- Arrêté du 4 juin 1969 relatif à la date d'application des dispositions de l'arrêté du 17 octobre 1968 relatif aux documents à établir pour la location de véhicules pour le transport routier de marchandises — `JORFTEXT000000830181`
+- Arrêté du 14 juin 1969 fixant les règles relatives à l'établissement de vide-ordures dans les immeubles d'habitation — `JORFTEXT000000830903`
+- Arrêté du 17 juin 1969 relatif à l'aromatisation et à la coloration des laits secs destinés à la consommation humaine — `JORFTEXT000000272849`
+- Arrêté du 17 juin 1969 relatif à la vente des fruits et légumes par les producteurs dans les marchés de gros de production — `JORFTEXT000000442219`
+- Arrêté du 19 juin 1969 RELATIF A LA DESIGNATION DES MEMBRES DES COMMISSIONS DE RECOURS GRACIEUX DES ORGANISMES DE SECURITE SOCIALE ET DES ASSESSEURS DES COMMISSIONS DE PREMIERE INSTANCE DU CONTENTIEUX DE LA SECURITE SOCIALE AINSI QU'AU FONCTIONNEMENT DES COMMISSIONS DE RECOURS GRACIEUX. — `LEGITEXT000006073519`
+- Arrêté du 19 juin 1969 portant application du décret n° 67-1165 du 22 décembre 1967 relatif aux "titres-restaurant". — `JORFTEXT000000273087`
+- Arrêté du 19 juin 1969 relatif aux obligations de service du personnel particulier des centres de soins, d'enseignement et de recherche dentaires des centres hospitaliers et universitaires. — `JORFTEXT000000626577`
+- Arrêté du 2 juillet 1969 relatif à la délivrance du permis de conduire un bateau ou un engin de plaisance à moteur sur les eaux intérieures. — `JORFTEXT000000269951`
+- Arrêté du 8 juillet 1969 relatif à l'admission et à l'emploi des jeunes travailleurs dans les chantiers souterrains des mines, minières et carrières. — `JORFTEXT000000270169`
+- Arrêté du 29 juillet 1969 fixant la rémunération minimum attribuée aux anciens élèves du centre d'études supérieures de sécurité sociale nommés à l'issue de leur scolarité dans les emplois relevant des organismes de sécurité sociale du régime général. — `JORFTEXT000000829497`
+- Arrêté du 13 août 1969 portant abrogation ou remise en ordre de la réglementation relative aux personnels communaux des services vétérinaires et des régies des droits de place, halles, marchés et abattoirs. — `JORFTEXT000000439967`
+- Arrêté du 13 août 1969 relatif aux conditions d'accès à l'échelon exceptionnel des emplois de laborantin et de manipulateur de radiologie des services sociaux et d'hygiène municipaux. — `JORFTEXT000000829033`
+- Arrêté du 13 août 1969 relatif aux conditions de recrutement des receveurs des régies des droits de place, halles, marchés et abattoirs. — `JORFTEXT000000624437`
+- Arrêté du 13 août 1969 relatif aux conditions de recrutement du personnel des services sociaux et d'hygiène municipaux. — `JORFTEXT000000829032`
+- Arrêté du 25 août 1969 fixant la liste des titres admis en dispense du baccalauréat de l'enseignement du second degré en vue de l'inscription dans les universités — `JORFTEXT000000624462`
+- Arrêté du 1 septembre 1969 relatif à la durée de carrière de certains agents communaux des services sociaux et d'hygiène. — `JORFTEXT000000621461`
+- Arrêté du 12 septembre 1969 portant création de commissions administratives paritaires — `JORFTEXT000000621204`
+- Arrêté du 26 septembre 1969 relatif aux visites réglementaires des appareils à vapeur — `JORFTEXT000000442003`
+- Arrêté du 26 septembre 1969 relatif à la notation des sapeurs-pompiers professionnels de tous grades — `JORFTEXT000000271699`
+- Arrêté du 27 septembre 1969 relatif à la composition, aux caractéristiques et au type de la nouvelle pièce de 5 F — `JORFTEXT000000829970`
+- Arrêté du 7 octobre 1969 portant réglementation des tirs par mines profondes verticales dans les exploitations à ciel ouvert des mines, minières et carrières — `JORFTEXT000000830684`
+- Arrêté du 9 octobre 1969 relatif à l'indemnité exceptionnelle susceptible d'être accordée aux personnels des services d'incendie et de secours des collectivités locales victimes d'un accident aérien ou maritime dans l'exécution d'une mission — `JORFTEXT000000830692`
+- Arrêté du 15 octobre 1969 relatif à l'interdiction d'emploi de diverses substances chlorées pour la désinsectisation de locaux agricoles — `JORFTEXT000000826652`
+- Arrêté du 22 octobre 1969 relatif aux conduits de fumée desservant des logements — `JORFTEXT000000442239`
+- Arrêté du 29 octobre 1969 relatif à l'emploi d'un renforçateur d'arômes dans les denrées alimentaires et les boissons — `JORFTEXT000000622847`
+- Arrêté du 12 novembre 1969 relatif au classement en catégorie active de certains emplois des agents de la fonction publique territoriale et de la fonction publique hospitalière — `JORFTEXT000000443183`
+- Arrêté du 14 novembre 1969 portant application aux agents des grands établissements d'enseignement supérieur à l'étranger relevant du ministère de l'éducation nationale desdispositions du décret n° 67-290 du 28 mars 1967 relatif aux modalités de calcul des émoluments des personnels de l'Etat et des établissements publicsde l'Etat à caractère administratif en service à l'étranger - — `JORFTEXT000000273093`
+- Arrêté du 20 novembre 1969 fixant les dates d'application des alinéas 1 et 2 de l'article R. 167-1 du code de la route — `JORFTEXT000000439731`
+- Arrêté du 20 novembre 1969 fixant les limites du fonds de réserve de la caisse nationale de garantie des ouvriers dockers. — `JORFTEXT000000443195`
+- Arrêté du 20 novembre 1969 relatif aux modalités d'application de l'article R. 168 du code de la route — `JORFTEXT000000827602`
+- Arrêté du 20 novembre 1969 relatif aux rétroviseurs des véhicules — `JORFTEXT000000624028`
+- Arrêté du 21 novembre 1969 relatif à l'immersion dans les eaux françaises des coquillages provenant des pays étrangers — `JORFTEXT000000443391`
+- Arrêté du 27 novembre 1969 relatif au classement et à l'échelonnement indiciaire de certains personnels des services de pharmacie, de laboratoire et d'électroradiologie dans les établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000443401`
+- Arrêté du 15 décembre 1969 relatif à l'emploi des explosifs dans les chantiers du bâtiment et des travaux publics. — `JORFTEXT000000440210`
+- Arrêté du 17 décembre 1969 fixant les conditions générales d'importation de contingents prévus par le tarif des douanes — `JORFTEXT000000827601`
+- Arrêté du 19 décembre 1969 fixant les modèles de statuts des caisses régionales d'assurance maladie. — `JORFTEXT000000620297`
+
+## 1970
+
+- Arrêté du 5 janvier 1970 accordant des dérogations de portée générale aux dispositions de l'article 114 (alinéas 2 et 5) du décret n° 65-48 du 8 janvier 1965 — `JORFTEXT000000620289`
+- Arrêté du 5 janvier 1970 portant extension du bénéfice des dispositions du décret n° 61-451 du 18 avril 1961 au personnel de la Régie municipale des eaux de Flixecourt. — `JORFTEXT000000440434`
+- Arrêté du 6 janvier 1970 relatif aux modalités de retrait des pièces de 10 anciens francs et de 20 anciens francs en bronze d'aluminium — `JORFTEXT000000828814`
+- Arrêté du 9 janvier 1970 relatif à l'examen de capacité à l'exercice des professions de transporteur routier et de loueur de véhicules pour le transport routier de marchandises. — `JORFTEXT000000437313`
+- Arrêté du 13 janvier 1970 relatif aux conditions de prise en charge et d'imputation des frais de changement de résidence des agents des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000276688`
+- Arrêté du 19 janvier 1970 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel des établissements publics à caractère industriel et commercial. — `JORFTEXT000000294861`
+- Arrêté du 19 janvier 1970 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel des établissements publics à caractère industriel et commercial. — `JORFTEXT000000656879`
+- Arrêté du 20 janvier 1970 relatif aux indemnités pour travaux dangereux, insalubres, incommodes ou salissants susceptibles d'être accordées à certains personnels de l'institut national de la propriété industrielle et liste des travaux y ouvrant droit — `JORFTEXT000000829517`
+- Arrêté du 3 février 1970 fixant le programme et les modalités du concours ouvrant l'accès aux emplois de 5e classe du personnel de direction des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000829978`
+- Arrêté du 12 février 1970 portant extension du bénéfice des dispositions du décret n° 55-773 du 9 juin 1955 au personnel de la Régie municipale touristique et sportive de Barèges. — `JORFTEXT000000278819`
+- Arrêté du 25 février 1970 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel des associations régies par la loi du 1er juillet 1901. — `JORFTEXT000000276015`
+- Arrêté du 25 février 1970 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel des associations régies par la loi du 1er juillet 1901. — `JORFTEXT000000442258`
+- Arrêté du 4 mars 1970 relatif à l'application de l'article 3 du décret n° 69-195 du 15 février 1969 relatif aux émoluments dus par les incapables majeurs aux gérants de tutelle — `JORFTEXT000000442733`
+- Arrêté du 6 avril 1970 fixant les conditions d'application aux agents du ministère de l'économie et des finances en fonctions dans les services financiers et les services de l'expansion économique à l'étranger des dispositions du décret n° 67-290 du 28 mars 1967 fixant les modalités de calcul des émoluments des personnels de l'Etat et des établissements publics de l'Etat à caractère administratif en service à l'étranger — `JORFTEXT000000440470`
+- Arrêté du 10 avril 1970 portant extension du bénéfice des dispositions du décret n° 51-1445 du 12 décembre 1951 au personnel des associations régies par la loi du 1er juillet 1901. — `JORFTEXT000000623346`
+- Arrêté du 10 avril 1970 portant extension du bénéfice des dispositions du décret n° 59-1569 du 31 décembre 1959 au personnel des associations régies par la loi du 1er juillet 1901. — `JORFTEXT000000439998`
+- Arrêté du 21 mai 1970 portant modification de certaines dispositions relatives à l'administration provisoire et à la curatelle et fixation de la valeur en dessous de laquelle est autorisée l'aliénation en la forme domaniale des biens dépendant des successions vacantes — `JORFTEXT000000437468`
+- Arrêté du 25 mai 1970 instituant diverses échelles de rémunération pour certains emplois communaux. — `JORFTEXT000000633242`
+- Arrêté du 25 mai 1970 portant organisation des carrières de certains emplois communaux. — `JORFTEXT000000829527`
+- Arrêté du 26 mai 1970 relatif aux modalités d'application du décret n° 70-441 du 26 mai 1970 concernant les contrats avec l'étranger portant sur l'acquisition ou la cession de droits de propriété industrielle et de tous éléments intellectuels d'aide scientifique et technique — `LEGITEXT000006069428`
+- Arrêté du 12 juin 1970 fixant le siège et le ressort des service(s) de la publicité foncière — `JORFTEXT000000829538`
+- Arrêté du 23 juin 1970 RELATIF A LA FICHE SPECIALE PREVUE A L'ARTICLE 16 DU DECRET N. 69-623 DU 13 JUIN 1969 RELATIF A L'ORGANISATION DES SERVICES MEDICAUX DU TRAVAIL. — `JORFTEXT000000437338`
+- Arrêté du 24 juin 1970 relatif aux modalités d'application de l'article 34 du décret n° 69-662 du 13 juin 1969 relatif à la nomination et à l'avancement du personnel de direction des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000282145`
+- Arrêté du 24 juin 1970 relatif aux modalités de fixation du montant du cautionnement auquel sont astreints les comptables des caisses des organisations autonomes d'assurance vieillesse des professions libérales, artisanales, industrielles et commerciales et les personnes agissant pour leur compte — `JORFTEXT000000442985`
+- Arrêté du 24 juin 1970 relatif à la responsabilité des comptables des caisses des organisations autonomes d'assurance vieillesse des travailleurs non-salariés, des professions libérales, artisanales, industrielles et commerciales — `JORFTEXT000000830472`
+- Arrêté du 25 juin 1970 coordonnant, en matière de surveillance médicale du personnel, les dispositions du décret du 13 juin 1969 relatif à l'organisation des services médicaux du travail et celles du décret du 20 aout 1946 fixant les conditions d'autorisation des établissements privés de cure et de prévention pour les soins aux assurés sociaux — `JORFTEXT000000830487`
+- Arrêté du 25 juin 1970 fixant, à titre provisoire, certaines dispositions statutaires applicables aux emplois de dactylographe des communes et des établissements publics communaux. — `JORFTEXT000000282350`
+- Arrêté du 26 juin 1970 relatif aux modèles des demandes d'agrément des services médicaux du travail. — `JORFTEXT000000280477`
+- Arrêté du 29 juin 1970 relatif à l'indemnisation des membres des comités techniques nationaux — `JORFTEXT000000630775`
+- Arrêté du 3 juillet 1970 portant application du décret 150 du 17-02-1970 relatif aux conditions de tenue des registres des délibérations des conseils municipaux (décret abrogé et partiellement repris dans le code des communes). — `JORFTEXT000000279021`
+- Arrêté du 19 août 1970 portant création d'une commission des comptes de la santé. — `JORFTEXT000000440246`
+- Arrêté du 19 août 1970 pris en application de l'article 3 du décret n° 70-753 du 19 août 1970 relatif à l'organisation des missions régionales — `JORFTEXT000000631506`
+- Arrêté du 21 août 1970 relatif aux modalités d'application des dispositions législatives et réglementaires relatives à l'exercice des activités ambulantes et au régime applicable aux personnes circulant en France sans domicile ni résidence fixe — `JORFTEXT000000279864`
+- Arrêté du 24 août 1970 relatif aux sessions de formation et de perfectionnement organisées par l'Ecole nationale de la santé publique pour les personnels de direction des établissements d'hospitalisation de soins ou de cure publics. — `LEGITEXT000006072996`
+- Arrêté du 24 août 1970 relatif à la commission paritaire instituée par l'article 27 du décret n° 69-662 du 13 juin 1969 relatif à la nomination et à l'avancement du personnel de direction des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000436731`
+- Arrêté du 24 août 1970 relatif à la section d'enseignement d'administration hospitalière de l'Ecole nationale de la santé publique. — `JORFTEXT000000437771`
+- Arrêté du 4 septembre 1970 portant approbation du règlement relatif à la qualification des médecins établi par le Conseil national de l'ordre — `JORFTEXT000000437171`
+- Arrêté du 10 septembre 1970 relatif à la classification des façades vitrées par rapport au danger d'incendie — `JORFTEXT000000277105`
+- Arrêté du 22 septembre 1970 relatif aux conditions de classement des agents communaux accédant à des emplois d'exécution. — `JORFTEXT000000437175`
+- Arrêté du 25 septembre 1970 relatif à la création d'un groupe interministériel d'étude du cahier des clauses comptables des sociétés d'ingénierie des bureaux d'études et ingénieurs-conseils — `JORFTEXT000000827368`
+- Arrêté du 3 décembre 1970 relatif à l'âge d'admission au travail en agriculture. — `JORFTEXT000000828103`
+- Arrêté du 8 décembre 1970 relatif au dépôt des demandes de brevets ou de certificats d'addition en langue étrangère — `JORFTEXT000000281849`
+- Arrêté du 11 décembre 1970 RELATIF A LA FIXATION DES SALAIRES FORFAITAIRES CONSTITUANT L'ASSIETTE DES COTISATIONS DUES PAR LES PERSONNES AYANT EXERCE UNE ACTIVITE SALARIEE A L'ETRANGER SOLLICITANT LEUR ADHESION A L'ASSURANCE VOLONTAIRE VIEILLESSE EN APPLICATION DU DECRET N° 70-1167 DU 11 DECEMBRE 1970. — `JORFTEXT000000829779`
+- Arrêté du 15 décembre 1970 relatif aux commissions administratives paritaires (corps d'Etat des techniciens et aides-techniciens de la navigation aérienne, techniciens et aides-techniciens de la météorologie en Polynésie). — `JORFTEXT000000450100`
+- Arrêté du 17 décembre 1970 relatif au classement et à l'échelonnement indiciaire des personnels d'exécution des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000278513`
+- Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970 — `JORFTEXT000000833718`
+
+## 1971
+
+- Arrêté du 6 janvier 1971 relatif à la commission consultative départementale de la protection civile — `JORFTEXT000000451486`
+- Arrêté du 14 janvier 1971 portant fixation du taux d'appel des cotisations du régime de retraites complémentaire des assurances sociales des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000281615`
+- Arrêté du 15 janvier 1971 relatif aux conditions de recrutement des professeurs d'art dramatique dans les écoles municipales de musique. — `JORFTEXT000000451086`
+- Arrêté du 25 janvier 1971 relatif à l'utilisation du bromure de méthyle pour le traitement des sols. — `JORFTEXT000000833698`
+- Arrêté du 8 février 1971 fixant la liste des emplois communaux permanents à temps non complet — `JORFTEXT000000833992`
+- Arrêté du 8 février 1971 portant création de l'emploi de secrétaire de commune de moins de 2.000 habitants. — `JORFTEXT000000283314`
+- Arrêté du 8 février 1971 relatif aux conditions d'avancement des agents communaux à temps non complet. — `JORFTEXT000000834246`
+- Arrêté du 8 février 1971 relatif à la carrière de secrétaire de commune. — `JORFTEXT000000834247`
+- Arrêté du 13 février 1971 relatif à l'indemnité de vacation en faveur des membres assesseurs des tribunaux paritaires de baux ruraux. — `JORFTEXT000000633634`
+- Arrêté du 10 mars 1971 relatif au régime de retraite complémentaire des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000452892`
+- Arrêté du 10 mars 1971 relatif à l'engagement de travail à souscrire par les candidates au certificat de travailleuse familiale, bénéficiaire d'une aide financière — `JORFTEXT000000832759`
+- Arrêté du 17 mars 1971 relatif aux règles techniques et de sécurité applicables aux postes fixes d'hydrocarbures liquéfiés composés de réservoirs ou de conteneurs déservant des locaux d'habitation ou de leurs dépendances. — `JORFTEXT000000285023`
+- Arrêté du 5 avril 1971 relatif aux méthodes officielles d'analyse des cosmétiques et produits de beauté — `JORFTEXT000000285515`
+- Arrêté du 13 avril 1971 relatif à l'attribution aux directrices de crèche, puéricultrices et infirmières municipales d'une bonification d'ancienneté au titre de services professionnels antérieurs à leur entrée dans un service public. — `JORFTEXT000000631364`
+- Arrêté du 27 avril 1971 relatif à la création d'emplois communaux. — `JORFTEXT000000450836`
+- Arrêté du 30 avril 1971 fixant la liste des diplômes permettant l'inscription au tableau de l'ordre en qualité de comptable agréé — `LEGITEXT000005626651`
+- Arrêté du 25 mai 1971 relatif au certificat d'aptitude aux fonctions d'aide soignant dans les établissements hospitaliers publics ou privés. — `JORFTEXT000000451480`
+- Arrêté du 25 mai 1971 relatif au comité permanent de la commission nationale chargée de préparer l'établissement de l'inventaire général des monuments et richesses artistiques de la France — `JORFTEXT000000281912`
+- Arrêté du 1er juin 1971 approuvant les caractéristiques de l'ouvrage de transport de propylène par canalisation entre Feyzin, Le Grand-Serre et Le Pont-de-Claix — `JORFTEXT000033135680`
+- Arrêté du 8 juin 1971 relatif à la commission nationale chargée de préparer l'établissement de l'inventaire général des monuments et des richesses artistiques de la France. — `JORFTEXT000000454917`
+- Arrêté du 30 juin 1971 CONDITIONS D'EXECUTION POUR LES PERSONNELS CIVILS ET MILITAIRES DES SERVICES AERIENS, SOUS-MARINS OU SUBAQUATIQUES COMMANDES ET CALCUL DES BONIFICATIONS CORRESPONDANTES — `JORFTEXT000000284543`
+- Arrêté du 30 juillet 1971 portant extension des dispositions du décret n° 70-1277 du 23 décembre 1970 portant création d'un régime de retraite complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000452637`
+- Arrêté du 6 août 1971 relatif à l'interdiction de certaines substances pour le traitement et la nourriture des animaux. — `JORFTEXT000000834861`
+- Arrêté du 12 août 1971 portant application des dispositions de l'article 8 du décret n° 71-543 du 2 juillet 1971 relatif aux cotisations demandées et aux prestations accordées aux praticiens et auxiliaires médicaux conventionnés. — `JORFTEXT000000449707`
+- Arrêté du 12 août 1971 relatif aux cotisations des retraités au régime des avantages sociaux des praticiens et auxiliaires médicaux conventionnés. — `JORFTEXT000000449708`
+- Arrêté du 17 août 1971 relatif à la situation de certains agents des personnels d'exécution des établissements d'hospitalisation, de soins ou de cure publics nommés dans des emplois correspondant aux emplois de catégorie B des administrations de l'Etat. — `JORFTEXT000000835371`
+- Arrêté du 27 août 1971 relatif aux examens pré et postnataux — `JORFTEXT000000643010`
+- Arrêté du 27 août 1971 relatif aux normes de coupes des bovins et nomenclature codée des pièces de coupe — `JORFTEXT000000449704`
+- Arrêté du 24 septembre 1971 relatif aux agents conservateurs pouvant être employés dans les denrées destinées à l'alimentation humaine — `JORFTEXT000000281844`
+- Arrêté du 28 septembre 1971 fixant, par voie de dispositions générales, des mesures de prévention contre le risque de noyade lors des travaux d'extraction par déroctage ou dragage en fleuve, rivière ou plan d'eau. — `JORFTEXT000000832827`
+- Arrêté du 19 octobre 1971 relatif au logement des fonctionnaires et agents de l'Etat dans les habitations à loyer modéré de la région parisienne. — `JORFTEXT000000667048`
+- Arrêté du 27 octobre 1971 DU 27 OCTOBRE 1971 FIXANT LA LISTE DES MANIPULATIONS AUTORISEES DANS LES ENTREPOTS DE STOCKAGE SOUS DOUANE — `JORFTEXT000000854381`
+- Arrêté du 10 novembre 1971 relatif à l'extension à certaines catégories d'agents employés à temps partiel des dispositions du décret n° 70-1277 du 23 décembre 1970 portant création d'un régime de retraite complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000482474`
+- Arrêté du 26 novembre 1971 portant assimilation en matière de rémunération indiciaire de certains directeurs d'écoles et instituteurs aux directeurs et professeurs de collège d'enseignement général (ancien régime). — `JORFTEXT000000856340`
+- Arrêté du 30 novembre 1971 relatif aux indemnités spéciales accordées à certains inspecteurs et inspecteurs adjoints des services départementaux d'incendie et de secours — `JORFTEXT000000306299`
+- Arrêté du 3 décembre 1971 relatif au classement et à l'échelonnement indiciaire des psychologues des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000488108`
+- Arrêté du 9 décembre 1971 FIXANT LES MODELES DE RAPPORT ANNUEL SUR L'ORGANISATION, LE FONCTIONNEMENT ET LA GESTION FINANCIERE DES SERVICES MEDICAUX DU TRAVAIL. — `JORFTEXT000000489111`
+- Arrêté du 30 décembre 1971 relatif à la commission des recours annexée au conseil supérieur de la fonction hospitalière. — `JORFTEXT000000856834`
+
+## 1972
+
+- Arrêté du 3 janvier 1972 relatif au programme et à la nature des épreuves des concours et examens portant sur le traitement de l'information. — `JORFTEXT000000857329`
+- Arrêté du 11 janvier 1972 PORTANT AGREMENT DE STAGES POUR LES TRAVAILLEURS SALARIES BENEFICIANT DU CONGE DE FORMATION. — `JORFTEXT000000668725`
+- Arrêté du 1 février 1972 relatif à l'emploi de mono et diglycérides d'acides gras dans certains aliments à base de farine — `JORFTEXT000000834371`
+- Arrêté du 10 février 1972 relatif à l'attribution aux bâtiments d'habitation d'un "Label Confort acoustique" — `JORFTEXT000000455105`
+- Arrêté du 10 mars 1972 fixant les listes des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères. — `LEGITEXT000006074369`
+- Arrêté du 10 mars 1972 fixant les listes des pièces justificatives à joindre aux demandes de subventions d'investissements imputables sur les crédits de divers ministères. — `LEGITEXT000006074363`
+- Arrêté du 10 mars 1972 fixant les listes des pièces justificatives à joindre aux demandes de subventions d'investissements imputables sur les crédits de divers ministères. — `LEGITEXT000006074364`
+- Arrêté du 10 mars 1972 portant application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'état. — `LEGITEXT000006074365`
+- Arrêté du 10 mars 1972 portant application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'état. — `LEGITEXT000006074366`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Affaires culturelles) — `LEGITEXT000006070282`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Agriculture) — `LEGITEXT000006070285`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Equipement et logement) — `LEGITEXT000006070284`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Jeunesse et sports) — `LEGITEXT000006070280`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Justice) — `JORFTEXT000000282893`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Nature et environnement) — `LEGITEXT000006070283`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Santé publique) — `LEGITEXT000006070287`
+- Arrêté du 10 mars 1972 relatif à l'application des dispositions de l'article 21 du décret portant réforme du régime des subventions d'investissement accordées par l'Etat (Transports) — `LEGITEXT000006070286`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Affaires culturelles) — `JORFTEXT000000638501`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Agriculture) — `JORFTEXT000000834859`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Education nationale) — `JORFTEXT000000285057`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Equipement et logement) — `JORFTEXT000000834858`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Intérieur) — `JORFTEXT000000638500`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Jeunesse, sports et loisirs) — `JORFTEXT000000834633`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Justice) — `JORFTEXT000000452411`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Postes et télécommunications) — `JORFTEXT000000638285`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Protection de la nature et environnement) — `LEGITEXT000006070273`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Transports, direction des transports terrestres) — `JORFTEXT000000834860`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (Transports, secrétariat général à l'aviation civile) — `JORFTEXT000000282682`
+- Arrêté du 10 mars 1972 relatif à la liste des pièces justificatives à joindre aux demandes de subvention d'investissement imputables sur les crédits de divers ministères (santé publique et sécurité sociale) — `JORFTEXT000000638286`
+- Arrêté du 11 mars 1972 relatif à l'application de l'article 7 du décret n° 72-37 du 11 janvier 1972. — `LEGITEXT000006074092`
+- Arrêté du 13 mars 1972 relatif à l'homologation C.E.E. (Communauté économique européenne) des avertisseurs acoustiques des véhicules et réception C.E.E. des véhicules en ce qui concerne les avertisseurs acoustiques. — `JORFTEXT000000833896`
+- Arrêté du 20 mars 1972 relatif aux modalités d'exploitation du droit de pêche sur le lac d'Annecy. — `JORFTEXT000000643025`
+- Arrêté du 24 mars 1972 pris pour l'application de l'article 17 de la loi n° 70-601 du 9 juillet 1970 relatif aux conditions de réalisation des emprunts départementaux — `JORFTEXT000000282905`
+- Arrêté du 24 mars 1972 relatif à la construction, la vérification et l'utilisation des instruments de pesage à fonctionnement non automatique — `JORFTEXT000000450132`
+- Arrêté du 6 avril 1972 relatif au chargement pneumatique et tir sans bourrage de certains explosifs. — `JORFTEXT000000453651`
+- Arrêté du 7 avril 1972 fixant la liste des diplômes ou certificats exigés des candidats aux concours externes d'entrée à l'Institut national du service public — `JORFTEXT000000831609`
+- Arrêté du 11 avril 1972 relatif à la limitation du niveau sonore des bruits aériens émis par le ou les moteurs à explosion ou à combustion interne de certains engins de chantier — `JORFTEXT000000831371`
+- Arrêté du 12 avril 1972 RELATIF AUX BAREMES DE REPARTITION DES DEPENSES EN VUE DES EXONERATIONS AU TITRE DE LA TAXE D'APPRENTISSAGE. — `JORFTEXT000000453415`
+- Arrêté du 13 avril 1972 relatif au bruit des véhicules automobiles. — `JORFTEXT000000637840`
+- Arrêté du 20 avril 1972 fixant la rémunération des pharmaciens assurant la suppléance ou l'intérim des pharmaciens résidents des hôpitaux publics. — `JORFTEXT000000831611`
+- Arrêté du 20 avril 1972 relatif aux conditions de financement et d'attribution de l'indemnité de responsabilité et de gestion allouée aux pharmaciens résidents des hôpitaux publics. — `JORFTEXT000000643508`
+- Arrêté du 26 avril 1972 portant extension à divers organismes et services des dispositions du décret n° 70-1277 du 23 décembre 1970 portant création d'un régime de retraite complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000283132`
+- Arrêté du 26 avril 1972 portant extension à divers organismes et services des dispositions du décret n° 70-1277 du 23 décembre 1970 portant création d'un régime de retraite complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000450147`
+- Arrêté du 26 avril 1972 portant extension à divers organismes et services des dispositions du décret n° 70-1277 du 23 décembre 1970 portant création d'un régime de retraite complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000643520`
+- Arrêté du 26 avril 1972 relatif aux mesures de prévention contre les accidents du travail et les maladies professionnelles (récupération des vieux métaux). — `JORFTEXT000000450145`
+- Arrêté du 27 avril 1972 fixant la liste des associations ou groupements représentant les différents types de chasse, visés aux articles 3-B et 8 du décret n° 72-334 du 27 avril 1972 portant organisation du Conseil national de la chasse et de la faune sauvage et de l'office national de la chasse — `JORFTEXT000000455132`
+- Arrêté du 27 avril 1972 relatif à la désignation des membres du conseil national de la chasse et de la faune sauvage visés à l'article 3-B du décret n° 72-334 du 27 avril 1972 et des membres du conseil d'administration de l'office national de la chasse — `JORFTEXT000000283880`
+- Arrêté du 4 mai 1972 fixant la méthode d'analyse des produits soumis aux dispositions du décret du 14 juin 1969 relatif à l'interdiction d'emploi du benzène comme dissolvant. — `JORFTEXT000000833115`
+- Arrêté du 5 mai 1972 fixant les modalités d'inscription des candidats aux concours ouverts pour le recrutement d'auditeurs de justice — `JORFTEXT000000643519`
+- Arrêté du 17 mai 1972 fixant le modèle de rapport médical et de fiche à établir par le médecin traitant et le médecin du Travail en vue de la constitution du dossier de demande d'avantage de vieillesse au titre de l'inaptitude au travail. — `JORFTEXT000000640732`
+- Arrêté du 18 mai 1972 relatif aux sociétés immobilières pour le commerce et l'industrie — `JORFTEXT000000833375`
+- Arrêté du 29 mai 1972 relatif aux conditions de recrutement des professeurs d'ensemble vocal et choeurs de théâtres des écoles municipales de musique contrôlées par l'Etat. — `LEGITEXT000006070376`
+- Arrêté du 2 juin 1972 relatif au commerce des volailles abattues pour la consommation publique — `JORFTEXT000000834899`
+- Arrêté du 21 juin 1972 relatif à la réglementation de la pêche et du débarquement des coquilles Saint-Jacques — `JORFTEXT000000453660`
+- Arrêté du 23 juin 1972 relatif à l'application des dispositions de l'article 10 du décret n° 72-196 portant réforme du régime des subventions d'investissement accordées par l'Etat (Transport) — `JORFTEXT000000452936`
+- Arrêté du 28 juin 1972 portant extension à certaines catégories d'agents employés à temps partiel des dispositions du décret n° 70-1277 du 23 décembre 1970 portant création d'un régime de retraite complémentaire des assurances sociales en faveur des agents non titulaires de l'Etat et des collectivités publiques. — `JORFTEXT000000283333`
+- Arrêté du 29 juin 1972 FIXANT LES PLAFONDS DE LOYERS A PRENDRE EN CONSIDERATION POUR LE CALCUL DES ALLOCATIONS DE LOGEMENT. — `JORFTEXT000000638302`
+- Arrêté du 3 juillet 1972 relatif à la détermination des mouvements de fonds qui doivent être opérés entre les caisses d'allocation de vieillesse des professions artisanales et la caisse nationale de compensation. — `JORFTEXT000000452681`
+- Arrêté du 4 juillet 1972 relatif aux feux spéciaux des véhicules à progression lente — `JORFTEXT000000835641`
+- Arrêté du 4 juillet 1972 relatif à la publicité des opérations de crédit-bail en matière mobilière — `JORFTEXT000000669501`
+- Arrêté du 18 juillet 1972 relatif à la publication des décisions concernant la situation individuelle de certains fonctionnaires des services déconcentrés du ministère des affaires culturelles — `JORFTEXT000000642371`
+- Arrêté du 21 juillet 1972 relatif à l'agrément à usage restreint de l'aérodrome de Saint-Barthélemy — `JORFTEXT000000831133`
+- Arrêté du 27 juillet 1972 réglementant la circulation des bateaux de plaisance à moteur et la pratique du ski nautique et du motonautisme sur le Rhône ainsi que sur le plan d'eau de la Durance — `JORFTEXT000026504566`
+- Arrêté du 11 août 1972 relatif aux sources radioactives scellées destinées à la télégammathérapie — `LEGITEXT000006072596`
+- Arrêté du 28 août 1972 relatif au commerce des pruneaux — `JORFTEXT000000450167`
+- Arrêté du 29 août 1972 fixant aux employeurs des limites d'emploi de leur participation à l'effort de construction dans les investissements directs. — `JORFTEXT000000282872`
+- Arrêté du 29 août 1972 fixant la liste des organismes admis en application de l'article 1er (2°-b et c) du décret n° 66-826 du 7 novembre 1966 modifié à recevoir des versements au titre de la participation des employeurs et limites dans lesquelles les sommes recueillies par les organismes collecteurs doivent être affectées à la construction de logements. — `JORFTEXT000000450166`
+- Arrêté du 1 septembre 1972 fixant le barème des sommes à consigner au deuxième sous-compte prévu par l'article 23 du décret n° 72-678 du 20 juillet 1972 fixant les conditions d'application de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce — `JORFTEXT000000450397`
+- Arrêté du 1 septembre 1972 fixant les conditions minimales du contrat d'assurance et la forme du document justificatif prévus par le décret n° 72-678 du 20 juillet 1972 fixant les conditions d'application de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce — `JORFTEXT000000643783`
+- Arrêté du 1 septembre 1972 relatif aux titres admis en dépôt et fixation de leur valeur pour la constitution de la garantie financière exigée par l'article 3 (2°) de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations sur les immeubles et fonds de commerce — `JORFTEXT000000450173`
+- Arrêté du 15 septembre 1972 fixant le modèle de l'attestation de caution ou de consignation prévue par le décret n° 72-678 du 20 juillet 1972 — `JORFTEXT000032438751`
+- Arrêté du 15 septembre 1972 fixant le modèle des registres des mandats prévus par le décret n° 72-678 du 20 juillet 1972 — `JORFTEXT000000451099`
+- Arrêté du 15 septembre 1972 relatif à la date d'entrée en application de certaines dispositions de l'article R. 26-1 du code de la route — `JORFTEXT000000308200`
+- Arrêté du 15 septembre 1972 établissant le modèle des cartes professionnelles, de la déclaration d'activité et de l'attestation prévues par le décret n° 72-678 du 20 juillet 1972 fixant les conditions d'application de la loi n° 70-9 du 2 janvier 1970 réglementant les conditions d'exercice des activités relatives à certaines opérations portant sur les immeubles et les fonds de commerce — `JORFTEXT000000450867`
+- Arrêté du 27 septembre 1972 fixant la technique de la recherche et du dosage d'alcool dans le sang prévus par les articles R. 25 et R. 26 du code des débits de boissons et des mesures contre l'alcoolisme. — `JORFTEXT000000309937`
+- Arrêté du 2 octobre 1972 instituant un brevet professionnel des professions immobilières — `JORFTEXT000000670023`
+- Arrêté du 2 octobre 1972 relatif à l'utilisation en agriculture de substances vénéneuses. — `JORFTEXT000000484026`
+- Arrêté du 16 octobre 1972 relatif au dossier justificatif à produire à l'appui d'une demande de création ou d'extension d'un établissement sanitaire privé comportant des moyens d'hospitalisation. — `JORFTEXT000000484018`
+- Arrêté du 18 octobre 1972 relatif à la situation des agents des personnels d'exécution des établissements d'hospitalisation de soins ou de cure publics nommés dans les emplois de ces établissements correspondant aux emplois des administrations de l'Etat classés dans la catégorie B. — `JORFTEXT000000308689`
+- Arrêté du 20 octobre 1972 fixant la périodicité des vérifications des installations électriques — `JORFTEXT000000854135`
+- Arrêté du 31 octobre 1972 fixant les modalités des concours ouvrant l'accès à divers emplois des établissements d'hospitalisation, de soins ou de cure publics. Adjoint des cadres hospitaliers — `JORFTEXT000000487884`
+- Arrêté du 2 novembre 1972 fixant les modalités des concours ouvrant l'accès à divers emplois des établissements d'hospitalisation, de soins ou de cure publics. Commis — `JORFTEXT000000487885`
+- Arrêté du 17 novembre 1972 fixant la composition des catégories professionnelles des chambres de commerce et d'industrie — `LEGITEXT000006071385`
+- Arrêté du 24 novembre 1972 relatif aux modalités d'attribution et taux de l'indemnité forfaitaire susceptible d'être allouée aux agents des établissements d'hospitalisation, de soins ou de cure publics appelés à effectuer des déplacements nécessités par le service à l'intérieur de la commune de résidence fonctionnelle. — `JORFTEXT000000488378`
+- Arrêté du 7 décembre 1972 relatif à l'homologation des avertisseurs sonores et des automobiles en ce qui concerne leur signalisation sonore conformément aux dispositions du règlement n° 28 annexé à l'accord de Genève du 20 mars 1958. — `LEGITEXT000006074533`
+- Arrêté du 14 décembre 1972 relatif aux conditions d'avancement de grade à l'emploi de chef d'équipe des travaux de voirie communaux. — `JORFTEXT000000311364`
+- Arrêté du 14 décembre 1972 relatif aux modalités d'organisation de la sélection professionnelle en vue de l'accès à l'emploi de chef de garage des services municipaux. — `JORFTEXT000000857089`
+- Arrêté du 18 décembre 1972 portant interdiction de la pêche sur les rivières et canaux du domaine public. — `LEGITEXT000006074591`
+- Arrêté du 20 décembre 1972 relatif aux conditions d'aptitude physique pour l'accès aux emplois d'officier de port et d'officier de port adjoint — `JORFTEXT000000856840`
+- Arrêté du 28 décembre 1972 RELATIF AUX COMMISSIONS CONSULTATIVES PROFESSIONNELLES. — `JORFTEXT000000857354`
+- Arrêté du 28 décembre 1972 fixant la liste des diplômes pris en considération pour la justification de l'aptitude professionnelle en vue de la délivrance des cartes professionnelles instituées par l'article 3 (alinéa 1er) de la loi n° 70-9 du 2 janvier 1970 et prévues par l'article 1er du décret n° 72-678 du 20 juillet 1972 — `LEGITEXT000005625402`
+- Arrêté du 28 décembre 1972 fixant les modalités de la publicité des offres de vente du fonds de commerce et des entreprises artisanales appartenant à des personnes qui sollicitent le bénéfice de l'aide aux commerçants et artisans âgés — `JORFTEXT000000856843`
+- Arrêté du 28 décembre 1972 relatif aux méthodes officielles de mesure, dans les végétaux de la radioactivité gamma du strontium 90 et de la radioactivité bêta du potassium 40 — `JORFTEXT000000854404`
+
+## 1973
+
+- Arrêté du 11 janvier 1973 portant création et organisation de la commission des marchés de la Régie autonome des transports parisiens — `JORFTEXT000000489601`
+- Arrêté du 15 janvier 1973 portant application de l'article 12 du décret n° 70-1049 du 13 novembre 1970 relatif à la déconcentration du contrôle financier sur les dépenses de l'Etat effectuées au plan local. — `JORFTEXT000000673031`
+- Arrêté du 6 février 1973 relatif à la méthode d'analyse des hydrocarbures légers soumis aux dispositions du décret du 14 juin 1969 relatif à l'interdiction d'emploi du benzène comme dissolvant. — `JORFTEXT000000854162`
+- Arrêté du 8 février 1973 relatif aux formalités à accomplir dans le trafic voyageur pour l'application de l'exonération des taxes sur le chiffre d'affaires relative aux marchandises exportées. — `LEGITEXT000006069765`
+- Arrêté du 12 février 1973 relatif à la liste des substances dont l'emploi est autorisé pour le raffinage et la transformation des corps gras alimentaires — `JORFTEXT000000670283`
+- Arrêté du 13 février 1973 fixant les modalités de perception de la taxe parafiscale instituée en vue d'atténuer les nuisances subies par les riverains des aérodromes d'Orly et de Roissy-en-France. — `JORFTEXT000000670789`
+- Arrêté du 14 février 1973 portant institution d'une prime pour la découverte d'écueils dangereux pour la navigation dans les eaux territoriales françaises — `JORFTEXT000035982586`
+- Arrêté du 15 février 1973 relatif aux perspectives de population retenues pour l'élaboration de la carte sanitaire. — `JORFTEXT000000671028`
+- Arrêté du 5 mars 1973 relatif à l'attribution des points aux ressortissants de l'I.R.C.A.N.T.E.C.. — `LEGITEXT000006070468`
+- Arrêté du 6 mars 1973 HOMOLOGATION D'UN ADDITIF AU REGLEMENT GENERAL DE LA COMPAGNIE DES AGENTS DE CHANGE — `JORFTEXT000000675164`
+- Arrêté du 6 mars 1973 relatif au classement et à l'échelonnement indiciaires des personnels des services techniques des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000488382`
+- Arrêté du 8 mars 1973 portant application de l'article 7 du décret n° 73-219 du 23 Février 1973 fixant les modalités de déclaration et de contrôle des installations de prélèvements d'eaux souterraines — `JORFTEXT000000856156`
+- Arrêté du 9 mars 1973 du 9 mars 1973 relatif aux modalités de désignation des membres élus du conseil d'administration du centre de formation des personnels communaux. — `JORFTEXT000000855912`
+- Arrêté du 9 mars 1973 portant création d'un comité d'histoire de la sécurité sociale — `JORFTEXT000000834147`
+- Arrêté du 13 mars 1973 pris pour l'application du décret n° 73-293 du 13 mars 1973 relatif aux modalités d'accès à la promotion sociale des agents visés à l'alinéa 2 de l'article 508-1 du code de l'administration communale \*devenu les articles L. 412-41 et L. 412-44 du code des communes\*. — `JORFTEXT000000856144`
+- Arrêté du 13 mars 1973 relatif aux indemnités susceptibles d'être allouées aux agents communaux autorisés à exercer une fonction à mi-temps. — `JORFTEXT000000856150`
+- Arrêté du 13 mars 1973 relatif aux modalités d'application du régime de travail à mi-temps des agents des communes et établissements publics communaux et intercommunaux. — `JORFTEXT000000488367`
+- Arrêté du 13 mars 1973 relatif aux modalités d'inscription au titre de la promotion sociale sur les listes d'aptitudes aux emplois visés à l'article 504 du Code de l'administration communale \*devenu les articles L. 412-19 à L. 412-21 du Code des communes\*. — `JORFTEXT000000856143`
+- Arrêté du 19 mars 1973 relatif aux poêles métalliques à combustible liquide — `LEGITEXT000006074555`
+- Arrêté du 20 mars 1973 fixant la liste des spécialités médicales et des spécialités chirurgicales mentionnées aux articles 1er et 3 du décret n° 72-1079 du 6 décembre 1972 relatif à la commission médicale consultative des établissements d'hospitalisation publics. — `LEGITEXT000006073098`
+- Arrêté du 23 mars 1973 relatif aux conditions de classement des stations de sports d'hiver et d'alpinisme. — `JORFTEXT000000288847`
+- Arrêté du 26 mars 1973 relatif à la liste prévue par l'article D. 15 du code des pensions civiles et militaires de retraite — `JORFTEXT000000834894`
+- Arrêté du 27 mars 1973 fixant les règles de répartition du produit de la taxe parafiscale instituée en vue d'atténuer les nuisances subies par les riverains des aérodromes d'Orly et de Roissy-en-France, limites et conditions dans lesquelles peuvent être effectuées les dépenses. — `JORFTEXT000000638092`
+- Arrêté du 27 mars 1973 portant création d'un comité consultatif de l'informatique médicale. — `JORFTEXT000000638655`
+- Arrêté du 27 mars 1973 relatif à la création d'une section du fonds commun de garantie des caisses régionales de crédit agricole mutuel — `JORFTEXT000000288119`
+- Arrêté du 27 mars 1973 relatif à la prohibition de l'importation sur le territoire français de tous ruminants et porcins vivants ainsi que de divers produits — `JORFTEXT000000638316`
+- Arrêté du 27 mars 1973 relatif à la teneur dans les aliments de substances résiduaires. — `JORFTEXT000000638888`
+- Arrêté du 26 avril 1973 relatif aux modalités des demandes d'agrément des entreprises de transports sanitaires. — `JORFTEXT000000643282`
+- Arrêté du 26 avril 1973 relatif à l'inspection des véhicules et aéronefs utilisés par les entreprises agréées de transports sanitaires. — `JORFTEXT000000285759`
+- Arrêté du 27 avril 1973 RELATIF AUX DISPOSITIONS RELATIVES A L'INSPECTION DE L'APPRENTISSAGE. — `JORFTEXT000000454987`
+- Arrêté du 10 mai 1973 relatif aux modalités des concours et examens d'aptitude ouverts pour le recrutement des dessinateurs dans les établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000453689`
+- Arrêté du 11 mai 1973 fixant la liste des diplômes permettant l'accès à la profession d'expert-comptable en application de l'article 2 du décret n° 70-147 du 19 février 1970 — `JORFTEXT000000643810`
+- Arrêté du 24 mai 1973 relatif à l'interdiction d'emploi en agriculture de substances vénéneuses. — `JORFTEXT000000643302`
+- Arrêté du 25 mai 1973 fixant les conditions de recrutement, de nomination et de promotion de certains personnels des établissements relevant des services départementaux de l'aide sociale à l'enfance — `JORFTEXT000000644029`
+- Arrêté du 26 mai 1973 relatif à la rémunération des greffiers des tribunaux de commerce pour l'établissement des listes électorales pour l'élection des délégués consulaires, des membres des chambres de commerce et des membres des tribunaux de commerce. — `JORFTEXT000000286243`
+- Arrêté du 29 mai 1973 relatif au règlement départemental fixant les obligations de service des médecins pneumophtisiologues hospitaliers participant au service public de lutte contre la tuberculose. — `JORFTEXT000000676378`
+- Arrêté du 14 juin 1973 relatif au régime des rémunérations pour travaux supplémentaires, travaux de nuit et des dimanches et jours fériés accomplis par les agents des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000311149`
+- Arrêté du 18 juin 1973 instituant un régime spécial d'autorisation administrative des coupes de bois en forêt privée — `JORFTEXT000000672557`
+- Arrêté du 29 juin 1973 définissant les modalités d'application, aux opérations d'investissement, du décret 73-207 du 28 février 1973 relatif aux conditions de rémunération des missions d'ingénierie et d'architecture remplies pour le compte des collectivités publiques par des prestataires de droit privé — `JORFTEXT000000310894`
+- Arrêté du 2 juillet 1973 RELATIF AUX COMMISSIONS PROFESSIONNELLES CONSULTATIVES (APPLICATION DES DISPOSITIONS DU DECRET N. 72-607 DU 4 JUILLET 1972). — `JORFTEXT000000311631`
+- Arrêté du 5 juillet 1973 relatif aux teneurs en résidus de pesticides dans et sur les légumes — `JORFTEXT000000452966`
+- Arrêté du 10 juillet 1973 relatif aux périmètres prévus par le décret n° 60-1321 du 7 décembre 1960 pour la protection du littoral Corse. — `JORFTEXT000000665144`
+- Arrêté du 11 juillet 1973 fixant la valeur marchande en dessous de laquelle les véhicules mis en fourrière et déclarés par expert hors d'état de circuler seront envoyés à la destruction (application de l'article L. 25-3 code de la route). — `JORFTEXT000000486210`
+- Arrêté du 12 juillet 1973 RELATIF AUX ATTRIBUTIONS DES COMMISSIONS PROFESSIONNELLES CONSULTATIVES. — `JORFTEXT000000857619`
+- Arrêté du 12 juillet 1973 RELATIF AUX CONDITIONS D'ORGANISATION ET DE FONCTIONNEMENT DES SOUS-COMMISSIONS DE LA FORMATION PROFESSIONNELLE DES ADULTES. — `JORFTEXT000000853436`
+- Arrêté du 17 juillet 1973 relatif aux réservoirs enterrés dans lesquels sont emmagasinés des liquides inflammables — `JORFTEXT000000665634`
+- Arrêté du 23 juillet 1973 fixant les dispositions générales et transitoires relatives aux agents communaux affectés au traitement de l'information \*informatique\*. — `JORFTEXT000000486904`
+- Arrêté du 23 juillet 1973 fixant les examens prévus en vue de la nomination, par mesures transitoires, à certains emplois communaux, des personnels affectés au traitement de l'information \*informatique\*. — `LEGITEXT000006070350`
+- Arrêté du 23 juillet 1973 relatif à la qualification des agents communaux affectés au traitement de l'information. — `LEGITEXT000006070349`
+- Arrêté du 25 juillet 1973 relatif aux sous-commissions paritaires des agences locales de l'institution mentionnée à l'article L. 5312-1 du code du travail — `JORFTEXT000000308477`
+- Arrêté du 26 juillet 1973 RELATIF A L'INSPECTION DE L'APPRENTISSAGE. — `JORFTEXT000000854178`
+- Arrêté du 8 août 1973 portant homologation du règlement général de la compagnie des agents de change — `JORFTEXT000000854663`
+- Arrêté du 10 août 1973 portant création de la réserve naturelle dite "de la Grande Sassière" (Savoie) — `JORFTEXT000000491292`
+- Arrêté du 17 septembre 1973 concernant les commissions prévues par l'article L. 356 du code de la santé publique, complété par l'article 1er-II de la loi n° 72-661 du 13 juillet 1972. — `JORFTEXT000000452227`
+- Arrêté du 26 septembre 1973 portant création de la réserve naturelle dite Tourbière de Mathon, à Lessay (Manche) — `JORFTEXT000000833918`
+- Arrêté du 26 septembre 1973 relatif aux conditions d'accès à certains emplois des communes et des établissements publics communaux (adjoint technique) — `JORFTEXT000000449779`
+- Arrêté du 26 septembre 1973 relatif aux conditions d'accès à certains emplois des communes et des établissements publics communaux. — `JORFTEXT000000449778`
+- Arrêté du 26 septembre 1973 relatif aux conditions d'accès à certains emplois des communes et des établissements publics communaux. — `LEGITEXT000006070362`
+- Arrêté du 27 septembre 1973 relatif aux conditions d'avancement des adjoints techniques aux emplois de chef de section et de chef de section principal des services techniques principaux. — `JORFTEXT000000834417`
+- Arrêté du 28 septembre 1973 relatif au régime d'assurances sociales des étudiants. — `JORFTEXT000000453203`
+- Arrêté du 1 octobre 1973 relatif à l'organisation des concours de recrutement pour certaines catégories de personnel communal. — `LEGITEXT000006070354`
+- Arrêté du 4 octobre 1973 relatif à l'application de l'article R. 26-1 du code de la route — `JORFTEXT000000288646`
+- Arrêté du 17 octobre 1973 portant application du décret n° 72-1120 du 14 décembre 1972 relatif au contrôle et à l'attestation de la conformité des installations électriques intérieures aux règlements et normes de sécurité en vigueur — `JORFTEXT000000453474`
+- Arrêté du 30 octobre 1973 relatif aux agents antioxygène pouvant être employés dans les denrées destinées à l'alimentation humaine — `JORFTEXT000000449969`
+- Arrêté du 2 novembre 1973 relatif au classement et à l'échelonnement indiciaires des adjoints des cadres hospitaliers des établissements d'hospitalisation, de soins ou de cure publics. — `LEGITEXT000006072941`
+- Arrêté du 13 novembre 1973 portant homologation des modifications apportées au statut du personnel administratif de l'assemblée permanente des chambres de commerce et d'industrie, des chambres régionales de commerce et d'industrie et des chambres de commerce et d'industrie — `JORFTEXT000000282614`
+- Arrêté du 16 novembre 1973 relatif à la liste des marchandises préemballées en vue de la vente au détail et destinées à l'alimentation de l'homme, qui sont dispensées de porter l'indication des composants et des produits d'addition. — `JORFTEXT000000834912`
+- Arrêté du 29 novembre 1973 relatif au classement et à l'échelonnement indiciaires de certains personnels des services de pharmacie, de laboratoire et d'électroradiologie dans les établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000638215`
+- Arrêté du 10 décembre 1973 relatif aux conditions sanitaires auxquelles doivent satisfaire les animaux des espèces bovine, ovine, caprine et porcine ainsi que les solipèdes domestiques avant leur abattage en vue de l'exportation vers certains Etats membres de la Communauté économique européenne — `JORFTEXT000000285855`
+- Arrêté du 19 décembre 1973 fixant la liste des emploi communaux dont la vacance est déclarée à la bourse de l'emploi prévue à l'article L412-27 du code des communes. — `JORFTEXT000000643359`
+- Arrêté du 20 décembre 1973 relatif aux conditions sanitaires des terrains de camping et de caravanning — `JORFTEXT000000831414`
+
+## 1974
+
+- Arrêté du 3 janvier 1974 relatif à l'indemnité spéciale de fonctions des agents de la police municipale. — `JORFTEXT000000288401`
+- Arrêté du 7 janvier 1974 instituant un comité des études préparatoires au certificat de capacité d'ambulancier. — `JORFTEXT000000452984`
+- Arrêté du 18 janvier 1974 relatif à l'attribution aux laborantins et manipulateurs d'électroradiologie municipaux d'une bonification d'ancienneté au titre de services professionnels antérieurs à leur entrée dans un service public. — `LEGITEXT000006070402`
+- Arrêté du 28 janvier 1974 relatif à la réglementation des pouponnières — `JORFTEXT000000641420`
+- Arrêté du 31 janvier 1974 RELATIF A LA DELIVRANCE D'UN DIPLOME D'INGENIEUR AU TITRE DE LA FORMATION CONTINUE. — `JORFTEXT000000486195`
+- Arrêté du 31 janvier 1974 portant fixation à titre transitoire des dispositions applicables à l'action sociale des caisses d'assurance vieillesse des travailleurs non salariés des professions artisanales, industrielles et commerciales. — `JORFTEXT000000853446`
+- Arrêté du 1 février 1974 relatif à la désignation des préfets chargés des pouvoirs de police sur certains aérodromes — `JORFTEXT000000641015`
+- Arrêté du 13 février 1974 relatif aux fonctions de directeur de parc naturel régional — `JORFTEXT000000671296`
+- Arrêté du 20 février 1974 fixant la liste des titres ouvrant droit, à titre transitoire, à l'obtention du diplôme d'Etat d'ambulancier par équivalence. — `JORFTEXT000000489140`
+- Arrêté du 20 février 1974 relatif à l'obtention du diplôme d'Etat d'ambulancier par les sages-femmes et infirmiers ou infirmières diplômés. — `JORFTEXT000000310904`
+- Arrêté du 22 février 1974 relatif aux caractéristiques techniques et aux prix des logements bénéficiant de primes à la construction convertibles en bonifications d'intérêt — `JORFTEXT000000311393`
+- Arrêté du 25 février 1974 relatif aux montants et aux caractéristiques des prêts à la construction de logements primés — `JORFTEXT000000493159`
+- Arrêté du 25 février 1974 relatif à la composition et au fonctionnement des comités techniques nationaux et des comités techniques régionaux — `JORFTEXT000000489636`
+- Arrêté du 26 février 1974 portant création d'une zone de protection spéciale dans le département du Nord et extension de l'obligation de la tenue d'un livret de chaufferie — `LEGITEXT000006074339`
+- Arrêté du 26 février 1974 portant création de commissions administratives paritaires (divers personnels des services déconcentrés) DOUBLON (VOIR 2E ARRETE) — `JORFTEXT000000676367`
+- Arrêté du 26 février 1974 portant création de commissions administratives paritaires (divers personnels des services déconcentrés). — `JORFTEXT000000311641`
+- Arrêté du 26 février 1974 relatif à la construction du circuit primaire principal des chaudières nucléaires à eau — `JORFTEXT000000311388`
+- Arrêté du 26 février 1974 relatif à la construction du circuit primaire principal des chaudières nucléaires à eau. — `LEGITEXT000006069384`
+- Arrêté du 26 février 1974 relatif à la construction et aux conditions de location des logements-foyers réalisés avec le bénéfice des primes convertibles en bonifications d'intérêt et de prêts spéciaux. — `LEGITEXT000006074124`
+- Arrêté du 20 mars 1974 portant modification des arrêtés du 26 septembre 1973 relatifs aux conditions d'accès aux emplois de rédacteur, d'adjoint technique, d'ingénieur subdivisionnaire, de commis et de sténodactylographe des communes et des établissements publics communaux. — `LEGITEXT000006070366`
+- Arrêté du 5 avril 1974 relatif au remboursement au titre de l'assurance maladie des travailleurs non-salariés des professions non-agricoles des honoraires de surveillance médicale des cures thermales et des frais de traitement dans les établissements thermaux. — `JORFTEXT000000308734`
+- Arrêté du 10 avril 1974 relatif aux modalités des concours organisés en vue de l'inscription sur la liste d'aptitude aux fonctions de pharmacien résident. — `JORFTEXT000000665663`
+- Arrêté du 10 avril 1974 relatif à l'isolation thermique et au réglage automatique des installations de chauffage dans les bâtiments d'habitation. — `JORFTEXT000000853955`
+- Arrêté du 17 avril 1974 relatif à l'application du décret n° 70-559 du 23 juin 1970 en ce qui concerne les fromages préemballés bénéficiant d'une appellation d'origine — `JORFTEXT000000286293`
+- Arrêté du 24 avril 1974 RELATIF AU FONCTIONNEMENT FINANCIER ET COMPTABLE DE L'AGENCE NATIONALE POUR LE DEVELOPPEMENT DE L'EDUCATION PERMANENTE. — `JORFTEXT000000642224`
+- Arrêté du 29 avril 1974 fixant les conditions d'élection des membres de la commission nationale prévue à l'article 7 du décret précité. — `JORFTEXT000000289133`
+- Arrêté du 2 mai 1974 portant liste et règlement des certificats d'études supérieures de chirurgie dentaire. — `JORFTEXT000000453246`
+- Arrêté du 7 mai 1974 relatif à la propreté des plages et zones littorales fréquentées par le public — `LEGITEXT000006074362`
+- Arrêté du 14 mai 1974 portant institution d'un centre national de l'équipement hospitalier. — `LEGITEXT000006073145`
+- Arrêté du 16 mai 1974 relatif au classement et à l'échelonnement indiciaires des préparateurs en pharmacie (cadre permanent) et techniciens de laboratoire des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000642207`
+- Arrêté du 17 mai 1974 PORTANT ASSIMILATION A DES PERIODES D'ACTIVITE SALARIEE DE PERIODES DURANT LESQUELLES LES SALARIES FRANCAIS VISES PAR LA LOI N° 65-555 DU 10 JUILLET 1965 SE SONT TROUVES EMPECHES D'EXERCER UNE ACTIVITE SALARIEE. — `LEGITEXT000006073447`
+- Arrêté du 17 mai 1974 relatif à la composition et aux modalités de fonctionnement des commissions paritaires régionales et de la commission paritaire nationale prévues par le décret n° 73-183 du 22 février 1973 relatif aux conditions d'homologation des conventions et tarifs applicables en cas d'hospitalisation des assurés sociaux dans les établissements privés mentionnés à l'article L. 275 du code de la sécurite sociale. — `JORFTEXT000000640030`
+- Arrêté du 22 mai 1974 fixant les modalités d'établissement de la liste en vue de l'accès des géomètres de l'Institut national de l'information géographique et forestière au grade d'ingénieur des sciences géographiques et du numérique de l'Institut national de l'information géographique et forestière — `JORFTEXT000000831959`
+- Arrêté du 24 mai 1974 relatif au classement et à l'échelonnement indiciaires des chefs de bureau des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000831176`
+- Arrêté du 17 juin 1974 concernant les conditions d'agrément des organismes habilités à procéder aux examens ayant pour objet la surveillance de l'hygiène des ateliers et la protection des ouvriers contre l'ensemble des nuisances et contre les risques d'accidents. — `JORFTEXT000000831681`
+- Arrêté du 20 juin 1974 relatif à l'organisation des concours spéciaux internes pour le recrutement de commis destinés à exercer les fonctions de moniteur de dactylocodage. — `JORFTEXT000000455213`
+- Arrêté du 20 juin 1974 relatif à l'organisation des concours spéciaux pour le recrutement de commis destinés à exercer les fonctions d'opérateur dans les ateliers mécanographiques communaux — `JORFTEXT000000828054`
+- Arrêté du 3 juillet 1974 relatif aux avertisseurs sonores spéciaux des véhicules équipés des feux spéciaux de catégorie B prévus à l'article R. 313-27 du code de la route — `JORFTEXT000000856180`
+- Arrêté du 25 juillet 1974 relatif aux mesures de sécurité dans les huileries procédant à l'extraction par l'essence. — `JORFTEXT000000857147`
+- Arrêté du 26 juillet 1974 portant fixation de certaines modalités d'application du décret n° 67-78 du 27 janvier 1967 modifié et du décret n° 68-1021 du 24 novembre 1968 modifié relatives aux investissements directs à l'étranger, aux investissements directs en France et aux emprunts contractés par les résidents à l'étranger ou en monnaie étrangère auprès de résidents — `JORFTEXT000000857154`
+- Arrêté du 30 juillet 1974 relatif à la composition et aux modalités de fonctionnement de la commission nationale paritaire prévue par l'article L. 27 \*L. 211-4 nouveau\* du code de la sécurité sociale. — `JORFTEXT000000311164`
+- Arrêté du 6 août 1974 fixant la méthode officielle de détermination de la radioactivité bêta totale des végétaux. — `JORFTEXT000000311417`
+- Arrêté du 21 août 1974 relatif au diplôme d'expertise comptable — `JORFTEXT000000672311`
+- Arrêté du 22 août 1974 RELATIF AU MODELE DU COMPTE RENDU STATISTIQUE ET FINANCIER AUQUEL SONT TENUS LES FONDS D'ASSURANCE FORMATION \*FAF\*. — `JORFTEXT000000489665`
+- Arrêté du 27 août 1974 fixant les modalités d'application du décret n° 72-154 du 24 février 1972 relatif aux congés en cas de maladie, de maternité et d'accidents du travail dont peuvent bénéficier certains personnels ouvriers de l'Etat mensualisés, affiliés à un régime spécial de retraite. — `JORFTEXT000000308040`
+- Arrêté du 27 septembre 1974 portant définition des tables déterminant les modalités et la durée de la décompression correspondant aux différentes pressions relatives, au plus égales à 2,8 bars, pour les travaux dans l'air comprimé. — `JORFTEXT000000309013`
+- Arrêté du 30 septembre 1974 relatif aux conditions, modalités de qualification des scaphandriers et conditions de leur formation professionnelle. — `JORFTEXT000000857151`
+- Arrêté du 1 octobre 1974 concernant les termes des recommandations aux médecins exerçant la surveillance médicale prévue par le décret n° 74-657 du 9 juillet 1974 relatif aux mesures particulières de protection et de salubrité applicables dans les chantiers de travaux dans l'air comprimé. — `JORFTEXT000000486954`
+- Arrêté du 1 octobre 1974 fixant les conditions auxquelles doivent satisfaire les caissons de recompression ainsi que leurs modalités d'utilisation. — `JORFTEXT000000857152`
+- Arrêté du 2 octobre 1974 relatif aux conditions auxquelles doivent satisfaire les vêtements mis à la disposition des scaphandriers. — `JORFTEXT000000488415`
+- Arrêté du 3 octobre 1974 définissant les tables de plongée applicables dans les chantiers ou établissements dans lesquels des travaux sont exécutés par des scaphandriers sous des pressions supérieures à la pression atmosphérique. — `JORFTEXT000000488416`
+- Arrêté du 5 octobre 1974 fixant les modèles de carte individuelle de sécurité et de livret de plongée — `JORFTEXT000000857153`
+- Arrêté du 8 octobre 1974 portant régime de rémunération des actions de formation organisées à l'initiative de l'administration en vue de la formation professionnelle continue des fonctionnaires — `JORFTEXT000000854961`
+- Arrêté du 8 octobre 1974 portant régime de rémunération des fonctionnaires appelés à dispenser ou à suivre des cours de préparation aux concours administratifs. — `JORFTEXT000000854962`
+- Arrêté du 8 novembre 1974 relatif aux caractéristiques et au type de la pièce de 10 F en alliage de métaux communs — `JORFTEXT000000487917`
+- Arrêté du 8 novembre 1974 relatif aux caractéristiques et au type de la pièce de 50 F — `JORFTEXT000000310475`
+- Arrêté du 20 novembre 1974 relatif à la nomination du président du comité d'homologation des produits antiparasitaires à usage agricole et des produits assimilés. — `LEGITEXT000006074691`
+- Arrêté du 21 novembre 1974 fixant la liste des titres, diplômes ou qualifications ouvrant accès aux concours sur épreuves pour le recrutement des manipulateurs d'électroradiologie et à l'échelon exceptionnel de l'emploi de manipulateur d'électroradiologie dans les établissements relevant du Livre IX du code de la santé publique. — `JORFTEXT000000311183`
+- Arrêté du 30 novembre 1974 fixant certaines dispositions particulières en faveur des inspecteurs de salubrité communaux. — `JORFTEXT000000487679`
+- Arrêté du 30 novembre 1974 relatif à l'organisation par le centre de formation des personnels communaux d'un stage et d'un examen professionnel à l'intention de certains inspecteurs et inspecteurs principaux de salubrité communaux. — `JORFTEXT000000856463`
+- Arrêté du 4 décembre 1974 relatif à l'homologation et l'annulation de normes — `JORFTEXT000000311425`
+- Arrêté du 17 décembre 1974 fixant les conditions de délivrance et d'emploi en agriculture du paraquat. — `JORFTEXT000000856708`
+
+## 1975
+
+- Arrêté du 9 janvier 1975 fixant les conditions d'application du décret 75-45 du 9 janvier 1975 modifiant le décret n° 73-292 du 13 mars 1973 relatif aux modalités d'inscription sur les listes d'aptitudes à certains emplois communaux. — `JORFTEXT000000310248`
+- Arrêté du 14 janvier 1975 RELATIF A L'ASSIETTE DES COTISATIONS DE SECURITE SOCIALE DUES POUR LE PERSONNEL DES HOTELS, CAFES ET RESTAURANTS. — `JORFTEXT000000309505`
+- Arrêté du 16 janvier 1975 relatif aux émissions de gaz polluants par les moteurs à essence des véhicules — `JORFTEXT000000488679`
+- Arrêté du 16 janvier 1975 relatif à l'échelonnement indiciaire applicable à certains personnels relevant des services départementaux de l'aide sociale à l'enfance — `JORFTEXT000000671520`
+- Arrêté du 17 janvier 1975 relatif au modèle et au dossier à produire à l'appui d'une demande de concession de service public hospitalier. — `JORFTEXT000000665954`
+- Arrêté du 24 janvier 1975 fixant le taux des cotisations de sécurité sociale et d'allocations familiales dues au titre de l'emploi des artistes du spectacle. — `JORFTEXT000000310494`
+- Arrêté du 3 février 1975 FIXANT LE TAUX DES COTISATIONS DE SECURITE SOCIALE ET D'ALLOCATIONS FAMILIALES DUES AU TITRE DE L'EMPLOI A TEMPS PARTIEL DES MEMBRES DES PROFESSIONS MEDICALES. — `JORFTEXT000000671583`
+- Arrêté du 5 février 1975 relatif aux opérations d'accession à la propriété dans le cadre de la législation sur les habitations à loyer modéré. — `JORFTEXT000000672336`
+- Arrêté du 24 février 1975 relatif aux conditions à remplir pour pêcher à la ligne en période de fermeture générale dans les lacs de retenue hydro-électrique et les lacs de retenue de barrage de la 2ème catégorie. — `LEGITEXT000006074603`
+- Arrêté du 19 mars 1975 relatif au régime de retraite complémentaire des agents non titulaires de l'Etat et des collectivités publiques (I.R.C.A.N.T.E.C.). — `JORFTEXT000000308564`
+- Arrêté du 11 avril 1975 relatif au classement et à l'échelonnement indiciaire des grades et emplois des personnels des établissements d'hospitalisation publics visés par le décret n° 75-245 du 11 avril 1975. — `JORFTEXT000000851244`
+- Arrêté du 14 avril 1975 relatif au contrôle au point fixe du niveau sonore des véhicules automobiles. — `JORFTEXT000000833915`
+- Arrêté du 15 avril 1975 portant fixation des taux et des majorations de l'indemnité horaire spéciale instituée en faveur des fonctionnaires de l'Etat affectés dans les centres de traitement automatisé de l' information — `JORFTEXT000000452760`
+- Arrêté du 17 avril 1975 fixant une méthode d'analyse de l'oxyde de carbone et du benzène dans l'air. — `JORFTEXT000000288181`
+- Arrêté du 18 avril 1975 fixant une méthode d'analyse de l'oxyde de carbone et du benzène dans l'air. — `JORFTEXT000000643377`
+- Arrêté du 23 avril 1975 relatif à l'attribution d'une prime spéciale de sujétion et d'une prime forfaitaire aux aides-soignants. — `JORFTEXT000000455445`
+- Arrêté du 23 avril 1975 relatif à l'attribution d'une prime spécifique à certains agents — `JORFTEXT000000288177`
+- Arrêté du 24 avril 1975 portant création de la réserve naturelle zoologique et botanique de Camargue dite "réserve nationale de Camargue" — `JORFTEXT000000643632`
+- Arrêté du 13 mai 1975 fixant les titres de séjour et les documents prévus par le décret n° 75-354 du 13 mai 1975 déterminant les conditions d'application aux femmes étrangères de la loi du 17 janvier 1975 relative à l'interruption volontaire de la grossesse. — `JORFTEXT000000288648`
+- Arrêté du 13 mai 1975 relatif au dossier-guide prévu par l'article L. 162-3 du code de la santé publique. — `JORFTEXT000000452754`
+- Arrêté du 13 mai 1975 relatif aux conditions dans lesquelles certains déversements, jets et dépôts de nocivité négligeable sont exemptés de l'autorisation prévue par le décret n. 73-218 du 23 Février 1973 portant application des articles 2 et 6 (1.) de la loi n. 64-1245 du 16 décembre 1964 — `JORFTEXT000000833914`
+- Arrêté du 14 mai 1975 fixant le statut des associations de chasse appelées à bénéficier de locations amiables de lots de chasse sur le domaine public maritime et sur la partie des cours d'eau domaniaux située à l'aval de la limite de salure des eaux — `JORFTEXT000000288897`
+- Arrêté du 14 mai 1975 relatif à la protection contre les risques d'incendie et de panique dans les bâtiments civils de l'Etat relevant du ministère de l'éducation. — `JORFTEXT000000289386`
+- Arrêté du 14 mai 1975 relatif à la protection contre les risques d'incendie et de panique dans les établissements relevant du ministère de l'éducation appartenant à des collectivités locales (communes, groupements de communes, départements) et réalisés par elles. — `JORFTEXT000000289153`
+- Arrêté du 14 mai 1975 relatif à la protection contre les risques d'incendie et de panique dans les établissements relevant du ministère de l'éducation dont l'Etat est propriétaire ou dont la collectivité locale propriétaire a confié à l'Etat la direction et la responsabilité des travaux de construction ou d'aménagement. — `JORFTEXT000000834191`
+- Arrêté du 19 mai 1975 RELATIF AU CONTROLE DES ETABLISSEMENTS ET CENTRES DE PLACEMENT HEBERGEANT DES MINEURS A L'OCCASION DES VACANCES SCOLAIRES, DES CONGES PROFESSIONNELS ET DES LOISIRS. — `JORFTEXT000000637478`
+- Arrêté du 20 mai 1975 RELATIF A LA SECURITE DANS LES ETABLISSEMENTS ET CENTRES DE PLACEMENT HEBERGEANT DES MINEURS, A L'OCCASION DES VACANCES SCOLAIRES, DES CONGES PROFESSIONNELS ET DES LOISIRS, DANS LES CENTRES DE LOISIRS SANS HEBERGEMENT, DANS LES GROUPEMENTS SPORTIFS ET DE JEUNESSE. — `JORFTEXT000000289403`
+- Arrêté du 21 mai 1975 FIXANT LE REGIME DE REMUNERATION DES AGENTS TITULAIRES SUIVANT LES ACTIONS DE FORMATION PROFESSIONNELLE CONTINUE ORGANISEES A L'INITIATIVE DES COMMUNES, DES DEPARTEMENTS ET DE LEURS ETABLISSEMENTS PUBLICS ADMINISTRATIFS OU QUI SUIVENT DES COURS DE PREPARATION AUX CONCOURS ADMINISTRATIFS. — `JORFTEXT000000637930`
+- Arrêté du 29 mai 1975 DES DEPARTEMENTS OU DES ASSOCIATIONS COMMUNALES DE CHASSE AGREEES DOIVENT ETRE CREEES DANS TOUTES LES COMMUNES : HAUTES-ALPES — `JORFTEXT000000834689`
+- Arrêté du 16 juin 1975 Surfaces minima d'installation et coefficients d'équivalence en matière de cumuls d'exploitations ou de fonds agricoles dans les départements de France métropolitaine (application de l'art. 188-3 du Code rural)-VOSGES — `LEGITEXT000006070145`
+- Arrêté du 30 juin 1975 fixant les modalités de délivrance, de visa et de validation du permis de chasser et de procédure de versement à l'office national de la chasse des redevances cynégétiques lui revenant — `JORFTEXT000000641994`
+- Arrêté du 2 juillet 1975 FIXANT LE CREDIT MAXIMUM POUVANT ETRE CONSACRE PAR LES ETABLISSEMENTS, COLLECTIVITES ET SYNDICATS INTERHOSPITALIERS AU FINANCEMENT DES ACTIONS DE FORMATION EN FAVEUR DES PERSONNELS RELEVANT DU LIVRE IX DU CODE DE LA SANTE PUBLIQUE. — `JORFTEXT000000847898`
+- Arrêté du 2 juillet 1975 modifiant les conditions d'accès aux emplois de commis et de rédacteur des communes et des établissements publics communaux. — `JORFTEXT000000287717`
+- Arrêté du 8 juillet 1975 RELATIF AUX CONDITIONS D'ORGANISATION ET DE FONCTIONNEMENT DES COMMISSIONS DE LA FORMATION PROFESSIONNELLE DES ADULTES DES DEPARTEMENTS D'OUTRE-MER. — `LEGITEXT000006072318`
+- Arrêté du 8 juillet 1975 relatif aux conditions d'emploi des polychlorobiphényles et des polychloroterphéniles (PCB et PCT) — `JORFTEXT000000283379`
+- Arrêté du 10 juillet 1975 PORTANT CREATION D'UNE COMMISSION POUR LE DEVELOPPEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE ET DE L'EDUCATION PERMANENTE PAR LES MOYENS AUDIO-VISUELS. — `JORFTEXT000000642017`
+- Arrêté du 15 juillet 1975 FIXANT LES CONDITIONS DE VERSEMENT DES COTISATIONS DE SECURITE SOCIALE A UN SEUL ORGANISME POUR LES ENTREPRISES AYANT PLUSIEURS ETABLISSEMENTS — `JORFTEXT000000455204`
+- Arrêté du 18 juillet 1975 fixant la date d'application du décret n° 75-293 du 21 avril 1975 relatif à l'exploitation de la chasse sur le domaine public maritime et sur la partie des cours d'eau située à l'aval de la limite de salure des eaux — `JORFTEXT000000283381`
+- Arrêté du 18 juillet 1975 fixant la liste de produits industriels simples normalisés non soumis à l'homologation. — `JORFTEXT000000288426`
+- Arrêté du 18 juillet 1975 fixant les conditions de fonctionnement du conseil supérieur de l'enseignement de la conduite automobile et de l'organisation de la profession — `JORFTEXT000000835718`
+- Arrêté du 22 juillet 1975 relatif à l'homologation des microbilles destinées à la rétroréflexion des produits de marquage de chaussées. — `JORFTEXT000000288678`
+- Arrêté du 30 juillet 1975 RELATIF AU CONSEIL NATIONAL CONSULTATIF DES PERSONNES HANDICAPEES. — `JORFTEXT000000287713`
+- Arrêté du 30 juillet 1975 fixant la liste des espèces nuisibles en zone de chasse maritime — `JORFTEXT000000828906`
+- Arrêté du 31 juillet 1975 relatif aux indices de référence applicables pour le calcul des rémunérations des agents administratifs sur contrat de l'administration centrale et des services déconcentrés relevant du ministère de l'Education — `JORFTEXT000000831440`
+- Arrêté du 19 août 1975 instituant une indemnité pour travail du dimanche et des jours fériés en faveur des agents communaux. — `JORFTEXT000000288919`
+- Arrêté du 20 août 1975 INDEMNITES DES COMPTABLES DU TRESOR CHARGES DU CONTROLE DES CASINOS ET DE L'ENCAISSEMENT DE L'IMPOT PROGRESSIF SUR LES JEUX DANS CES ETABLISSEMENTS — `JORFTEXT000000452277`
+- Arrêté du 22 août 1975 relatif aux limites de superficie donnant droit à l'attribution préférentielle des exploitations agricoles — `JORFTEXT000000637721`
+- Arrêté du 28 août 1975 relatif aux denrées animales et d'origine animale altérables dont la date de péremption est dépassée — `JORFTEXT000000856937`
+- Arrêté du 1 septembre 1975 fixant les conditions d'application de l'article R. 40-2 du code de la route — `JORFTEXT000000289178`
+- Arrêté du 1 septembre 1975 relatif à l'emploi d'acide benzoïque, de benzoate de sodium et de benzoate de potassium comme conservateur dans certaines boissons — `JORFTEXT000000284337`
+- Arrêté du 1 septembre 1975 relatif à la définition, aux spécifications et conditions de commercialisation du L Glutamate monosodique à usage alimentaire — `JORFTEXT000000640453`
+- Arrêté du 8 septembre 1975 relatif à la construction, l'installation et la vérification des jaugeurs — `JORFTEXT000000640275`
+- Arrêté du 24 septembre 1975 relatif au dossier à produire par les établissements d'hospitalisation privés relevant des dispositions de l'article L. 176 du code de la santé publique. — `JORFTEXT000000284341`
+- Arrêté du 3 octobre 1975 portant application de l'article 6 du décret n° 75-903 du 3 octobre 1975 — `JORFTEXT000000453740`
+- Arrêté du 14 octobre 1975 relatif à l'attribution d'une prime spéciale de sujétion aux auxiliaires de puériculture des communes et des établissements publics communaux. — `JORFTEXT000000287973`
+- Arrêté du 14 octobre 1975 relatif à la situation des directrices de crèches, des puéricultrices diplômées d'Etat et des infirmières des communes et des établissements publics communaux et intercommunaux. — `LEGITEXT000006070380`
+- Arrêté du 15 octobre 1975 relatif au classement et à l'échelonnement indiciaire des grades et emplois du personnel de direction des établissements d'hospitalisation publics. — `JORFTEXT000000835457`
+- Arrêté du 22 octobre 1975 relatif à l'échelonnement indiciaire applicable à certains personnels des établissements relevant des services départementaux de l'aide sociale à l'enfance. — `JORFTEXT000000642467`
+- Arrêté du 3 novembre 1975 Modèle de convention prévue a l'article 5 du décret n° 75-911 du 6 octobre 1975 relatif aux centres de gestion agréés — `JORFTEXT000000642470`
+- Arrêté du 3 novembre 1975 relatif à la mesure de l’activité bêta des précipités d’oxalate obtenus à partir des végétaux — `JORFTEXT000000288448`
+- Arrêté du 4 novembre 1975 portant homologation des règlements particuliers de marchés réglementés de la bourse de commerce de Paris — `JORFTEXT000000831709`
+- Arrêté du 4 novembre 1975 portant homologation du règlement du marché international des cafés Robusta de Paris et du Havre — `JORFTEXT000000642462`
+- Arrêté du 4 novembre 1975 portant réglementation de l'utilisation de certains matériaux et produits dans les établissements recevant du public. — `JORFTEXT000000290159`
+- Arrêté du 4 novembre 1975 relatif à la limitation du niveau sonore des bruits aériens émis par les brise-béton ou les marteaux-piqueurs. — `JORFTEXT000000828294`
+- Arrêté du 6 novembre 1975 Surfaces minima d'installation et coefficients d'équivalence en matière de cumuls d'exploitations ou de fonds agricoles dans le département d'Indre-et-Loire (application de l'article 188-3 du code rural). — `JORFTEXT000000452531`
+- Arrêté du 19 novembre 1975 portant interdiction de maintien en service de presses à repasser de construction ancienne — `LEGITEXT000006069396`
+- Arrêté du 19 novembre 1975 relatif aux règles d'aménagement et d'exploitation des dépôts d'hydrocarbures des titulaires d'autorisations spéciales d'importation de produits pétroliers - Annexe. — `LEGITEXT000006074415`
+- Arrêté du 19 novembre 1975 relatif aux règles d'aménagement et d'exploitation des usines de traitement de pétrole brut, de ses dérivés et résidus — `JORFTEXT000000637521`
+- Arrêté du 21 novembre 1975 fixant les normes des casques utilisés par les conducteurs et les passagers des véhicules — `JORFTEXT000000828336`
+- Arrêté du 28 novembre 1975 relatif aux organismes agréés en application de l'article L. 162-4 du code de la santé publique. — `JORFTEXT000000671125`
+- Arrêté du 5 décembre 1975 fixant la composition du jury du concours sur titres prévu à l'article 4 du décret n° 75-245 du 11 avril 1975 relatif au recrutement et à l'avancement des infirmiers et infirmières généraux et des infirmiers et infirmières généraux adjoints des établissements d'hospitalisation publics. — `JORFTEXT000000833452`
+- Arrêté du 5 décembre 1975 fixant les modalités des concours sur épreuves pour l'accès à l'emploi d'infirmier ou infirmière général adjoint des établissements d'hospitalisation publics. — `JORFTEXT000000833451`
+- Arrêté du 6 décembre 1975 relatif aus surfaces minima d'installation et aux coefficients d'équivalence en matière de cumuls d'exploitation ou de fonds agricoles dans le département de l'Aisne — `JORFTEXT000000640469`
+- Arrêté du 10 décembre 1975 relatif à la limitation du niveau sonore des bruits aériens émis par les groupes électrogènes de puissance. — `JORFTEXT000000285337`
+- Arrêté du 22 décembre 1975 portant création de la Commission pour la formation et la protection du consommateur par les moyens audiovisuels — `JORFTEXT000000282648`
+- Arrêté du 29 décembre 1975 relatif à l'allocation susceptible d'être octroyée aux agents de la police municipale et rurale à qui est décernée la médaille d'honneur de la police française. — `JORFTEXT000000450750`
+- Arrêté du 30 décembre 1975 fixant la liste des diplômes prévus à l'article 6 du décret n° 75-1344 du 30 décembre 1975 relatif aux directeurs et directeurs adjoints de laboratoire d'analyses de biologie médicale — `JORFTEXT000000453284`
+- Arrêté du 30 décembre 1975 relatif aux conditions de fonctionnement et d'agrément des centres de formation au diplôme d'Etat de psychomotricien — `JORFTEXT000000453520`
+- Arrêté du 31 décembre 1975 RELATIF AU REGIME DES CONTRATS D'ETUDES PREVUS A L'ARTICLE 10 DU DECRET N° 73-563 DU 27 JUIN 1973 \*Code du travail R970-19\*. — `JORFTEXT000000642264`
+- Arrêté du 31 décembre 1975 relatif au calcul des cotisations arriérées prises en compte pour l'ouverture du droit et le calcul des pensions de vieillesse. — `LEGITEXT000006073966`
+
+## 1976
+
+- Arrêté du 9 janvier 1976 relatif aux conditions à remplir pour pêcher à la ligne en période d'interdiction générale dans les eaux de la 2ème catégorie. — `JORFTEXT000000450497`
+- Arrêté du 10 janvier 1976 pris en application du règlement sur la protection du personnel dans les mines et carrières qui mettent en oeuvre des courants électriques, annexé au décret n° 76-48 du 9 janvier 1976. — `JORFTEXT000000286553`
+- Arrêté du 26 janvier 1976 relatif à la Commission prévue à l'article 2 de la loi n° 74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoires. — `LEGITEXT000006073604`
+- Arrêté du 30 janvier 1976 portant interdiction d'installation et de maintien en service de certaines soupapes de sûreté — `JORFTEXT000000857926`
+- Arrêté du 11 février 1976 RELATIF AUX BAREMES DE REPARTITION DES DEPENSES EN VUE DES EXONERATIONS AU TITRE DE LA TAXE D'APPRENTISSAGE DANS LE SECTEUR PROFESSIONNEL DE L'ALIMENTATION. — `JORFTEXT000000488438`
+- Arrêté du 17 février 1976 relatif à l'interdiction d'emploi du chlorure de vinyle comme agent propulseur d'aérosols et à l'interdiction du commerce des aérosols en contenant — `JORFTEXT000000489198`
+- Arrêté du 26 février 1976 relatif aux dispositifs antipollution et aux dispositifs économiseurs de carburant destinés à être installés sur les véhicules en service — `JORFTEXT000000854501`
+- Arrêté du 27 février 1976 fixant la liste des établissements privés de soins ou d'assistances visés au 7° du I de l'article L. 71 du code électoral — `LEGITEXT000006071236`
+- Arrêté du 3 mars 1976 relatif aux règles techniques et de sécurité applicables au stockage et à l’utilisation de produits pétroliers dans les lieux non visés par la législation des établissements dangereux, insalubres ou incommodes et la réglementation des établissements recevant du public — `JORFTEXT000000308581`
+- Arrêté du 6 mars 1976 Surfaces minima d'installation et coefficients d'équivalence en matière de cumuls d'exploitations ou de fonds agricoles dans le département de la Corse-du-Sud (Application de l'article 188-3 du code rural). — `JORFTEXT000000854750`
+- Arrêté du 6 mars 1976 Surfaces minima d'installation et coefficients d'équivalence en matière de cumuls d'exploitations ou de fonds agricoles dans le département de la Haute-Corse (Application de l'article 188-3 du code rural). — `JORFTEXT000000665713`
+- Arrêté du 11 mars 1976 relatif à la déconcentration de la procédure d'agrément des terrains de camping et agrément des terrains aménagés pour le stationnement des caravanes — `JORFTEXT000000855001`
+- Arrêté du 18 mars 1976 fixant les modalités d'application, dans les départements de la Guadeloupe, de la Guyane française, de la Martinique et de la Réunion, de la législation relative à l'allocation aux vieux travailleurs salariés. — `JORFTEXT000000309458`
+- Arrêté du 25 mars 1976 relatif aux règles générales de fonctionnement du comité national des prix — `JORFTEXT000000854999`
+- Arrêté du 5 avril 1976 fixant la liste des sections et les conditions d'élection des membres de la Commission nationale consultative provisoire d'odontologie. — `LEGITEXT000006073120`
+- Arrêté du 14 avril 1976 fixant les caractéristiques du fioul lourd n° 2 BTS (basse teneur en soufre) — `JORFTEXT000000832879`
+- Arrêté du 14 avril 1976 fixant les caractéristiques du fioul lourd n° 2 TBTS (très basse teneur en soufre) — `JORFTEXT000000832880`
+- Arrêté du 14 avril 1976 relatif à l'attribution aux monitrices de jardins d'enfants d'une bonification d'ancienneté au titre de services professionnels antérieurs à leur entrée dans un service public. — `JORFTEXT000000832876`
+- Arrêté du 21 avril 1976 FIXANT LE TAUX DE L'ALLOCATION DE TRANSFERT ET REGLES DE CALCUL DE L'INDEMNITE POUR FRAIS DE DEPLACEMENT CONSTITUTIVES DE LA PRIME DE MOBILITE DES JEUNES, OBJET DES ARTICLES L. 322-7 A L. 322-10 DU CODE DU TRAVAIL. — `JORFTEXT000000642705`
+- Arrêté du 30 avril 1976 portant institution d'une collection nationale de cultures de micro-organismes et dépôts de micro-organismes en cas de demandes de brevets d'invention — `JORFTEXT000000643166`
+- Arrêté du 3 mai 1976 du 3 mai 1976 relatif aux allégements fiscaux, sur agrément, prévus en faveur du développement régional et de l'amélioration des structures des entreprises. — `JORFTEXT000000453059`
+- Arrêté du 10 mai 1976 fixant les modalités du cycle de formation prévu pour les infirmiers et infirmières généraux adjoints stagiaires. — `JORFTEXT000000643423`
+- Arrêté du 10 mai 1976 relatif aux modalités d'indication de la date de fabrication sur les récipients renfermant des conserves et semi-conserves alimentaires — `JORFTEXT000000643679`
+- Arrêté du 17 mai 1976 CONDITIONS D'OCTROI DU REGIME PARTICULIER DE TAXATION DES PLUS-VALUES DE LIQUIDATION ET DES RESERVES DISTRIBUEES PAR LES SOCIETES INACTIVES — `JORFTEXT000000487490`
+- Arrêté du 18 mai 1976 FIXANT LES MODALITES D'APPLICATION DES ARTICLES 1ER A 6 DU DECRET 76-451 DU 18 MAI 1976. — `JORFTEXT000000453057`
+- Arrêté du 18 mai 1976 pris en application de l'article 29 du décret du 31 décembre 1941, modifié par le décret n° 76-435 du 18 mai 1976 et relatif aux opérations de surveillance en cas de transport de corps sans mise en bière hors de la commune du décès. — `JORFTEXT000000838527`
+- Arrêté du 21 mai 1976 relatif à l'organisation des services interdépartementaux de l'industrie et des mines — `JORFTEXT000000643921`
+- Arrêté du 21 mai 1976 relatif à la demande de participation des établissements d'hospitalisation privés à but non lucratif à l'exécution du service public hospitalier. — `JORFTEXT000000289932`
+- Arrêté du 11 juin 1976 relatif à l'examen professionnel ouvrant accès à l'emploi d'aide d'électroradiologie des établissements relevant du Livre IX du code de la santé publique. — `LEGITEXT000006072967`
+- Arrêté du 17 juin 1976 fixant le régime de rémunération des actions de formation organisées à l'initiative de l'administration en vue de la formation professionnelle continuedes agents civils non titulaires de l'État. — `JORFTEXT000000311976`
+- Arrêté du 17 juin 1976 fixant le régime de rémunération des agents civils non titulaires de l'État appelés à dispenser ou suivre des cours de préparation aux concours administratifs . — `JORFTEXT000000488454`
+- Arrêté du 17 juin 1976 relatif à l'indemnité spéciale de fonctions des gardes-champêtres communaux. — `JORFTEXT000000312212`
+- Arrêté du 23 juin 1976 fixant les modalités de désignation des membres des commissions paritaires communales et des commissions paritaires intercommunales du personnel des communes et établissements publics communaux. — `JORFTEXT000000309304`
+- Arrêté du 23 juin 1976 fixant les modalités de désignation des membres élus de la commission nationale paritaire — `LEGITEXT000006070341`
+- Arrêté du 24 juin 1976 relatif aux conseils de régiment de l'armée de terre, conseils d'unité de la marine et conseils de base de l'armée de l'air — `JORFTEXT000000488210`
+- Arrêté du 1 juillet 1976 relatif aux aliments destinés aux nourrissons et aux enfants en bas âge — `JORFTEXT000000642046`
+- Arrêté du 2 juillet 1976 relatif aux soupapes de sûreté des appareils à pression de vapeur — `JORFTEXT000000488463`
+- Arrêté du 5 juillet 1976 relatif à la limitation de durée des autorisations de détenir et d'utiliser des radio-éléments artificiels en sources non scellées à des fins médicales — `JORFTEXT000000861092`
+- Arrêté du 15 juillet 1976 portant institution de diverses échelles de rémunération pour certains emplois communaux. — `LEGITEXT000006070395`
+- Arrêté du 19 juillet 1976 fixant les modalités des concours sur épreuves et des examens professionnels ouvrant l'accès à l'emploi d'adjoint technique des établissements relevant du livre IX du code de la santé publique. — `JORFTEXT000000861816`
+- Arrêté du 19 juillet 1976 fixant les modalités des concours sur épreuves techniques et des examens professionnels ouvrant l'accès à l'emploi d'ingénieur subdivisionnaire des établissements relevant du livre IX du code de la santé publique. — `JORFTEXT000000861815`
+- Arrêté du 20 juillet 1976 relatif au classement des agents des établissements relevant du livre IX du code de la santé publique dans les groupes prévus à l'article 1er de l'arrêté du 28 mai 1968. — `JORFTEXT000000485374`
+- Arrêté du 20 juillet 1976 relatif aux indemnités susceptibles d'être allouées aux sapeurs-pompiers professionnels communaux — `JORFTEXT000000861587`
+- Arrêté du 22 juillet 1976 relatif aux modalités de calcul de la dotation de gestion administrative des caisses régionales d'assurance maladie et de la caisse régionale d'assurance vieillesse de Strasbourg — `JORFTEXT000000861339`
+- Arrêté du 23 juillet 1976 portant application du décret n° 76-721 du 23 juillet 1976 relatif au montant maximum du coût de réalisation de construction et d'aménagement et au montant de la dépense subventionnable de certains établissements relevant du ministère de l'éducation. — `JORFTEXT000000485363`
+- Arrêté du 26 juillet 1976 fixant les modalités d'application de l'article 11 du décret n° 76-456 du 21 mai 1976 relatif à la participation des établissements d'hospitalisation privés à but non lucratif à l'exécution du service public hospitalier. — `JORFTEXT000000485629`
+- Arrêté du 29 juillet 1976 relatif à la construction des remonte-pentes — `JORFTEXT000000665739`
+- Arrêté du 30 juillet 1976 relatif à la compétence des délégués à la tutelle aux prestations sociales. — `JORFTEXT000000665732`
+- Arrêté du 11 août 1976 relatif à la sécurité et à la discipline dans les véhicules affecté aux circuits spéciaux de transports d'élèves. — `JORFTEXT000000640484`
+- Arrêté du 12 août 1976 relatif au contrôle financier sur le centre national de l'équipement hospitalier. — `JORFTEXT000000450272`
+- Arrêté du 16 août 1976 portant limitation d'emploi de certains appareils à cuisson rapide sous pression — `LEGITEXT000006069395`
+- Arrêté du 25 août 1976 relatif à la répartition des frais d'eau chaude dans les immeubles collectifs — `JORFTEXT000000286212`
+- Arrêté du 25 août 1976 relatif à la répartition des frais de chauffage dans les immeubles collectifs — `JORFTEXT000000286211`
+- Arrêté du 17 septembre 1976 relatif au dépôt des demandes de brevets ou de certificats d'utilité en langue étrangère — `JORFTEXT000000642707`
+- Arrêté du 30 septembre 1976 fixant par voie de dispositions générales les mesures de sécurité qui doivent être observées dans les départements d'outre-mer lors de l'utilisation des tracteurs, du matériel roulant et de certains engins de manutention appelés à se déplacer sur route. — `JORFTEXT000000835509`
+- Arrêté du 1 octobre 1976 relatif au diplôme d'études comptables supérieures — `JORFTEXT000000292344`
+- Arrêté du 8 octobre 1976 FIXANT LES MODELES D'IMPRIMES RELATIFS A L'ALLOCATION D'EDUCATION SPECIALE EN FAVEUR DES ENFANTS ET ADOLESCENTS HANDICAPES. — `JORFTEXT000000665985`
+- Arrêté du 11 octobre 1976 RELATIF AUX COTISATIONS DE SECURITE SOCIALE DUES POUR L'EMPLOI DES PERSONNES RECRUTEES A TITRE TEMPORAIRE ET NON BENEVOLE POUR ASSURER L'ENCADREMENT DES MINEURS DANS LES CENTRES DE VACANCES ET DE LOISIRS \*ASSIETTE\*. — `JORFTEXT000000292575`
+- Arrêté du 12 octobre 1976 fixant les modalités de liquidation et d'imputation des cotisations d'assurance vieillesse des mères ayant au foyer un enfant handicapé. — `JORFTEXT000000834267`
+- Arrêté du 15 octobre 1976 concernant la mise en application obligatoire de deux normes françaises concernant les grues à tour. — `LEGITEXT000006072532`
+- Arrêté du 3 novembre 1976 fixant le régime des indemnités de stage allouées aux agents des organismes de sécurité sociale ainsi qu'aux fonctionnaires et agents de l'Etat participant aux sessions de perfectionnement organisés par le centre d'études supérieures de sécurité sociale — `JORFTEXT000000310543`
+- Arrêté du 3 novembre 1976 fixant le régime des indemnités de stage allouées aux élèves du centre d'études supérieures de sécurité sociale — `JORFTEXT000000310542`
+- Arrêté du 4 novembre 1976 fixant la liste des titres, diplômes et certificats requis pour exercer la profession de technicien et en porter le titre, mentionnée au 4° de l'article L. 4352-3 du code de la santé publique. — `JORFTEXT000000487893`
+- Arrêté du 19 novembre 1976 relatif à la qualification des agents communaux affectés au traitement de l'information \*informatique\*. — `JORFTEXT000000487729`
+- Arrêté du 19 novembre 1976 relatif à la situation de certains gardes champêtres. — `JORFTEXT000000671403`
+- Arrêté du 29 novembre 1976 relatif aux permis forestiers et ventes des coupes dans le département de la Guyane — `JORFTEXT000000485639`
+- Arrêté du 3 décembre 1976 relatif au régime de rémunération des agents non titulaires suivant les actions de formation professionnelle continue organisées à l'initiative des communes, des départements et de leurs établissements publics n'ayant pas le caractère industriel et commercial ou qui suivent des cours de préparation aux concours administratifs — `JORFTEXT000000308830`
+- Arrêté du 8 décembre 1976 portant fixation de l'assiette forfaitaire des cotisations d'assurances sociales, d'allocations familiales et d'accidents du travail dues pour l'emploi des cadets de golf — `JORFTEXT000000860402`
+- Arrêté du 14 décembre 1976 fixant l'échelonnement indiciaire applicable aux emplois de chef de service de la grande chancellerie de la Légion d'honneur — `JORFTEXT000000311018`
+- Arrêté du 16 décembre 1976 relatif à la protection contre les risques d'incendie et de panique dans les établissements d'enseignement agricole. — `JORFTEXT000000489227`
+- Arrêté du 16 décembre 1976 relatif à la protection contre les risques d'incendie et de panique dans les établissements recevant du public relevant du ministère de l'agriculture. — `JORFTEXT000000489226`
+- Arrêté du 21 décembre 1976 concernant l'interdiction de maintien en service d'extincteurs d'incendie portant un assemblage à tiges filetées de conception défectueuse — `LEGITEXT000006069374`
+- Arrêté du 30 décembre 1976 fixant le nombre maximum d'ouvriers dockers professionnels dans le port de Lorient. — `JORFTEXT000000489225`
+- Arrêté du 30 décembre 1976 fixant les modalités de versement des cotisations de sécurité sociale dues pour les personnels ouvriers de l'Etat tributaires du régime de retraites fixé par la loi n° 49-1097 du 2 août 1949 en service dans les départements de la Martinique, de la Guadeloupe, de la Guyane et de la Réunion — `LEGITEXT000006074001`
+- Arrêté du 30 décembre 1976 relatif au transfert des éléments d'actif et de passif des caisses provisoires de sécurité sociale des fonctionnaires, agents et ouvriers de l'Etat des départements de la Martinique, de la Guadeloupe, de la Guyane et de la Réunion — `LEGITEXT000006074000`
+- Arrêté du 30 décembre 1976 relatif au versement des cotisations de sécurité sociale à la charge des agents de l'Etat en fonctions dans les départements de la Martinique, de la Guadeloupe, de la Guyane et de la Réunion — `JORFTEXT000000672396`
+- Arrêté du 30 décembre 1976 relatif au versement des cotisations de sécurité sociale à la charge des agents et ouvriers de l'Etat non titulaires en service dans les départements de la Martinique, de la Guadeloupe, de la Guyane et de la Réunion — `JORFTEXT000000672395`
+
+## 1977
+
+- Arrêté du 4 janvier 1977 concernant les extincteurs d'incendie à couvercle ou obturateur métallique moulé, dont la première épreuve est antérieure au 1er avril 1964 — `JORFTEXT000000312046`
+- Arrêté du 13 janvier 1977 relatif aux dispositions relatives aux subventions aux associations communales de chasse — `JORFTEXT000000860445`
+- Arrêté du 18 janvier 1977 fixant les conditions de nomination des capitaines professionnels de sapeurs-pompiers communaux — `JORFTEXT000000666008`
+- Arrêté du 18 janvier 1977 fixant les conditions de nomination des sous-lieutenants professionnels de sapeurs-pompiers communaux — `JORFTEXT000000309073`
+- Arrêté du 18 janvier 1977 relatif au classement et à l'échelonnement indiciaires des personnels d'exécution des établissements relevant du Livre IX du code de la santé publique et attribution d'une indemnité spéciale à certains de ces personnels. — `JORFTEXT000000312294`
+- Arrêté du 19 janvier 1977 portant fixation du taux des cotisations patronales de sécurité sociale dues pour les voyageurs, représentants et placiers de commerce à cartes multiples. — `JORFTEXT000000482448`
+- Arrêté du 20 janvier 1977 relatif à l'attribution d'une indemnité de gestion et de responsabilité à certains personnels des établissements relevant des services départementaux de l'aide sociale à l'enfance. — `JORFTEXT000000666528`
+- Arrêté du 27 janvier 1977 relatif à la commission électorale prévue à l'article 5 de la loi organique n° 76-97 du 31 janvier 1976. — `JORFTEXT000000306169`
+- Arrêté du 2 février 1977 relatif au classement et à l'échelonnement indiciaires des agents chefs des services ouvriers et des contremaîtres principaux des établissements relevant du livre IX du code de la santé publique. — `JORFTEXT000000309578`
+- Arrêté du 4 février 1977 du 4 février 1977 portant modification du champ d'application géographique des allégements fiscaux prévus en faveur du développement régional et de l'amélioration des structures des entreprises. — `JORFTEXT000000666220`
+- Arrêté du 14 février 1977 relatif à la chasse en mer en embarcations ou autres engins mobiles de surface — `LEGITEXT000006074484`
+- Arrêté du 16 février 1977 portant règlement d'examen du baccalauréat technologique de la série "techniques de la musique et de la danse" — `JORFTEXT000000487758`
+- Arrêté du 17 février 1977 fixant les conditions d'attribution de diverses indemnités aux agents des services municipaux d'inhumation. — `JORFTEXT000000858588`
+- Arrêté du 2 mars 1977 RELATIF AUX ETABLISSEMENTS ET SEJOURS DE VACANCES HEBERGEANT DES MINEURS DE QUATRE A SIX ANS A L'OCCASION DES VACANCES SCOLAIRES, DES CONGES PROFESSIONNELS ET DES LOISIRS (CENTRES DE VACANCES MATERNELS). — `JORFTEXT000000311271`
+- Arrêté du 11 mars 1977 concernant les conditions d'entretien normalisées des ascenseurs et monte-charge. — `JORFTEXT000000312233`
+- Arrêté du 28 mars 1977 RELATIF AU REGIME DE REMUNERATION DES PERSONNELS RELEVANT DU LIVRE IX DU CODE DE LA SANTE PUBLIQUE APPELES A DISPENSER OU A SUIVRE LES ACTIONS DE PREPARATION AUX CONCOURS OU EXAMENS DONNANT ACCES AUX EMPLOIS DES ETABLISSEMENTS, COLLECTIVITES ET SYNDICATS INTER-HOSPITALIERS. — `JORFTEXT000000488988`
+- Arrêté du 28 mars 1977 RELATIF AU REGIME DE REMUNERATIONS DES AGENTS SUIVANT LES ACTIONS DE FORMATION ORGANISEES OU AGREEES PAR LES ETABLISSEMENTS, COLLECTIVITES ET SYNDICATS INTER-HOSPITALIERS EN VUE DE LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNELS RELEVANT DU LIVRE IX DU CODE DE LA SANTE PUBLIQUE. — `JORFTEXT000000488751`
+- Arrêté du 28 mars 1977 instituant un régime d’aide à la prospection d’uranium — `JORFTEXT000000668883`
+- Arrêté du 21 avril 1977 relatif aux rémunérations forfaitaires servant de base au calcul des rachats de cotisations d'assurance vieillesse pour les détenus. — `JORFTEXT000000313280`
+- Arrêté du 27 avril 1977 relatif aux commissions nationales paritaires des sapeurs-pompiers — `JORFTEXT000000482209`
+- Arrêté du 29 avril 1977 relatif à l'agrément des appareils équipant les installations thermiques — `LEGITEXT000006074338`
+- Arrêté du 11 mai 1977 relatif à l'utilisation des pistolets de scellement. — `LEGITEXT000006072513`
+- Arrêté du 13 mai 1977 autorisant le chargement pneumatique et le tir sans bourrage de certains explosifs. — `JORFTEXT000000482515`
+- Arrêté du 1er juin 1977 fixant les normes des casques utilisés par les conducteurs et les passagers des véhicules — `JORFTEXT000000487778`
+- Arrêté du 14 juin 1977 relatif à la prise en charge par la caisse nationale d'assurance vieillesse des travailleurs salariés des allocations et des frais de gestion visés à l'article 7-III du décret n° 77-222 du 8 mars 1977. — `JORFTEXT000000668648`
+- Arrêté du 23 juin 1977 portant organisation du concours pour le recrutement d'officiers de 2e classe du corps technique et administratif des affaires maritimes parmi les capitaines de 1re classe de la navigation maritime, les titulaires du diplôme d'études supérieures de la marine marchande, les capitaines de 2e classe de la navigation maritime et les officiers radio-électroniciens de 1re classe — `JORFTEXT000000860701`
+- Arrêté du 23 juin 1977 portant organisation du concours pour le recrutement d'élèves administrateurs des affaires maritimes parmi les officiers mariniers et les personnels civils titulaires de catégorie B de l'administration centrale ou des services déconcentrés de la marine marchande — `JORFTEXT000000312519`
+- Arrêté du 23 juin 1977 portant organisation du concours pour le recrutement d'élèves administrateurs des affaires maritimes parmi les titulaires de l'un des diplômes exigés des candidats aux concours externes de l'institut national du service public — `JORFTEXT000000665525`
+- Arrêté du 29 juin 1977 relatif à l'interdiction du flocage de revêtements à base d'amiante dans les locaux d'habitation. — `JORFTEXT000000855359`
+- Arrêté du 29 juin 1977 relatif à la police dans les parties des gares de chemins de fer d'intérêt général et de leurs dépendances accessibles au public (joint à la circulaire 77-96 du 29 juin 1977). — `LEGITEXT000006075041`
+- Arrêté du 5 juillet 1977 relatif à l'indemnité forfaitaire pour frais de déplacement prévue à l'article 1er du décret n° 77-717 du 5 juillet 1977. — `JORFTEXT000000668649`
+- Arrêté du 12 juillet 1977 relatif à la Commission prévue l'article R. 733-15 du code de la sécurité intérieure — `JORFTEXT000000665530`
+- Arrêté du 19 juillet 1977 PRIS POUR L'APPLICATION DE L'ARTICLE 267 BIS DE L'ANNEXE II AU CODE GENERAL DES IMPOTS. — `LEGITEXT000006070035`
+- Arrêté du 20 juillet 1977 fixant à titre exceptionnel les conditions de recrutement de certains emplois communaux. — `LEGITEXT000006070361`
+- Arrêté du 20 juillet 1977 pris pour l'application du décret du 24 janvier 1975 sur les produits diététiques et de régime — `JORFTEXT000000489571`
+- Arrêté du 20 juillet 1977 relatif à la répartition des frais de chauffage dans les immeubles neufs à usage autre que d'habitation — `JORFTEXT000000312798`
+- Arrêté du 20 juillet 1977 relatif à la répartition des frais de chauffage dans les immeubles neufs à usage d'habitation — `JORFTEXT000000861639`
+- Arrêté du 25 juillet 1977 relatif au déroulement de carrière de certains agents communaux. — `JORFTEXT000000861864`
+- Arrêté du 25 juillet 1977 relatif à l'isolation thermique des bâtiments à usage agricole — `LEGITEXT000006074109`
+- Arrêté du 25 juillet 1977 relatif à la limitation de la température de chauffage dans les locaux et établissements sanitaires et hospitaliers et dans les logements où sont donnés des soins médicaux ou qui logent ou hébergent des personnes âgées ou des enfants en bas âge — `JORFTEXT000000312799`
+- Arrêté du 25 juillet 1977 relatif à la limitation de la température de chauffage de locaux où s'exercent des activités à caractère scientifique, sportif, artisanal, industriel, commercial ou agricole — `JORFTEXT000033600693`
+- Arrêté du 26 juillet 1977 FIXANT LES MODALITES DE CALCUL ET MONTANT DES COTISATIONS DUES AU TITRE DE L'ASSURANCE VOLONTAIRE MALADIE ET MATERNITE GEREE PAR LE REGIME DES TRAVAILLEURS NON-SALARIES DES PROFESSIONS NON-AGRICOLES — `JORFTEXT000000312301`
+- Arrêté du 27 juillet 1977 pris pour l'application de l'article 2 du décret n. 75-52 du 29 janvier 1975 modifié — `JORFTEXT000000861158`
+- Arrêté du 29 juillet 1977 relatif aux prix témoins et de vente des logements en accession à la propriété financés au moyen de prêts aidés par l'Etat. — `JORFTEXT000000489313`
+- Arrêté du 29 juillet 1977 relatif aux prêts aidés par l'Etat pour la construction de logements en accession à la propriété. — `JORFTEXT000000485447`
+- Arrêté du 2 août 1977 instituant une prime de technicité particulière applicable aux gardes-chasse de l'office national de la chasse. — `JORFTEXT000000862097`
+- Arrêté du 2 août 1977 relatif aux traitements des gardes-chasse de l'office national de la chasse — `JORFTEXT000000312577`
+- Arrêté du 2 août 1977 relatif à la détermination du régime indemnitaire particulier applicable aux gardes-chasse de l'office national de la chasse — `JORFTEXT000000312578`
+- Arrêté du 4 août 1977 relatif à l'application du décret n° 77-892 du 4 aout 1977 portant application de l'article 80 de la loi de finances pour 1977 instituant un livret d'épargne du travailleur manuel — `JORFTEXT000000312801`
+- Arrêté du 9 août 1977 relatif au commerce des oignons, aulx et échalotes irradiés — `JORFTEXT000000325462`
+- Arrêté du 24 août 1977 portant réorganisation des services d'annonces des crues — `JORFTEXT000000326172`
+- Arrêté du 25 août 1977 relatif au contrôle de l'empoussièrement dans les établissements où le personnel est exposé à l'action des poussières d'amiante. — `JORFTEXT000000489572`
+- Arrêté du 29 août 1977 relatif aux intérêts moratoires dus au titre des marchés de l'Etat — `JORFTEXT000000858616`
+- Arrêté du 29 août 1977 relatif à l'ouverture de l'émission de bons d'épargne des P.T.T. — `JORFTEXT000000325702`
+- Arrêté du 30 août 1977 fixant les conditions et normes applicables aux dispositifs lumineux ou rétroréfléchissants visibles des voies ouvertes à la circulation publique — `JORFTEXT000000326168`
+- Arrêté du 1 septembre 1977 déterminant les branches entre lesquelles sont répartis les professeurs de l'enseignement maritime ainsi que leurs attributions — `JORFTEXT000000326656`
+- Arrêté du 1 septembre 1977 fixant la liste des spécialités auxquelles doivent appartenir les officiers spécialisés de la marine, officiers des équipages de la flotte, officiers techniciens de la marine et officiers de réserve du corps des officiers de marine candidats aux concours d'admission dans le corps des professeurs de l'enseignement maritime — `JORFTEXT000000666278`
+- Arrêté du 6 septembre 1977 fixant les correspondances entre les emplois des établissements relevant des services parisiens de l'aide sociale à l'enfance et les emplois du livre IX du code de la santé publique en vue de l'application du décret n° 77-795 du 8 juillet 1977 — `JORFTEXT000000666286`
+- Arrêté du 6 septembre 1977 relatif à l'application de l'article 17 du décret n° 72-283 du 12 avril 1972. — `JORFTEXT000000325952`
+- Arrêté du 7 septembre 1977 relatif à la protection contre les dangers des contacts indirects par la mise des masses au neutre. — `JORFTEXT000000326408`
+- Arrêté du 8 septembre 1977 fixant les modalités de remboursement à l'agence centrale des organismes de sécurité sociale des cotisations de sécurité sociale prises en charge par l'Etat en vertu des articles 1er et 2 de la loi n° 77-704 du 5 juillet 1977. — `JORFTEXT000000326171`
+- Arrêté du 8 septembre 1977 relatif aux méthodes officielles d'analyse des produits diététiques et de régime — `JORFTEXT000000666765`
+- Arrêté du 15 septembre 1977 relatif à l'organisation du ministère de l'industrie, du commerce et de l'artisanat en matière de sécurité industrielle — `JORFTEXT000000666040`
+- Arrêté du 19 septembre 1977 RELATIF A L'ATTRIBUTION DE RISTOURNES SUR LA MAJORATION FORFAITAIRE CORRESPONDANT A LA COUVERTURE DES ACCIDENTS DE TRAJET. — `JORFTEXT000000665289`
+- Arrêté du 3 octobre 1977 relatif aux examens médicaux effectués en vue du dépistage chez les candidats aux emplois publics des affections ouvrant droit à congé de longue maladie et de l'octroi aux fonctionnaires des congés de longue maladie. — `JORFTEXT000000482237`
+- Arrêté du 3 octobre 1977 relatif à la réception C.E.E. (communauté économique européenne) des véhicules en ce qui concerne la limitation des émissions de gaz polluants en provenance des moteurs à allumage commandé \*à essence\* — `JORFTEXT000000861166`
+- Arrêté du 4 octobre 1977 fixant l'échelonnement indiciaire applicable à certains emplois de l'administration centrale, des services déconcentrés, des services à l'étranger, des services industriels et commerciaux et établissements publics du ministère de l'économie et des finances et à certains emplois comptables relevant de la tutelle du ministère de l'économie et des finances — `JORFTEXT000000312072`
+- Arrêté du 7 octobre 1977 portant application du décret n° 77-898 du 2 août 1977 portant statut des gardes-chasse de l'office national de la chasse. — `JORFTEXT000000666824`
+- Arrêté du 10 octobre 1977 FIXANT LE CREDIT CONSACRE AU FINANCEMENT DES ACTIONS DE FORMATION DISPENSEES EN FAVEUR DES AGENTS TITULAIRES DES OFFICES PUBLICS D'HABITATIONS A LOYER MODERE \*HLM\* ET DES OFFICES PUBLICS D'AMENAGEMENT ET DE CONSTRUCTION SOUMIS AUX DISPOSITIONS STATUTAIRES DU DECRET N° 54-1023 DU 13 OCTOBRE 1954 MODIFIE. — `JORFTEXT000000485723`
+- Arrêté du 10 octobre 1977 FIXANT LE REGIME DE REMUNERATION DES AGENTS TITULAIRES SUIVANT LES ACTIONS DE FORMATION ORGANISEES A L'INITIATIVE DES OFFICES PUBLICS D'HABITATIONS A LOYER MODERE \*HLM\* ET DES OFFICES PUBLICS D'AMENAGEMENT ET DE CONSTRUCTION EN VUE DE LA FORMATION PROFESSIONNELLE CONTINUE DE LEURS AGENTS SOUMIS AU STATUT FIXE PAR LE DECRET N. 54-1023 DU 13 OCTOBRE 1954 MODIFIE OU QUI SUIVENT DES COURS DE PREPARATION AUX CONCOURS ADMINISTRATIFS. — `JORFTEXT000000485722`
+- Arrêté du 10 octobre 1977 relatif à la protection contre les risques d'incendie et de panique dans les établissements recevant du public qui relèvent du secrétariat d'Etat auprès du ministère de l'équipement et de l'aménagement du territoire (transports, secrétariat général de la marine marchande). — `JORFTEXT000000861650`
+- Arrêté du 10 octobre 1977 relatif à la protection contre les risques d'incendie et de panique dans les établissements recevant du public relevant du ministère du travail — `JORFTEXT000000327634`
+- Arrêté du 10 octobre 1977 relatifs à la protection contre les risques d'incendie et de panique dans les établissements recevant du public relevant du ministère du travail (Association nationale pour la formation professionnelle des adultes) (1) — `JORFTEXT000000482243`
+- Arrêté du 10 octobre 1977 relatifs à la protection contre les risques d'incendie et de panique dans les établissements recevant du public relevant du ministère du travail, notamment dans les établissements de l'institution mentionnée à l'article L. 5312-1 du code du travail — `JORFTEXT000023955618`
+- Arrêté du 11 octobre 1977 pris en application de l'article 40 du décret n° 75-306 du 28 avril 1975 relatif à la protection des travailleurs contre les dangers des rayonnements ionisants dans les installations nucléaires de base, fixant les mesures générales de sécurité applicables aux fluides, déchets radioactifs et combustibles irradiés ou non dans les installations nucléaires de base. — `JORFTEXT000000832146`
+- Arrêté du 12 octobre 1977 Modification du champ d'application géographique des allègements fiscaux prévus en faveur du développement régional et de l'amélioration des structures des entreprises. — `JORFTEXT000000482477`
+- Arrêté du 17 octobre 1977 relatif au transport de l'amiante — `JORFTEXT000000666754`
+- Arrêté du 20 octobre 1977 portant institution d'une avance remboursable relative aux logements neufs chauffés à l'électricité — `JORFTEXT000000860939`
+- Arrêté du 7 novembre 1977 fixant les conditions d'environnement pour l'exécution des mesures du niveau sonore des bruits aériens émis par les engins de chantier. — `LEGITEXT000006074523`
+- Arrêté du 21 novembre 1977 relatif au seuil au-dessus duquel le bureau d'adjudication d'un établissement public d'hospitalisation, de soins, ou de cure ou la commission d'ouverture des plis en cas d'appel d'offres doit comprendre un représentant du ministre chargé de la santé et le trésorier-payeur général ou son représentant — `JORFTEXT000000482994`
+- Arrêté du 21 novembre 1977 relatif à l'échelonnement indiciaire applicable à certains emplois du personnel de l'Ecole des hautes études en santé publique — `JORFTEXT000000858386`
+- Arrêté du 22 novembre 1977 modifié relatif aux conditions dans lesquelles des établissements de crédit ou sociétés de financement peuvent être habilités à consentir des prêts conventionnés — `JORFTEXT000000308654`
+- Arrêté du 23 novembre 1977 PORTANT MODIFICATION DES TAUX DE L'INDEMNITE VERSEE AUX STAGIAIRES SUIVANT DES STAGES DE FORMATION ET DE PREFORMATION. — `JORFTEXT000000643941`
+- Arrêté du 1 décembre 1977 relatif aux indices de référence servant au calcul des rémunérations des agents sur contrat du ministère de la justice — `JORFTEXT000000858631`
+- Arrêté du 6 décembre 1977 DU 6 DECEMBRE 1977 FIXANT A L'ECHELON NATIONAL DES COEFFICIENTS D'EQUIVALENCE APPLICABLES A L'APICULTURE EN MATIERE DE CUMULS D'EXPLOITATIONS OU DE FONDS AGRICOLES. — `JORFTEXT000000482770`
+- Arrêté du 8 décembre 1977 DES INDICATEURS FIGURANT DANS LE BILAN SOCIAL D'ENTREPRISE ET DANS LE BILAN SOCIAL D'ETABLISSEMENT DES SECTEURS INDUSTRIELS ET AGRICOLES — `JORFTEXT000000485267`
+- Arrêté du 8 décembre 1977 fixant la liste des indicateurs figurant dans le bilan social d'entreprise et dans le bilan social d'établissement des entreprises de transport. — `JORFTEXT000000858147`
+- Arrêté du 8 décembre 1977 fixant la liste des indicateurs figurant dans le bilan social d'entreprise et dans le bilan social d'établissement des entreprises du bâtiment et des travaux publics. — `JORFTEXT000000485268`
+- Arrêté du 8 décembre 1977 fixant la liste des indicateurs figurant dans le bilan social d'entreprise et dans le bilan social d'établissement des secteurs du commerce et des services. — `JORFTEXT000000666300`
+- Arrêté du 15 décembre 1977 fixant les critères et procédures du classement applicable aux établissements privés mentionnés à l'article L275 du code de la sécurité sociale et prévu par l'article 2 du décret n° 73-183 du 22 février 1973. — `JORFTEXT000000855186`
+- Arrêté du 15 décembre 1977 relatif à la vinification des raisins de table — `JORFTEXT000000855177`
+- Arrêté du 21 décembre 1977 relatif au classement et à l'échelonnement indiciaire des sages-femmes et des sages-femmes surveillantes chefs des établissements d'hospitalisation publics et certains établissements à caractère social. — `JORFTEXT000000834269`
+- Arrêté du 28 décembre 1977 relatif aux matériels destinés à économiser l'énergie et pouvant bénéficier d'un amortissement dégressif accéléré — `JORFTEXT000000858877`
+- Arrêté du 31 décembre 1977 MODELE DE CONVENTION PREVU A L'ARTICLE 5 DU DECRET N° 77-1519 DU 31 DECEMBRE 1977 RELATIF AUX ASSOCIATIONS AGREEES. — `JORFTEXT000000292580`
+
+## 1978
+
+- Arrêté du 3 janvier 1978 fixant l'échelonnement indiciaire applicable aux différents grades du corps des ingénieurs des travaux de la météorologie. — `JORFTEXT000000292806`
+- Arrêté du 9 janvier 1978 relatif aux conditions dans lesquelles les emplois du personnel secondaire des services médicaux peuvent être créés dans les centres hospitaliers spécialisés en psychiatrie et dans les services psychiatriques des centres hospitaliers généraux — `LEGITEXT000006072829`
+- Arrêté du 19 janvier 1978 relatif à l'homologation des véhicules équipés de moteur à allumage commandé \*à essence\* en ce qui concerne les émissions de gaz polluants par le moteur, conformément aux dispositions du règlement n° 15 annexé à l'accord de Genève du 20 Mars 1958 — `LEGITEXT000006074464`
+- Arrêté du 20 janvier 1978 fixant les consignes relatives aux premiers soins à donner aux victimes d'accidents électriques. — `JORFTEXT000000643692`
+- Arrêté du 23 janvier 1978 précisant les modalités d'application du décret n° 78-39 du 12 janvier 1978 habilitant les caisses d'épargne à ouvrir des comptes de dépôt — `JORFTEXT000000453320`
+- Arrêté du 24 janvier 1978 relatif à la réorganisation de la commission générale des labels — `JORFTEXT000000637550`
+- Arrêté du 27 janvier 1978 portant désignation des centres de traitement des intoxications habilités à recevoir les formules des produits cosmétiques et d'hygiène corporelle. — `JORFTEXT000000838628`
+- Arrêté du 30 janvier 1978 AGREMENT D'UNE NOMENCLATURE COMPTABLE POUR LES MEMBRES DES PROFESSIONS LIBERALES ET LES TITULAIRES DE CHARGES ET OFFICES — `JORFTEXT000000640870`
+- Arrêté du 30 janvier 1978 fixant les règles de construction spéciales à l'habitat de loisirs à gestion collective. — `JORFTEXT000000835831`
+- Arrêté du 31 janvier 1978 portant application du décret n° 77-1367 du 12 décembre 1977 concernant la situation au regard de la sécurité sociale des travailleurs salariés à l'étranger. — `JORFTEXT000000450557`
+- Arrêté du 2 février 1978 modifiant certaines dispositions relatives au contrôle médical du régime général de la sécurité sociale. — `LEGITEXT000006073969`
+- Arrêté du 2 février 1978 relatif à l'application de l'article 11 du décret n° 78-123 du 2 février 1978 relatif aux prêts à long terme bonifiés consentis par les caisses de crédit agricole mutuel pour permettre la réalisation de certaines opérations foncières — `JORFTEXT000000450046`
+- Arrêté du 9 février 1978 relatif aux modalités de liquidation et d'imputation des cotisations d'assurance maladie et maternité dues pour les titulaires de l'allocation de parent isolé affiliés à ce titre au régime général de sécurité sociale. — `JORFTEXT000000451044`
+- Arrêté du 15 février 1978 relatif à la description de l'imprimé à utiliser pour la transmission aux centres de traitement des intoxications des formules des produits cosmétiques et d'hygiène corporelle. — `JORFTEXT000000286828`
+- Arrêté du 20 février 1978 relatif aux réservoirs utilisés à l'emmagasinage de l'ammoniac liquéfié sous une pression au plus égale à quatre bars — `JORFTEXT000000638442`
+- Arrêté du 3 mars 1978 relatif à l'échelonnement indiciaire applicable aux directeur et directeur adjoint de l'école centrale de Lyon — `JORFTEXT000000452582`
+- Arrêté du 3 mars 1978 relatif à l'échelonnement indiciaire applicable aux personnels du Conservatoire national des arts et métiers — `JORFTEXT000000288261`
+- Arrêté du 3 mars 1978 relatif à la commission des titres-restaurants — `JORFTEXT000000287536`
+- Arrêté du 9 mars 1978 relatif aux études en vue du diplôme d'Etat de docteur en chirurgie dentaire — `JORFTEXT000000642728`
+- Arrêté du 9 mars 1978 relatif à l'application de l'article 10, alinéas 3 et 4, de la loi n° 76-616 du 9 juillet 1976 relative à la lutte contre le tabagisme — `LEGITEXT000006071672`
+- Arrêté du 14 mars 1978 portant création d'un comité consultatif pour la mise en oeuvre des mesures individuelles d'encouragement aux économies de matières premières. — `JORFTEXT000000455537`
+- Arrêté du 14 mars 1978 relatif au classement et à l'échelonnement indiciaire des psychologues des établissements relevant du livre IX du code de la santé publique. — `JORFTEXT000000288750`
+- Arrêté du 14 mars 1978 relatif aux matériels destinés à économiser les matières premières et pouvant bénéficier d'un amortissement dégressif accéléré. — `JORFTEXT000000832410`
+- Arrêté du 15 mars 1978 PRIS POUR L'APPLICATION DE L'ARTICLE 6 DE LA LOI N. 77-766 DU 12 JUILLET 1977 INSTITUANT UN CONGE PARENTAL D'EDUCATION. — `JORFTEXT000000288511`
+- Arrêté du 15 mars 1978 RELATIF A LA PRIME ATTRIBUEE AUX EMPLOYEURS FORMANT DES APPRENTIS HANDICAPES (APPLICATION DE L'ARTICLE R. 119-79 DU CODE DU TRAVAIL). — `JORFTEXT000000288263`
+- Arrêté du 15 mars 1978 fixant l'échelonnement indiciaire applicable à l'emploi de directeur des études et des stages d'institut régional d'administration. — `JORFTEXT000000287535`
+- Arrêté du 17 mars 1978 relatif au classement des communes par zones géographiques — `JORFTEXT000000838189`
+- Arrêté du 21 mars 1978 RELATIF AU NOMBRE MAXIMUM DE SALARIES SUSCEPTIBLES DE BENEFICIER AU COURS D'UNE ANNEE DES CONGES NON REMUNERES PREVUS PAR L'ARTICLE L. 451-1 DU CODE DU TRAVAIL. — `LEGITEXT000006072274`
+- Arrêté du 21 mars 1978 portant création d'un comité consultatif de l'informatique de gestion hospitalière auprès de la commission de l'informatique et nomination des membres de ce comité. — `JORFTEXT000000837719`
+- Arrêté du 21 mars 1978 relatif aux prix témoins des logements-foyers à usage locatif bénéficiant de prêts aidés par l'Etat. — `JORFTEXT000000643948`
+- Arrêté du 21 mars 1978 relatif à l'emploi de la gomme Xanthane en alimentation — `JORFTEXT000000289254`
+- Arrêté du 24 mars 1978 DU 24 MARS 1978 : COEFFICIENTS CORRESPONDANTS AUX INDICES REPRESENTATIFS DE L'EVOLUTION DU PRIX DES CONSTRUCTIONS IMMOBILIERES ET DU PRIX DES MATERIELS ET OUTILLAGES EN CE QUI CONCERNE LES AUTRES IMMOBILISATIONS AMORTISSABLES. — `JORFTEXT000000643211`
+- Arrêté du 24 mars 1978 relatif à la fixation du type et des caractéristiques des pièces de 2 F — `JORFTEXT000000288754`
+- Arrêté du 29 mars 1978 relatif à la mise en application obligatoire de normes françaises — `JORFTEXT000000643461`
+- Arrêté du 30 mars 1978 fixant les dispositions relatives à certains aliments lactés destinés à une alimentation particulière — `JORFTEXT000000451287`
+- Arrêté du 3 mai 1978 relatif aux conditions générales d'homologation des équipements routiers de signalisation, de sécurité et d'exploitation — `JORFTEXT000000642745`
+- Arrêté du 5 mai 1978 fixant la rémunération du personnel non titulaire des communes et de leurs établissements publics. — `JORFTEXT000000831911`
+- Arrêté du 5 mai 1978 relatif à la création d'emplois communaux. — `JORFTEXT000000638233`
+- Arrêté du 9 mai 1978 relatif au contrôle de l'alimentation en eau des générateurs de vapeur et à leur protection en cas de défaillance de celle-ci — `JORFTEXT000000638011`
+- Arrêté du 11 mai 1978 relatif à la désignation du représentant du ministre chargé de la santé dans les cas prévus par les articles 282 et 299 du code des marchés publics — `LEGITEXT000005631772`
+- Arrêté du 16 mai 1978 fixant le modèle et les modalités de délivrance des timbres spéciaux destinés à constater le paiement des amendes forfaitaires sanctionnant les infractions à la réglementation des parcs nationaux — `JORFTEXT000000643466`
+- Arrêté du 26 mai 1978 fixant les conditions techniques auxquelles doivent satisfaire les distributions d'énergie électrique — `JORFTEXT000000832659`
+- Arrêté du 31 mai 1978 relatif au concours d'admission à l'école des officiers du corps technique et administratif des affaires maritimes des candidats titulaires du diplôme de fin du premier cycle de l'enseignement supérieur. — `JORFTEXT000000642293`
+- Arrêté du 8 juin 1978 fixant le taux de base des indemnités forfaitaires de stage allouées aux personnels civils et militaires sur le territoire métropolitain. — `JORFTEXT000000287792`
+- Arrêté du 15 juin 1978 relatif aux conditions techniques auxquelles doivent satisfaire les établissements ostréicoles habilités à expédier ou à vendre directement les huîtres — `JORFTEXT000000643201`
+- Arrêté du 20 juin 1978 relatif à la construction des remonte-pentes — `LEGITEXT000006075044`
+- Arrêté du 23 juin 1978 PRIS POUR L'APPLICATION DE L'ARTICLE 267 BIS DE L'ANNEXE II AU CODE GENERAL DES IMPOTS. — `JORFTEXT000000453332`
+- Arrêté du 23 juin 1978 relatif aux installations fixes destinées au chauffage et à l'alimentation en eau chaude sanitaire des bâtiments d'habitation, de bureaux ou recevant du public (ERP). — `JORFTEXT000000643230`
+- Arrêté du 3 juillet 1978 Modification du champ d'application géographique des allégements fiscaux prévus en faveur du développement régional et de l'amélioration des structures des entreprises. — `JORFTEXT000000289002`
+- Arrêté du 3 juillet 1978 modifiant un précédent relatif au calcul de l'aide personnalisée au logement — `JORFTEXT000000838203`
+- Arrêté du 13 juillet 1978 FIXANT LES MODALITES DE LIQUIDATION ET D'IMPUTATION DES COTISATIONS D'ASSURANCE VIEILLESSE DES BENEFICIAIRES DE CERTAINES PRESTATIONS FAMILIALES. — `LEGITEXT000006073491`
+- Arrêté du 13 juillet 1978 relatif aux modalités de liquidation et d'imputation des cotisations d'assurance vieillesse des mères et des femmes ayant au foyer un handicapé. — `JORFTEXT000000285684`
+- Arrêté du 24 juillet 1978 FIXANT LES MODALITES PARTICULIERES D'ASSIETTE DE LA TAXE SUR LA VALEUR AJOUTEE POUR L'IMPOSITION DES EQUIDES EN APPLICATION DE L'ARTICLE 204 BIS II DE L'ANNEXE II AU CODE GENERAL DES IMPOTS — `JORFTEXT000000643733`
+- Arrêté du 24 juillet 1978 relatif à l'organisation et au programme des concours de recrutement des inspecteurs du travail — `LEGITEXT000006072285`
+- Arrêté du 3 août 1978 relatif aux conditions de recrutement des adjoints d'enseignement musical. — `JORFTEXT000000451306`
+- Arrêté du 7 août 1978 relatif au Comité de surveillance des offres publiques en bourse — `JORFTEXT000000637558`
+- Arrêté du 7 août 1978 relatif aux coefficients servant au calcul des majorations familiales pour les agents de coopération culturelle, scientifique et technique en service dans certains Etats étrangers. — `JORFTEXT000000638236`
+- Arrêté du 17 août 1978 Examen pour l'obtention du brevet et de la licence de pilote de planeur. — `JORFTEXT000000671491`
+- Arrêté du 22 août 1978 relatif à l'entretien et à la maintenance des alvéoles techniques gaz à l'intérieur des bâtiments d'habitation et de leurs dépendances. — `JORFTEXT000000287581`
+- Arrêté du 25 août 1978 portant attribution d'une indemnité de repas à certains personnels techniques et ouvriers du centre national de documentation pédagogique — `JORFTEXT000000455565`
+- Arrêté du 4 septembre 1978 relatif aux services médicaux du travail dans les exploitations minières et assimilées (liste des travaux nécessitant une surveillance médicale spéciale) — `JORFTEXT000000860724`
+- Arrêté du 6 septembre 1978 fixant le taux de l'indemnité de responsabilité en faveur du personnel de direction des établissements énumérés à l'article 2 (1°, 2° et 3°) de la loi n° 86-33 du 9 janvier 1986 — `JORFTEXT000000860734`
+- Arrêté du 6 septembre 1978 relatif à la protection contre les risques d'incendie et de panique dans certains établissements destinés à l'administration, à l'enseignement et à la pratique des activités sportives et socio-éducatives relevant du ministère de la jeunesse, des sports et des loisirs. — `JORFTEXT000000287579`
+- Arrêté du 13 septembre 1978 relatif aux indemnités d'enseignement du secourisme et de plongée subaquatique allouées aux sapeurs-pompiers volontaires — `JORFTEXT000000308651`
+- Arrêté du 15 septembre 1978 relatif à la prime spéciale des personnels techniques communaux. — `JORFTEXT000000671485`
+- Arrêté du 21 septembre 1978 relatif aux récipients à double paroi utilisés à l'emmagasinage de gaz liquéfiés à basse température — `JORFTEXT000000671731`
+- Arrêté du 22 septembre 1978 relatif à l'approbation du règlement du régime complémentaire facultatif d'assurance vieillesse des travailleurs non-salariés des professions industrielles et commerciales institué par le décret n° 78-321 du 14 mars 1978. — `JORFTEXT000000308894`
+- Arrêté du 25 septembre 1978 relatif à l'emploi d'inhibiteurs de germination de pommes de terre — `JORFTEXT000000671741`
+- Arrêté du 26 septembre 1978 Conditions d'application aux agents titulaires et non titulaires du ministère de la coopération en service dans les missions de coopération et les centres culturels des dispositions du décret n° 67-290 du 28 mars 1967 fixant les modalités de calcul des émoluments des personnels de l'Etat et des établissements publics de l'Etat à caractère administratif en service à l'étranger. — `JORFTEXT000000308649`
+- Arrêté du 26 septembre 1978 relatif à l'interdiction d'une substance en agriculture. — `JORFTEXT000000487828`
+- Arrêté du 2 octobre 1978 relatif aux caractéristiques et modalités d'établissement du document d'accompagnement de l'animal, prévu par le décret n° 78-415 du 23 mars 1978, sur l'identification permanente et généralisée du cheptel bovin — `JORFTEXT000000488279`
+- Arrêté du 6 octobre 1978 relatif à l'isolement acoustique des bâtiments d'habitation contre les bruits de l'espace extérieur. — `JORFTEXT000000487598`
+- Arrêté du 6 octobre 1978 relatif à la protection de l'Ecole nationale de l'aviation civile contre les risques d'incendie et de panique. — `JORFTEXT000000861904`
+- Arrêté du 10 octobre 1978 fixant les taxes et redevances perçues en matière de demandes internationales au titre du traité de coopération — `LEGITEXT000006069432`
+- Arrêté du 13 octobre 1978 relatif au maintien d'affiliation au régime spécial de la sécurité sociale dans les mines de certains travailleurs des mines de fer. — `JORFTEXT000000325961`
+- Arrêté du 18 octobre 1978 portant agrément d'organismes de contrôle pour l'application de la directive 76/767 CEE du 27 juillet 1976 du Conseil des Communautés européennes — `LEGITEXT000006069400`
+- Arrêté du 20 octobre 1978 portant application du décret n° 78-166 du 31 janvier 1978 relatif au contrôle métrologique de certains préemballages — `JORFTEXT000000326202`
+- Arrêté du 23 octobre 1978 relatif aux conditions d'application du décret n° 78-1031 du 23 octobre 1978 relatif à l'aide en faveur de la création des associations foncières pastorales autorisées ou créées d'office. — `JORFTEXT000000671737`
+- Arrêté du 25 octobre 1978 PRIS POUR L'APPLICATION DE L'ARTICLE 6 DU DECRET DU 10 DECEMBRE 1946 MODIFIE PAR LE DECRET N° 78-378 DU 17 MARS 1978. — `JORFTEXT000000642543`
+- Arrêté du 26 octobre 1978 relatif à la protection contre les risques d'incendie et de panique dans les établissements de signalisation maritime recevant du public et relevant du ministère des transports. — `JORFTEXT000000453112`
+- Arrêté du 15 novembre 1978 relatif au recrutement des rédacteurs communaux. — `JORFTEXT000000487843`
+- Arrêté du 15 novembre 1978 relatif aux conditions de recrutement des attachés communaux. — `JORFTEXT000000858394`
+- Arrêté du 16 novembre 1978 relatif à la protection contre les risques d'incendie et de panique dans les établissements recevant du public relevant du secrétariat d'Etat aux anciens combattants et de l'Office national des anciens combattants et victimes de guerre. — `JORFTEXT000000671974`
+- Arrêté du 24 novembre 1978 relatif à la définition de l'uniforme des gardes de l'office national de la chasse — `JORFTEXT000000838446`
+- Arrêté du 13 décembre 1978 portant rémunération des médecins et des chirurgiens-dentistes qui apportent leur concours au service de santé scolaire — `JORFTEXT000000837742`
+- Arrêté du 13 décembre 1978 relatif à la liste des actions des sociétés françaises traitées sur le marché hors cote dont l'achat ouvre droit à détaxation (pour les opérations réalisées du 1er janvier au 31 décembre 1979). — `JORFTEXT000000488306`
+- Arrêté du 27 décembre 1978 relatif à la réception CEE (communauté économique européenne) des tracteurs agricoles ou forestiers à roues en ce qui concerne les émissions de polluants provenant des moteurs Diesel destinés à la propulsion des tracteurs agricoles ou forestiers à roues — `JORFTEXT000000449872`
+
+## 1979
+
+- Arrêté du 19 janvier 1979 relatif à la création de la Commission nationale d'anesthésiologie. — `JORFTEXT000000462776`
+- Arrêté du 23 janvier 1979 relatif à la commercialisation des matériels forestiers de reproduction — `JORFTEXT000000288803`
+- Arrêté du 25 janvier 1979 fixant les dispositions prises pour l'application des articles 5 et 6 du décret n° 78-109 du 1er février 1978 fixant les mesures destinées à rendre accessibles aux personnes handicapées à mobilité réduite les installations neuves ouvertes au public. — `JORFTEXT000000461088`
+- Arrêté du 25 janvier 1979 relatif à l'emblème distinctif de certains véhicules de transports sanitaires. — `JORFTEXT000000460697`
+- Arrêté du 25 janvier 1979 relatif à la protection contre les suppressions de certaines enceintes fermées, chauffées et contenant de l'eau sous pression — `JORFTEXT000000286183`
+- Arrêté du 29 janvier 1979 relatif à l'habilitation des sapeurs-pompiers à effectuer des transports sanitaires. — `LEGITEXT000006073131`
+- Arrêté du 5 février 1979 relatif à l'attribution à certains agents communaux d'une indemnité forfaitaire pour l'utilisation de langues étrangères. — `JORFTEXT000000285586`
+- Arrêté du 7 février 1979 FIXANT LE TAUX DE L'ALLOCATION PREVU A L'ARTICLE 14 DU DECRET N. 68-1130 DU 16 DECEMBRE 1968. — `LEGITEXT000006072087`
+- Arrêté du 14 février 1979 relatif aux frais de gestion des organismes collecteurs de la participation des employeurs à l'effort de construction mentionnés à l'article R. 313-9 (2° a, b) du code de la construction et de l'habitation. — `JORFTEXT000000835882`
+- Arrêté du 26 février 1979 fixant les conditions dans lesquelles le directeur départemental des affaires sanitaires et sociales fait appel au délégué des travaux pour l'instruction des dossiers d'opérations d'équipement. — `JORFTEXT000000832463`
+- Arrêté du 26 février 1979 relatif au fonctionnement des caisses autonomes mutualistes — `JORFTEXT000000832217`
+- Arrêté du 28 février 1979 relatif à l'examen professionnel ouvrant accès à l'emploi d'aide de laboratoire dans les établissements relevant du Livre IX du code de la santé publique. — `JORFTEXT000000461085`
+- Arrêté du 9 mars 1979 FIXANT LES MODALITES PARTICULIERES D'ASSIETTE DE LA TAXE SUR LA VALEUR AJOUTEE POUR L'IMPOSITION DES EQUIDES EN APPLICATION DE L'ARTICLE 204 BIS II DE L'ANNEXE II AU CODE GENERAL DES IMPOTS — `JORFTEXT000000642119`
+- Arrêté du 13 mars 1979 relatif aux caractéristiques techniques et aux prix des immeubles bâtis, acquis et améliorés avec l'aide de l'Etat, pour y aménager des logements en accession à la propriété. — `JORFTEXT000000832626`
+- Arrêté du 13 mars 1979 relatif aux prix témoins et prix de vente des logements acquis et améliorés en accession à la propriété bénéficiant des prêts aidés par l'Etat. — `JORFTEXT000000832625`
+- Arrêté du 14 mars 1979 RATIOS ET AUTRES ELEMENTS CARACTERISANT LA SITUATION FINANCIERE ET ECONOMIQUE DES ENTREPRISES AGRICOLES ADHERANT A UN CENTRE DE GESTION AGREE — `LEGITEXT000006069674`
+- Arrêté du 16 mars 1979 Modalités d'assiette des redevances dues au titre du contrôle de la construction et de l'exploitation des pipe-lines d'intérêt général ou soumis à déclaration — `JORFTEXT000000288059`
+- Arrêté du 20 mars 1979 MODIFIANT LES TAUX DE L'INDEMNITE VERSEE AUX STAGIAIRES SUIVANT DES STAGES DE PROMOTION. — `JORFTEXT000000832706`
+- Arrêté du 20 mars 1979 relatif à l'importation de viandes fraîches de volaille en provenance des pays autres que les Etats membres de la Communauté économique européenne — `JORFTEXT000000838224`
+- Arrêté du 27 mars 1979 fixant les conditions d'application de l'article R. 138 du code de la route en ce qui concerne la vitesse maximale et le chargement des tracteurs agricoles, des machines agricoles automotrices et de leurs remorques — `JORFTEXT000000838694`
+- Arrêté du 27 mars 1979 relatif aux concours pour l'accès à la classe fonctionnelle des emplois de technicien de laboratoire et de préparateur en pharmacie. — `JORFTEXT000000837982`
+- Arrêté du 28 mars 1979 FIXANT LA COMPOSITION DES DOSSIERS DE DECLARATION DE CREATION, DE DEMANDE D'APPROBATION DE COMPETENCE ET DE DEMANDE D'AGREMENT DES SERVICES MEDICAUX DU TRAVAIL. — `JORFTEXT000000458757`
+- Arrêté du 28 mars 1979 relatif à la prévention des accidents du travail agricole susceptibles d'être provoqués par les accumulateurs de matières. — `JORFTEXT000000486326`
+- Arrêté du 2 avril 1979 relatif à l'installation et l'utilisation de systèmes d'alarme sonore audibles de la voie publique. — `LEGITEXT000006074572`
+- Arrêté du 5 avril 1979 relatif à l'importation de viandes de lapins domestiques — `JORFTEXT000000285692`
+- Arrêté du 9 avril 1979 fixant les cotisations sociales d'origine légale afférentes à l'emploi des apprentis relevant du régime de protection sociale agricole. — `JORFTEXT000000860497`
+- Arrêté du 12 avril 1979 portant modification de l'arrêté du 18 septembre 1975 portant statut des fédérations départementales des chasseurs. — `JORFTEXT000000838454`
+- Arrêté du 23 avril 1979 relatif à l'attribution d'une prime aux acquéreurs de chauffe-eau solaires — `LEGITEXT000006074115`
+- Arrêté du 24 avril 1979 fixant la liste des escargots dont le ramassage et la cession à titre gratuit ou onéreux peuvent être interdits ou autorisés — `JORFTEXT000000644214`
+- Arrêté du 25 avril 1979 RELATIF A LA COMMISSION TECHNIQUE D'ORIENTATION ET DE RECLASSEMENT PROFESSIONNEL. — `JORFTEXT000000285219`
+- Arrêté du 25 avril 1979 pris pour l'application de la loi n° 79-12 du 3 janvier 1979 relative aux sociétés d'investissement à capital variable — `JORFTEXT000000462587`
+- Arrêté du 27 avril 1979 fixant les conditions de remboursement des frais occasionnés par les prélèvements de reins humains destinés à la greffe. — `JORFTEXT000000285458`
+- Arrêté du 2 mai 1979 pris pour l'application du décret n° 78-993 du 4 octobre 1978 concernant les véhicules automobiles — `LEGITEXT000006071379`
+- Arrêté du 18 mai 1979 portant diverses dispositions relatives aux armes historiques comprises dans la 8e catégorie — `JORFTEXT000000463599`
+- Arrêté du 28 mai 1979 relatif à l'emploi de phosphate tricalcique à titre d'agent anti-agglomérant dans certaines préparations pulvérulentes pour boissons — `JORFTEXT000000836136`
+- Arrêté du 5 juin 1979 RELATIF AUX COTISATIONS FORFAITAIRES DE SECURITE SOCIALE AFFERENTES A L'EMPLOI DES APPRENTIS. — `JORFTEXT000000644797`
+- Arrêté du 6 juin 1979 relatif au comité des études préparatoires au diplôme d'Etat d'ambulancier. — `JORFTEXT000000641322`
+- Arrêté du 8 juin 1979 relatif à la composition de la commission d'évaluation de l'écotoxicité des substances chimiques. — `JORFTEXT000000460925`
+- Arrêté du 11 juin 1979 RELATIF AU REGIME DE REMUNERATION DES AGENTS NON TITULAIRES APPELES A SUIVRE DES ACTIONS DE FORMATION PROFESSIONNELLE CONTINUE ORGANISEES OU AGREEES PAR LES ETABLISSEMENTS, COLLECTIVITES ET SYNDICATS INTERHOSPITALIERS. — `JORFTEXT000000458556`
+- Arrêté du 11 juin 1979 fixant le régime de rémunération des agents non titulaires appelés à dispenser ou à suivre des actions de préparation aux concours et examens donnant accès aux emplois des établissements, collectivités et syndicats interhospitaliers. — `JORFTEXT000000288315`
+- Arrêté du 13 juin 1979 RELATIF AU TAUX DE L'ALLOCATION PREVUE A L'ARTICLE 14 DU DECRET N. 68-1130 DU 16 DECEMBRE 1968. — `JORFTEXT000000669689`
+- Arrêté du 13 juin 1979 portant création d'un service technique des remontées mécaniques — `LEGITEXT000006075093`
+- Arrêté du 14 juin 1979 relatif au régime indemnitaire des personnels techniques du service national des examens de permis de conduire. — `JORFTEXT000000311338`
+- Arrêté du 14 juin 1979 relatif à la commission de sécurité du transport, de la distribution et de l'utilisation du gaz — `JORFTEXT000000486558`
+- Arrêté du 18 juin 1979 relatif à l'application de l'article 12 de la loi 12 du 3 janvier 1979 relative aux sociétés d'investissement à capital variable — `JORFTEXT000000288080`
+- Arrêté du 18 juin 1979 relatif à la rémunération des médecins qui apportent leur concours aux services extérieurs de l'éducation surveillée autres que les médecins psychiatres. — `JORFTEXT000000308660`
+- Arrêté du 20 juin 1979 relatif aux prêts aidés par l'Etat pour l'agrandissement de logements existants ou l'aménagement à usage de logement de locaux non destinés à l'habitation — `JORFTEXT000000461123`
+- Arrêté du 26 juin 1979 relatif à l'organisation de l'inspection générale de l'enseignement maritime — `JORFTEXT000031422700`
+- Arrêté du 27 juin 1979 Modification du champ d'application géographique des allègements fiscaux prévus en faveur du développement régional et de l'amélioration des structures des entreprises. — `LEGITEXT000006069745`
+- Arrêté du 2 juillet 1979 relatif à la mise en oeuvre de la procédure d'injonction prévue à l'article L. 424, alinéa 6, du code de la sécurité sociale (dispositions générales étendues de prévention contre les accidents du travail et les maladies professionnelles). Activités relevant des industries chimiques et des industries et commerces de l'alimentation. — `JORFTEXT000000307946`
+- Arrêté du 2 juillet 1979 relatif à la mise en oeuvre de la procédure d'injonction prévue à l'article L. 424, alinéa 6, du code de la sécurité sociale (dispositions générales étendues de prévention contre les accidents du travail et les maladies professionnelles). Activités relevant des industries des cuirs et peaux — `JORFTEXT000000670166`
+- Arrêté du 2 juillet 1979 relatif à la mise en oeuvre de la procédure d'injonction prévue à l'article L. 424, alinéa 6, du code de la sécurité sociale (dispositions générales étendues de prévention contre les accidents du travail et les maladies professionnelles. Activités relevant de diverses branches professionnelles — `JORFTEXT000000307947`
+- Arrêté du 3 juillet 1979 RELATIF AU TEMPS DE TRAVAIL DES JOCKEYS — `JORFTEXT000000486569`
+- Arrêté du 3 juillet 1979 fixant le code général de mesure relatif au bruit aérien émis par les matériels et engins de chantier. — `JORFTEXT000000676022`
+- Arrêté du 3 juillet 1979 relatif à l'examen professionnel prévu par l'article 8 bis II du décret 62-1198 du 3 octobre 1962. — `JORFTEXT000000832859`
+- Arrêté du 3 juillet 1979 relatif à la construction des téléskis — `JORFTEXT000000308906`
+- Arrêté du 18 juillet 1979 RELATIF A L'AJUSTEMENT PORTUAIRE DE LA CONTRIBUTION PATRONALE VERSEE A LA CAISSE NATIONALE DE GARANTIE DES OUVRIERS DOCKERS. — `JORFTEXT000000861668`
+- Arrêté du 30 juillet 1979 fixant les modalités d'attribution de la carte "Station debout pénible". — `JORFTEXT000000858655`
+- Arrêté du 30 juillet 1979 relatif aux règles techniques et de sécurité applicables aux stockages fixes d'hydrocarbures liquéfiés non soumis à la législation des installations classées ou des immeubles recevant du public — `JORFTEXT000000310144`
+- Arrêté du 30 juillet 1979 relatif aux règles techniques et de sécurité des stations de distribution de carburant liquéfié non classées - Annexe . — `JORFTEXT000000310145`
+- Arrêté du 30 juillet 1979 relatif à la reconnaissance d'une organisation interprofessionnelle agricole — `JORFTEXT000049245434`
+- Arrêté du 1 août 1979 fixant le taux de l'indemnité de responsabilité attribuée aux personnels de direction énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique. — `JORFTEXT000000858888`
+- Arrêté du 1 août 1979 relatif à l'agrément d'organismes pour effectuer des contrôles de poussières à l'émission — `LEGITEXT000006074448`
+- Arrêté du 6 août 1979 LISTE COMPLEMENTAIRE DES SUBSTANCES MINERALES SOLIDES DONT L'EXTRACTION PEUT DONNER DROIT A LA CONSTITUTION DE PROVISIONS POUR RECONSTITUTION DE GISEMENTS. — `LEGITEXT000006069669`
+- Arrêté du 6 août 1979 fixant les taux et modalités de versement de la cotisation d'assurance volontaire maladie et maternité dans les professions agricoles. — `JORFTEXT000000492330`
+- Arrêté du 8 août 1979 PORTANT APPLICATION DU DECRET N. 78-77 DU 17 JANVIER 1978 RELATIF AU REMPLACEMENT DE L'OBLIGATION DE PRIORITE D'EMPLOI DE TRAVAILLEURS HANDICAPES PAR LA FOURNITURE DE TRAVAUX AUX ETABLISSEMENTS DE TRAVAIL PROTEGES. — `JORFTEXT000000493034`
+- Arrêté du 8 août 1979 relatif à l’index de correction applicable à la Réunion — `JORFTEXT000000858414`
+- Arrêté du 10 août 1979 relatif aux modalités d'agrément des laboratoires pour certains types d'analyses des eaux — `JORFTEXT000000858915`
+- Arrêté du 10 août 1979 relatif aux qualifications professionnelles des sapeurs-pompiers — `JORFTEXT000000493038`
+- Arrêté du 24 août 1979 portant application du chapitre 2 de la directive d'aménagement national relative à la protection et à l'aménagement de la montagne approuvée par le décret n° 77-1281 du 22 novembre 1977 — `JORFTEXT000000859874`
+- Arrêté du 27 août 1979 PRIS POUR L'APPLICATION DE L'ARTICLE 267 BIS DE L'ANNEXE II AU CODE GENERAL DES IMPOTS. — `JORFTEXT000000646383`
+- Arrêté du 28 août 1979 modifiant un précédent arrêté fixant l’index de correction applicable à la Réunion — `JORFTEXT000000493268`
+- Arrêté du 28 août 1979 relatif aux prêts aidés par l'Etat pour le financement de chauffe-eau solaires — `JORFTEXT000000288321`
+- Arrêté du 30 août 1979 abrogeant l'arrêté du 29 mai 1975 fixant la liste des oiseaux et autres espèces de gibier dont la chasse et la destruction sont interdites en zone de chasse maritime — `JORFTEXT000000288810`
+- Arrêté du 14 septembre 1979 fixant la forme et les conditions de délivrance et d'utilisation à l'importation et à l'exportation de l'autorisation prévue par l'article 5 de la loi n° 76-629 du 10 juillet 1976 relative à la protection de la nature \*végétaux non cultivés, animaux non domestiques, production, détention, cession, utilisation, transport, introduction espèces protégées\* — `JORFTEXT000000458428`
+- Arrêté du 15 septembre 1979 relatif à la création auprès du ministre de l'environnement et du cadre de vie d'un conseil de la recherche sur l'environnement et le cadre de vie — `LEGITEXT000006074449`
+- Arrêté du 20 septembre 1979 concernant les informations et résultats d'essais à fournir pour toute substance chimique mise pour la première fois sur le marché — `JORFTEXT000000641514`
+- Arrêté du 26 septembre 1979 fixant le montant des redevances dues par les fabricants et importateurs de substances et préparations en application de l'article R. 231-62 du code du travail. — `JORFTEXT000000288808`
+- Arrêté du 2 octobre 1979 portant organisation de la direction de la prévention des pollutions — `LEGITEXT000006074450`
+- Arrêté du 4 octobre 1979 relatif à la fixation de la date de début des vendanges des vignes produisant des vins délimités de qualité supérieure — `JORFTEXT000000465471`
+- Arrêté du 5 octobre 1979 FIXANT LES CONDITIONS ET MODALITES DE REGLEMENT DES FRAIS OCCASIONNES PAR LES DEPLACEMENTS DES PERSONNES QUI REPONDENT A UNE CONVOCATION DE LA COMMISSION DEPARTEMENTALE DE L'EDUCATION SPECIALE OU DE SON EQUIPE TECHNIQUE. — `JORFTEXT000000463195`
+- Arrêté du 8 octobre 1979 relatif au recrutement des attachés communaux affectés au traitement de l'information. — `JORFTEXT000000289321`
+- Arrêté du 8 octobre 1979 relatif à l'introduction d'une option informatique dans le programme des concours de rédacteurs communaux. — `JORFTEXT000000645823`
+- Arrêté du 15 octobre 1979 relatif aux indemnités allouées aux sapeurs-pompiers professionnels en stage à l'Ecole nationale supérieure de sapeurs-pompiers. — `JORFTEXT000000463189`
+- Arrêté du 16 octobre 1979 fixant les catégories d'utilisateurs de véhicules à deux roues à moteur pour lesquels le port du casque est obligatoire — `LEGITEXT000006075092`
+- Arrêté du 22 octobre 1979 relatif aux prêts consentis aux victimes de sinistres agricoles — `JORFTEXT000000839177`
+- Arrêté du 24 octobre 1979 SURFACES MINIMA D'INSTALLATION ET COEFFICIENTS D'EQUIVALENCE EN MATIERE DE CUMULS D'EXPLOITATIONS OU DE FONDS AGRICOLES DANS DIVERS DEPARTEMENTS - ARDECHE — `JORFTEXT000000839195`
+- Arrêté du 26 octobre 1979 SUPPRESSION DE CERTAINES OBLIGATIONS IMPOSEES AUX ENTREPRISES D'ASSURANCE, DE CAPITALISATION ET D'EPARGNE EN MATIERE DE TAXE SUR LA VALEUR AJOUTEE. — `JORFTEXT000000641893`
+- Arrêté du 7 novembre 1979 portant création au sein du commissariat à l'énergie atomique d'une agence nationale pour la gestion des déchets radioactifs — `JORFTEXT000000646575`
+- Arrêté du 13 novembre 1979 portant désignation de l'établissement technique chargé de certaines expertises en matière d'armes à feu et de munitions — `JORFTEXT000000650613`
+- Arrêté du 15 novembre 1979 fixant les indices de référence servant au calcul du traitement applicable au personnel navigant professionnel du service de la formation aéronautique et du contrôle technique de la direction générale de l'aviation civile. — `JORFTEXT000000673928`
+- Arrêté du 20 novembre 1979 concernant la lutte contre la pollution des eaux (application du décret n° 73-218 du 23 février 1973) — `JORFTEXT000000287626`
+- Arrêté du 20 novembre 1979 relatif aux conditions d'attribution des primes à l'amélioration de l'habitat pour réaliser des travaux de mise aux normes, d'amélioration du confort et d'adaptation des logements aux besoins des handicapés physiques et des travailleurs manuels appelés à travailler la nuit. — `JORFTEXT000000464003`
+- Arrêté du 20 novembre 1979 portant règlement sanitaire du département de Paris. — `LEGITEXT000006070308`
+- Arrêté du 27 novembre 1979 RELATIF AUX ETUDES PREPARATOIRES ET AUX EPREUVES DU DIPLOME D'ETAT DE MASSEUR-KINESITHERAPEUTE ET A L'ADMISSION DANS LES ECOLES DE MASSO-KINESITHERAPIE. — `JORFTEXT000000282554`
+- Arrêté du 27 novembre 1979 pris pour l'application de la loi n° 79-594 du 13 juillet 1979 et du décret n° 79-835 du 27 septembre 1979 sur les fonds communs de placement — `JORFTEXT000000464182`
+- Arrêté du 4 décembre 1979 PORTANT APPLICATION DE L'ARTICLE 2 DU DECRET N° 46-2880 DU 10 DECEMBRE 1946 PORTANT APPLICATION DES DISPOSITIONS DU LIVRE V DU CODE DE LA SECURITE SOCIALE. — `JORFTEXT000000462609`
+- Arrêté du 5 décembre 1979 relatif aux conditions d'emploi du diquat — `JORFTEXT000000458207`
+- Arrêté du 7 décembre 1979 relatif aux concours apportés aux collectivités locales et à leurs groupements par l'Etat (services de l'équipement et de l'agriculture) en application des lois n° 48-1530 du 29 septembre 1948 et n° 55-985 du 26 juillet 1955 — `JORFTEXT000000653990`
+- Arrêté du 20 décembre 1979 relatif à l'application du plan de chasse \*du grand gibier\* — `JORFTEXT000000838752`
+- Arrêté du 20 décembre 1979 relatif à la procédure d'indemnisation des dégâts causés par le gibier soumis au plan de chasse et par les sangliers — `JORFTEXT000000654007`
+- Arrêté du 21 décembre 1979 CALCUL DE LA PROVISION POUR RISQUES PARTICULIERS SUR OPERATIONS DE CREDIT A MOYEN ET A LONG TERME CONSTITUEE PAR LA CAISSE NATIONALE DE CREDIT AGRICOLE. — `JORFTEXT000000838974`
+- Arrêté du 27 décembre 1979 fixant les conditions d'obtention et programme des connaissances exigées pour la délivrance du certificat de pilote hauturier — `JORFTEXT000000651868`
+- Arrêté du 27 décembre 1979 relatif au régime spécial de sécurité sociale des industries électriques et gazières. — `JORFTEXT000000651861`
+
+## 1980
+
+- Arrêté du 16 janvier 1980 FIXANT LA REDEVANCE REPRESENTATIVE DE FRAIS DUE PAR LES EMPLOYEURS DE TRAVAILLEURS SALARIES RESSORTISSANTS DE CERTAINS PAYS D'AFRIQUE AU SUD DU SAHARA ANCIENNEMENT SOUS ADMINISTRATION FRANCAISE. — `JORFTEXT000000285973`
+- Arrêté du 23 janvier 1980 relatif aux précautions à prendre pour l'avitaillement des aéronefs en carburants sur les aérodromes — `JORFTEXT000000461860`
+- Arrêté du 24 janvier 1980 relatif aux cotisations forfaitaires de sécurité sociale dues pour les stagiaires de la formation professionnelle continue non rémunérés ou rémunérés par l'Etat — `JORFTEXT000000674593`
+- Arrêté du 1 février 1980 portant application du décret n° 78-474 du 29 mars 1978 relatif à l'agrément des assistantes maternelles — `JORFTEXT000000679765`
+- Arrêté du 15 février 1980 RELATIF AUX TRAVAUX DE DECORATION AU TITRE DU 1 P. 100 DANS LES CONSTRUCTIONS REALISEES PAR LE MINISTERE DU TRAVAIL ET DE LA PARTICIPATION. — `JORFTEXT000000838267`
+- Arrêté du 15 février 1980 relatif aux modalités de retrait des pièces de 5 F en argent, de 10 F en argent et de 50 F en argent — `JORFTEXT000000835958`
+- Arrêté du 15 février 1980 relatif à l'homologation des motocycles équipés de moteurs à allumage commandé en ce qui concerne les émissions de gaz polluants par le moteur conformément aux dispositions du règlement n° 40 annexé à l'accord de Genève du 20 mars 1958 — `JORFTEXT000000652067`
+- Arrêté du 25 février 1980 relatif au classement et à l'échelonnement indiciaire des personnels d'encadrement et de surveillance des écoles de cadres et des écoles et centres préparant aux professions paramédicales relevant des établissements d'hospitalisation publics. — `JORFTEXT000000832715`
+- Arrêté du 25 février 1980 relatif à l'emploi du stéaroyl-2-lactylate de calcium et du stéaroyl-2-lactylate de sodium en alimentation — `JORFTEXT000000650003`
+- Arrêté du 27 février 1980 portant mise en oeuvre de la procédure d'injonction prévue à l'article L424 \*nouveau L422-4\* alinéa 6, du code de la sécurité sociale (Dispositions générales étendues de prévention contre les accidents du travail et les maladies professionnelles dans les activités relevant des industries des cuirs et peaux). — `JORFTEXT000000655328`
+- Arrêté du 28 février 1980 portant création du certificat d'aptitude professionnelle "émailleur d'art sur métaux" — `JORFTEXT000000288104`
+- Arrêté du 6 mars 1980 fixant le modèle d'attestation de versement des cotisations délivrées aux entreprises de travail temporaire et modèle d'attestation de garantie financière délivrée par le garant d'une entreprise de travail temporaire (conformément aux articles L. 124-8 et R. 124-11 du code du travail). — `LEGITEXT000006073622`
+- Arrêté du 24 mars 1980 relatif aux assistantes hospitalières des hospices civils de Lyon. — `JORFTEXT000000486807`
+- Arrêté du 31 mars 1980 relatif à la réglementation des installations électriques des établissements réglementés au titre de la législation sur les installations classées et susceptibles de présenter des risques d'explosion — `JORFTEXT000000491661`
+- Arrêté du 3 avril 1980 relatif au classement et à l'échelonnement indiciaires de certains agents des services médicaux des établissements d'hospitalisation publics et de certains établissements à caractère social. — `JORFTEXT000000861211`
+- Arrêté du 28 avril 1980 RELATIF A LA CONVENTION TYPE PREVUE A L'ARTICLE D. 322-16 DU CODE DU TRAVAIL — `LEGITEXT000006072094`
+- Arrêté du 6 mai 1980 interdisant l'emploi de certains appâts ou amorces naturels ou artificiels dans les eaux de 1ère catégorie — `JORFTEXT000000676968`
+- Arrêté du 6 mai 1980 relatif aux conditions de délivrance et d'emploi de l'aldicarbe en agriculture — `JORFTEXT000000674157`
+- Arrêté du 9 mai 1980 FIXANT LE TAUX RETENU POUR LE CALCUL DU PRELEVEMENT EXCEPTIONNEL INSTITUE PAR L'ARTICLE 9 DE LA LOI DE FINANCES POUR 1980. — `JORFTEXT000000492570`
+- Arrêté du 20 mai 1980 fixant la liste des commissions, conseils ou comités administratifs ou paritaires appelés à traiter des problèmes d'emploi et de formation ou jurys d'examen donnant droit à autorisation d'absence de la part des employeurs — `JORFTEXT000000311347`
+- Arrêté du 21 mai 1980 PRIS POUR L'APPLICATION DU DECRET 80-372 DU 21 MAI 1980. — `JORFTEXT000000311343`
+- Arrêté du 21 mai 1980 relatif à l'équipement et exploitation des installations thermiques consommant des huiles usagées — `JORFTEXT000000855711`
+- Arrêté du 2 juin 1980 portant classement indiciaire des sapeurs-pompiers professionnels — `JORFTEXT000000676523`
+- Arrêté du 2 juin 1980 relatif à la durée de carrière des sapeurs-pompiers professionnels — `JORFTEXT000000492151`
+- Arrêté du 4 juin 1980 RELATIF A LA REMUNERATION DES MEDIATEURS, DES EXPERTS ET DES PERSONNES QUALIFIEES APPELES A INTERVENIR DANS LE REGLEMENT DES CONFLITS COLLECTIFS DE TRAVAIL. — `JORFTEXT000000855714`
+- Arrêté du 9 juin 1980 relatif à diverses primes et indemnités du personnel communal dont les taux et le montant sont déterminés par des textes applicables aux agents de l'Etat. — `JORFTEXT000000679804`
+- Arrêté du 10 juin 1980 relatif à l'indemnité pour utilisation d'outillage personnel susceptible d'être allouée à certains agents communaux. — `JORFTEXT000000491918`
+- Arrêté du 19 juin 1980 fixant la liste des services techniques et des bibliothèques relevant du ministère des universités ou d'un autre département ministériel dans lesquels le corps des gardiens et le corps des magasiniers des bibliothèques (personnels de service) ont vocation à servir. — `JORFTEXT000000312859`
+- Arrêté du 19 juin 1980 réglementant l’emploi du chalut à grande ouverture verticale dans les eaux territoriales — `JORFTEXT000035824257`
+- Arrêté du 23 juin 1980 fixant le taux de l'indemnité de responsabilité attribuée aux personnels de direction énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique. — `JORFTEXT000000314771`
+- Arrêté du 25 juin 1980 portant approbation des dispositions générales du règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP). — `JORFTEXT000000290033`
+- Arrêté du 3 juillet 1980 fixant les modalités de la bonification des intérêts des emprunts contractés pour l'acquisition et la transformation des navires de commerce et de pêche — `JORFTEXT000000314533`
+- Arrêté du 4 juillet 1980 MODIFICATION DES CONDITIONS D'EXONERATION DE L'IMPOT SUR LES SPECTACLES DES JOURNALISTES MEMBRES DE LA CRITIQUE SPORTIVE. — `JORFTEXT000000862181`
+- Arrêté du 4 juillet 1980 RELATIF AUX COTISATIONS DE RACHAT D'ASSURANCE VOLONTAIRE VIEILLESSE DUES PAR LES PERSONNES ASSUMANT BENEVOLEMENT LES OBLIGATIONS D'UNE TIERCE PERSONNE AUPRES D'UN MEMBRE DE LEUR FAMILLE. — `JORFTEXT000000861717`
+- Arrêté du 4 juillet 1980 fixant le nombre d'allocations journalières servies dans les départements d'outre-mer aux femmes seules sans activité professionnelle visées a l'article 2 du décret n° 75-450 du 9 juin 1975. — `JORFTEXT000000314765`
+- Arrêté du 4 juillet 1980 relatif au seuil prévu par le décret n° 79-518 du 29 juin 1979 relatif aux concessions d'endigage et d'utilisation des dépendances du domaine public maritime maintenues dans ce domaine en dehors des ports. — `JORFTEXT000000314764`
+- Arrêté du 11 juillet 1980 FIXANT LA LISTE DES PIECES JUSTIFICATIVES POUR LE CALCUL DES COTISATIONS A L'ASSURANCE PERSONNELLE — `JORFTEXT000000862178`
+- Arrêté du 11 juillet 1980 FIXANT LES CAS D'EXCEPTION A LA CONDITION DE DUREE DE RESIDENCE POUR L'ADHESION A L'ASSURANCE PERSONNELLE. — `JORFTEXT000000861950`
+- Arrêté du 11 juillet 1980 RELATIF A LA COTISATION A L'ASSURANCE PERSONNELLE DES ASSURES DE MOINS DE VINGT-SEPT ANS. — `JORFTEXT000000492132`
+- Arrêté du 1 août 1980 fixant les modalités des concours et examens professionnels pour l'accès aux emplois d'adjoint ou adjointe d'internat des écoles et centres préparant aux professions paramédicales relevant des établissements d'hospitalisation publics. — `JORFTEXT000000658016`
+- Arrêté du 1 août 1980 fixant les modalités des concours pour l'accès aux emplois de directeur ou directeur technique des écoles de cadres relevant des établissements d'hospitalisation publics. — `JORFTEXT000000287729`
+- Arrêté du 1 août 1980 fixant les modalités des concours pour l'accès aux emplois de moniteur des écoles de cadres et des écoles et centres préparant Aux professions paramédicales relevant d'un établissement d'hospitalisation public. — `JORFTEXT000000838252`
+- Arrêté du 5 août 1980 PORTANT EXONERATION DE LA COTISATION D'ASSURANCE MALADIE ET MATERNITE DU REGIME DES ETUDIANTS EN FAVEUR DE CERTAINS ETUDIANTS ETRANGERS BOURSIERS. — `JORFTEXT000000832747`
+- Arrêté du 11 août 1980 relatif au dispositif sanitaire de lutte contre les maladies des abeilles — `JORFTEXT000000833225`
+- Arrêté du 22 août 1980 relatif au tarif de responsabilité applicable aux produits d'origine humaine utilisés pour les inséminations artificielles. — `JORFTEXT000000832967`
+- Arrêté du 12 septembre 1980 portant application du décret n° 79-22 du 10 janvier 1979 modifiant le décret n° 71-612 du 15 juillet 1971 pris en application de l'article 26 de l'ordonnance n° 67-706 du 21 août 1967 et relatif au versement direct par certains organismes et services des prestations familiales. — `JORFTEXT000000658515`
+- Arrêté du 23 septembre 1980 portant homologation d'une décision de la commission nationale de l'informatique et des libertés fixant le montant de la redevance perçue à l'occasion de la délivrance de copies d'informations nominatives faisant l'objet de traitements automatisés. — `JORFTEXT000000292654`
+- Arrêté du 24 septembre 1980 fixant les conditions de transport de personnes et d'un chargement sur les motocyclettes, tricycles et quadricycles à moteur, cyclomoteurs et cycles — `JORFTEXT000000292443`
+- Arrêté du 1 octobre 1980 relatif à l'échelonnement indiciaire du personnel de direction des foyers de l'enfance et des établissements pour mineurs inadaptés mentionnés à l'article L. 792 (4° et 5°) du code de la santé publique — `JORFTEXT000000292640`
+- Arrêté du 14 octobre 1980 DELIVRANCE ET UTILISATION DES VIGNETTES MOBILES ATTESTANT LE PAIEMENT DES TAXES SUR LES VEHICULES A MOTEUR — `JORFTEXT000000855643`
+- Arrêté du 15 octobre 1980 fixant les modalités de l'inventaire du degré de pollution des eaux dans les rivières et les canaux — `JORFTEXT000000861726`
+- Arrêté du 16 octobre 1980 relatif aux modalités de publication et de consultation des documents administratifs — `JORFTEXT000000861968`
+- Arrêté du 16 octobre 1980 relatif à diverses indemnités pouvant être allouées à certains personnels des services culturels communaux. — `JORFTEXT000000489577`
+- Arrêté du 20 octobre 1980 relatif au retrait de la consommation des viandes et abats provenant d'animaux de boucherie ayant reçu des anabolisants interdits — `JORFTEXT000000855485`
+- Arrêté du 21 octobre 1980 relatif à la rémunération des agents non titulaires des communes et de leurs établissements publics. — `JORFTEXT000000317084`
+- Arrêté du 22 octobre 1980 approuvant le contrat type des agents contractuels des établissements publics chargés des parcs nationaux — `JORFTEXT000000861242`
+- Arrêté du 22 octobre 1980 portant codification des règles de conformité des appareils et matériels à gaz aux normes françaises les concernant lorsqu'ils sont situés à l'intérieur des bâtiments ou de leurs dépendances — `JORFTEXT000000861491`
+- Arrêté du 30 octobre 1980 abrogeant l'arrêté du 5 octobre 1976 fixant le montant des cotisations de sécurité sociale dues pour les personnes employées par les entreprises de sondage d'opinion publique. — `JORFTEXT000000316660`
+- Arrêté du 4 novembre 1980 fixant la liste des actes réservés de bactériologie et de virologie. — `JORFTEXT000000486849`
+- Arrêté du 12 novembre 1980 portant interdiction d'inscription au registre français d'immatriculation des avions à réaction subsoniques quelle que soit leur masse et des avions à hélices de masse maximale au décollage inférieure ou égale à 5 700 kg dépourvus de certificats de limitation de nuisances — `JORFTEXT000000492596`
+- Arrêté du 17 novembre 1980 RELATIF AUX COMMISSIONS REGIONALES CONSULTATIVES D'EMPLOI ET DE RECLASSEMENT DES TRAVAILLEURS HANDICAPES. — `LEGITEXT000006072079`
+- Arrêté du 20 novembre 1980 relatif au retrait de la consommation des viandes provenant d'animaux ayant reçu des substances à activité antimicrobienne ou antiparasitaire interdites ou administrées sans respect des dispositions en vigueur — `JORFTEXT000000322726`
+- Arrêté du 25 novembre 1980 pris pour l'application du décret n° 77-892 du 4 aout 1977 relatif au livret d'épargne du travailleur manuel — `JORFTEXT000000832982`
+- Arrêté du 28 novembre 1980 relatif à l'identification des veaux et des porcins destinés à la boucherie — `JORFTEXT000000491911`
+- Arrêté du 1 décembre 1980 relatif à l'exécution de certaines missions de contrôles et d'expertises techniques en matière d'armes et de munitions dans les départements d'outre-mer — `JORFTEXT000000680029`
+- Arrêté du 3 décembre 1980 fixant les conditions de délivrance des attestations de capacité pour effectuer les actes de prélèvement biologique, prévues par l'article 1er du décret n° 80-987 du 3 décembre 1980. — `JORFTEXT000000491915`
+- Arrêté du 8 décembre 1980 Conditions d'octroi sur agrément du régime spécial des fusions aux opérations de scission préparatoires à des transmissions à titre gratuit. — `JORFTEXT000000679791`
+- Arrêté du 8 décembre 1980 relatif à la dispense de passation de marché accordée aux adhérents des groupements visés au livre IV du code des marchés publics pour l'exécution de certaines prestations — `JORFTEXT000000838288`
+- Arrêté du 16 décembre 1980 relatif au taux de travail maximal admissible des appareils à pression de gaz soumis aux dispositions de l'arrêté du 23 juillet 1943 — `JORFTEXT000000463034`
+- Arrêté du 19 décembre 1980 relatif à l'organisation et fonctionnement de l'inspection des installations classées pour la protection de l'environnement relevant du ministre de la défense — `JORFTEXT000000676984`
+- Arrêté du 24 décembre 1980 fixant les dispositions relatives à l'application du décret n° 80-637 1980-08-04 modifiant le code de la construction et de l'habitation (partie règlementaire) en vue de rendre accessibles et adaptables aux personnes handicapées à mobilité réduite les bâtiments d'habitation collectifs neuf et les logements qu'ils contiennent. — `JORFTEXT000000838513`
+- Arrêté du 24 décembre 1980 fixant les modalités de l'examen professionnel pour l'accès à l'emploi d'ergothérapeute prévu à l'article 35 du décret n° 80-253 du 3 avril 1980. — `JORFTEXT000000652080`
+- Arrêté du 24 décembre 1980 relatif aux indemnités allouées aux agents des établissements visés à l'article L. 792 du code de la santé publique effectuant un stage de formation à l'école nationale de la santé publique. — `JORFTEXT000000287965`
+- Arrêté du 24 décembre 1980 relatif aux indemnités de stage susceptibles d'être allouées aux agents des établissements visés à l'article L. 792 du code de la santé publique. — `JORFTEXT000000837020`
+- Arrêté du 30 décembre 1980 relatif au rachat des cotisations d'assurance volontaire vieillesse par les titulaires de l'indemnité de soins aux tuberculeux prévue à l'article L41 du code des pensions militaires d'invalidité et des victimes de guerre. — `LEGITEXT000006073927`
+- Arrêté du 31 décembre 1980 MODALITES D'APUREMENT DES COMPTES ET DE DEVOLUTION DES RESSOURCES DU COMITE INTERPROFESSIONNEL DE RENOVATION DES INDUSTRIES TEXTILES — `JORFTEXT000000293822`
+- Arrêté du 31 décembre 1980 relatif aux plafonds de ressources des bénéficiaires des nouvelles aides de l'Etat. — `JORFTEXT000000654060`
+
+## 1981
+
+- Arrêté du 19 janvier 1981 relatif à la date de versement des cotisations d'allocations familiales dues à titre personnel par les employeurs et travailleurs indépendants à une union de recouvrement. — `LEGITEXT000006073934`
+- Arrêté du 23 janvier 1981 relatif au modèle d'imprimé et liste des pièces justificatives concernant l'adhésion à l'assurance volontaire maladie et maternité des travailleurs non-salariés à l'étranger et des pensionnés des régimes français de retraite résidant à l'étranger. — `JORFTEXT000000842207`
+- Arrêté du 23 janvier 1981 relatif aux statuts types des caisses de base de l'organisation autonome d'assurance vieillesse des travailleurs non-salariés des professions artisanales. — `JORFTEXT000000293612`
+- Arrêté du 27 janvier 1981 relatif à l'emploi des bouteilles forgées de construction ancienne — `JORFTEXT000000842437`
+- Arrêté du 28 janvier 1981 fixant le coefficient de majoration applicable à la rémunération des personnels civils à statut ouvrier en service dans les bases françaises à Diégo-Suarez — `JORFTEXT000000862517`
+- Arrêté du 28 janvier 1981 relatif aux modalités d'attribution et au taux de l'indemnité de panier allouée aux sapeurs-pompiers professionnels — `JORFTEXT000000842675`
+- Arrêté du 28 janvier 1981 relatif à la teneur en soufre et composés sulfurés des gaz naturels transportés par canalisations de transport — `JORFTEXT000000655176`
+- Arrêté du 2 février 1981 relatif à la modification de l'arrêté du 8 juillet 1977 relatif aux ovoproduits destinés à la consommation humaine — `JORFTEXT000000842883`
+- Arrêté du 4 février 1981 relatif à la liste des titres exigés pour le recrutement par voie de concours sur titres des adjoints techniques des établissements visés à l'article L. 792 du code de la santé publique. — `JORFTEXT000000651933`
+- Arrêté du 12 février 1981 fixant l'index de correction applicable aux rémunérations des militaires en service dans certains territoires d'outre-mer — `JORFTEXT000000292668`
+- Arrêté du 17 février 1981 FIXANT LA DATE D'APPLICATION DE CERTAINES DISPOSITIONS DU CODE DU TRAVAIL RELATIVES AUX MACHINES ET APPAREILS DANGEREUX. — `JORFTEXT000000652143`
+- Arrêté du 18 février 1981 FIXANT LA DATE D'APPLICATION DE CERTAINES DISPOSITIONS DU DECRET N° 80-544 DU 15 JUILLET 1980 RELATIF AUX REGLES GENERALES D'HYGIENE ET DE SECURITE APPLICABLES A CERTAINES MACHINES ET A CERTAINS APPAREILS UTILISES POUR LE TRAVAIL DE MATERIAUX ET DE PRODUITS. — `LEGITEXT000006072369`
+- Arrêté du 21 février 1981 concernant la mise en service d'appareils d'éclairage électrique à main dits lampes baladeuses à incandescence. — `JORFTEXT000000836333`
+- Arrêté du 24 février 1981 LISTE COMPLEMENTAIRE DES VEHICULES SPECIAUX EXONERES DE LA TAXE DIFFERENTIELLE SUR LES VEHICULES A MOTEUR — `JORFTEXT000000653564`
+- Arrêté du 26 février 1981 fixant les conditions d'établissement et de perception des redevances d'usage des installations aménagées pour la réception des passagers et des marchandises sur les aéroports de France métropolitaine et d'outre-mer — `JORFTEXT000000316878`
+- Arrêté du 27 février 1981 relatif à l'homologation des dispositifs d'échappement adaptables aux véhicules réceptionnés au titre du code de la route. — `JORFTEXT000000839632`
+- Arrêté du 2 mars 1981 relatif aux dispositions applicables au secours viager dans les départements d'outre-mer. — `JORFTEXT000000840097`
+- Arrêté du 9 mars 1981 fixant le montant des indemnités et vacations susceptibles d'être allouées aux fonctionnaires retraités appelés à assurer le secrétariat des commissions de première instance du contentieux général de la sécurité sociale — `JORFTEXT000000463457`
+- Arrêté du 9 mars 1981 relatif au retrait de la consommation humaine des produits de la mer et d'eau douce conservés ou préparés à l'aide de substances non autorisées par la réglementation en vigueur — `JORFTEXT000000654297`
+- Arrêté du 10 mars 1981 relatif à l'application des dispositions de l'article 10 du décret n° 72-196 du 10 mars 1972 portant réforme du régime des subventions d'investissement de l'Etat — `JORFTEXT000000486396`
+- Arrêté du 12 mars 1981 fixant les conditions de recrutement et de nomination du personnel de direction des établissements sociaux mentionnés à l'article L. 792 (4° et 5°) du code de la santé publique — `JORFTEXT000000460789`
+- Arrêté du 16 mars 1981 RELATIF AU CONTRAT DE FORMATION ALTERNEE. — `JORFTEXT000000673956`
+- Arrêté du 18 mars 1981 relatif aux primes et indemnités du personnel relevant du livre IX du code de la santé publique dont les taux et les montants sont déterminés par des textes applicables aux agents de l'Etat. — `JORFTEXT000000859693`
+- Arrêté du 19 mars 1981 relatif aux indemnités du personnel relevant du livre IX du code de la santé publique dont les montants sont déterminés par des textes applicables aux agents communaux. — `JORFTEXT000000674179`
+- Arrêté du 20 mars 1981 relatif à l'attribution d'indemnités à certains personnels relevant du livre IX du code de la santé publique. — `JORFTEXT000000673963`
+- Arrêté du 20 mars 1981 relatif à l'indemnité susceptible d'être allouée aux agents relevant du livre IX du code de la santé publique aidant aux autopsies. — `JORFTEXT000000859694`
+- Arrêté du 24 mars 1981 RELATIF A LA DATE D'APPLICATION DE CERTAINES DISPOSITIONS DU CODE DU TRAVAIL RELATIVES AUX MACHINES ET APPAREILS DANGEREUX UTILISES EN AGRICULTURE. — `LEGITEXT000006072626`
+- Arrêté du 25 mars 1981 relatif aux marges de détail applicables à certains produits pétroliers finis dans le département de la Guyane — `LEGITEXT000006071492`
+- Arrêté du 25 mars 1981 relatif aux règles de compétence de la commission des marchés des charbonnages de France — `JORFTEXT000000875102`
+- Arrêté du 1 avril 1981 FIXANT LES PRESCRIPTIONS TECHNIQUES NECESSAIRES A L'APPLICATION DE CERTAINES DISPOSITIONS DU DECRET N° 81-170 DU 20 FEVRIER 1981 EN CE QUI CONCERNE LES MACHINES A SCIER, A LAME DE SCIE CIRCULAIRE, DESTINEES AU TRAVAIL DU BOIS, DU LIEGE ET AUTRES MATIERES SIMILAIRES. — `JORFTEXT000000487010`
+- Arrêté du 1 avril 1981 relatif au programme et à la durée des enseignements dispensés dans les centres de formation professionnelle d'avocats — `JORFTEXT000000677680`
+- Arrêté du 1 avril 1981 relatif aux prix des laits de consommation — `LEGITEXT000006071407`
+- Arrêté du 2 avril 1981 FIXANT LES PRESCRIPTIONS TECHNIQUES NECESSAIRES A L'APPLICATION DE CERTAINES DISPOSITIONS DU DECRET N° 81-171 DU 20 FEVRIER 1981 EN CE QUI CONCERNE LES MACHINES A DEGAUCHIR POUR LE TRAVAIL SUR UNE FACE DU BOIS, DU LIEGE ET AUTRES MATIERES SIMILAIRES. — `LEGITEXT000006072372`
+- Arrêté du 3 avril 1981 FIXANT LES PRESCRIPTIONS TECHNIQUES NECESSAIRES A L'APPLICATION DE CERTAINES DISPOSITIONS DU DECRET N° 81-172 DU 20 FEVRIER 1981 EN CE QUI CONCERNE LES MACHINES A RABOTER, A OUTIL ROTATIF, POUR LE TRAVAIL SUR UNE FACE DU BOIS, DU LIEGE ET AUTRES MATIERES SIMILAIRES. — `JORFTEXT000000487011`
+- Arrêté du 6 avril 1981 relatif aux conditions de délivrance et d'emploi en agriculture de terbuphos — `JORFTEXT000000323612`
+- Arrêté du 7 avril 1981 portant extension à l'agriculture des dispositions de divers arrêtés pris en application du décret n° 62-1454 du 14 novembre 1962. — `JORFTEXT000000486612`
+- Arrêté du 7 avril 1981 relatif à l'extension à l'agriculture des dispositions de divers arrêtés portant dérogation aux prescriptions du décret n° 62-1454 du 14 novembre 1962. — `JORFTEXT000000322460`
+- Arrêté du 8 avril 1981 relatif à la création à Marseille d'une zone de protection spéciale contre les pollutions atmosphériques — `JORFTEXT000000864620`
+- Arrêté du 10 avril 1981 RELATIF AU NON-RECOUVREMENT DES CREANCES DE FAIBLE MONTANT DES ORGANISMES DE SECURITE SOCIALE. — `JORFTEXT000000322734`
+- Arrêté du 14 avril 1981 relatif à la Composition et conditions de fonctionnement d'une commission des usagers du port pour le service du remorquage portuaire. — `JORFTEXT000000674424`
+- Arrêté du 22 avril 1981 FIXANT LA REVALORISATION DES PRESTATIONS FAMILIALES A SAINT-PIERRE-ET-MIQUELON. — `JORFTEXT000000865054`
+- Arrêté du 22 avril 1981 portant revalorisation des indemnités journalières d'assurance maladie à Saint-Pierre-et-Miquelon. — `JORFTEXT000000675250`
+- Arrêté du 22 avril 1981 portant revalorisation des indemnités journalières et des rentes d'accidents du travail dans le département de Saint-Pierre-et-Miquelon. — `JORFTEXT000000675251`
+- Arrêté du 27 avril 1981 FIXANT LES MODALITES DE REMBOURSEMENT AUX EMPLOYEURS DE LA REMUNERATION ET DES FRAIS DE TRANSPORT DE LEURS SALARIES PARTICIPANT AUX REUNIONS DE COMMISSIONS, CONSEILS OU COMITES ADMINISTRATIFS APPELES A TRAITER DES PROBLEMES D'EMPLOI ET DE FORMATION OU AUX JURYS D'EXAMEN — `JORFTEXT000000323611`
+- Arrêté du 27 avril 1981 portant modification de l'arrêté du 2 mai 1977 relatif aux concours d'admission aux sessions de formation des assistants organisées a l'école nationale de la santé publique pour l'accès aux emplois du personnel de direction des établissements énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique. — `LEGITEXT000006072991`
+- Arrêté du 4 mai 1981 relatif aux séjours de vacances collectives de mineurs de plus de quatorze ans. — `JORFTEXT000000676778`
+- Arrêté du 8 mai 1981 LISTE DES ACTIVITES EXTRACTIVES CONSIDEREES COMME INDUSTRIELLES POUR L'APPLICATION DE LA DEDUCTION FISCALE EN FAVEUR DES INVESTISSEMENTS REALISES DANS LES DEPARTEMENTS D'OUTRE-MER. — `JORFTEXT000000323854`
+- Arrêté du 8 mai 1981 relatif à l'application de l'article 3 du décret n° 81-481 du 8 mai 1981 relatif à l'organisation de l'administration dans le domaine de l'eau — `JORFTEXT000000865961`
+- Arrêté du 8 mai 1981 relatif à la commercialisation du gibier congelé d'importation. — `JORFTEXT000000841988`
+- Arrêté du 11 mai 1981 relatif aux sections internationales d’écoles élémentaires — `JORFTEXT000000871257`
+- Arrêté du 12 mai 1981 GRATUITE DU VISA DES PASSEPORTS TURCS ET SUD-AFRICAINS — `JORFTEXT000000492162`
+- Arrêté du 12 mai 1981 portant fixation du seuil au-dessus duquel les avis d'adjudication, d'appel d'offres ou d'appel de candidatures se rapportant aux marchés de l'Etat et à ceux des collectivités locales et de leurs établissements publics doivent être publiés au "Bulletin officiel des Annonces des Marchés publics" — `JORFTEXT000000323848`
+- Arrêté du 3 juin 1981 portant limitation d'emploi de certains appareils à cuisson rapide sous pression — `JORFTEXT000000292910`
+- Arrêté du 5 juin 1981 relatif aux titres et diplômes permettant l'inscription sur une liste de conseils juridiques — `JORFTEXT000000292917`
+- Arrêté du 18 juin 1981 fixant la liste des diplômes, certificats et autres titres de médecin délivrés par les Etats membres de la Communauté économique européenne, visée à l'article L. 356-2 (1°) du code de la santé publique. — `JORFTEXT000000652157`
+- Arrêté du 19 juin 1981 FIXANT LES DISPOSITIONS RELATIVES A LA MISE EN PLACE D'UN SYSTEME AUTOMATISE D'EXPLOITATION DES DECLARATIONS DE RECOLTE DE VIN — `JORFTEXT000000293165`
+- Arrêté du 22 juin 1981 FIXANT LES PRESCRIPTIONS TECHNIQUES NECESSAIRES A L'APPLICATION DE CERTAINES DISPOSITIONS DU DECRET N° 81-408 DU 15 AVRIL 1981 EN CE QUI CONCERNE LES TOUPIES VERTICALES SIMPLES DESTINEES AU TRAVAIL DU BOIS ET DES MATIERES SIMILAIRES — `JORFTEXT000000652585`
+- Arrêté du 6 juillet 1981 relatif aux modalités de vérification et d'essais des conditions de sécurité auxquelles doivent satisfaire les tracteurs agricoles et forestiers en cas de renversement — `JORFTEXT000000486629`
+- Arrêté du 8 juillet 1981 relatif à l'application de l'article 10 du décret n° 79-822 du 19 septembre 1979 en vue d'habiliter des collections de cultures afin de recevoir des dépôts de micro-organismes — `JORFTEXT000000290313`
+- Arrêté du 10 juillet 1981 RELATIF A L'ORGANISATION ET A L'ADMINISTRATION DE CAISSES D'ASSURANCE MALADIE. — `JORFTEXT000000460981`
+- Arrêté du 15 juillet 1981 relatif aux agents communaux affectés aux fonctions de l'animation. — `JORFTEXT000000653430`
+- Arrêté du 15 juillet 1981 relatif aux examens spéciaux prévus pour l'intégration dans les emplois de rédacteur et commis des personnels communaux affectés aux fonctions de l'animation. — `JORFTEXT000000862311`
+- Arrêté du 15 juillet 1981 relatif à l'indemnité spéciale pouvant être allouée aux personnels communaux d'animation. — `JORFTEXT000000290090`
+- Arrêté du 15 juillet 1981 relatif à l'introduction d'une option animation dans les concours d'attaché communal. — `JORFTEXT000000862312`
+- Arrêté du 15 juillet 1981 relatif à l'introduction d'une option animation dans les concours de commis. — `JORFTEXT000000492622`
+- Arrêté du 15 juillet 1981 relatif à l'introduction d'une option animation dans les concours de rédacteur communal. — `JORFTEXT000000677231`
+- Arrêté du 17 juillet 1981 RELATIF A L'APPLICATION DE L'ARTICLE D. 322-14 DU CODE DU TRAVAIL. — `JORFTEXT000000460988`
+- Arrêté du 23 juillet 1981 FIXANT LES MODALITES DES VERIFICATIONS ET ESSAIS DES CONDITIONS DE SECURITE AUXQUELLES DOIVENT SATISFAIRE LES ARBRES DE TRANSMISSION A CARDANS ET LEURS PROTECTEURS. — `JORFTEXT000000677901`
+- Arrêté du 24 juillet 1981 MODIFICATION DE L'ARTICLE 69 DE L'ANNEXE IV AU CODE GENERAL DES IMPOTS RELATIF AU TARIF DES SALAIRES EXIGIBLES POUR LA DELIVRANCE DES COPIES OU EXTRAITS DE FICHES DE PROPRIETAIRE OU D'IMMEUBLE. — `JORFTEXT000000492848`
+- Arrêté du 28 juillet 1981 fixant la composition des commissions régionales d'intégration prévues à l'article 21 du décret 80-172 du 25 février 1980 portant statut des personnels d'encadrement et de surveillance des écoles de cadres et des écoles et centres préparant aux professions paramédicales relevant des établissements d'hospitalisation publics. — `JORFTEXT000000859254`
+- Arrêté du 31 juillet 1981 relatif aux brevets, licences et qualifications des navigants non professionnels de l'aéronautique civile (personnel de conduite des aéronefs) — `JORFTEXT000000486862`
+- Arrêté du 31 juillet 1981 relatif aux brevets, licences et qualifications des navigants professionnels de l'aéronautique civile (personnel de conduite des aéronefs à l'exception du personnel des essais et réception). — `JORFTEXT000000486861`
+- Arrêté du 7 août 1981 fixant les conditions d'application de l'article R. 43-4 (5e alinéa) du code de la route — `LEGITEXT000006075075`
+- Arrêté du 11 août 1981 relatif au diplôme d'études comptables supérieures — `JORFTEXT000000674192`
+- Arrêté du 3 septembre 1981 relatif à l'émission de l'emprunt d'Etat 16,75 p. 100 septembre 1981 — `JORFTEXT000000486631`
+- Arrêté du 7 septembre 1981 COMMUNICATION AU PUBLIC DES DOCUMENTS ADMINISTRATIFS — `JORFTEXT000000865291`
+- Arrêté du 14 septembre 1981 relatif à la vérification périodique des chronotachygraphes utilisés dans les transports par route — `JORFTEXT000000323638`
+- Arrêté du 15 septembre 1981 relatif au taux des vacations et conditions d'attribution des indemnités susceptibles d'être allouées aux membres de la commission consultative en matière d'usure et de prêts d'argent et aux personnes qui prêtent leur concours à cette dernière — `JORFTEXT000000865290`
+- Arrêté du 24 septembre 1981 RELATIF AU GROUPE NATIONAL DE CONTROLE AU SEIN DE LA DELEGATION A LA FORMATION PROFESSIONNELLE. — `JORFTEXT000000492424`
+- Arrêté du 28 septembre 1981 relatif aux conditions de recrutement des directeurs et des professeurs des écoles de musique contrôlées par l'Etat. — `JORFTEXT000000323649`
+- Arrêté du 1 octobre 1981 MODALITES DE LA RENONCIATION A L'OPTION DES SOCIETES DE PERSONNES POUR LE REGIME FISCAL DES SOCIETES DE CAPITAUX — `JORFTEXT000000492416`
+- Arrêté du 1 octobre 1981 relatif à l'homologation, la vérification primitive et la vérification après installation des chronotachygraphes utilisés dans les transports par route — `JORFTEXT000000458276`
+- Arrêté du 22 octobre 1981 fixant la liste des diplômes et titres permettant l'accès par concours sur titres à l'école du corps technique et administratif de la marine — `JORFTEXT000000654096`
+- Arrêté du 23 octobre 1981 fixant la date à partir de laquelle seront dues les cotisations d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles du département de la Réunion. — `JORFTEXT000000286955`
+- Arrêté du 27 octobre 1981 GRATUITE DU VISA DES PASSEPORTS VENEZUELIENS — `JORFTEXT000000292249`
+- Arrêté du 30 octobre 1981 portant création d'un bulletin officiel du ministère de la justice — `JORFTEXT000000842256`
+- Arrêté du 30 octobre 1981 relatif aux conditions d’emploi des radioéléments artificiels utilisés en sources non scellées à des fins médicales — `JORFTEXT000000839635`
+- Arrêté du 2 novembre 1981 relatif aux conditions des emprunts des départements, communes et leurs groupements, territoires d'outre-mer, régions, chambres de commerce et d'industrie territoriales, chambres de métiers et de l'artisanat de région, ports autonomes, établissements publics gestionnaires d'aéroports et organismes bénéficiant de la garantie de ces collectivités ou établissements, prévues par le code des communes en ses articles L. 236-10 à L. 236-12 et R. 236-10 à R. 236-47. — `LEGITEXT000006070185`
+- Arrêté du 4 novembre 1981 FIXANT LES CARACTERISTIQUES DE LA PLAQUE PREVUE A L'ARTICLE R. 233-63 DU CODE DU TRAVAIL EN CE QUI CONCERNE LES MATERIELS NEUFS LES PLUS DANGEREUX ET LES PROTECTEURS NEUFS CONSTRUITS POUR LES MACHINES LES PLUS DANGEREUSES EN SERVICE OU USAGEES — `JORFTEXT000000842700`
+- Arrêté du 5 novembre 1981 FIXANT LE MODELE DES ATTESTATIONS PREVUES AUX ARTICLES R. 233-62 ET R. 233-77 DU CODE DU TRAVAIL EN CE QUI CONCERNE LES MATERIELS LES PLUS DANGEREUX ET LES PROTECTEURS CONSTRUITS POUR LES MACHINES LES PLUS DANGEREUSES EN SERVICE OU USAGEES. — `JORFTEXT000000862328`
+- Arrêté du 16 novembre 1981 relatif à la protection des animaux — `JORFTEXT000000292927`
+- Arrêté du 4 décembre 1981 fixant les modalités de la prise en charge par l'Etat des cotisations sociales d'origine légale dues au titre des salaires versés aux apprentis. — `JORFTEXT000000677246`
+- Arrêté du 7 décembre 1981 FIXANT LE MONTANT DE LA PARTICIPATION AUX FRAIS DE CONTROLE MEDICAL ET DE FORMALITES ADMINISTRATIVES A LA CHARGE DES ETRANGERS. — `JORFTEXT000000463094`
+- Arrêté du 10 décembre 1981 relatif à l'application au ministère des P.T.T. (à l'exception de Télédiffusion de France) de l'article 6 de la loi n° 78-753 du 17 juillet 1978 modifiée portant diverses mesures d'amélioration des relations entre l'administration et le public et diverses dispositions d'ordre administratif, social et fiscal. — `LEGITEXT000006071267`
+- Arrêté du 11 décembre 1981 portant application de l'article 13 de décret n° 80-470 du 18 juin 1980 et fixation des conditions de liquidation, de perception et de révision de la redevance domaniale due à raison de l'extraction des substances minérales non visées à l'article 2 du code minier et contenues dans les fonds marins du domaine public métropolitain — `JORFTEXT000000492865`
+- Arrêté du 22 décembre 1981 portant approbation de dispositions modifiant et complétant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP type M). — `JORFTEXT000000458731`
+- Arrêté du 23 décembre 1981 RELATIF A LA CREATION AUPRES DE LA COMMISSION INTERMINISTERIELLE DE L'INFORMATIQUE D'UN COMITE CONSULTATIF DE L'INFORMATIQUE DANS LE DOMAINE DU TRAVAIL ET DE L'EMPLOI. — `JORFTEXT000000292536`
+- Arrêté du 28 décembre 1981 fixant les modalités d'exploitation du droit de pêche dans les eaux françaises du lac Léman — `JORFTEXT000000655206`
+- Arrêté du 30 décembre 1981 SUPPRESSION DE LA DISPENSE DE DECLARATION DE CERTAINS CONTRATS DE PRETS — `LEGITEXT000006069698`
+- Arrêté du 30 décembre 1981 relatif à l'exécution de l'article 10 (1er alinéa) du décret n° 75-996 du 28 octobre 1975 modifié portant application des dispositions de l'article 14-1 de la loi du 16 décembre 1964 modifiée relative au régime et à la répartition des eaux et à la lutte contre leur pollution — `JORFTEXT000000837064`
+
+## 1982
+
+- Arrêté du 4 janvier 1982 LIMITE DANS LAQUELLE EST AUTORISE LE REMBOURSEMENT DE LA REMUNERATION DEMANDEE PAR LA CAUTION EN CAS DE CONSTITUTION DE GARANTIES CONSECUTIVES A UNE RECLAMATION CONTENTIEUSE. — `JORFTEXT000000654561`
+- Arrêté du 5 janvier 1982 fixant le taux de l'indemnité de responsabilité attribuée aux personnels de direction énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique. — `JORFTEXT000000293907`
+- Arrêté du 7 janvier 1982 relatif au seuil au-dessous duquel les collectivités locales et leurs établissements publics peuvent conclure des marchés négociés — `JORFTEXT000000653674`
+- Arrêté du 12 janvier 1982 fixant la liste des organismes publics représentés au comité consultatif de l'étude et de la prévention des risques naturels majeurs — `JORFTEXT000000837485`
+- Arrêté du 20 janvier 1982 fixant la liste des espèces végétales protégées sur l'ensemble du territoire — `JORFTEXT000000865328`
+- Arrêté du 21 janvier 1982 Justification des dons effectués au profit d'oeuvres ou d'organismes d'intérêt général. — `JORFTEXT000000865531`
+- Arrêté du 21 janvier 1982 relatif à l'agrément et au renouvellement d'agrément d'organismes habilités à procéder à des mesures ayant pour objet de déterminer la teneur de l'air en oxyde de carbone et en benzène dans l'atmosphère des ateliers. — `LEGITEXT000006072438`
+- Arrêté du 25 janvier 1982 relatif aux agents émulsifiants, stabilisants, épaississants et gélifiants pouvant être employés dans les denrées destinées à l'alimentation humaine — `JORFTEXT000000875564`
+- Arrêté du 1 février 1982 RELATIF A LA CREATION D'UNE ALLOCATION SPECIALE DE DEMISSION DU FONDS NATIONAL DE L'EMPLOI. — `JORFTEXT000000493115`
+- Arrêté du 1 février 1982 RELATIF A LA CREATION D'UNE ALLOCATION SPECIALE DE PRERETRAITE PROGRESSIVE DU FONDS NATIONAL DE L'EMPLOI. — `JORFTEXT000000324333`
+- Arrêté du 5 février 1982 relatif à l'application de l'article 6 de la loi n° 78-753 du 17 juillet 1978 relative à l'accès aux documents administratifs. — `JORFTEXT000000674680`
+- Arrêté du 8 février 1982 Relèvement des limites des frais généraux au-delà desquelles ces frais doivent figurer sur le relevé détaillé des frais généraux prévu par l'article 54 quater du code général des impôts. — `JORFTEXT000000317144`
+- Arrêté du 15 février 1982 PORTANT APPLICATION DE L'ARTICLE D. 322-11 DU CODE DU TRAVAIL. — `JORFTEXT000000862354`
+- Arrêté du 15 février 1982 relatif aux commissions paritaires consultatives départementales et locales des établissements d'hospitalisation publics et de certains établissements à caractère social. — `JORFTEXT000000674224`
+- Arrêté du 22 février 1982 relatif aux modalités de contrôle de la flore spécifique du yaourt ou yoghourt — `JORFTEXT000000864402`
+- Arrêté du 22 février 1982 relatif à l'organisation des services centraux de la direction de la consommation et de la répression des fraudes — `JORFTEXT000000676815`
+- Arrêté du 25 février 1982 relatif aux conditions et modalités de règlement des frais occasionnés par les déplacements des personnels des communes et de leurs établissements publics sur le territoire métropolitain. — `JORFTEXT000000675137`
+- Arrêté du 3 mars 1982 relatif au contrôle de l'emploi des produits explosifs en vue d'éviter qu'ils ne soient détournés de leur utilisation normale — `JORFTEXT000000492667`
+- Arrêté du 3 mars 1982 relatif au contrôle de la circulation des produits explosifs — `JORFTEXT000000323866`
+- Arrêté du 3 mars 1982 relatif à l’acquisition des produits explosifs — `JORFTEXT000000323865`
+- Arrêté du 3 mars 1982 ﬁxant les dispositions relatives à certains produits explosifs dispensés de prescriptions du décret n° 81-972 du 21 octobre 1981 — `JORFTEXT000000865983`
+- Arrêté du 5 mars 1982 fixant la liste des diplômes du deuxième cycle de l'enseignement supérieur et des titres d'ingénieur exigés pour l'accès, par concours sur titres, à l'école du corps technique et administratif du service de santé des armées — `JORFTEXT000000675341`
+- Arrêté du 12 mars 1982 concernant l'habilitation d'organismes pour effectuer des examens préalables à l'homologation de certaines machines les plus dangereuses et règles applicables aux demandeurs d'homologation. — `JORFTEXT000000859521`
+- Arrêté du 16 mars 1982 fixant le taux de la contribution instituée à l'article L. 613-4 III du code de la sécurité sociale. — `JORFTEXT000000677267`
+- Arrêté du 16 mars 1982 relatif aux noms français officiels et dénominations de vente admises des poissons marins — `JORFTEXT000000492196`
+- Arrêté du 18 mars 1982 APPLICATION DE L'ARTICLE 267 bis-7 DE L'ANNEXE II AU CODE GENERAL DES IMPOTS. — `JORFTEXT000000324109`
+- Arrêté du 18 mars 1982 relatif à l'exercice de la vénerie — `JORFTEXT000000677032`
+- Arrêté du 19 mars 1982 fixant la liste des titres ou diplômes ouvrant droit à dispense d'épreuves du diplôme d'études comptables supérieures — `JORFTEXT000000862558`
+- Arrêté du 24 mars 1982 relatif à l'aération des logements — `JORFTEXT000000862344`
+- Arrêté du 31 mars 1982 relatif à l'emploi des mono et diglycérides d'acides gras dans les glaces et crèmes glacées — `JORFTEXT000000313636`
+- Arrêté du 31 mars 1982 relatif à l'émission d'un emprunt par Electricité de France — `JORFTEXT000000859066`
+- Arrêté du 2 avril 1982 portant institution d'une réglementation pour certains personnels des villes-centres de communauté urbaine. — `JORFTEXT000000677728`
+- Arrêté du 5 avril 1982 relatif à l'homologation des modifications des statuts de la compagnie des commissionnaires agréés près la bourse de commerce de Paris — `JORFTEXT000000490062`
+- Arrêté du 5 avril 1982 relatif à l'homologation du règlement général des marchés réglementés de la bourse de commerce de Paris — `JORFTEXT000000490061`
+- Arrêté du 5 avril 1982 relatif à l'homologation du règlement particulier du marché international des sucres blancs de Paris — `JORFTEXT000000859510`
+- Arrêté du 5 avril 1982 relatif à l'homologation du règlement particulier du marché international des tourteaux de soja cuit de la bourse de commerce de Paris — `JORFTEXT000000677494`
+- Arrêté du 6 avril 1982 relatif à l'emploi de caséinate de calcium partiellement hydrolysé dans certaines denrées alimentaires — `JORFTEXT000000859513`
+- Arrêté du 6 avril 1982 relatif à l'emploi de la L-cystéine dans certaines farines destinées à des usages particuliers — `JORFTEXT000000490063`
+- Arrêté du 6 avril 1982 relatif à la commission prévue à l'article 310-G de l'annexe II au code général des impôts relatif aux conditions dans lesquelles sont donnés les agréments prévus par les dispositions des articles 1131 et 1716 bis du code tenant à favoriser la conservation du patrimoine artistique national — `JORFTEXT000000316915`
+- Arrêté du 19 avril 1982 relatif à la modification de certains indices des groupes de rémunération des emplois d'exécution communaux. — `JORFTEXT000000314095`
+- Arrêté du 19 avril 1982 relatif à la rémunération de certains agents communaux d'exécution. — `JORFTEXT000000487129`
+- Arrêté du 20 avril 1982 RELATIF A L'APPLICATION DE L'ARTICLE 88 DE LA LOI DE FINANCES POUR 1982 (N° 81-1160 DU 30 DECEMBRE 1981) RELATIF A LA DEDUCTION DES DEPENSES DESTINEES A ECONOMISER L'ENERGIE. — `JORFTEXT000000864637`
+- Arrêté du 27 avril 1982 fixant les caractéristiques des accélérateurs de particules en tant qu’installations nucléaires de base — `JORFTEXT000000865774`
+- Arrêté du 29 avril 1982 COMPLETANT LES FINALITES DU FICHIER AUTOMATISE DES PROPRIETES BATIES ET DES PROPRIETES NON BATIES — `JORFTEXT000000487132`
+- Arrêté du 29 avril 1982 COMPLETANT LES FINALITES DU SYSTEME AUTOMATISE DE GESTION DE L'IDENTITE ET DES ADRESSES DES CONTRIBUABLES A L'IMPOT SUR LE REVENU ET A LA TAXE D'HABITATION (FICHIER SITER EXPERIMENTE DANS LES DEPARTEMENTS DE L'OISE ET DE MEURTHE-ET-MOSELLE) — `JORFTEXT000000864893`
+- Arrêté du 29 avril 1982 COMPLETANT LES FINALITES DU SYSTEME AUTOMATISE DE GESTION DE L'IDENTITE ET DES ADRESSES DES PROPRIETAIRES FONCIERS — `JORFTEXT000000675366`
+- Arrêté du 29 avril 1982 COMPLETANT LES FINALITES DU TRAITEMENT AUTOMATISE DES DECLARATIONS DE BENEFICES INDUSTRIELS ET COMMERCIAUX — `JORFTEXT000000675365`
+- Arrêté du 29 avril 1982 FIXANT LES DISPOSITIONS RELATIVES A LA MISE EN PLACE DU TRAITEMENT AUTOMATISE DE L'IMPOT SUR LES GRANDES FORTUNES. — `JORFTEXT000000675364`
+- Arrêté du 29 avril 1982 relatif aux prix des carburéacteurs et des essences aviation — `JORFTEXT000000490574`
+- Arrêté du 29 avril 1982 relatif à la répartition des sièges de représentants des salariés dans les conseils d'administration des banques et des compagnies financières nationalisées — `JORFTEXT000000677722`
+- Arrêté du 3 mai 1982 Modalités d'application du décret N° 80-854 du 30 octobre 1980 relatif aux taxes parafiscales. — `JORFTEXT000000323879`
+- Arrêté du 4 mai 1982 relatif à l'emploi des mono et diglycérides d'acides gras, du stéarate de magnésium et de la stéarine dans certains produits de confiserie — `JORFTEXT000000489858`
+- Arrêté du 5 mai 1982 FIXANT LE TARIF DE LA REDEVANCE PREVUE A L'ARTICLE 382 DU CODE GENERAL DES IMPOTS — `JORFTEXT000000865325`
+- Arrêté du 5 mai 1982 relatif à la création d'un groupe de travail relatif aux nuisances phoniques engendrées par les aéronefs et les installations aéroportuaires — `JORFTEXT000000496019`
+- Arrêté du 11 mai 1982 FIXANT LA COMPOSITION DU DOSSIER ACCOMPAGNANT LA DEMANDE PRESENTEE PAR DES ENTREPRISES NON AGRICOLES EN APPLICATION DE L'ARTICLE 11 DU DECRET 82-397 DU 11 MAI 1982 RELATIF A L'ORGANISATION ET AU FONCTIONNEMENT DES SERVICES MEDICAUX DU TRAVAIL EN AGRICULTURE — `JORFTEXT000000676818`
+- Arrêté du 11 mai 1982 relatif aux commissions paritaires des personnels des établissements publics chargés des parcs nationaux — `JORFTEXT000000859302`
+- Arrêté du 14 mai 1982 relatif aux conditions d'émission des obligations P.T.T. 1982 — `JORFTEXT000000865558`
+- Arrêté du 18 mai 1982 portant interdiction d'emploi de certains appareils à cuisson rapide sous pression — `JORFTEXT000000842934`
+- Arrêté du 24 mai 1982 Montant de la rémunération des bureaux de garantie instituée par l'article 191 de l'annexe III au code général des impôts. — `JORFTEXT000000492893`
+- Arrêté du 24 mai 1982 fixant les dispositions relatives à l'accomplissement du stage professionnel d'expert-comptable dans certains pays francophones — `JORFTEXT000000316484`
+- Arrêté du 24 mai 1982 relatif aux modalités de la bonification des intérêts des emprunts contractés pour l'acquisition d'occasion de navires de commerce — `JORFTEXT000000490078`
+- Arrêté du 25 mai 1982 relatif à l'emploi du di-alphatocophérol et des extraits d'origine naturelle riches en tocophérols en alimentation — `JORFTEXT000000677991`
+- Arrêté du 28 mai 1982 Approbation de la méthode de calcul du complément de rémunération des comptes sur livret d'épargne populaire. — `LEGITEXT000006069747`
+- Arrêté du 28 mai 1982 Plafond des sommes qui peuvent être déposées sur les comptes sur livret d'épargne populaire. — `JORFTEXT000000324127`
+- Arrêté du 28 mai 1982 relatif à l'approbation de la méthode de calcul du complément de rémunération des comptes sur livret d'épargne populaire — `JORFTEXT000000677732`
+- Arrêté du 1 juin 1982 relatif à l'émission de l'emprunt d'Etat 16 p. 100 juin 1982 — `JORFTEXT000000492663`
+- Arrêté du 4 juin 1982 portant approbation des dispositions complétant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP types R et X). — `JORFTEXT000000865121`
+- Arrêté du 7 juin 1982 relatif à l'emploi de l'acide sorbique en confiserie et dans les pruneaux — `JORFTEXT000000866002`
+- Arrêté du 7 juin 1982 relatif à l'interdiction de commercialisation des abricots contaminés par le virus de la Sharka — `JORFTEXT000000313874`
+- Arrêté du 8 juin 1982 fixant l'indemnité horaire pour travail du dimanche et des jours fériés en faveur des agents communaux. — `JORFTEXT000000490567`
+- Arrêté du 10 juin 1982 relatif aux programmes et nature des épreuves des concours et examens portant sur le traitement de l'information — `JORFTEXT000000313664`
+- Arrêté du 11 juin 1982 relatif au classement et à l'échelonnement indiciaires des adjoints techniques chefs, des adjoints techniques principaux et des adjoints techniques des établissements visés à l'article L. 792 du livre IX du code de la santé publique. — `JORFTEXT000000678182`
+- Arrêté du 14 juin 1982 relatif aux conditions générales de vente régissant les rapports entre les agences de voyages et leur clientèle — `JORFTEXT000000859991`
+- Arrêté du 14 juin 1982 relatif à l'extension d'un système automatisé de gestion du fichier des comptes bancaires. — `JORFTEXT000000864438`
+- Arrêté du 18 juin 1982 relatif à l'octroi de la garantie de l'Etat à un emprunt de la caisse centrale de crédit coopératif — `JORFTEXT000000490325`
+- Arrêté du 21 juin 1982 portant approbation de diverses dispositions complétant et modifiant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP types N et O) — `JORFTEXT000000840348`
+- Arrêté du 21 juin 1982 relatif aux normes d'hygiène et de salubrité auxquelles doit répondre le lait pasteurisé conditionné — `JORFTEXT000000865562`
+- Arrêté du 22 juin 1982 organisant un enseignement de génie atomique à l’Institut national des sciences et techniques nucléaires — `JORFTEXT000000323019`
+- Arrêté du 25 juin 1982 relatif aux traitements de conservation autorisés pour la préparation des semi-conserves d'animaux marins — `JORFTEXT000000323248`
+- Arrêté du 28 juin 1982 relatif à l'interdiction de l'emploi des sels de plomb pour la fabrication des revêtements de perles d'imitation ainsi que de la commercialisation et de l'importation desdites perles ou articles les comportant — `JORFTEXT000000839650`
+- Arrêté du 29 juin 1982 fixant la liste des organismes professionnels assimilés pour l'application de la loi du 12 juillet 1937 modifiée instituant une caisse de retraite et de prévoyance des clercs et employés de notaires. — `JORFTEXT000000496016`
+- Arrêté du 29 juin 1982 relatif à la part de la cotisation d'assurance maladie assise sur les avantages de retraite complémentaire devant être reversée au régime d'assurance maladie des mines et à celui de la Compagnie générale des eaux. — `JORFTEXT000000323460`
+- Arrêté du 2 juillet 1982 relatif aux transports en commun de personnes. — `JORFTEXT000000470037`
+- Arrêté du 5 juillet 1982 fixant la liste des laboratoires agréés pour procéder à l'examen des échantillons prélevés aux fins d'analyses microbiologiques des denrées et boissons — `LEGITEXT000006071394`
+- Arrêté du 5 juillet 1982 relatif aux conditions de délivrance et d'emploi en agriculture de substances vénéneuses — `JORFTEXT000000292978`
+- Arrêté du 5 juillet 1982 relatif à la nature des travaux susceptibles d'être financés par la participation des employeurs à l'effort de construction en vue de l'amélioration de logements — `JORFTEXT000000287165`
+- Arrêté du 6 juillet 1982 Application de l'article 3-III de la loi n° 82-540 du 28 juin 1982 relatif au taux de la taxe sur la valeur ajoutée \*TVA\* applicable aux véhicules spéciaux pour handicapés et à certains aménagements, équipements et accessoires de véhicules utilisés par les personnes handicapées. — `JORFTEXT000000865563`
+- Arrêté du 6 juillet 1982 relatif à la création d'un comité interministériel de restructuration industrielle — `JORFTEXT000000323247`
+- Arrêté du 8 juillet 1982 relatif à l'autorisation de l'émission d'un emprunt par la Société nationale des chemins de fer français — `JORFTEXT000000323466`
+- Arrêté du 9 juillet 1982 relatif au prix des voyages et des séjours — `LEGITEXT000006071399`
+- Arrêté du 9 juillet 1982 relatif à l'autorisation de l'émission d'un emprunt par le crédit d'équipement des petites et moyennes entreprises — `JORFTEXT000000323467`
+- Arrêté du 10 juillet 1982 portant application du décret n° 82-379 du 6 mai 1982 relatif à la prime d'aménagement du territoire — `JORFTEXT000000487041`
+- Arrêté du 10 juillet 1982 relatif aux modalités de cumul de la prime d'aménagement du territoire et des aides spécifiques accordées par le ministère de l'agriculture. — `JORFTEXT000000865575`
+- Arrêté du 13 juillet 1982 relatif au concours ouvrant l'accès à l'emploi d'adjoint technique chef des établissements d'hospitalisation, de soins ou de cure publics. — `JORFTEXT000000292319`
+- Arrêté du 15 juillet 1982 RELATIF A LA VENTE DES TIMBRES MOBILES FISCAUX ET DES PAPIERS TIMBRES PAR LES COMPTABLES DIRECTS DU TRESOR. — `JORFTEXT000000462691`
+- Arrêté du 15 juillet 1982 relatif aux missions et organisation du centre national de formation, de documentation et de coopération internationale de la direction de la consommation et de la répression des fraudes — `JORFTEXT000000287482`
+- Arrêté du 20 juillet 1982 RELATIF A L'IMPOSITION DU SERVICE DES ALCOOLS A L'IMPOT SUR LES SOCIETES. — `JORFTEXT000000652393`
+- Arrêté du 29 juillet 1982 fixant les modalités de liquidation et d'imputation des cotisations d'assurance vieillesse des mères de famille et des femmes résidant dans les départements d'outre-mer qui ont la charge d'un enfant handicapé ou d'un adulte handicapé. — `JORFTEXT000000323904`
+- Arrêté du 29 juillet 1982 relatif à l'application de l'article 4 du décret n° 82-232 du 27 février 1982 relatif à l'organisation et au fonctionnement de la caisse centrale de crédit coopératif — `JORFTEXT000000652329`
+- Arrêté du 4 août 1982 PORTANT REPARTITION DES SIEGES DE REPRESENTANT DES SALARIES DANS LES CONSEILS D'ADMINISTRATION DE BANQUES NATIONALISEES. — `JORFTEXT000000840130`
+- Arrêté du 4 août 1982 portant création d'une commission des normes d'équipement et de fonctionnement des établissements d'hospitalisation publics et privés. — `JORFTEXT000000838087`
+- Arrêté du 4 août 1982 relatif aux honoraires des administrateurs d'immeubles locatifs — `JORFTEXT000000652866`
+- Arrêté du 4 août 1982 relatif aux prix à la production de certains produits alimentaires saisonniers — `JORFTEXT000000462699`
+- Arrêté du 4 août 1982 relatif aux prix à la production des aliments pour animaux — `JORFTEXT000000462700`
+- Arrêté du 4 août 1982 relatif aux prix à la production des fabrications industrielles de salaison et de charcuterie — `JORFTEXT000000653440`
+- Arrêté du 4 août 1982 relatif aux tarifs édités sous forme de catalogue par les entreprises de vente par correspondance — `JORFTEXT000000462701`
+- Arrêté du 4 août 1982 relatif à certains contrats de travaux immobiliers — `JORFTEXT000000652865`
+- Arrêté du 6 août 1982 RELATIF A LA COTISATION DUE PAR LES ENTREPRISES VISEES AUX ARTICLES L731-1 ET R731-1 DU CODE DU TRAVAIL — `JORFTEXT000000859096`
+- Arrêté du 26 août 1982 portant conditions d'organisation et de fonctionnement du banc d'épreuve de Saint-Etienne pour les armes à feu portatives du commerce, les engins assimilés et leurs munitions. — `JORFTEXT000000695475`
+- Arrêté du 3 septembre 1982 approuvant et rendant applicable à l'ensemble des pharmaciens d'officine la convention nationale instituant une remise conventionnelle pour les pharmaciens en application de la loi du 28 décembre 1979 (extrait d'une décision d'annulation du Conseil d'Etat) — `JORFTEXT000000468754`
+- Arrêté du 3 septembre 1982 relatif à la commission nationale consultative de la formation des personnels de la sécurité civile — `LEGITEXT000006070609`
+- Arrêté du 7 septembre 1982 relatif aux prix des engrais — `LEGITEXT000006071493`
+- Arrêté du 7 septembre 1982 relatif aux prix à la distribution des cartouches de chasse — `LEGITEXT000006071471`
+- Arrêté du 7 septembre 1982 relatif aux prix à la distribution des manuels scolaires — `LEGITEXT000006071470`
+- Arrêté du 7 septembre 1982 relatif aux tarifs des établissements d'enseignement privé et organismes de formation continue ou professionnelle — `LEGITEXT000006071472`
+- Arrêté du 7 septembre 1982 relatif à l'émission de l'emprunt d'Etat 15,75 p. 100 septembre 1982 — `JORFTEXT000000842031`
+- Arrêté du 10 septembre 1982 concernant l'agrément d'associations et d'organismes nationaux pour l'enseignement et la pratique du secourisme. — `LEGITEXT000006072435`
+- Arrêté du 13 septembre 1982 fixant les caractéristiques et le type d'une pièce commémorative de 10 F — `JORFTEXT000000323907`
+- Arrêté du 13 septembre 1982 fixant les caractéristiques et le type de la pièce de 100 F — `JORFTEXT000000490219`
+- Arrêté du 13 septembre 1982 relatif à certains agents conservateurs pouvant être employés dans les crevettes et les langoustines — `JORFTEXT000000677963`
+- Arrêté du 15 septembre 1982 COMMERCIALISATION DES SEMENCES DE PLANTES OLEAGINEUSES ET A FIBRES — `JORFTEXT000000693031`
+- Arrêté du 15 septembre 1982 relatif à la commercialisation des semences de céréales — `JORFTEXT000000693030`
+- Arrêté du 17 septembre 1982 portant modification du classement indiciaire des sapeurs-pompiers professionnels — `LEGITEXT000006070540`
+- Arrêté du 20 septembre 1982 Fixation du taux de prélèvement pour frais d'assiette et de perception de la taxe de stockage du secteur céréalier et de la taxe perçue pour le financement des actions du secteur céréalier. — `JORFTEXT000000677501`
+- Arrêté du 21 septembre 1982 RELATIF A L'EXTENSION A L'ENSEMBLE DU TERRITOIRE DES DISPOSITIONS GENERALES FIXANT LES MESURES DE SECURITE RELATIVES A L'EXECUTION DES TRAVAUX EN HAUTEUR DANS LES CHANTIERS DE CONSTRUCTIONS ET REPARATIONS NAVALES — `JORFTEXT000000678195`
+- Arrêté du 21 septembre 1982 portant interdiction de la vente de certaines substances destinées à être administrées aux animaux — `JORFTEXT000000490449`
+- Arrêté du 21 septembre 1982 relatif aux conditions d'étiquetage des peintures marines antisalissures — `JORFTEXT000000490912`
+- Arrêté du 21 septembre 1982 relatif à l'extension à l'ensemble du territoire des dispositions générales relatives aux mesures de sécurité à observer dans les travaux d'aménagement, d'entretien et de réparation des navires et bateaux contenant ou ayant contenu des liquides inflammables ou des gaz combustibles liquéfiés. — `LEGITEXT000006072520`
+- Arrêté du 23 septembre 1982 relatif à la composition de la Commission nationale d'anesthésiologie. — `JORFTEXT000000324585`
+- Arrêté du 24 septembre 1982 portant autorisation de l'émission de deux emprunts par le Crédit national — `JORFTEXT000000490451`
+- Arrêté du 27 septembre 1982 relatif aux prix de certains produits — `LEGITEXT000006071498`
+- Arrêté du 27 septembre 1982 relatif aux prix des concessions de chauffage urbain — `LEGITEXT000006071501`
+- Arrêté du 27 septembre 1982 relatif aux prix des hydrocarbures aromatiques — `LEGITEXT000006071499`
+- Arrêté du 27 septembre 1982 relatif aux prix des rhums et des produits à base de rhum — `LEGITEXT000006070055`
+- Arrêté du 27 septembre 1982 relatif aux prix à la production des conserves de fruits, de légumes et de poissons — `LEGITEXT000006071494`
+- Arrêté du 1 octobre 1982 FIXANT LES MODALITES DE RECOUVREMENT DE L'AMENDE PREVUE A L'ARTICLE 91-II DE LA LOI N° 81-1160 DU 30 DECEMBRE 1981 PORTANT LOI DE FINANCES POUR 1982 — `JORFTEXT000000692295`
+- Arrêté du 8 octobre 1982 RELATIF AUX MODALITES DE REMBOURSEMENT PAR L'ETAT AUX REGIMES DE SECURITE SOCIALE DES COTISATIONS DE SECURITE SOCIALE PRISES EN CHARGE DANS LE CADRE DES CONTRATS DE SOLIDARITE. — `JORFTEXT000000496582`
+- Arrêté du 8 octobre 1982 relatif à l'importation des moules congelées, des conserves de moules et des préparations à base de moules originaires d'Espagne — `JORFTEXT000000316724`
+- Arrêté du 8 octobre 1982 relatif à l'émission d'un emprunt de la caisse centrale des banques populaires — `JORFTEXT000000321174`
+- Arrêté du 8 octobre 1982 relatif à l'émission d'un emprunt par le Fonds spécial de grands travaux — `JORFTEXT000000859104`
+- Arrêté du 8 octobre 1982 relatif à la détention, production et élevage des sangliers — `JORFTEXT000000313925`
+- Arrêté du 14 octobre 1982 fixant la liste des personnels militaires pouvant être admis à faire acte de candidature pour l'accès aux emplois de la 5e classe du personnel de direction des établissements énumérés à l'article L. 792 (1, 2 et 3) du code de la santé publique. — `JORFTEXT000000864667`
+- Arrêté du 15 octobre 1982 relatif aux prix de certaines spécialités pharmaceutiques remboursables aux assurés sociaux — `LEGITEXT000006071503`
+- Arrêté du 15 octobre 1982 relatif à l'émission d'un emprunt par la caisse centrale de coopération économique — `JORFTEXT000000859545`
+- Arrêté du 15 octobre 1982 relatif à la taxe de stockage et à la taxe destinée au budget annexe des prestations sociales agricoles en matière d'importation et d'exportation de céréales et produits dérivés. — `JORFTEXT000000316953`
+- Arrêté du 18 octobre 1982 relatif aux conditions de la prise en charge partielle des frais de transport instituée par le décret n° 82-887 du 18 octobre 1982. — `JORFTEXT000000692793`
+- Arrêté du 20 octobre 1982 relatif au transfert de biens, droits et obligations à la société nationale de télévision Antenne 2 — `JORFTEXT000000678192`
+- Arrêté du 20 octobre 1982 relatif au transfert de biens, droits et obligations à la société nationale de télévision France-Régions 3 — `JORFTEXT000000678193`
+- Arrêté du 20 octobre 1982 relatif au transfert de biens, droits et obligations à la société nationale de télévision Télévision française 1 \*TF1\*. — `JORFTEXT000000317165`
+- Arrêté du 20 octobre 1982 relatif au transfert de droits, biens et obligations à la société nationale de programme de radiodiffusion sonore Radio-France — `JORFTEXT000000859758`
+- Arrêté du 22 octobre 1982 RELATIF A LA PRISE EN COMPTE DES CERTIFICATS ATTESTANT L'ACCOMPLISSEMENT D'UN STAGE DE FORMATION ALTERNEE ORGANISE EN APPLICATION DE L'ORDONNANCE N° 82-273 DU 26 MARS 1982 EN VUE DE L'OBTENTION DES TITRES OU DIPLOMES DE L'ENSEIGNEMENT TECHNOLOGIQUE RELEVANT DU MINISTERE DE L'EDUCATION NATIONALE. — `JORFTEXT000000317013`
+- Arrêté du 22 octobre 1982 fixant les dispositifs amovibles de sécurité des circuits d'alimentation en gaz médicaux et pièces intermédiaires des systèmes respiratoires — `JORFTEXT000000313899`
+- Arrêté du 22 octobre 1982 fixant les dispositions de sécurité pour les appareils de distribution de gaz médicaux — `JORFTEXT000000496127`
+- Arrêté du 22 octobre 1982 relatif aux prix à la production des produits industriels — `JORFTEXT000000317172`
+- Arrêté du 25 octobre 1982 Mise en œuvre d'un traitement automatisé concernant les opérations administratives et comptables des recettes des impôts et des conservations des hypothèques et la gestion du répertoire magnétique des entreprises. — `JORFTEXT000000673562`
+- Arrêté du 25 octobre 1982 Relatif à la mise en oeuvre d'un traitement automatisé de la taxation des matrices individuelles d'impôt sur le revenu à l'aide de mini-ordinateurs. — `JORFTEXT000000317012`
+- Arrêté du 25 octobre 1982 relatif à l'élevage, à la garde et à la détention des animaux — `JORFTEXT000000864910`
+- Arrêté du 26 octobre 1982 relatif aux opérations de contrôle de l'expérimentation animale et de la protection des animaux d'expérience prévue à l'article R. 24-30 du code pénal, effectuées par les vétérinaires biologistes des armées dans les établissements et organismes de la défense. — `JORFTEXT000000493942`
+- Arrêté du 27 octobre 1982 fixant les modalités de rattachement par voie de fonds de concours, du produit des indemnités piscicoles versées par les concessionnaires d'énergie hydraulique au profit des établissements domaniaux de pisciculture — `JORFTEXT000000678457`
+- Arrêté du 27 octobre 1982 fixant les modalités de rattachement, par voie de fonds de concours, du produit des ventes d'alevins et poissons pour couvrir les dépenses des établissements domaniaux de pisciculture — `JORFTEXT000000323474`
+- Arrêté du 29 octobre 1982 portant création des commissions du Conseil supérieur des Français de l'étranger. — `JORFTEXT000000313896`
+- Arrêté du 2 novembre 1982 relatif à la réglementation des conditions d'importation en France du lait, des produits laitiers et des produits à base de lait — `JORFTEXT000000864916`
+- Arrêté du 3 novembre 1982 relatif à l'emploi d'explosifs sans bourrage dans les mines autres que les mines de combustibles minéraux solides et les mines d'hydrocarbures exploitées par sondage — `JORFTEXT000000678219`
+- Arrêté du 3 novembre 1982 relatif à la liste des bureaux de douane où doivent avoir lieu, à l'importation, les inspections et contrôles des denrées animales et d'origine animale — `JORFTEXT000000496810`
+- Arrêté du 4 novembre 1982 portant modification des articles A. 344-4 et A. 344-6 du code des assurances — `LEGITEXT000006074312`
+- Arrêté du 4 novembre 1982 relatif aux modèles d'avis d'adjudication, d'appel d'offres, d'appel de candidatures ou de consultation collective à employer dans les consultations lancées pour les marchés de l'Etat et des collectivités locales, ainsi que de leurs établissements publics — `JORFTEXT000000494177`
+- Arrêté du 8 novembre 1982 relatif aux modalités de rattachement, par voie de fonds de concours, des participations du conseil supérieur de la pêche aux dépenses de matériel et d'entretien des établissements domaniaux de pisciculture. — `JORFTEXT000000692070`
+- Arrêté du 10 novembre 1982 Modalités de paiement sur états du droit de timbre exigible sur les effets de commerce. — `JORFTEXT000000324375`
+- Arrêté du 16 novembre 1982 FIXANT LES CONDITIONS D'EXECUTION DES OPERATIONS DE RECETTES ET DE DEPENSES DES CENTRES REGIONAUX DE L'AGENCE NATIONALE POUR L'EMPLOI — `JORFTEXT000000494158`
+- Arrêté du 16 novembre 1982 relatif aux nominations initiales des présidents des chambres régionales des comptes intervenant sur proposition de la commission prévue à l'article 30 de la loi n° 82-595 du 10 juillet 1982 sur les chambres régionales des comptes — `JORFTEXT000000323265`
+- Arrêté du 16 novembre 1982 relatif à la composition et au fonctionnement de la commission et du jury prévus par le titre IV de la loi n° 82-595 du 10 juillet 1982 sur les chambres régionales des comptes — `JORFTEXT000000865568`
+- Arrêté du 19 novembre 1982 relatif au montant et à la date de l'émission de l'emprunt d'Etat novembre 1982 — `JORFTEXT000000493712`
+- Arrêté du 22 novembre 1982 concernant les dispositions relatives aux nominations des membres du corps des chambres régionales des comptes prévues à titre transitoire à l'article 27 de la loi n° 82-595 du 10 juillet 1982 sur les chambres régionales des comptes — `JORFTEXT000000678694`
+- Arrêté du 22 novembre 1982 relatif au prix de cession et de détail de certains types d'allumettes — `LEGITEXT000006071526`
+- Arrêté du 22 novembre 1982 relatif aux prix de vente du beurre à prix réduit destiné à la consommation directe — `LEGITEXT000006071528`
+- Arrêté du 22 novembre 1982 relatif aux prix des médicaments remboursables aux assurés sociaux — `LEGITEXT000006071527`
+- Arrêté du 22 novembre 1982 relatif à la déclaration du système informatique AUDASS- Aide sociale — `JORFTEXT000000296152`
+- Arrêté du 23 novembre 1982 fixant les modalités de calcul des indemnités susceptibles d'être accordées aux agents titulaires des établissements d'hospitalisation publics et de certains établissements à caractère social qui exercent leurs fonctions à temps partiel — `JORFTEXT000000323923`
+- Arrêté du 23 novembre 1982 relatif à la construction du matériel électrique utilisable dans les mines grisouteuses (EL-1-A). — `JORFTEXT000000653240`
+- Arrêté du 24 novembre 1982 relatif aux conditions d'émission des obligations P.T.T. 1982 — `JORFTEXT000000323917`
+- Arrêté du 26 novembre 1982 relatif aux essais de toxicité transcutanée applicables aux produits cosmétiques et aux produits d'hygiène corporelle — `JORFTEXT000000674268`
+- Arrêté du 26 novembre 1982 relatif aux protocoles et normes applicables aux essais de tolérance cutanée ou muqueuse réalisés sur les produits cosmétiques et les produits d'hygiène corporelle — `JORFTEXT000000674269`
+- Arrêté du 26 novembre 1982 relatif aux techniques de contrôle physico-chimique applicables aux produits cosmétiques et aux produits d'hygiène corporelle — `JORFTEXT000000674270`
+- Arrêté du 3 décembre 1982 RELATIF A L'ASSIMILATION A DES PERIODES D'ACTIVITE SALARIEE DE PERIODES DURANT LESQUELLES LES SALARIES FRANCAIS VISES PAR LA LOI N° 65-555 DU 10 JUILLET 1965 SE SONT TROUVES EMPECHES D'EXERCER UNE ACTIVITE SALARIEE. — `JORFTEXT000000691609`
+- Arrêté du 9 décembre 1982 portant de deux centres nationaux d'études informatiques et d'un centre national d'expérimentation et de recette. — `JORFTEXT000000321196`
+- Arrêté du 9 décembre 1982 relatif à l'autorisation de l'émission d'un emprunt par la Société nationale des chemins de fer français — `JORFTEXT000000859326`
+- Arrêté du 9 décembre 1982 relatif à l'homologation des produits et appareils à usage préventif diagnostique ou thérapeutique. — `JORFTEXT000000496603`
+- Arrêté du 10 décembre 1982 fixant le taux de l'indemnité de responsabilité attribuée aux personnels de direction énumérés par l'article L. 792 (1°, 2° et 3°) du code de la santé publique. — `JORFTEXT000000496365`
+- Arrêté du 15 décembre 1982 FIXANT LE TAUX DE L'INDEMNITE SPECIALE ALLOUEE AUX FONCTIONNAIRES ET AGENTS DES CONSEILS DE PRUD'HOMMES. — `JORFTEXT000000316955`
+- Arrêté du 16 décembre 1982 RELATIF AUX TAUX ET CONDITION DE VERSEMENT DE L'AIDE A LA REDUCTION CONCERTEE DE LA DUREE DU TRAVAIL EN VUE DE L'AMELIORATION DE L'EMPLOI. — `JORFTEXT000000692557`
+- Arrêté du 17 décembre 1982 FIXANT LES MAJORATIONS DESTINEES A COUVRIR LES CHARGES VISEES A L'ARRETE DU 1ER OCTOBRE 1976 RELATIF A LA TARIFICATION DES RISQUES D'ACCIDENTS DU TRAVAIL ET DE MALADIES PROFESSIONNELLES. — `JORFTEXT000000693507`
+- Arrêté du 20 décembre 1982 fixant les modalités de calcul du nombre de salariés à temps partiel d'une entreprise en matière de tarification des risques d'accidents du travail et de maladies professionnelles. — `JORFTEXT000000317192`
+- Arrêté du 20 décembre 1982 relatif aux modalités de revalorisation de l'allocation aux vieux travailleurs à Saint-Pierre-et-Miquelon. — `JORFTEXT000000655238`
+- Arrêté du 21 décembre 1982 portant création de comités paritaires spéciaux ou locaux. — `JORFTEXT000000496598`
+- Arrêté du 21 décembre 1982 relatif au classement et à l'échelonnement indiciaires des personnels d'exécution des établissements d'hospitalisation publics et de certains établissements à caractère social. — `JORFTEXT000000860003`
+- Arrêté du 21 décembre 1982 relatif aux prix de vente au stade de gros des fruits et légumes frais — `LEGITEXT000006071530`
+- Arrêté du 21 décembre 1982 relatif aux prix et tarifs d'honoraires des pédicures — `LEGITEXT000006071532`
+- Arrêté du 23 décembre 1982 concernant les entreprises de manutention portuaires et les consignataires de navires — `LEGITEXT000006071533`
+- Arrêté du 24 décembre 1982 FIXANT LA LISTE DES ACTIONS DES SOCIETES FRANCAISES TRAITEES SUR LE MARCHE HORS COTE DES BOURSES DE VALEURS DONT L'ACHAT OUVRE DROIT A DETAXATION. — `JORFTEXT000000313905`
+- Arrêté du 27 décembre 1982 RELATIF A LA COMMISSION NATIONALE DE REPARTITION PREVUE A L'ARTICLE 3 DU DECRET N° 82-639 DU 22 JUILLET 1982. — `JORFTEXT000000290653`
+- Arrêté du 27 décembre 1982 RELATIF AUX MODALITES D'ATTRIBUTION D'UNE INDEMNITE AUX SECRETAIRES DES COMMISSIONS DE PROPAGANDE A L'OCCASION DE L'ELECTION DES CONSEILLERS PRUD'HOMMES DU 8 DECEMBRE 1982 — `JORFTEXT000000497049`
+- Arrêté du 27 décembre 1982 portant application de l'article L. 243-8 du code des assurances — `JORFTEXT000000673815`
+- Arrêté du 28 décembre 1982 relatif au taux d'intérêt alloué à la créance sur l'Etat dont bénéficient les sociétés industrielles et commerciales qui procèdent à la création d'actions en faveur de leurs salariés en application de la loi n° 80-834 du 24 octobre 1980 — `JORFTEXT000000674264`
+- Arrêté du 29 décembre 1982 RELATIF A LA REVALORISATION DE DIVERS AVANTAGES DE VIEILLESSE, D'INVALIDITE ET D'ACCIDENT DU TRAVAIL. — `LEGITEXT000006073510`
+- Arrêté du 29 décembre 1982 TAXE PARAFISCALE SUR CERTAINES VIANDES DESTINEE A ALIMENTER LE FONDS NATIONAL DE DEVELOPPEMENT AGRICOLE. — `JORFTEXT000000674034`
+- Arrêté du 30 décembre 1982 fixant le montant de l'indemnité spéciale prévue à l'article 5 du décret n° 82-1149 du 29 décembre 1982 pris pour l'application de la loi du 28 octobre 1982 et portant diverses mesures statutaires en faveur des praticiens à plein temps des établissements d'hospitalisation publics. — `JORFTEXT000000840153`
+- Arrêté du 30 décembre 1982 relatif au règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués. — `JORFTEXT000000314101`
+- Arrêté du 30 décembre 1982 relatif au règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués. — `JORFTEXT000000314102`
+- Arrêté du 30 décembre 1982 relatif au règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués. — `JORFTEXT000000323053`
+- Arrêté du 30 décembre 1982 relatif au règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués. — `JORFTEXT000000674271`
+- Arrêté du 30 décembre 1982 relatif au règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués. — `JORFTEXT000000674727`
+- Arrêté du 30 décembre 1982 relatif au règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués. — `LEGITEXT000006070229`
+- Arrêté du 30 décembre 1982 relatif au taux de rendement des bons à trois ans de la Caisse nationale de Crédit agricole émis à compter du 1er janvier 1983 — `JORFTEXT000000674036`
+- Arrêté du 31 décembre 1982 fixant les modalités de transfert des biens, droits et obligations de l'Institut national de l'audiovisuel créé par la loi n° 74-696 du 7 août 1974 — `JORFTEXT000000321205`
+- Arrêté du 31 décembre 1982 fixant les modalités de transfert des biens, droits et obligations de l'établissement public Télédiffusion de France créé par la loi n° 74-696 du 7 août 1974 — `JORFTEXT000000321206`
+- Arrêté du 31 décembre 1982 relatif aux modalités de liquidation et de transfert des biens, des droits et des obligations de la société Radio-France. — `JORFTEXT000000864932`
+- Arrêté du 31 décembre 1982 relatif aux modalités de liquidation et de transfert des biens, des droits et des obligations de la société nationale de programme de télévision France-Régions 3 \*FR 3\* créée par la loi n° 74-696 du 7 août 1974. — `JORFTEXT000000674496`
+- Arrêté du 31 décembre 1982 relatif aux modalités de liquidation et de transfert des biens, des droits et des obligations de la société nationale de programme de télévision Télévision française 1 \*TF1\* créée par la loi n° 74-696 du 7 août 1974. — `LEGITEXT000006070771`
+- Arrêté du 31 décembre 1982 relatif aux modalités de liquidation et de transfert des biens, des droits et des obligations de la société nationale de programmes de télévision Antenne 2 créée par la loi n° 74-696 du 7 août 1974. — `JORFTEXT000000323042`
+- Arrêté du 31 décembre 1982 relatif à la dévolution des stocks des matériels et matières d'exploitation classés dans la classe 3 du plan comptable de l'ORTF aux sociétés nationales de télévision. — `LEGITEXT000006070770`
+- Arrêté du 31 décembre 1982 relatif à la dévolution des stocks des matériels et matières d'exploitation classés dans la classe 3 du plan comptable de l'ORTF à l'Institut national de l'audiovisuel. — `JORFTEXT000000323043`
+- Arrêté du 31 décembre 1982 relatif à la dévolution des stocks des matériels et matières d'exploitation classés dans la classe 3 du plan comptable de l'ORTF à l'établissement public Télédiffusion de France. — `JORFTEXT000000674497`
+
+## 1983
+
+- Arrêté du 3 janvier 1983 FIXANT LE MONTANT MINIMUM DE LA TAXE DONT LE REMBOURSEMENT PEUT ETRE DEMANDE PAR LES ASSUJETTIS ETRANGERS (ANNEE 1983). — `JORFTEXT000000323060`
+- Arrêté du 4 janvier 1983 relatif à l'organisation des services déconcentrés d'inspection du ministère de la consommation — `JORFTEXT000000314107`
+- Arrêté du 6 janvier 1983 autorisant un emprunt par la Caisse nationale des télécommunications — `JORFTEXT000000674714`
+- Arrêté du 6 janvier 1983 portant approbation de dispositions complétant et modifiant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP type PA, SG). — `JORFTEXT000000470967`
+- Arrêté du 6 janvier 1983 relatif à la valeur du coupon de l'emprunt d'Etat 7 p. 100 1973 détachable le 16 janvier 1983 — `JORFTEXT000000865155`
+- Arrêté du 7 janvier 1983 FIXANT LE PRIX D'ACHAT DES BETTERAVES DE DISTILLERIE, DES ALCOOLS DE BETTERAVE, MELASSE ET DIVERS DU CONTINGENT ET HORS CONTINGENT POUR LA CAMPAGNE 1981-1982. — `JORFTEXT000000842952`
+- Arrêté du 7 janvier 1983 du 7 janvier 1983 fixant le taux de la taxe spécifique perçue sur certains produits pétroliers au profit du fonds spécial de grands travaux. — `JORFTEXT000000497045`
+- Arrêté du 7 janvier 1983 du 7 janvier 1983 portant fixation des contingents de production et du prix d'achat des alcools d'origine cidricole pour la campagne 1982-1983. — `JORFTEXT000000651999`
+- Arrêté du 7 janvier 1983 relatif aux marges de distribution des gaz de pétroles liquéfiés — `LEGITEXT000006071534`
+- Arrêté du 13 janvier 1983 FIXANT LE PLAFOND DES SOMMES QUI PEUVENT ETRE DEPOSEES SUR LES COMPTES SUR LIVRET D'EPARGNE POPULAIRE. — `JORFTEXT000000655231`
+- Arrêté du 13 janvier 1983 relatif au taux de l'intérêt applicable aux comptes sur livret d'épargne populaire — `JORFTEXT000000286779`
+- Arrêté du 13 janvier 1983 relatif à l'application de la méthode de calcul du complément de rémunération du compte sur livret d'épargne populaire — `JORFTEXT000000842502`
+- Arrêté du 17 janvier 1983 fixant les conditions d'implantation, en dehors des agglomérations, des enseignes publicitaires et des pré-enseignes visibles des routes nationales, des chemins départementaux et des voies communales n'ayant pas le caractère des routes express — `JORFTEXT000000840362`
+- Arrêté du 17 janvier 1983 relatif à l'introduction d'une option Dessinateur projeteur ou Métreur vérificateur dans les concours d'accès à l'emploi d'adjoint technique communal. — `JORFTEXT000000467860`
+- Arrêté du 19 janvier 1983 relatif à l'émission d'un emprunt par la Caisse nationale des autoroutes — `JORFTEXT000000470515`
+- Arrêté du 31 janvier 1983 fixant les tarifs applicables aux transports par navigation intérieure — `LEGITEXT000006071557`
+- Arrêté du 3 février 1983 concernant l'agrément de personnes et d'organismes habilités à procéder à des mesures ayant pour objet de déterminer la teneur en oxyde de carbone et en benzène dans l'atmosphère des ateliers. — `LEGITEXT000006072475`
+- Arrêté du 3 février 1983 portant agrément de personnes et d'organismes chargés des mesures d'intensité globale et d'analyses spectrales des bruits en milieu de travail. — `LEGITEXT000006072480`
+- Arrêté du 4 février 1983 relatif aux honoraires des syndics de copropriété — `LEGITEXT000006071563`
+- Arrêté du 4 février 1983 relatif aux marges de distribution des gaz de pétrole liquéfiés — `LEGITEXT000006071558`
+- Arrêté du 4 février 1983 relatif aux prix de cession et de détail des allumettes — `LEGITEXT000006071560`
+- Arrêté du 4 février 1983 relatif à la marge de détail de la viande ovine — `LEGITEXT000006071562`
+- Arrêté du 7 février 1983 RELATIF A L'APPLICATION DES ARTICLES D322-11 ET D322-14 DU CODE DU TRAVAIL — `JORFTEXT000000862606`
+- Arrêté du 9 février 1983 Taux de la taxe parafiscale destinée au financement du Bureau national interprofessionnel de l'armagnac. — `JORFTEXT000000293698`
+- Arrêté du 10 février 1983 Méthode simplifiée d'évaluation des stocks et des travaux en cours pour les entreprises tenant une comptabilité super-simplifiée. — `JORFTEXT000000467857`
+- Arrêté du 11 février 1983 relatif à l'émission de l'emprunt d'Etat 14,60 p 100 février 1983 — `JORFTEXT000000293708`
+- Arrêté du 15 février 1983 portant création d'un modèle supplémentaire d'état B 10 à l'article A. 344-6 du code des assurances — `JORFTEXT000000676401`
+- Arrêté du 22 février 1983 relatif aux prix des soins et de l'hospitalisation afférents à l'interruption volontaire de grossesse — `JORFTEXT000000679427`
+- Arrêté du 23 février 1983 concernant les dispositions relatives aux nominations des membres du corps des chambres régionales des comptes prévues à titre transitoire à l'article 27 de la loi n° 82-595 du 10 juillet 1982 sur les chambres régionales des comptes — `JORFTEXT000000679658`
+- Arrêté du 28 février 1983 relatif au régime indemnitaire des élèves de l'Ecole nationale supérieure de sécurité sociale — `JORFTEXT000000317198`
+- Arrêté du 1 mars 1983 relatif aux indications codées qui désignent conventionnellement l'année de fabrication sur les récipients renfermant des conserves et semi-conserves fabriquées — `JORFTEXT000000324609`
+- Arrêté du 3 mars 1983 relatif au tarif des courtages des agents de change — `JORFTEXT000000692079`
+- Arrêté du 3 mars 1983 relatif à l'émission d'un emprunt de la Caisse centrale des banques populaires — `JORFTEXT000000866260`
+- Arrêté du 4 mars 1983 relatif au lieu d'imposition des personnes morales soumises à la taxe annuelle de 3 p. 100 instituée par l'article 4-II de la loi de finances pour 1983 (loi n° 82-1126 du 29 décembre 1982). — `JORFTEXT000000490940`
+- Arrêté du 4 mars 1983 relatif à l'organisation et fonctionnement du comité technique consulté en vue de l'agrément des installations, appareils et instruments utilisés pour l'immobilisation, l'étourdissement et la mise à mort des animaux de boucherie, de charcuterie, de basse-cour et des gibiers d'élevage destinés à l'abattage — `JORFTEXT000000321204`
+- Arrêté du 8 mars 1983 portant désignation des membres du comité de coordination pour le développement industriel de la Corse. — `JORFTEXT000000676860`
+- Arrêté du 14 mars 1983 RELATIF AUX NORMES DE SECURITE APPLICABLES AUX MEULEUSES PORTATIVES A MAIN ET AUX ACTES CIRCULAIRES PORTATIVES POUR LE TRAVAIL DU BOIS ET DES MATIERES SIMILAIRES — `JORFTEXT000000496390`
+- Arrêté du 14 mars 1983 fixant les modalités particulières d'assiette de la taxe sur la valeur ajoutée pour l'imposition des équidés en application de l'article 204 bis II de l'annexe II au code général des impôts. — `JORFTEXT000000314339`
+- Arrêté du 14 mars 1983 pris en application de l'article 267 bis 7 de l'annexe II au code général des impôts. — `LEGITEXT000006069803`
+- Arrêté du 15 mars 1983 relatif à l'échelonnement indiciaire applicable au corps des membres des chambres régionales des comptes — `JORFTEXT000000859570`
+- Arrêté du 16 mars 1983 relatif au reclassement des secrétaires généraux des communes de 5.000 à 10.000 habitants. — `JORFTEXT000000674062`
+- Arrêté du 17 mars 1983 IL EST ADJOINT A LA COMMISSION CONSULTATIVE DES MARCHES AUPRES DU COMMISSARIAT A L'ENERGIE ATOMIQUE (CEA) UN OU PLUSIEURS RAPPORTEURS CHOISIS PARMI LES MEMBRES DU CONSEIL D'ETAT,DE LA COUR DES COMPTES,OU DE L'INSPECTION GENERALE DES FINANCES — `JORFTEXT000000496620`
+- Arrêté du 17 mars 1983 fixant le taux de la taxe parafiscale destinée à assurer le financement du Bureau national interprofessionnel du cognac. — `JORFTEXT000000864929`
+- Arrêté du 19 mars 1983 PORTANT DEROGATION AUX PRESCRIPTIONS DE L'ARTICLE R. 233-100 DU CODE DU TRAVAIL EN CE QUI CONCERNE CERTAINES CATEGORIES DE MACHINES ET D'APPAREILS PORTATIFS POUR EMPLOI A LA MAIN — `JORFTEXT000000473351`
+- Arrêté du 21 mars 1983 RELATIF A LA DATE D'ENTREE EN VIGUEUR DE REGLES GENERALES DE SECURITE EN CE QUI CONCERNE CERTAINES CATEGORIES DE MACHINES ET D'APPAREILS PORTATIFS POUR EMPLOI A LA MAIN FABRIQUES A PARTIR DU 1ER JANVIER 1983 — `JORFTEXT000000842755`
+- Arrêté du 21 mars 1983 RELATIF A LA DEVOLUTION DE COMPETENCE EN MATIERE DE COTISATION DE SECURITE SOCIALE. — `JORFTEXT000000496619`
+- Arrêté du 21 mars 1983 relatif aux dispositions relatives à la titularisation dans un emploi du niveau des catégories C et D d'agents non titulaires des communes, des départements ou de leurs établissements publics. — `JORFTEXT000000654796`
+- Arrêté du 21 mars 1983 relatif à l'autorisation de l'émission d'emprunts permanents Caisse d'aide à l'équipement des collectivités locales - Régions de France émis par la Caisse d'aide à l'équipement des collectivités locales — `JORFTEXT000000496837`
+- Arrêté du 21 mars 1983 relatif à l'homologation des appareils de dépistage de l'imprégnation alcoolique par l'air expiré (ou éthylotests de l'air expiré). — `JORFTEXT000000322450`
+- Arrêté du 21 mars 1983 relatif à l'émission d'un emprunt par le crédit d'équipement des petites et moyennes entreprises — `JORFTEXT000000496621`
+- Arrêté du 22 mars 1983 pris pour l'application du décret n° 83-227 du 22 mars 1983 relatif au contrat d'amélioration conclu entre l'Etat et les bailleurs de logements — `JORFTEXT000000859791`
+- Arrêté du 22 mars 1983 relatif aux conditions et modalités de règlement des frais occasionnés par les déplacements des personnels des départements et de leurs établissements publics sur le territoire métropolitain. — `JORFTEXT000000839721`
+- Arrêté du 22 mars 1983 relatif à la rémunération des agents des services déconcentrés de l'Etat ou des établissements publics de l'Etat assurant à titre accessoire l'inspection des installations classées. — `JORFTEXT000000290643`
+- Arrêté du 28 mars 1983 fixant certaines modalités d'application du décret n° 68-1021 du 24 novembre 1968 réglementant les relations financières avec l'étranger — `JORFTEXT000000316805`
+- Arrêté du 31 mars 1983 relatif aux marges de distribution des spécialités vétérinaires — `LEGITEXT000006071574`
+- Arrêté du 13 avril 1983 relatif à l'ouverture à titre expérimental d'un service de diffusion par téléphone dénommé Audiphone et fixation de la tarification provisoire applicable à ce service — `JORFTEXT000000651791`
+- Arrêté du 18 avril 1983 Application de l'article 3-III de la loi n° 82-540 du 28 juin 1982 relatif au taux de la taxe sur la valeur ajoutée applicable aux véhicules spéciaux pour handicapés. — `JORFTEXT000000842554`
+- Arrêté du 20 avril 1983 RELATIF AU REMBOURSEMENT DES DEPENSES EFFECTUEES PAR LES ORGANISMES DE SECURITE SOCIALE AU TITRE DE LA SECURITE SOCIALE DES TRAVAILLEURS MIGRANTS. — `JORFTEXT000000473575`
+- Arrêté du 20 avril 1983 relatif aux concours d'admission aux sessions de formation des assistants organisés à l'Ecole nationale de la santé publique pour l'accès aux emplois des personnels de direction des établissements énumérés par l'article L. 792 (1, 2 et 3) du code de la santé publique. — `JORFTEXT000000473347`
+- Arrêté du 21 avril 1983 Modification de certaines dispositions du code des assurances et institution d'une participation exceptionnelle aux bénéfices des assurés. — `LEGITEXT000006069814`
+- Arrêté du 21 avril 1983 portant approbation de dispositions complétant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP types V et W). — `JORFTEXT000000839722`
+- Arrêté du 25 avril 1983 FIXANT LE MONTANT DES FRAIS RELATIFS AU RECOUVREMENT ET A LA GESTION DE LA COTISATION SPECIALE SUR LES BOISSONS ALCOOLIQUES INSTITUEE AU PROFIT DE LA CAISSE NATIONALE D'ASSURANCE MALADIE. — `JORFTEXT000000473350`
+- Arrêté du 28 avril 1983 relatif au taux de la remise allouée aux débitants de tabac pour la vente des timbres-poste — `JORFTEXT000000473343`
+- Arrêté du 4 mai 1983 relatif aux prix dans les débits de boissons — `LEGITEXT000006071581`
+- Arrêté du 4 mai 1983 relatif à l'interdiction de la vente de certaines espèces de gibier de montagne. — `JORFTEXT000000470297`
+- Arrêté du 4 mai 1983 relatif à la publicité des prix des prestations de services dans le secteur de la réparation de la chaussure — `LEGITEXT000006071582`
+- Arrêté du 5 mai 1983 Taux de la taxe intérieure sur les produits pétroliers et assimilés. — `JORFTEXT000000842763`
+- Arrêté du 6 mai 1983 relatif à l'autorisation de l'émission d'un emprunt par la caisse centrale de coopération économique — `JORFTEXT000000652638`
+- Arrêté du 11 mai 1983 Conditions dans lesquelles des adhérents de centres de gestion agréés chargent des professionnels de la comptabilité de surveiller la tenue de leurs documents comptables par ces centres et fixation du montant de la rémunération correspondante. — `JORFTEXT000000843221`
+- Arrêté du 16 mai 1983 RELATIF A L'EXTENSION DES DISPOSITIONS GENERALES RELATIVES AUX MESURES DE SECURITE A PRENDRE LORS DE LA PREPARATION ET DE L'EMPLOI DES PRODUITS ANTIPARASITAIRES DESTINES A L'AGRICULTURE — `JORFTEXT000000655269`
+- Arrêté du 18 mai 1983 Tarif de la taxe intérieure de consommation sur les produits pétroliers. — `JORFTEXT000000470522`
+- Arrêté du 19 mai 1983 RELATIF AU MONTANT DE L'AIDE FORFAITAIRE PREVUE AU TITRE DES CONTRATS EMPLOI-FORMATION ET DES CONTRATS EMPLOI-ADAPTATION — `JORFTEXT000000471198`
+- Arrêté du 20 mai 1983 FIXANT LA REVALORISATION DES PRESTATIONS DES REGIMES D'ASSURANCE VIEILLESSE DES TRAVAILLEURS NON SALARIES DES PROFESSIONS ARTISANALES, INDUSTRIELLES ET COMMERCIALES. — `JORFTEXT000000296637`
+- Arrêté du 25 mai 1983 relatif à l'automatisation de la liquidation et du recouvrement des compléments modulables de taxes parafiscales céréalières. — `JORFTEXT000000839969`
+- Arrêté du 31 mai 1983 fixant les règles techniques auxquelles doivent satisfaire, au titre de la protection de l'environnement, les établissements travaillant du lait et ses dérivés. — `JORFTEXT000000679432`
+- Arrêté du 2 juin 1983 relatif à la création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000836433`
+- Arrêté du 7 juin 1983 pris pour l'application du décret n° 458 du 7 juin 1983 relatif au renouvellement des contrats de solidarité prévus par l'ordonnance n° 82-204 du 1er mars 1982 établissant la prise en charge par l'Etat de certaines cotisations de sécurité sociale dans les entreprises industrielles des secteurs du textile et de l'habillement. — `JORFTEXT000000497068`
+- Arrêté du 8 juin 1983 FIXANT L'ASSIETTE DES COTISATIONS SOCIALES DUES PAR CERTAINS ELEVEURS. — `JORFTEXT000000837119`
+- Arrêté du 10 juin 1983 relatif à l'application de l'article 15 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés. — `LEGITEXT000006073530`
+- Arrêté du 10 juin 1983 relatif à la commission d'évaluation de l'écotoxicité des substances chimiques. — `JORFTEXT000000655028`
+- Arrêté du 14 juin 1983 fixant la liste des bureaux de douane compétents pour l'importation, sous tous régimes douaniers, des spécimens d'espèces de faune et de flore sauvages menacées d'extinction. — `JORFTEXT000000467881`
+- Arrêté du 14 juin 1983 relatif à la dérogation aux dispositions de l'article 16 du décret du 14 novembre 1962 pour les installations de tension MT supérieure à 500 volts en courant alternatif situées dans les locaux réservés à la production, la conversion et la distribution — `JORFTEXT000000297599`
+- Arrêté du 15 juin 1983 pris pour application du décret n° 82-268 du 26 mars 1982 relatif à la cessation anticipée d'activité des personnels des collectivités locales. — `JORFTEXT000000297358`
+- Arrêté du 15 juin 1983 relatif à la dérogation aux dispositions de l'article 16 du décret du 14 novembre 1962 pour les installations de tension comprise entre 430 et 500 volts en courant alternatif situées dans les locaux réservés à la production, la conversion et la distribution. — `JORFTEXT000000837804`
+- Arrêté du 16 juin 1983 relatif à la dérogation aux dispositions du paragraphe 2 de l'article 49 du décret du 14 novembre 1962 concernant les travaux effectués hors tension. — `JORFTEXT000000468544`
+- Arrêté du 16 juin 1993 relatif à la prestation de serment des agents de l'Agence de l'environnement et de la maîtrise de l'énergie chargés du contrôle de la taxe sur le stockage des déchets — `JORFTEXT000000163331`
+- Arrêté du 20 juin 1983 fixant le calendrier de certaines opérations électorales et liste des pièces d'identité exigées des candidats au moment du dépôt de leur candidature aux conseils d'administration des organismes du régime général de sécurité sociale. — `JORFTEXT000000842100`
+- Arrêté du 20 juin 1983 portant application des dispositions de l'article 2 du décret n° 80-590 du 10 juillet 1980 relatif à la sélection, la production, la circulation et la distribution des matériels de multiplication végétative de la vigne — `JORFTEXT000000842106`
+- Arrêté du 22 juin 1983 relatif à la mise en place du système d'exploitation des déclarations de récolte de vin — `JORFTEXT000000654822`
+- Arrêté du 29 juin 1983 fixant le plafond de la participation forfaitaire des caisses primaires d'assurance maladie aux frais de séjour des assurés sociaux et de leurs ayants droit dans les stations hydrothermales. — `JORFTEXT000000837514`
+- Arrêté du 29 juin 1983 relatif au calcul des prix plafond pour les produits pétroliers — `LEGITEXT000006071591`
+- Arrêté du 29 juin 1993 modifiant l'arrêté du 18 décembre 1992 relatif au stockage de certains déchets industriels spéciaux ultimes et stabilisés pour les installations existantes — `JORFTEXT000000363153`
+- Arrêté du 30 juin 1983 RELATIF AU CALCUL DE L'AIDE PERSONNALISEE AU LOGEMENT. — `JORFTEXT000000652650`
+- Arrêté du 30 juin 1983 relatif aux conditions d'attribution du crédit à l'artisanat — `JORFTEXT000000297844`
+- Arrêté du 30 juin 1983 relatif aux fonds communs de placement — `JORFTEXT000000842109`
+- Arrêté du 1 juillet 1983 concernant les publications relatives aux mesures particulières destinées à assurer la sécurité des travailleurs contre les dangers d'origine électrique. — `JORFTEXT000000836666`
+- Arrêté du 1 juillet 1983 relatif à l'organisation de la campagne rhumière 1983-1984. — `JORFTEXT000000652230`
+- Arrêté du 5 juillet 1983 RELATIF A LA COTISATION DUE PAR LES ENTREPRISES VISEES AUX ARTICLES L731-1 ET R731-1 DU CODE DU TRAVAIL. — `JORFTEXT000000290911`
+- Arrêté du 7 juillet 1983 fixant le modèle de "demande de remboursement de congé de naissance ou d'adoption" — `JORFTEXT000000843239`
+- Arrêté du 7 juillet 1983 portant approbation de dispositions complétant et modifiant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP type P). — `JORFTEXT000000651821`
+- Arrêté du 7 juillet 1983 relatif aux conditions dans lesquelles s'effectuent les opérations de contrôle des rejets et des eaux réceptrices — `JORFTEXT000000865163`
+- Arrêté du 11 juillet 1983 portant modification des articles A. 344-4 et A. 344-6 du code des assurances — `LEGITEXT000006074314`
+- Arrêté du 12 juillet 1983 FIXANT LES PLAFONDS DE LOYERS A PRENDRE EN CONSIDERATION POUR LE CALCUL DES ALLOCATIONS DE LOGEMENT — `JORFTEXT000000473128`
+- Arrêté du 13 juillet 1983 relatif au diplôme d'Etat de puéricultrice. — `JORFTEXT000000297369`
+- Arrêté du 18 juillet 1983 RELATIF AU PRIX D'ACHAT DES ALCOOLS D'ORIGINE BETTERAVIERE DU CONTINGENT — `JORFTEXT000000842345`
+- Arrêté du 18 juillet 1983 relatif à l'assiette de cotisations au régime de l'Institution de retraite complémentaire des agents non titulaires de l'Etat et des collectivités publiques (IRCANTEC) de certains membres du corps médical des établissements hospitaliers publics. — `JORFTEXT000000839979`
+- Arrêté du 21 juillet 1983 relatif aux conditions de recrutement des architectes communaux. — `JORFTEXT000000296640`
+- Arrêté du 21 juillet 1983 relatif à la protection des écrevisses autochtones. — `JORFTEXT000000471000`
+- Arrêté du 22 juillet 1983 modifiant la clause type de réduction-majoration des primes en assurance automobile — `JORFTEXT000000297593`
+- Arrêté du 22 juillet 1983 relatif aux tarifs de l'assurance de la responsabilité civile automobile — `JORFTEXT000000837605`
+- Arrêté du 22 juillet 1983 relatif à l'autorisation de l'émission de deux emprunts par le Crédit national — `JORFTEXT000000653709`
+- Arrêté du 27 juillet 1983 FIXANT LA DATE LIMITE A LAQUELLE LE COMMISSAIRE DE LA REPUBLIQUE ARRETE LA LISTE DES BUREAUX DE VOTE POUR L'ELECTION AUX CONSEILS D'ADMINISTRATION DES ORGANISMES DU REGIME GENERAL DE SECURITE SOCIALE. — `LEGITEXT000006073536`
+- Arrêté du 27 juillet 1983 relatif aux tarifs des établissements d'enseignement privé et organismes de formation continue professionnelle — `LEGITEXT000006071600`
+- Arrêté du 28 juillet 1983 relatif à la constitution du collège des consommateurs et usagers du Conseil national de la consommation — `JORFTEXT000000287115`
+- Arrêté du 28 juillet 1983 relatif à la constitution du collège des professionnels du Conseil national de la consommation — `JORFTEXT000000653946`
+- Arrêté du 29 juillet 1983 relatif au taux de rendement des bons d'épargne des P.T.T. émis à compter du 1er août 1983 — `JORFTEXT000000323513`
+- Arrêté du 29 juillet 1983 relatif au taux de rendement des bons du Trésor à intérêt progressif émis à compter du 1er août 1983 — `JORFTEXT000000493741`
+- Arrêté du 29 juillet 1983 relatif au taux de rendement des bons à cinq ans de la Caisse nationale de crédit agricole émis à compter du 1er août 1983 — `JORFTEXT000000493742`
+- Arrêté du 29 juillet 1983 relatif au taux de rendement des bons à trois ans de la Caisse nationale de crédit agricole émis à compter du 1er août 1983 — `JORFTEXT000000323514`
+- Arrêté du 29 juillet 1983 relatif à l'autorisation d'émission d'un emprunt par la Caisse nationale des télécommunications — `JORFTEXT000000323519`
+- Arrêté du 4 août 1983 fixant le montant forfaitaire des cotisations de sécurité sociale et d'allocations familiales dues pour les personnes employées par l'INSEE à l'occasion d'enquêtes par sondage auprès de la population — `JORFTEXT000000471229`
+- Arrêté du 8 août 1983 fixant les modalités d'organisation des concours de recrutement des élèves instituteurs de la Polynésie française — `JORFTEXT000000470999`
+- Arrêté du 9 août 1983 FIXANT LE TAUX DE COMPETENCE EN MATIERE DE REMISE DES MAJORATIONS DE RETARD. — `JORFTEXT000000296653`
+- Arrêté du 9 août 1983 RELATIF A LA DOTATION D'ACTION SANITAIRE ET SOCIALE DES CAISSES PRIMAIRES D'ASSURANCE MALADIE POUR 1983. — `JORFTEXT000000837382`
+- Arrêté du 10 août 1983 relatif à la communication des informations collectées par les centres locaux d'information sur les prix — `JORFTEXT000000837368`
+- Arrêté du 10 août 1983 relatif à la désignation des eaux de la première catégorie classées comme particulièrement peuplées d'ombres communs. — `JORFTEXT000000468709`
+- Arrêté du 11 août 1983 relatif aux règles techniques auxquelles doivent satisfaire les silos et installations de stockage de céréales, graines, produits alimentaires et tous autres produits organiques dégageant des poussières inflammables, au titre de la protection de l'environnement. — `JORFTEXT000000679904`
+- Arrêté du 18 août 1983 portant création d'une commission des maladies mentales auprès du secrétaire d'Etat chargé de la santé. — `JORFTEXT000000655271`
+- Arrêté du 22 août 1983 PORTANT DEROGATION A CERTAINES PRESCRIPTIONS DES ARTICLES 130 ET 131 DU DECRET 65-48 DU 8 JANVIER 1965 RELATIFS AUX ECHAFAUDAGES VOLANTS. — `JORFTEXT000000297131`
+- Arrêté du 22 août 1983 RELATIF AU CALCUL DES COTISATIONS DE SECURITE SOCIALE DUES POUR LES CONCIERGES ET EMPLOYES D'IMMEUBLES. — `JORFTEXT000000652027`
+- Arrêté du 24 août 1983 relatif aux méthodes officielles d'analyses physiques et chimiques du lait — `JORFTEXT000000295935`
+- Arrêté du 25 août 1983 relatif à la création d'une commission nationale des cancers — `JORFTEXT000000652038`
+- Arrêté du 30 août 1983 relatif aux prix de certaines spécialités pharmaceutiques remboursables aux assurés sociaux — `LEGITEXT000006071632`
+- Arrêté du 30 août 1983 relatif aux prix de vente de certains produits pétroliers — `LEGITEXT000006071631`
+- Arrêté du 31 août 1983 relatif au prix de vente des alcools d'Etat. — `LEGITEXT000006069826`
+- Arrêté du 2 septembre 1983 relatif aux méthodes officielles d'analyses relatives à la détection des antibiotiques et des sulfamides dans les laits destinés à l'alimentation humaine ou animale — `JORFTEXT000000473372`
+- Arrêté du 6 septembre 1983 portant fixation de l'indemnité complémentaire attribuée à certains praticiens des établissements d'hospitalisation publics autres que les centres hospitaliers universitaires et les hôpitaux locaux. — `JORFTEXT000000323720`
+- Arrêté du 8 septembre 1983 relatif à l'émission de l'emprunt d'Etat septembre 1983 — `JORFTEXT000000297608`
+- Arrêté du 9 septembre 1983 relatif à l'émission d'un emprunt de la caisse centrale des banques populaires — `JORFTEXT000000845947`
+- Arrêté du 10 septembre 1983 autorisant l'Agence Havas à prendre des participations \*financières\* dans le capital de sociétés anonymes. — `LEGITEXT000006070780`
+- Arrêté du 10 septembre 1983 autorisant la Régie Française de Publicité \*RFP\* à prendre une participation financière dans le capital de la Société France Régions 3 \*FR3\* - Publicité. — `JORFTEXT000000470540`
+- Arrêté du 10 septembre 1983 autorisant la Régie Française de publicité \*RFP\* à prendre une participation financière dans le capital de la société R. F. P. - F. R. 3 \*FR3\*. — `JORFTEXT000000653749`
+- Arrêté du 10 septembre 1983 autorisant la Société nationale de télévision France Région 3 \*FR3\* à prendre une participation financière dans le capital de la société R. F. P. - F. R. 3 \*RFP\* — `JORFTEXT000000839746`
+- Arrêté du 10 septembre 1983 autorisant la Société nationale de télévision France Régions 3 \*FR3\* à prendre une participation financière dans le capital de la Société France Régions 3 - Publicité. — `JORFTEXT000000653950`
+- Arrêté du 10 septembre 1983 relatif au contrôle économique et financier de l'Etat sur la société F. R. 3 \*FR3\* - Films Production — `JORFTEXT000000470329`
+- Arrêté du 12 septembre 1983 FIXANT LE TAUX DES COTISATIONS AU REGIME DE PROTECTION SOCIALE DE SAINT-PIERRE-ET-MIQUELON. — `JORFTEXT000000473617`
+- Arrêté du 16 septembre 1983 relatif aux indemnités allouées par les communes pour la confection des documents budgétaires. — `JORFTEXT000000323929`
+- Arrêté du 19 septembre 1983 FIXANT LA LISTE DES PIECES D'IDENTITE EXIGEES DES ELECTEURS AU MOMENT DU VOTE POUR L'ELECTION AUX CONSEILS D'ADMINISTRATION DES ORGANISMES DU REGIME GENERAL DE SECURITE SOCIALE. — `JORFTEXT000000843033`
+- Arrêté du 20 septembre 1983 relatif à l'application de l'article 6 de la loi du 17 juillet 1978 portant diverses mesures d'amélioration des relations entre l'administration et le public. — `JORFTEXT000000471246`
+- Arrêté du 20 septembre 1983 relatif à l'attribution des indemnités forfaitaires pour travaux supplémentaires à certains personnels administratifs titulaires des services extérieurs du ministère — `JORFTEXT000000493749`
+- Arrêté du 26 septembre 1983 fixant les conditions d'inscription sur la liste d'aptitude aux emplois de direction et d'agent comptable des caisses relevant des organisations autonomes d'assurance vieillesse des travailleurs non salariés des professions artisanales, industrielles et commerciales et (ou) des caisses du régime d'assurance maladie et maternité des travailleurs non salariés des professions non agricoles. — `JORFTEXT000000679429`
+- Arrêté du 27 septembre 1983 relatif aux spécifications applicables à divers fruits et légumes surgelés (pommes de terre préfrites surgelées) — `JORFTEXT000000293525`
+- Arrêté du 27 septembre 1983 relatif à la fixation des taux des taxes à percevoir en 1984 pour alimenter le fonds commun des accidents du travail agricole survenus dans la métropole. — `JORFTEXT000000286830`
+- Arrêté du 3 octobre 1983 relatif aux conditions de revalorisation de certaines rémunérations et indemnités des personnels du département de Paris. — `JORFTEXT000000654622`
+- Arrêté du 3 octobre 1983 relatif aux prix dans les débits de boissons — `LEGITEXT000006071664`
+- Arrêté du 3 octobre 1983 relatif aux prix de l'hôtellerie — `LEGITEXT000006071666`
+- Arrêté du 3 octobre 1983 relatif aux prix de la restauration publique — `LEGITEXT000006071665`
+- Arrêté du 3 octobre 1983 relatif à la fixation du taux du prélèvement pour frais d'assiette et de perception de la contribution instituée par l'article 30 de la loi n° 82-540 du 28 juin 1982. — `JORFTEXT000000842797`
+- Arrêté n° 83-50/A du 3 octobre 1983 relatif à la publicité des prix de tous les services — `JORFTEXT000000494187`
+- Arrêté du 5 octobre 1983 fixant les conditions du vote par correspondance pour les élections aux chambres de métiers et de l'artisanat de région — `JORFTEXT000000842787`
+- Arrêté du 5 octobre 1983 portant approbation du plan comptable des organismes de sécurité sociale du régime général — `JORFTEXT000000470994`
+- Arrêté du 11 octobre 1983 fixant la liste et les conditions d'étiquetage et d'emballage des préparations dangereuses (solvants). — `JORFTEXT000000323076`
+- Arrêté du 11 octobre 1983 relatif à l’interdiction de l’emploi des radioéléments pour la fabrication des paratonnerres ainsi que de la commercialisation et de l’importation de ces paratonnerres — `JORFTEXT000000843255`
+- Arrêté du 12 octobre 1983 FIXANT LA LISTE ET LES CONDITIONS D'ETIQUETAGE ET D'EMBALLAGE DES PEINTURES, VERNIS, ENCRES D'IMPRIMERIE, COLLES ET PRODUITS CONNEXES — `JORFTEXT000000674080`
+- Arrêté du 19 octobre 1983 relatif au montant des charges financières afférent aux compétences transférées à la région de Corse. — `JORFTEXT000000840198`
+- Arrêté du 25 octobre 1983 PRIS POUR L'APPLICATION DES ARTICLES 27 ET 46 DU DECRET N° 83-744 DU 11 AOUT 1983. — `JORFTEXT000000291905`
+- Arrêté du 25 octobre 1983 fixant le modèle d'imprimé " Demande de prise en charge des frais d'hospitalisation et de soins dispensés aux assurés sociaux dans les établissements d'hospitalisation publics et les établissements de santé privés habilités à assurer le service public hospitalier ". — `JORFTEXT000000470780`
+- Arrêté du 25 octobre 1983 fixant les modalités de rattachement ou de reports des crédits budgétaires de la section d'investissement et de la section d'exploitation à la clôture d'un exercice. — `JORFTEXT000000840215`
+- Arrêté du 25 octobre 1983 pris en application de l'article 43 du décret n° 83-744 du 11 août 1983. — `JORFTEXT000000470779`
+- Arrêté du 3 novembre 1983 RELATIF A L'APPLICATION DU DECRET N° 83-375 DU 5 MAI 1983 RELATIF AUX MODALITES D'EXAMEN DES RESTES A RECOUVRER DES COTISATIONS DE SECURITE SOCIALE DU REGIME GENERAL ET DE LEUR ADMISSION EN NON-VALEUR. — `JORFTEXT000000840704`
+- Arrêté du 3 novembre 1983 fixant la liste des diplômes d'études spécialisées de pharmacie. — `JORFTEXT000000654853`
+- Arrêté du 4 novembre 1983 relatif aux teneurs maximales admissibles en nitrosamine dans les produits antiparasitaires. — `JORFTEXT000000292820`
+- Arrêté du 4 novembre 1983 relatif à la destruction des vêtements traités au tris — `JORFTEXT000000650397`
+- Arrêté du 9 novembre 1983 RELATIF AU TAUX DE L'ALLOCATION MENTIONNEE A L'ARTICLE 14 DU DECRET 897 DU 18 NOVEMBRE 1980 ET AUX MODALITES DE REVALORISATION DU SALAIRE DE REFERENCE DES ALLOCATIONS. — `JORFTEXT000000490041`
+- Arrêté du 9 novembre 1983 RELATIF AU TAUX DE L'ALLOCATION MENTIONNEE A L'ARTICLE 3 DU DECRET 898 DU 18 NOVEMBRE 1980 ET AUX MODALITES DE REVALORISATION DU SALAIRE DE REFERENCE DES ALLOCATIONS. — `JORFTEXT000000490260`
+- Arrêté du 9 novembre 1983 relatif aux marges de distribution des produits sidérurgiques — `LEGITEXT000006071674`
+- Arrêté du 9 novembre 1983 relatif aux prix de certains produits pétroliers — `LEGITEXT000006071673`
+- Arrêté du 10 novembre 1983 relatif aux conditions d'émission des obligations P.T.T. 1983 — `JORFTEXT000000293283`
+- Arrêté du 10 novembre 1983 relatif à la qualification des agents communaux affectés au traitement de l'information \*informatique\*. — `JORFTEXT000000468776`
+- Arrêté du 16 novembre 1983 RELATIF A LA CIRCULATION PAR LA POSTE AVEC DISPENSE D'AFFRANCHISSEMENT DES PLIS CONCERNANT LE SERVICE DE L'ASSURANCE VIEILLESSE ARTISANALE. — `JORFTEXT000000654849`
+- Arrêté du 17 novembre 1983 FIXANT LA COTISATION FORFAITAIRE VERSEE AU TITRE DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES PAR LES ETABLISSEMENTS D'AFFECTATION DES PUPILLES DE LA PROTECTION JUDICIAIRE DE LA JEUNESSE. — `LEGITEXT000006073564`
+- Arrêté du 18 novembre 1983 RELATIF A LA CREATION DE LA COMMISSION CONSULTATIVE POUR L'ORGANISATION INTERNATIONALE DU TRAVAIL. — `JORFTEXT000000654647`
+- Arrêté du 18 novembre 1983 relatif aux conditions de revalorisation de certaines rémunérations et indemnités des personnels communaux en 1983. — `JORFTEXT000000324387`
+- Arrêté du 18 novembre 1983 relatif à l'autorisation du reparcage avant commercialisation des huîtres plates en provenance de la pêche sur le gisement de Perennou — `JORFTEXT000000679669`
+- Arrêté du 22 novembre 1983 relatif à l'attribution des indemnités aux commissaires-enquêteurs assurant les fonctions prévues au décret n° 77-1133 du 21 septembre 1977 relatif aux installations classées pour la protection de l'environnement. — `JORFTEXT000000654420`
+- Arrêté du 23 novembre 1983 RELATIF AUX MODALITES D'APPLICATION DE L'ARTICLE R322-7 DU CODE DU TRAVAIL — `JORFTEXT000000293284`
+- Arrêté du 25 novembre 1983 relatif aux clauses de variation de prix — `JORFTEXT000000837378`
+- Arrêté du 25 novembre 1983 relatif aux prix à la production des produits industriels — `JORFTEXT000000468570`
+- Arrêté du 29 novembre 1983 relatif aux caractéristiques des titres pour le développement industriel émis par la Caisse des dépôts et consignations. — `JORFTEXT000000654636`
+- Arrêté du 29 novembre 1983 relatif à la répartition des placements des comptes pour le développement industriel et les règles relatives aux fonds en instance d'emploi — `JORFTEXT000000840948`
+- Arrêté du 1er décembre 1983 déterminant les conditions techniques et d’exploitation des stations radio-électriques d’amateur — `JORFTEXT000000679672`
+- Arrêté du 2 décembre 1983 relatif à l'émission de l'emprunt d'Etat Décembre 1983 — `JORFTEXT000000679441`
+- Arrêté du 5 décembre 1983 relatif à la commercialisation du gibier congelé d'importation — `JORFTEXT000000496158`
+- Arrêté du 6 décembre 1983 relatif à l'émission de l'emprunt d'Etat Décembre 1983 — `JORFTEXT000000865820`
+- Arrêté du 8 décembre 1983 relatif aux prix de certains produits pétroliers — `LEGITEXT000006071699`
+- Arrêté du 8 décembre 1983 relatif à l'obligation d'application des dispositions de l'article 23 bis du code des douanes pour l'importation des matériels et engins de chantier. — `JORFTEXT000000676409`
+- Arrêté du 12 décembre 1983 fixant les conditions d’exercice du chalutage dans le pertuis breton, le pertuis d’Antioche et le courreau d’Oléron — `JORFTEXT000000677778`
+- Arrêté du 14 décembre 1983 FIXANT LA LISTE DES ACTIONS DES SOCIETES FRANCAISES TRAITEES SUR LE MARCHE HORS COTE DES BOURSES DE VALEURS DONT L'ACHAT OUVRE DROIT A DETAXATION. — `JORFTEXT000000490934`
+- Arrêté du 14 décembre 1983 relatif à l'institution d'une allocation spéciale en faveur de certains personnels des communes et de leurs établissements publics à caractère administratif en service à l'intérieur de la zone de compétence de l'autorité organisatrice des transports parisiens qui en raison de l'importance de leur handicap ne peuvent utiliser les transports en commun. — `JORFTEXT000000677544`
+- Arrêté du 16 décembre 1983 FIXANT LES CONDITIONS D'OCTROI, SUR AGREMENT, DES ALLEGEMENTS FISCAUX PREVUS EN FAVEUR DE L'AMENAGEMENT DU TERRITOIRE ET DE L'AMELIORATION DES STRUCTURES DES ENTREPRISES. — `JORFTEXT000000676632`
+- Arrêté du 16 décembre 1983 relatif à la délégation du pouvoir de décision en matière d'agréments fiscaux. — `LEGITEXT000006069843`
+- Arrêté du 19 décembre 1983 relatif à l'indemnisation des agents des établissements d'hospitalisation publics et de certains établissements à caractère social licenciés pour insuffisance professionnelle. — `JORFTEXT000000314424`
+- Arrêté du 20 décembre 1983 FIXANT LE PRIX D'ACHAT POUR LA CAMPAGNE 1982-1983 DES ALCOOLS DE VIN LIVRES EN EXCEDENT DES PRESTATIONS VINIQUES. — `JORFTEXT000000321218`
+- Arrêté du 20 décembre 1983 relatif au tarif de cession des produits sanguins. — `JORFTEXT000000676876`
+- Arrêté du 20 décembre 1983 relatif à la commercialisation de certaines espèces d'oiseaux. — `JORFTEXT000000859361`
+- Arrêté du 21 décembre 1983 FIXANT LES MAJORATIONS DESTINEES A COUVRIR LES CHARGES VISEES A L'ARRETE DU 1ER OCTOBRE 1976 RELATIF A LA TARIFICATION DES RISQUES D'ACCIDENTS DU TRAVAIL ET DE MALADIES PROFESSIONNELLES. — `JORFTEXT000000862831`
+- Arrêté du 22 décembre 1983 FIXANT LES TARIFS DES COTISATIONS D'ACCIDENTS DU TRAVAIL DES INDUSTRIES DE LA METALLURGIE, DES INDUSTRIES DU BOIS, DES INDUSTRIES CHIMIQUES, DES INDUSTRIES DES PIERRES ET TERRES A FEU, DES INDUSTRIES DU CAOUTCHOUC PAPIER CARTON, DES INDUSTRIES DU LIVRE, DES INDUSTRIES TEXTILES, DES INDUSTRIES DU VETEMENT, DES INDUSTRIES DES CUIRS ET PEAUX, PELLETERIES ET FOURRURES, DES INDUSTRIES ET COMMERCES DE L'ALIMENTATION, DES INDUSTRIES DES TRANSPORTS ET DE LA MANUTENTION, DES INDUSTRIES DE L'EAU, DU GAZ ET DE L'ELECTRICITE, DES COMMERCES NON ALIMENTAIRES, DES ACTIVITES DU GROUPE INTERPROFESSIONNEL, POUR LES DEPARTEMENTS D'OUTRE-MER \*DOM\*. — `JORFTEXT000000862832`
+- Arrêté du 22 décembre 1983 FIXANT LES TARIFS DES COTISATIONS D'ACCIDENTS DU TRAVAIL DES SIEGES SOCIAUX ET BUREAUX, DES DEPOTS OU CENTRES LIVREURS ET DES CATEGORIES DE TRAVAILLEURS VISEES A L'ARTICLE 12 DE L'ARRETE DU 1ER OCTOBRE 1976. — `JORFTEXT000000676871`
+- Arrêté du 22 décembre 1983 PORTANT APPROBATION D'UNE MODIFICATION APPORTEE AUX STATUTS DE LA SECTION PROFESSIONNELLE DES AGENTS GENERAUX ET DES MANDATAIRES NON-SALARIES DE L'ASSURANCE ET DE CAPITALISATION RELATIFS AU REGIME DE L'ALLOCATION DE VIEILLESSE. — `JORFTEXT000000491183`
+- Arrêté du 22 décembre 1983 PORTANT REVISION DES PENSIONS DES AGENTS RETRAITES DES RESEAUX SECONDAIRES D'INTERET GENERAL, DES RESEAUX DES VOIES FERREES D'INTERET LOCAL ET DES TRAMWAYS. — `JORFTEXT000000862621`
+- Arrêté du 26 décembre 1983 RELATIF A LA PARTICIPATION DES REGIMES D'ASSURANCE MALADIE AU VERSEMENT DES DOUZIEMES DE LA DOTATION GLOBALE PREVUE PAR LE DECRET N° 83-744 DU 11 AOUT 1983 \*COMPENSATION\*. — `JORFTEXT000000314213`
+- Arrêté du 27 décembre 1983 RELATIF A LA REVALORISATION DU SALAIRE DE REFERENCE PRIS EN CONSIDERATION POUR LE CALCUL DE L'ALLOCATION SPECIALE DE DEMISSION DU FONDS NATIONAL DE L'EMPLOI — `JORFTEXT000000859139`
+- Arrêté du 27 décembre 1983 RELATIF A LA REVALORISATION DU SALAIRE DE REFERENCE PRIS EN CONSIDERATION POUR LE CALCUL DE L'ALLOCATION SPECIALE DE PRERETRAITE PROGRESSIVE DU FONDS NATIONAL DE L'EMPLOI — `JORFTEXT000000491162`
+- Arrêté du 28 décembre 1983 concernant les entreprises de manutention portuaires et les consignataires de navires — `LEGITEXT000006071702`
+- Arrêté du 28 décembre 1983 relatif aux indications codées désignant conventionnellement l'année de fabrication sur des récipients renfermant des conserves et semi-conserves fabriquées en 1984 — `JORFTEXT000000677342`
+- Arrêté du 28 décembre 1983 relatif à l'application de l'article 2 (3°) du décret n° 83-228 du 22 mars 1983 fixant le régime de l'autorisation des exploitations de cultures marines — `JORFTEXT000000677102`
+- Arrêté du 28 décembre 1983 relatif à l'octroi de la garantie de l'Etat aux prêts de la Société de crédit pour le développement des départements d'outre-mer dans la collectivité territoriale de Mayotte — `JORFTEXT000000314638`
+- Arrêté du 30 décembre 1983 RELATIF A LA REVISION DES PENSIONS DES AGENTS RETRAITES DES RESEAUX SECONDAIRES D'INTERET GENERAL, DES RESEAUX DES VOIES FERREES D'INTERET LOCAL ET DES TRAMWAYS. — `JORFTEXT000000491188`
+- Arrêté du 30 décembre 1983 relatif au taux des redevances communale et départementale des mines applicables en 1983. — `JORFTEXT000000865855`
+- Arrêté du 30 décembre 1983 relatif au transfert de compétences aux régions en matière de formation professionnelle continue et d'apprentissage. — `JORFTEXT000000315146`
+- Arrêté du 30 décembre 1983 relatif aux prix et tarifs applicables aux usagers scolaires sur les services réguliers routiers de voyageurs — `JORFTEXT000000859802`
+
+## 1984
+
+- Arrêté du 3 janvier 1984 relatif à la valeur du coupon de l'emprunt d'Etat 7 p. 100 1973 détachable le 16 janvier 1984 — `LEGITEXT000006069491`
+- Arrêté du 4 janvier 1984 relatif aux marges de distribution de certains combustibles — `LEGITEXT000006071704`
+- Arrêté du 4 janvier 1984 relatif aux marges de distribution des gaz de pétrole liquéfiés — `LEGITEXT000006071705`
+- Arrêté du 4 janvier 1984 relatif aux prix de certains produits pétroliers — `LEGITEXT000006071703`
+- Arrêté du 4 janvier 1984 relatif aux prix de cession et de détail des allumettes — `LEGITEXT000006071710`
+- Arrêté du 4 janvier 1984 relatif aux prix du chauffage collectif — `LEGITEXT000006071706`
+- Arrêté du 5 janvier 1984 du 5 janvier 1984 relatif à l'organisation de la production d'alcool de mélasse pour la campagne 1983-1984. — `LEGITEXT000006069845`
+- Arrêté du 11 janvier 1984 FIXANT LA REPARTITION DES SIEGES ENTRE LES REPRESENTANTS DES ASSURES SOCIAUX DANS LES CONSEILS D'ADMINISTRATION DES CAISSES NATIONALES DU REGIME GENERAL DE SECURITE SOCIALE. — `LEGITEXT000006073562`
+- Arrêté du 11 janvier 1984 relatif à la redevance pour atténuation des nuisances phoniques — `LEGITEXT000006074732`
+- Arrêté du 12 janvier 1984 relatif aux locaux et à l'équipement des services médicaux du travail — `JORFTEXT000000674081`
+- Arrêté du 12 janvier 1984 relatif à la composition et au fonctionnement des comités départementaux des prix — `JORFTEXT000000865390`
+- Arrêté du 18 janvier 1984 portant approbation et enregistrement des statuts de l'union Atelier électronique interorganismes de Lyon — `JORFTEXT000000323305`
+- Arrêté du 18 janvier 1984 portant approbation et enregistrement des statuts de l'union Centre de traitement de l'information Rhône-Alpes — `JORFTEXT000000674301`
+- Arrêté du 20 janvier 1984 relatif à l'autorisation de l'émission d'un emprunt par la Caisse nationale des autoroutes — `LEGITEXT000006073285`
+- Arrêté du 24 janvier 1984 fixant la répartition pour 1983 du produit des cotisations institutées par l'article L. 213-1 code des assurances — `JORFTEXT000000493981`
+- Arrêté du 24 janvier 1984 relatif au déroulement de carrière de certains agents communaux. — `JORFTEXT000000676431`
+- Arrêté du 25 janvier 1984 concernant l'agrément de personnes et d'organismes habilités à procéder à des mesures ayant pour objet de déterminer la teneur en oxyde de carbone et en benzène dans l'atmosphère des ateliers. — `LEGITEXT000006072471`
+- Arrêté du 25 janvier 1984 portant agrément et renouvellement d'agrément d'organismes chargés des mesures d'intensité globale et des analyses spectrales de bruit en milieu de travail. — `JORFTEXT000000493752`
+- Arrêté du 25 janvier 1984 relatif aux bases de calcul de la contribution due par les communes en contrepartie des missions d'aide technique à la gestion communale qu'elles confient aux directions départementales de l'équipement. — `JORFTEXT000000865611`
+- Arrêté du 26 janvier 1984 fixant la compétence des commissaires de la République en matière de dons et legs consentis aux organismes mutualistes. — `JORFTEXT000000862640`
+- Arrêté du 26 janvier 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000493528`
+- Arrêté du 27 janvier 1984 portant création d'un comité technique paritaire central auprès du directeur du centre de sécurité sociale des travailleurs migrants — `JORFTEXT000000323740`
+- Arrêté du 28 janvier 1984 fixant la liste des bureaux de douane où doivent avoir lieu, à l'importation, les inspections et contrôles des viandes fraîches des animaux domestiques de l'espèce porcine — `JORFTEXT000000865182`
+- Arrêté du 30 janvier 1984 relatif aux prix des médicaments remboursables aux assurés sociaux — `LEGITEXT000006071719`
+- Arrêté du 31 janvier 1984 relatif aux attributions du secrétaire général au secrétariat d'Etat auprès du Premier ministre, chargé de l'environnement et de la qualité de la vie. — `LEGITEXT000006074735`
+- Arrêté du 31 janvier 1984 relatif à la création d'un système de traitement automatisé d'informations nominatives du suivi du courrier — `JORFTEXT000000866060`
+- Arrêté du 1 février 1984 fixant le montant des avantages accordés en application du décret n° 84-84 du 1er février 1984 concernant l'octroi d'une indemnité annuelle de départ et d'une indemnité viagère de départ ayant le caractère d'un complément de retraite aux chefs d'exploitation agricole âgés cessant leur activité. — `JORFTEXT000000323739`
+- Arrêté du 1 février 1984 portant répartition entre le personnel en activité de service, d'une part, et le service ou l'exploitation, d'autre part, de la cotisation d'assurances sociales due au titre de l'emploi des salariés bénéficiaires du statut national du personnel des industries électriques et gazières. — `JORFTEXT000000862631`
+- Arrêté du 1 février 1984 relatif aux caractéristiques et type de deux pièces commémoratives — `JORFTEXT000000679454`
+- Arrêté du 1er février 1984 relatif au taux des allocations mentionnées à l'article 10 du décret n° 83-976 du 10 novembre 1983 et modalités de revalorisation du salaire de référence des allocations — `JORFTEXT000000314869`
+- Arrêté du 3 février 1984 relatif à l'octroi de la garantie de l'Etat à deux emprunts du Crédit d'équipement des petites et moyennes entreprises — `JORFTEXT000000865835`
+- Arrêté du 3 février 1984 relatif à l'octroi de la garantie de l'Etat à un emprunt de la Caisse centrale de coopération économique — `LEGITEXT000006073286`
+- Arrêté du 6 février 1984 portant création d'une mission environnement - développement. — `LEGITEXT000006074736`
+- Arrêté du 8 février 1984 fixant les caractéristiques et normes des réactifs utilisés en immuno-hématologie érythrocytaire — `JORFTEXT000000864730`
+- Arrêté du 9 février 1984 fixant les tarifs applicables aux transports par navigation intérieure — `LEGITEXT000006071796`
+- Arrêté du 9 février 1984 relatif au prix de l'hôtellerie — `LEGITEXT000006071792`
+- Arrêté du 9 février 1984 relatif aux honoraires des syndics de copropriété — `LEGITEXT000006071797`
+- Arrêté du 9 février 1984 relatif aux prix de vente au stade de gros des fruits et légumes frais — `LEGITEXT000006071789`
+- Arrêté du 9 février 1984 relatif aux tarifs d'entrée dans les piscines — `LEGITEXT000006071795`
+- Arrêté du 10 février 1984 relatif à la composition et au mode de fonctionnement du conseil spécialisé pour le secteur des bois et plants de vigne de l'Office national interprofessionnel des vins — `JORFTEXT000000315874`
+- Arrêté du 10 février 1984 relatif à la composition et au mode de fonctionnement du conseil spécialisé pour le secteur des plantes à parfum de l'office national interprofessionnel des plantes à parfum aromatiques et médicinales — `JORFTEXT000000315873`
+- Arrêté du 14 février 1984 relatif à la fixation dans les départements d'outre-mer, en application de l'article 2 du décret n° 83-977 du 10 novembre 1983, du montant de la partie fixe de l'allocation de base, et de l'allocation spéciale, du montant de l'allocation de fin de droits et du montant minimal de l'allocation de base — `JORFTEXT000000677801`
+- Arrêté du 15 février 1984 relatif à la dotation globale de fonctionnement — `JORFTEXT000000490499`
+- Arrêté du 17 février 1984 relatif à l'autorisation d'émission de deux emprunts de la Caisse nationale des télécommunications — `JORFTEXT000000321226`
+- Arrêté du 17 février 1984 relatif à la délivrance d'un certificat de capacité d'insertion professionnelle — `JORFTEXT000000315601`
+- Arrêté du 21 février 1984 fixant le plafond de l'indemnité allouée aux secrétaires des commissions de propagande à l'occasion des élections aux conseils d'administration des caisses du régime général de sécurité sociale. — `JORFTEXT000000859823`
+- Arrêté du 22 février 1984 DU 22 FEVRIER 1984 PORTANT APPROBATION DES STATUTS DE LA SECTION PROFESSIONNELLE DES AUXILIAIRES MEDICAUX RELATIFS AU REGIME D'ASSURANCE VIEILLESSE COMPLEMENTAIRE DES INFIRMIERS, MASSEURS-KINESITHERAPEUTES, PEDICURES, ORTHOPHONISTES ET ORTHOPTISTES. — `JORFTEXT000000315359`
+- Arrêté du 22 février 1984 portant dérogation aux dispositions du paragraphe 4 de l'article 9 du décret du 14 novembre 1962 \*nouvellement décret 88-1056 du 14 novembre 1988\* en ce qui concerne l'interrupteur des machines-outils portatives à main. — `JORFTEXT000000655072`
+- Arrêté du 22 février 1984 relatif du comité du travail féminin — `JORFTEXT000000859368`
+- Arrêté du 23 février 1984 portant dérogation aux prescriptions de l'alinéa d du paragraphe 2 de l'article 25 du décret du 14 novembre 1962 (nouvellement décret 88-1056 du 14 novembre 1988) en ce qui concerne les installations de soudage électrique à l'arc. — `JORFTEXT000000655070`
+- Arrêté du 24 février 1984 RELATIF AUX MESURES DE SECURITE APPLICABLES AUX CHARIOTS AUTOMOTEURS DE MANUTENTION A CONDUCTEURS PORTES. — `JORFTEXT000000674086`
+- Arrêté du 24 février 1984 portant dérogation aux prescriptions du décret du 14 novembre 1962 relatif à la protection des travailleurs dans les établissements qui mettent en oeuvre des courants électriques. — `JORFTEXT000000841423`
+- Arrêté du 24 février 1984 relatif à l'émission de l'emprunt d'Etat mars 1984 — `JORFTEXT000000676892`
+- Arrêté du 25 février 1984 portant dérogation aux prescriptions de l'article 28, paragraphe A, du décret du 14 novembre 1962 en ce qui concerne l'utilisation d'un appareil pour l'anesthésie électrique précédant l'abattage des animaux. — `JORFTEXT000000841195`
+- Arrêté du 27 février 1984 relatif à la réorganisation de l'annonce des crues et de la transmission des avis de crues. — `JORFTEXT000000650599`
+- Arrêté du 1 mars 1984 relatif à la modification de l'échelle de rémunération des groupes I et II des agents des collectivités locales. — `JORFTEXT000000289751`
+- Arrêté du 2 mars 1984 portant création d’une commission pour les questions scientifiques et techniques relatives à la gestion des déchets radioactifs auprès du conseil scientifique du Commissariat à l’énergie atomique — `JORFTEXT000000293746`
+- Arrêté du 2 mars 1984 relatif aux méthodes officielles d'analyse pour le contrôle des critères de pureté de certains additifs alimentaires — `JORFTEXT000000673850`
+- Arrêté du 6 mars 1984 relatif aux conditions hygiéniques d'entreposage, de manutention, d'exposition à la vente et de vente des viandes dans les marchés de gros — `JORFTEXT000000841197`
+- Arrêté du 7 mars 1984 RELATIF A L'APPROBATION DU PLAN COMPTABLE PARTICULIER DES ORGANISMES DE MUTUALITE SOCIALE AGRICOLE. — `JORFTEXT000000862919`
+- Arrêté du 8 mars 1984 pris pour l'application de l'article 267 bis-7 de l'annexe II au Code général des Impôts. — `JORFTEXT000000496188`
+- Arrêté du 9 mars 1984 relatif au taux du prélèvement pour frais d'assiette, de recouvrement, de dégrèvement et de non-valeurs assis sur le produit des taxes différentielle et spéciale sur les véhicules à moteur, droits d'enregistrement et taxe de publicité foncière transférés aux départements et à la région Corse. — `JORFTEXT000000655068`
+- Arrêté du 9 mars 1984 relatif aux tarifs des services de l'automobile, réparation, entretien, dépannage-remorquage des véhicules légers (moins de 3,5 tonnes) — `LEGITEXT000006071800`
+- Arrêté du 13 mars 1984 RELATIF A LA CREATION D'UN SYSTEME DE TRAITEMENT AUTOMATISE D'INFORMATIONS NOMINATIVES DU SUIVI DES DEMANDES D'EMPLOI \*CHOMEURS\*. — `JORFTEXT000000841427`
+- Arrêté du 15 mars 1984 fixant les conditions dans lesquelles certaines formations de la Résistance peuvent obtenir la déclaration spéciale instituée par le décret n° 84-150 du 1er mars 1984 — `JORFTEXT000000837852`
+- Arrêté du 19 mars 1984 FIXANT LE PLAFOND DE LA PARTICIPATION FORFAITAIRE DES CAISSES PRIMAIRES D'ASSURANCE MALADIE AUX FRAIS DE SEJOUR DES ASSURES SOCIAUX ET DE LEURS AYANTS DROIT DANS LES STATIONS HYDROTHERMALES. — `JORFTEXT000000650406`
+- Arrêté du 20 mars 1984 fixant l'équivalence prise en compte pour la détermination de la durée de travail exigée pour l'ouverture du droit à l'allocation spéciale et à l'allocation de base des personnels enseignants relevant des collectivités locales. — `JORFTEXT000000840489`
+- Arrêté du 21 mars 1984 relatif aux taxes perçues par l'Institut national de la propriété industrielle — `JORFTEXT000000845949`
+- Arrêté du 26 mars 1984 relatif au prix de vente des alcools d'Etat. — `JORFTEXT000000650592`
+- Arrêté du 29 mars 1984 fixant l'échelonnement indiciaire des corps de fonctionnaires des établissements publics scientifiques et technologiques. — `JORFTEXT000000471022`
+- Arrêté du 30 mars 1984 RELATIF A LA CREATION D'UN FICHIER AUTOMATISE D'INFORMATIONS NOMINATIVES. — `JORFTEXT000000473623`
+- Arrêté du 2 avril 1984 relatif au plafond des sommes qui peuvent être déposées sur les livrets d'épargne populaire — `JORFTEXT000000286385`
+- Arrêté du 4 avril 1984 portant extension au département de Saint-Pierre-et-Miquelon des dispositions relatives à la publicité des prix à l'égard du consommateur — `LEGITEXT000006071805`
+- Arrêté du 4 avril 1984 relatif aux prix pratiqués par les sociétés de commerce international des métaux et minerais — `LEGITEXT000006071808`
+- Arrêté du 5 avril 1984 portant approbation des statuts de la section professionnelle des sages-femmes relatifs au régime des prestations supplémentaires de vieillesse des sages-femmes conventionnées. — `JORFTEXT000000291373`
+- Arrêté du 5 avril 1984 relatif à la taxe due par les bénéficiaires du plan de chasse à titre de participation à la réparation des dégâts de grand gibier. — `JORFTEXT000000292834`
+- Arrêté du 6 avril 1984 RELATIF AUX CONDITIONS D'ATTRIBUTION ET MONTANT DE LA PRIME DE DEPART ET D'INSTALLATION PREVUE PAR LE DECRET N° 69-189 DU 26 FEVRIER 1969 MODIFIE PORTANT APPLICATION DE LA LOI N° 62-933 DU 8 AOUT 1962 COMPLEMENTAIRE A LA LOI D'ORIENTATION AGRICOLE EN CE QUI CONCERNE L'AIDE AUX MUTATIONS PROFESSIONNELLES DES AGRICULTEURS ET TRAVAILLEURS AGRICOLES. — `JORFTEXT000000843043`
+- Arrêté du 10 avril 1984 relatif à la composition et au fonctionnement des commissions scientifiques spécialisées et intercommissions de l'Institut national de la santé et de la recherche médicale. — `JORFTEXT000000292158`
+- Arrêté du 10 avril 1984 relatif à la composition et au fonctionnement du conseil scientifique de l'Institut national de la santé et de la recherche médicale. — `JORFTEXT000000470798`
+- Arrêté du 13 avril 1984 portant agrément d'un accord relatif à l'indemnisation du chômage partiel dans les industries chimiques — `JORFTEXT000000843764`
+- Arrêté du 18 avril 1984 relatif aux prix des denrées à consommer sur place servies dans les débits de boissons — `LEGITEXT000006071804`
+- Arrêté du 18 avril 1984 relatif aux prix des services de la restauration publique — `LEGITEXT000006071802`
+- Arrêté du 19 avril 1984 fixant la liste des titres ou diplômes exigés des candidats au premier concours d'accès à l'emploi d'inspecteur élève des systèmes d'information et de communication. — `JORFTEXT000000844000`
+- Arrêté du 20 avril 1984 RELATIF A LA PRISE EN CHARGE PAR L'ETAT DES ALLOCATIONS DUES AUX BENEFICIAIRES DES CONTRATS DE SOLIDARITE ET DES CONVENTIONS D'ALLOCATION SPECIALE DU FONDS NATIONAL DE L'EMPLOI. — `JORFTEXT000000650418`
+- Arrêté du 20 avril 1984 relatif à l'autorisation de l'émission de deux emprunts par le Crédit national — `JORFTEXT000000470797`
+- Arrêté du 20 avril 1984 relatif à l'harmonisation des nomenclatures des régimes de sécurité sociale, des bénéficiaires, des risques et des organismes d'assurance maladie utilisées par les différents régimes de sécurité sociale et les établissements d'hospitalisation publics et privés participant au service public hospitalier. — `JORFTEXT000000293300`
+- Arrêté du 3 mai 1984 relatif aux dispositions annuelles du cahier des charges de la société nationale de programme de télévision Antenne 2 \*A2\*. — `JORFTEXT000000292836`
+- Arrêté du 3 mai 1984 relatif aux dispositions annuelles du cahier des charges de la société nationale de programme de télévision France Régions 3. — `JORFTEXT000000654179`
+- Arrêté du 3 mai 1984 relatif aux dispositions annuelles du cahier des charges de la société nationale de programme de télévision Télévision Française 1. — `JORFTEXT000000292835`
+- Arrêté du 4 mai 1984 les modalités de remboursement des sommes dues au Trésor public par les inspecteurs des systèmes d'information et de communication du ministère de l'intérieur et de la décentralisation n'ayant pas respecté leur engagement d'accomplir une durée minimum de services effectifs. — `JORFTEXT000000467921`
+- Arrêté du 7 mai 1984 RELATIF A L'AFFILIATION AU REGIME DE L'INSTITUTION DE RETRAITE COMPLEMENTAIRE DES AGENTS NON TITULAIRES DE L'ETAT ET DES COLLECTIVITES PUBLIQUES (IRCANTEC) DES INTERNES EN MEDECINE ET EN PHARMACIE DES HOPITAUX. — `JORFTEXT000000293066`
+- Arrêté du 7 mai 1984 portant revalorisation de l'allocation aux vieux travailleurs à Saint-Pierre-et-Miquelon. — `JORFTEXT000000659379`
+- Arrêté du 10 mai 1984 relatif aux modalités de la consultation des agents régionaux pour déterminer la représentation du personnel au conseil supérieur de la fonction publique territoriale — `JORFTEXT000000653979`
+- Arrêté du 11 mai 1984 RELATIF A L'APPLICATION DU DECRET PORTANT RECONDUCTION DE LA PRIME A LA CREATION D'EMPLOI DANS LES ENTREPRISES ARTISANALES. — `JORFTEXT000000323539`
+- Arrêté du 11 mai 1984 relatif aux conditions d'émission des obligations P.T.T. 1984 — `JORFTEXT000000674529`
+- Arrêté du 14 mai 1984 relatif à la création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000471485`
+- Arrêté du 17 mai 1984 relatif aux gardes des internes et des étudiants désignés pour occuper provisoirement un poste d'interne — `JORFTEXT000000293528`
+- Arrêté du 18 mai 1984 portant fixation des contingents de production et du prix d'achat des alcools d'origine cidricole pour la campagne 1983-1984 — `JORFTEXT000000473896`
+- Arrêté du 18 mai 1984 relatif à l'octroi de la garantie de l'Etat à un emprunt de la Caisse centrale des banques populaires — `JORFTEXT000000840250`
+- Arrêté du 23 mai 1984 portant approbation du règlement de la société interprofessionnelle pour la compensation des valeurs mobilières — `JORFTEXT000000846438`
+- Arrêté du 23 mai 1984 relatif aux prix de certains travaux du bâtiment — `LEGITEXT000006071815`
+- Arrêté du 23 mai 1984 relatif aux prix des prestations vendues par les débits de boissons — `LEGITEXT000006071813`
+- Arrêté du 23 mai 1984 relatif à la location, à l'entretien et à la réparation de matériels de sports et de loisirs — `LEGITEXT000006071814`
+- Arrêté du 30 mai 1984 FIXANT LES TAUX ET CONDITIONS DE VERSEMENT DE L'AIDE A LA REDUCTION CONCERTEE DE LA DUREE DU TRAVAIL EN VUE DE L'AMELIORATION DE L'EMPLOI — `JORFTEXT000000658157`
+- Arrêté du 30 mai 1984 RELATIF A L'APPLICATION DU DECRET N° 82-1055 DU 16 DECEMBRE 1982 INSTITUANT UNE AIDE A LA REDUCTION CONCERTEE DE LA DUREE DU TRAVAIL EN VUE DE L'AMELIORATION DE L'EMPLOI — `JORFTEXT000000658385`
+- Arrêté du 4 juin 1984 relatif à l'installation d'ascenseurs électriques dans les bâtiments d'habitation. — `JORFTEXT000000659134`
+- Arrêté du 6 juin 1984 fixant l'assiette des cotisations sociales dues par certains éleveurs. — `JORFTEXT000000843267`
+- Arrêté du 8 juin 1984 fixant le taux de la subvention d'installation attribuée aux travailleurs handicapés qui souhaitent créer une activité indépendante. — `JORFTEXT000000846190`
+- Arrêté du 8 juin 1984 relatif à la revalorisation des prestations des régimes d'assurance vieillesse des travailleurs non-salariés des professions artisanales, industrielles et commerciales. — `JORFTEXT000000846678`
+- Arrêté du 14 juin 1984 relatif à l'application de certaines dispositions du régime spécial de la sécurité sociale dans les mines. — `JORFTEXT000000292175`
+- Arrêté du 15 juin 1984 relatif à l'application du décret n° 84-465 du 15 juin 1984 portant définition du logement convenable attribué aux instituteurs par les communes. — `JORFTEXT000000286395`
+- Arrêté du 15 juin 1984 relatif à la répartition des cotisations des assurances maladie, maternité, invalidité, décès et de l'assurance des accidents du travail et des maladies professionnelles pour 1983. — `JORFTEXT000000846442`
+- Arrêté du 18 juin 1984 relatif aux modalités des élections des représentants des affiliés au conseil d'administration de la caisse de retraite du personnel navigant professionnel de l'aéronautique civile. — `JORFTEXT000000286619`
+- Arrêté du 18 juin 1984 relatif à l'exportation des fromages à pâte molle — `JORFTEXT000000657938`
+- Arrêté du 19 juin 1984 relatif au contrôle du projet de concentration des activités d'Ashland Oil Incorporated et Cabot Corporation sur le marché du noir de carbone — `LEGITEXT000006071819`
+- Arrêté du 26 juin 1984 relatif à la fixation temporaire de certaines conditions d'application de l'article R. 351-18 du code du travail. — `JORFTEXT000000291692`
+- Arrêté du 27 juin 1984 fixant le taux de l'aide à l'embauche de salariés pratiquant un horaire de trente heures. — `JORFTEXT000000846679`
+- Arrêté du 28 juin 1984 portant création d'un comité technique paritaire spécial commun — `JORFTEXT000000292173`
+- Arrêté du 28 juin 1984 relatif à la cotisation professionnelle à caractère parafiscal destinée aux formations initiales dans les métiers de la réparation de l'automobile, du cycle et du motocycle. — `JORFTEXT000000846680`
+- Arrêté du 29 juin 1984 relatif aux tarifs des prestations concernant les bicyclettes, les cyclomoteurs, les motocycles et les voiturettes — `LEGITEXT000006071821`
+- Arrêté du 3 juillet 1984 relatif à la circulation par la poste, avec dispense d'affranchissement, des plis concernant la législation d'assurance maladie de la régie autonome des transports parisiens \*RATP\* — `JORFTEXT000000496870`
+- Arrêté du 5 juillet 1984 fixant la liste des établissements dans lesquels peuvent exercer les fonctionnaires de l'administration scolaire et universitaire. — `JORFTEXT000000656443`
+- Arrêté du 5 juillet 1984 fixant les normes auxquelles doivent répondre les groupements d'établissements publics d'enseignement et de formation dans lesquels les fonctions d'agent comptable peuvent être confiées à des conseillers d'administration scolaire et universitaire (branche d'administration financière). — `JORFTEXT000000292612`
+- Arrêté du 5 juillet 1984 relatif aux conditions de nomination des conseillers d'administration scolaire et universitaire dans l'emploi d'administrateur de l'éducation nationale, de l'enseignement supérieur et de la recherche. — `JORFTEXT000000843775`
+- Arrêté du 5 juillet 1984 relatif aux services et établissements pouvant comporter un emploi d'administrateur de l'éducation nationale, de l'enseignement supérieur et de la recherche. — `JORFTEXT000000656442`
+- Arrêté du 5 juillet 1984 relatif aux établissements publics dans lesquels peuvent être affectés les conseillers d'administration scolaire et universitaire de la branche d'administration générale. — `JORFTEXT000000470827`
+- Arrêté du 6 juillet 1984 fixant le seuil d'affiliation obligatoire au régime de prestations supplémentaires de vieillesse des sages-femmes conventionnées. — `JORFTEXT000000293316`
+- Arrêté du 9 juillet 1984 AUTORISANT LA CONSTITUTION D'UNE BANQUE DE DONNEES TELEMATIQUES DES INFORMATIONS CONTENUES DANS LE BULLETIN OFFICIEL DES ANNONCES DES MARCHES PUBLICS (BOAMP) ET SA COMMERCIALISATION PAR LA DIRECTION DES JOURNAUX OFFICIELS — `JORFTEXT000000496646`
+- Arrêté du 9 juillet 1984 fixant le taux de la taxe parafiscale sur certains produits pétroliers instituée par le décret n° 83-285 du 8 avril 1983 instituant une taxe parafiscale sur certains produits pétroliers. — `JORFTEXT000000496426`
+- Arrêté du 13 juillet 1984 accordant la garantie de l'Etat à un emprunt du fonds spécial de grands travaux — `JORFTEXT000000292392`
+- Arrêté du 13 juillet 1984 fixant les modalités de vérifications et d'essais des conditions de sécurité auxquelles doivent satisfaire les tracteurs agricoles et forestiers à roues — `JORFTEXT000000471048`
+- Arrêté du 16 juillet 1984 fixant les conditions de formation des assistants de direction des établissements énumérés à l'article L792 (1°, 2°, 3°) du code de la santé publique. — `JORFTEXT000000836500`
+- Arrêté du 16 juillet 1984 fixant les mesures de sécurité des armes et éléments d'armes de la 1ère et de la 4ème catégorie lors de leur séjour dans les gares, les ports et les aéroports — `JORFTEXT000000468150`
+- Arrêté du 16 juillet 1984 relatif à l'enrichissement du vocabulaire de l'urbanisme et du logement. — `JORFTEXT000000844015`
+- Arrêté du 17 juillet 1984 PORTANT REPARTITION ENTRE LES DISTILLERIES AGRICOLES ET INDUSTRIELLES DE CONTINGENTS DE RHUM D'EXPORTATION ET DE CONSOMMATION LOCALE EN GUADELOUPE — `JORFTEXT000000836028`
+- Arrêté du 17 juillet 1984 fixant le montant des charges financières afférent aux compétences transférées aux départements en matière d'aides aux travaux d'aménagement destinés aux cultures marines — `JORFTEXT000000470631`
+- Arrêté du 17 juillet 1984 fixant le montant des charges financières afférent aux compétences transférées aux départements en matière de ports maritimes de commerce et de pêche — `JORFTEXT000000656455`
+- Arrêté du 17 juillet 1984 fixant le montant des charges financières afférent aux compétences transférées aux régions en matière d'aide au renouvellement et à la modernisation de la flotte de pêche côtière — `JORFTEXT000000292851`
+- Arrêté du 17 juillet 1984 fixant le montant des charges financières afférent aux compétences transférées aux régions en matière d'aide aux entreprises de cultures marines — `JORFTEXT000000292852`
+- Arrêté du 17 juillet 1984 fixant les dates de dépôt des déclarations des opérations imposables au droit de garantie. — `JORFTEXT000000656460`
+- Arrêté du 17 juillet 1984 relatif au montant de la dotation générale de décentralisation versée aux communes au titre de la compensation des charges résultant des contrats destinés à garantir les communes contre les risques liés à la délivrance des autorisations d'utilisation au sol — `JORFTEXT000000470838`
+- Arrêté du 17 juillet 1984 relatif aux contrôles des émissions de gaz polluants des moteurs effectués sur les véhicules automobiles avant leur mise en circulation — `JORFTEXT000000845957`
+- Arrêté du 27 juillet 1984 accordant la garantie de l'Etat à un emprunt du Fonds d'intervention sidérurgique — `JORFTEXT000000653245`
+- Arrêté du 3 août 1984 portant homologation et extension d'un règlement du comité de la réglementation bancaire — `JORFTEXT000000836960`
+- Arrêté du 3 août 1984 relatif aux tarifs des prestations des photographes professionnels — `LEGITEXT000006071823`
+- Arrêté du 10 août 1984 modifiant un précédent arrêté relatif au calcul de l'aide personnalisée au logement. — `JORFTEXT000000846208`
+- Arrêté du 13 août 1984 modifiant le taux de rendement des bons du Trésor à intérêt progressif émis à compter du 16 août 1984 — `JORFTEXT000000289999`
+- Arrêté du 13 août 1984 portant homologation et extension d'un règlement du comité de la réglementation bancaire — `JORFTEXT000000471072`
+- Arrêté du 16 août 1984 fixant les caractéristiques et le type d'une nouvelle pièce commémorative de 10 F — `JORFTEXT000000842166`
+- Arrêté du 16 août 1984 fixant les caractéristiques et le type d'une pièce commémorative de 100 F en argent — `JORFTEXT000000842165`
+- Arrêté du 16 août 1984 relatif aux taux d'intérêt des dépôts et des prêts d'épargne-logement et au montant de la prime propre au régime des plans d'épargne-logement — `JORFTEXT000000468154`
+- Arrêté du 16 août 1984 relatif à la mise à la disposition des centres des impôts fonciers des moyens informatiques assurant la gestion décentralisée de la documentation cadastrale sur support magnétique (MAJIC 3) — `JORFTEXT000000468155`
+- Arrêté du 17 août 1984 portant limitation d'emploi de certains appareils à vapeur — `JORFTEXT000000290025`
+- Arrêté du 21 août 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000286403`
+- Arrêté du 23 août 1984 fixant les modalités du vote par correspondance en vue de l'élection des représentants du personnel aux commissions administratives paritaires et aux commissions consultatives paritaires compétentes à l'égard des personnels relevant du ministère de l'éducation nationale. — `JORFTEXT000000286410`
+- Arrêté du 28 août 1984 fixant le règlement des prix du Conseil supérieur de la prévention des risques technologiques — `LEGITEXT000006074749`
+- Arrêté du 30 août 1984 portant règlement de comptabilité pour la désignation des ordonnateurs secondaires et de leurs délégués — `JORFTEXT000000496875`
+- Arrêté du 30 août 1984 relatif au livret d'épargne entreprise — `JORFTEXT000000678334`
+- Arrêté du 30 août 1984 relatif aux comptes budgétaires des organismes de sécurité sociale du régime général présentant un caractère limitatif — `JORFTEXT000000865415`
+- Arrêté du 31 août 1984 portant suspension de la fabrication, de l'exportation, de l'importation et de la mise sur le marché des gommes à effacer rappelant des denrées alimentaires — `JORFTEXT000000678562`
+- Arrêté du 4 septembre 1984 relatif aux marchés des organismes de la sécurité sociale dans les mines — `JORFTEXT000000493767`
+- Arrêté du 5 septembre 1984 portant autorisation de prise de participation financière de la société France Régions 3 \*FR3\* - Publicité dans le capital de la société France Régions 3 - Publicité - Aquitaine — `JORFTEXT000000323978`
+- Arrêté du 5 septembre 1984 portant autorisation de prise de participation financière de la société France Régions 3 \*FR3\* Publicité dans le capital de la société France Régions 3 - Publicité - Alsace — `JORFTEXT000000865403`
+- Arrêté du 5 septembre 1984 portant autorisation de prise de participation financière de la société France Régions 3 - Publicité dans le capital de la société France Régions 3 - Publicité - Lorraine - Champagne - Ardenne — `JORFTEXT000000323979`
+- Arrêté du 5 septembre 1984 portant autorisation de prise de participation financière de la société nationale de télévision France Régions 3 \*FR3\* dans le capital de la société France Régions 3 - Publicité - Alsace — `JORFTEXT000000323976`
+- Arrêté du 5 septembre 1984 portant autorisation de prise de participation financière de la société nationale de télévision France Régions 3 \*FR3\* dans le capital de la société France Régions 3 - Publicité - Aquitaine — `JORFTEXT000000323977`
+- Arrêté du 5 septembre 1984 portant autorisation de prise de participation financière de la société nationale de télévision France Régions 3 dans le capital de la société France Régions 3 - Publicité - Lorraine - Champagne - Ardenne — `JORFTEXT000000496862`
+- Arrêté du 7 septembre 1984 autorisant l'émission de deux emprunts par la Caisse nationale des télécommunications — `JORFTEXT000000324644`
+- Arrêté du 11 septembre 1984 fixant le modèle de déclaration annuelle de données sociales (D.A.D.S.) commune à l'administration fiscale et à la sécurité sociale. — `LEGITEXT000006073648`
+- Arrêté du 11 septembre 1984 modifiant l'arrêté du 4 février 1981 relatif à la liste des titres exigés pour le recrutement par voie de concours sur titres des adjoints techniques des établissements visés à l'article L. 792 du code de la santé publique. — `JORFTEXT000000493775`
+- Arrêté du 11 septembre 1984 relatif à la validation de titres pour l'exercice de la profession d'infirmier (titres militaires) — `JORFTEXT000000493998`
+- Arrêté du 14 septembre 1984 autorisant l'émission de deux emprunts du Crédit national — `JORFTEXT000000324656`
+- Arrêté du 14 septembre 1984 relatif aux montants des droits annuels de scolarité exigés des personnes qui postulent certains diplômes de troisième cycle dans le domaine de la santé. — `JORFTEXT000000866077`
+- Arrêté du 17 septembre 1984 relatif aux laits de producteurs ayant dépassé les critères fixés en matière de micro-organismes aérobies mésophiles ou de cellules somatiques — `JORFTEXT000000680209`
+- Arrêté du 17 septembre 1984 relatif à la dispense de l'examen de vérification des connaissances prévu pour l'obtention du diplôme d'Etat de docteur en médecine ou du diplôme d'Etat de docteur en chirurgie dentaire dans les conditions fixées par le décret n° 84-177 du 2 mars 1984 — `JORFTEXT000000683816`
+- Arrêté du 18 septembre 1984 portant relèvement des seuils d'examen des marchés soumis à la commission spécialisée des marchés d'informatique — `JORFTEXT000000494232`
+- Arrêté du 19 septembre 1984 portant approbation et enregistrement des statuts du centre informatique de Provence — `LEGITEXT000006073836`
+- Arrêté du 20 septembre 1984 fixant les modèles de statuts des unions ou fédérations d'organismes de sécurité sociale. — `JORFTEXT000000859611`
+- Arrêté du 20 septembre 1984 relatif à la publicité des prix à l'égard du consommateur — `LEGITEXT000006071828`
+- Arrêté du 21 septembre 1984 fixant les plafonds de loyer à prendre en considération pour le calcul de l'allocation de logement. — `JORFTEXT000000493991`
+- Arrêté du 21 septembre 1984 relatif aux plafonds de loyers à prendre en considération pour le calcul de l'allocation de logement aux personnes âgées, aux infirmes et aux jeunes travailleurs. — `JORFTEXT000000683587`
+- Arrêté du 24 septembre 1984 dispensant certains établissements publics à caractère industriel et commercial d'inscription au régime du commerce et des sociétés pour leurs établissements secondaires — `JORFTEXT000000680208`
+- Arrêté du 26 septembre 1984 relatif à la composition et au fonctionnement des conseils scientifiques consultatifs régionaux de l'Institut national de la santé et de la recherche médicale — `JORFTEXT000000681838`
+- Arrêté du 28 septembre 1984 portant homologation de règlements du comité de la réglementation bancaire — `JORFTEXT000000859392`
+- Arrêté du 1 octobre 1984 modifiant l'arrêté du 21 décembre 1982 relatif au classement et à l'échelonnement indiciaires des personnels d'exécution des établissements d'hospitalisation publics et de certains établissements à caractère social. — `JORFTEXT000000680449`
+- Arrêté du 1 octobre 1984 relatif à l'émission de l'emprunt d'Etat Octobre 1984 — `JORFTEXT000000494236`
+- Arrêté du 3 octobre 1984 portant création de commissions spécialisées du conseil supérieur de la prévention des risques professionnels — `JORFTEXT000000316328`
+- Arrêté du 4 octobre 1984 fixant les modèles de statuts des unions régionales d'organismes de sécurité sociale pour la formation et le perfectionnement professionnels. — `JORFTEXT000000316551`
+- Arrêté du 4 octobre 1984 relatif à la dotation générale de décentralisation versée aux communes au titre de la compensation des charges résultant de l'élaboration des documents d'urbanisme. — `JORFTEXT000000316549`
+- Arrêté du 5 octobre 1984 accordant la garantie de l'Etat à l'émission de deux emprunts par le Crédit d'équipement des petites et moyennes entreprises — `JORFTEXT000000490512`
+- Arrêté du 12 octobre 1984 accordant la garantie de l'Etat à un emprunt de la Caisse centrale des banques populaires — `JORFTEXT000000859393`
+- Arrêté du 17 octobre 1984 relatif aux traitements informatisés d'aide au choix des déclarations de revenus à soumettre au contrôle sur pièces — `JORFTEXT000000679045`
+- Arrêté du 17 octobre 1984 relatif à la commercialisation des plants de légumes — `JORFTEXT000000324206`
+- Arrêté du 22 octobre 1984 relatif à l'attribution d'une indemnité journalière spéciale aux agents affectés dans les quartiers de sûreté des centres hospitaliers spécialisés en psychiatrie — `JORFTEXT000000863152`
+- Arrêté du 23 octobre 1984 instituant une allocation spéciale en faveur de certains personnels des établissements visés à l'article L. 792 du code de la santé publique. — `JORFTEXT000000678347`
+- Arrêté du 23 octobre 1984 modifiant l'arrêté du 25 octobre 1983 portant application des articles 27 et 46 du décret n° 83-744 du 11 août 1983 et fixant la nature et la périodicité des informations transmises aux caisses chargées du versement de la dotation globale pour les journées d'hospitalisation postérieures au 31 décembre 1984 — `JORFTEXT000000677883`
+- Arrêté du 24 octobre 1984 fixant les modalités de la tarification individualisée du régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles — `JORFTEXT000000678340`
+- Arrêté du 24 octobre 1984 portant mise en application obligatoire de normes — `JORFTEXT000000863372`
+- Arrêté du 25 octobre 1984 relatif aux autorisations de transfert ou de maintien du préfinancement concernant les logements faisant l'objet de prêts aidés par l'Etat en accession à la propriété. — `JORFTEXT000000323553`
+- Arrêté du 25 octobre 1984 relatif à l'emploi d'un produit d'enrobage de certains fruits — `JORFTEXT000000323971`
+- Arrêté du 26 octobre 1984 fixant les modalités du remboursement de cotisations d'assurance vieillesse à la caisse autonome mutuelle de retraites des agents des réseaux secondaires par la caisse nationale d'assurance vieillesse des travailleurs salariés. — `JORFTEXT000000496895`
+- Arrêté du 29 octobre 1984 fixant le prix d'achat des betteraves de distillerie, des alcools de betterave, mélasse et divers du contingent et hors contingent pour la campagne 1983-1984. — `JORFTEXT000000863595`
+- Arrêté du 30 octobre 1984 fixant le modèle de l'attestation de(s) période(s) de congé parental — `JORFTEXT000000323983`
+- Arrêté du 31 octobre 1984 fixant le modèle de demande d'exonération des cotisations patronales de sécurité sociale d'un particulier ayant recours à l'assistance d'une tierce personne pour accomplir les actes ordinaires de la vie ou percevant l'allocation représentative des services ménagers. — `JORFTEXT000000324226`
+- Arrêté du 2 novembre 1984 portant relèvement indiciaire et réaménagement des carrières des agents des collectivités locales classés à l'échelle 1 et au groupe III. — `JORFTEXT000000496898`
+- Arrêté du 2 novembre 1984 relatif aux concours d'intégration dans le corps des praticiens hospitaliers des assistants du cadre hospitalier d'anesthésie-réanimation — `JORFTEXT000000497098`
+- Arrêté du 2 novembre 1984 relatif à la garantie de l'Etat concernant l'emprunt de la Caisse centrale de crédit coopératif — `JORFTEXT000000323771`
+- Arrêté du 5 novembre 1984 fixant le gain annuel minimum susceptible d'être déclaré par les exploitants agricoles qui contractent, pour les membres de leur famille et pour eux-mêmes, une assurance complémentaire contre les accidents du travail et les maladies professionnelles. — `JORFTEXT000000865640`
+- Arrêté du 6 novembre 1984 portant création d'une série et d'une tranche d'obligations renouvelables du Trésor — `JORFTEXT000000863371`
+- Arrêté du 7 novembre 1984 soumettant la société Trans Energ S.A. au contrôle économique et financier de l'Etat — `JORFTEXT000000678113`
+- Arrêté du 8 novembre 1984 complétant la liste des produits figurant à l'article 50 duodecies de l'annexe IV au code général des impôts. — `JORFTEXT000000678786`
+- Arrêté du 9 novembre 1984 fixant le coefficient de revalorisation des pensions de vieillesse du régime des clercs et employés de notaires. — `JORFTEXT000000859184`
+- Arrêté du 9 novembre 1984 fixant les conditions d'émission des obligations PTT 1984 — `JORFTEXT000000497096`
+- Arrêté du 12 novembre 1984 fixant pour 1983 la fraction de la dotation des caisses mutuelles régionales d'assurance maladie et maternité des travailleurs non-salariés destinée à alimenter leurs fonds d'action sanitaire et sociale — `JORFTEXT000000321254`
+- Arrêté du 12 novembre 1984 fixant pour 1983 les modalités d'application des deuxième et troisième alinéas de l'article 22 de la loi n° 66-509 du 12 juillet 1966 modifiée — `JORFTEXT000000683826`
+- Arrêté du 12 novembre 1984 fixant pour 1983 les taux et les modalités du règlement des remises de gestion prévues à l'article 75 du décret N° 68-253 du 19 mars 1968 modifié — `JORFTEXT000000493785`
+- Arrêté du 12 novembre 1984 relatif aux commissions professionnelles consultatives instituées auprès du ministre du travail, de l'emploi et de la formation professionnelle. — `JORFTEXT000000321110`
+- Arrêté du 19 novembre 1984 fixant les modalités de calcul des remises allouées au titre des frais de gestion aux groupements mutualistes visés à l'article L. 27 du code de la sécurité sociale. — `JORFTEXT000000494017`
+- Arrêté du 19 novembre 1984 relatif aux clauses de variation de prix — `JORFTEXT000000678798`
+- Arrêté du 19 novembre 1984 relatif aux prix de vente du beurre à prix réduit destiné à la consommation directe — `JORFTEXT000000324442`
+- Arrêté du 19 novembre 1984 relatif aux prix à la production des produits industriels — `JORFTEXT000000497104`
+- Arrêté du 20 novembre 1984 fixant les bases de calcul de la contribution due par les communes en contrepartie des missions d'aide technique à la gestion communale qu'elles confient aux directions départementales de l'équipement — `JORFTEXT000000683820`
+- Arrêté du 23 novembre 1984 relatif au cahier des charges de la procédure de révision coopérative — `JORFTEXT000000493553`
+- Arrêté du 23 novembre 1984 relatif à la description des imprimés à utiliser pour l'envoi des déclarations obligatoires sur les effets inattendus ou toxiques des médicaments aux centres régionaux de pharmacovigilance et à la commission nationale de pharmacovigilance. — `JORFTEXT000000680673`
+- Arrêté du 23 novembre 1984 relatif à la moyenne nationale de participation des communes aux dépenses légales d'aide sociale et de santé des départements — `JORFTEXT000000494010`
+- Arrêté du 26 novembre 1984 fixant les attributions et la composition de la commission sociale et de la sécurité du Conseil national des transports. — `JORFTEXT000000494472`
+- Arrêté du 26 novembre 1984 portant mise en application obligatoire d'une norme. — `LEGITEXT000006072172`
+- Arrêté du 28 novembre 1984 dispensant la société nationale des chemins de fer français d'inscription au registre du commerce et des sociétés pour ses établissements secondaires — `JORFTEXT000000680460`
+- Arrêté du 29 novembre 1984 modifiant l'arrêté du 28 décembre 1976 fixant les règles de tarification des risques d'accidents du travail et de maladies professionnelles dans les exploitations minières et assimilées. — `JORFTEXT000000494252`
+- Arrêté du 29 novembre 1984 relatif aux conditions d'emploi des polychlorobiphényles. — `JORFTEXT000000680670`
+- Arrêté du 30 novembre 1984 portant approbation de modifications au règlement du régime complémentaire obligatoire d'assurance vieillesse des travailleurs non-salariés des professions artisanales institué par le décret n° 78-351 du 14 mars 1978 — `JORFTEXT000000862877`
+- Arrêté du 30 novembre 1984 portant homologation d'un règlement du comité de la réglementation bancaire — `JORFTEXT000000321070`
+- Arrêté du 30 novembre 1984 relatif à la rémunération des agents communaux affectés au traitement de l'information. — `JORFTEXT000000681139`
+- Arrêté du 3 décembre 1984 relatif à l'organisation de la production d'alcool de mélasse pour la campagne 1984-1985. — `JORFTEXT000000490295`
+- Arrêté du 4 décembre 1984 fixant la rémunération des personnels des services extérieurs du ministère de l'éducation nationale chargés d' assurer, à titre d'occupation accessoire,la gestion des cantines scolaires municipales — `JORFTEXT000000680667`
+- Arrêté du 4 décembre 1984 fixant la rémunération des personnels des services extérieurs du ministère de l'éducation nationale chargés d'assurer, à titre d'occupation accessoire, la conduite de cars de transports scolaires — `JORFTEXT000000321510`
+- Arrêté du 4 décembre 1984 fixant les modalités de rattachement au budget de l'Etat par voie de fonds de concours de la participation des organismes du régime général de sécurité sociale au financement des dépenses afférentes aux élections des membres de leurs conseils d'administration. — `JORFTEXT000000862683`
+- Arrêté du 5 décembre 1984 fixant le modèle d'imprimé de "Maintien de l'allocation de veuvage-questionnaire". — `JORFTEXT000000859631`
+- Arrêté du 6 décembre 1984 fixant les barèmes forfaitaires applicables à l'apprentissage en 1985. — `JORFTEXT000000321533`
+- Arrêté du 7 décembre 1984 fixant la cotisation due pour l'alimentation du fonds commun visé à l'article L. 491 du code de la sécurité sociale par les établissements ou collectivités gérant la totalité du risque Accidents du travail. — `JORFTEXT000000860083`
+- Arrêté du 7 décembre 1984 portant déconcentration de la procédure d'obtention de l'agrément institué par l'article 16 de la loi du 29 décembre 1983 — `JORFTEXT000000494250`
+- Arrêté du 14 décembre 1984 fixant les catégories d'étrangers visés à l'article R341-4 du Code du travail auxquels la situation de l'emploi n'est pas opposable lors d'une demande d'autorisation de travail. — `JORFTEXT000000681618`
+- Arrêté du 17 décembre 1984 relatif aux indemnités et vacations susceptibles d'être attribuées aux membres de la commission nationale technique et des commissions régionales techniques d'invalidité et d'incapacité permanente. — `JORFTEXT000000860316`
+- Arrêté du 19 décembre 1984 fixant la liste des actions des sociétés françaises traitées sur le marché hors cote des bourses de valeurs dont l'achat ou la vente sont à prendre en considération pour l'application du régime de détaxation. — `JORFTEXT000000681625`
+- Arrêté du 20 décembre 1984 portant fixation du forfait journalier institué par l'article 4 de la loi n° 83-25 du 19 janvier 1983 portant diverses mesures relatives à la sécurité sociale — `LEGITEXT000006072770`
+- Arrêté du 21 décembre 1984 fixant la répartition des ressources de la caisse de retraite et de prévoyance des clercs et employés de notaires entre les différents comptes ouverts dans les écritures de la caisse. — `JORFTEXT000000321108`
+- Arrêté du 21 décembre 1984 fixant le taux de protection sanitaire et d'organisation des marchés des viandes pour 1985 — `JORFTEXT000000678133`
+- Arrêté du 21 décembre 1984 modifiant les dispositions relatives à la participation des assurés aux bénéfices réalisés par les entreprises d'assurance sur la vie et de capitalisation — `JORFTEXT000000681854`
+- Arrêté du 21 décembre 1984 portant modification de l'article A. 150-1 du code des assurances relatif au rachat du contrat de capitalisation — `JORFTEXT000000860084`
+- Arrêté du 21 décembre 1984 relatif à la tarification et au calcul des provisions mathématiques des contrats d'assurance sur la vie — `JORFTEXT000000491210`
+- Arrêté du 26 décembre 1984 fixant les majorations destinées à couvrir les charges visées à l'arrêté du 1er octobre 1976 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles. — `JORFTEXT000000321526`
+- Arrêté du 26 décembre 1984 relatif à la qualification des chirurgiens-dentistes spécialistes au regard de l'assurance maladie — `JORFTEXT000000678801`
+- Arrêté du 27 décembre 1984 concernant les entreprises de manutention portuaires et les consignataires de navires — `LEGITEXT000006071856`
+- Arrêté du 27 décembre 1984 fixant les règles techniques et les procédures applicables aux navires et à leurs équipements en matière de sauvegarde de la vie humaine en mer, d'habitabilité à bord et de prévention de la pollution — `JORFTEXT000000678582`
+- Arrêté du 27 décembre 1984 pris en application de l'article 5 du décret n° 70-912 du 5 octobre 1970 relatif aux conditions de nomination et d'avancement dans les emplois de directeur départemental et de chef de service régional de l'équipement. — `JORFTEXT000000678580`
+- Arrêté du 27 décembre 1984 prorogeant la validité de l'agrément de personnes et organismes en vue d'effectuer des contrôles techniques. — `LEGITEXT000006072350`
+- Arrêté du 27 décembre 1984 relatif aux prix du chauffage collectif — `LEGITEXT000006071855`
+- Arrêté du 28 décembre 1984 fixant les modalités de calcul du taux de la cotisation due par certains employeurs en ce qui concerne les accidents du travail. — `JORFTEXT000000317244`
+- Arrêté du 28 décembre 1984 portant réorganisation du service de l'eau et modifiant l'arrêté du 2 octobre 1979 portant organisation de la direction de la prévention des pollutions — `LEGITEXT000006074753`
+- Arrêté du 28 décembre 1984 portant tarification des cotisations d'accidents du travail pour les exploitations minières et assimilées. — `JORFTEXT000000860310`
+- Arrêté du 28 décembre 1984 relatif aux méthodes de calcul des coefficients volumiques de déperditions thermiques et de besoins de chauffage des bâtiments d'habitation. — `JORFTEXT000000321329`
+- Arrêté du 28 décembre 1984 relatif à la participation des régimes d'assurance maladie au versement des douzièmes de la dotation globale prévue par le décret n° 83-744 du 11 août 1983. — `JORFTEXT000000491610`
+- Arrêté du 28 décembre 1984 relatif à la revalorisation de divers avantages de vieillesse, d'invalidité et d'accident du travail. — `JORFTEXT000000317246`
+- Arrêté du 29 décembre 1984 portant modification des articles A. 344-4 et A. 344-6 du code des assurances — `JORFTEXT000000491385`
+- Arrêté du 30 décembre 1984 fixant les taux de la taxe parafiscale perçue au profit de la Caisse nationale de l'énergie. — `JORFTEXT000000321104`
+- Arrêté du 30 décembre 1984 relatif au taux de la taxe intérieure de consommation sur le supercarburant, l'essence, le gazole et le fioul domestique. — `JORFTEXT000000321105`
+- Arrêté du 30 décembre 1984 relatif au taux de la taxe intérieure de consommation sur les produits pétroliers et assimilés autres que le supercarburant, l'essence, le gazole et le fioul domestique. — `JORFTEXT000000317252`
+
+## 1985
+
+- Arrêté du 7 janvier 1985 relatif à la réception C.E.E. des véhicules en ce qui concerne le niveau sonore admissible et le dispositif d'échappement des véhicules à moteur — `JORFTEXT000000659394`
+- Arrêté du 8 janvier 1985 portant création d'une commission consultative de la création artistique (peinture, sculpture, arts graphiques) — `JORFTEXT000000864311`
+- Arrêté du 8 janvier 1985 relatif à l'emploi de certaines substances anti-oxygène dans les fruits secs broyés et dans les pommes de terre déshydratées en poudre ou en flocons — `JORFTEXT000000864510`
+- Arrêté du 10 janvier 1985 fixant la procédure budgétaire applicable aux caisses du régime d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles. — `JORFTEXT000000865219`
+- Arrêté du 11 janvier 1985 fixant le taux de rémunération des heures supplémentaires effectuées par certains personnels enseignants à la demande et pour le compte des collectivités locales. — `JORFTEXT000000496449`
+- Arrêté du 22 janvier 1985 fixant les conditions de rémunération de certains instituteurs maîtres formateurs — `JORFTEXT000000497118`
+- Arrêté du 23 janvier 1985 portant approbation de dispositions complétant et modifiant le règlement de sécurité contre les risques d'incendie et de panique dans les établissements recevant du public (ERP type CTS). — `JORFTEXT000000656239`
+- Arrêté du 25 janvier 1985 relatif à la composition, à l'organisation et au fonctionnement de la commission statutaire régionale compétente pour les praticiens hospitaliers — `JORFTEXT000000321783`
+- Arrêté du 29 janvier 1985 fixant les dispositions relatives à la constitution d'une base de données télématique de la table analytique du Bulletin des annonces légales obligatoires et à sa commercialisation par la direction de l'information légale et administrative — `LEGITEXT000006071306`
+- Arrêté du 1 février 1985 accordant la garantie de l'Etat à un emprunt du Fonds d'intervention sidérurgique — `JORFTEXT000000494033`
+- Arrêté du 4 février 1985 relatif aux ratios et autres éléments caractérisant la situation financière et économique des entreprises industrielles, commerciales et artisanales adhérant à un centre de gestion agréé — `LEGITEXT000006069897`
+- Arrêté du 5 février 1985 portant fixation de l'assiette forfaitaire des cotisations de sécurité sociale dues pour les énoiseurs — `JORFTEXT000000468369`
+- Arrêté du 7 février 1985 relatif au dépôt préalable visé à l'article L. 920-5 du code du travail. — `LEGITEXT000006072185`
+- Arrêté du 8 février 1985 fixant les tarifs applicables aux transports par navigation intérieure — `LEGITEXT000006071896`
+- Arrêté du 11 février 1985 excluant de toute rémunération le mandat de président du conseil d'administration de la société France Régions 3 Publicité - Nord-Picardie. — `LEGITEXT000006070790`
+- Arrêté du 11 février 1985 fixant la procédure des élections aux commissions de départementalisation. — `LEGITEXT000006073152`
+- Arrêté du 11 février 1985 relatif à l'emploi de l'imazalil pour le traitement en surface des agrumes et des bananes après récolte — `JORFTEXT000000656714`
+- Arrêté du 12 février 1985 fixant le délai applicable au dépôt des dossiers de renouvellement des cartes professionnelles "Transactions sur immeubles et fonds de commerce" et "Gestion immobilière" — `LEGITEXT000005625605`
+- Arrêté du 13 février 1985 relatif à l'inscription par les employeurs des travailleurs étrangers sur un registre spécial. — `LEGITEXT000006072148`
+- Arrêté du 14 février 1985 portant application des articles D. 322-13 et D. 322-14 du Code du travail relatifs au chômage partiel. — `LEGITEXT000006072145`
+- Arrêté du 14 février 1985 portant création des formations complémentaires d'initiative locale. — `LEGITEXT000006072147`
+- Arrêté du 14 février 1985 relatif à la création des formations complémentaires d'initiative locale . — `JORFTEXT000000655752`
+- Arrêté du 18 février 1985 fixant la liste des catégories de produits pouvant être achetés par marchés négociés en application de l'article 312 8° du code des marchés publics — `LEGITEXT000005631930`
+- Arrêté du 18 février 1985 relatif au classement et à l'échelonnement indiciaire des personnels d'encadrement et de surveillance des écoles de cadres de sages-femmes et des écoles de sages-femmes relevant des établissements d'hospitalisation publics. — `LEGITEXT000006073062`
+- Arrêté du 19 février 1985 relatif à l'émission de l'emprunt d'Etat février 1985 — `LEGITEXT000006073310`
+- Arrêté du 20 février 1985 portant homologation de règlements du comité de la réglementation bancaire — `LEGITEXT000006073320`
+- Arrêté du 20 février 1985 relatif aux taux de la taxe intérieure de consommation sur le supercarburant, l'essence, le gazole et le fioul domestique — `JORFTEXT000000468384`
+- Arrêté du 22 février 1985 accordant la garantie de l'Etat à des emprunts de la Caisse française de développement industriel — `JORFTEXT000000656219`
+- Arrêté du 23 février 1985 modifiant l'arrêté du 4 juillet 1962 modifié relatif aux modalités de fixation du montant du cautionnement auquel sont astreints les agents comptables des organismes de sécurité sociale. — `LEGITEXT000006073693`
+- Arrêté du 25 février 1985 fixant des taux de réfaction applicables aux sciages rabotés, rainés, bouvetés, languetés, feuillurés, chanfreinés ou similaires et aux sciages injectés, imprégnés ou enduits en vue de les soumettre aux taxes forestières. — `JORFTEXT000000839811`
+- Arrêté du 28 février 1985 instituant un certificat d'aptitude aux fonctions de directeur d'établissement social — `JORFTEXT000000681162`
+- Arrêté du 28 février 1985 relatif à la modification du chiffre de la population et attribution de population fictive à certaines communes — `JORFTEXT000000321780`
+- Arrêté du 1 mars 1985 portant homologation d'un règlement du comité de la réglementation bancaire — `JORFTEXT000000473449`
+- Arrêté du 4 mars 1985 modifiant l'arrêté du 22 février 1983 relatif aux prix des soins et de l'hospitalisation afférents à l'interruption volontaire de grossesse — `LEGITEXT000006072711`
+- Arrêté du 4 mars 1985 relatif au conseil scientifique de l'Institut national de la recherche agronomique — `JORFTEXT000000860076`
+- Arrêté du 5 mars 1985 portant création du système informatique S.A.G.A.C.E. — `LEGITEXT000006071341`
+- Arrêté du 6 mars 1985 relatif à la répartition des grades et emplois des personnels des établissements d'hospitalisation publics et de certains établissements à caractère social en vue de la constitution des commissions paritaires consultatives départementales et locales. — `LEGITEXT000006073030`
+- Arrêté du 8 mars 1985 relatif aux travaux visés à l'article R331-63 (4°) du code de la construction et de l'habitation et financés par prêts conventionnés. — `LEGITEXT000006074148`
+- Arrêté du 13 mars 1985 portant dispositions relatives à la création du Journal officiel électronique "J.O.E.L." (édition Lois et décrets) et à sa commercialisation par la direction de l'information légale et administrative — `JORFTEXT000000293561`
+- Arrêté du 13 mars 1985 relatif à l'enrichissement du vocabulaire relatif aux personnes âgées, à la retraite et au vieillissement. — `JORFTEXT000000314094`
+- Arrêté du 14 mars 1985 portant répartition des sièges attribués aux organisations syndicales au sein de la commission mixte paritaire commune à la fonction publique de l'Etat et à la fonction publique territoriale. — `LEGITEXT000006070564`
+- Arrêté du 15 mars 1985 accordant la garantie de l'Etat à un emprunt du Crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073321`
+- Arrêté du 15 mars 1985 relatif aux conditions d'émission d'une catégorie de bons du Trésor en comptes courants — `LEGITEXT000006069501`
+- Arrêté du 18 mars 1985 portant application de l'article 1929 quater 4 du code général des impôts et relatif au montant minimum au-dessus duquel la publicité du privilège du Trésor est obligatoire — `LEGITEXT000006069899`
+- Arrêté du 19 mars 1985 relatif à l'aide accordée par l'Etat aux employeurs qui procèdent à un aménagement concerté de la durée du travail en vue d'améliorer l'emploi. — `LEGITEXT000006072184`
+- Arrêté du 22 mars 1985 accordant la garantie de l'Etat à des emprunts du Fonds spécial de grands travaux — `LEGITEXT000006073324`
+- Arrêté du 22 mars 1985 autorisant l'émission d'un emprunt par le Crédit national — `LEGITEXT000006073322`
+- Arrêté du 22 mars 1985 relatif à la tenue de la comptabilité des organismes mutualistes. — `JORFTEXT000000468393`
+- Arrêté du 25 mars 1985 fixant la date à laquelle sont déterminés les effectifs d'assurés et de bénéficiaires du régime d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles pour l'application de l'article 75 du décret 253 du 19 mars 1968 modifié. — `JORFTEXT000000678838`
+- Arrêté du 25 mars 1985 fixant la valeur provisionnelle de l'unité de base pour le calcul des remises de gestion prévues à l'article 75 du décret n° 253 du 19 mars 1968 modifié. — `LEGITEXT000006073702`
+- Arrêté du 25 mars 1985 fixant les modalités de la formation et les conditions de contrôle et sanction de la scolarité des inspecteurs élèves du travail. — `LEGITEXT000006072271`
+- Arrêté du 25 mars 1985 portant agrément d'un accord relatif à l'indemnisation du chômage partiel dans les industries chimiques — `LEGITEXT000006072281`
+- Arrêté du 26 mars 1985 modifiant l'arrêté du 29 juillet 1977 relatif aux caractéristiques techniques et aux prix des logements neufs en accession à la propriété financés au moyen des prêts aidés par l'Etat. — `LEGITEXT000006074149`
+- Arrêté du 26 mars 1985 relatif à la délégation du pouvoir de décision pour les agréments fiscaux prévus aux articles 44 quater et 151 octies du code général des impôts — `LEGITEXT000006069898`
+- Arrêté du 27 mars 1985 fixant les attributions et la composition du comité des activités auxiliaires de transport. — `JORFTEXT000000865912`
+- Arrêté du 29 mars 1985 autorisant l'émission de deux emprunts par le Crédit national — `LEGITEXT000006073327`
+- Arrêté du 1 avril 1985 relatif aux modalités de dépôt des candidatures pour le recrutement des praticiens hospitaliers régis par le décret n° 84-131 du 24 février 1984 sur les postes dont le vacance est publiée. — `JORFTEXT000000322248`
+- Arrêté du 3 avril 1985 modifiant l’arrêté du 12 décembre 1983 fixant les conditions d’exercice du chalutage dans le pertuis breton, le pertuis d’Antioche et le courreau d’Oléron — `JORFTEXT000000491690`
+- Arrêté du 4 avril 1985 du 4 avril 1985 portant déconcentration de la procédure d'agrément instituée par l'article 79 de la loi de finances pour 1985 au profit des fondations ou associations d'intérêt général et à caractère culturel. — `LEGITEXT000006069901`
+- Arrêté du 4 avril 1985 fixant les modalités du contrôle financier sur la Caisse nationale de l'industrie et la Caisse nationale des banques — `LEGITEXT000006073328`
+- Arrêté du 4 avril 1985 relatif aux dépenses de soins d'urgence aux victimes d'accidents du travail — `JORFTEXT000000842614`
+- Arrêté du 5 avril 1985 accordant la garantie de l'Etat à un emprunt de la Caisse centrale de coopération économique — `LEGITEXT000006073329`
+- Arrêté du 5 avril 1985 fixant les instructions techniques que doivent respecter les médecins du travail assurant la surveillance médicale des salariés exposés aux substances susceptibles de provoquer une lésion maligne de la vessie — `LEGITEXT000006072433`
+- Arrêté du 9 avril 1985 relatif aux opérations immobilières exécutées au titre de l'action sanitaire et sociale par les organismes de sécurité sociale. — `LEGITEXT000006073704`
+- Arrêté du 10 avril 1985 relatif à la désignation des membres de la commission paritaire nationale compétente pour les biologistes régis par le décret n° 61-946 du 24 août 1961 modifié — `LEGITEXT000006072745`
+- Arrêté du 12 avril 1985 relatif à la création d'un fichier national des candidats au concours national de praticiens hospitaliers et à sa gestion — `LEGITEXT000006072744`
+- Arrêté du 12 avril 1985 relatif à la prime d'orientation pour les entreprises de stockage, de transformation et de commercialisation des produits agricoles et alimentaires — `JORFTEXT000000864309`
+- Arrêté du 19 avril 1985 accordant la garantie de l'Etat à un emprunt de la Banque française du commerce extérieur — `LEGITEXT000006073330`
+- Arrêté du 19 avril 1985 modifiant l'arrêté du 27 août 1971 relatif aux examens médicaux pré et postnatals — `LEGITEXT000006073708`
+- Arrêté du 19 avril 1985 portant organisation de la direction de la protection de la nature. — `LEGITEXT000006074761`
+- Arrêté du 22 avril 1985 créant une commission chargée de la modernisation du code du travail et relatif à sa composition — `LEGITEXT000006072198`
+- Arrêté du 22 avril 1985 fixant le modèle de relevé des prestations en espèces imposables versées à un assuré — `LEGITEXT000006073712`
+- Arrêté du 22 avril 1985 fixant les modalités d'élection du conseil d'administration de l'Union centrale des caisses de crédit municipal — `LEGITEXT000006073204`
+- Arrêté du 22 avril 1985 modifiant l'arrêté du 26 avril 1983 fixant les conditions d'inscription sur la liste d'aptitude aux emplois de direction et d'agent comptable des organismes du régime de sécurité sociale. — `LEGITEXT000006074029`
+- Arrêté du 25 avril 1985 fixant les modèles de déclaration d'employeur de concierge, gardien et employé d'immeuble et de déclaration modificative d'employeur de concierge, gardien et employé d'immeuble. — `LEGITEXT000006072190`
+- Arrêté du 25 avril 1985 modifiant l'arrêté du 5 mars 1980 modifié portant homologation et mise en application obligatoire de normes — `LEGITEXT000006072508`
+- Arrêté du 29 avril 1985 portant revalorisation des prestations des régimes d'assurance vieillesse des travailleurs non-salariés des professions artisanales, industrielles et commerciales — `LEGITEXT000006073707`
+- Arrêté du 30 avril 1985 du 30 avril 1985 portant application de l'article 267 bis-7 de l'annexe II au code général des impôts. — `LEGITEXT000006069904`
+- Arrêté du 30 avril 1985 fixant la composition des collèges électoraux pour l'élection des délégués mineurs et des délégués permanents de la surface dans certaines houillères de bassin. — `JORFTEXT000000659162`
+- Arrêté du 30 avril 1985 fixant le modèle des tableaux statistiques et des documents annexes aux conventions de formation professionnelle, en application du décret n° 85-26 du 7 janvier 1985 relatif aux modalités d'établissement par la région de statistiques en matière de formation professionnelle continue et d'apprentissage. — `LEGITEXT000006072351`
+- Arrêté du 2 mai 1985 relatif aux conditions d'étiquetage des peintures marines antisalissures. — `LEGITEXT000006074765`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070824`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070825`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070826`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070827`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070828`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070829`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070830`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070831`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070832`
+- Arrêté du 3 mai 1985 autorisant la société nationale France Régions 3 à prendre une participation dans le capital d'une société — `LEGITEXT000006070833`
+- Arrêté du 3 mai 1985 portant approbation d'une décision du conseil d'administration de la caisse ORGANIC-complémentaire relative à la fixation du revenu de référence. — `LEGITEXT000006073783`
+- Arrêté du 3 mai 1985 portant modification des seuils d'examen des marchés par la commission spécialisée des marchés d'aéronautique et d'engins spatiaux — `LEGITEXT000005631955`
+- Arrêté du 3 mai 1985 portant modification des seuils d'examen des marchés par la commission spécialisée des marchés d'électronique et de télécommunications — `LEGITEXT000005632184`
+- Arrêté du 3 mai 1985 portant modification des seuils d'examen des marchés par la commission spécialisée des marchés de matériels mécaniques, électriques et d'armement — `LEGITEXT000005631943`
+- Arrêté du 6 mai 1985 fixant l'indemnité allouée aux instituteurs chargés d'accompagner leurs élèves en classe de découverte. — `LEGITEXT000006070200`
+- Arrêté du 7 mai 1985 portant homologation d'un règlement sur le comité de la réglementation bancaire — `LEGITEXT000006073335`
+- Arrêté du 10 mai 1985 accordant la garantie de l'Etat à des emprunts de la caisse française de développement industriel — `LEGITEXT000006073331`
+- Arrêté du 10 mai 1985 portant classement indiciaire des emplois communaux et réaménagement des carrières des agents des collectivités locales classés à l'échelle I et au groupe III — `LEGITEXT000006070562`
+- Arrêté du 13 mai 1985 relatif au conseil d'école — `JORFTEXT000000468394`
+- Arrêté du 15 mai 1985 du 15 mai 1985 fixant la répartition du taux du prélèvement pour frais d'assiette, de recouvrement, de dégrèvement et de non-valeurs sur le produit des taxes différentielle et spéciale sur les véhicules à moteur, droits d'enregistrement et taxe de publicité foncière transférés aux départements et à la région Corse — `LEGITEXT000006069906`
+- Arrêté du 15 mai 1985 relatif aux conditions de vente des engrais pratiquées par les producteurs ou les importateurs — `LEGITEXT000006071958`
+- Arrêté du 15 mai 1985 relatif aux prix pratiqués par les entreprises de commerce chimique — `LEGITEXT000006071957`
+- Arrêté du 15 mai 1985 relatif à la location, à l'entretien et à la réparation de matériels de sports et de loisirs — `LEGITEXT000006071959`
+- Arrêté du 17 mai 1985 relatif à l'emploi de certains additifs dans les grains et flocons de céréales prêts à l'emploi — `LEGITEXT000006071962`
+- Arrêté du 20 mai 1985 du 20 mai 1985 fixant la valeur de reprise et de remboursement des obligations 4,5 p. 100 1973 à capital garanti — `LEGITEXT000006069907`
+- Arrêté du 20 mai 1985 fixant la valeur de reprise et de remboursement des obligations 4,5 p. 100 1973 à capital garanti — `LEGITEXT000006069503`
+- Arrêté du 20 mai 1985 portant revalorisation de l'allocation aux vieux travailleurs à Saint-Pierre-et-Miquelon — `LEGITEXT000006073709`
+- Arrêté du 21 mai 1985 relatif à l'emploi de la silice colloïdale dans divers produits alimentaires — `LEGITEXT000006071976`
+- Arrêté du 23 mai 1985 fixant les modalités d'exercice du droit à congé de formation des praticiens hospitaliers — `JORFTEXT000000659661`
+- Arrêté du 24 mai 1985 fixant la répartition entre les organisations syndicales du nombre des agents de la fonction publique territoriale mis à disposition au titre de l'article 100 de la loi n° 84-53 du 26 janvier 1984 — `LEGITEXT000006070563`
+- Arrêté du 24 mai 1985 fixant les conditions d'émission des obligations P.T.T. 1985 — `LEGITEXT000006073332`
+- Arrêté du 28 mai 1985 relatif à l'emploi du stéaroyl-2-lactylate de sodium (E 481) pour l'élaboration des liqueurs contenant des matières grasses — `JORFTEXT000000468808`
+- Arrêté du 28 mai 1985 relatif à la composition du comité consultatif de la santé et de la protection des animaux — `LEGITEXT000006071424`
+- Arrêté du 30 mai 1985 fixant le tarif des huissiers de justice en matière civile et commerciale — `LEGITEXT000005626567`
+- Arrêté du 31 mai 1985 fixant les modes de preuve nécessaires à l'ouverture du droit à l'allocation parentale d'éducation prévue aux articles L550 à L555 du code de la sécurité sociale — `LEGITEXT000006073711`
+- Arrêté du 31 mai 1985 relatif à l'emploi de certains additifs dans les margarines — `LEGITEXT000006071963`
+- Arrêté du 3 juin 1985 fixant les conditions d'indemnisation des rapporteurs auprès de la commission chargée de la modernisation du code du travail. — `LEGITEXT000006072197`
+- Arrêté du 3 juin 1985 fixant pour le département de la Guadeloupe, les coefficients affectés aux superficies des exploitations agricoles pour l'application des dispositions relatives au régime d'allocations familiales des exploitants agricoles dans les départements d'outre-mer. — `LEGITEXT000006073719`
+- Arrêté du 3 juin 1985 fixant pour le département de la Guyane, les coefficients affectés aux superficies des exploitations agricoles pour l'application des dispositions relatives au régime d'allocations familiales des exploitants agricoles dans les départements d'outre-mer. — `LEGITEXT000006073721`
+- Arrêté du 3 juin 1985 fixant pour le département de la Martinique, les coefficients affectés aux superficies des exploitations agricoles pour l'application des dispositions relatives au régime d'allocations familiales des exploitants agricoles dans les départements d'outre-mer. — `LEGITEXT000006073720`
+- Arrêté du 3 juin 1985 fixant pour le département de la Réunion, les coefficients affectés aux superficies des exploitations agricoles pour l'application des dispositions relatives au régime d'allocations familiales des exploitants agricoles dans les départements d'outre-mer. — `LEGITEXT000006073722`
+- Arrêté du 3 juin 1985 portant application de l'article 26 de la loi n° 85-17 du 4 janvier 1985 relative aux mesures en faveur des jeunes familles et des familles nombreuses. — `LEGITEXT000006073691`
+- Arrêté du 5 juin 1985 abrogeant les arrêtés des 10, 11 et 12 octobre 1950 et l'arrêté du 19 décembre 1951 relatifs à l'étiquetage des récipients contenant respectivement des hydrocarbures benzéniques, du bromure de méthyle, des composés arsenicaux et certains dérivés chlorés des hydrocarbures acycliques. — `LEGITEXT000006072502`
+- Arrêté du 7 juin 1985 accordant la garantie de l'Etat à un emprunt du Crédit d'équipement des petites et moyennes entreprises — `LEGITEXT000006073336`
+- Arrêté du 7 juin 1985 relatif à l'émission de l'emprunt d'Etat juin 1985 — `LEGITEXT000006069504`
+- Arrêté du 13 juin 1985 relatif au plafonnement des dépenses de gestion des organismes de mutualisation agréés en application de l'article 30 de la loi de finances pour 1985. — `LEGITEXT000006072194`
+- Arrêté du 14 juin 1985 relatif au taux de l'indemnité de responsabilité susceptible d'être allouée aux régisseurs de recettes des communes et de leurs établissements publics et des départements et de leurs établissements publics — `LEGITEXT000006070616`
+- Arrêté du 17 juin 1985 relatif au non-recouvrement des cotisations de faible montant dues par les assurés du régime d'assurance maladie et maternité des travailleurs non-salariés des professions non-agricoles. — `LEGITEXT000006073733`
+- Arrêté du 20 juin 1985 excluant de toute rémunération le mandat de président des conseils d'administration des sociétés France Régions 3 Publicité Aquitaine, France Régions 3 Publicité Lorraine-Champagne-Ardenne, France Régions 3 Publicité Alsace, France Régions 3 Rhône-Alpes-Auvergne, France Régions 3 Publicité Midi-Pyrénées-Languedoc-Roussillon, France Régions 3 Publicité Bretagne-Pays de la Loire, France Régions 3 Publicité Paris-Ile-de-France-Centre et France Régions 3 Publicité Provence-Côte-d'Azur-Corse — `LEGITEXT000006070791`
+- Arrêté du 20 juin 1985 relatif au tarif des courtages des agents de change — `LEGITEXT000006073959`
+- Arrêté du 20 juin 1985 relatif à l'emploi de lactose hydrolysé dans certaines denrées alimentaires — `JORFTEXT000000681654`
+- Arrêté du 21 juin 1985 portant application de l'article 4 du décret n° 83-927 du 21 octobre 1983 fixant les conditions de remboursement de certaines dépenses supportées par les armées — `JORFTEXT000000680938`
+- Arrêté du 25 juin 1985 fixant, par voie de dispositions générales, des mesures de prévention relatives aux téléphériques de service susceptibles de transporter des personnes. — `LEGITEXT000006072517`
+- Arrêté du 25 juin 1985 relatif au tarif de l'électricité "Effacement jour de pointe" en basse tension — `LEGITEXT000006071965`
+- Arrêté du 25 juin 1985 relatif aux tarifs des prestations des photographes professionnels — `LEGITEXT000006071972`
+- Arrêté du 26 juin 1985 fixant les modalités de délivrance de l'agrément des organismes visés à l'article 17 de la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière — `JORFTEXT000000877960`
+- Arrêté du 27 juin 1985 fixant la liste des espèces de gibier dont la chasse est autorisée dans l'archipel de Saint-Pierre-et-Miquelon — `JORFTEXT000000319888`
+- Arrêté du 28 juin 1985 autorisant la société France Régions 3 Publicité à prendre une participation financière dans le capital de la société France Régions 3 Publicité Bourgogne-Franche-Comté — `LEGITEXT000006070834`
+- Arrêté du 28 juin 1985 autorisant la société France Régions 3 Publicité à prendre une participation financière dans le capital de la société France Régions 3 Publicité Limousin-Poitou-Charentes — `LEGITEXT000006070836`
+- Arrêté du 28 juin 1985 autorisant la société France Régions 3 Publicité à prendre une participation financière dans le capital de la société France Régions 3 Publicité Normandie — `LEGITEXT000006070838`
+- Arrêté du 28 juin 1985 autorisant la société France Régions 3 à prendre une participation financière dans le capital de la société France Régions 3 Publicité Bourgogne-Franche-Comté — `LEGITEXT000006070839`
+- Arrêté du 28 juin 1985 autorisant la société France Régions 3 à prendre une participation financière dans le capital de la société France Régions 3 Publicité Limousin-Poitou-Charentes — `LEGITEXT000006070835`
+- Arrêté du 28 juin 1985 autorisant la société France Régions 3 à prendre une participation financière dans le capital de la société France Régions 3 Publicité Normandie — `LEGITEXT000006070837`
+- Arrêté du 28 juin 1985 modifiant le taux de rendement des bons du Trésor à intérêt progressif émis à compter du 1er juillet 1985 — `LEGITEXT000006069505`
+- Arrêté du 28 juin 1985 portant homologation et extension de règlements du Comité de la réglementation bancaire — `LEGITEXT000006073337`
+- Arrêté du 1 juillet 1985 modifiant l'arrêté du 28 janvier 1982 relatif à la mise en vente, la vente, l'achat, le transport et le colportage des animaux des mêmes espèces que les différents gibiers, nés et élevés en captivité. — `LEGITEXT000006074769`
+- Arrêté du 4 juillet 1985 fixant le modèle de l'imprimé Questionnaire relatif aux ressources du conjoint. — `LEGITEXT000006073752`
+- Arrêté du 5 juillet 1985 fixant les conditions d'étiquetage et d'emballage des produits destinés à l'émaillage, notamment les frittes, les colorants céramiques et les émaux. — `LEGITEXT000006072470`
+- Arrêté du 5 juillet 1985 relatif à la délivrance d'autorisation d'emploi de produits antiparasitaires à usage agricole. — `JORFTEXT000000681650`
+- Arrêté du 9 juillet 1985 fixant les caractéristiques de l'autorisation provisoire de travail délivrée aux travailleurs étrangers. — `LEGITEXT000006072200`
+- Arrêté du 9 juillet 1985 relatif à la mise en place du système automatisé d'exploitation des déclarations de récolte de vin — `LEGITEXT000006070044`
+- Arrêté du 10 juillet 1985 portant création d'une commission ministérielle de l'informatique et de la bureautique auprès du ministre du travail, de l'emploi et de la formation professionnelle. — `JORFTEXT000000866320`
+- Arrêté du 10 juillet 1985 relatif à la commission compétente pour les projets informatiques et bureautiques des organismes de sécurité sociale. — `JORFTEXT000000678606`
+- Arrêté du 11 juillet 1985 portant approbation de la convention de transfert de droits immobiliers de la société nationale de programme de télévision dénommée Antenne 2 et la société nationale de programme de télévision dénommée Télévision française 1 — `LEGITEXT000006070794`
+- Arrêté du 11 juillet 1985 portant approbation de la convention de transfert de droits, biens et obligations de la société nationale de programme de télévision dénommée Antenne 2 créée par l'article 8 de la loi n° 74-696 du 7 août 1974 à la société nationale de programme de télévision dénommée Antenne 2 créée par le décret n° 82-790 du 17 septembre 1982. — `LEGITEXT000006070793`
+- Arrêté du 11 juillet 1985 portant approbation de la convention de transfert de droits, biens et obligations de la société nationale de programme de télévision dénommée France Régions 3, à la Société nationale de radiodiffusion et de télévision pour l'outre-mer (R.F.O.). — `LEGITEXT000006070795`
+- Arrêté du 11 juillet 1985 portant approbation de la convention de transfert de droits, biens et obligations de la société nationale de programme de télévision dénommée France Régions 3, à la Société nationale de radiodiffusion sonore dénommée Radio France. — `LEGITEXT000006070796`
+- Arrêté du 11 juillet 1985 portant approbation de la convention de transfert de droits, biens et obligations de la société nationale de programme de télévision dénommée Télévision française 1 créée par l'article 8 de la loi n° 74-696 du 7 août 1974 à la société nationale de programme de télévision dénommée Télévision française 1 créée par le décret n° 82-789 du 17 septembre 1982. — `LEGITEXT000006070792`
+- Arrêté du 11 juillet 1985 portant approbation de la convention de transfert de droits, biens et obligations de la société nationale de radiodiffusion sonore dénommée Radio France à la société nationale de radiodiffusion sonore dénommée Radio France internationale — `LEGITEXT000006070797`
+- Arrêté du 11 juillet 1985 portant création d'une commission ministérielle de l'informatique et de la bureautique auprès du ministre des affaires sociales et de la solidarité nationale, porte-parole du Gouvernement. — `LEGITEXT000006073745`

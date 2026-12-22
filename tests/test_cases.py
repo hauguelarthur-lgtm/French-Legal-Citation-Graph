@@ -2,18 +2,22 @@ import sqlite3
 import time
 import zlib
 
+import networkx as nx
 import pytest
 import yaml
 
+from legal_graph.cases.build import SCHEMA as CASES
 from legal_graph.cases.cite import CitationReader, Wording
 from legal_graph.cases.link import Linker
 from legal_graph.cases.read import parse_cass, parse_constit
 from legal_graph.cases.show import warning
 from legal_graph.config import CODES_FILE
+from legal_graph.graph.contents import add_cases
 from legal_graph.ingest.versions import SCHEMA as VERSIONS
 from legal_graph.ingest.versions import parse_version
 from legal_graph.refs.parse import canon
 from legal_graph.store import SCHEMA
+from legal_graph.ui.pyvis_view import render
 
 CPC, CC = "LEGITEXT000006070716", "LEGITEXT000006070721"
 END = "2999-01-01"
@@ -263,3 +267,47 @@ def test_warnings():
     case = {"rule": "in force on the day of the decision, renumbered", "changed": 0}
     assert warning(case | {"cited_num": "1382"}, "1240") == "rendue sur l'ancien article 1382"
     assert warning({"rule": "in force on the day of the decision", "changed": 0}, "9") == ""
+
+
+def test_decisions_are_shown_on_the_article_not_as_nodes(tmp_path):
+    db = sqlite3.connect(":memory:")
+    db.executescript(CASES)
+    url = "https://www.legifrance.gouv.fr/juri/id/"
+    for i in range(7):
+        db.execute(
+            "INSERT INTO decision VALUES (?,?,?,?,?,?,?,?,?,?)",
+            (
+                f"J{i}",
+                "Cour de cassation",
+                "Avis",
+                1,
+                f"200{i}-01-01",
+                f"0{i}-1",
+                "",
+                "",
+                "</script>sujet",
+                url + f"J{i}",
+            ),
+        )
+        db.execute(
+            "INSERT INTO article_case VALUES (?,?,?,?,?,?,?,?,?,?)",
+            ("A", f"J{i}", "v", "1382", "applied", "x", 0, 1.0, "renumbered", None),
+        )
+    g = nx.MultiDiGraph()
+    for n in "AB":
+        g.add_node(
+            n,
+            kind="article",
+            text_name="Code civil",
+            num="1240",
+            label="art. 1240",
+            sections=[],
+            body="Tout fait quelconque",
+        )
+    add_cases(db, g)
+    assert set(g) == {"A", "B"} and "cases" not in g.nodes["B"]
+    assert g.nodes["A"]["case_count"] == 7 and len(g.nodes["A"]["cases"]) == 5
+    assert g.nodes["A"]["cases"][0]["warning"] == "rendue sur l'ancien article 1382"
+    render(g, tmp_path / "g.html")
+    page = (tmp_path / "g.html").read_text(encoding="utf-8")
+    assert url + "J6" in page and "</script>sujet" not in page

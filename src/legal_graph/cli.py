@@ -154,6 +154,7 @@ def show(cfg: DomainConfig, num: str, text: str | None) -> None:
 
 def view(cfg: DomainConfig, num: str | None, text: str | None, depth: int, nodes: int) -> None:
     from legal_graph.graph.build import neighbourhood, text_graph
+    from legal_graph.graph.contents import add_cases, add_contents
     from legal_graph.ui.pyvis_view import render
 
     db = connect(db_path(cfg))
@@ -172,6 +173,10 @@ def view(cfg: DomainConfig, num: str | None, text: str | None, depth: int, nodes
         note = f"Around {d['text_name']}, art. {d['num']}"
         note += f": {left_out} more neighbours not shown" if left_out else ""
         name = root.replace("/", "_")  # EU articles: "32016R0679/a6"
+    past = sorted((DATA / "processed").glob("versions_*.sqlite"))  # made by `legal-graph cases`
+    add_contents(db, g, connect(past[-1]) if past else None, cfg.reference_date.isoformat())
+    if cases_path(cfg).exists():
+        add_cases(connect(cases_path(cfg)), g)
     out = DATA / "processed" / "views" / f"{name}.html"
     out.parent.mkdir(exist_ok=True)
     render(g, out, root, note)

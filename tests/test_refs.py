@@ -1,3 +1,5 @@
+import sqlite3
+import zlib
 from datetime import date
 from types import SimpleNamespace
 
@@ -6,6 +8,8 @@ import yaml
 
 from legal_graph.config import CODES_FILE
 from legal_graph.graph.build import neighbourhood, text_graph
+from legal_graph.graph.contents import add_contents
+from legal_graph.ingest.versions import SCHEMA
 from legal_graph.models import Alinea, Article, RawLink, Section
 from legal_graph.models import Text as LegalText
 from legal_graph.refs.corpus import order_key
@@ -371,6 +375,47 @@ def test_own_section_is_not_a_citation(corpus):
     types = dict(db.execute("SELECT src_article, type FROM edge"))
     assert types == {"716-1": "OWN_SECTION", "716-2": "CITES"}
     assert set(neighbourhood(db, "716-1")[0]) == {"716-1"}
+
+
+def test_only_articles_lead_further(corpus, tmp_path):
+    """A title is not drawn as an article, and sharing a title or a text relates nothing."""
+    path = corpus(
+        make("1", "le chapitre II du présent titre et la loi n° 78-17", sections=("Titre II : A",)),
+        make("2", "le chapitre II du présent titre", sections=("Titre II : A",)),
+        make("3", "x", sections=("Titre II : A", "Chapitre II : B")),
+        make("4", "la loi n° 78-17"),
+        make("1", "x", LAW),
+    )
+    build_graph(path, NAMES)
+    g, left_out = neighbourhood(connect(path), "716-1", depth=3)
+    assert set(g) == {"716-1", LAW} and left_out == 0
+    assert g.nodes["716-1"]["parts"] == ["chapitre II du présent titre → Chapitre II : B"]
+    render(g, tmp_path / "g.html", root="716-1")
+    assert "Also refers to: chapitre II" in (tmp_path / "g.html").read_text(encoding="utf-8")
+
+
+def test_whole_and_repealed_texts_can_be_read(corpus):
+    path = corpus(
+        make("1", "la loi n° 78-17"), make("10", "dix", LAW), make("2", "deux", LAW),
+    )  # fmt: skip
+    build_graph(path, NAMES)
+    db = connect(path)
+    g, _ = neighbourhood(db, "716-1")
+    for n in ("OLD|5", "OLD", "UNKNOWN"):
+        g.add_node(n, kind="external", label=n)
+    past = sqlite3.connect(":memory:")
+    past.executescript(SCHEMA)
+    rows = [("a", "5", "2000-01-01", "2010-01-01", "first"), ("b", "5", "2010-01-01", "2019-01-01",
+            "last"), ("c", "6", "2000-01-01", "2020-01-01", "six")]  # fmt: skip
+    for i, num, start, end, body in rows:
+        past.execute("INSERT INTO version VALUES (?,?,?,?,?,?,?,?)",
+                     (i, "OLD", num, num, start, end, "",
+                      zlib.compress(body.encode())))  # fmt: skip
+    add_contents(db, g, past, "2026-11-08")
+    assert g.nodes[LAW]["body"] == "Art. 2: deux\n\nArt. 10: dix"
+    assert g.nodes["OLD|5"]["body"] == "No longer in force since 2019-01-01. Last wording:\n\nlast"
+    assert "since 2020-01-01" in g.nodes["OLD"]["body"] and "Art. 6: six" in g.nodes["OLD"]["body"]
+    assert g.nodes["UNKNOWN"]["body"] == "The wording is not in the database."
 
 
 def test_short_form_of_a_range(solve):
