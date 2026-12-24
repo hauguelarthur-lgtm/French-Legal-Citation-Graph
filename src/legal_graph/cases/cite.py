@@ -17,6 +17,12 @@ COMPACT_LAW = re.compile(
     r"\s+(?P<day>\d{4}-\d\d-\d\d)\b(?P<nums>.*)$",
     re.I,
 )
+# "Convention européenne de sauvegarde … 1950-11-04 art. 6-1"
+COMPACT_TREATY = re.compile(
+    r"(?P<nature>convention|accord)\b(?P<name>[^\d;]*?)\s+(?P<day>\d{4}-\d\d-\d\d)\b"
+    r"(?P<more>.*?)\bart(?:icle)?s?\.?\s*(?P<nums>\d.*)$",
+    re.I,
+)
 NOISE = re.compile(
     r"\bal(?:inéa)?s?\.?\s*\d+\w*|\bpar(?:agraphe)?\.?\s*\d+|\bart(?:icle)?s?\.?|\bet\s+suivants?"
     r"|\b(?:nouveau|ancien|cassation|rejet|irrecevabilité|décret|loi)\b|§\s*\d+|\d+°",
@@ -51,6 +57,21 @@ SPELLING = [
     (re.compile(r"\bn\s?[.°o]?\s*(?=\d{2,4}-\d)", re.I), "n° "),
     (re.compile(r"(?<=\d)\s+anciens?(?=\s+d)", re.I), ""),
 ]  # fmt: skip
+# The administrative courts write "CGIAN3 38 sexies" for annex III of the tax code.
+TAX_CODE = re.compile(
+    r"^CGI\s+(?=Livre)|^CGI(?:\s?AN+(?:EXE)?\s?([1-4]|I{1,3}|IV))?(?=\s+\S)|^CGI(LPF)\b"
+)
+
+
+def tax_code(m: re.Match) -> str:
+    if m[0].strip() == "CGI" and m.string[m.end() :].lstrip().lower().startswith("livre"):
+        return ""
+    if m[2]:
+        return "Livre des procédures fiscales"
+    annex = {"1": "I", "2": "II", "3": "III", "4": "IV"}.get(m[1], m[1])
+    return "Code général des impôts" + (f", annexe {annex}" if annex else "")
+
+
 # The part of the article does not matter here, and "622, 4°, du code" hides the code's name.
 _ONE = r"(?:1er|\d+(?!-)|premier|second|dernier)"
 PART = re.compile(
@@ -113,8 +134,8 @@ def _alineas(s: str) -> dict[str, int]:
 
 
 class CitationReader:
-    def __init__(self, code_names: dict[str, str]):
-        self.parser = ReferenceParser(code_names)
+    def __init__(self, code_names: dict[str, str], treaty_names: dict[str, str] | None = None):
+        self.parser = ReferenceParser(code_names, treaty_names)
         self.names = sorted(
             ((fold(n), i, n) for n, i in code_names.items()), key=lambda x: -len(x[0])
         )
@@ -127,6 +148,7 @@ class CitationReader:
         newer = bool(re.search(r"\bnouveau\b", s, re.I))
         former = not newer and bool(re.search(r"\banciens?\b", s, re.I))
         s = re.sub(r"\b(?:nouveau|nouvel|ancien)\s+(?=code\b)", "", s, flags=re.I)
+        s = TAX_CODE.sub(tax_code, s)
         for pattern, new in SPELLING:
             s = pattern.sub(new, s)
         cited = _alineas(s)
@@ -142,6 +164,15 @@ class CitationReader:
             key = "CONSTITUTION" if nature == "CONSTITUTION" else f"{nature}:{m['num'] or m['day']}"
             text = Text("law", key, clean_label(s[: m.start("nums")]))
             return [Mention(text, n, s[:300]) for n in _numbers(m["nums"])]
+        if m := COMPACT_TREATY.match(s):
+            tail = f"{m['name']} {m['more']}".strip()
+            key = f"{m['nature'].upper()}:{m['day']}"
+            nums = re.sub(r"\bpar\.?\s*\d+", "", m["nums"])
+            if m["day"] == "1950-11-04":
+                key = "CEDH"
+                nums = re.sub(r"(\d+)[-.]\d+", r"\1", nums)
+            text = Text("law", key, clean_label(s[: m.start("nums")]), tail=tail or "-")
+            return [Mention(text, n, s[:300]) for n in dict.fromkeys(_numbers(nums))]
         if m := COMPACT_CODE.match(s):
             name = fold(" ".join(m["name"].split()))
             name = "code general des impots" if name == "cgi" else name

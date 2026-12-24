@@ -311,3 +311,22 @@ def test_decisions_are_shown_on_the_article_not_as_nodes(tmp_path):
     render(g, tmp_path / "g.html")
     page = (tmp_path / "g.html").read_text(encoding="utf-8")
     assert url + "J6" in page and "</script>sujet" not in page
+
+
+def test_treaties_signed_the_same_day():
+    corpus = sqlite3.connect(":memory:")
+    corpus.executescript(SCHEMA)
+    for i, nature, day, title in (
+        ("A", "CONVENTION", "1978-03-14", "Convention sur la loi applicable aux contrats "
+         "d'intermédiaires et à la représentation"),
+        ("B", "CONVENTION", "1978-03-14", "Convention sur la loi applicable aux régimes "
+         "matrimoniaux"),
+        ("C", "CONVENTION", "1990-06-19", "Convention d'application de l'Accord de Schengen"),
+        ("D", "ACCORD", "1990-06-19", "Accord d'adhésion de l'Autriche à la convention"),
+    ):  # fmt: skip
+        corpus.execute("INSERT INTO text VALUES (?,?,'',?,'','',?,'TREATY','','','',1,0)",
+                       (i, nature, day, title))  # fmt: skip
+    choose = Linker(corpus, None, "2026-11-08")._treaty
+    assert choose("CONVENTION:1978-03-14", "régime matrimonial - époux : le contrat") == "B"
+    assert choose("CONVENTION:1978-03-14", "loi applicable") is None
+    assert choose("CONVENTION:1990-06-19", "") == "C"

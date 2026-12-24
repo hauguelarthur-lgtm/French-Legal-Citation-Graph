@@ -11,7 +11,8 @@ SELECT d.id, d.court, d.formation, d.date, d.number, d.solution, d.subject, d.ur
 FROM article_case c JOIN decision d ON d.id = c.decision_id
 LEFT JOIN summary s ON s.decision_id = d.id AND s.n = c.summary_n
 WHERE c.article_id = ?
-ORDER BY c.found_in = 'visa', d.rank, c.rule LIKE '%split%', d.date DESC, d.id LIMIT ? OFFSET ?
+ORDER BY d.rank >= 10, c.found_in = 'visa', d.rank, c.rule LIKE '%split%', d.date DESC, d.id
+LIMIT ? OFFSET ?
 """
 
 
@@ -31,6 +32,8 @@ def warning(case: dict, num: str) -> str:
     rule = case["rule"]
     if rule.startswith("EU act amended"):
         return "acte européen modifié depuis : rédaction non comparée"
+    if rule.startswith("treaty"):
+        return "rédaction en vigueur à la date de référence, non comparée à celle appliquée"
     notes = []
     if "renumbered" in rule:
         notes.append(f"rendue sur l'ancien article {case['cited_num']}")
@@ -46,7 +49,9 @@ def warning(case: dict, num: str) -> str:
 def summarise(case: dict, num: str) -> dict[str, str]:
     """What to display: reference, beginning of the official summary, warning and link."""
     day = "/".join(reversed(case["date"].split("-")))
-    head = f"{case['court']}, {case['formation']}, {day}, n° {case['number']}"
+    parts = [case["court"], case["formation"], day]
+    number = case["number"] if case["found_in"] == "guidance" else f"n° {case['number']}"
+    head = ", ".join(p for p in [*parts, number] if p)
     if case["solution"]:
         head += f" ({case['solution'].strip(' .').lower()})"
     about = " ".join((case["text"] or case["subject"] or "").split())

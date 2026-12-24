@@ -61,11 +61,29 @@ def _past(versions: sqlite3.Connection, node: str, ref: str) -> str | None:
     return f"No longer in force since {end[0]}. As it stood just before:\n\n{last}"
 
 
+def _official(aid: str, nature: str, source: str, version: str) -> str:
+    """The web address of the official text."""
+    if source == "LEGI":
+        folder = "codes" if nature == "CODE" else "loda"
+        return f"https://www.legifrance.gouv.fr/{folder}/article_lc/{aid}"
+    if source == "EU":
+        return f"https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:{aid.split('/a')[0]}"
+    return version if version.startswith("http") else ""
+
+
 def add_contents(
     db: sqlite3.Connection, g: nx.MultiDiGraph, versions: sqlite3.Connection | None, ref: str
 ) -> None:
-    """Give a `body` to the whole texts and external nodes of `g`. `ref`: the reference date."""
+    """Give a `body` to the whole texts and external nodes of `g`, and to the articles their note
+    and the address of the official text. `ref`: the reference date."""
     for n, d in g.nodes(data=True):
+        if d["kind"] == "article":
+            row = db.execute(
+                "SELECT a.nota, t.nature, t.source, t.version FROM article a "
+                "JOIN text t ON t.id = a.text_id WHERE a.id_legi = ?", (n,)
+            ).fetchone()  # fmt: skip
+            if row:
+                d["nota"], d["url"] = row[0] or "", _official(n, *row[1:])
         if d["kind"] == "text":
             (d["heading"],) = db.execute("SELECT title FROM text WHERE id = ?", (n,)).fetchone()
             d["body"] = _in_force(db, n)

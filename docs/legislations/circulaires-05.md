@@ -1,0 +1,2468 @@
+# Circulaires — 2002 à 2005
+
+## 2002
+
+- PAC - Secteur des fruits et légumes frais - Modalités dapplication du régime dimportation des fruits et légumes frais - Mécanisme des prix dentrée — `CIRC-5850`
+- La circulaire présente les taux-plafonds communautaires pour toutes les aides publiques aux investissements dans les exploitations agricoles, applicables en particulier pour les prêts bonifiés — `CIRC-13114`
+- Entrepôt douanier — `CIRC-12423`
+- INSTRUCTION N° 10104/DEF/DCSSA/RH/MINOC modifiant l'instruction n° 2720/DEF/DCSSA/RH/MINOC du 12 mars 1999 (BOC, p. 2539) relative aux volontaires dans les armées servant au titre du service de santé des armées — `CIRC-6405`
+- INSTRUCTION N° 1043/DEF/EMA/OL/3 modifiant l'instruction n° 197/DEF/EMA/OL/3 du 27 janvier 1998 (BOC, p. 993) relative à la normalisation des projets immobiliers pour la construction des blocs alimentation et des centres de production alimentaires — `CIRC-12026`
+- INSTRUCTION N° 1063/DEF/EMA/OL/4 relative aux mesures de sécurité à prendre au sol sur les aéronefs porteurs de munitions — `CIRC-13579`
+- INSTRUCTION NA?A 17867/DEF/DCMAT/SDA/RM/RD modifiant l'instruction nA? 7601/DEF/DCMAT/SDA/RM/RD - DEF/DCSEA/SDE/2/MAINT/SOUT du 1er f??vrier 2000 (BOC, p. 1879) sur la comptabilit?? et la gestion des mat??riels ressortissant au mat??riel de l'arm??e de terre et au service des essences des arm??es d??tenus par les formations de l'arm??e de terre — `CIRC-3732`
+- circulaire du 23 mai 2002 relative au financement des opérations d’insonorisation des logements privés et des locaux d’enseignement, de soin, de santé et d’action sociale — `CIRC-27075`
+- Instruction n° 23100/DEF/GEND/RH/RF/REC relative au recrutement des sous-officiers de gendarmerie (à jour de son 13e modificatif) — `CIRC-29085`
+- Modalit??s dapplication du r??gime relatif ? lapplication des droits additionnels ? limportation dans le secteur des fruits et l??gumes. Volumes de d??clenchement des droits additionnels ? limportation pour certains fruits et l??gumes. Carton modificatif — `CIRC-5227`
+- CIRCULAIRE N° 363/DEF/DPMM/FORM modifiant la circulaire n° 510/DEF/DPMM/FORM du 19 octobre 2000 (BOC, p. 4648) relative aux objectifs et programmes généraux de formation à la qualité dans les écoles dépendant de la direction du personnel militaire de la marine (à jour de son erratum du 7 juin 2002) — `CIRC-6728`
+- CIRCULAIRE NÂ°Â 101/DEF/DPMM/IDENT relative Ã la carte d'identitÃ© prÃ©vue par la convention de GenÃ¨ve du 12 aoÃ»t 1949 — `CIRC-25948`
+- Instruction n° 2002-04 du 27 mai 2002 relative aux aides de l'ANAH aux travaux réalisés dans les parties communes des immeubles situés dans le périmètre d'une OPAH "copropriétés dégradées" — `CIRC-27069`
+- Note d'information du 27/05/02 relative aux incidences sur les procédures Eau et ICPE du décret n° 2002-89 du 16/01/02 relatif aux procédures administratives et financières en matière d'archéologie préventive — `CIRC-28290`
+- PAC - Restitutions ? lexportation - Proc??dure des poids provisoires - Modificatif nA?1 — `CIRC-3490`
+- Circulaire n° 2002-40 du 29 mai 2002 relative à l'établissement de statistiques relatives à la participation pour voie nouvelle et réseaux (PVNR) — `CIRC-27585`
+- INSTRUCTION N° 536/DEF/CGA/IS/IT relative aux modalités d'agrément des vérificateurs des installations électriques et de traitement de certaines dérogations — `CIRC-13990`
+- Plan particulier de mise en sûreté face aux risques majeurs — `CIRC-1809`
+- CIRCULAIRE N° 19430/DEF/DCMAT/SDA/RM/RD modifiant la circulaire n° 34646/DCMAT/EA/1 du 5 septembre 1972 (BOC/G, p. 1041) relative à l'exploitation, par les organismes du matériel, des procès-verbaux et rapports de pertes, destructions, détériorations, déficits ou excédents de matériels — `CIRC-9807`
+- Epreuve professionnelle de l'option Travaux forestiers du CAPA : instructions complémentaires sur les épreuves terminales ponctuelles et la mise en uvre du contrôle certificatif en cours de formation — `CIRC-8620`
+- Versements financiers de l'Etat aux collectivités locales — `CIRC-21669`
+- Circulaire relative à la mise en œuvre de la journée d'appel de préparation à la défense par la gendarmerie — `CIRC-26184`
+- Décision du 03/06/02 relative à l’organisation de la programmation et la mise en œuvre de l’activité de recherche soutenue par le ministère de l’écologie et du développement durable — `CIRC-28560`
+- Situation des agents publics ayant conclu un pacte civil de solidarité (PACS) — `CIRC-25743`
+- CIRCULAIRE DGS/SD2C/2002/329 du 4 juin 2002 relative a l-agrement des etablissements preparant au certificat de capacite d-ambulancier, a leurs conditions de fonctionnement ainsi qu-a la determination du nombre de places ouvertes a l-examen — `CIRC-18553`
+- CIRCULAIRE DHOS/F1/2002/328 du 4 juin 2002 relative a l-enquete sur l-evaluation du forfait de retrocession dans le cadre du projet de decret relatif a la vente de medicaments au public par certains etablissements de sante — `CIRC-10154`
+- CIRCULAIRE N°DGS/SD2C/2002/329 du 4 juin 2002 relat ive à l’agrément des établissements préparant au — `CIRC-2983`
+- Dotations et participations de l'Etat — `CIRC-20019`
+- Interventions des collectivits territoriales, de certains tablissements publics et du FNADT dans les actions prvues au Plan de Dveloppement Rural National - Enveloppes de droits engager 2002 — `CIRC-14334`
+- Interventions des collectivités territoriales, de certains établissements publics et du FNADT dans les actions prévues au Plan de Développement Rural National - Enveloppes de droits à engager 2002 — `CIRC-12253`
+- La présente note précise les modalités de mise en uvre des tests rapides de dépistage de l'ESB sur les bovins suspects clinique de cette maladie. Elle modifie le plan de surveillance clinique mis en place en 1990 — `CIRC-8180`
+- Application VIR — `CIRC-9825`
+- Cette circulaire prcise les conditions de recevabilit des demandes d'aides ... l'installation relatives au jeune agriculteur et ... son exploitation, la procdure d'instruction des demandes d'aides, la nature des aides accordes et le cont — `CIRC-21458`
+- Informations relatives aux délibérations fiscales à prendre par les collectivités locales en 2002 pour application différée — `CIRC-7028`
+- Lutte contre les incivilités et la violence dans le sport — `CIRC-25745`
+- Règles de TVA applicables à la transmission de biens entre collectivités locales et EPCI à l'occasion de transferts de compétence liés à l'intercommunalité — `CIRC-16085`
+- procédure simplifiée de tenue du livre de police erratum — `CIRC-18435`
+- CIRCULAIRE N° 768/DEF/DCCM/PERS/MIL relative à la préparation par correspondance au concours interne de recrutement d'officiers du corps technique et administratif de la marine, cycle 2002-2003 — `CIRC-9436`
+- INSTRUCTION N° 683/DEF/EMAT/PRH/DS - N° 24908/DEF/EAALAT/EM relative à la formation individuelle de spécialité des officiers de carrière ou sous contrat du domaine de spécialité « aéromobilité » — `CIRC-13321`
+- Les porteurs de projets collectifs peuvent bénéficier d'une subvention, en fonction de divers critères — `CIRC-18860`
+- MATERIELS DE GUERRE, ARMES ET MUNITIONS ET MATERIELS ASSIMILES — `CIRC-14250`
+- Circulaire DGS/SD 7 A nA? 2002-335 du 7 juin 2002 relative ? la campagne 2002 de contr?Zle sanitaire de la qualit?? des eaux de baignade — `CIRC-3963`
+- Instruction DGAC/SFACT n° 02-0206 du 7 juin 2002 relative à l’aménagement des conditions de supervision des examinateurs de vol avion (FE(A)) — `CIRC-28044`
+- La pr??sente circulaire compl?ste la circulaire du 23 avril 2002. Elle pr??cise les proc??dures d'instruction des demandes de financement et les modalit??s de calcul de l'assiette de l'aide — `CIRC-4378`
+- CIRCULAIRE N° 4600/DEF/DCSEA/SDA/1/403/DEF/DCSEA/SDE/2/MAINT/SOUT relative aux procédures à appliquer à la comptabilité des matériels non consommables « A » du service des essences des armées — `CIRC-11427`
+- Sécurité des transports de fonds. Réservation d'emplacements de stationnement sur la voie publique des véhicules de transports de fonds — `CIRC-12567`
+- Nouvelles modalités de financement des collectivités locales : les titres de créances négociables (T.C.N.) — `CIRC-17716`
+- fruits et légumes frais en l’état, préparés, tranchés ou parés : étiquetage, présentation et règles d'hygiène — `CIRC-1270`
+- CIRCULAIRE N° 42381/DEF/SGA/DFP/GPC/2/3 relative à l'organisation de concours pour le recrutement d'infirmières et d'infirmiers des services médicaux des administrations de l'État, au titre de l'année 2002 — `CIRC-21198`
+- Pensions et indemnités annuelles concédées aux nationaux de certains états — `CIRC-7041`
+- CIRCULAIRE N° 423437/DEF/SGA/DFP/GPC/2/1 relative à l'examen professionnel pour l'accès au grade d'attaché principal d'administration centrale de 2e classe du ministère de la défense et des anciens combattants, au titre de l'année 2002 — `CIRC-8604`
+- INSTRUCTION N° 1694/DEF/DCSSA/AAF/GF relative à la contribution de l'État à l'alimentation du personnel militaire à solde mensuelle relevant du budget du service de santé des armées — `CIRC-9771`
+- La présente note a pour objet de définir le plan de lutte contre la peste porcine classique chez les sangliers sauvages de Moselle et de Meurthe-et-Moselle — `CIRC-9105`
+- Service d'élimination des déchets ménagers : - échéance du régime transitoire - nouveau régime dérogatoire — `CIRC-7478`
+- CIRCULAIRE DHOS/O1/DGS/SD6D/2002/350 du 14 juin 2002 relative a l-organisation et a la prise en charge des interruptions volontaires de grossesses (IVG) dans les etablissements de sante publics et prives en periode estivale — `CIRC-3406`
+- CIRCULAIRE N° 423890/DEF/SGA/DFP/GPC/2/1 relative à l'organisation de l'examen professionnel pour l'accès au grade de chef de service administratif de 2e classe des services déconcentrés du ministère de la défense et des anciens combattants au titre de l'année 2002 — `CIRC-21578`
+- CIRCULAIRE N° 886/DEF/DCCAT/ABF/RD/5 modifiant la circulaire n° 564/DEF/DCCAT/AG/S/5 du 10 mars 1994 (BOC, p. 1202) relative au remboursement des frais de conditionnement des bagages des militaires de l'armée de terre affectés outre-mer — `CIRC-20191`
+- La présente note de service a pour objet de prendre en compte les dispositions de la loi de modernisation sociale — `CIRC-14791`
+- Mise en œuvre du plan pour l'éducation artistique et l'action culturelle : chartes départementales de développement de la pratique vocale et chorale — `CIRC-25905`
+- Programme des options cinéma-audiovisuel et théâtre des CPGE littéraires — `CIRC-25695`
+- doctrine sur le service du « verre d'eau ordinaire » dans les cafés — `CIRC-25538`
+- la présente circulaire précise les conditions de mise en uvre de la redistribution des quantités de référence pour les producteurs livrant en laiterie dans les départements au titre de la campagne 2002/2003 — `CIRC-18611`
+- Application du seuil de 23 000 euros en matière de subvention — `CIRC-10176`
+- CIRCULAIRE N° 1140/DEF/DPMM/2/E relative aux admissions au cours d'opérateur commando, aux stages de certificats commandos et à la gestion du personnel titulaire des certificats de commando — `CIRC-11791`
+- Circulaire du 17/06/02 relative aux installations de type "déchetteries" dont les clients seraient des producteurs "non ménages" — `CIRC-28759`
+- Circulaire du 17/06/02 relative à l’article 9 de l’arrêté ministériel du 9 septembre 1997 relatif aux décharges existantes et aux nouvelles installations de stockage de déchets ménagers et assimilés. Arrêt du Conseil d’Etat du 5 avril 2002 — `CIRC-28346`
+- INSTRUCTION N° 1139/DEF/DPMM/2/E relative à l'organisation de la spécialité de fusilier marin — `CIRC-20537`
+- Circulaire relative à l'application du décret n° 2002-543 du 18 avril 2002 relatif à certaines procédures de reconnaissance des maladies professionnelles — `CIRC-2393`
+- INSTRUCTION N° 1473/DEF/DCMAA/ED/P relative à l'organisation et au fonctionnement de l'informatique du service du matériel de l'armée de l'air — `CIRC-8452`
+- CIRCULAIRE DHOS/E4/2002/356 du 19 juin 2002 relative a l-application dans les etablissements de sante du plan VIGIPIRATE et des consignes face a la decouverte de plis ou colis contenant des substances suspectes — `CIRC-18726`
+- CIRCULAIRE FP/4 N° 2025 et 2/B N° 2257du ministère de la fonction publique et de la réforme de l'État et du ministère de l'économie des finances et de l'industrie relative aux prestations d'action sociale pour 2002, réglementation et taux — `CIRC-21498`
+- INSTRUCTION N° 179/DEF/CCC/SP modifiant l'instruction n° 275/DEF/CCC/SP - DCSSA/AST/VET du 20 novembre 1995 (BOC, 1996, p. 961) relative à l'agrément délivré par les commissariats et à l'homologation vétérinaire interarmées délivrée par le service de santé des armées, aux fournisseurs de denrées alimentaires destinées aux organismes de restauration ressortissant au ministère de la défense — `CIRC-14712`
+- Prestations d'action sociale pour 2002. Réglementation et taux. Tableau des taux 2002 en annexe — `CIRC-3010`
+- CIRCULAIRE DHOS/P2/2002/363 du 21 juin 2002 completant la circulaire DGS/2C/DHOS/P2 (475 du 03 octobre 2001) relative aux etudes conduisant au diplome d-Etat d-infirmier — `CIRC-15026`
+- Circulaire du 24/06/02 relative aux Installations classées- Conditions de la délivrance de l’agrément nécessaire à la mise en œuvre d’organismes génétiquement modifiés (OGM) en milieu confiné — `CIRC-28338`
+- Proc??dure sp??ciale a?? exportation densembles industriels — `CIRC-4459`
+- La pr??sente note de service a pour objet de d??crire les modalit??s d'indemnisation des piscicultures sous arr??t?? portant d??claration d'infection (APDI) — `CIRC-3587`
+- NOTE DINFORMATION N°DGS/SD5C/SD6A/2002/366 du 25 juin 2002 relative à la notification des cas dinfection par le VIH et le VHB — `CIRC-12953`
+- CIRCULAIRE N° 6/C/02-1661 -301884 /DEF/DFP/PER/3 modifiant la circulaire n° 6/C/96-8911-302894/DEF/DFP/PERS/3 du 20 novembre 1996 (BOC, p. 4828) concernant l'application de l'article 3 des décrets n° 96-394 du 7 mai 1996 et n° 96-433 du 17 mai 1996 relatifs au régime des pensions des ouvriers de l'État employés dans les services ou établissements de ministère de la défense, de la société nationale des poudres et explosifs (SNPE) et de la société nationale Giat industries — `CIRC-11713`
+- La présente note précise les modalités de mise en uvre de l'épidémiosurveillance active de l'E.S.B. sur l'ensemble des bovins de plus de 24 mois morts ou euthanasiés (bovins à risque) entre le 1er juillet 2002 et le 30 juin 2003 — `CIRC-20050`
+- Épreuve de littérature du baccalauréat, série littéraire, à compter de la session 2003 — `CIRC-1814`
+- CIRCULAIRE N°DSS/2C/2002/369 du 27 juin 2002 relative aux modifications apportées par la loi de financement de la sécurité sociale pour 2002 (n°2001-1246 du 21 décembre 2001) au dispositif de cessation anticipée d'activité des travailleurs de l'amiante — `CIRC-7403`
+- Circulaire du 27/06/02 relative aux usines d'incinération d'ordures ménagères non conformes — `CIRC-28699`
+- Circulaire du 27/06/02 relative à l'échéance du 1er juillet 2002 sur les déchets — `CIRC-28834`
+- Épreuve de sciences de l'ingénieur au baccalauréat général, série S, à compter de la session 2003 — `CIRC-2796`
+- CIRCULAIRE N° 462/DEF/EMM/PL/ORA relative à la carte d'identité, personnel militaire (à jour de son 1 er modificatif du 12 juillet 2002) — `CIRC-18736`
+- INSTRUCTION N° 198/DEF/DCCM/ADM/UNITES modifiant l'instruction n° 1500/DEF/CMa/1 du 9 décembre 1982 (BOC, p. 5370) relative aux coopératives d'unité — `CIRC-4798`
+- Circulaire relative à l'application de l’article 27 de la loi n° 91-73 du 18 janvier 1991 prévoyant la prise en compte de la N.B.I. pour le calcul de la pension de retraite des fonctionnaires de l’État, des magistrats et des militaires — `CIRC-2395`
+- INSTRUCTION N° 1160/DEF/DPMAT/EG modifiant l'instruction n° 1220/DEF/PMAT/EG/B du 7 juillet 2000 (BOC, p. 3319) relative aux officiers sous contrat de l'armée de terre — `CIRC-12809`
+- INSTRUCTION N° 30550/DEF/DCCAT/ORH/PM relative à la gestion et l'emploi des maîtres ouvriers des armées de terre et de l'air — `CIRC-12443`
+- Plafond de paiement en numéraire des impôts — `CIRC-15510`
+- CIRCULAIRE N° 386/DEF/EMM/OPL/STN relative à la mise en service d'ensembles de désincarcération destinés aux bâtiments de surface porte-aéronefs. Tableau d'allocation — `CIRC-16293`
+- CIRCULAIRE N° 426304/DEF/SGA/DFP/GPC/2/3 relative à l'organisation d'un concours sur titres pour le recrutement de techniciens paramédicaux civils du service de santé des armées au titre de l'année 2002 — `CIRC-14029`
+- Cette note de service précise les subventions équivalentes pour ces prêts de durée inférieure à 7 ans et pour les différés d'amortissement de 4, 5 et 6 ans — `CIRC-19015`
+- INSTRUCTION N° 5693/DEF/SGA/DSN/LOG/BECM modifiant l'instruction n° 6300/DEF/SGA/DSN/LOG/BECM du 25 juin 2001 (BOC, p. 3773) relative à la gestion et à la comptabilité des matériels ressortissant à la direction du service national — `CIRC-21673`
+- Modalités dapplication du régime dimportation des fruits et légumes frais. Mécanisme des prix dentrée. Modificatif n°1 — `CIRC-20707`
+- Obligations déclaratives des entrepositaires agréés. Date de dépôt de la déclaration récapitulative mensuelle — `CIRC-8230`
+- Épreuves d'arts plastiques, de cinéma et d’audiovisuel, d'histoire des arts. de musique, de théâtre, des baccalauréats général et technologique - session 2003 — `CIRC-1816`
+- CIRCULAIRE N° 379/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 264/DEF/DCCM/LOG/HCP du 6 juin 2001 (BOC, p. 3679) relative aux allocations en effets spéciaux des bâtiments de surface, des sous-marins et des formations de l'aéronautique navale — `CIRC-12546`
+- CIRCULAIRE N° 566/DEF/DPMM/SICM/EQUIP modifiant la circulaire n° 541/DEF/DPMM/SICM/EQUIP (BOC, p. 5234) relative au recrutement de musiciens de la flotte — `CIRC-14045`
+- Circulaire DPPR/SDPD/BPGS/LB n° 000870 du 04/07/02 relative aux installations de stockage de déchets ménagers et assimilés — `CIRC-28884`
+- La pr??sente note de service pr??sente les nouvelles dispositions relatives ? l'indemnisation ou ? la compensation du travail normal de nuit — `CIRC-5971`
+- Simplification de la procédure administrative applicable aux legs en faveur de l'Etat, des départements, des communes et de leurs établissements et des associations, fondations et congrégations et au contrôle des actes de disposition des associations ou fondations reconnues d'utilité publique — `CIRC-14844`
+- CIRCULAIRE N° 484/DEF/EMM/PL/ORA relative à la couverture juridique des activités sportives — `CIRC-6845`
+- La circulaire présente les taux-plafonds communautaires pour toutes les aides publiques aux investissements dans les exploitations agricoles, applicables en particulier pour les prêts bonifiés — `CIRC-8068`
+- Pour connaître la situation épidémiologique au regard de l'influenza aviaire sur le territoire national (sous-types H1, H4, H5, H6, H7 et H9),réalistion d'une enquête sérologique pour les poules, dindes et canards dans les zones à forte densité d'élevage — `CIRC-20609`
+- CIRCULAIRE DHOS/P1/P2/2002/383 du 8 juillet 2002 relative a la mise en oeuvre du decret (2002-777 du 2 mai 2002) portant modification de certaines dispositions relatives a la nouvelle bonification indiciaire et portant attribution de la nouvelle bonification indiciaire a certains personnels de la fonction publique hospitaliere — `CIRC-5019`
+- CIRCULAIRE N° 486/DEF/EMM/PL/ORA relative aux modalités de délégation de l'exercice du pouvoir disciplinaire dans la marine nationale — `CIRC-19833`
+- Vadémécum sur la protection des mineurs — `CIRC-3120`
+- INSTRUCTION N° 204/DEF/DCCM/ADM/UNITES modifiant l'instruction n° 20/DEF/DCCM/ADM/UNITES du 12 octobre 1999 (BOC, p. 4887) relative à l'administration et à la comptabilité du matériel en service dans les unités de la marine — `CIRC-20247`
+- CIRCULAIRE N° 1169/DEF/PMAT/EG/B relative à l'utilisation de l'état de renseignements (imprimé n° 314/18) — `CIRC-5915`
+- Comptes financiers des établissements publics nationaux à caractère administratif, à caractère scientifique et technologique et à caractère scientifique, culturel et professionnel — `CIRC-13531`
+- La présente note de service a pour objet de préciser les attributions géographiques des différents coordonnateurs aquacoles — `CIRC-6517`
+- Circulaire DGAS/1 A n° 2002-388 du 11 juillet 2002 relative à la participation financière des personnes accueillies dans les centres d'hébergement et de réinsertion sociale à leurs frais d'hébergement et d'entretien — `CIRC-1080`
+- CIRCULAIRE N° 251/DEF/DCCM/LOG/COMB/NP modifiant la circulaire n° 345/DEF/DCCM/LOG/COMB du 29 octobre 1999 (BOC, p. 4939) relative à l'approvisionnement des dispersants et aux contrôles périodiques de leur qualité — `CIRC-14223`
+- INSTRUCTION N° 200/DEF/DCSSA/OL relative au patrimoine de tradition des formations du service de santé des armées — `CIRC-17462`
+- CIRCULAIRE N° 428501/DEF/SGA/DFP/GPC/BAC/CJ relative à l'organisation de la sélection des candidats externes recrutés sans concours (échelle 2) en application du décret n° 2002-121 du 31 janvier 2002 dans certains corps de fonctionnaires de catégorie C du ministère de la défense — `CIRC-17386`
+- INSTRUCTION du Premier ministre relative à la recherche et à la répression de la pollution par les navires, engins flottants et plates-formes — `CIRC-6246`
+- Instruction du 15 juillet 2002 portant adaptation à certaines collectivités d'outre-mer de l'instruction relative à la lutte contre la pollution du milieu marin (documentation nationale POLMAR) — `CIRC-26707`
+- Instruction du 15 juillet 2002 relative à la recherche et à la répression de la pollution par les navires, engins flottants et plates-formes — `CIRC-26652`
+- Administrations financières - Intégration automatique quotidienne du registre 622 des recettes des douanes — `CIRC-20334`
+- CIRCULAIRE DHOS/F1/2002/406 du 16 juillet 2002 relative a l-enquete portant sur la consommation, le prix d-achat et la structure des medicaments a l-hopital — `CIRC-10394`
+- La pr??sente instruction reprend la circulaire 2002-7017 et donne les montants ? l'hectare applicables en 2002 — `CIRC-5151`
+- Recouvrement des pr??ts allou??s par le fonds de solidarit?? pour le logement — `CIRC-4417`
+- CIRCULAIRE N° 37030/DEF/GEND/RH/RF/CE relative aux modalités d'organisation en 2003 du concours d'admission au cours de formation initiale de l'école des officiers de la gendarmerie nationale ouvert aux sous-officiers de carrière de la gendarmerie titulaires du diplôme de qualification supérieure de la gendarmerie — `CIRC-13930`
+- Circulaire du Ministère de l'intérieur, de la sécurité intérieure et des libertés locales, NOR : INTX0205744C ; du 17 juillet 2002 relative aux dispositifs territoriaux de sécurité et de coopération pour la prévention et la lutte contre la délinquance — `CIRC-2874`
+- Règlement du cautionnement n° CIA 200. Mise à jour n° 1 — `CIRC-6683`
+- VOYAGEURS INTRACOMMUNAUTAIRES (comptoirs de vente, transports aériens et maritimes et livraisons dans l'enceinte du terminal français du tunnel sous la Manche)REGIMES DE LA DETENTION, DES LIVRAISONS ET DES VENTES AUX VOYAGEURS (ventes toutes taxes compprises à l'occasion des déplacements intracommunautaires) AVENANT — `CIRC-11131`
+- CIRCULAIRE N° 429282/DEF/SGA/DFP/GPC/2/3 relative à l'organisation de l'examen professionnel pour l'accès au grade d'infirmière en chef ou infirmier en chef du ministère de la défense au titre de l'année 2002 — `CIRC-9327`
+- Les pôles de recouvrement contentieux — `CIRC-16170`
+- Lettre circulaire n°2002-163, en date du 18 juillet 2002 : exonération applicable en zones franches urbaines - article 145 de la loi de finances pour 2002 — `CIRC-2784`
+- Réglementation budgétaire, financière et comptable des établissements publics nationaux à caractère industriel et commercial. Tome I - Organisation administrative et environnement juridique — `CIRC-15945`
+- CIRCULAIRE N° 302115/DEF/SGA/DFP/PER relative aux modalités d'application du régime des astreintes pour le personnel civil titulaire, non titulaire et ouvrier de l'État du ministère de la défense — `CIRC-14662`
+- CIRCULAIRE N° 416/DEF/DCCM/SD/LOG/HCP relative aux allocations de vêtements et équipements spéciaux de la gendarmerie maritime — `CIRC-17481`
+- CIRCULAIRE N° 9866/DEF/CAB/SDBC/DECO/A/1 fixant les conditions de proposition en 2002 pour la Légion d'honneur, l'ordre national du Mérite et la médaille militaire du personnel de l'armée active (tableaux de concours et décrets 2003) — `CIRC-20164`
+- Paiement des cartes grises des collectivités et établissements publics locaux — `CIRC-20551`
+- circulaire concernant la mise en oeuvre de la procédure d'urgence dans le cadre de l'apprentissage et la résiliation du contrat d'apprentissage — `CIRC-1893`
+- circulaire concernant la mise en oeuvre de la procédure d'urgence dans le cadre de l'apprentissage et la résiliation du contrat d'apprentissage — `CIRC-1902`
+- INSTRUCTION NA?A 506/DEF/EMM/PL/ORA portant sur l'organisation relative au fonds artistique de la marine — `CIRC-6046`
+- INSTRUCTION N° 302158/DEF/SGA/DFP/PER/5 modifiant l'instruction n° 303430/DEF/SGA/DFP/PER/5 du 20 novembre 2001 (BOC, 2002, p. 36) relative à la vérification des installations électriques au titre de la protection des travailleurs des organismes du ministère de la défense — `CIRC-17494`
+- Recouvrement contentieux. Tome I - Procédures civiles et fiscales d'exécution : Titre 2 - L'avis à tiers détenteur — `CIRC-14176`
+- Circulaire n° 2002-48 du 23 juillet 2002 relative à l'assujettissement des jardineries à la taxe locale d'équipement et taxes assimilées — `CIRC-27519`
+- Circulaire du 24 juillet 2002 relative à la mise en œuvre du décret n° 2002-2002 du 13 février 2002 modifiant ou créant les rubriques 2.5.0, 2.5.2, 2.5.4 et 2.5.5 de la nomenclature « loi sur l’eau » et des trois arrêtés de prescriptions générales pour les opérations soumises à déclaration au titre de ces rubriques — `CIRC-27184`
+- CIRCULAIRE DHOS/P2/422 du 25 juillet 2002 relative a l-exercice d-une activite paramedicale pour les ressortissants suisses a la suite de l-accord sur la libre circulation entre la Communaute europeenne et la Confederation suisse — `CIRC-7748`
+- CIRCULAIRE N° 302200/DEF/DFP relative aux horaires variables — `CIRC-8434`
+- Circulaire n° 2002-49 du 25 juillet 2002 relative aux modalités d'intervention des agences pour la mise en valeur des espaces urbains de la zone des Cinquante-Pas-Géométriques des départements de la Guadeloupe et de la Martinique — `CIRC-27165`
+- Diffusion de la circulaire de la direction générale des collectivités locales n° NOR/LBL/B/02/10002/C DU 13-6-2002 — `CIRC-17911`
+- CIRCULAIRE du 26 juillet 2002 portant diffusion de la version V1.1 de l'application informatique dattente (SATURNAT) pour faciliter la mise en uvre des mesures d'urgence contre le saturnisme — `CIRC-21133`
+- La présente note de service a pour objet la synthèse des actions menées en 2001 au sein de la filière piscicole — `CIRC-8662`
+- CIRCULAIRE N° 3450/DEF/DCCAT/LOG/REG relative à la gestion des procédures d'élimination des matériels dans les organismes du commissariat de l'armée de terre — `CIRC-6363`
+- Circulaire du 29/07/02 relative à l'utilisation de pneumatiques usagés pour des travaux publics ou le comblement de parcelles — `CIRC-28838`
+- Conditions d'attribution du fonds de compensation pour la taxe sur la valeur ajoutée — `CIRC-17873`
+- Délivrance de la carte nationale d'identité — `CIRC-8847`
+- Circulaire DERF/SDAGER/C n° 2002-3012 DEPSE/SDEA/C 2002-7035 du 31/07/02 relative à la mise en œuvre du dispositif d’indemnité compensatoire de couverture des sols — `CIRC-28211`
+- Circulaire no 2002-51 du 31 juillet 2002 relative à l’agrément, à titre expérimental, et aux conditions d’emploi de la glissière de sécurité mixte métal bois Solo-Bois S4.4 — `CIRC-27884`
+- INSTRUCTION N° 849/DEF/CGA/IS/IT relative aux modalités pratiques d'expression des demandes de dérogation à la durée légale du travail effectif des ouvriers de la défense et d'envoi des comptes rendus de décisions de dépassement prises sous le signe de l'urgence par les autorités habilitées — `CIRC-21764`
+- Modalit??s de mise en A?uvre de l'attribution de l'indemnit?? compensatoire de couverture des sols pendant les p??riodes pr??sentant des risques de lessivage des nitrates (ICCS) aux agriculteurs — `CIRC-5760`
+- Réforme de la protection sociale des agents publics civils de l'Etat affectés en Nouvelle-Calédonie (hors ministère de la défense) — `CIRC-2175`
+- Autorisations d'absence de droit et facultatives — `CIRC-1821`
+- Circulaire DGS/DE/DERF n° 2002-438 du 02/08/02 relative aux modalités de mise en œuvre de plans de gestion en vue de la restauration de la qualité des eaux brutes superficielles destinées à la consommation humaine — `CIRC-28370`
+- Circulaire DGS/DE/DERF n° 2002-438 du 2 août 2002 relative aux modalités de mise en oeuvre de plans de gestion en vue de la restauration de la qualité des eaux brutes superficielles destinées à la consommation humaine — `CIRC-11629`
+- Classes à horaires aménagés musicales dans les écoles élémentaires et les collèges — `CIRC-25812`
+- Indemnisation des personnels non titulaires privés d'emploi — `CIRC-7227`
+- La circulaire a pour objet de prciser les modalits d'laboration, de validation aux chelons local et national et de suivi des plans de gestion qui doivent tre dfinis lorsque la qualit des eaux brutes superficielles utilises pour la consommation hu — `CIRC-12154`
+- Obligations de service des veilleurs de nuit et des conducteurs d'automobile exerçant dans les établissements d'enseignement et de formation et services relevant des ministres chargés de l'éducation nationale et de l'enseignement supérieur — `CIRC-1819`
+- Organisation des itinéraires de découverte et questions de responsabilité — `CIRC-1817`
+- Service des infirmier(e)s des établissements publics d'enseignement et de formation relevant du MEN comportant un internat.Service des infirmier(e)s des établissements publics d'enseignement et de formation relevant du MEN comportant un internat — `CIRC-26481`
+- White spirit et pétrole lampant utilisés comme combustible de chauffage — `CIRC-10319`
+- Circulaire du 05/08/02 relative aux déchets provenant d’installations nucléaires de base (INB) Rubrique 2799 de la nomenclature des installations classées — `CIRC-28789`
+- Circulaire du 05/08/02 relative aux déchets provenant d’installations nucléaires de base (INB). Rubrique 2799 de la nomenclature des installations classées — `CIRC-28628`
+- Action sociale des administrations — `CIRC-21730`
+- Instruction budgétaire et comptable applicable aux offices publics d'habitations à loyer modéré et aux offices publics d'aménagement et de construction soumis aux règles de la Comptabilité publique — `CIRC-4226`
+- Circulaire du 08/08/02 relative à l’exportation de cendres volantes issues de l’incinération de déchets ménagers — `CIRC-28220`
+- CIRCULAIRE N° 548/DEF/EMM/PL/EMC relative à l'envoi en mission dans leur future affectation du personnel militaire de la marine — `CIRC-11310`
+- Circulaire du 12/08/02 relative à l'élaboration des plans de protection de l’atmosphère — `CIRC-28305`
+- Modalités dapplication du régime relatif à lapplication des droits additionnels à limportation dans le secteur des fruits et légumes frais. Volume de déclenchement des droits additionnels à limportation pour certains fruits et légumes - carton modificatif — `CIRC-10102`
+- Engrais minéraux à base de nitrate d'ammonium et à forte teneur en azote : nouvel arrêté rendant obligatoire le test de détonabilité — `CIRC-2599`
+- Modalit??s dapplication du r??gime relatif ? lapplication des droits additionnels ? limportation dans le secteur des fruits et l??gumes frais. Volumes de d??clenchement des droits additionnels ? limportation de certains fruits et l??gumes. Carton modificatif — `CIRC-5542`
+- CIRCULAIRE DHOS/OPRC/2002/454 du 14 aout 2002 relative au programme de soutien a certains laboratoires effectuant des examens d-oncogenetique moleculaire constitutionnelle — `CIRC-18853`
+- La présente note de service décrit les nouvelles modalités de surveillance de la tremblante chez les ovins et caprins dans les élevages soumis à des mesures de police sanitaire relatives à cette EST — `CIRC-9120`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-15523`
+- La présente circulaire a pour objet de supprimer et remplacer les dispositions figurant sous le point 5 de la circulaire précitée du 22 août 1980 — `CIRC-15905`
+- INSTRUCTION N° 1107/DEF/EMAA/BORH/RH relative à la formation et à la délivrance des certificats et brevets au personnel infirmier de l'armée de l'air — `CIRC-21549`
+- INSTRUCTION N° 1520/DEF/DPMAA/SDPO/BDO/GO/EMS modifiant l'instruction n° 900/DEF/DPMAA/BDO/GO/EMS du 21 décembre 1999 (BOC, 2000, p. 771) portant organisation du cycle de qualification des officiers de l'armée de l'air dans le cadre de l'enseignement militaire supérieur du 1er degré — `CIRC-6717`
+- Circulaire du 23 août 2002 relative à la création et au fonctionnement des syndicats mixtes de transport prévus par l'article 30-1 de la loi d'orientation des transports intérieurs — `CIRC-26792`
+- Dotation g??n??rale de d??centralisation (DGD) : compensation des accroissements de charges r??sultant de la souscription de contrats destin??s ? garantir les communes et leurs groupements contre les risques contentieux li??s ? la d??livrance des autorisations d'utilisation du sol - exercice 2002 — `CIRC-5778`
+- Délivrance des formulaires E 121 aux ayants cause des pensionnés — `CIRC-14006`
+- Agrément des groupements sportifs. Mise en oeuvre des dispositions contenues dans le décret n°2002-488 du 9 avril 2002 pris pour l'application de l'article 8 de la loi n°84-610 du 16 juillet 1984 modifiée et relatif à l'agrément des groupements sportifs (JORF du 11 avril 2002, page 6415) — `CIRC-25749`
+- Répartition du concours particulier créé au sein de la dotation générale de décentralisation au titre de l'établissement et de la mise en oeuvre des documents d'urbanisme - exercice 2002 — `CIRC-13294`
+- CIRCULAIRE NA?A 2542/DEF/DGA/INSP/IPE de mise en application de l'accord de standardisation nA? 4440 relatif au A\< manuel OTAN sur les principes de s??curit?? applicables au stockage des munitions et explosifs militaires, AASTP-1 A\> — `CIRC-3898`
+- INSTRUCTION N° 302412/DEF/SGA/DFP/PER/3 modifiant l'instruction n° 302437/DEF/SGA/DFP/PER/3 du 14 septembre 2000 (BOC, 2002, p. 7125) du ministère de la défense et du ministère de l'économie, des finances et de l'industrie relative à l'attribution des primes de sujétions susceptibles d'être allouées à certains ouvriers de l'État — `CIRC-6455`
+- CIRCULAIRE NA?A 435826/DEF/SGA/DFP/GPC/2/2 relative ? l'organisation d'un concours r??serv?? pour l'acc?ss au corps des techniciens sup??rieurs d'??tudes et de fabrications du minist?sre de la d??fense au tire de l'ann??e 2002 — `CIRC-4062`
+- CIRCULAIRE NA?A 435827/DEF/SGA/DFP/GPC/2/3 relative ? l'organisation d'un concours r??serv?? pour l'acc?ss au corps des techniciens param??dicaux civils du service de sant?? des arm??es au titre de l'ann??e 2002 — `CIRC-5199`
+- CIRCULAIRE N° 435821/DEF/SGA/DFP/GPC/2/1 relative à l'organisation du concours réservé pour l'accès au corps des attachés d'administration centrale du ministère de la défense au titre de l'année 2002 — `CIRC-8842`
+- CIRCULAIRE N° 435822/DEF/SGA/DFP/GPC/2/1 relative à l'organisation du concours réservé pour l'accès au corps administratif supérieur des services déconcentrés du ministère de la défense au titre de l'année 2002 — `CIRC-16904`
+- CIRCULAIRE N° 435823/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un concours réservé pour l'accès au corps des adjoints administratif du ministère de la défense au titre de l'année 2002 — `CIRC-5910`
+- CIRCULAIRE N° 435824/DEF/SGA/DFP/GPC/2/2 relative à l'organisation du concours réservé pour l'accès au corps des ingénieurs d'études et de fabrications du ministère de la défense au titre de l'année 2002 — `CIRC-8974`
+- CIRCULAIRE N° 435825/DEF/SGA/DFP/GPC/2/2 relative à l'organisation d'un concours réservé pour l'accès au corps des ouvriers professionnels des administrations de l'État du ministère de la défense au titre de l'année 2002 — `CIRC-7324`
+- CIRCULAIRE N° 435828/DEF/SGA/DFP/GPC/2/1 relative à l'organisation du concours réservé pour l'accès au corps des secrétaires administratifs du ministère de la défense au titre de l'année 2002 — `CIRC-18988`
+- Instruction n° 02000699 du 29 août 2002 SFACT/P relative aux modalités d’obtention de l’habilitation au vol de nuit — `CIRC-28099`
+- INSTRUCTION N° 11668/DEF/CAB/SDBC/DECO/A/1/A/3 modifiant l'instruction n° 310/EMA/ORG/1 du 22 janvier 1965 (BOC/SC, p. 136) pour l'application des articles R. 20 et R. 139 du décret n° 62-1472 du 28 novembre 1962 portant code de la Légion d'honneur et de la médaille militaire — `CIRC-11730`
+- Programmes des enseignements généraux pour les certificats d’aptitude professionnelle — `CIRC-1822`
+- Circulaire DGS/SD 7/DPPR n° 2002-472 du 02/09/02 relative au changement de nom de la société commercialisant le procédé « Occigerm' » pour la désinfection des déchets d'activités de soins à risques infectieux et assimilés — `CIRC-28256`
+- Circulaire DGS/SD7/DPPR n° 2002-472 du 2 septembre 2002 relative au changement de nom de la société commercialisant le procédé « Occigerm' » pour la désinfection des déchets d'activités de soins à risques infectieux et assimilés — `CIRC-20966`
+- Immatriculation au registre du commerce des groupements forestiers antérieurs au 1er janvier 1978 — `CIRC-9684`
+- Réglementation budgétaire, financière et comptable des établissements publics nationaux à caractère industriel et commercial. Tome II - Tome budgétaire — `CIRC-9083`
+- Situation des directeurs de préfecture — `CIRC-16037`
+- Circulaire DGS/SD7 A n° 2002-473 du 03/09/02 relative à la stratégie d'échantillonnage du plomb hydrique — `CIRC-28153`
+- Circulaire DGS/SD7A n° 2002-473 du 3 septembre 2002 relative à la stratégie d'échantillonnage du plomb hydrique — `CIRC-20472`
+- Circulaire no 2002-56 du 4 septembre 2002 accordant l’homologation à diverses armatures de précontrainte (10e décision) — `CIRC-28048`
+- Circulaire no 2002-57 du 4 septembre 2002 relative à l’utilisation d’unités intermédiaires de précontrainte avec ancrages incomplets — `CIRC-27911`
+- INSTRUCTION NA?A 1048/DEF/EMAT/BPRH/EG/NO modifiant l'instruction nA? 506/DEF/EMAT/PRH/APP/RES du 25 mars 1999 relative aux volontaires de l'arm??e de terre — `CIRC-3839`
+- INSTRUCTION N° 4580/DEF/DCSSA/OL/ER modifiant l'instruction n° 2727/DEF/DCSSA/OL/ER du 24 septembre 1997 (BOC, p. 5045) relative au ravitaillement sanitaire du service courant destiné aux corps, aux unités, aux établissements et autres organismes des armées et du service de santé des armées — `CIRC-17371`
+- Virement émis par les trésoreries — `CIRC-11686`
+- CIRCULAIRE NA?A 18314/DEF/DCSSA/RH/ENS/2 relative aux inscriptions ? une formation aux premiers secours pour l'ann??e 2003 — `CIRC-4096`
+- Circulaire du 9 septembre 2002 relative au développement des réseaux publics de transport et de distribution d'électricité — `CIRC-26580`
+- Une décision du 1er mars 2001 a créé deux catégories d'agents non titulaires de niveau B et C, la deuxième et la troisième catégories — `CIRC-5934`
+- Concours particulier créé au sein de la dotation générale de décentralisation (D.G.D.) au titre des ports maritimes de commerce et de pêche. Exercice 2002 : taux de concours et instructions relatives à la liquidation des droits des départements — `CIRC-16646`
+- Etablissements publics sociaux et médico-sociaux — `CIRC-14418`
+- INSTRUCTION N° 529/DEF/DPMM/CPT/SICM/OFF modifiant l'instruction n° 364/DEF/DPMM/SICM/OFF du 30 mai 2002 (BOC, p. 4217) relative à la période probatoire préalable au recrutement sur titres au grade d'enseigne de vaisseau de 1re classe dans le corps des officiers de marine ou dans le corps des officiers spécialisés de la marine — `CIRC-8413`
+- La présente note précise les conséquences des différents congés et absences sur le régime de travail dans le cadre de l'aménagement et de la réduction du temps de travail (ARTT) — `CIRC-16930`
+- Nécessité de choisir d'une part des sièges réduisant les vibrations transmises par les machines mobiles et d'autre part les machines portatives les moins vibrantes parmi les machines neuves du marché — `CIRC-17730`
+- Obligation d'installation et d'utilisation de systèmes de retenues des conducteurs (ceintures de sécurité) sur les chariots élévateurs à mat et chargeurs télescopiques : application aux engins marqués CE et mise en conformité des matériels en service — `CIRC-12510`
+- Relations entre les postes comptables et les contribuables internautes — `CIRC-9291`
+- Informations complémentaires relatives au phénomène des rave-parties et free-parties — `CIRC-15338`
+- Actualisation annexe financière et bilan des recrutements liées à la procédure de recrutements dans la fonction publique de l'État — `CIRC-26294`
+- Circulaire DGS SD7 / DGCCRF n° 2002/486 du 16 septembre 2002 relative au guide technique du contrôle des installations de bronzage, réalisé par les organismes agréés — `CIRC-9337`
+- INSTRUCTION N° 580/DEF/EMM/PL/ORA relative à l'organisation du commandement en Atlantique et en Manche, mer du Nord — `CIRC-35152`
+- INSTRUCTION N° 585/DEF/EMM/PL/ORA relative à l'organisation du commandement en Méditerranée (à jour de son erratum du 4 octobre 2002) — `CIRC-7529`
+- Rétention du permis de conduire en cas d'alcoolémie ou de grand excès de vitesse — `CIRC-7320`
+- INSTRUCTION N° 47640/DEF/GEND/RH/RF/FORM relative à la formation de second niveau du personnel des corps de soutien technique et administratif de la gendarmerie nationale spécialité : « armurerie » — `CIRC-15345`
+- CIRCULAIRE N° 477/DEF/EMM/OPL/STN relative aux caméras dimagerie thermique pour intervention en ambiance enfumée — `CIRC-6990`
+- INSTRUCTION N° 19207/DEF/DCSSA/RH/ENS/2 modifiant l'instruction n° 340/DEF/DCSSA/RH/ENS/2 du 24 janvier 2001 (BOC, p. 1191) relative à la formation technique du personnel non officier des trois armées, du corps de soutien technique et administratif de la gendarmerie nationale et du service de santé des armées, en vue de l'obtention du diplôme d'État d'infirmier au centre préparant au diplôme d'État d'infirmier de l'école du personnel paramédical des armées — `CIRC-8701`
+- Information sur le harcèlement moral — `CIRC-2033`
+- Instruction du 20 septembre 2002 précisant certaines mesures techniques et organisationnelles relatives à la prévention des risques professionnels liés aux presses plieuses hydrauliques — `CIRC-1966`
+- Recouvrement des amendes et condamnations pécuniaires — `CIRC-20167`
+- CIRCULAIRE N° 505/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 344/DEF/DCCM/SD/LOG/HCP du 6 juin 2002 (BOC, p. 4246) relative à la nomenclature générale des imprimés, registres, manuels et documents en usage dans la marine — `CIRC-11605`
+- CIRCULAIRE N° 506/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 416/DEF/DCCM/SD/LOG/HCP du 19 juillet 2002 (BOC, p. 5906) relative aux allocations de vêtements et équipements spéciaux de la gendarmerie maritime — `CIRC-3764`
+- Obligations qui vous incombent et les pouvoirs spciaux dont vous disposez en matire d'identification des territoires prioritaires d'intervention pour la protection des forts contre les incendies et de dbroussaillement, conscutivement à la LOF — `CIRC-14851`
+- Recouvrement de l'impôt direct — `CIRC-20473`
+- Réglementation des capsules représentatives de droits. Scellés pour compteurs mécaniques, électromécaniques et électroniques des fabricants de capsules représentatives de droits — `CIRC-7163`
+- CIRCULAIRE DHOS/P1/2002/502 du 25 septembre 2002 relative aux allocations de fin de formation — `CIRC-12148`
+- CIRCULAIRE DHOS/P2/2002/503 du 25 septembre 2002 relative a la mise en oeuvre des decrets (2001-1374 du 31 decembre 2001) portant modification du statut particulier des personnels infirmiers de la fonction publique hospitaliere et (2001-1375 du 31 decembre 2001) portant statut particulier des cadres de sante de la fonction publique hospitaliere — `CIRC-10719`
+- Diffusion des règles applicables en matière de TVA intracommunautaire pour les acquisitions de biens et les prestations de service — `CIRC-4667`
+- INSTRUCTION N° 14341/DEF/DCCA/FIN/BGF modifiant l'instruction n° 12000/DEF/DCCA/FIN/BGF du 6 novembre 2001 (BOC, p. 5807) relative au fonctionnement financier du service du commissariat de l'air — `CIRC-7847`
+- la présente circulaire commente les dispositions du décret visé en référence, pour sa partie concernant les commissions régionales de la forêt et des produits forestiers, notamment leur composition et leurs modes de travail — `CIRC-12797`
+- La loi d'amnistie du 6 août 2002 — `CIRC-8350`
+- CIRCULAIRE N° 14006/DEF/COFAT/DEF/BFD/COORD relative à la formation de spécialité élémentaire des militaires du rang du domaine de spécialités combat des blindés — `CIRC-18817`
+- Circulaire du 01/10/02 relative au plan de prévention des inondations et à l'appel à projets — `CIRC-28831`
+- Circulaire du 01/10/02 relative à la création de services de prévision des crues — `CIRC-28706`
+- Circulaire relative à la création de services de prévention des crues — `CIRC-28623`
+- INSTRUCTION N° 111/DEF/DPMM/SPAHMM modifiant l'instruction n° 139/DEF/DPMM/PA du 15 décembre 1998 (BOC, 1999, p. 474) relative aux examens pratiqués par le service de psychologie appliquée de la marine — `CIRC-10209`
+- Circulaire du 03/10/02 relative à la mise en œuvre du décret n° 2002-540 du 18 avril 2002 relatif à la classification des déchets — `CIRC-28479`
+- Application du décret n° 2001-1225 du 20 décembre 2001 portant création d'une prime spécifique d'installation et du décret n° 2001-1226 du 20 décembre 2001 portant création d'une indemnité particulière de sujétion et d'installation. (2 tableaux et 2 annexes) — `CIRC-26345`
+- CIRCULAIRE FP/7 NA?A 2032 - 2/D-02-3802 du ministre de la fonction publique, de la r??forme de l'??tat et de l'am??nagement du territoire et du ministre de l'??conomie, des finances et de l'industrie relative ? l'application du d??cret nA? 2001-1225 du 20 d??cembre 2001 (BOC, 2003, p. 652) portant cr??ation d'une prime sp??cifique d'installation et du d??cret nA? 2001-1226 du 20 d??cembre 2001 (BOC, 2003, p. 654) portant cr??ation d'une indemnit?? particuli?sre de suj??tion et d'installation — `CIRC-3734`
+- INSTRUCTION N° 3278/DEF/DPMM/2/RA modifiant l'instruction n° 40/DEF/DPMM/2/A du 11 avril 2002 relative à l'attribution du diplôme de qualification supérieure aux majors et aux officiers mariniers — `CIRC-18572`
+- INSTRUCTION N° 20280/DEF/DCSSA/RH/ENS/2 relative à l'attribution des brevets élémentaire et supérieur de secrétaire du service de santé des armées — `CIRC-17809`
+- INSTRUCTION N° 627/DEF/EMM/PL/ORA relative aux attributions et fonctionnement du conseil permanent de la sécurité nautique de la marine — `CIRC-11634`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-19162`
+- INSTRUCTION N° 201675 bis/DEF/DFP/FM/2 modifiant l'instruction n° 200415/DEF/DFR/FM/2 du 13 mars 1987 (BOC, p. 1387) relative aux modalités d'attribution de la majoration de l'indemnité pour charges militaires — `CIRC-18937`
+- reconduction de la procédure en faveur des producteurs mixtes, au titre de la campagne 2002/2003 (lait) — `CIRC-18326`
+- Circulaire du 09/10/02 relative aux Installations classées (arrêtés ministériels relatifs à l’incinération de déchets, émissions de dioxines et de métaux des incinérateurs) — `CIRC-28369`
+- Comptes financiers des établissements culturels et d'enseignement français à l'étranger — `CIRC-17689`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-3876`
+- Vaccination contre la maladie de Newcastle — `CIRC-6293`
+- CIRCULAIRE N° 01/DEF/SGA/DSPRS/BEG relative à l'attribution de secours occasionnels aux anciens combattants et aux agents et à leurs ayants cause qui ont rendu des services à la défense — `CIRC-21016`
+- CIRCULAIRE N° 53700/DEF/GEND/RH/RF/CE relative aux modalités d'organisation en 2003 du concours d'admission au cours de formation initiale de l'école des officiers de la gendarmerie nationale ouvert aux titulaires d'un diplôme de fin de 2 e cycle de l'enseignement supérieur — `CIRC-20534`
+- INSTRUCTION N° 3355/DEF/DPMM/2/RA modifiant l'instruction n° 81/DEF/DPMM/2/A du 11 avril 2002 relative aux modalités d'admission dans les corps des majors des équipages de la flotte et majors des ports — `CIRC-10300`
+- INSTRUCTION N° 549/DEF/DPMM/FORM relative à l'organisation et au fonctionnement du centre d'instruction naval de Brest — `CIRC-15602`
+- Circulaire relative à l'indemnité forfaitaire représentative de sujétions et de travaux supplémentaires — `CIRC-3339`
+- Conditions d'inscription des étudiants étrangers dans les établissements d'enseignement supérieur — `CIRC-1824`
+- Dispositions relatives à l'indemnisation des astreintes — `CIRC-18396`
+- INSTRUCTION N° 1276/DEF/EMAT/PRH/DS fixant les conditions de candidatures et les modalités pratiques d'organisation et de déroulement des concours, stages et examens en vue du recrutement des chefs de musique militaire, des chefs de musique des armées et des sous-chefs de musique — `CIRC-3728`
+- Réforme de la procédure de versement des contributions sociales sur les revenus du patrimoine — `CIRC-7771`
+- White spirit et pétrole lampant utilisés comme combustible de chauffage. CARTON MODIFICATIF — `CIRC-6451`
+- CIRCULAIRE N° 1592/DEF/DCCAT/ABF/RD/1/2 relative aux modalités de paiement de la nouvelle bonification indiciaire au personnel militaire de l'armée de terre — `CIRC-15960`
+- Prévention de l'alcoolisme — `CIRC-3340`
+- CIRCULAIRE N° 21643/DEF/DCSSA/RH/PO relative à l'application des dispositions de l'article 33 du décret n° 74-515 du 17 mai 1974 (BOC, p. 1677) modifié, au titre de l'année 2003 — `CIRC-20468`
+- La pr??sente circulaire d??finit les conditions d'octroi et la proc??dure d'attribution d'une indemnit?? ? l'abandon total ou partiel de la production laiti?sre en application du d??cret en cours de parution — `CIRC-3524`
+- relative aux modalités d’élaboration et d’approbation des dossiers concernant les opérations d’améagement sur des autoroutes en service, complétant et modifiant la circulaire du 27 octobre 1987 et la directive du 27 octobre 1987 relatives à la construction et à l’aménagement des autoroutes concédées — `CIRC-26832`
+- CIRCULAIRE N° 177/DEF/DPMM/2/ASC relative à la liste des formations comportant des postes d'officiers mariniers à compétence sous-marine et à qualification « atomicien porte-avions nucléaire » — `CIRC-21734`
+- INSTRUCTION N° 1207/DEF/EMAT/OE/ORG/1/311 relative à l'organisation et aux missions de la direction locale du commissariat de l'armée de terre de Libreville (Gabon) — `CIRC-12008`
+- Le compte financier des établissements publics nationaux administratifs — `CIRC-15614`
+- CIRCULAIRE N° 506391/DEF/SGA/DFP/AS/IR relative au soutien social du personnel affecté au service militaire adapté — `CIRC-43509`
+- CIRCULAIRE N° 506391/DEF/SGA/DFP/AS/IR relative au soutien social du personnel affecté au service militaire adapté (à jour de son 1er modificatif) — `CIRC-35544`
+- Circulaire DGS/SD7A/2002/539 du 24 octobre 2002 relative au recensement des branchements publics en plomb dans les unités de distribution — `CIRC-13271`
+- La présente note de service précise, en prenant pour exemple le cas de la rhinotrachéite infectieuse bovine, les dispositions administratives et techniques à respecter lorsque des mesures de prophylaxie sont rendues obligatoires par arrêté préfectoral — `CIRC-8017`
+- CIRCULAIRE N°DSS/2C/2005/483 du 25 octobre 2005 relative au renouvellement des membres des commissions régionales de conciliation et d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales — `CIRC-10470`
+- INSTRUCTION N° 2161/DEF/DCMAA/ED/P modifiant l'instruction n° 1473/DEF/DCMAA/ED/P du 18 juin 2002 relative à l'organisation et au fonctionnement de l'informatique du service du matériel de l'armée de l'air — `CIRC-6837`
+- INSTRUCTION N° 2164/DEF/EMA/OL/4 relative à l'identification des munitions et de leurs emballages — `CIRC-21544`
+- Mise en œuvre d'une attestation de première éducation à la route dans les écoles maternelles et élémentaires — `CIRC-25877`
+- Préparation, mise en œuvre et validation sociale des attestations scolaires de sécurité routière — `CIRC-1827`
+- Archives de l'Education spécialisée — `CIRC-174`
+- CIRCULAIRE N° 444697/DEF/SGA/DFP/GPC/2/3 relative à l'organisation d'un examen professionnel pour l'accès au grade de technicien paramédical civil surveillant des services médicaux du service de santé des armées au titre de l'année 2002 — `CIRC-9390`
+- INSTRUCTION N° 1182/DEF/PMAT/EG/B relative aux changements de corps, d'arme, de service, de groupe de spécialités et de spécialité des militaires de carrière de l'armée de terre — `CIRC-16286`
+- INSTRUCTION N° 238179/DEF/DGA/DRH relative aux officiers sous contrat rattachés aux corps des ingénieurs des études et techniques d'armement et des officiers du corps technique et administratif de l'armement — `CIRC-7273`
+- INSTRUCTION N° 57190/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 41000/DEF/GEND/RH/RF/FORM du 17 août 2000 (BOC, p. 4079) relative à la formation complémentaire des gendarmes en unité. Certificat d'aptitude technique — `CIRC-12652`
+- INSTRUCTION N° 601/DEF/DPMM/SICM/OFF modifiant l'instruction n° 302/DEF/DPMM/SICM/OFF du 4 avril 2002 (BOC, p. 3105) relative au recrutement, à la sélection et à la gestion des volontaires aspirants de la marine nationale — `CIRC-15747`
+- Contrôle des conditions de paiement des pensions — `CIRC-16061`
+- Dispositions relatives à l'application du temps partiel annualisé au sein du ministère de l'agriculture — `CIRC-8502`
+- Grandes orientations qui permettront de construire les projets des établissements d'enseignement supérieur agricole, agroalimentaire et vétérinaire du ministère de l'agriculture — `CIRC-12557`
+- Instruction du 29 octobre 2002 fixant la liste des types d’avions en application de l’arrêté du 28 octobre 2002 (FCL4) — `CIRC-27854`
+- Instructions relatives aux CCF des épreuves E et F et diffusion de la grille d'aide à l'évaluation pour l'épreuve ET2 du BEPA — `CIRC-13803`
+- La présente note précise les modalités d'octroi de la 2ème fraction de la dotation pour les dossiers restés en instance et apporte quelques rectificatifs à la circulaire du 5 juin 2002 — `CIRC-8504`
+- CIRCULAIRE N° 1587/DEF/DCCM/PERS/MIL relative au concours ouvert en 2003 pour le recrutement d'officiers du corps technique et administratif de la marine — `CIRC-9321`
+- CIRCULAIRE N°DGS/SD6A/DGAS/DSS/2002/551 du 30 octobre 2002 relative aux appartements de coordination thérapeutique (ACT) — `CIRC-15735`
+- Appel à candidatures est destiné aux EPLEFPA qui souhaitent s'engager dans la mise en uvre d'une démarche de développement durable — `CIRC-21632`
+- La présente circulaire a pour objet de préciser les modalités de mise en uvre des opérations de brûlage dirigé et d'incinération au titre des travaux de prévention des incendies de forêt, consécutivement à la loi d'orientation sur la forêt — `CIRC-20818`
+- Mise en oeuvre des dispositions de l'article 11 de la loi du 13 juillet 1983 relatives à la protection fonctionnelle des agents publics — `CIRC-3341`
+- INSTRUCTION N° 2340/DEF/EMA/OL/2 N° 6391/DEF/DCSSA/OL/OERI modifiant l'instruction n° 946/DEF/EMA/OL/2 - 670/DEF/DCSSA/OL/OME/1 du 24 mai 1996 (BOC, p. 2425) relative aux directions interarmées du service de santé hors métropole — `CIRC-17879`
+- CIRCULAIRE N° 445514/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions de chef de projet, au titre de l'année 2003 — `CIRC-15236`
+- Dispositions d'ordre budgétaire et comptable — `CIRC-9244`
+- La présente note a pour objet de présenter le dispositif de formation organisé à l'attention des agents nouvellement chargés de la gestion des aides directes — `CIRC-6478`
+- Transport de corps avant mise en bière — `CIRC-19359`
+- CIRCULAIRE N° 445892/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions de programmeur du ministère de la défense au titre de l'année 2003 — `CIRC-17265`
+- Circulaire n° 2002-66 du 6 novembre 2002 relative à la revalorisation annuelle de la participation pour non-réalisation d’aires de stationnement (texte non paru au Journal officiel) — `CIRC-27208`
+- Secteur des fruits et légumes frais - Modalités dapplication des droits additionnels à limportation dans le secteur des fruits et légumes frais - volume de déclenchement des droits additionnels à limportation pour certains fruits et légumes - carton modificatif — `CIRC-9396`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-19811`
+- Dispositions portant réforme du droit pénal des mineurs et de certaines dispositions de droit pénal spécial résultant de la loi 2002-1138 du 09/02/2002 d'orientation et de programmation pour la justice — `CIRC-3216`
+- Faux-billet de 50 euros — `CIRC-16246`
+- Enquête sur les produits de la ruche (TP 842 DP) : avis de l’Agence française de sécurité sanitaire des aliments du 18 septembre 2002 concernant les résidus de tétracyclines et de streptomycine dans les miels — `CIRC-2198`
+- Instruction n° I-2002-03 du 8 novembre 2002 relative à l’appréciation des plafonds de ressources des propriétaires occupants ou assimilés bénéficiaires des aides de l’ANAH au titre de l’article R. 321-12 du CCH — `CIRC-27353`
+- Secteur des fruits et légumes frais - Modalités dapplication du régime relatif à lapplication des droits additionnels à limportation dans le secteur des fruits et légumes frais - volumes de déclenchement des droits additionnels à limportation pour certains fruits et légumes - carton modificatif — `CIRC-9146`
+- CIRCULAIRE N° 446678/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions de chef d'exploitation au titre de l'année 2003 — `CIRC-7249`
+- Dotations aux collectivités locales — `CIRC-14856`
+- Note n° 2002-21 du 14 novembre 2002 relative à la mise en œuvre du principe de l’écrêtement des aides publiques (art. R. 321-18 du CCH), exigence d’un plan de financement l’automatisation du chrono des circulaires (texte non paru au Journal officiel) — `CIRC-27105`
+- CIRCULAIRE N° 447211/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions d'analyste au titre de l'année 2003 — `CIRC-9895`
+- INSTRUCTION N° 794/DEF/DCCM/LOG/AF modifiant l'instruction n° 12/DEF/DCCM/LOG/AF du 12 juin 1996 (BOC, p. 2559) relative à la masse d'entretien du personnel et des dépenses diverses des unités et des organismes non admis au régime de la déconcentration financière — `CIRC-12747`
+- CIRCULAIRE N° 15535/DEF/CAB/SDBC/CPAG relative à l'application dans les armées et les formations rattachées de la loi n° 2002-1062 du 6 août 2002 portant amnistie (à jour de son erratum du 18 novembre 2002) — `CIRC-19515`
+- INSTRUCTION NA?A 595/DEF/DCCM/SD/LOG/HCP modifiant l'instruction nA? 475/DEF/DCCM/SD/LOG/HCP du 9 septembre 2002 (BOC, p. 6967) relative au r??gime d'habillement du personnel f??minin non officier engag?? ou de carri?sre — `CIRC-3467`
+- Recouvrement contentieux — `CIRC-18456`
+- INSTRUCTION N° 1402 /DEF/DCSSA/EPG/ECX relative aux dossiers médicaux — `CIRC-16761`
+- La circulaire présente les modalités d'agrément des GAEC partiels laitiers et de transfert de quantités de référence laitières, en application de l'article 10 bis du décret du 22 janvier 1996 modifié — `CIRC-15255`
+- CIRCULAIRE DGS/SD2C/2002/564 du 20 novembre 2002 relative aux programmes de physique-chimie et de biologie des concours d-acces en formation d-ergotherapeute, de technicien en analyses biomedicales, de manipulateur d-electroradiologie medicale, de masseur-kinesitherapeute, de pedicure-podologue, et de psychomotricien — `CIRC-11721`
+- CIRCULAIRE N° DGS/SD2C/2002/564 du 20 novembre 2002 relative aux programmes de physique-chimie et de — `CIRC-2982`
+- Le régime juridique des sociétés d'économie mixte locales (SEML) — `CIRC-13543`
+- Modalités d'accès à l'emploi de psychologue scolaire — `CIRC-1830`
+- Un accompagnement financier est prévu pour permettre aux établissements d'abattage de cette espèce de s'équiper de machines à classer — `CIRC-25886`
+- Accueil à titre exceptionnel au sein des chambres mortuaires du corps des personnes décédées en dehors des établissements de santé — `CIRC-17566`
+- Secrtariat gnral des services dconcentrs — `CIRC-6852`
+- CIRCULAIRE NA?A 1625/DEF/DCCM/PERS/MIL relative au concours ouvert en 2003 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 1re classe, de lieutenants de vaisseau et d'enseignes de vaisseau de 1re classe ou d'officiers des grades correspondants des diff??rents corps d'officiers de carri?sre de la marine et du corps des ing??nieurs des ??tudes et techniques d'armement — `CIRC-5705`
+- CIRCULAIRE NA?A 1627/DEF/DCCM/PERS/MIL relative au concours ouvert en 2003 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 2e classe, d'anciens ??l?sves issus de l'??cole polytechnique — `CIRC-6165`
+- CIRCULAIRE N° 1626/DEF/DCCM/PERS/MIL relative au concours ouvert en 2003 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 3e classe, d'officiers mariniers et de secrétaires administratifs de l'administration centrale ou des services extérieurs du ministère chargé des armées — `CIRC-14565`
+- Retenues opérées sur la paye des agents de l'Etat pour obtenir le reversement des rémunérations indûment versées selon la procédure de paiement sans ordonnancement préalable — `CIRC-10483`
+- Épreuves de danse des baccalauréats général et technologique à partir de la session 2003 — `CIRC-2798`
+- CIRCULAIRE DHOS/P2/DGS/2C/2002/570 du 25 novembre 2002 precisant les modalites d-organisation des epreuves de verification des connaissances des personnels aides operatoires et aides instrumentistes — `CIRC-14228`
+- Circulaire DGS/SD 7 A n° 2002-571 du 25 novembre 2002 relative aux modalités de vérification de la conformité sanitaire des matériaux constitutifs d'accessoires ou de sous-ensembles d'accessoires, constitués d'éléments organiques entrant au contact d'eau destinée à la consommation humaine — `CIRC-21397`
+- Listes des départements pouvant appliquer au minimum un rythme de contrôle annuel, biennal, triennal ou quadriennal de leurs cheptels officiellement indemnes de tuberculose bovine au cours de la campagne de prophylaxie 2002-2003 — `CIRC-21118`
+- Listes des départements soumis à un rythme annuel (Annexe 1), biennal ou triennal (Annexe 2) ou quinquennal (Annexe 3) de contrôle de leurs troupeaux officiellement indemnes de leucose bovine enzootique au cours de la campagne de prophylaxie 2002-2003 — `CIRC-6865`
+- Cette note modifie les annexes 2a, b et c de la note de service DGAL/SDSPA/N2002-8151 du 24 octobre 2002 relative ? l'enqu??te s??rologique influenza aviaire en 2002-2003 — `CIRC-5407`
+- R??glementation des transferts de droits ? prime dans les secteurs des viandes bovine, ovine et caprine — `CIRC-4550`
+- Réglementation des transferts de droits à prime dans les secteurs des viandes bovine, ovine et caprine — `CIRC-5882`
+- Fonds de concours — `CIRC-6202`
+- Instruction sur la sécurité des documents et la prévention des vols dans les services d'archives — `CIRC-175`
+- Fichier national des armes - projet AGRIPPA — `CIRC-17154`
+- Formulaire commun de demande de carte nationale d'identité et de transport — `CIRC-14957`
+- CIRCULAIRE N° 02/DEF/SGA/DSPRS/BEG relative à la procédure de conciliation devant les tribunaux départementaux des pensions — `CIRC-43621`
+- CIRCULAIRE N° 02/DEF/SGA/DSPRS/BEG relative à la procédure de conciliation devant les tribunaux départementaux des pensions — `CIRC-9393`
+- : La pr??sente note a pour objet de pr??senter le dispositif de formation organis?? ? l'attention des directeurs d??partementaux de l'agriculture et de la for??t ou des chefs de service d'??conomie agricole ou de l'environnement — `CIRC-6174`
+- CIRCULAIRE N° 64580/DEF/GEND/RH/RF/CE relative au concours d'admission sur épreuves dans le corps des officiers du corps technique et administratif de la gendarmerie nationale ouvert en 2003 aux sous-officiers de carrière ou sous contrat de la gendarmerie et aux aspirants et officiers sous contrat de la gendarmerie — `CIRC-21135`
+- Emprunt 4,50 % 1952 à capital garanti — `CIRC-12117`
+- L'Observatoire des missions et des métiers souhaite se doter d'un réseau de 15 chargés d'études internes — `CIRC-7457`
+- La présente note a pour objet de présenter le dispositif de formation organisé à l'attention des directeurs départementaux de l'agriculture et de la forêt ou des chefs de service d'économie agricole ou de l'environnement — `CIRC-12708`
+- Agrément des groupements sportifs — `CIRC-25751`
+- Circulaire relative aux travaux d'impression — `CIRC-26501`
+- INSTRUCTION N° 43032/DEF/DCMAT/SDA/RM/RD modifiant l'instruction n° 7601/DEF/DCMAT/SDA/RM/RD - DEF/DCSEA/SDE/2/MAINT/SOUT du 1er février 2000 (BOC, p. 1879) sur la comptabilité et la gestion des matériels ressortissant au matériel de l'armée de terre et au service des essences des armées détenus par les formations de l'armée de terre — `CIRC-6194`
+- INSTRUCTION N° 614/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 341/DEF/DCCM/SD/LOG/HCP du 6 juin 2002 (BOC, p. 4229) relative au régime d'habillement des volontaires dans les armées servant dans la marine nationale — `CIRC-15363`
+- Circulaire DGS/SD7A n° 2002/592 du 6 décembre 2002 concernant l'application de l'arrêté du 4 novembre 2002 relatif à l'évaluation du potentiel de dissolution du plomb dans l'eau pris en application de l'article 36 du décret n° 2001-1220 du 20 décembre 2001 relatif aux eaux destinées à la consommation humaine, à l'exclusion des eaux minérales naturelles — `CIRC-14001`
+- INSTRUCTION N° 329/DEF/DCCM/PERS/FORM relative à la formation du cycle d'enseignement supérieur du premier degré pour les officiers relevant de la direction centrale du commissariat de la marine — `CIRC-16294`
+- INSTRUCTION N° 3399/DEF/DCSSA/AAF/AAGDS modifiant l'instruction n° 400/DEF/DCSSA/AAF/AAGDS du 23 mars 1993 (BOC, p. 2487) fixant les règles administratives et financières d'accès aux soins du service de santé des armées — `CIRC-12352`
+- Décision DM – T/P n° 32327 du 09/12/02 relative au contrôle périodique des bouteilles à gaz de pétrole liquéfiés dites « cubes » de la société BUTAGAZ — `CIRC-28181`
+- Décision DM–T/P n° 32325 du 09/12/02 relative à l'exploitation de certains réservoirs de stockage de gaz de pétrole liquéfiés dits " Petit vrac " — `CIRC-28489`
+- INSTRUCTION N° 614514/DEF/SGA/DFP/DIR modifiant l'instruction n° 613968/DEF/SGA/DFP/DIR du 17 décembre 1999 (BOC, 2000, p. 635) relative à l'organisation des centres interarmées de reconversion — `CIRC-12758`
+- Circulaire n° 020001012 SFACT/P du 10 décembre 2002 relative aux vols solo effectués dans le cadre d’une formation réalisée par un organisme de formation étranger en vue de l’acquisition d’une licence étrangère conforme à l’OACI — `CIRC-28020`
+- Circulaire n°2002/595 du 10 décembre 2002 relative aux Maison-relais — `CIRC-1072`
+- Fonctionnement des commissions scientifiques régionales ou interrégionales compétentes en matière de conservation et de restauration des biens des musées de France — `CIRC-429`
+- INSTRUCTION N° 358/DEF/DPMM/2/ASC du 2 juillet 2002 relatice auclassement provisoire dans le personnel navigant de l'aéronautique navale de marins des équipages de la flotte — `CIRC-11707`
+- CIRCULAIRE N° 303365/DEF/SGA/DFP/PER/2 modifiant et complétant la circulaire n° 300354/DEF/DFR/PER/2 du 19 février 1991 relative au régime des indemnités compensatrice et différentielle attribuées à certains techniciens supérieurs d'études et de fabrications et à certains ingénieurs d'études et de fabrications du ministère de la défense — `CIRC-13501`
+- INSTRUCTION N° 703/DEF/DPMM/SICM/OFF modifiant l'instruction n° 168/DEF/DPMM/SICM/OFF du 1er février 2002 (BOC, p. 1295) relative aux concours d'admission à l'école militaire de la flotte, au titre du corps des officiers spécialisés de la marine — `CIRC-8455`
+- Intruction relative aux formalit??s applicables aux huiles min??rales dans le cadre du march?? unique — `CIRC-5857`
+- Amélioration de l'identification des virements dans le secteur public local — `CIRC-19449`
+- Circulaire n° 020001019/SFACT/PEA du 12 décembre 2002 relative aux examinateurs FE (A) et CRE(A) — `CIRC-28070`
+- Dispense de l'épreuve pratique d'évaluation des capacités expérimentales en sciences physiques et chimiques du baccalauréat scientifique — `CIRC-2800`
+- Accessibilité aux pratiques sportives pour les personnes handicapées — `CIRC-25753`
+- Politique pénale en matière de délinquance des mineurs — `CIRC-3214`
+- Circulaire n° 2002-74 du 16 décembre 2002 relative à l'actualisation annuelle de la taxe locale d'équipement et des taxes assimilées — `CIRC-27088`
+- Circulaire n° 2002-79 C-2002-01 du 16 décembre 2002 relative aux plafonds de ressources applicables en 2003 (texte non paru au Journal officiel) — `CIRC-27322`
+- Gestion prévisionnelle de l'emploi public — `CIRC-26286`
+- CIRCULAIRE N° 17550/DEF/COFAT/DEF/BFD/COORD relative à la formation de spécialité élémentaire des militaires du rang du domaine de spécialités aéromobilité — `CIRC-14799`
+- CIRCULAIRE N° FP/4/2042 - 2/B/02/4901 du ministère de la fonction publique, de la réforme de l'État et de l'aménagement du territoire et du ministère de l'économie, des finances et de l'industrie relative aux prestations d'action sociale, taux 2003 — `CIRC-15540`
+- INSTRUCTION N° 467/DEF/GEND/IGN/IASG/HSCT modifiant l'instruction n° 420/DEF/GEND/IT/HSCT du 7 juillet 1998 (BOC, p. 2839) relative à l'organisation générale et au fonctionnement de la prévention des accidents dans la gendarmerie — `CIRC-20186`
+- Modifie la note de service DGAL/SDSPA/N2002-8116 du 16 août 2002, et notamment ses annexes 3, 4 et 8 relatives aux prélèvements de sang réalisés dans le cadre des génotypages ovins prévus par la police sanitaire concernant la tremblante ovine — `CIRC-17457`
+- Orientations générales sur la politique globale de la vie scolaire — `CIRC-7840`
+- Plan comptable des sociétés de courses de chevaux — `CIRC-26306`
+- Application de l'article 20 de la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale, aux fonctionnaires détachés, dans une administration ou un organisme implanté sur le territoire d'un État étranger ou auprès d'un organisme internationale — `CIRC-3038`
+- Circulaire n° 2002-76 du 18 décembre 2002 modifiant la circulaire du 25 janvier 2001 relative à l'enseignement de la conduite des véhicules à moteur et de la sécurité routière — `CIRC-27025`
+- INSTRUCTION N° 2598/DEF/EMA/OL/4 modifiant l'instruction n° 2618/DEF/EMA/OL/4 du 13 décembre 2001 (BOC, 2002, p. 2918) relative aux procédures attachées à la démolition ou/et à la destruction des munitions par les entreprises extérieures au ministère de la défense implantées sur le territoire français — `CIRC-10601`
+- INSTRUCTION N° 5616/DEF/SGA/DAJ/CX/4 relative à la répartition des compétences en matière de règlement des dommages extracontractuels causés ou subis par les armées françaises à l'étranger — `CIRC-15271`
+- CIRCULAIRE du 19 décembre 2002 relative aux résultats de l'enquête nationale sur les intoxications par le monoxyde de carbone en France pour l'année 2001 — `CIRC-7532`
+- INSTRUCTION N° 2616/DEF/EMA/OL/2 modifiant l'instruction n° 2233/DEF/EMA/OL/2 du 8 décembre 1997 (BOC, 1998, p. 171) relative aux effectifs outre-mer et à l'étranger — `CIRC-20701`
+- La note de service complète le plan d'urgence — `CIRC-18620`
+- Mise à jour des nomenclatures comptables M1-M5-M7, M51 et M6 pour l'exercice budgétaire 2003 et diverses mesures de simplification — `CIRC-9003`
+- CIRCULAIRE N°DSS/2A/2002/639 du 20 décembre 2002 relative à l'appréciation de la part des ressources provenant des prestations familiales pour l'attribution de la protection complémentaire en matière de santé instituée par la couverture maladie universelle — `CIRC-7258`
+- Circulaire du 20/12/02 relative à la collecte des données concernant les stations d’épuration des agglomérations soumises à l’échéance du 31 décembre 2000 au titre de la directive du Conseil n° 91/271/CEE du 21 mai 1991 relative au traitement des eaux résiduaires urbaines — `CIRC-28750`
+- Circulaire n° 69000/DEF/GEND/RH/ETG relative aux chaînes de notation des militaires de la gendarmerie (à jour de son 14e modificatif) — `CIRC-30662`
+- Etablissement des statistiques du dispositif agriculteurs en difficulté en 2002 et des besoins en crédits pour 2003 — `CIRC-15472`
+- CIRCULAIRE DHOS/P2/F2/2002/622 du 22 decembre 2002 relative a la mise en oeuvre du decret (2002-782 du 3 mai 2002) relatif a l-avancement de grade dans certains corps de la fonction publique hospitaliere — `CIRC-10578`
+- Circulaire du 23/12/2002 relative au soutien financier apporté par l’Etat aux actions de développement économique des entreprises relevant du secteur de l’artisanat (DEVECO) — `CIRC-1503`
+- INSTRUCTION NA?A 2130/DEF/DPMAA/BEG modifiant l'instruction nA? 800/DEF/DPMAA/BEG/LEG du 19 d??cembre 1990 (BOC, p. 4846) relative ? l'attribution du dipl?Zme de qualification sup??rieure et de la prime de qualification aux sous-officiers de l'arm??e de l'air — `CIRC-4556`
+- Note du 23 décembre 2002 ayant pour objet le règlement technique intérieur ARTT des inspecteurs et délégués au permis de conduire et à la sécurité routière + notice technique — `CIRC-26930`
+- Organismes habilités à offrir leur garantie auprès des comptables publics — `CIRC-19329`
+- Programme national d\_incitation a la lecture et a l\_ecriture dans le cadre du plan de prevention et de lutte contre l\_illetrisme — `CIRC-20405`
+- CIRCULAIRE N° 453427/DEF/SGA/DFP/GPC/2/1 relative à l'organisation du concours interne pour le recrutement de conseillers techniques de service social du ministère de la défense au titre de l'année 2003 — `CIRC-18412`
+- CIRCULAIRE N°DHOS/ DGS n° 2002/626 du 24 décembre 2002 relative à la prise en charge dans les établissements de santé autorisés à exercer une activité daccueil et de traitement des urgences, de personnes victimes de ladministration à leur insu, de produits psychoactifs — `CIRC-19932`
+- La présente note de service vise à expliquer les modalités d'application de ces nouvelles dispositions — `CIRC-16557`
+- Restauration des biens des collections des musées de France : qualifications requises et habilitation des personnes appelées à assurer des opérations de restauration — `CIRC-431`
+- Caisse nationale de prévoyance de la fonction publique (PREFON) — `CIRC-15103`
+- Etablissements publics de santé — `CIRC-4193`
+- Offices publics d'habitations à loyer modéré et offices publics d'aménagement et de construction soumis aux règles de la Comptabilité publique — `CIRC-6923`
+- Protection des transports de fond et am??nagement des locaux desservis — `CIRC-5287`
+- Avenant à l'accord entre la direction des Archives de France et la Société généalogique de l'Utah — `CIRC-552`
+- Circulaire du 30/12/02 relative aux thèmes d’action nationale de l’inspection des installations classées pour l’année 2003 — `CIRC-28488`
+- INSTRUCTION N° 1187/DEF/DPMAT/EG modifiant l'instruction n° 1105/DEF/PMAT/EG/B du 6 avril 2000 relative aux modalités d'admission dans les corps de sous-officiers de carrière de l'armée de terre autres que ceux des majors — `CIRC-20352`
+- INSTRUCTION N° 25881/DEF/DCSSA/RH/ENS/2 relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-6295`
+- CIRCULAIRE DHOS/F1/DSS/CNAMTS/2002/638 du 31 decembre 2002 relative a la diffusion des donnees de l-enquete sur les prescriptions hospitalieres en 2000 et 2001 — `CIRC-11195`
+- Circulaire NOR:INTD0200219C du 31 décembre 2002 relative au système européen « Eurodac » - Mise en place du dispositif français de collecte et transmission des empreintes digitales des demandeurs d'asile politique — `CIRC-29184`
+- INSTRUCTION N° 70560/DEF/GEND/RH/ETG modifiant l'instruction n° 1600/P/DEF/GEND/P/ETG du 15 janvier 1993 (BOC, 1994, p. 675) relative à la notation des militaires d'active de la gendarmerie — `CIRC-13565`
+- Mise en A?uvre de la validation des acquis de l'exp??rience — `CIRC-4139`
+
+## 2003
+
+- Les modifications introduites concernent la participation financière de l'Etat aux visites de mortalité des bovins de plus de 24 mois ainsi qu'aux prélèvements en équarrissage réalisés par les vétérinaires sanitaires — `CIRC-11213`
+- Autorisation d'acquisition et de détention d'armes et de munitions pour la pratique du tir sportif — `CIRC-9116`
+- Circulaire DGS/SD5C/DHOS/E2 n° 2003-02 du 3 janvier 2003 relative aux modalités de signalement des infections nosocomiales dans les établissements de santé — `CIRC-12729`
+- Dotation générale de décentralisation (DGD) des départements pour 2003. Exercices 1999, 2000, 2001, 2002 et 2003 — `CIRC-20988`
+- Dotation générale de décentralisation (DGD) des régions pour 2003. Dotation de compensation aux régions des pertes de recettes fiscales pour 2003 — `CIRC-20042`
+- A compter du 1er janvier 2003, les modalités d'octroi du congé de fin d'activité sont modifiées dans les conditions fixées par la présente note de service — `CIRC-16781`
+- CIRCULAIRE N° 2/ALFAN/ADG relative à la remise en service et à la répartition de lappareil à circuit semi-fermé pour plongeur démineur « MIXGERS 78 mod. 1 » — `CIRC-12840`
+- CIRCULAIRE N° FP/4/2043 du ministère de la fonction publique, de la réforme de l'État et de l'aménagement du territoire relative aux conditions d'attribution du chèque-vacances aux agents actifs et fonctionnaires retraités de la fonction publique de l'État — `CIRC-16585`
+- Épreuves orales - obligatoire et de contrôle - de français, applicables à compter de la session 2003 des épreuves anticipées des baccalauréats général et technologique — `CIRC-1833`
+- Action sociale d'initiative académique (ASIA) en faveur des personnels. Situation des agents en fonction dans les services du ministère des sports — `CIRC-3121`
+- Conditions d'attribution des délais de route aux personnels des services pénitentiaires qui rejoignent leur nouvelle affectation, participent aux épreuves de concours ou d'examens ou se rendent en formation ou à des convocations de l'administration — `CIRC-3326`
+- Gestion administrative et comptable des congés de maladie — `CIRC-3325`
+- INSTRUCTION N° 102/DEF/EMM/PROG/PFLI relative à la qualité de lair comprimé pour appareils respiratoires isolants à circuit ouvert utilisés en milieu normobare — `CIRC-8850`
+- INSTRUCTION N° 1850/DEF/DCCAT/ABF/AF/1 relative au traitement en procédure automatisée de la comptabilité des deniers des corps de troupe et des bureaux des états-majors et services — `CIRC-7312`
+- La note précise les principaux les éléments nécessaires à l'élaboration du bilan annuel relatif à l'identification des animaux des espèces bovine, caprine, ovine et porcine — `CIRC-10299`
+- CIRCULAIRE N° 123/DEF/DCCM/PERS/MIL relative au concours ouvert en 2003 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 1re classe, de commissaires sous contrat — `CIRC-18507`
+- Circulaire du 10 janvier 2003 et annexes I et II relative au régime disciplinaire et aux modalités d’application du décret n° 2002-1259 du 9 octobre 2002 — `CIRC-27980`
+- PAC - secteur des fruits et légumes frais - modalités dapplication du régime relatif à lapplication des droits additionnels à limportation dans le secteur des fruits et légumes frais - volumes de déclenchement des droits additionnels à limportation pour certains fruits et légumes - carton modificatif — `CIRC-17077`
+- INSTRUCTION N° 11/DEF/DCCM/ADM/UNITES relative à la mise en oeuvre de procédures formalisées de contrôle interne de l'administration au sein des formations de la marine relevant des autorités de commandement (à jour de son erratum du 16 janvier 2003) — `CIRC-17950`
+- CIRCULAIRE N° 300068/DEF/DFP/PER/3 fixant les modalités de mise en uvre du suivi post-professionnel des ouvriers de l'État des agents contractuels ayant été exposés à un risque professionnel pendant l'exercice de leurs fonctions au ministère de la défense — `CIRC-10848`
+- CIRCULAIRE N° 717/DEF/DCSSA/RH/RA relative à l'établissement des travaux d'avancement aux différents grades des officiers de réserve du service de santé des armées soumis aux lois et règlements applicables aux officiers pour l'année 2003 — `CIRC-9524`
+- Formation à la mise en place de la PHAE destinée aux directeurs départementaux de l'agriculture et de la forêt ou à des chefs de service d'économie agricole ou de l'environnement — `CIRC-12687`
+- Le mesurage des huiles minérales en entrepôt fiscal de stockage — `CIRC-9839`
+- Procédure applicable à la notification d'autorisation d'organiser les courses et la prise de paris mutuels délivrée par le ministère de l'agriculture, de l'alimentation, de la pêche et des affaires rurales — `CIRC-7450`
+- CIRCULAIRE N°DSS/DACI/2003/25 du 15 janvier 2003 relative à la modification de l’article L380-3 du code de la sécurité sociale concernant la CMU, par l’article 18 de la loi (n°2002-1487 du 20 décembre 2002), loi de financement de la sécurité sociale pour 2003 — `CIRC-6687`
+- INSTRUCTION N° 2240/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 15270/DEF/GEND/RH/RF/FORM du 8 avril 2002 (BOC, p. 2826) relative à la formation du premier niveau du personnel des corps de soutien technique et administratif de la gendarmerie nationale spécialité « armurerie » — `CIRC-15754`
+- Jurisprudence du Conseil d'Etat en matière de responsabilité personnelle et pécuniaire des comptables publics — `CIRC-19345`
+- Mise en oeuvre des dispositions de l'article 102 de la loi du 27 février 2002 relative à la démocratie de proximité, concernant les aides des collectivités locales aux entreprises — `CIRC-16008`
+- Missions, horaires de travail et modalités d'organisation du service des infirmier(e)s exerçant dans les établissements relevant du ministère des sports — `CIRC-3123`
+- Circulaire DGS/SD7B/2003/31 du 17 janvier 2003 relative aux évaluations des risques pour la santé en matière de sites et sols pollués par des installations classées pour la protection de l'environnement — `CIRC-16397`
+- Conditions d'octroi de la prime à la brebis et à la chèvre pour la campagne 2003 — `CIRC-20519`
+- Harmonisation des comptabilités M4 avec la M14.Tables de transposition — `CIRC-6355`
+- Instruction A6-A7-P-R — `CIRC-16979`
+- CIRCULAIRE DHOS/F4/2003/34 du 20 janvier 2003, relative a l-ouverture a la concurrence du marche de l-electricite et aux consequences sur l-activite et les contrats d-approvisionnement des etablissements de sante — `CIRC-13181`
+- Circulaire relative à l'indemnité pour charges pénitentiaires — `CIRC-3316`
+- Procédures suspensives de paiement — `CIRC-15678`
+- Publicité des listes d'aptitude à la promotion interne dans les cadres d'emplois des administrateurs territoriaux, des conservateurs territoriaux du patrimoine et des conservateurs territoriaux de bibliothèque — `CIRC-15448`
+- Circulaire UHC/DU1/1 n° 2003-3 du 21 janvier 2003 relative à l’application de certaines dispositions d’urbanisme de la loi relative à la solidarité et au renouvellement urbains (texte non paru au Journal officiel) — `CIRC-27083`
+- Mise en œuvre de l'ARTT : récupération des congés non pris du fait de l'intervention de congés pour raisons de santé ou autres octroyés en application des articles 34 et 53 (4ème alinéa) de la loi no 84-16 du 11 janvier 1984 — `CIRC-1834`
+- Préretraite des chefs d'exploitation agricole pour 2003 — `CIRC-6638`
+- Automatisation des transferts comptables SIT de l'application CEP — `CIRC-13361`
+- Charte école ouverte — `CIRC-43584`
+- Ecole ouverte — `CIRC-25846`
+- INSTRUCTION N° 107/DEF/DPMM/3/CIT modifiant l'instruction n° 102/DEF/DPMM/3/CIT du 26 juin 2000 (BOC, p. 3139) relative à la journée d'appel de préparation à la défense — `CIRC-15693`
+- Rectificatif à la circulaire C 2003-01 n° 2003-8 du 24 janvier 2003 relative aux primes destinées à résorber la vacance (texte non paru au Journal officiel) — `CIRC-27104`
+- lLettre DHOS/M2 du 24 janvier 2003 relative aux gardes des internes — `CIRC-1842`
+- CIRCULAIRE N° 403507/DEF/SGA/DFP/GPC/2/2 relative à l'organisation du recrutement exceptionnel, sur titres, et du recrutement par concours, interne, sur épreuves, dans le corps des ingénieurs d'études et de fabrications du ministère de la défense, au titre de l'année 2003 — `CIRC-21748`
+- CIRCULAIRE N°DSS/DACI/2003/41 du 27 janvier 2003 relative au droit aux prestations familiales en faveur de certains membres du personnel des représentations diplomatiques et consulaires — `CIRC-21280`
+- INSTRUCTION N° 501/DEF/DCSEA/SDA/2/EEF relative à la formation des cadres en charge de la fonction carburant dans les armées — `CIRC-12389`
+- CIRCULAIRE D'ORIENTATION — `CIRC-14960`
+- Ctte circulaire vise ? r??duire le nombre de nuits d'astreinte hebdomadaire pour les infirmiers (es) qui sont log??s par n??cessit?? absolue de service — `CIRC-4674`
+- INSTRUCTION N° 163272/DEF/DGA/DRH modifiant l'instruction n° 219490/DEF/DGA/DRH du 18 avril 2002 (BOC, p. 2981) relative à la mobilité des ingénieurs, cadres technico-commerciaux et des techniciens de la délégation générale pour l'armement — `CIRC-12386`
+- Notification aux services des impôts de la liste des personnes bénéficiaires de l'allocation supplémentaire mentionnée aux articles L.815-2 ou L.815-3 du code de la sécurité sociale — `CIRC-9591`
+- Paiement par le CNASEA des aides au titre du règlement de développement rural (RDR) pour le volet FEOGA-Garantie, ainsi que certaines aides hors RDR — `CIRC-7036`
+- CIRCULAIRE N° 500569/DEF/SGA/DFP/AS/IR modifiant la circulaire n° 500369/DEF/DFP/AS/IR du 29 janvier 1999 relative à la participation de l'action sociale au paiement de la prime d'une police d'assurance « rente - survie » par les familles d'enfants (s) handicapé (s) — `CIRC-8281`
+- Concours particulier créé au sein de la dotation générale de décentralisation (DGD) au titre des ports maritimes départementaux de commerce et de pêche. Fixation du taux de concours pour l'année 2003 — `CIRC-14603`
+- Télégramme-circulaire NOR:INTD0300014C du 29 janvier 2003 relatif à la conduite à tenir à l'égard des étrangers dont le passeport est dépourvu de timbre à date d'entrée — `CIRC-29377`
+- Circulaire DGS/SD 7 A/DRT/CT 4 n° 2003-47 du 30 janvier 2003 relative aux risques d'incendie ou d'explosion lors du stockage et/ou de l'utilisation de produits de traitement des eaux de piscine — `CIRC-15633`
+- Circulaire DGS/SD7A-DRT/CT4 n° 2003-47 du 30 janvier 2003 relative aux risques d'incendie ou d'explosion lors du stockage et/ou de l'utilisation de produits de traitement des eaux de piscine — `CIRC-1970`
+- Saisine pour avis du Conseil d'Etat, lors de la négociation d'actes de l'Union européenne — `CIRC-1084`
+- Saisine pour avis du Conseil d’Etat, lors de la négociation d’actes de l’Union européenne — `CIRC-45594`
+- Modalités d'application du régime spécifique d'approvisionnement (RSA) financé par l'Union européenne dans le cadre du POSEIDOM — `CIRC-17532`
+- Circulaire DGS/3 C n° 2003-52 du 3 février 2003 relative à l'autorisation des activités de laboratoire des établissements de transfusion sanguine — `CIRC-14394`
+- CIRCULAIRE N° 175/DEF/EMM/OPL/STN relative à la mise en service de ventilateurs électriques antidéflagrants et de gaines de ventilation associées — `CIRC-10282`
+- CIRCULAIRE N° 500755/DEF/SGA/DFP/AS/IR relative aux prêts de l'action sociale (à jour de son 7e modificatif) — `CIRC-35546`
+- CIRCULAIRE N° 500756/DEF/SGA/DFP/AS/IR relative à l'aide liée à la reconnaissance d'une première affectation ou d'une nouvelle affectation (à jour de son 5e modificatif) — `CIRC-35547`
+- CIRCULAIRE N° 500757/DEF/SGA/DFP/AS/IR relative à l'allocation pour l'amélioration du cadre de vie en enceinte militaire (à jour de son 1er modificatif) — `CIRC-35548`
+- Formulaires de mathématiques autorisés aux épreuves des séries ES et S du baccalauréat général à compter de la session 2003 — `CIRC-1836`
+- La présente note :- Précise les règles applicables en matière d'absences liées aux activités mutualistes.- complète la note de service DGA/SDDPRS/N2002-1283 du 12 septembre 2002 relative à l'ARTT, aux congés et autorisations d'absence — `CIRC-14757`
+- Retraites du combattant — `CIRC-8713`
+- CIRCULAIRE N° 6216/DEF/DCSSF/SDT relative aux spécifications techniques de la marine relatives aux produits pétroliers éditées par le service de soutien de la flotte — `CIRC-6265`
+- INSTRUCTION N° 2305/DEF/DCSSA/RH/ENS/2/FORM modifiant l'instruction n° 2759/DEF/DCSSA/PERS/PNO/2 du 14 février 1991 (BOC, p. 622) relative à l'attribution des brevets élémentaire et supérieur de secrétaire d'administration du service de santé des armées — `CIRC-14208`
+- INSTRUCTION N° 84/DEF/EMAT/PREVENTION - N° 1329/DEF/DCG/EGP/BREG/PREV relative à l'habilitation des personnes intervenant sur les installations électriques et aux vérifications des installations électriques et des paratonnerres — `CIRC-5919`
+- Secret professionnel — `CIRC-12607`
+- CIRCULAIRE N° 405174/DEF/SGA/DFP/GPC/2 relative à l'organisation des concours réservés pour l'accès aux corps des ingénieurs d'études et de fabrication, des attachés d'administration centrale, administratif supérieur des services déconcentrés, des techniciens supérieurs d'études et de fabrications, des secrétaires administratifs, des adjoints administratifs du ministère de la défense au titre de l'année 2003 — `CIRC-13546`
+- Instruction n° I-2003-01 du 7 février 2003 relative au contrôle des conditions d’obtention des aides de l’Agence (texte non paru au Journal officiel) — `CIRC-27517`
+- Instruction n° I-2003-02 du 7 février 2003 relative aux opérations importantes de réhabilitation (texte non paru au Journal officiel) — `CIRC-27187`
+- CIRCULAIRE NA?A 294/DEF/DPMM/2/ASC modifiant la circulaire nA? 177/DEF/DPMM/2/ASC du 23 octobre 2002 relative ? la liste des formations comportant des postes d'officiers mariniers ? comp??tence sous-marine et ? qualification A\< atomicien porte-avions nucl??aire A\> — `CIRC-4414`
+- Circulaire DGS/SD5C/SD6A n° 2003-60 du 10 février 2003 relative à la mise en oeuvre du nouveau dispositif de notification anonymisée des maladies infectieuses à déclaration obligatoire — `CIRC-17725`
+- Amendes et condamnations pécuniaires — `CIRC-17598`
+- INSTRUCTION N° 230/DEF/DPMM/SICM/OFF modifiant l'instruction n° 311/DEF/DPMM/SICM/OFF du 11 avril 2002 relative aux concours d'admission en première année à l'école navale — `CIRC-6718`
+- La présente note de service a pour objet d'établir une synthèse de l'ensemble des données collectées par les quatre tableaux de la note de service citée en référence, relative aux actions menées dans la filière équine en 2001 — `CIRC-15647`
+- Fonds national de péréquation de la taxe professionnelle (première part de la seconde fraction, année 2003). Recensement des pertes de bases de la taxe professionnelle et des pertes de ressources de redevances des mines — `CIRC-21008`
+- Informations fiscales utiles à la préparation des budgets primitifs locaux pour 2003 — `CIRC-18162`
+- Proc??dure contradictoire — `CIRC-4851`
+- CIRCULAIRE NA?DGS/SD6D/2003/71 du 13 f??vrier 2003 relative ? la mise en A?uvre de lA?article 27 de la loi (nA? 2001-588 du 4 juillet 2001) relative ? lA?interruption volontaire de grossesse et ? la contraception. D??cret nA? 2002-779 (du 3 mai 2002) pris pour lA?application de lA?article L. 2123-2 du code de la sant?? publique et relatif ? lA???largissement du champ des m??thodes contraceptives — `CIRC-5343`
+- CIRCULAIRE N° 500972/DEF/SGA/DFP/AS/IR modifiant la circulaire n° 504440/DEF/DFP/AS/IR du 15 juillet 1998 relative à l'aide familiale et ménagère à domicile — `CIRC-19377`
+- Cette circulaire expose les conditions d'octroi du complément extensification pour les producteurs bénéficiaires de la PMTVA ou de la PSBM au titre de la campagne 2002 — `CIRC-5764`
+- INSTRUCTION N° 2747/DEF/DCSSA/RH/ENS/2/FORM modifiant l'instruction n° 25881/DEF/DCSSA/RH/ENS/2 du 30 décembre 2002 (BOC, 2003, p. 932) relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-12855`
+- Emploi de la langue française — `CIRC-1619`
+- Lettre-circulaire du 14/02/2003 relative à la réhabilitation de l’immobilier de loisirs (ORIL-VRT) — `CIRC-1677`
+- CIRCULAIRE DHOS/P1/2003/78 du 17 fevrier 2003 relative au conge de fin d'activite dans les etablissements mentionnes a l-article 2 de la loi 86-33 du (9 janvier 1986) portant dispositions st atutaires relatives a la fonction publique hospitaliere — `CIRC-5372`
+- Circulaire DGT n°2003/03 du 17 février 2003 relative à l'organisation d'élections complémentaires — `CIRC-1798`
+- Circulaire du 17/02/2003 relative au Fonds d’intervention pour les services, l’artisanat et le commerce — `CIRC-1516`
+- Dossier de validation à utiliser dans le cadre de la procédure d'obtention par la voie de la VAE — `CIRC-7632`
+- L'éducation à la sexualité dans les écoles, les collèges et les lycées — `CIRC-1837`
+- CIRCULAIRE DGAS/5B/DHOS/F2/2003/84 du 18 fevrier 2003 relative au financement des services geres en commun du siege social national de la Croix-Rouge Francaise — `CIRC-15728`
+- CIRCULAIRE N°DGAS/5B/DHOS/F2/2003/84 du 18 février 2003 relative au financement des services gérés en commun du siège social national de la Croix-Rouge Française — `CIRC-3374`
+- CIRCULAIRE N° 149/DEF/DCCM/SD/LOG/HCP relative aux prix de nomenclature 2003 des articles d'habillement, de couchage et de pavillonnerie destinés aux unités et les prix des travaux de galonnage pour officiers, officiers mariniers, quartiers-maîtres et matelots — `CIRC-6312`
+- INSTRUCTION N° 158/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 392/DEF/DCCM/SD/LOG/HCP du 11 juillet 2002 (BOC, p. 5438) relative au régime d'habillement du personnel masculin non officier engagé ou de carrière — `CIRC-21574`
+- INSTRUCTION N° 3166/DEF/DCSSA/RH/ENS/2/FORM modifiant l'instruction n° 20280/DEF/DCSSA/RH/ENS/2 du 7 octobre 2002 (BOC, p. 7256) relative à l'attribution des brevets élémentaire et supérieur de secrétaire du service de santé des armées — `CIRC-6166`
+- Instruction relative au recrutement des volontaires de la gendarmerie — `CIRC-26422`
+- Organismes habilités à offrir leur garantie auprès des comptables publics — `CIRC-17378`
+- R??partition du concours particulier cr???? au sein de la dotation g??n??rale de d??centralisation des d??partements en faveur de la lecture publique. Exercice 2003 — `CIRC-5253`
+- CIRCULAIRE N° 300413/DEF/DFP/PER/3 modifiant la circulaire n° 302661/DEF/DFP/PER/3 du 6 novembre 1995 (BOC, p. 5444) relative à l'attribution de congés pour la formation syndicale aux personnels civils de la défense — `CIRC-5492`
+- Procédure douanière de mise en recouvrement — `CIRC-17435`
+- Evaluation des risques et programme de prévention — `CIRC-25893`
+- Evaluation des risques et programme de prévention — `CIRC-9111`
+- Possibilité de créer un compte épargne temps — `CIRC-7506`
+- CIRCULAIRE DHOS/F4/DGCP/6B/2003/93 du 26 fevrier 2003 relative a l-instauration d-un tableau de bord financier des etablissements publics de sante — `CIRC-17426`
+- Circulaire DGEFP-DRT n° 2003/03 du 26 février 2003 relative à la mise en oeuvre de la loi n° 2003-6 du 3 janvier 2003 portant relance de la négociation collective en matière de licenciements économiques — `CIRC-2729`
+- INSTRUCTION N° 453/DEF/DCSSA/AAF/AAGDS modifiant l'instruction n° 400/DEF/DCSSA/AAF/AAGDS du 23 mars 1993 (BOC, p. 2487) fixant les règles administratives et financières d'accès aux soins du service de santé des armées — `CIRC-5960`
+- Nouvelles conditions de remboursement des frais de d??placement et de s??jour ainsi que d'indemnisation au b??n??fice de ces ??lus — `CIRC-4395`
+- Actualisation du cahier de l'infirmier(ère) — `CIRC-3221`
+- Dispositifs d'aide à l'installation de certains agents de l'Etat — `CIRC-1839`
+- Dépenses d'investissements de l'Etat cofinancées par les tiers - Procédure d'autorisations de programme préalables — `CIRC-15991`
+- INSTRUCTION N° 60/DEF/DPMM/1/RA relative à la notation des officiers de la marine — `CIRC-11770`
+- Utilisation d'un formulaire de mathématiques pendant l'enseignement et au moment des épreuves de mathématiques pour les BTS faisant l'objet des groupements A, B, C et D et hors groupements, à compter de la session 2003 — `CIRC-26403`
+- CIRCULAIRE DPM/DMI2/DHOS/P2/2003/101 du 3 mars 2003 relative a la delivrance des autorisations de sejour et de travail aux infirmieres ressortissants de pays hors EEE et titulaires d-un diplome etranger — `CIRC-9703`
+- CIRCULAIRE NA?A 3001/DEF/BOG/3 concernant le travail d'avancement aux grades d'officier g??n??ral en 2004 (arm??e de l'air) — `CIRC-5393`
+- CIRCULAIRE NA?A 3002/DEF/BOG/3 concernant le travail d'avancement aux grades d'officier g??n??ral en 2004 (d??l??gation g??n??rale pour l'armement) — `CIRC-5599`
+- CIRCULAIRE N° 2997/DEF/BOG/1 concernant le travail d'avancement aux grades d'officier général en 2004 (gendarmerie nationale) — `CIRC-8242`
+- CIRCULAIRE N° 2998/DEF/BOG/1 concernant le travail d'avancement aux grades d'officier général en 2004 (armée de terre) — `CIRC-12477`
+- CIRCULAIRE N° 3000/DEF/BOG/2 concernant le travail d'avancement aux grades d'officier général en 2004 (marine nationale) — `CIRC-13347`
+- Circulaire sur le suivi des commissions internationales de fleuves transfrontières — `CIRC-27293`
+- Cumul entre pensions de retraite — `CIRC-3512`
+- Directive 2002/25/CE de la Commission du 5 mars 2002 amendant la directive 98/18/CE du Conseil du 17 mars 1998, établissant des règles et normes de sécurité des navires à passagers - Application aux navires construits avant le 1er janvier 2003 — `CIRC-26686`
+- INSTRUCTION N° 1506/DEF/DCSEA/SDE/2/MAT/218 - DEF/DCSEA/SDA/1/BC relative à l'approvisionnement des matériels non immatriculés, destinés aux établissements du service des essences des armées et des matériels pétroliers non immatriculés destinés aux armées, directions et services — `CIRC-9054`
+- Notification d'une lettre dépersonnalisée — `CIRC-12892`
+- Procédures relatives aux acquisitions d'objets de collection ou de déclassement de tels objets dans le cadre de l'application de la loi n° 2002-5 et du décret n° 2002-628 pris pour l'application de ladite loi — `CIRC-434`
+- INSTRUCTION N° 1497/DEF/EMAT/BRI/REPREMIL/4 modifiant l'instruction n° 2600/DEF/EMAT/BRI/CRF/20 du 5 octobre 1995 (BOC, p. 4854) relative aux conditions d'admission et à la formation des stagiaires étrangers dans l'armée de terre — `CIRC-6395`
+- INSTRUCTION N° 1595/DEF/DCSEA/EG/ENV relative à l'organisation de la prévention environnementale au service des essences des armées — `CIRC-15340`
+- CIRCULAIRE du 7 mars 2003 relative aux actions de prévention et de protection des installations de distribution de lair dans les établissements recevant du public face à une contamination intentionnelle ou accidentelle de nature chimique ou biologique — `CIRC-11398`
+- Circulaire DGS/DGUHC/DDSC nA? 114 du 7 mars 2003 relative aux actions de pr??vention et de protection des installations de distribution de l'air dans les ??tablissements recevant du public face ? une contamination intentionnelle ou accidentelle de nature chimique ou biologique — `CIRC-5408`
+- Commission consultative des services publics locaux — `CIRC-5541`
+- Conditions d'octroi de la prime spéciale en faveur des producteurs de viande bovine dite — `CIRC-13880`
+- Plan d'urgence contre la fièvre aphteuse — `CIRC-20009`
+- Fixation des taux d'imposition des quatres taxes directes locales en 2003 — `CIRC-15086`
+- INSTRUCTION N° 1670/DEF/DCSEA/SDA/2/EEF/512/21 relative à la formation des ingénieurs militaires des essences — `CIRC-6316`
+- CIRCULAIRE N° 227/DEF/EMM/OPL/STN modifiant la circulaire n° 236/DEF/EMM/OPL/STN du 10 mai 1996 (BOC, p. 3019) relative aux plans d'armement en moyens de soutien portuaire et en batellerie des directions de port, commandements de la marine, bases et services à terre — `CIRC-14995`
+- Circulaire n° 2003-19 du 11 mars 2003 relative aux transports routiers de marchandises ; application du règlement (CE) n° 484/2002 du parlement européen et du Conseil du 1er mars 2002 instaurant une attestation de conducteur +rectificatif — `CIRC-26745`
+- Plan de Développement Rural National - Enveloppes de droits à engager 2003 — `CIRC-12710`
+- Plan de Développement Rural National - Enveloppes de droits à engager 2003 — `CIRC-20598`
+- CIRCULAIRE N° 149/DEF/DCCM/LOG/COMB relative au ravitaillement des bâtiments en combustibles de navigation en dehors des ports de Toulon, Brest, Cherbourg et Bayonne — `CIRC-9112`
+- Circulaire relative à la modification du régime de certaines positions statutaires des fonctionnaires de l'État — `CIRC-3060`
+- INSTRUCTION N° 58246/DEF/DGA/DRH modifiant l'instruction n° 238179/DEF/DGA/DRH du 28 octobre 2002 (BOC, p. 8378) relative aux officiers sous contrat rattachés aux corps des ingénieurs des études et techniques d'armement et des officiers du corps technique et administratif de l'armement — `CIRC-21066`
+- Agrément dun nouveau modèle de scellé spécial pour les expéditeurs agréés — `CIRC-7294`
+- CIRCULAIRE DHOS/P/2003/133 du 19 mars 2003 relative a la nouvelle codification de la messagerie 3615 HOSPIMOB — `CIRC-11880`
+- Instruction budgétaire et comptable applicable aux établissements publics sociaux et médico-sociaux — `CIRC-16967`
+- Simplification des formalités douanières applicables aux marchandises échangées directement entre la France métropolitaine et les départements doutre-mer — `CIRC-8906`
+- Circulaire UHC/DU 3/4 n° 2003-22 du 20 mars 2003 relative au modalités de classement des constructions pour déterminer l’assiette de la taxe locale d’équipement et des taxes assimilées (texte non paru au Journal officiel) — `CIRC-27437`
+- Compensations versées aux collectivités locales pour les exonérations relatives à la fiscalité locale décidées par l'Etat — `CIRC-10588`
+- Conditions d'octroi de la prime au maintien du troupeau de vaches allaitantes pour la campagne 2003 — `CIRC-7426`
+- Fonds départemental de péréquation de la taxe professionnelle (FDPTP). Prélevement sur les ressources de certains établissements publics de coopération intercommunale (EPCI) à taxe professionnelle unique — `CIRC-14293`
+- Généralisation du Tableau de Bord Financier des Etablissements Publics de Santé — `CIRC-20688`
+- INSTRUCTION N° 227/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 294/DEF/DCCM/SD/LOG/HCP du 3 mai 2002 (BOC, p. 3759) relative à l'habillement des volontaires aspirants de la marine nationale — `CIRC-12067`
+- CIRCULAIRE DHOS/P2/DREES/2003/143 du 21 mars 2003 relative a l-enregistrement des diplomes des psychologues au niveau departemental — `CIRC-10140`
+- Cadre contractuel entre des personnes morales, porteuses d'un projet en faveur de la préservation de l'environnement, et des agriculteurs volontaires pour adopter des modalités particulières d'installation et d'entretien de leur surface gelée — `CIRC-11821`
+- Cadre contractuel entre des personnes morales, porteuses d'un projet en faveur de la préservation de l'environnement, et des agriculteurs volontaires pour adopter des modalités particulières d'installation et d'entretien de leur surface gelée — `CIRC-7434`
+- CIRCULAIRE N° 6701-MD-04/DEF/DCSSF/SDT relative aux moteurs diesels MWM TBD 620 V 16, TBD 234 V 12, TBD 234 V 6, D 234 V 6 équipant les patrouilleurs de service public type Flamant. Règles d'entretien — `CIRC-21034`
+- Instructions relatives ? l'A?preuve ponctuelle terminale bases scientifiques (MP2).Cette note de service a pour objet de rectifier la note de service DGER/POFEGTP/N2001-2010 du 8 f??vrier 2001 — `CIRC-4222`
+- Note du 25 mars 2003 relative à l'organisation des activités des inspecteurs du permis de conduire et de la sécurité routière — `CIRC-26954`
+- circulaire relative à l'application en matière de chômage de l'accord du 21 juin 1999 entre la Communauté européenne et ses membres, d'une part, et la confédération Suisse, d'autre part, sur la libre circulation des personnes — `CIRC-3229`
+- CIRCULAIRE N° 11008/DEF/DPMAT/EG modifiant la circulaire n° 4186/DEF/PMAT/EG/B du 3 novembre 1992 (BOC, 1993, p. 165) relative à l'immatriculation et à l'affiliation à la sécurité sociale militaire de l'armée de terre — `CIRC-21307`
+- Circulaire DGAS/3 C/MEN/DES/MS/DS n 2003/149 du 26 mars 2003 relative ? l'organisation des transferts temporaires d'??tablissements pour enfants et adolescents handicap??s — `CIRC-4662`
+- Circulaire du 26/03/03 relative à l’indemnisation des commissaires enquêteurs et à la création du fonds d’indemnisation des commissaires enquêteurs géré par la Caisse des dépôts et consignations — `CIRC-28376`
+- Guide technique pour la réalisation et l'utilisation de scellés de sécurité pour les équipements des systèmes d'information — `CIRC-2012`
+- INSTRUCTION NA? 6720-MD-03/DEF/DCSSF/SDT relative ? la conduite et ? l'entretien courant des moteurs diesels — `CIRC-4841`
+- INSTRUCTION N° 239/DEF/DCCM/SD/LOG/HCP relative à la gestion des effets spéciaux destinés au personnel de la réserve opérationnelle de la marine nationale — `CIRC-14597`
+- R??gime fiscal du carburant utilis?? pour des essais dans l'industrie automobile et du carburant contenu dans les r??servoirs des v??hicules neufs — `CIRC-4449`
+- CIRCULAIRE NA?A 6905/DEF/CAB/SDBC/DECO/B relative aux propositions pour la m??daille militaire du personnel militaire non officier n'appartenant pas ? l'arm??e active (contingent 2004) — `CIRC-4902`
+- CIRCULAIRE N° 6904/DEF/CAB/SDBC/DECO/B/2 relative aux propositions pour la Légion d'honneur du personnel militaire n'appartenant pas à l'armée active (contingent 2004) — `CIRC-14913`
+- CIRCULAIRE N° 6906/DEF/CAB/SDBC/DECO/B/3 relative aux propositions pour l'ordre national du Mérite concernant le personnel militaire n'appartenant pas à l'armée active (contingent 2004) — `CIRC-10769`
+- Décision du 27/03/03 relative à la mise en œuvre d’un programme de recherche — `CIRC-28385`
+- Décision du 27/03/03 relative à la mise en œuvre d’un programme de recherche — `CIRC-28569`
+- INSTRUCTION N° 322/DEF/DPMM/SICM/OFF modifiant l'instruction n° 322/DEF/DPMM/SICM/OFF du 26 juin 2001 relative au recrutement, à la scolarité et à l'administration des élèves en formation à l'école navale allemande, destinés à être recrutés comme officier de carrière de la marine nationale française — `CIRC-14117`
+- Circulaire du 28/03/03 relative aux Installations classées. Pollution des sols. Surveillance des eaux souterraines. Mise en sécurité — `CIRC-28186`
+- Circulaire du 28/03/03 relative à l'exécution financière des jugements de juridictions administratives ou judiciaires portant condamnations de l'État — `CIRC-28277`
+- Commissions scientifiques régionales, interrégionales et nationale des collections des musées de France, compétentes en matière d'acquisition — `CIRC-555`
+- Evaluation des personnels de direction — `CIRC-1866`
+- INSTRUCTION N° 605/DEF/EMA/OL/4 relative à l'organisation du stationnement temporaire des vecteurs de transport routier chargés de munitions, en site aménagé — `CIRC-21627`
+- Mise en œuvre du programme des centres éducatifs fermés: cadre juridique, prise en charge éducative et politique pénale — `CIRC-1705`
+- Terrains destinés aux rassemblements de musique techno — `CIRC-13018`
+- CIRCULAIRE N° 30560/DEF/DCCA/LOG/BMSH relative aux cessions à titre onéreux des articles d'habillement et d'équipement, susceptibles d'être consenties aux parties prenantes individuelles — `CIRC-17303`
+- CIRCULAIRE N° 7055/DEF/DCSSF/SDT relative au suivi de lhuile de graissage O-156 des turbines à gaz navalisées de la marine nationale — `CIRC-17823`
+- CIRCULAIRE N° 7303-MD-05/DEF/DCSSF/SDT relative aux règles d'entretien applicables à la motopompe incendie portable type GN 500 GODIVA — `CIRC-21541`
+- Note du 31 mars 2003 ayant pour objet la déconcentration de la gestion du service des examens du permis de conduire — `CIRC-26980`
+- Circulaire du 01/04/03 relative aux installations classées - traitement des dossiers des élevages — `CIRC-28168`
+- Fraude en matière d'actes de l'état civil étrangers produits aux autorités françaises — `CIRC-43684`
+- Instructions complémentaires relatives à la formation en milieu professionnel, aux épreuves E1, E6 et E7 et diffusion des grilles d'aide à l'évaluation des épreuves E6 et E7 — `CIRC-15018`
+- CIRCULAIRE N°DGS/DHOS/DRT/DSS/2003/165 du 2 avril 2 003 relative aux recommandations de mise en — `CIRC-3000`
+- Circulaire DGS/SD 7 A n° 2003-166 du 2 avril 2003 relative à la définition des conditions d'ouverture des plages à la suite de la pollution du littoral atlantique par des produits pétroliers et aux mesures spécifiques à mettre en oeuvre durant la saison balnéaire 2003 — `CIRC-6338`
+- Circulaire DRT n° 07 du 2 avril 2003 concernant l'application de l'arrêté du 26 février 2003 aux circuits et installations de sécurité — `CIRC-1975`
+- INSTRUCTION N° 106/DEF/DPMM/SPAHMM modifiant l'instruction n° 139/DEF/DPMM/PA du 15 décembre 1998 (BOC, 1999, p. 474) relative aux examens pratiqués par le service de psychologie appliquée de la marine — `CIRC-16448`
+- La présente ciculaire organise la procédure de prise de décision concernant la distraction du régime forestier — `CIRC-7813`
+- INSTRUCTION N° 777/DEF/DCSSA/AAF/AAGDS modifiant l'instruction n° 1212/DEF/DCSSA/AAF/AAGDS du 20 avril 1995 relative à l'organisation et au fonctionnement des foyers des organismes de la logistique santé — `CIRC-18250`
+- CIRCULAIRE N° 413214/DEF/SGA/DFP/GPC/2/2 relative à l'organisation des épreuves de l'examen professionnel d'accès au grade d'inspecteur principal des transmissions de 2e classe du ministère de la défense, au titre de l'année 2003 — `CIRC-10067`
+- CIRCULAIRE N° 413215/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel pour l'accès au grade de délégué principal de 2 e classe des services déconcentrés du ministère de la défense au titre de l'année 2003 — `CIRC-9783`
+- CIRCULAIRE N° FP/4/24047 - 2/B/03/791 du ministère de la fonction publique, de la réforme de l'État et de l'aménagement du territoire et du ministère de l'économie, des finances et de l'industrie relative à l'aide à l'amélioration de l'habitat des fonctionnaires civils et militaires retraités de l'État — `CIRC-18862`
+- Circulaire n° 284/DEF/EMM/PL/ORA relative aux modalités de rédaction des conventions et des protocoles d'accord portant sur la réalisation de prestations ne relevant pas des missions spécifiques des armées. (à jour de son erratum) — `CIRC-32118`
+- CIRCULAIRE NA? 7304-LP-01/DEF/DCSSF/SDT relative ? la surveillance des usures des garnitures des paliers noy??s de lignes d'arbres — `CIRC-4010`
+- CIRCULAIRE NA?A 413481/DEF/SGA/DFP/GPC/2/1 relative ? l'organisation des ??preuves d'un second examen professionnel pour l'acc?ss au grade de secr??taire administratif de classe exceptionnelle du minist?sre de la d??fense au titre de l'ann??e 2003 — `CIRC-5723`
+- CIRCULAIRE N° 413392/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel pour l'accès au grade de chef de service administratif de 2e classe des services déconcentrés du ministère de la défense au titre de l'année 2003 — `CIRC-19467`
+- CIRCULAIRE N°DSS/2C/2003/183 du 8 avril 2003 relative à la couverture contre les accidents du travail et maladies professionnelles des demandeurs d'emploi — `CIRC-15088`
+- Contributions indirectes -Droit spécifique sur les eaux et boissons non alcoolisées - Surtaxe sur les eaux minérales — `CIRC-4785`
+- INSTRUCTION N° 349/DEF/DPMM/SICM/OFF modifiant l'instruction n° 168/DEF/DPMM/SICM/OFF du 1er février 2002 relative aux concours d'admission à l'école militaire de la flotte, au titre du corps des officiers spécialisés de la marine — `CIRC-18722`
+- Répartition du fonds national de péréquation (FNP) pour l'année 2003 — `CIRC-20784`
+- CIRCULAIRE DHOS/P2/2003/185 du 9 avril 2003 relat ive a la mise en oeuvre du decret (88-1077 du 30 novembre 1988) modifie portant statuts particuliers des personnels infirmiers de la fonction publique hospitaliere — `CIRC-5795`
+- Comptabilité de l'Etat — `CIRC-7072`
+- INSTRUCTION N° 458/DEF/DPMM/2/ASC relative à l'organisation de la spécialité de détecteur navigateur aérien — `CIRC-15531`
+- INSTRUCTION N° 459/DEF/DPMM/2/ASC relative à l'organisation de la spécialité d'électronicien de bord d'aéronautique — `CIRC-21340`
+- Prévention et lutte contre les incivilités et la violence dans le sport. Evaluation de l'utilisation des crédits FNDS, dotation complémentaire 2002 — `CIRC-25756`
+- USINE EXERCEE DE FABRICATION D'ADDITIFS POUR CARBURANTS, COMBUSTIBLES ET LUBRIFIANTS — `CIRC-6753`
+- Circulaire du 10/04/03 relative aux Installations classées – Établissements prioritaires pour leurs rejets de plomb dans l’atmosphère. Réduction et surveillance des émissions de plomb — `CIRC-28585`
+- INSTRUCTION NA?A 226/DEF/EMAT/PREVENTION - NA?A 3384/DEF/DCG/AF/BRD/PREV modifiant l'instruction nA? 84/DEF/EMAT/PREVENTION - nA? 1329/DEF/DCG/EGP/BREG/PREV du 6 f??vrier 2003 (BOC, p. 1715) relative ? l'habilitation des personnes intervenant sur les installations ??lectriques et aux v??rifications des installations ??lectriques et des paratonnerres — `CIRC-5187`
+- Versements financiers de l'Etat aux collectivités locales — `CIRC-17364`
+- INSTRUCTION N° 2517/DEF/DCSEA/SDA/2/PM/RES/RAD relative aux modalités de maintien, de radiation et d'admission à l'honorariat du personnel militaire de réserve du service des essences des armées — `CIRC-21520`
+- Recouvrement de l'imp?Zt direct — `CIRC-3721`
+- INSTRUCTION N° 12662/DEF/DCMAT/SDA/RM/RD modifiant l'instruction n° 29910/DCMAT/EA/1 du 16 juillet 1971 (BOC/G, p. 749) relative à l'exécution et au règlement des cessions de matériels et travaux effectués à titre onéreux par les établissements du matériel — `CIRC-15707`
+- Conditions de d??claration de surface et d'attribution des aides ? la surface pour certaines cultures arables en 2003 dans le cadre de la PAC — `CIRC-4998`
+- CIRCULAIRE DHOS/O1/2003/195 du 16 avril 2003 relative a la prise en charge des urgences — `CIRC-15832`
+- Modalités de mise en place de ce plan de surveillance en France — `CIRC-14754`
+- Titres et diplomes permettant d\_exercer les fonctions d\_animation et de direction en centres de vacances et de loisirs — `CIRC-16960`
+- Circulaire du 18 avril 2003 relative au cadre unique applicable aux subventions versées par l’Etat aux associations — `CIRC-2614`
+- Conditions d'application de l'arrêté du 11 avril 2003 pris pour l'application de l'article7 du décret n°2002-1269 du 18 octobre 2002 pris pour l'application de l'article 43 de la loi n°84-610 du 16 juillet 1984 modifiée — `CIRC-3125`
+- Passation de service entre directeurs d'EPLEFPA — `CIRC-20170`
+- INSTRUCTION N° 549/DEF/DCSSA/EPG/ECX relative aux expérimentations réalisées par les professionnels de santé du service de santé des armées — `CIRC-12670`
+- Circulaire du 24/04/03 relative aux installations classées- Tours aéroréfrigérantes -Prévention de la légionellose — `CIRC-28158`
+- Circulaire relative au titre professionnel du ministère chargé de l'emploi — `CIRC-1232`
+- Commissions scientifiques régionales, interrégionales et nationale des collections des musées de France, compétentes en matière d’acquisition — `CIRC-2019`
+- Dispositifs fixes d'extinction d'incendie au gaz équivalents pour locaux de machines et chambres des pompes à cargaison en remplacement du Halon 1301 — `CIRC-26665`
+- Examen et suivi médical des élèves des sections sportives scolaires — `CIRC-1867`
+- Examen et suivi médical des élèves des sections sportives scolaires — `CIRC-43695`
+- INSTRUCTION N° 228/DEF/DPMM/FORM modifiant l'instruction n° 216/DEF/DPMM/FORM du 4 mars 2002 relative à la fonction d'officier NFS (niveau de formation supérieure) — `CIRC-21041`
+- Modalités d'application de la mesure formation du Plan de dveloppement rural national pour les actions agres au titre de l'anne 2003 — `CIRC-17903`
+- Circulaire du 25 avril 2003 relative à l’application de la réglementation acoustique des bâtiments autres que d’habitation — `CIRC-27337`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/F4/DSS/4A/DGCP /6B/2003/209 du 28 avril 2003 relative a la generalisation des normes B2 et NOEMIE dans les etablissements publics de sante — `CIRC-12268`
+- CIRCULAIRE N° 415751/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel pour l'accès au grade d'attaché principal d'administration centrale de 2e classe du ministère de la défense au titre de l'année 2003 — `CIRC-14508`
+- CIRCULAIRE N° 415754/DEF/SGA/DFP/GPC/2/3 relative à l'organisation d'un deuxième examen professionnel pour l'accès au grade de technicien paramédical civil surveillant des services médicaux du service de santé des armées, au titre de l'année 2002 — `CIRC-10315`
+- Paiement des pensions militaires d'invalidité et des victimes de la guerre — `CIRC-6803`
+- Épreuve de mathématiques du baccalauréat général, série ES, à compter de la session 2004 — `CIRC-1868`
+- Épreuve de mathématiques du baccalauréat général, série S, à compter de la session 2004 — `CIRC-1870`
+- CIRCULAIRE DREES/DMSI/2003/211 du 30 avril 2003 relative aux modifications des nomenclatures utilisées dans le répertoire FINESS — `CIRC-7231`
+- CIRCULAIRE DHOS/P2/F2/2003/213 du 2 mai 2003 relative a la mise en oeuvre du decret (2003-19 du 3 janvier 2003) modifiant le decret (85-1046 du 27 septembre 1985) relatif a l-organisation des etudes de sagefemme et a l-agrement et au fonctionnement des ecoles de sages-femmes — `CIRC-4832`
+- Abandon du contrôle du seuil de passation des marchés publics avec formalités préalables par les agents comptables des établissements publics — `CIRC-7885`
+- CIRCULAIRE N° 416296/DEF/SGA/DFP/GPC/2/2 relative à l'organisation des concours externe et interne pour le recrutement de techniciens supérieurs d'études et de fabrications du ministère de la défense — `CIRC-14003`
+- INSTRUCTION NA?A 97561/DEF/DGA/DRH/FOR/EI modifiant l'instruction nA? 13074/DEF/DGA/DPAG du 27 d??cembre 1982 (BOC, p. 5317) relative aux normes m??dicales d'aptitude applicables aux candidats ? l'??cole polytechnique et ? ses ??l?sves, aux candidats ? l'admission dans les corps militaires de l'armement, ainsi qu'au personnel de ces corps — `CIRC-4276`
+- CIRCULAIRE NA?A 890/DEF/DCCAT/ABF/RD/5 modifiant la circulaire nA? 21/DEF/DCCAT/ABF/RD/5 du 9 janvier 2002 (BOC, p. 856) relative ? l'application du d??cret nA? 92-159 du 21 f??vrier 1992 (BOC, p. 990) fixant les conditions et les modalit??s de r?sglement des frais occasionn??s par les d??placements du personnel militaire sur le territoire m??tropolitain de la France — `CIRC-5275`
+- INSTRUCTION N° 522/DEF/DPMM/2/ASC relative à l'organisation de la spécialité de navigateur-timonier et du cours de chef de quart — `CIRC-17517`
+- CIRCULAIRE DHOS/OPRC/2003/221 du 7 mai 2003 relative a l-organisation en reseau des laboratoires hospitaliers ayant beneficie d-un soutien financier exceptionnel en faveur de leur activite d-oncogenetique moleculaire constitutionnelle hospitaliers ayant beneficie d-un soutien financier exceptionnel en faveur de leur activite d-oncogenetique moleculaire constitutionnelle — `CIRC-9479`
+- CIRCULAIRE N° 416636/DEF/SGA/DFP/GPC/2/3 relative à l'organisation de la sélection professionnelle permettant aux agents civils des services hospitaliers qualifiés du service de santé des armées de suivre une formation d'aide-soignant au titre de l'année 2005 — `CIRC-14505`
+- Enseignement et ??valuation de l'??ducation physique et sportive en CAPA, BEPA, BTA, baccalaur??at professionnel, baccalaur??at technologique de l'enseignement agricole — `CIRC-4027`
+- INSTRUCTION N° 914/DEF/EMA/OL/2 relative à l'organisation de la coordination outre-mer en matière de condition du personnel — `CIRC-8244`
+- Bases réglementaires du recrutement d'agents non titulaires dans le secteur vétérinaire — `CIRC-7931`
+- CIRCULAIRE DHOS/P1/2003/225 du 9 mai 2003 relative a la mise en place d'un dispositif d'information sur la reforme du regime de retraite en faveur des agents relevant de la fonction publique hospitaliere — `CIRC-15052`
+- INSTRUCTION N° 20737/DEF/SGA/DAJ/D/2/P/DSE relative au plan d'opération interne et aux plans d'urgences appliqués aux installations classées pour la protection de l'environnement relevant du ministre de la défense — `CIRC-6123`
+- INSTRUCTION N° 390/DEF/EMA/CAB fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement du concours unique d'admission dans les écoles de formation des officiers des corps techniques et administratifs (recrutement direct) — `CIRC-3788`
+- Etablissements hébergeant des personnes âgées dépendantes (EHPAD) — `CIRC-4033`
+- Instruction du 12 mai 2003 relative à la communication des taux de réussite aux examens du permis de conduire — `CIRC-26953`
+- Mélange accidentel de produits pétroliers ayant acquitté la fiscalité — `CIRC-14794`
+- Épreuves de latin et de grec du baccalauréat général, à compter de la session 2004 — `CIRC-1873`
+- CIRCULAIRE DHOS/OPRC/2003/227 du 15 mai 2003 relative a un appel a projets visant a mettre en oeuvre un programme exceptionnel de soutien financier en faveur de certains laboratoires hospitaliers qui pratiquent le diagnostic par genetique moleculaire de maladies neurologiques, musculaires, neuro-sensorielles, et de retards mentaux, dans le cadre de l-organisation de reseaux — `CIRC-15938`
+- Circulaire DCE 2003/02 du 15 mai 2003 relative à la réalisation de l’analyse des « pressions et impacts » dans le cadre de l’élaboration des documents de l’état des lieux en application des articles 5 et 6 de la directive 2000/60/DCE du 23 octobre 2000 au Parlement et du Conseil établissant un cadre pour une politique communautaire de l'eau — `CIRC-27140`
+- Circulaire DCE n° 2003-02 du 15/05/03 relative à la réalisation de l’analyse des « pressions et impacts » dans le cadre de l’élaboration des documents de l’état des lieux en application des articles 5 et 6 de la directive 2000/60/DCE du 23 octobre 2000 au Parlement et du Conseil établissant un cadre pour une politique communautaire de l’eau — `CIRC-28718`
+- Circulaire du 15/05/03 relative aux Installations classées - Procédure de délivrance d'agrément pour la mise en œuvre d'organismes génétiquement modifiés en milieu confiné à des fins de production industrielle ou commerciale à l'exception des activités relevant du ministre chargé de la défense — `CIRC-28436`
+- Plan d'action pour I'amélioration de l'accessibilité des personnes handicapées aux pratiques sportives - Désignation des personnes ressources au niveau régional — `CIRC-25757`
+- Lettre circulaire du 16 mai 2003 de la présidente du pôle national de lutte contre l'habitat indigne relative à la mise à disposition déléments statistiques sur le pré-repérage de zones susceptibles de receler des situations dhabitat privé indigne — `CIRC-10211`
+- INSTRUCTION N° 11013/DEF/PMAT/EG/B modifiant l'instruction n° 4213/DEF/PMAT/EG/B du 18 novembre 1997 (BOC, p. 5183) relative aux modalités de classement de militaires de l'armée de terre, de carrière ou servant sous contrat, dans les différentes échelles de la solde mensuelle — `CIRC-19112`
+- CIRCULAIRE DHOS/SDO/2003/238 du 20 mai 2003 relative a la prise en charge de l-enfant et de l-adolescent aux urgences — `CIRC-7382`
+- CIRCULAIRE N° 6878/DEF/COFAT/DEF/BFD/COORD relative à la formation de spécialité élémentaire des militaires du rang du pôle de compétence communication — `CIRC-10478`
+- CIRCULAIRE N° 7057/DEF/DCSSF/SDT relative au suivi des produits pétroliers en service sur les bâtiments de surface et les sous-marins — `CIRC-9138`
+- Circulaire DCE 2003/01 relative à l'élaboration des documents de l'état des lieux en application des articles 5 et 6 de la directive 2000/60/DCE du 23 octobre 2000 au Parlement et du Conseil établissant un cadre pour une politique communautaire de l'eau — `CIRC-27485`
+- Circulaire DCE n° 2003-01 du 20/05/03 relative à l’élaboration des documents de l’état des lieux en application des articles 5 et 6 de la directive 2000/60/DCE du 23 octobre 2000 au Parlement et du conseil établissant un cadre pour une politique communautaire de l’eau — `CIRC-28380`
+- Circulaire DHOS/O2/DGS/6C 2003/235 du 20 mai 2003 relative au renforcement du réseau national de l'urgence médico-psychologique en cas de catastrophe et annexe — `CIRC-9660`
+- Des centres permanents de concours et d'examens sont mis en place à compter du 1er janvier 2003 — `CIRC-18576`
+- Mise en place du dispositif du compte épargne-temps aux fonctionnaires des services judiciaires — `CIRC-3318`
+- Circulaire DGS/SD7 A n° 2003-240 du 21 mai 2003 relative à la campagne 2003 de contrôle sanitaire de la qualité des eaux de baignade — `CIRC-14485`
+- Circulaire DM – T/P 32 510 du 21/05/03 relative aux équipements sous pression. Reconnaissance du service inspection d'un établissement industriel. La ministre déléguée à l'industrie à Mesdames et Messieurs les préfets (directions régionales de l'industrie, de la recherche et de l'environnement) Références : Article 19 du décret du 13 décembre 1999 relatif aux équipements sous pression. Articles 10 (§4) et 21 de l'arrêté du 15 mars 2000 modifié relatif à l'exploitation des équipements sous pression. Texte — `CIRC-28213`
+- Dispositif de lutte contre les agissements répréhensibles des mouvements sectaires — `CIRC-18128`
+- Fonds de concours versés au profit du budget général — `CIRC-7962`
+- Réglementation budgétaire, financière et comptable des chambres d'agriculture et de leur assemblée permanente — `CIRC-26307`
+- Compétences des polices municipales — `CIRC-7443`
+- Circulaire n° 2003-37 du 27 mai 2003 relative à la fusion des index nationaux BT 44 et BT 45 de révision des marchés de bâtiment et travaux publics (texte non paru au Journal officiel) — `CIRC-28011`
+- INSTRUCTION N° 3528/DEF/DCSEA/SDE/2/MAINT/SOUT/244/2/2 relative à l'organisation, à la gestion et au fonctionnement des ateliers « niveau technique d'intervention n° 2 » pétrolier régionaux du service des essences des armées — `CIRC-18316`
+- INSTRUCTION N° 578/DEF/EMAT/PRH/EG/OFF relative à l'organisation générale de la formation dispensée à l'école spéciale militaire de Saint-Cyr — `CIRC-21641`
+- Règles d'assujetissement à la contribution exceptionnelle de solidarité, à la définition de son assiette et aux modalités de son versement — `CIRC-26249`
+- CIRCULAIRE DGS/SD2C/2003/259 du 28 mai 2003 relative a la carte d-etudiant en instituts paramedicaux — `CIRC-17521`
+- CIRCULAIRE DHOS/O3/DGAS/AVIE/2003/257 du 28 mai 2003 relative aux missions de l-hopital local — `CIRC-12181`
+- CIRCULAIRE N°DGS/SD2C/2003/259 du 28 mai 2003 relative à la carte d’étudiant en instituts paramédicaux — `CIRC-2979`
+- CIRCULAIRE N°DGS/SD2C/2003/259 du 28 mai 2003 relative à la carte d’étudiant en instituts paramédicaux — `CIRC-2981`
+- Circulaire DGS/DHOS/AFSSaPS n° 258-03 du 28 mai 2003 relative aux prescriptions de facteurs de la coagulation en situation de tension sur les approvisionnements — `CIRC-21757`
+- INSTRUCTION N° 1300/DEF/EMAT/BPO relative à l'organisation de l'audiovisuel de l'armée de terre — `CIRC-10253`
+- Modalités de constitution des commissions régionales de l'agriculture raisonnée et de la qualification des exploitations — `CIRC-14639`
+- "Mise en place du dispositif du compte épargne-temps (CET) dans les services relevant de l'administration pénitentiaire — `CIRC-3324`
+- Possibilit?? donn??e aux chefs d'entreprises de travaux forestiers de cr??er des groupements d'employeurs pour recruter en commun des salari??s destin??s ? assurer leur remplacement en cas d'absence — `CIRC-4495`
+- INSTRUCTION NA?A 28900/DEF/GEND/RH/RF/FORM relative ? la formation des gendarmes adjoints volontaire, agents de police judiciaire adjoints — `CIRC-5161`
+- CIRCULAIRE N° 1045/DEF/DCCAT/ABF/RD/5 modifiée par la circulaire n° 564/DEF/DCCAT/AG/S/5 du 10 mars 1994 (BOC, p. 1202) relative au remboursement des frais de conditionnement des bagages des militaires de l'armée de terre affectées outre-mer — `CIRC-18830`
+- CIRCULAIRE N° 1852/DEF/DCCAT/ABF/AF/1 fixant, pour la campagne de chauffe 2002-2003, le taux de la redevance annuelle par radiateur due par les titulaires de certains logements militaires — `CIRC-21443`
+- Enveloppe de droits à engager - mesure H2 du PDRN — `CIRC-11567`
+- INSTRUCTION N° 1204/DEF/DCSSA/AAF/AAGDS modifiant l'instruction n° 400/DEF/DCSSA/AAF/AAGDS du 23 mars 1993 (BOC, p. 2487) fixant les règles administratives et financières d'accès aux soins du service de santé des armées — `CIRC-17852`
+- R??sultats du concours d'habilitation des ??tablissements de cr??dit ? distribuer des pr??ts bonifi??s ? l'agriculture (PBA) entre 2003 et 2006 — `CIRC-4134`
+- Circulaire DGS/SD 7 A nA? 2003-270 du 4 juin 2003 relative aux modalit??s d'??valuation et de gestion des risques sanitaires face ? des situations de prolif??ration de micro-algues (cyanobact??ries) dans des eaux de zones de baignade et de loisirs nautiques — `CIRC-3661`
+- Etablissements et services publics sociaux et médico-sociaux — `CIRC-16289`
+- INSTRUCTION N° 30876/DEF/DCCA/LOG/REST/FIN modifiant l'instruction n° 31195/DEF/DCCA/AG/3 du 2 septembre 1983 (BOC, p. 7591) relative à l'attribution des prestations d'alimentation au mess rang sous la forme d'un forfait — `CIRC-16163`
+- CIRCULAIRE N° 333/DEF/EMM/OPL/STN relative à la dotation en appareils respiratoires isolants des formations de la marine nationale et de la gendarmerie maritime (à jour de son erratum du 25 août 2003) — `CIRC-9269`
+- Circulaire du 05/06/03 relative aux installations classées - réduction des risques industriels à la source - sécurité des sites de stockage de gaz de pétrole liquéfiés (GPL) des sociétés distributrices implantées sur le territoire métropolitain, relevant de la directive n° 96/82/CE du 9 décembre 1996 (SEVESO II) — `CIRC-28233`
+- La photographie scolaire — `CIRC-1874`
+- CIRCULAIRE N° 419811/DEF/SGA/DFP/GPC/2/2 relative à l'organisation des concours interne et externe pour le recrutement d'ingénieurs d'études et de fabrications du ministère de la défense, au titre de l'année 2003 — `CIRC-18461`
+- D??marche qualit?? des Centres de formation d'apprentis (CFA) et des Centres de formation professionnelle et de promotion agricoles (CFPPA) — `CIRC-4583`
+- CIRCULAIRE DHOS/SDO/O1/2003/277 du 10 juin 2003 relative aux relations entre etablissements de sante, publics et prives et transporteurs sanitaires prives — `CIRC-19433`
+- Circulaire du 10/06/03 relative aux installations de stockage de déchets dangereux — `CIRC-28423`
+- Assistants d'éducation — `CIRC-1875`
+- CIRCULAIRE N°DSS/DACI/2003/280 du 11 juin 2003 relative à la nature du congé paternité au regard du règlement (CEE) n°1408/71 portant coordination des régimes de sécurité sociale et des conventions bilatérales de sécurité sociale conclues par la France — `CIRC-6204`
+- Circulaire N°DSS/DES/2003/281 du 11 juin 2003 relative aux modalités de gestion du régime obligatoire de sécurité sociale des étudiants — `CIRC-11675`
+- Conditions de remise de chèques à la Banque de France — `CIRC-10692`
+- INSTRUCTION N° 340/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 217/DEF/DCCM/SD/LOG/HCP du 19 mars 2003 (BOC, p. 2700) relative au régime d'habillement du personnel des musiques des équipages de la flotte — `CIRC-10223`
+- Répartition horaire des enseignements de sciences de la vie et de la Terre, de physique et de chimie en BCPST — `CIRC-26404`
+- Scolarisation des enfants et adolescents présentant un handicap ou un trouble de santé invalidant : accompagnement par un auxiliaire de vie scolaire — `CIRC-1878`
+- Gestion financière du dispositif des assistants d'éducation — `CIRC-1880`
+- CIRCULAIRE NA?DSS/DACI/2003/287 du 16 juin 2003 relative ? la??application de la convention bilat??rale de s??curit?? sociale entre la R??publique fran??aise et la principaut?? da??Andorre. sign??e le 12 d??cembre 2000 — `CIRC-3921`
+- CIRCULAIRE N°DSS/DACI/2003/286 du 16 juin 2003 relative à l’application de la règlementation pour assurer l’accès aux soins des assurés d’un régime français de sécurité sociale au sein de l’Union européenne et de l’Espace économique européen — `CIRC-17908`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-11373`
+- Réforme de la compensation des pertes de taxe professionnelle par le fonds national de péréquation de la taxe professionnelle (FNPTP) Modification du décret n°85-260 modifié du 22 février 1985 fixant les conditions d'éligibilité des communes et des groupements de communes au fonds national de péréquation de la taxe professionnelle - 1ère fraction de la seconde part — `CIRC-9438`
+- INSTRUCTION N° 348/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n o 229/DEF/DCCM/SD/LOG/HCP du 21 mars 2003 (BOC, p. 2989) relative au régime d'habillement des officiers et élèves officiers servant sous contrat — `CIRC-21753`
+- INSTRUCTION N° 349/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 234/DEF/DCCM/SD/LOG/HCP du 25 mars 2003 (BOC, p. 2997) relative au trousseau des élèves de l'école navale, recrutement interne, de l'école militaire de la flotte et des aspirants du corps des officiers spécialisés de la marine recrutés au choix — `CIRC-19530`
+- Relative à l' encadrement des activités nautiques tractées — `CIRC-26784`
+- CIRCULAIRE DHOS/P1/2003/289 du 18 juin 2003 relative a la composition et a la constitution des commissions administratives paritaires locales et departementales de la fonction publique hospitaliere dans les etablissements mentionnes a l-article 2 de la loi 86-33 du (9 janvier 1986) autres que l-Assistance publique- hopitaux de Paris — `CIRC-11103`
+- Prise en charge des mineurs roumains isolés et le traitement des infractions — `CIRC-3284`
+- Transmission des schémas départementaux d'accueil des gens du voyage — `CIRC-7550`
+- Programme de certaines options des CPGE littéraires — `CIRC-1881`
+- conditions d'utilisation des crédits du chapitre 46-05 du BAPSA — `CIRC-13242`
+- Circulaire relative à la présentation des dispositions de droit pénal de la loi n° 2003-495 du 12 juin 2003 renforçant la lutte contre la violence routière — `CIRC-30026`
+- Revalorisation des pensions militaires d'invalidité — `CIRC-9851`
+- CIRCULAIRE du 23 juin 2003 relative ? la mise ? disposition dA?une nouvelle grille dA???valuation de lA???tat des immeubles susceptibles dA???tre d??clar??s insalubres — `CIRC-3601`
+- L'intervention continue des éducateurs de la protection judiciaire de la jeunesse en quartier des mineurs — `CIRC-3280`
+- CIRCULAIRE DHOS/P1/2003/295 du 24 juin 2003 relative aux mesures d-adaptation de la reduction du temps de travail dans la fonction publique hospitaliere — `CIRC-8116`
+- CIRCULAIRE N°DGS/SD7A/DHOS/E4/2003/296 du 24 juin 2003 relative à l’ enquête visant à évaluer — `CIRC-3011`
+- Laboratoires agréés pour la recherche de la brucellose sur sérum sanguin — `CIRC-8802`
+- Orientation sur les parcours professionnels qualifiants des ingénieurs des travaux du ministère chargé de l'agriculture — `CIRC-10556`
+- Orientation sur les parcours professionnels qualifiants des ingénieurs du génie rural des eaux et des forêts, et des inspecteurs de la santé publique vétérinaire — `CIRC-10374`
+- CIRCULAIRE N° 720/DEF/DCCM/PERS/MIL relative à la préparation par correspondance au concours interne de recrutement d'officiers du corps technique et administratif de la marine, cycle 2003-2004 — `CIRC-6658`
+- Circulaire DCE n° 2003-03 du 25/06/03 relative à l’élaboration des documents de l’état des lieux en application des articles 5 et 6 de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire de l’eau — `CIRC-28463`
+- INSTRUCTION N° 25/DEF/DCCM/ADM/ALIM relative aux prix de délivrance ou de cessions des denrées par les services (ou section) vivres-restauration — `CIRC-7081`
+- INSTRUCTION N° 30969/DEF/DCCA/LOG/REST/FIN modifiant l'instruction n° 2404/DEF/DCCA/AG/3 du 5 février 1981 (BOC, p. 1287) relative à l'organisation et au fonctionnement du service de restauration et d'hôtellerie des bases aériennes — `CIRC-11677`
+- Informations relatives aux délibérations fiscales à prendre par les collectivités locales en 2003 pour application différée — `CIRC-18767`
+- Lignes directrices relatives aux allégations sur l'origine des cacaos — `CIRC-2202`
+- CIRCULAIRE DGS/SD7A/DHOS/E4/DPPR/SEI/2003/306 du 26 juin 2003 relative a la prevention du risque lie aux legionelles dans les tours aerorefrigerantes des etablissements de sante — `CIRC-18025`
+- Circulaire du 26/06/03 relative à la politique du ministère de l’écologie et du développement durable vis-à-vis du monde associatif — `CIRC-28871`
+- Examens professionnels de recrutement de personnels enseignants, d'éducation et d'orientation des lycées et collèges - session 2004 — `CIRC-26450`
+- INSTRUCTION N° 11/DEF/DCCM/LOG/AF relative au droit de tirage du ressort du commissariat de la marine — `CIRC-26008`
+- Rôle et missions des architectes-conseils recrutés par les directeurs régionaux des affaires culturelles — `CIRC-342`
+- CIRCULAIRE NA?A 12305/DEF/DCSSA/RH/ENS/2 relative aux inscriptions ? une formation aux premiers secours pour l'ann??e 2004 — `CIRC-5256`
+- CIRCULAIRE N°DSS/2B/2003/310 du 27 juin 2003 relative à l’allocation forfaitaire prévue au 2eme alinéa de l’article l. 521-1 du code de la sécurité sociale — `CIRC-7419`
+- Circulaire du 27/06/03 relative à la prévention des incendies de forêt liés aux dépôts sauvages de déchets et aux décharges — `CIRC-28658`
+- Dispositions, tant techniques que juridiques, qui doivent être mises en uvre, au premier chef par les communes, afin de limiter dans toute la mesure du possible les risques de feux de forêt liés aux dépôts sauvages de déchets et aux décharges — `CIRC-20720`
+- CIRCULAIRE N° 143/DEF/DCCM/ADM modifiant la circulaire n° 100/DEF/DCCM/ADM du 28 août 2001 (BOC, p. 4845) relative aux recours administratifs et aux prescriptions dans le domaine de l'administration financière des militaires — `CIRC-15046`
+- INSTRUCTION N° 111/DEF/EMM/RH/PRH relative à l'embarquement du personnel féminin à bord des bâtiments de la marine nationale — `CIRC-7326`
+- INSTRUCTION N° 3945/DEF/DCMAA/ED/R relative à la mission, à l'organisation, aux attributions et au fonctionnement des escadrons de soutien du ravitaillement technique — `CIRC-19630`
+- INSTRUCTION N° 8192/DEF/SEC/DIR/SIC relative aux modalités d'accès, de raccordement et d'utilisation des réseaux externes au ministère de la défense — `CIRC-15634`
+- Codification des ministères et services - Identification des ordonnateurs - Gestion 2003 — `CIRC-12269`
+- Conditions de mise en oeuvre de la redistribution des quantits de rfrence pour les producteurs livrant en laiterie dans les dpartements, au titre de la campagne 2003/2004 — `CIRC-12968`
+- Conditions de mise en oeuvre de la redistribution des quantits de rfrence pour les producteurs livrant en laiterie dans les dpartements, au titre de la campagne 2003/2004 — `CIRC-15106`
+- INSTRUCTION N° 11014/DEF/PMAT/EG/B relative à l'admission à l'école spéciale militaire de Saint-Cyr et au recrutement au grade de lieutenant, sur titres, parmi les jeunes gens et les militaires sous contrat titulaires d'un diplôme du troisième cycle universitaire ou d'un titre reconnu équivalent — `CIRC-19262`
+- Production ultérieure des documents devant être obligatoirement joints à la déclaration : souscription dune soumission sur formulaire D48 — `CIRC-6984`
+- Simplification des formalités pour l'exportation de petites quantités de vin par des particuliers non résidents — `CIRC-10439`
+- CIRCULAIRE N° 10100/DEF/GEND/PM/AF/RAF modifiant la circulaire n° 28400/DEF/GEND/LOG/ADM du 4 novembre 1993 (BOC, 1994, p. 365) relative aux liaisons administratives effectuées par les militaires de la gendarmerie en vue de reconnaître leur nouvelle affectation — `CIRC-12975`
+- CIRCULAIRE N° 382/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 264/DEF/DCCM/LOG/HCP du 6 juin 2001 (BOC, p. 3679) relative aux allocations en effets spéciaux des bâtiments de surface, des sous-marins et des formations de l'aéronautique navale — `CIRC-6902`
+- D??finition des divers modules construits par les ??tablissements d'enseignement agricole dans le cadre de leur autonomie — `CIRC-4233`
+- INSTRUCTION N° 242/DEF/CEMM concernant le correspondant du personnel officier — `CIRC-15309`
+- CIRCULAIRE DHOS/E4/2003/325 du 3 juillet 2003 relative a la designation de conseillers a la securite pour le transport de marchandises dangereuses dans les etablissements de sante — `CIRC-11915`
+- INSTRUCTION N° 10170/DEF/GEND/PM/IE/LR modifiant l'instruction n° 30000/DEF/GEND/LOG/AI du 19 octobre 1992 (BOC, p. 4223) relative au logement des militaires de la gendarmerie titulaires d'une concession par nécessité absolue de service — `CIRC-9669`
+- Préparation de la carte scolaire du premier degré — `CIRC-1882`
+- White spirit et p??trole lampant utilis??s comme combustible de chauffage - Modificatif — `CIRC-3497`
+- CIRCULAIRE N° 360/DEF/EMM/OPL/STN relative aux allocations en extincteurs spécifiques portatifs et mobiles en service dans la marine nationale (à jour de son erratum du 29 juillet 2003) — `CIRC-13791`
+- INSTRUCTION N° 2091/DEF/DPMM/2/A modifiant l'instruction n° 81/DEF/DPMM/2/A du 11 avril 2002 (BOC, p. 2651) relative aux modalités d'admission dans les corps des majors des équipages de la flotte et majors des ports — `CIRC-18297`
+- Incidence du contrat de location gérance conclu entre deux sociétés ayant la qualité d'entrepositaire agréé ou d'opérateur enregistré dans le secteur des huiles minérales — `CIRC-18199`
+- CIRCULAIRE DHOS/OPRC/2003/334 du 7 juillet 2003 portant appel a projets 2003-2004 pour un soutien specifique relatif au renforcement ou a la creation de banques hospitalieres de cellules et tissus tumoraux cryopreserves dans les etablissements de sante finances par dotation globale — `CIRC-15017`
+- CIRCULAIRE DHOS/P1/2003/333 du 7 juillet 2003 relative aux comites techniques d-etablissement des etablissements publics de sante et des etablissements publics sociaux et medico-sociaux mentionnes a l-article 2 de la loi 86-33 du 9 janvier 1986 — `CIRC-5784`
+- INSTRUCTION DHOS/F2/2003/332 du 7 juillet 2003 relative a la signature des conventions tripartites pour les unites de soins de longue duree et les maisons de retraite hospitalieres gerees par des etablissements de sante sous forme de budget annexe — `CIRC-17268`
+- INSTRUCTION N° 32600/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 47640/DEF/GEND/RH/RF/FORM du 19 septembre 2002 (BOC, 2003, p. 169) relative à la formation du second niveau du personnel des corps de soutien technique et administratif de la gendarmerie nationale spécialité : « armurerie » — `CIRC-18779`
+- CIRCULAIRE DHOS/P1/2003/338 du 8 Juillet 2003 relative au recensement des beneficiaires de la loi 87-517du 10 juillet 1987 en faveur de l-emploi des travailleurs handicapes dans les etablissements mentionnes a l-article 2 de la loi n86-33 du 9 janvier 1986 portant dispositions statutaires relatives a la fonction publique hospitaliere — `CIRC-15073`
+- Circulaire n° 2003-43/UHC/DU1/11 du 8 juillet 2003 relative aux grands rassemblements des gens du voyage : terrains de grand passage (texte non paru au Journal officiel) — `CIRC-27200`
+- Conseils pour l\_organisation de la pratique de certaines activites physiques en centres de vacances et centres de loisirs sans hebergement — `CIRC-9061`
+- INSTRUCTION N° 32630/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 28900/DEF/GEND/RH/RF/FORM du 2 juin 2003 (BOC, p. 5639) relative à la formation des gendarmes adjoints — `CIRC-11016`
+- Plan gouvernemental «Déplacements de population» — `CIRC-2011`
+- Recensement des aides des collectivités locales en matière économique — `CIRC-7066`
+- INSTRUCTION NA?A 13111/DEF/DCSSA/RH/ENS/2 modifiant l'instruction nA? 3129/DEF/DCSSA/RH/ENS/2 du 31 octobre 1995 (BOC, p. 5782) relative ? la formation au dipl?Zme de cadre de sant?? des militaires infirmiers et techniciens des h?Zpitaux des arm??es et du personnel non officier des trois arm??es, sp??cialistes param??dicaux — `CIRC-3570`
+- INSTRUCTION N° 11016/DEF/PMAT/EG/B relative au recrutement des officiers de l'armée de terre, au choix, parmi les sous-officiers de carrière de cette armée ou y servant à titre étranger — `CIRC-21069`
+- INSTRUCTION N° 1308/DEF/EMA/OL/4 modifiant l'instruction n° 2618/DEF/EMA/OL/4 du 13 décembre 2001 (BOC, 2002, p. 2918) relative aux procédures attachées à la démolition ou/et à la destruction des munitions par les entreprises extérieures au ministère de la défense implantées sur le territoire français — `CIRC-19309`
+- LETTRE CIRCULAIRE N° 2003-104, en date du 9 juillet 2003. Exonération applicable en zones franches urbaines - Article 79 de la loi de finances rectificative pour 2002 (loi n° 2002-1576 du 30 décembre 2002) — `CIRC-2787`
+- CIRCULAIRE NA?A 423911/DEF/SGA/DFP/GPC/2/2 relative ? l'organisation des ??preuves de l'examen professionnel pour l'acc?ss au grade de technicien de classe sup??rieure du minist?sre de la d??fense, au titre de l'ann??e 2004 — `CIRC-4960`
+- Programme de l'enseignement de mathématiques-sciences pour le CAP — `CIRC-1884`
+- Réforme de la procédure douanière de recouvrement. Incidence du mode de représentation en douane et période transitoire — `CIRC-9884`
+- Instruction relative à la surveillance administrative et technique et à la vérification des comptes dans la gendarmerie — `CIRC-25715`
+- CIRCULAIRE N°DSS/AGRICULTURE/2003/350 du 15 juillet 2003 relative à la réforme du contentieux technique de la sécurité sociale et aux tribunaux du contentieux de l’incapacité (TCI) — `CIRC-10521`
+- Les TCI sont rforms — `CIRC-20815`
+- Les contestations des dcisions des COTOREP et des CDES qui relvent des juridictions du contentieux technique sont traites selon les procdures applicables ... ce contentieux ( TCI ) — `CIRC-20686`
+- Modalités de mise en uvre du dispositif — `CIRC-14103`
+- Retenues pour faits de grève — `CIRC-3126`
+- Uniforme de cérémonie — `CIRC-3317`
+- CIRCULAIRE N° 9471/DEF/COFAT/DEF/BFD/COORD relative à la formation de spécialité initiale des engagés volontaires et des volontaires de l'armée de terre du domaine de spécialités aéromobilité — `CIRC-4821`
+- CIRCULAIRE N°DGS/DHOS/2003/356 du 16 juillet 2003 relative à la mise en uvre des recommandations du groupe national dappui à lapplication de la loi du 4 juillet 2001 relative à linterruption volontaire de grossesse et à la contraception — `CIRC-6398`
+- INSTRUCTION NA?A 10250/DEF/SGA/DFP relative au programme pluriannuel d'accompagnement social des restructurations, d??nomm?? A\< formation et mobilit?? 2003-2008 A\> — `CIRC-4764`
+- Nouvelles tables de subvention équivalente applicables à compter du 01/08/2003 permettant de vérifier les plafonds d'aides prévus par la réglementation communautaire. Précisions sur les nouveaux taux des prêts calamités en vigueur à compter de cette date — `CIRC-19493`
+- INSTRUCTION N° 1528/DEF/DCSSA/AAF/AAGDS relative à l'emploi et la fourniture des sceaux de l'État dans les organismes du service de santé des armées — `CIRC-13813`
+- Épreuves de langues vivantes étrangères ou régionales aux baccalauréats général et technologique — `CIRC-1886`
+- Automatisation des transferts comptables de débits et crédits d'office à destination des collectivités locales et établissements publics locaux — `CIRC-18692`
+- Comptes financiers des établissements publics nationaux à caractère administratif, à caractère scientifique et technologique et à caractère scientifique, culturel et professionnel — `CIRC-12085`
+- INSTRUCTION N° 301926/DEF/DFP/PER/3 relative aux congés annuels et au paiement des jours fériés aux personnels ouvriers de l'État du ministère de la défense en service en métropole et dans les départements et territoires d'outre-mer, à l'exception des personnels à statut ouvrier mutés dans les départements et territoires d'outre-mer ou dans certains ports ou bases françaises en territoire étranger — `CIRC-17665`
+- La présente note a pour objet d'établir une synthèse et une interprétation de l'ensemble des données collectées en application de la note de service citée en référence, relative aux actions conduites en 2002 dans la filière piscicole — `CIRC-12428`
+- La présente note a pour objet d'établir une synthèse et une interprétation de l'ensemble des données collectées en application de la note de service citée en référence, relative aux actions conduites en 2002 dans la filière équine — `CIRC-6858`
+- circulaire du 18 juillet 2003 relative aux modifications concernant les plans de déplacements urbains introduites par la loi du 2 juillet 2003 urbanisme et habitat — `CIRC-26718`
+- Une formation d'accompagnement des Directions qui devront mettre en oeuvre le Registre Parcellaire Graphique ... partir de 2004 a t considre prioritaire ds l'automne 2003. Cette note prsente l'organisation de ce dispositif de formation — `CIRC-10920`
+- INSTRUCTION N° 10581/DEF/CAB/SDBC/DECO/A/1/A/3 modifiant l'instruction n° 310/EMA/ORG/1 du 22 janvier 1965 (BOC/SC, p. 136) pour l'application des articles R. 20 et R. 139 du décret n° 62-1472 du 28 novembre 1962 portant code de la Légion d'honneur et de la médaille militaire — `CIRC-19901`
+- CIRCULAIRE N° 10716/DEF/CAB/SDBC/DECO/A/1 fixant les conditions de proposition en 2003 pour la Légion d'honneur, l'ordre national du Mérite et la médaille militaire du personnel de l'armée active (tableaux de concours et décrets 2004) — `CIRC-21626`
+- INSTRUCTION N° 576/DEF/DPMM/2/SG modifiant l'instruction n° 90/DEF/DPMM/2/SG du 4 décembre 2002 (BOC, 2003, p. 186) relative à l'emploi en métropole du personnel militaire non officier de la marine — `CIRC-8018`
+- Indemnisation du chômage des agents du secteur public — `CIRC-3129`
+- TIR — `CIRC-5732`
+- CIRCULAIRE DHOS/DGS/DAP/2003/440 du 24 juillet 2003 relative au role des medecins intervenant aupres des personnes detenues dans le cadre de la procedure de suspension de peine pour raison medicale — `CIRC-12458`
+- CIRCULAIRE DHOS/P1/2003/368 du 24 juillet 2003 re lative a l-application du decret 53-1296 du 22 decembre 1953 portant amenagement du regime de remuneration des fonctionnaires de l-Etat en service dans les departements d'outre-mer (indemnite d'eloignement) — `CIRC-19452`
+- INSTRUCTION N° 159/DEF/DCCM/ADM/UNITES relative aux dispositions administratives particulières du lycée naval de Brest — `CIRC-16962`
+- INSTRUCTION N° 1663/DEF/DCMAA/ED/R modifiant l'instruction n° 1400/DEF/EMAA/4/MAT/MS/DCMAA/ED/R du 10 août 1992 (BOC, p. 3205) relative aux dotations, à la gestion et à l'exploitation des véhicules — `CIRC-15743`
+- INSTRUCTION N° 301964 relative aux modalités d'application du compte épargne-temps des ouvriers de l'État du ministère de la défense — `CIRC-16895`
+- La présente note a pour objet d'établir une synthèse et une interprétation des données collectées par application de la note de service citée en référence, relative aux actions conduites en 2002 dans la filière apicole — `CIRC-17289`
+- Modalité de traitement des certificats médicaux d'arrêt de travail pour maladie des fonctionnaires - Préservation du secret médical - Conservation du volet n° 1 de l'imprimé CERFA par le fonctionnaire — `CIRC-26341`
+- Cette note actualise les tableaux concernant les caractéristiques des prêts bonifiés à l'agriculture. Ces fiches remplacent celles qui vous ont été transmises par la circulaire DAF/SDFA/C2002-1506 du 9 avril 2002 dont l'annexe 3 est annulée — `CIRC-6439`
+- Cette note précise des points de la circulaire 03/06/2003, relatifs au délai de réalisation des prêts à moyen terme spéciaux jeunes agriculteurs et au traitement des confirmations de versement (CV) faisant suite à des autorisations de financement (AF) — `CIRC-18477`
+- Rénovation des procédures de certification du service fait et d'ordonnancement — `CIRC-20154`
+- Application des dispositions de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations — `CIRC-15708`
+- CIRCULAIRE DHOS/F1/2003/375 du 28 juillet 2003 relative a l-enquete portant sur la consommation, des medicaments et des dispositifs medicaux implantables a l-hopital — `CIRC-19851`
+- CIRCULAIRE DHOS/P2/2003/376 du 28 juillet 2003 relative aux indemnites de stage versees aux etudiants manipulateurs d-electroradiologie medicale preparant le diplome d-Etat de manipulateur d-electroradiologie medicale (DEMERM) et le diplome de technicien superieur (DTS) — `CIRC-21528`
+- Cette note décrit les mesures sanitaires et les enquêtes complémentaires à mettre en uvre suite aux résultats positifs de l'enquête influenza aviaire de 2002-2003 — `CIRC-12027`
+- CIRCULAIRE NA?A 1556/DEF/DPMAA/BEG/LEG/REGL relative ? la candidature pour l'admission dans le corps du personnel navigant m??canicien d'??quipage sous-sp??cialit?? A\< personnel navigant de cabine A\> 1460XX — `CIRC-4162`
+- Circulaire DCE 2003/04 u 29 juillet 2003 relative à l’identification prévisionnelle des masses d’eau fortement modifiées (eaux douces de surface) en application de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l'eau — `CIRC-27294`
+- Circulaire relative à la présentation des disposition de la loi n° 2002-73 du 17 janvier 2002 de modernisation sociale et du décret n° 2003-614 du 3 juillet 2003 relatif au contentieux de la sécurité sociale et modifiant le code de la sécurité sociale ainsi que le code de l'organisation judiciaire — `CIRC-2650`
+- INSTRUCTION N° 201426/DEF/DFP/FM/4 modifiant l'instruction n° 200400/DEF/DFP/FM/4 du 1er mars 2002 (BOC, p. 2407) relative à l'indemnisation du chômage des militaires ayant servi en vertu d'un contrat en cas de perte involontaire d'emploi — `CIRC-17984`
+- CIRCULAIRE relative à la mise en uvre des retenues sur la rémunération des agents publics de l'État en cas de grève — `CIRC-8371`
+- Circulaire du 30/07/03 relative aux procédures à suivre en cas de déclenchement de portique de détection de radioactivité sur les centres d'enfouissement technique, les centres de traitement par incinération, les sites de récupération de ferrailles et les fonderies — `CIRC-28610`
+- INSTRUCTION NA?A 437/DEF/DCCM/SD/LOG/HCP modifiant l'instruction nA? 341/DEF/DCCM/SD/LOG/HCP du 6 juin 2002 (BOC, p. 4229) relative ? l'habillement des volontaires dans les arm??es servant dans la marine nationale — `CIRC-4943`
+- Le dispositif consiste en une aide à l'approvisionnement en fourrages, versée aux éleveurs d'herbivores (bovins, ovins, caprins, équidés) gravement touchés par la sécheresse — `CIRC-14658`
+- Mise en oeuvre des retenues sur la rémunération des agents publics de l'État en cas de grève — `CIRC-3063`
+- Modifications de la circulaire interministérielle AD 93-2 du 17 mars 1993 (NOR INTA — `CIRC-176`
+- Circulaire UHC/DU1/14 n° 2003-48 du 31 juillet 2003 portant présentation de la loi urbanisme et habitat et premières directives d’application (texte non paru au Journal officiel) — `CIRC-27376`
+- INSTRUCTION N° 483/DEF/EMM/PL/ORA - N° 32410/DEF/GEND/RH/P relative à la désignation au commandement des patrouilleurs et vedettes de la gendarmerie maritime — `CIRC-19208`
+- Modalités de versement aux anciens agents contractuels de 1'Etat et de ses établissements publics administratifs de l'allocation équivalent retraite de complément (AER) — `CIRC-3130`
+- Renouvellement des conseillers de l'enseignement technologique — `CIRC-1888`
+- INSTRUCTION N° 915/DEF/DCSSA/AJA/2/D portant organisation de la direction centrale du service de santé des armées — `CIRC-12850`
+- La présente circulaire concerne la mise en uvre d'une mesure de consolidation des échéances en capital de prêts professionnels bonifiés et non bonifiés d'investissement à long et moyen termes des exploitants agricoles — `CIRC-15051`
+- Organisation de la validation des acquis de l'expérience — `CIRC-1889`
+- Taux de TVA applicable à certains appareillages et équipements spéciaux pour handicapés — `CIRC-16341`
+- Circulaire DGEFP n° 2003/21 du 4 août 2003 relative à la nouvelle organisation de la collecte de la taxe d'apprentissage — `CIRC-1546`
+- Circulaire relative à la surveillance médicale des gendarmes effectuant des missions au profit de la gendarmerie de la sécurité des armements nucléaires — `CIRC-25657`
+- développement du parrainage pour favoriser l'accès à l'emploi des personnes en difficulté professionnelle — `CIRC-2640`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-17033`
+- Enquête permettant de rendre compte des conditions d'application de l'arrêté du 13 mai 2003 relatif au report de la date du fauchage ou du broyage de la jachère de tous les terrains à usage agricole — `CIRC-16663`
+- CIRCULAIRE NA?DSS/3A/5B/2003/385 du 6 ao?\>t 2003 relative ? la protection sanitaire et sociale ? Mayotte — `CIRC-3982`
+- Circulaire DRT n° 11 du 6 août 2003 commentant l'arrêté du 28 juillet 2003 relatif aux conditions d'installation des matériels électriques dans les emplacements où des atmosphères explosives peuvent se présenter — `CIRC-1979`
+- Circulaire du 06/08/03 relative à l’organisation du contrôle des digues de protection contre les inondations fluviales intéressant la sécurité publique — `CIRC-28351`
+- Circulaire du 6 août 2003 relative à l'organisation du contrôle des digues de protection contre les inondations fluviales intéressant la sécurité publique — `CIRC-27221`
+- Circulaire du 7 août 2003 relative au contrôle des locaux réservés à l'activité d'audioprothésiste — `CIRC-20527`
+- Aide au suivi technique des éleveurs engagés dans une démarche Label Rouge veaux sous la mère ou veaux nourris au biberon en vue d'améliorer la régularité de production des veaux — `CIRC-15060`
+- Circulaire du 08/08/03 relative aux parties réglementaires du code rural et du code de l’environnement - Information sur les travaux de codification — `CIRC-28372`
+- Modalité de traitement des certificats médicaux d'arrêt de travail pour maladie des fonctionnaires — `CIRC-15627`
+- CIRCULAIRE N° 15216/DEF/DCSSA/RH/FORM modifiant la circulaire n° 2584/DEF/DCSSA/RH/ENS/2 du 11 février 2003 (BOC, p. 1686) relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées, cycle 2004/2005 — `CIRC-26029`
+- INSTRUCTION N° 3426/DEF/DCCAT/LOG/REG relative au marquage et au port de la plaque d'identité — `CIRC-11182`
+- Mise en oeuvre des retenues pour fait de grève — `CIRC-3131`
+- application du décret 2003-426 du 9 mai 2003 relatif à la mise sur le marché des constituants et sous-systèmes assurant la sécurité des remontées mécaniques transposant la directive 2000/9/CE du Parlement européen et du conseil du 20 mars 2000 relative aux installations à câbles transportant des personnes — `CIRC-26721`
+- INSTRUCTION N° 302143/DEF/SGA/DFP/PER/5 relative à la protection des personnes contre les effets des champs électromagnétiques émis par les équipements ou installations relevant du ministère de la défense — `CIRC-15411`
+- Concours particulier créé au sein de la dotation générale de décentralisation (DGD) au titre des ports maritimes de commerce et de pêche. Exercice 2003 : taux de concours et instructions relatives à la liquidation des droits des départements — `CIRC-11143`
+- Circulaire du 20/08/03 relative au décret n° 2003-767 du 1er août 2003 modifiant le décret du n° 77-1141 du 12 octobre 1977 pris pour l’application de l’article 2 de la loi n° 76-829 du 10 juillet 1976 sur la protection de la nature et le décret n° 85-453 du 23 avril 1985 pris pour l’application de la loi du 12 juillet 1983 relative à la démocratisation des enquêtes publiques et à la protection de l’environnement — `CIRC-28636`
+- Accompagnement installation-transmission — `CIRC-4645`
+- Cette circulaire expose les conditions d'octroi des paiements additionnels ( — `CIRC-10338`
+- Circulaire du 25 août 2003 relative à la compensation des accroissements de charges résultant de la souscription de contrats destinés à garantir les communes et leurs groupements contre les risques contentieux liés à la délivrance des autorisations d'ut — `CIRC-27290`
+- Dotation générale de décentralisation (D.G.D.) : exercice 2003 Compensation des accroissements de charges résultant de la souscription de contrats destinés à garantir les communes et leurs groupements contre les risques contentieux liés à la délivrance des autorisations d'utilisation du sol — `CIRC-15094`
+- CIRCULAIRE N° 15618/DEF/DCSSA/RH/PO relative à l'application des dispositions de l'article 33 du décret n° 74-515 du 17 mai 1974 (BOC, p. 1677) modifié — `CIRC-9618`
+- CIRCULAIRE DHOS/SDO/2003/413 du 27 aout 2003 relative aux etablissements de sante publics et prives pratiquant la reanimation, les soins intensifs et la surveillance continue — `CIRC-13354`
+- INSTRUCTION NA?A 1287/DEF/DPMAA/SDPO/BDO/A modifiant l'instruction nA? 270/DEF/DPMAA/SDPO/BDO/A du 1er juillet 2002 (BOC, p. 6017) relative aux officiers sous contrat de l'arm??e de l'air — `CIRC-3619`
+- INSTRUCTION N° 302219/DEF/SGA/DFP/PER/3 modifiant l'instruction interministérielle n° 301577/DEF/DFP/PER/3 du 1er juillet 1996 (BOC, p. 2918) instituant une indemnité de départ volontaire en faveur de certains ouvriers du ministère de la défense — `CIRC-10418`
+- INSTRUCTION N° 302220/DEF/SGA/DFP/PER/3 modifiant l'instruction n° 301581/DEF/DFP/PER/3 du 1er juillet 1996 (BOC, p. 2920) instituant une indemnité d'aide à la création ou à la reprise d'une entreprise en faveur de certains ouvriers de la défense — `CIRC-11281`
+- INSTRUCTION N° 302221/DEF/SGA/DFP/PER/3 instituant une indemnité de départ volontaire en faveur de certains ouvriers mis à la disposition de l'entreprise nationale DCN — `CIRC-13840`
+- INSTRUCTION NÂ°Â 302222/DEF/SGA/DFP/PER/3 instituant une indemnitÃ© d'aide Ã la crÃ©ation ou Ã la reprise d'une entreprise en faveur de certains ouvriers mis Ã la disposition de l'entreprise nationale DCN — `CIRC-26123`
+- CIRCULAIRE N° 250/DEF/DCCM/LOG/COMB relative aux combustibles de navigation : approvisionnement des dépôts d'hydrocarbures de la marine, stockage et délivrance aux bâtiments — `CIRC-10195`
+- INSTRUCTION N° 11990/DEF/CAB/SDBC/DECO relative à l'application de la décision n° 11989 du 28 août 2003 (BOC, p. 5997) fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République démocratique du Congo » — `CIRC-11929`
+- INSTRUCTION NA?A 13550/DEF/GEND/PM/AF/RAF relative ? la contribution de l'??tat ? l'alimentation des militaires ? solde mensuelle appartenant aux corps de soutien de la gendarmerie nationale — `CIRC-5005`
+- Cette note a pour objet la mise à jour du répertoire des changements intervenus en matière de réglementation phytosanitaire et de pratiques professionnelles pour l'année 2002 — `CIRC-20442`
+- INSTRUCTION INTERMINISTÉRIELLE N°302252/DEF/SGA/DFP/PER/ 3 modifiant l'instruction interministérielle n° 19449/ DEF/DFP/PER/3 du 29 avril 1997 (BOC, p. 6439) instituant un complément exceptionnel de restructuration en faveur de certains ouvriers du ministère de la défense — `CIRC-5595`
+- INSTRUCTION N° 172/DEF/EMM/OPL/DPE relative au soutien sanitaire des forces navales en opérations — `CIRC-20943`
+- Bilan et évaluation de l'offre de formation en internat en clinique des animaux de compagnie — `CIRC-19701`
+- CIRCULAIRE N° 16061/DEF/DCSSA/RH/FORM/FG modifiant la circulaire n° 9788/DEF/DCSSA/RH/ENS/2 du 2 juin 2003 (BOC, p. 4917) relative à l'autorisation de suivre l'enseignement conduisant au diplôme d'État d'infirmier du personnel militaire infirmier et technicien des hôpitaux des armées dans le cadre de la promotion professionnelle au titre de la formation continuedans un institutde formation en soins infirmiers en 2003 — `CIRC-7299`
+- Deux tableaux récapitulatifs recensant les actions qui seront subventionnées en 2004 — `CIRC-15361`
+- La présente note de service décrit les modalités de mise en uvre des mesures de surveillance et d'éradication de la tremblante des petits ruminants — `CIRC-10522`
+- La présente note décrit le dispositif retenu pour la mise en place des deux formations — `CIRC-7621`
+- Fonds de concours versés au profit du budget général — `CIRC-6841`
+- R??partition du concours particulier cr???? au sein de la dotation g??n??rale de d??centralisaiton au titre de l'??tablissement et de la mise en oeuvre des documents d'urbanisme. Exercice 2003 — `CIRC-3696`
+- Contribution du ministère des sports à l'appel à projets "le lien social par le sport" organisé par le dispositif national "fais-nous rêver" — `CIRC-25759`
+- Mise en ligne du titre emploi simplifié agricole sur le site Net-entreprises — `CIRC-16476`
+- INSTRUCTION N° 935/DEF/EMAT/OE/ORG/1/314 relative aux attributions des commandants d'école d'application — `CIRC-13231`
+- Accueil en collectivité des enfants et des adolescents atteints de troubles de la santé évoluant sur une longue période — `CIRC-1894`
+- Accueil en collectivité des enfants et des adolescents atteints de troubles de la santé évoluant sur une longue période — `CIRC-43693`
+- Evaluation de la convention d'objectifs et de gestion pour l'année 2003 — `CIRC-18439`
+- Modalités d'accueil en milieu professionnel d'élèves mineurs de moins de seize ans — `CIRC-1891`
+- Recouvrement des créances des associations syndicales en cas de procédures collectives — `CIRC-13469`
+- CIRCULAIRE NA?DSS/DACI/2003/431 du 10 septembre 2003 relative au b??n??fice du maintien de droit aux prestations des assurances maladie et maternit?? en faveur des personnes qui se d??placent hors de France — `CIRC-3979`
+- Circulaire du 10 septembre 2003 relative à la gestion des archives des juridictions de l'ordre judiciaire et aux tris et versement aux Archives départementales — `CIRC-43720`
+- Circulaire du 10/09/2003 relative à la promotion de l’énergie éolienne terrestre — `CIRC-27339`
+- INSTRUCTION N° 40/DEF/DCCM/LOG/AF relative à l'approvisionnement du matériel relevant de la compétence du bureau des approvisionnements de la flotte du service du commissariat — `CIRC-12635`
+- Circulaire MAPAAR/DGAFAR - MEDD/DE/PGE/BLP n° 03/15 – MSFPH/DGS n° 2003/433 du 11 septembre 2003 relative aux modalités de mise en œuvre du 3ème programme d’action dans les zones vulnérables au titre de la directive n° 91/676/CEE du 12 décembre 1991 concernant la protection des eaux contre la pollution par les nitrates à partir de sources agricoles, dite directive — `CIRC-29047`
+- Circulaire du 11/09/03 relative aux modalités de mise en œuvre du 3e programme d’action dans les zones vulnérables au titre de la directive n° 91/676/CEE du 12 décembre 1991 concernant la protection des eaux contre la pollution par les nitrates à partir de sources agricoles, dite directive « nitrates » — `CIRC-28460`
+- Contrôle périodiques du système AIS par l'ANFR — `CIRC-26860`
+- Circulaire du 12 septembre 2003. Instructions relatives au fonctionnement des juridictions de proximité — `CIRC-2217`
+- Instruction du 12 septembre 2003 relative au certificat de navigabilité restreint d’aéronef sans responsable de navigabilité de type (C.D.N.R.) — `CIRC-27999`
+- CIRCULAIRE DREES/DMSI/2003/442 du 15 septembre 2003 relative aux modifications des nomenclatures utilisées dans le répertoire FINESS — `CIRC-7502`
+- La prA?sente circulaire prA?cise les modalitA?s de mise en oeuvre et de gestion du Fonds d'allA?gement des charges (FAC) destinA? aux A?leveurs de porcs, rA?cents investisseurs, qui connaissent de graves difficultA?s financiA?res — `CIRC-4488`
+- CIRCULAIRE N°DSS/DACI/2003/443 du 16 septembre 2003 relative au bénéfice des droits aux prestations familiales et aux prestations de l’assurance maladie et maternité en faveur des travailleurs détachés — `CIRC-18093`
+- CIRCULAIRE N°DSS/DACI/2003/444 du 16 septembre 2003 concernant l’application de certaines dispositions de l’accord de coordination des régimes métropolitains et calédoniens de sécurité sociale relatives aux soins de santé — `CIRC-15861`
+- Cette circulaire reconduit la procdure en faveur des producteurs mixtes, au titre de la campagne 2003/2004 (lait) — `CIRC-21333`
+- Circulaire du 16 septembre 2003 relative à la mise en œuvre de l’arrêté du 16 septembre 2003 portant sur les classes de précision applicables aux catégories de travaux topographiques réalisés par l’Etat, les collectivités locales et leurs établissements publics ou exécutés pour leur compte (Journal officiel du 30 octobre 2003) — `CIRC-27983`
+- La prA?sente circulaire dA?finit les conditions d'octroi et la procA?dure d'attribution d'une indemnitA? ... l'abandon total ou partiel de la production laitiA?re — `CIRC-4922`
+- La présente circulaire concerne la mise en uvre de prêts calamités à conditions exceptionnelles, l'intervention du Fonds d'allègement des charges (FAC) et le dispositif de prêts de consolidation d'échéance en capital et intérêts de prêts professionnels — `CIRC-12358`
+- Lettre-circulaire du 16 septembre 2003 relative au renforcement du contrôle sanitaire des eaux pendant la période de sécheresse et la transmission d'information, via les DRASS, sur les problèmes de quantité d'eau et sur les problèmes de qualité de l'eau liés à la sécheresse — `CIRC-20565`
+- Circulaire DGS/SD7A n° 2003-445 du 17 septembre 2003 concernant les modalités d'application de l'arrêté relatif aux méthodes d'analyse d'échantillons d'eau et à leurs caractéristiques de performance — `CIRC-6381`
+- Consultations organisées afin de déterminer les organisations syndicales aptes à désigner des représentants aux comités techniques paritaires communs au rninistère de la jeunesse, de I'éducation nationale et de la recherche et au ministère des sports, au comité technique paritaire de I'INJEP et aux comités techniques paritaires centraux des établissements publlcs placés sous I'autorité du ministre des sports — `CIRC-25763`
+- INSTRUCTION N° 12880/DEF/CAB/SDBC/DECO modifiant l'instruction n° 788/DEF/CAB/SDBC/DECO du 24 janvier 2000 (BOC, p. 730) relative à l'application de la décision n° 42487/DEF/CC/DECO du 19 novembre 1999 fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil « République du Congo » — `CIRC-7623`
+- INSTRUCTION N° 201731/DEF/SGA/DFP/FM/1 modifiant l'instruction n° 200900/DEF/SGA/DFP/FM/1 du 7 juin 2001 (BOC, p. 3450) portant application des dispositions organisant la procédure de recours administratif préalable aux recours contentieux formés à l'encontre d'actes relatifs à la situation personnelle des militaires — `CIRC-8410`
+- INSTRUCTION N° 171/DEF/DCCM/ADM/UNITES modifiant l'instruction n° 11/DEF/DCCM/ADM/UNITES du 11 janvier 2003 (BOC, p. 1050) relative à la mise en uvre de procédures formalisées de contrôle interne au sein des formations de la marine relevant des autorités de commandement — `CIRC-17395`
+- CIRCULAIRE N°DSS/2C/2003/456 du 23 septembre 2003 relative au cumul de l’allocation de cessation anticipée d’activité des travailleurs de l’amiante avec une pension d’invalidité et aux règles d’affiliation au régime de sécurité sociale pour la couverture maladie et maternité — `CIRC-13605`
+- INSTRUCTION N° 2030/DEF/DPMAA/BEG/LEG/REGL modifiant l'instruction n° 2520/DEF/DPMAA/REG/LEG/REGL du 16 janvier 2002 (BOC, p. 919) relative au cycle de formation des sous-officiers de carrière retenus pour un recrutement au grade de lieutenant de carrière et des élèves sous contrat des corps des officiers mécaniciens de l'air et des officiers des bases de l'air — `CIRC-6290`
+- Le plafond d'investissement éligible par projet d'investissement fonctionnel est fixé à 150 000  par unité de travail humain (UTH). Ce plafond doit être vérifié pour l'ensemble des aides publiques mobilisées sur le projet d'investissement fonctionnel — `CIRC-18327`
+- Seuils euro — `CIRC-10455`
+- Organisation commune du march?? vitivinicole - Aide ? l'??laboration de jus de raisins — `CIRC-4582`
+- Cette note de service a pour objet d'apporter des précisions sur la mise en uvre du contrôle en cours de formation relatif à l'évaluation du module G1 dans le cadre de l'épreuve A du BEPA — `CIRC-17444`
+- Valorisation des fonctions sociale et éducative du sport — `CIRC-25764`
+- Déconcentration de la procédure d'expertise des projets de constructions universitaires — `CIRC-1895`
+- Circulaire du 29/09/03 relative aux installations classées - dépôt et traitement des cadavres, débris et issues d’origine animale — `CIRC-28332`
+- Base de données relative à I'observatoire des Ressources et Activités des Structures Sportives Aidées par le Ministère des Sports (O.R.A.S.S.A.Mi.S) — `CIRC-25766`
+- INSTRUCTION N° 2966/DEF/DPMM/2/RA modifiant l'instruction n° 81/DEF/DPMM/2/A du 11 avril 2002 (BOC, p. 2651) relative aux modalités d'admission dans les corps des majors des équipages de la flotte et majors des ports — `CIRC-19087`
+- INSTRUCTION N° 667/DEF/DCCAT/ABF/AF/1 modifiant l'instruction n° 1845/DEF/DCCAT/ABF/AF/1 du 24 avril 2002 (BOC, p. 3017) relative aux conditions d'organisation des manifestations par les formations de l'armée de terre — `CIRC-14436`
+- Modification de la circulaire du 19 octobre 2000 relative à l'application du décret n°99-1060 du 16 décembre 1999 relatif aux subventions de l'Etat pour les projets d'investissements — `CIRC-2190`
+- Niveau sonore aux oreilles du conducteur de tracteurs agricoles et forestiers à roues - Dispositions transitoires — `CIRC-19820`
+- Circulaire du 02/10/03 relative aux mesures d’application immédiate introduites par la loi n° 2003-699 en matière de prévention des risques technologiques dans les installations classées — `CIRC-28413`
+- Circulaire du 02/10/2003 n°03.00.510.001.1 relative au contrôle métrologique des dispositifs de transfert des quantités mesurées (DTQM) associés à des ensembles de mesurage de chargement en source — `CIRC-1789`
+- Circulaire du 2 octobre 2003 relative aux mesures d'application immédiate introduites par la loi n° 2003-699 en matière de prévention des risques technologiques dans les installations classées — `CIRC-27559`
+- Conditions d'octroi des paiements additionnels ( — `CIRC-9556`
+- Circulaire DRT n° 2003/16 du 3 octobre 2003 relative au traitement des recours hiérarchiques formés contre les décisions des inspecteurs et des directeurs du travail en matière de salariés protégés et d'élections professionnelles — `CIRC-2110`
+- Circulaire n° 2003-59 du 3 octobre 2003 relative à la dématérialisation des procédures de passation de marchés publics (texte non paru au Journal officiel) — `CIRC-27878`
+- CIRCULAIRE NA?A 12356/DEF/COFAT/DEF/B/COORD/FORM relative ? la formation de sp??cialit?? ??l??mentaire des militaires du rang du domaine de sp??cialit??s s??curit?? — `CIRC-4236`
+- CIRCULAIRE N°DGS/DGAL/DGCCRF/2003/475 du 7 octobre 2003 relative à la répartition des inspections — `CIRC-5943`
+- INSTRUCTION N° 41070/DEF/GEND/RH/RF/REC modifiant l'instruction du 24 mai 2002 (BOC, 2003 p. 1129) relative au recrutement des sous-officiers de gendarmerie — `CIRC-8441`
+- CIRCULAIRE N° 11025/DEF/PMAT/EG/B modifiant la circulaire n° 1420/DEF/PMAT/EG/B du 23 juin 1998 (BOC, p. 2558) relative à la gestion nominative du personnel militaire de l'armée de terre — `CIRC-14391`
+- CIRCULAIRE N° 17985/DEF/DCSSA/RH/FORM modifiant la circulaire n° 1788/DEF/DCSSA/RH/ENS/2 du 12 juin 1996 (BOC, p. 2732) relative à la formation technique du premier et du deuxième niveaux du personnel non officier du domaine de spécialités « santé », nature de filière « administration générale du service de santé » et à la formation au brevet supérieur de technicien de l'armée de terre (BSTAT) du personnel non officier natures de filières « services d'hospitalisation et unités de soins », « services techniques communs et suivi technique des matériels santé » — `CIRC-20192`
+- Circulaire DCE n° 2003-07 du 08/10/03 relative au cahier des charges pour l’évolution des réseaux de surveillance des eaux souterraines en France, en application de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l’eau — `CIRC-28803`
+- INSTRUCTION N° 405/DEF/DPMM/1/E modifiant l'instruction n ° 196/DEF/DPMM/1/E du 26 mars 2003 (BOC, p. 3120) relative à l'attribution du diplôme technique — `CIRC-11705`
+- CIRCULAIRE N°DSS/DACI/2003/477 du 9 octobre 2003 relative à la législation de sécurité sociale applicable à certains employés de l’aéroport de Bâle-Mulhouse — `CIRC-18951`
+- Circulaire (SOCF0310087C) relative au relevement du plafond maximal de participation de l'Etat au financement des cellules de reclassement entreprises ou interentreprises — `CIRC-595`
+- CIRCULAIRE N° 9600/DEF/DCSSF/SDT relative aux chauffe-eau embarqués. Règles d'entretien — `CIRC-12578`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-15533`
+- Circulaire du 13/10/2003 relative à la diversification du bouquet énergétique — `CIRC-27113`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-10797`
+- INSTRUCTION NA? 41820/DEF/GEND/RH/RF/REC relative au recrutement des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale — `CIRC-6131`
+- Modalités de mise en place des commissions paritaires consultatives régionales prévues au Protocole pour la gestion des personnels contractuels recrutés et rémunérés sur les budgets des EPLEFPA en fonction dans les CFPPA et CFA — `CIRC-9539`
+- La note de service d??termine les modalit??s de suivi des recommandations applicables tant par les directions d'administration centrale que par les services d??concentr??s — `CIRC-5292`
+- INSTRUCTION N° 18594/DEF/DCSSA/PM/MS modifiant l'instruction n° 6429/DEF/DCSSA/RH/MINOC/1 du 13 mars 2001 (BOC, p. 1840)relative à la hiérarchie, au recrutement dans les corps, à l'avancement de grade des militaires infirmiers et techniciens des hôpitaux des armées, ainsi qu'à l'avancement de grade des sous-officiers féminins du service de santé des armées — `CIRC-21256`
+- CIRCULAIRE N° 2154/DEF/DCCAT/ABF/RD/5 modifiant la circulaire n° 31518/DEF/C/30 du 10 octobre 1989 (BOC, p. 4466) relative au remboursement des frais funéraires des militaires à solde spéciale décédés en service — `CIRC-12129`
+- CIRCULAIRE N° 357/DEF/SHOM/EM modifiant la circulaire n° 263/SHO/EM du 13 mars 1973 (mention au BOC, 1982, p. 3357) relative à la conservation des groupes d'avis aux navigateurs — `CIRC-20558`
+- Circulaire du 20 octobre 2003 relative à la protection des zones humides du Marais Poitevin — `CIRC-27605`
+- INSTRUCTION N° 536/DEF/DCCM/SD/LOG/HPC modifiant l'instruction n° 226/DEF/DCCM/SD/LOG/HCP du 20 mars 2003 (BOC, p. 2716) relative au régime d'habillement des élèves d'active du groupe des écoles du commissariat de la marine et du groupe écoles des affaires maritimes — `CIRC-6350`
+- INSTRUCTION N° 537/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 234/DEF/DCCM/SD/LOG/HCP du 25 mars 2003 (BOC, p. 2997) relative au trousseau des élèves de l'école navale, recrutement interne, de l'école militaire de la flotte et des aspirants du corps des officiers spécialisés de la marine recrutés au choix — `CIRC-12680`
+- Marchandises stratégiques. Réglementation relative aux biens et technologies à double usage — `CIRC-21708`
+- CIRCULAIRE DHOS/P1/2003/502 du 21 octobre 2003 relative a l-indemnisation du chomage des agents publics des etablissements de sante, sociaux et medico-sociaux publics — `CIRC-9761`
+- INSTRUCTION N° 9197-LP-02/DEF/DCSSF/SDT relative à la conduite et au contrôle des réducteurs de propulsion des bâtiments de surface — `CIRC-17959`
+- La présente note a pour objet de présenter le dispositif de formation organisé à l'attention des agents récemment chargés de la gestion des aides directes — `CIRC-5927`
+- Décision DM – T/P n° 32667 du 22/10/03 portant approbation de 7 cahier des charges — `CIRC-28882`
+- INSTRUCTION NA?A 18975/DEF/DCSSA/RH/FORM/FG modifiant l'instruction nA? 25881/DEF/DCSSA/RH/ENS/2 du 30 d??cembre 2002 (BOC, 2003, p. 932) relative ? l'enseignement militaire sup??rieur ouvert aux militaires infirmiers et techniciens des h?Zpitaux des arm??es (MITHA) — `CIRC-4333`
+- INSTRUCTION N° 540/DEF/DCCM/LOG/HCP modifiant l'instruction n° 392/DEF/DCCM/SD/LOG/HCP du 11 juillet 2002 (BOC, p. 5438) relative au régime d'habillement du personnel masculin non officier — `CIRC-13474`
+- Orientation pour une politique en matière d'enseignements artistiques et d'action culturelle — `CIRC-1899`
+- Circulaire du 17/02/2003 relative au Fonds d’intervention pour les services, l’artisanat et le commerce — `CIRC-1519`
+- Instruction n° I 2003-04 du 24 octobre 2003 relative à l’adaptation du dispositif des aides de l’Agence (texte non paru au Journal officiel) — `CIRC-27199`
+- Mise en oeuvre du compte épargne-temps dans les services déconcentrés et établissements relevant du ministère chargé de la jeunesse et du ministère chargé des sports — `CIRC-3132`
+- Le contingent dachat en franchise de TVA et le régime des AI2 à limportation — `CIRC-12513`
+- Application de la loi "pour l'initiative économique" — `CIRC-17437`
+- Importation, exportation et réexportation des espèces de faune et de flore sauvages menacées dextinction et des parties ou produits qui en sont issus — `CIRC-7458`
+- Préparation du rapport du Gouvernement au Parlement sur le contrôle à posteriori exercé par les actes des collectivités locales - années 2001, 2002 et 2003 — `CIRC-9984`
+- Suite à l'abrogation du décret n°67-295 du 31 mars 1967, cette note met à jour les modèles de contrats et d'arrêtés relatifs au recrutement d'agents non titulaires dans le secteur vétérinaire — `CIRC-19751`
+- CIRCULAIRE N° 19486/DEF/DCSSA/RH/RECRUT/SR modifiant la circulaire n° 13297/DEF/DCSSA/RH/ENS/1 du 11 juillet 2003 (BOC, p. 5531) relative à l'ouverture en 2004 de concours pour le recrutement d'assistants du service de santé des armées — `CIRC-12010`
+- La présente circulaire a pour objet de définir les modalités d'élaboration, de signature et de suivi des contrats d'agriculture durable — `CIRC-17452`
+- Évaluation de l'enseignement général aux examens du CAP — `CIRC-1900`
+- Charte d'utilisation des technologies de l'information et de la communication — `CIRC-3134`
+- Fiches techniques sur les manifestations et compétitions sportives se déroulant sur la voie publique — `CIRC-25767`
+- INSTRUCTION N° 437504/DEF/SGA/DFP/GPC relative à la notation des fonctionnaires du ministère de la défense et valant guide du notateur à jour de ses modificatifs des 31 octobre 2004 et 31 octobre 2005 — `CIRC-8303`
+- Projet de loi de décentralisation du RMI et de création du RMA — `CIRC-14350`
+- Amiante dans les immeubles bâtis — `CIRC-12304`
+- CIRCULAIRE DHOS/O4/DGS/DGAS/2003/517 du 3 novembre 2003 relative a la prise en charge des accidents vasculaires cerebraux — `CIRC-7243`
+- Automatisation des transferts divers entre comptables sup??rieurs — `CIRC-5054`
+- Circulaire n° 2003/019 DAG/SDAJ/CDJA du 5 novembre 2003 relative à la redevance d’archéologie préventive (texte non paru au Journal officiel) — `CIRC-27239`
+- INSTRUCTION NA?A 553/DEF/DCCM/SD/LOG/HCP modifiant l'instruction nA? 294/DEF/DCCM/SD/LOG/HCP du 3 mai 2002 (BOC, p. 3759) relative ? l'habillement des volontaires aspirants de la marine nationale — `CIRC-3473`
+- redevance d’archéologie préventive — `CIRC-351`
+- Évaluation spécifique organisée pour les candidats aux baccalauréats général et technologique dans les sections européennes ou de langues orientales à compter de la session 2004 — `CIRC-1901`
+- LISTE DES INSTALLATIONS PLACEES SOUS LE REGIME DE L'USINE EXERCEE DE VALORISATION DE DECHETS ET RESIDUS D'HYDROCARBURES — `CIRC-21750`
+- Circulaire DGS n° 524/DE n° 19-03 du 7 novembre 2003 relative aux mesures à mettre en oeuvre en matière de protection des systèmes d'alimentation en eau destinée à la consommation humaine, y compris les eaux conditionnées, dans le cadre de l'application du plan VIGIPIRATE — `CIRC-19331`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-7793`
+- CIRCULAIRE N° 1295/DEF/DCCM/PERS/MIL relative au concours ouvert en 2004 pour le recrutement d'officiers du corps technique et administratif de la marine — `CIRC-8864`
+- Code d'usages « truffe » et « truffe fantaisie » — `CIRC-2206`
+- INSTRUCTION NA?A 202031/DEF/SGA/DFP/FM/1 modifiant l'instruction nA? 200220/DEF/DRF/FM/1 du 12 f??vrier 1991 (BOC, p. 614) relative aux cong??s li??s ? la maternit?? ou ? l'adoption — `CIRC-5852`
+- Comptabilité générale de l'Etat — `CIRC-6378`
+- Règlementation financière et comptable des établissements publics nationaux à caractère administratif. Tome 2 : Tome budgétaire. Titre 1 - Budget et procédure budgétaire — `CIRC-13234`
+- Sécurité des transports de fonds : application du décret du 18 décembre 2000 (aménagements immobiliers — `CIRC-21413`
+- INSTRUCTION N° 570/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 239/DEF/DCCM/SD/LOG/HPC du 26 mars 2003 (BOC, p. 3024) relative à la gestion des effets spéciaux destinés au personnel de la réserve opérationnelle de la marine nationale — `CIRC-19606`
+- INSTRUCTION N° 571/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 341/DEF/DCCM/SD/LOG/HCP du 6 juin 2002 (BOC, p. 4229) relative à l'habillement des volontaires dans les armées servant dans la marine nationale — `CIRC-13075`
+- Modification du seuil fixant le nombre de participants a partir duquel une rave partie ou une free partie doit faire l'objet d'une déclaration préalable en préfecture — `CIRC-6589`
+- CIRCULAIRE N° 1154/DEF/DCCM/ADM/SDPS modifiant la circulaire n o 789 /DEF/DCCM/ADM/SDPS du 24 juillet 2003 (BOC, p. 5598) organisant le fonctionnement du centre inter-unités local d'administration des marins de Brest — `CIRC-18914`
+- Convention type concernant les périodes de formation en milieu professionnel à l'étranger des élèves en formation professionnelle de niveaux V et IV — `CIRC-1904`
+- Circulaire relative au recueil, à la transmission et à la diffusion de l'information nautique — `CIRC-26999`
+- INSTRUCTION N° 19180/DEF/GEND/PM/AF/RAF modifiant l'instruction n° 18300/DEF/GEND/PM/LOG/ADM du 29 septembre 1999 (BOC, 2000, p. 167) relative à l'organisation et au fonctionnement des cercles dans la gendarmerie — `CIRC-20692`
+- INSTRUCTION N° 19190/DEF/GEND/PM/AF/RAF modifiant l'instruction n° 25200/DEF/GEND/LOG/ADM du 21 septembre 1983 (BOC, p. 7775) relative à l'organisation et au fonctionnement des foyers dans la gendarmerie — `CIRC-12222`
+- INSTRUCTION N°2477 /DEF/DPMAA/BEG/LEG/REGL modifiant l'instruction n° 1370/DEF/DPMAA/BRF/FORM/BST du 22 février 1995 (BOC, p. 1289) relative à l'épreuve d'entretien des sous-officiers « présélection rang » (PSR) — `CIRC-20424`
+- CIRCULAIRE N° 1100 /DEF/DPMM/2/ASC modifiant la circulaire n° 177/DEF/DPMM/2/ASC du 23 octobre 2002 (BOC, p. 7906) relative à la liste des formations comportant des postes d'officiers mariniers à compétence sous-marine et à qualification « atomicien porte-avions nucléaire » — `CIRC-21729`
+- Instruction relative a la coordination des interventions des services deconcentres du ministere de la jeunesse\_de l\_education nationale et de la recherche dans le developpement des projets educatifs locaux — `CIRC-5525`
+- FORMATION FERTILISATION AZOTEE — `CIRC-11197`
+- Organisation commune du marché vitivinicole - Aide à l'élaboration de jus de raisins - Modificatif n° 1 — `CIRC-13026`
+- Contrôle des conditions de paiement des pensions — `CIRC-11562`
+- INSTRUCTION N° 2147/DEF/EMAT/PRH/EG/OFF modifiant l'instruction n° 694/DEF/EMAT/PRH/EG/OFF du 7 juin 2002 (BOC, p. 4538) fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement des concours d'admission ouverts aux sous-officiers de carrière ou sous contrat de l'armée de terre, titulaires de l'un des brevets donnant accès à l'échelle de solde n° 4, au titre des écoles de formation des officiers du corps technique et administratif en vue de leur recrutement comme officiers des services (concours OAES) — `CIRC-17530`
+- BACCALAURÉAT - Épreuves de cinéma et audiovisuel des baccalauréats général et technologique à compter de la session 2004 — `CIRC-1906`
+- CIRCULAIRE DHOS/P1/2003/536 du 24 novembre 2003 modifiant la circulaire (DHOS/P1/2003/289 du 18 juin 2003) relative a la composition et a la constitution des commissions administratives paritaires locales et departementales de la fonction publique hospitaliere dans les etablissements mentionnes a l-article 2 de la loi 86-33 du 9 janvier 1986 autres que l-Assistance publique- hopitaux de Paris — `CIRC-14606`
+- INSTRUCTION N° 582/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 475/DEF/DCCM/SD/LOG/HCP du 9 septembre 2002 (BOC, p. 6967) relative au régime d'habillement du personnel féminin non officier engagé ou de carrière — `CIRC-9555`
+- Le CGA est une manifestation officielle du ministère de l'agriculture, de l'alimentation, de la pêche et des affaires rurales — `CIRC-20096`
+- Plans de comptes applicables à certains établissements publics départementaux ou associant un département — `CIRC-9014`
+- Épreuve obligatoire de musique du baccalauréat général, série L, à compter de la session 2004 — `CIRC-1905`
+- Circulaire du 25/11/03 relative à l’interprétation du règlement européen (CE) n° 1774/2002 du 3 octobre 2002 établissant les règles sanitaires applicables aux sous-produits animaux non destinés à l’alimentation humaine — `CIRC-28284`
+- CIRCULAIRE N°DSS/DACI/2003/543 du 26 novembre 2003 relative à l’accès en Suisse de personnes résidant en France — `CIRC-17818`
+- INSTRUCTION N° 50238/DEF/SGA/DAJ/DAPM/EO relative à la gratuité de l'alimentation du fait des astreintes de service du personnel du service de la justice militaire — `CIRC-8272`
+- CIRCULAIRE N° 440485/DEF/SGA/DFP/GPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions d'analyste au titre de l'année 2004 — `CIRC-13847`
+- INSTRUCTION N° 35988/DEF/DCMAT/SDA/RM/RD modifiant l'instruction n° 7601/DEF/DCMAT/SDA/RM/RD - DEF/DCSEA/SDE/2/MAINT/SOUT du 1er février 2000 (BOC, p. 1879) sur la comptabilité et la gestion des matériels ressortissant au matériel de l'armée de terre et au service des essences détenus par les formations de l'armée de terre — `CIRC-9908`
+- Modifications apport??es au mod?sle de permis de conduire communautaire ? compter du 1er mai 2004 — `CIRC-4907`
+- Service par les caisses d'allocations familiales de la "prestation d'accueil du jeune enfant" aux personnels de droit public rémunérés par les administrations de l'Etat — `CIRC-2181`
+- Affiliation des pêcheurs à pied au régime spécial de sécurité sociale des marins — `CIRC-26789`
+- Circulaire prise en application de l'arrêté du 3 février 2003 relatif aux critères et modalités d'agrément des organismes préparant au titre professionnel du ministère chargé de l'emploi — `CIRC-1237`
+- Gestion financière des caisses de mutualité sociale agricole — `CIRC-21505`
+- La santé des élèves : programme quinquennal de prévention et d'éducation — `CIRC-1907`
+- Organisation commune du marché vitivinicole - Aide à l'élaboration de jus de raisins — `CIRC-8087`
+- Règlement des sinistres liés aux opérations des comptables du Trésor agissant en qualité de préposés de la Caisse des Dépôts et Consignations — `CIRC-16207`
+- Dotations aux collectivités locales — `CIRC-6379`
+- Décision DM-T/P n° 32 719 du 02/12/03 relative à la première requalification périodique de certaines tuyauteries équipant les centrales nucléaires de production d'électricité — `CIRC-28269`
+- Développement des formations ouvertes et à distance (FOAD) — `CIRC-11673`
+- INSTRUCTION N° 46900/DEF/GEND/RH/RF/REC modifiant l"instruction N° 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 (BOC, 2003, p. 1129; BOEM 651) relative au recrutement des sous-officiers de gendarmerie (à jour de son 1er modificatif du 14 octobre 2002) — `CIRC-13597`
+- La présente note de service se propose d'élargir les choix concernant les lieux et thèmes de stage pour les candidats préparant le BTSA — `CIRC-7572`
+- Présentation et mise en place de l'application de suivi des déplacements en administration centrale. Définitions et principes — `CIRC-11423`
+- Rénovation du mode de gestion des établissements publics du ministère des sports — `CIRC-25768`
+- Cadre de travail des commissions régionales de l'agriculture raisonnée et de la qualification des exploitations — `CIRC-21425`
+- Circulaire UHC/DU3/21 n° 2003-70 du 3 décembre 2003 relative à la revalorisation annuelle de la participation pour non-réalisation d’aires de stationnement (texte non paru au Journal officiel) — `CIRC-27287`
+- Circulaire UHC/DU3/22 n° 2003-71 du 3 décembre 2003 relative à l’actualisation annuelle de la taxe locale d’équipement et des taxes assimilées (texte non paru au Journal officiel) — `CIRC-27291`
+- INSTRUCTION N° 191/DEF/DCCM/ADM/UNITES modifiant l'instruction n° 1500/DEF/CMa/1 du 9 décembre 1982 (BOC, p. 5370) relative aux coopératives d'unité — `CIRC-9621`
+- INSTRUCTION N° 303218/DEF/SGA/DFP/PER/5 modifiant l'instruction n° 300506/DEF/DFP/PER/5 du 5 mars 1998 (BOC, p. 1238) relative au recueil des dispositions de prévention élaboré par le chef d'organisme — `CIRC-9987`
+- INSTRUCTION N° 303219/DEF/SGA/DFP/PER/5 modifiant l'instruction n° 303747/DEF/SGA/DFP/PER/5 du 17 décembre 2001 (BOC, 2002, p. 730) relative aux fiches emploi-nuisances mises en uvre dans les organismes du ministère de la défense — `CIRC-17168`
+- Circulaire n° 2003-74 du 5 décembre 2003 relative aux plafonds de ressources applicables en 2004 (texte non paru au Journal officiel) — `CIRC-27552`
+- Application de nouvelles mesures en matière d'indemnisation du chômage à compter du 1er janvier 2003 et du 1er janvier 2004 — `CIRC-3136`
+- Cette circulaire rectifie ou compl?ste certaines dispositions de la circulaire DPEI/SDEPA/C2001- 4023 du 23 avril 2001 et de la circulaire modificative DPEI/SPM/SDEPA/C2002-4021 du 15 avril 2002 — `CIRC-4910`
+- Charte des droits et libertés de la personne accueillie, mentionnée à l'art. L.311-4 du CSAF — `CIRC-3279`
+- EMPRUNT 4,50 % 1952 A CAPITAL GARANTI — `CIRC-14451`
+- CIRCULAIRE N° 20700/DEF/GEND/PM/AF/RAF modifiant la circulaire n° 28400/DEF/GEND/LOG/ADM du 4 novembre 1993 (BOC, 1994, p. 365) relative aux liaisons administratives effectuées par les militaires de la gendarmerie en vue de reconnaître leur nouvelle affectation — `CIRC-9573`
+- Circulaire du 09/12/2003 n°03.00.251.008.1 relative aux modalités de vérification de certains cinémomètres — `CIRC-1788`
+- Instructions relatives aux CCF des épreuves E et F et diffusion de la grille d'aide à l'évaluation pour l'épreuve ET 2 du BEPA — `CIRC-6646`
+- sécurité des systèmes de transport public guidés en application du décret n 2003-425 du 9 mai 2003 relatif à la sécurité des transports publics guidés — `CIRC-26675`
+- Baccalauréat, série littéraire - Épreuve de spécialité musique pour les candidats aveugles — `CIRC-1908`
+- CIRCULAIRE N° 620/DEF/DCSSA/AJA/CBDS modifiant la circulaire n° 34 /DEF/DCSSA/AAF/AAGDS du 4 janvier 2002 (BOC, p. 459) relative à l'application du forfait journalier dans les hôpitaux des armées — `CIRC-12824`
+- CIRCULAIRE du 10 décembre 2003 relative à la protection de la population contre les risques sanitaires liés à une exposition à lamiante dans les immeubles bâtis — `CIRC-13300`
+- Circulaire du 10/12/03 relative aux Installations classées : installations de combustion utilisant du biogaz — `CIRC-28354`
+- Circulaire du 10/12/03 relative à application de l’arrêté ministériel du 16 juillet 1997 relatif aux installations de réfrigération employant l’ammoniac comme fluide frigorigène — `CIRC-28333`
+- Circulaire du 10/12/03 relative à l’application de la rubrique n° 2510 de la nomenclature des installations classées — `CIRC-28580`
+- Circulaire n° 2003-73 UHC/QC1/24 DGS/SD7/613 du 10 décembre 2003 relative à la protection de la population contre les risques sanitaires liés à une exposition à l’amiante dans les immeubles bâtis (texte non paru au Journal officiel) — `CIRC-27428`
+- INSTRUCTION N° 265512/DEF/DGA/DRH modifiant l'instruction n° 286320/DEF/DGA/DRH du 6 novembre 2000 (BOC, p. 5361) portant règlement de l'école supérieure d'administration de l'armement — `CIRC-21655`
+- INSTRUCTION N° 47850/DEF/GEND/RH/P/RES modifiant l'instruction n° 41700/DEF/GEND/P du 24 août 1979 (BOC, 1983, p. 3027) relative à la position dans les cadres et à l'admission à l'honorariat des sous-officiers de réserve de la gendarmerie — `CIRC-9156`
+- Budgets régionaux - Services ferroviaires régionaux de voyageurs - Etat annexe — `CIRC-7256`
+- CIRCULAIRE DHOS/O1/2003/587 du 12 decembre 2003 relative aux modalites d-organisation de la permanence des soins en medecine ambulatoire — `CIRC-17992`
+- CIRCULAIRE N° 15394/DEF/COFAT/DEF/BCF relative à l'habilitation des cadres pour la mise en oeuvre des explosifs — `CIRC-6959`
+- Instruction P-R sur la comptabilité de l'État - tome 1 - système comptable et nomenclatures - volume 2 - titre 6 — `CIRC-6625`
+- Circulaire du 14/12/03 relative à la mise en conformité des usines d'incinération d'ordures ménagères avec les dispositions de l'arrêté du 20 septembre 2002 — `CIRC-28681`
+- Chèques-vacances — `CIRC-1909`
+- Circulaire DGS/DHOS/AFSSAPS n°2003-581relative aux recommandations concernant la conduite à tenir en cas de suspicion d'incident transfusionnel par contamination bactérienne — `CIRC-8862`
+- Circulaire n°DGS/DHOS/AFSSAPS/ 2003/582 du 15 décembre 2003 relative à la réalisation de lacte transfusionnel — `CIRC-15936`
+- Fonds de concours de l'Etat - Ministère de la Défense — `CIRC-4315`
+- INSTRUCTION N° 1536/DEF/EMAT/BPF/TIII/BF relative aux missions et aux attributions budgétaires du commandement de la formation de l'armée de terre érigé en centre de responsabilité budgétaire formation — `CIRC-15238`
+- Instruction n° 622/DEF/DCCM/SD/LOG/HCP relative à l'habillement des stagiaires de la préparation militaire « marine » (à jour de son 3e modificatif) — `CIRC-30701`
+- Instruction n° 623/DEF/DCCM/SD/LOG/HCP relative à l'habillement des stagiaires de la préparation militaire supérieure marine (à jour de son 1er modificatif) — `CIRC-31206`
+- Les stocks stratégiques de produits pétroliers en France métropolitaine et dans les départements d'outre-mer — `CIRC-21026`
+- Circulaire du 16/12/03 relative Installations classées - vigilance vis-à-vis du risque de légionellose — `CIRC-28429`
+- Conditions et modalités d'attribution du permis de mise en exploitation d'un navire de pêche en France métropolitaine — `CIRC-18030`
+- INSTRUCTION N° 1034/DEF/DPMM/SICM/OFF modifiant l'instruction n° 322/DEF/DPMM/SICM/OFF du 26 juin 2001 (BOC, p. 3917) relative au recrutement, à la scolarité et à l'administration des élèves en formation à l'école navale allemande, destinés à être recrutés comme officier de carrière de la marine nationale française — `CIRC-16970`
+- Stratégie ministérielle de réforme (SMR) — `CIRC-25769`
+- CIRCULAIRE DHOS/E2/DGS/SD5C/2003/591 du 17 decembre 2003 relative aux modalites de traitement manuel pour la desinfection des endoscopes non autoclavables dans les lieux de soins — `CIRC-8584`
+- CIRCULAIRE DHOS/P1/2003/592 du 17 decembre 2003 relative a l-application du decret (2001-1225 du 20 decembre 2001) portant creation d-une prime specifique d-installation et du decret (2001-1226 du 20 decembre 2001) portant creation d-une indemnite particuliere de sujetion et d-installation — `CIRC-10902`
+- Circulaire UHC/IUH1/26 n° 2003-76 du 17 décembre 2003 relative aux terrains familiaux permettant l’installation des caravanes constituant l’habitat permanent de leurs utilisateurs (texte non paru au Journal officiel) — `CIRC-27446`
+- INSTRUCTION N° 107/DEF/EMM/OPL/STN - N° 1654/DEF/DCSSA/OSP relative à l'organisation générale pour le maintien en condition opérationnelle du matériel santé des bâtiments de la marine au stade défini perfectible — `CIRC-16637`
+- Note d'interprétation DPPR/SEI/ GV-238 du 17/12/03 sur la précision relative au classement des installations classées relevant des rubriques 2660- 2661-2662-2663 de la nomenclature — `CIRC-28684`
+- Etablissements publics de santé — `CIRC-3798`
+- INSTRUCTION N° 635/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 229/DEF/DCCM/SD/LOG/HCP du 21 mars 2003 (BOC, p. 2989) relative au régime d'habillement des officiers et élèves servant sous contrat — `CIRC-8025`
+- INSTRUCTION N° 9/DEF/DCCM/LOG/AF relative à l'application dans la marine du régime de déconcentration budgétaire dit « régime des masses » — `CIRC-13083`
+- CIRCULAIRE N° 48790/DEF/GEND/RH/P/PSOCA modifiant la circulaire n° 10000/DEF/GEND/RH/P/PSOCA du 1er mars 2001 (BOC, p. 1767) relative à la gestion des sous-officiers de gendarmerie du groupement de sécurité et d'intervention de la gendarmerie nationale — `CIRC-14397`
+- Circulaire n° 2003-80 C-2003-03 du 19 décembre 2003 relative à la programmation de l’action et des crédits de l’ANAH en 2004 (texte non paru au Journal officiel) — `CIRC-27349`
+- INSTRUCTION N° 11200/DEF/GEND/RH/P/RES modifiant l'instruction n° 21000/DEF/GEND/RH/P/RES du 3 mai 2002 (BOC, p. 5133) relative à l'admission dans la réserve opérationnelle de la gendarmerie — `CIRC-13857`
+- CIRCULAIRE NA?DSS/2B/2003/612 du 22 d??cembre 2003 relative ? la prestation da??accueil du jeune enfant — `CIRC-3850`
+- CIRCULAIRE N° 442996/DEF/SGA/DFP/GPC/2/1 relative à l'organisation des concours réservés pour l'accès aux corps des attachés d'administration centrale, administratif supérieur des services déconcentrés, des secrétaires administratifs, des adjoints administratifs du ministère de la défense au titre de l'année 2004 — `CIRC-20531`
+- Circulaire du 22/12/03 relative à la liste des plans de prévention des risques technologiques par ordre de priorité — `CIRC-28657`
+- INSTRUCTION N° 1045/DEF/GEND/PM/AF/RAF modifiant l'instruction n° 29700/DEF/GEND/LOG/ADM du 24 novembre 1989 (BOC, p. 5514) relative à l'habillement des personnels de la gendarmerie placés en position d'activité ou de service détaché — `CIRC-13325`
+- INSTRUCTION N° 1045/DEF/GEND/PM/RF/RAF modifiant l'instruction n° 25200/DEF/GEND/LOG/ADM du 21 septembre 1983 (BOC, p. 7775) relative à l'organisation et au fonctionnement des foyers dans la gendarmerie — `CIRC-8501`
+- PRODUITS PETROLIERS UTILISES AUTREMENT QUE COMME CARBURANT OU COMBUSTIBLE DE CHAUFFAGE. - CAS DU FIOUL DOMESTIQUE - — `CIRC-12839`
+- Circulaire du 23 décembre 2003. Aide juridictionnelle et autres aides prévues par les articles 64-1 à 64-3 de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique : transmission par les CARPA à la Chancellerie des états prévus à l'article 36 du règlement-type; liquidation des dotations accordées aux barreaux — `CIRC-2219`
+- Circulaire du 23/12/03 relatives aux Installations classées. Schémas de maîtrise des émissions de composés organiques volatils — `CIRC-28808`
+- Circulare du 23/12/2003 relative aux installations classées. Schémas de maîtrise des émissions de composés organiques volatils — `CIRC-26563`
+- Les dispositifs de formation de formateurs internes — `CIRC-3556`
+- Circulaire du 24 d??cembre 2003 relative ? l'informatisation du domaine Habitat g??r?? par les services Sant??/Environnement des services d??concentr??s — `CIRC-4672`
+- Navires rouliers à passagers de classe B,C et D - Drome de sauvetage — `CIRC-26694`
+- CIRCULAIRE N°DSS/SD2A/2003/624 du 26 décembre 2003 relative à la mise en œuvre du décret n° 2003-1207 (du 18 décembre 2003) relatif à la participation de l'assuré aux frais de soins et modifiant le code de la sécurité sociale (deuxième partie : décrets en Conseil d'Etat) et de l'arrêté (du 18 décembre 2003) relatif aux conditions de suppression de la participation de l'assuré aux frais de soins pris en application de l'article R. 322-8 du code de la sécurité sociale — `CIRC-15371`
+- CIRCULAIRE N°DSS/DACI/2003/626 du 29 décembre 2003 relative au Protocole d’Entente franco-québécois relatif à la protection sociale des élèves et étudiants et des participants à la coopération en date (du 19 décembre 1998) et à ses arrangements administratifs d’application en date (du 21 décembre 1998 et 31 mai 2000) — `CIRC-15187`
+- Lettre du 29 décembre 2003 de la déléguée interministérielle à la ville, du directeur général de l’urbanisme, de l’habitat et de la construction à Mesdames et Messieurs les préfets de département, Mesdames et Messieurs les directeurs départementaux de l’équipement pour attribution, Madame et Messieurs les préfets de région, Messieurs les directeur régionaux de l’équipement pour information concernant les opérations urgentes de rénovation urbaine au titre de l’année 2004 — `CIRC-2803`
+- Organisation de l'élection des conseillers à l'Assemblée de Corse et des élections cantonales les 21 et 28 mars 2004 — `CIRC-5888`
+- Redevance sur les déchets d'exploitation des navires — `CIRC-18423`
+- Remboursement de bons du Trésor — `CIRC-20629`
+- CIRCULAIRE N°DGS/SD6D/2003/631 du 30 décembre 2003 relative aux modalités dapplication et au suivi de dispositifs mis en uvre par la loi (n° 2001-588 du 4 juillet 2001) relative à linterruption volontaire de grossesse et à la contraception — `CIRC-15249`
+- Circulaire DGS/SD7A n° 633 du 30 décembre 2003 relative à lapplication des articles R. 1321-1 et suivants du code de la santé publique concernant les eaux destinées à la consommation humaine, à l'exclusion des eaux minérales naturelles — `CIRC-13210`
+- Circulaire du 30/12/03 relative au programme de maîtrise des pollutions d’origine agricole – Actualités — `CIRC-28710`
+- Instruction n° I.-2003-05 du 30 décembre 2003 relative à diverses mesures applicables à compter du 1er janvier 2004 (texte non paru au Journal officiel) — `CIRC-27455`
+- Limitation du cumul des mandats et des fonction électives — `CIRC-20776`
+- Réforme de la procédure de versement des contributions sociales sur les revenus du patrimoine — `CIRC-15189`
+- Circulaire NOR:INTD0300125C du 31 décembre 2003 relative à la mise en oeuvre du Règlement (CE) n° 343/2003 du Conseil du 18 février 2003 — `CIRC-29171`
+- Mise à jour pour l'exercice 2004, des circulaires budgétaires et comptables applicables aux régions et à leurs établissements publics ( nomenclature M51), aux associations syndicales de propriétaires et aux syndicats mixtes de l'article L.5721-2 de code général des collectivités territoriales (nomenclature MI-M5-M7) — `CIRC-18998`
+
+## 2004
+
+- Circulaire de janvier 2004 sur les statistiques d'activités des associations d'aide aux victimes, de contrôle judiciaire, de mesures alternatives aux poursuites et de médiation familiale civile et des lieux-rencontres parents-enfants — `CIRC-2612`
+- INSTRUCTION relative aux opérations de recensement en vue de l'exécution du service national — `CIRC-15761`
+- Instruction de tri et de conservation des archives publiques de l’Office national interprofessionnel des vins (Onivins) – délégations régionales — `CIRC-212`
+- Traitement et conservation des archives relatives aux élections politiques postérieures à 1945 — `CIRC-207`
+- Traitement et conservation des archives relatives aux élections politiques postérieures à 1945 — `CIRC-44222`
+- CIRCULAIRE N° 63/DEF/DCSSA/RH/FORM/FG modifiant la circulaire n° 1788/DEF/DCSSA/RH/ENS/2 du 12 juin 1996 (BOC, p. 2732) relative à la formation technique du premier et du deuxième niveaux du personnel non officier du domaine de spécialités « santé », nature de filière « administration générale du service de santé » et à la formation au brevet supérieur de technicien de l'armée de terre (BSTAT) du personnel non officier natures de filières « services d'hospitalisation et unités de soins », « services techniques communs et suivi technique des matériels santé » — `CIRC-16546`
+- Rectification, invalidation des déclarations en douane de droit commun, des déclarations simplifiées, des déclarations de régularisation — `CIRC-13179`
+- Conditions d'octroi de la prime à la brebis et à la chèvre pour la campagne 2004, ainsi que les exigences d'instruction, de contrôle administratif et sur place et de mise en paiement des demandes déposées à ce titre — `CIRC-8643`
+- INSTRUCTION relative au mode de fonctionnement de l'assemblée générale des membres du corps militaire du contrôle général des armées — `CIRC-19602`
+- Lettre DEAC 01 du 07/01/04 relative à la possibilité d'effectuer l'épreuve d'étanchéité en atelier en substitution à cette épreuve sur site — `CIRC-28416`
+- CIRCULAIRE DHOS/F4/DSS/SD2A/2004/08 du 8 janvier 2004 relative a la mise en oeuvre du decret 2003 -1207 (du 18 decembre 2003) relatif a la participation de l'assure aux frais de soins et modifiant le code de la securite sociale (deuxieme partie : decrets en Conseil d-Etat) et de l-arrete (du 18 decembre 2003) relatif aux conditions de suppression de la participation de l-assure aux frais de soins pris en application de l-article R 322-8 du code de la securite sociale — `CIRC-4014`
+- Instruction P-R sur la comptabilité de l'État - tome 1 - système comptable et nomenclatures - volume 2 - titre 4 — `CIRC-11739`
+- TIR – associations garantes françaises – nouvelle situation au 1er janvier 2004 — `CIRC-6031`
+- Titres et certificats de sécurité — `CIRC-26650`
+- Les personnes habilitées à déclarer les marchandises en détail , conséquence en matière de mandat, de procuration, de recouvrement, de garantie et de responsabilité pénale — `CIRC-12596`
+- Plans de comptes applicables à certains établissements publics départementaux ou associant un département — `CIRC-8336`
+- Tombola organis??e par la fondation Mar??chal-de-Lattre — `CIRC-6000`
+- Évaluation des personnels de direction - Bilan d'étape — `CIRC-25895`
+- Circulaire UHC/QC 4/3 n° 2004-3 du 12 janvier 2004 relative à l’individualisation des contrats de fourniture d’eau (texte non paru au Journal officiel) — `CIRC-27602`
+- Circulaire du 12 janvier 2004 relative à la durée de validité de la période de conduite accompagnée — `CIRC-26959`
+- Compte à terme des collectivités territoriales et établissements publics locaux — `CIRC-8263`
+- Elections des représentants au Parlement européen du 13 juin 2004 : inscription sur les listes électorales des ressortissants des nouveaux Etats membres de l'Union européenne - mise en oeuvre de l'article L.11-2, 2ème alinéa, du code électoral (inscription d'office des jeunes Français qui atteindront l'âge de 18 ans entre le 21 mars et le 12 juin 2004 inclus) — `CIRC-19985`
+- INSTRUCTION N° 102/DEF/DCCM/ADM/UNITES modifiant l'instruction N° 11/DEF/DCCM/ADM/UNITES du 11 janvier 2003 (BOC, p. 1050) relative à la mise en uvre de procédures formalisées de contrôle interne au sein des formations de la marine relevant des autorités de commandement — `CIRC-20197`
+- Instruction P-R sur la comptabilité de l'État - tome 1 - système comptable et nomenclatures - volume 1 - titre 3 — `CIRC-8989`
+- Nouvelles tables de subvention équivalente applicables à compter du 1er février 2004, permettant de vérifier les plafonds d'aides prévus par la réglementation communautaire et également les nouveaux taux des prêts calamités en vigueur — `CIRC-16429`
+- mesures buggétaires et comptable concernant les établissements et services publics sociaux et médico-sociaux — `CIRC-9667`
+- Caractéristiques financières applicables aux prêts — `CIRC-16024`
+- Circulaire DRT n° 2004-01 du 13 janvier 2004 relative à la mise en oeuvre de la pluridisciplinarité dans les services de santé au travail — `CIRC-1987`
+- INSTRUCTION INTERMINISTÉRIELLE relative à la coordination des moyens aériens en cas de crise localisée sur le territoire national (défense non militaire) — `CIRC-15623`
+- Tarification de la police sanitaire - année 2004 — `CIRC-7177`
+- INSTRUCTION N° 60/DEF/EMAT/PRH/EG/OFF relative aux conditions d'obtention du brevet technique d'études militaires générales — `CIRC-14432`
+- INSTRUCTION N° 61/DEF/EMAT/PRH/EG/OFF relative aux conditions d'attribution du brevet de qualification militaire supérieur aux officiers de l'armée de terre — `CIRC-8139`
+- Circulaire du 15/01/04 thèmes d’action nationale de l’inspection des installations classées pour l’année 2004 — `CIRC-28546`
+- INSTRUCTION N° 50012/DEF/SGA/DAJ/APM/EO modifiant l'instruction n° 50238/DEF/SGA/DAJ/APM/EO du 26 novembre 2003 (BOC, p. 7565) relative à la gratuité de l'alimentation du fait des astreintes de service — `CIRC-7561`
+- Comptabilité des postes comptables non centralisateurs — `CIRC-16797`
+- Instruction P-R sur la comptabilité de l'etat - tome 1 - système comptable et nomenclatures - volume 2 - titre 6 — `CIRC-17309`
+- Circulaire NOR:INTD0400004C du 19 janvier 2004 relative à l'enregistrement des déclarations de perte des documents d'identité — `CIRC-29313`
+- Circulaire du 19/01/04 relative aux Installations classées / Autorisation de détention et d'utilisation de substances radioactives et de dispositifs en contenant — `CIRC-28193`
+- Mise à jour des nomenclatures comptables M1-M5-M7 et M51 pour l'exercice budgétaire 2004 — `CIRC-19567`
+- Application de la loi n°2003 - 1119 du 26 novembre 2003 relative à la maitrise de l'immigration, au séjour des étrangers en France et à la nationalité — `CIRC-21298`
+- CIRCULAIRE N° 1139/DEF/DCSSA/RH/RA/RES relative à l'établissement des travaux d'avancement aux différents grades des officiers de réserve du service de santé des armées soumis aux lois et règlements applicables aux officiers pour l'année 2004 — `CIRC-11451`
+- INSTRUCTION N° 3000/DEF/EMAT/BPO/3/D/DP/20 relative à la sécurité des vols dans l'armée de terre — `CIRC-15144`
+- Circulaire du 21 janvier 2004 relative à la maîtrise de l'urbanisme et adaptation des constructions en zone inondable — `CIRC-27307`
+- Circulaire du 21/01/04 relative à la maîtrise de l’urbanisme et adaptation des constructions en zone inondable — `CIRC-28467`
+- INSTRUCTION N° 1066/DEF/CAB/SDBC/DECO/C/2/MOM modifiant l'instruction n° 11990/DEF/CAB/SDBC/DECO du 28 août 2003 (BOC, p. 5998) fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République démocratique du Congo » — `CIRC-18721`
+- INSTRUCTION N° 920/DEF/GEND/PM/IE/LR modifiant l'instruction n° 30000/DEF/GEND/LOG/AI du 19 octobre 1992 (BOC, p. 4223) relative au logement des militaires de la gendarmerie titulaires d'une concession par nécessité absolue de service — `CIRC-15012`
+- Nécessité de réunir régulièrement les comités et commissions d'hygiène et de sécurité des établissements publics d'enseignement et de transmettre à la DGER des documents retraçant leur activité en vue de leur examen au CTPC — `CIRC-11532`
+- PRODUITS PETROLIERS INSTRUCTION RELATIVE A LA PROCEDURE APPLICABLE AUX MOUVEMENTS REALISES PAR OLEODUC - Modificatif - — `CIRC-7431`
+- Circulaire DHOS/E2/DGS/SD5C/2004/21 du 22 janvier 2004 relative au signalement des infections nosocomiales et ? lA?information des patients dans les ??tablissements de sant?? — `CIRC-3621`
+- CIRCULAIRE N° 169/DEF/DCCM/PERS/MIL relative au concours ouvert en 2004 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 1re classe, de commissaires sous contrat — `CIRC-11657`
+- INSTRUCTION N° 830/DEF/DCMAA/ED/R relative à la mission, à l'organisation, aux attributions et au fonctionnement des établissements du service du matériel de l'armée de l'air — `CIRC-11258`
+- INSTRUCTION N° 129/DEF/EMAT/PRH/EG/OFF modifiant l'instruction N° 630/DEF/EMAT/BPRH/EG/OFF du 12 juin 2003 (BOC, p. 4601) relative au certificat technique des officiers — `CIRC-5176`
+- Instruction P-R sur la comptabilité de l'État - tome 2 "recettes et dépenses budgétaires " - titre 2 "dépenses budgétaires de l'état" — `CIRC-13661`
+- Les modifications introduites par la présente circulaire sont relatives à la date d'achèvement du dispositif — `CIRC-19661`
+- Organisation de l'??lection ? l'assembl??e de Corse des 21 et 28 mars 2004 — `CIRC-4319`
+- Organisation de l'élection des conseillers à l'assemblée de Corse et des élections cantonales des 21 et 28 mars 2004 — `CIRC-15883`
+- Organisation des élections régionales des 21 et 28 mars 2004 — `CIRC-11956`
+- Organisation des élections régionales et cantonales des 21 et 28 mars 2004 — `CIRC-5412`
+- Préparation de la rentrée 2004 dans les écoles, les collèges et les lycées — `CIRC-1911`
+- Traitement des baisses brutales de revenu (programme "pour vous faciliter l'impôt") — `CIRC-13906`
+- Concours particulier créé au sein de la dotation générale de décentralisation (DGD) au titre des ports maritimes départementaux de commerce et de pêche. Fixation du taux de concours pour l'année 2004 — `CIRC-6620`
+- Obligations des assujettis à la TVA en matière de facturation — `CIRC-21260`
+- Organisation de la délivrance de l'attestation de sécurité routière (ASR) par les GRETA — `CIRC-2740`
+- Revalorisation des prestations familiales au 1er janvier 2004 et à diverses mesures en faveur des familles — `CIRC-2267`
+- INSTRUCTION N° 210/DEF/EMAT/LOG/MTT/REG/VF relative aux transports exceptionnels par voie ferrée du temps de paix — `CIRC-19513`
+- Instruction budgétaire et comptable applicable aux offices publics d'habitations à loyer modéré et aux offices publics d'aménagement et de construction soumis aux règles de la Comptabilité publique — `CIRC-12176`
+- PRODUITS PETROLIERS L'USINE EXERCEE DE PETROCHIMIE — `CIRC-15878`
+- Circulaire DGS/SD7B/DPPR/2004/32 du 30 janvier 2004 relative à la mise en uvre de l'appareil de prétraitement par désinfection des déchets d'activités de soins à risques infectieux "Steriflash" — `CIRC-11993`
+- Circulaire UHC/PS2/4 n° 2004-5 du 30 janvier 2004 relative au dispositif financier créé pour aider les établissements publics à financer les études nécessaires à l’élaboration ou la révision d’un schéma de cohérence territoriale (texte non paru au Journal officiel) — `CIRC-27123`
+- Circulaire du 30 janvier 2004 relative aux contrats de rivière et de baie — `CIRC-27114`
+- INSTRUCTION N° 1800/DEF/DCSSA/AST/AME relative à la visite médicale de radiation des contrôles ou de cessation temporaire d'activité — `CIRC-8499`
+- CIRCULAIRE NA?A FP/4/2067 - NA?A 2/B/04/61 du minist?sre de la fonction publique, de la r??forme de l'Etat et de l'am??nagement du territoire et du minist?sre de l'??conomie, des finances et de l'industrie relative aux prestations d'action sociale, taux 2004 — `CIRC-3763`
+- INSTRUCTION N° 155/DEF/EMAT/EG/OFF fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement des concours d'admission aux écoles de formation des corps techniques et administratifs de l'armement, de l'armée de terre, du service de santé des armées et du service des essences des armées, ouverts au personnel militaire et à certains fonctionnaires et agents contractuels civils du ministère de la défense (recrutement semi-direct) — `CIRC-19287`
+- Épreuve obligatoire d'histoire-géographie du baccalauréat général, séries ES, L et S, applicable à compter de la session 2005 de l'examen — `CIRC-1914`
+- CIRCULAIRE N° 500846/DEF/SGA/DFP/AS/IR modifiant la circulaire n° 504440/DEF/DFP/AS/IR du 15 février 1998 (BOC, p. 2601) relative à l'aide familiale et ménagère à domicile — `CIRC-18085`
+- INSTRUCTION N° 55/DEF/DGA/DGO relative à l'organisation de l'établissement central de soutien — `CIRC-9019`
+- Notification d'un arrêt du Conseil d'Etat du 30 juillet 2003 — `CIRC-9531`
+- Paiement des frais de justice — `CIRC-5661`
+- Activités de sécurité privée — `CIRC-20911`
+- Annexe VOILE de l\_arrete du 20 juin 2003 fixant les modalites d\_encadrement et les conditions d\_organisation et de pratique dans les sejours de vacances declares dans les centres de loisirs sans hebergement habilites de certaines activites physiques et sportives — `CIRC-7838`
+- CIRCULAIRE DHOS/O/2004/44 du 4 fevrier 2004 relative a l-hospitalisation a domicile — `CIRC-14766`
+- Circulaire du 4 février 2004 agrément des médecins souhaitant réaliser les examens médicaux du permis de conduire — `CIRC-26968`
+- Informations fiscales utiles à la préparation des budgets primitifs locaux pour 2004 — `CIRC-7568`
+- Circulaire DGS/SD7A n° 45 du 5 février 2004 relative au contrôle des paramètres plomb, cuivre et nickel dans les eaux destinées à la consommation humaine — `CIRC-10549`
+- Circulaire UHC/DU 3/5 n° 2004-8 du 5 février 2004 relative aux modalités de mise en œuvre de la participation pour voiries et réseaux (texte non paru au Journal officiel) — `CIRC-27096`
+- INSTRUCTION N° 5/DEF/EMM/PL/FIN organisant la déconcentration des choix financiers en matière de déplacement du personnel de la marine — `CIRC-18201`
+- Suppressionde la représentation fiscale pour les assujettis communautaires — `CIRC-11274`
+- Circulaire DRT/CT2 n° 2004-03 du 6 février 2004 relative à la procédure applicable en matière de cessation anticipée d'activité des travailleurs de l'amiante — `CIRC-1993`
+- Dotation général de décentralisation (DGD) des départements pour 2004 — `CIRC-21595`
+- Dotation générale de décentralisation (DGD) des régions pour 2004 — `CIRC-20847`
+- INSTRUCTION N° 1950/DEF/CAB/SDBC/CPAG fixant la conduite à tenir par les autorités militaires et civiles en cas d'accidents ou d'incidents survenus au sein du ministère de la défense ou des établissements publics qui en dépendent — `CIRC-18935`
+- Indemnisation du chômage des agents du secteur public. Réadmission au cours de l'année 2003 et application des règle de coordination — `CIRC-26344`
+- Indemnisation du chômage des agents du secteur public. Réadmission au cours de l'année 2003 et application des règle de coordination — `CIRC-3064`
+- La présente note modifie la procédure de calcul de l'allocation de retour à l'emploi exposée dans la note n°2003-1235 du 21 juillet 2003 — `CIRC-16034`
+- Modalités des contrôles des conditions de paiement des pensions — `CIRC-12032`
+- CIRCULAIRE N° 147/DEF/CEMM modifiant la circulaire N° 199/DEF/CEMM du 25 avril 2002 (BOC, p. 4555) guide relatif à la notation et au travail préparatoire à l'avancement des officiers généraux de la marine — `CIRC-16413`
+- INSTRUCTION N° 101/DEF/DPMM/SPMM/SPAHMM modifiant l'instruction n° 109/DEF/DPMM/SPAHMM du 22 juillet 2002 (BOC, p. 6155) relative à l'aptitude médicale aux emplois du personnel navigant de l'aéronautique navale : standards minima d'admission et standards minima révisionnels — `CIRC-12097`
+- CIRCULAIRE du 10 février 2004 relative aux appareils portables à fluorescence X utilisés pour la détection du plomb dans les peintures — `CIRC-15958`
+- INSTRUCTION NA?A 243/DEF/EMAT/BPRH/EG/SO/MDR modifiant l'instruction NA?A 506/DEF/EMAT/PRH/APP-RES du 25 mars 1999 (BOC, p. 2349) relative aux volontaires de l'arm??e de terre — `CIRC-6005`
+- INSTRUCTION N° 1041/DEF/SHOM/DA modifiant l'instruction n° 135/DEF/SHOM/DA du 27 juin 2003 (BOC, p. 5769) relative à l'absence du personnel du service hydrographique et océanographique de la marine ; remplacement des autorités et des postes concernant la sécurité des navigateurs — `CIRC-8712`
+- circulaire relative à la mise en oeuvre dans le domaine de l'assurance chômage du règlement CE 859/2003 du Conseil du 14 mai 2003 visant à étendre les dispositions du règlement (CEE) n° 1408/71 et du règlement (CEE) n°574/72 aux ressortissants de pays tiers qui ne sont pas déjà couverts par ces dispositions uniquement en raison de leur nationalité — `CIRC-3173`
+- CIRCULAIRE NA?A 940/DEF/DCSEA/SDA/2/PM/NOA relative ? l'application au service des essences des arm??es des dispositions de l'article 2 du d??cret nA? 77-1033 du 14 septembre 1977 concernant les changements d'arm??e, de service commun, de corps, d'arme ou de sp??cialit?? des militaires de carri?sre — `CIRC-4129`
+- Circulaire du 12 février 2004 relative aux petits trains routiers touristiques — `CIRC-26624`
+- INSTRUCTION N° 100/DEF/DCCAT/ABF/AF/1 modifiant l'instruction n° 1839/DEF/DCCAT/ABF/AF/1 du 19 juillet 2001 (BOC, p. 5152) relative à l'administration des détachements en opérations extérieures — `CIRC-12562`
+- INSTRUCTION N° 253/DEF/EMAT/BPRH/EG/SO modifiant l'instruction n° 954/DEF/EMAT/BPRH/EG/SO du 5 mai 2003 (BOC, p. 4120) relative à la formation individuelle des sous-officiers — `CIRC-18257`
+- Annualisation du service à temps partiel pour les personnels enseignants du premier et du second degrés, de documentation, d'éducation et d'orientation — `CIRC-1922`
+- CIRCULAIRE DHOS/P2/2004/62 du 16 fevrier 2004 relative aux tarifs de restauration applicables aux etudiants poursuivant une formation aboutissant a un diplome paramedical — `CIRC-14531`
+- Instructions complémentaires relatives à la formation en milieu professionnel, aux épreuves E5, E6 et E7 et diffusion des grilles d'aide à l'évaluation des épreuves E6 et E7 — `CIRC-13319`
+- Personnel des musées de France — `CIRC-436`
+- conditions d'octroi de la prime au maintien du troupeau de vaches allaitantes pour la campagne 2004, ainsi que les exigences d'instruction, de contrôle administratif et de mise en paiement des demandes déposées à ce titre — `CIRC-25885`
+- Épreuve de sciences de la vie et de la Terre au baccalauréat général, série scientifique à compter de la session 2005 — `CIRC-1921`
+- INSTRUCTION N° 4750/DEF/GEND/RH/RF/REC modifiant l'instruction n° 9400/DEF/GEND/RH/RF/REC du 28 février 2002 (BOC, p. 1629) relative au contrôle de l'aptitude physique des candidats à l'engagement dans la gendarmerie en qualité de sous-officiers ou de volontaires — `CIRC-7180`
+- Usage de l'internet dans le cadre pédagogique et protection des mineurs — `CIRC-1924`
+- Circulaire du 19/02/04 relative à l'évolutions législatives récentes influant sur l’instruction des demandes d’autorisation d’exploitation de carrières et l’élaboration des schémas départementaux des carrières — `CIRC-28730`
+- Mise en place des commissions régionales de prévention et de lutte contre les trafics de produits dopants — `CIRC-25770`
+- Répartition du concours particulier créé au sein de la dotation générale de décentralisation des départements en faveur de la lecture publique — `CIRC-16588`
+- Circulaire du 20/02/04 relative à l’application de l’arrêté ministériel du 29 mars 2004 relatif à la prévention des risques présentés par les silos de céréales, de grains, de produits alimentaires ou de tout autre produit organique dégageant des poussières inflammables — `CIRC-28490`
+- Les conditions d'octroi de la prime spéciale en faveur des producteurs de viande bovine dite — `CIRC-6563`
+- Mise en oeuvre des mesures annoncées par le ministère des Sports en faveur de l'accessibilité des personnes handicapées à la pratique sportive — `CIRC-25771`
+- Recensement des gens du voyage dans le cadre des enquêtes annuelles de recensement de la population — `CIRC-20419`
+- Instruction relative à la carte affaires dans les établissements publics nationaux et les groupements d'intérêt public — `CIRC-15260`
+- CIRCULAIRE N° 74/ALFAN/ADG relative à la répartition de lappareil de plongée à circuit fermé pour plongeur darmes « FROGS » — `CIRC-17552`
+- Circulaire du 24/02/04 relative au recensement des tours aéro-réfrigérantes humides dans le cadre de la prévention du risque sanitaire lié aux légionelles — `CIRC-20306`
+- Circulaire du 24/02/04 relative au recensement des tours aéro-réfrigérantes humides dans le cadre de la prévention du risque sanitaire lié aux légionelles — `CIRC-28257`
+- Instructions relatives à la formation en milieu professionnel, à la mise en uvre de l'action professionnelle et à l'évaluation certificative des candidats au baccalauréat professionnel — `CIRC-18677`
+- Instructions relatives à la formation en milieu professionnel, à la mise en uvre du référentiel du baccalauréat professionnel — `CIRC-16032`
+- Résultats des élections aux CAP et situation respective des femmes et des hommes dans les organismes consultatifs de l'État — `CIRC-26284`
+- le dispositif de mise en oeuvre en 2004 des formations relatives au Rglement de Dveloppement Rural, dont les mesures sont cofinances par le FEOGA-Garantie — `CIRC-19877`
+- Dispositions financières relatives à l'indemnité forfaitaire journalière versée aux familles d'accueil - secteur public — `CIRC-1010`
+- Application aux ??tablissements d'enseignement agricole de l'article R 233-13-19 du code du travail — `CIRC-5088`
+- CIRCULAIRE N° 70/DEF/DPMM/3/RA relative à la carte d'identité militaire du personnel de la réserve, en retraite ou admis à l'honorariat — `CIRC-3708`
+- Modalités de suivi du programme et de versement des compensations financières aux opérateurs éligibles au régime POSEIDOM de Guyane et de la Réunion par l'OFIMER — `CIRC-15926`
+- Proposition de trois sessions de formation apicole dits — `CIRC-7756`
+- Acquisition collective d'équipements réalisée par les coopératives d'utilisation de matériel agricole (CUMA) dans le cadre du Programme de Maîtrise des Pollutions d'Origine Agricole (PMPOA2) — `CIRC-12242`
+- CIRCULAIRE N° 3510/DEF/CAB/SDBC/DECO/B/5 relative à l'attribution des récompenses au profit du personnel de la réserve instaurée par la loi n° 99-894 du 22 octobre 1999 (BOC, p. 5387). Mesures transitoires — `CIRC-7978`
+- Circulaire DGS/SD7A n° 90 du 1er mars 2004 concernant l'application de l'arrêté du 25 novembre 2003 relatif aux modalités de demande de dérogation pris en application des articles R. 1321-31 à R. 1321-36 du code de la santé publique — `CIRC-19270`
+- Circulaire du 01/03/04 relative aux transactions pour les infractions dans le domaine de la pêche en eau douce — `CIRC-28468`
+- Circulaire du 1er mars 2004 demande de dérogations relatives à l'échange des permis de conduire étrangers — `CIRC-26924`
+- INSTRUCTION N° 3500/DEF/CAB/SDBC/DECO/B/5 relative aux nouvelles conditions d'attribution de la médaille des services militaires volontaires prévues par le décret n° 75-150 du 13 mars 1975 (BOC, p. 1038) modifié — `CIRC-12955`
+- Situation des fonctionnaires stagiaires — `CIRC-3069`
+- Amendes et condamnations p??cuniaires — `CIRC-3746`
+- Certificat informatique et internet (C2i) niveau 2 « enseignant » — `CIRC-26401`
+- Interventions des collectivités territoriales, de certains établissements publics et du FNADT dans les actions prévues au Plan de Développement Rural National - Enveloppes de droits à engager 2004 — `CIRC-16762`
+- Respect du secret médical dans le cadre de l'activité des comités médicaux — `CIRC-3071`
+- CIRCULAIRE NA?A 3343/DEF/BOG/2 concernant le travail d'avancement aux grades d'officier g??n??ral en 2005 (service des essences des arm??es) — `CIRC-4009`
+- CIRCULAIRE NA?A 3344/DEF/BOG/3 concernant le travail d'avancement aux grades d'officier g??n??ral en 2005 (d??l??gation g??n??rale pour l'armement) — `CIRC-5570`
+- CIRCULAIRE N° 3339/DEF/BOG/1 concernant le travail d'avancement aux grades d'officier général en 2005 (gendarmerie nationale) — `CIRC-11312`
+- CIRCULAIRE N° 3340/DEF/BOG/1 concernant le travail d'avancement aux grades d'officier général en 2005 (armée de terre) — `CIRC-7002`
+- CIRCULAIRE N° 3341/DEF/BOG/2 concernant le travail d'avancement aux grades d'officier général en 2005 (marine nationale) — `CIRC-17819`
+- CIRCULAIRE N° 3342/DEF/BOG/3 concernant le travail d'avancement aux grades d'officier général en 2005 (armée de l'air) — `CIRC-21624`
+- Circulaire du 04/03/04 relative à l’agrément des exploitants d’installation d’élimination des pneumatiques usagés en application de l’article 10 du décret n° 2002-1563 du 24 décembre 2002 — `CIRC-28745`
+- Fixation des taux d'imposition des quatre taxes directes locales en 2004 — `CIRC-16452`
+- INSTRUCTION N° 1376/DEF/DCSSA/OSP/OORI/ORG modifiant l'instruction n° 1515/DEF/DCSSA/OL/OME du 5 août 1994 (BOC, p. 3134) portant réglement général des écoles de formation d'officiers d'active du service de santé des armées — `CIRC-17340`
+- Mise en place d'instances régionales de dialogue social dans le secteur du spectacle vivant et enregistré — `CIRC-448`
+- Prescription applicable en matière de cotisations sociales — `CIRC-11909`
+- CIRCULAIRE DHOS/O/2004/101 du 5 mars 2004 relative a l-elaboration des SROS de troisieme generation — `CIRC-21695`
+- Circulaire n°DGS/SD7C/DGUHC/DDSC / 2003/114 du 7 mars 2003 relative aux actions de prévention et de protection des installations de distribution de l'air dans les établissements recevant du public face à une contamination intentionnelle ou accidentelle de nature chimique ou biologique — `CIRC-27244`
+- Circulaire n° 2004-17 du 8 mars 2004 relative au poids total roulant autorisé des véhicules terrestres à moteur desservant les ports maritimes — `CIRC-26737`
+- Instruction n° 04/08 du 8 mars 2004 relative à la protection des zones humides du Marais Poitevin — `CIRC-27121`
+- Transmission des données relatives à la production des farines animales dont l'utilisation est interdite en alimentation animale — `CIRC-13457`
+- investissements effectus dans les halles ... mare — `CIRC-11325`
+- Aide directe aux producteurs laitiers. Modalités de mises en uvre du dispositif pour l'année 2004 — `CIRC-14124`
+- Circulaire relative à la prise en compte pour la retraite des services militaires accomplis dans une armée d’un autre pays de l’Union européenne — `CIRC-2412`
+- Conditions d'attribution du chèque-vacances aux assistants d'éducation — `CIRC-11018`
+- La mise en service des requêtes permettant la consultation de la BN ESST pour les programmes TREMBLANTE ainsi que la mise à jour des requêtes déjà existantes pour les programmes ESB — `CIRC-6230`
+- Compensations versées aux collectivités locales pour les exonérations relatives à la fiscalité locale décidées par l'Etat — `CIRC-16766`
+- Recensement des pertes de bases de la taxe professionnelle et des diminutions de ressources de redevances des mines (année 2004 - métropole et outre-mer) — `CIRC-9292`
+- Circulaire relative au régime général du permis de conduire à points et au permis probatoire — `CIRC-36943`
+- INSTRUCTION N° 666/DEF/EMA/ESIC/SI relative à la formation des informaticiens militaires de niveau élevé — `CIRC-10934`
+- Circulaire du 12 mars 2004 d'application du décret N° 2004-32 du 9 janvier 2004 fixant les indemnités des personnes morales habilitées à accomplir des enquêtes sociales et de personnalité et des missions de contrôle judiciaire et modifiant le code de procédure pénale — `CIRC-2611`
+- Comptabilité de l'Etat — `CIRC-10611`
+- relative à la procédure de traitement des situations de surendettement des particuliers — `CIRC-2114`
+- INSTRUCTION N° 1588/DEF/DCSSA/OSP/OORI/ORG relative à l'organisation et au fonctionnement du service des archives médicales hospitalières des armées — `CIRC-13798`
+- Stages en entreprise des ??l?sves et ??tudiants des ??tablissements d'enseignement et de formation professionnelle agricoles — `CIRC-3622`
+- Stages en entreprise des élèves et étudiants des établissements d'enseignement et de formation professionnelle agricoles — `CIRC-8704`
+- CIRCULAIRE N°DSS/SDFSS/5C/2004/123 du 16 mars 2004 relative au guichet unique pour les organisateurs de spectacles vivants employeurs d’artistes ou de techniciens du spectacle vivant (GUSO), dès lors que le spectacle ne constitue pas leur activité principale ou leur objet — `CIRC-14736`
+- INSTRUCTION N° 1672/DEF/DCMAA/ED/R modifiant l'instruction n° 1400/DEF/EMAA/4/MAT/MS/DCMAA/ED/R du 10 août 1992 (BOC, p. 3205) relative aux dotations, à la gestion et à l'exploitation des véhicules — `CIRC-18978`
+- Taxe forfaitaire sur les exportations de bijoux, objets dart, de collection et dantiquité — `CIRC-18706`
+- INSTRUCTION DSS/1A/DHOS/F2/2004/125 du 17 mars 2004 relative a la transmission des informations relatives aux sejours des residents en unites de soins de longue duree pour l-annee 2004 — `CIRC-15074`
+- INSTRUCTION N° 200439/DEF/DFP/FM/4 modifiant l'instruction n° 200400/DEF/DFP/FM/4 du 1er mars 2002 (BOC, p. 2407) relative à l'indemnisation du chômage des militaires ayant servi en vertu d'un contrat en cas de perte involontaire d'emploi — `CIRC-8799`
+- INSTRUCTION N°DSS/1A/DHOS/F2/2004/125 du 17 mars 2004 relative à la transmission des informations relatives aux séjours des résidents en unités de soins de longue durée pour l’année 2004 — `CIRC-1847`
+- Labellisation des centres de ressources — `CIRC-19677`
+- Procédure de nomination des directeurs départementaux de l'agriculture et de la forêt, des directeurs de l'agriculture et de la forêt et des directeurs délégués départementaux de l'agriculture et de la forêt — `CIRC-10113`
+- Procédure de nomination des directeurs départementaux des services vétérinaires — `CIRC-16245`
+- instruction n°DSS/1A/DHOS/F2/2004/125 du 17 mars 2004 relative à la transmission des informations relatives aux séjours des résident en unités de soins de longue durée pour l'année 2004 — `CIRC-3382`
+- CIRCULAIRE N° 343/DEF/DCCM/ADM/SDPS modifiant la circulaire n° 789/DEF/DCCM/ADM/SDPS du 24 juillet 2003 (BOC, p. 5598) organisant le fonctionnement du centre interunités local d'administration des marins de Brest — `CIRC-11012`
+- Plan de gestion opérationnelle visant à équilibrer l'offre et de la demande des produits de la pêche — `CIRC-8145`
+- Modalités d'application de l'article L, 12 b bis du code des pensions civiles et militaires de retraite, issu de l'article 48-I de la loi du 21 août 2003, — `CIRC-26275`
+- INSTRUCTION N° 300684/DEF/SGA/DFP/PER/3 modifiant l'instruction n° 154/DEF/SGA du 20 février 1995 (mention au BOC, p. 1347) relative à la nomenclature des professions ouvrières — `CIRC-6559`
+- Remboursement des frais de dA?placements des agents convoquA?s par l'administration centrale — `CIRC-5231`
+- conditions d'inscription au Brevet de technicien supérieur agricole: dérogations d'admission, durée de la formation, dispenses d'épreuves et choix des langues — `CIRC-6242`
+- Addendum a la circulaire DPEI/SPM/ MGA/C2003 - 4032 du 8 juillet 2003 — `CIRC-9188`
+- Compte épargne-temps dans les établissements publics à caractère scientifique et technologique et au centre d'études de l'emploi relevant du ministre chargé de la recherche — `CIRC-26402`
+- INSTRUCTION N° 1900/DEF/DCSSA/OSP/PIM relative à l'organisation de la protection de l'environnement au sein du service de santé des armées — `CIRC-16987`
+- INSTRUCTION N° 374/DEF/DPMM/1/RA relative au stage d'application des officiers spécialisés de la marine recrutés au choix — `CIRC-12452`
+- Application des articles 5, 6 et 7 de la loi n083-629 du 12 juillet 1983 règlementant les activités privées de sécurité — `CIRC-6489`
+- CIRCULAIRE N° 271/DEF/DPMAA/SDR relative au recrutement des officiers sous contrat du personnel non navigant de l'armée de l'air autres que ceux issus des sous-officiers — `CIRC-6713`
+- Circulaire DIF/DIV/DGAS/DPM/DESCO n° 2004-198 du 25 mars 2004 relative à la mise en oeuvre de la politique d'accompagnement à la scolarité pour l'année scolaire 2004-2005 : le contrat local d'accompagnement à la scolarité (CLAS) — `CIRC-2797`
+- DECLARATIONS DE SURFACE ET PAIEMENTS A LA SURFACE — `CIRC-7884`
+- Lettre ministérielle du 25 mars 2004 relative aux modalités d'application de diverses dispositions d'application de la loi du 21 août 2003 portant réforme des retraites — `CIRC-19738`
+- Mise en œuvre par les établissements d'enseignement secondaire publics et privés sous contrat du protocole d'accord du 17 mars 2004 sur la reproduction par reprographie d'œuvres protégées — `CIRC-1931`
+- Recouvrement des créances de l'Etat étrangères à l'impôt et au domaine. Traitement des versements de la CRAM dans le cadre des validations de services auxiliaires — `CIRC-17412`
+- Amendes et condamnations pécuniaires — `CIRC-19074`
+- CIRCULAIRE DHOS/F2/F3/2004/141 du 26 mars 2004 relative au financement en 2004 par le FMESPP du plan d-investissement -hopital 2007- — `CIRC-11006`
+- CIRCULAIRE N° 506/DEF/EMAT/BPO/3/D/DP/22 relative à l'entretien des parachutes hors dotation dans l'armée de terre — `CIRC-14055`
+- Circulaire du 26 mars 2004 relative aux flexibles – annexe D.1 — `CIRC-29541`
+- Liste d'especes de vegetaux et d'animaux de l'option — `CIRC-5911`
+- Mise en application du décret no 2003-426 du 9 mai 2003 relatif à la mise sur le marché des constituants et sous-systèmes assurant la sécurité des remontées mécaniques transposant la directive 2000/9/CE du Parlement européen et du conseil du 20 mars 2000 relative aux installations à câbles transportant des personnes — `CIRC-26741`
+- Plans de protection des forets contre les incendies (PPFCI) — `CIRC-19303`
+- CIRCULAIRE DHOS/E2/E4/2004/176 du 29 mars 2004 relative aux recommandations pour la mise en place d-un programme de gestion des risques dans les etablissements de sante — `CIRC-7971`
+- CIRCULAIRE DHOS/O1/2004/151 du 29 mars 2004 relative au role des SAMU, des SDIS et des ambulanciers dans l-aide medicale urgente — `CIRC-5699`
+- CIRCULAIRE DSS/DHOS/F2/DGAS/ 2004/147 du 29 mars 2004 d-application du decret 2004-73 du 19 janvier 2004 relatif au compte epargne-temps des personnels medicaux et non medicaux exercant dans les etablissements mentionnes a l-article 2 de la loi 86-33 du 9 janvier 1986 — `CIRC-11868`
+- CIRCULAIRE DU 29 MARS 2004 relative aux missions des directions régionales et départementales des affaires sanitaires et sociales en santé environnementale — `CIRC-18411`
+- CIRCULAIRE NA?A 04-72977/DEF/DGA/DRH relative ? la notation des officiers des corps de l'armement en activit??, ? l'exclusion des officiers g??n??raux, au titre de l'ann??e 2004 — `CIRC-4493`
+- CIRCULAIRE N° 04-72994/DEF/DGA/DRH/PE/OAF relative à l'établissement des propositions d'avancement concernant les ingénieurs et officiers des corps militaires d'active relevant de la délégation générale pour l'armement — `CIRC-12459`
+- Circulaire DGS/DAGPB n° 162 du 29 mars 2004 relative aux missions des directions régionales et départementales des affaires sanitaires et sociales en santé environnementale — `CIRC-13351`
+- Circulaire du 29 mars 2004 modalités d'application des dispositions relatives au permis probatoire dans le cadre des examens du permis de conduire — `CIRC-26967`
+- Circulaire du 29/03/04 relative aux Installations classées. Réduction des émissions fugitives de composés organiques volatils dans le secteur de la pétrochimie et de la chimie organique — `CIRC-28563`
+- Circulaire n° 2004-27 du 29 mars 2004 relative à la refonte des index nationaux de travaux publics (index T.P.) (texte non paru au Journal officiel) — `CIRC-28073`
+- Enquete relative a l'influenza aviaire en 2004 — `CIRC-9804`
+- Fonds d??partemental de p??r??quation de la taxe professionnelle (FDPTP) Pr??l?svement sur les ressources de certains ??tablissements publics de coop??ration intercommunale (EPCI) ? taxe professionnelle unique — `CIRC-4921`
+- Instruction 22900 DNA du 29 mars 2004 relative à l'établissement des cartes d'approche et d'atterrissage à vue, des cartes des mouvements à la surface, des cartes des aires de stationnement, et des cartes des secteurs d'information de vol publiées dans la partie VAC ATLAS des AERODROMES du manuel d'information aéronautique — `CIRC-28121`
+- Obligations hebdomadaires de service des professeurs des classes préparatoires aux grandes écoles — `CIRC-1932`
+- candidats absents aux epreuves terminales ou aux epreuves en CCF des examens de l'enseignement agricole — `CIRC-4374`
+- circulaire n°DSS/DHOS/F2/DGAS/2004/147 du 29 mars 2004 d'application du décret n°2004-73 du 19 janvier 2004 relatif au compte épargne -temps des personnels médicaux et non médicaux exerçant dans les établissements mentionnés à l'article 2 de la loi n°86-33 du 9 janvier 1986 — `CIRC-3381`
+- CIRCULAIRE N° 41/DEF/CCC/SP modifiant la circulaire n° 136/DEF/CCC/SP du 30 juin 2003 (BOC, p. 5171) relative aux indemnités de mission susceptibles d'être allouées au personnel militaire effectuant des déplacements temporaires vers, dans et entre les départements et les territoires d'outre-mer — `CIRC-5756`
+- INSTRUCTION N° 4979/DEF/CAB relative aux parcs automobiles des organismes extérieurs à l'administration centrale — `CIRC-9203`
+- Signature par l'ordonnateur du bordereau de mandats comportant ceux émis à son profit — `CIRC-5406`
+- Produits pétroliers - Instruction relative à la sécurité en entrepôt fiscal de stockage — `CIRC-8613`
+- CIRCULAIRE N° 214/DEF/DCCAT/ABF/AF/1 modifiant la circulaire n° 7/DEF/INT/AG/CT du 18 janvier 1980 (BOC, p. 764) relative au remboursement des prestations accessoires. Logements de représentation et assimilés gérés par l'armée de terre — `CIRC-6844`
+- Circulaire (note) du 5 avril 2004, adressée aux Préfets, à Madame la payeuse Général du Trésor relative à la précision sur la gestion de l’aide adultes relais — `CIRC-2767`
+- INSTRUCTION N° 1949/DEF/EMAT/BRI/REPREMIL/4 modifiant l'instruction n° 2700/DEF/EMAT/BRI/CRF/20 du 26 juin 1995 (BOC, p. 3301) relative à la gestion des stagiaires étrangers admis dans les écoles de formations de l'armée de terre — `CIRC-6416`
+- Instruction n° 22700 DNA du 6 avril 2004 relative à la détermination et à la publication d'un QFU préférentiel sur la carte d'atterrissage à vue d'un aérodrome — `CIRC-28055`
+- Note d'information sur les principes et regles de gestion applicables aux emplois gages sur ressources propres des etablissements d'enseignement agricole et aux agents qui les occupent — `CIRC-14615`
+- Note d'information sur les principes et regles de gestion applicables aux emplois gages sur ressources propres des etablissements d'enseignement agricole et aux agents qui les occupent — `CIRC-7113`
+- Mise en oeuvre de la stratégie nationale de développement durable (SNDD), programme d'actions — `CIRC-26289`
+- Instruction n° I. 2004-01 du 9 avril 2004 relative à la réalisation de travaux d’accessibilité et d’adaptation des immeubles ou des logements existants aux personnes en situation de handicap et subventionnés par l’ANAH (texte non paru au Journal officiel) — `CIRC-27297`
+- Note de service du 9 avril 2004 relative à lorganisation d'une action d'initiative nationale pour les services déconcentrés (ndlr : concerne Saturnins) — `CIRC-12006`
+- Politique commerciale – Suspension tarifaire sur les équipements & matériels militaires — `CIRC-15507`
+- dispositif de formation de ''formateurs LOLF'' — `CIRC-18754`
+- INSTRUCTION N° 224/DEF/EMAT/PREVENTION relative à l'organisation générale de la prévention des risques et nuisances au niveau environnemental ainsi qu'à l'application des modalités d'exercices des polices de l'eau et des installations classées pour la protection de l'environnement dans l'armée de terre — `CIRC-15463`
+- INSTRUCTION N° 300951/DEF/SGA/DFP modifiant l'instruction n° 13473/DEF/SGA/DFP relative à la formation d'adaptation à l'emploi des chefs d'équipe de la défense — `CIRC-19205`
+- INSTRUCTION N° 5803 modifiant l'instruction n° 12021/DEF/CAB/SDBC/DECO du 26 mai 2003 (BOC, p. 5279) relative à l'application de la décision n° 8014 du 3 avril 2003 (BOC, p. 4589) fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République de Côte d'Ivoire » — `CIRC-13466`
+- INSTRUCTION N° 5804 modifiant l'instruction n° 788/DEF/CAB/SDBC/DECO du 24 janvier 2000 (BOC, p. 730) relative à l'application de la décision n° 42487/DEF/CC/DECO du 19 novembre 1999 fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République » — `CIRC-7843`
+- INSTRUCTION N° 5805 modifiant l'instruction n° 11990/DEF/CAB/SDBC/DECO du 28 août 2003 (BOC, p. 5998) relative à l'application de la décision n° 11989 du 28 août 2003 (BOC, p. 5997) fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République démocratique du Congo » — `CIRC-14932`
+- Protection des transports de fonds et aménagements des locaux desservis — `CIRC-17153`
+- STAGE — `CIRC-3478`
+- CIRCULAIRE N° 7146/DEF/DCSSA/RH/FORM/FG relative à la formation au diplôme de cadre de santé des militaires infirmiers et techniciens des hôpitaux des armées et du personnel non officier des trois armées, spécialistes paramédicaux, cycle 2006-2007 — `CIRC-20562`
+- INSTRUCTION N° 753/DEF/EMA/OL/4 modifiant l'instruction n° 830/DEF/EMA/OL/4 du 5 avril 2001 (BOC, p. 2160) fixant les attributions, la composition et le fonctionnement du comité de coordination des matériels communs au sein du ministère de la défense — `CIRC-9579`
+- Taxe pour le développement des industries de l'habillement — `CIRC-2838`
+- Taxe pour le développement des industries du cuir, de la maroquinerie, de la ganterie et de la chaussure — `CIRC-2846`
+- CIRCULAIRE DGS/2004/185 du 21 avril 2004 relative à la surveillance nationale du saturnisme chez l'enfant mineur — `CIRC-18492`
+- CIRCULAIRE N° 283/DEF/EMM/OPL/STN relative à la réforme des véhicules en service dans la marine — `CIRC-17574`
+- CIRCULAIRE N°DGAS/AVIE/PHAN/DHOS/E4/2004/182 du 21 avril 2004 relative à l'inactivation des pédales de commande des lits médicaux électriques à hauteur variable — `CIRC-3379`
+- matieres de categories 1 et 2 au sens du Reglement n° 1774/2002 relevant du service public de l'equarrissage (SPE) et plus particulierement les dechets d'industries des viandes d'animaux de boucherie — `CIRC-10977`
+- CIRCULAIRE DHOS/E3/2004/187 du 22 avril 2004 relative a l-organisation des droits d-acces a la plate-forme de service e-PMSI — `CIRC-14761`
+- Circulaire DGS/SD7A n° 186 du 22 avril 2004 relative à l'indemnisation des hydrogéologues agréés en matière d'hygiène publique — `CIRC-10238`
+- Circulaire du 22/04/04 relative aux consultations du public en application de l’article 14 de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l’eau — `CIRC-28286`
+- Circulaire du 22/04/04 relative à l’analyse de la tarification de l’eau et à la récupération des coûts des services en application de l’article 9 de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l’eau — `CIRC-28829`
+- Circulaire n° DCE 2004/06 du 22 avril 2004 relative à l’analyse de la tarification de l’eau et à la récupération des couts des services en application de l’article 9 de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l'eau — `CIRC-27483`
+- Instruction du 23 avril 2004 prise en application des dispositions relatives aux exploitants effectuant uniquement du vol local de l'arrêté du 23 avril 2004 portant diverses dispositions en matière de transport aérien public au moyen d'hélicoptères (Moyens acceptables de conformité Interprétations et explications.) — `CIRC-27853`
+- Méthodologie de gestion des subventions à la protection judiciaire de la jeunesse — `CIRC-1024`
+- CIRCULAIRE DGS/DESI 20041 n° 192 du 26 avril 2004 RELATIVE A L'ORGANISATION DU — `CIRC-625`
+- CIRCULAIRE DGS/DESI 20041 n° 192 du 26 avril 2004 RELATIVE A L'ORGANISATION DU — `CIRC-655`
+- Circulaire n° DPPR/SDPD3/DB n° 000288 du 26/04/04 relative aux installations de stockage de déchets ménagers et assimilés — `CIRC-28666`
+- INSTRUCTION N° 200633/DEF/SGA/DFP/FM/1 modifiant l'instruction n° 200319/DEF/SGA/DFP/FM/1 du 17 février 2003 (BOC, p. 1799) relative à la commission de réforme des militaires — `CIRC-17269`
+- INSTRUCTION N° 6200/DEF/GEND/PM/IE/CR l'instruction n° 30000/DEF/GEND/LOG/AI du 19 octobre 1992 (BOC, p. 4223) relative au logement des militaires de la gendarmerie titulaires d'une concession par nécessité absolue de service — `CIRC-13957`
+- Prestations d'action sociale à réglementation commune. Nouvelles dispositions relatives aux organismes de tourisme social et familial — `CIRC-26263`
+- Octroi de bourses dans les lycées français à l'étranger — `CIRC-1934`
+- CIRCULAIRE N° 6592/DEF/BOG/3 modifiant la circulaire n° 3344/DEF/BOG/3 du 3 mars 2004 (BOC, p. 1785) concernant le travail d'avancement aux grades d'officier général en 2005 (délégation générale pour l'armement) — `CIRC-19669`
+- Exercice des fonctions à temps partiel par les fonctionnaires des services judiciaires — `CIRC-3313`
+- INSTRUCTION N° 293/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 475/DEF/DCCM/SD/LOG/HCP du 9 septembre 2002 (BOC, p. 6967) relative au régime d'habillement du personnel féminin non officier engagé ou de carrière — `CIRC-12836`
+- INSTRUCTION N° 294/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 392/DEF/DCCM/SD/LOG/HCP du 11 juillet 2002 (BOC, p. 5438) relative au régime d'habillement du personnel masculin non officier engagé ou de carrière — `CIRC-10940`
+- Travail à temps partiel des personnels enseignants des premier et second degrés, de documentation, d'éducation et d'orientation — `CIRC-1936`
+- INSTRUCTION N° 503273/DEF/DCG/SDAF/BRDP relative aux ordres de service pris pour l'exécution des marchés de travaux — `CIRC-8958`
+- Taxe pour le développement des industries de l'ameublement — `CIRC-2810`
+- Taxe pour le développement des industries de l'horlogerie, bijouterie, joaillerie et orfèvrerie — `CIRC-2852`
+- Programme d'aide a la filiere viande ovine sous signe officiel de qualite -Annee 2004 — `CIRC-16601`
+- CIRCULAIRE N° 13005/DEF/PMAT/EG/B modifiant la circulaire n° 11026/DEF/PMAT/EG/B du 22 octobre 2003 (BOC, p. 7165) relative à l'indemnité de départ allouée à certains militaires non officiers de l'armée de terre — `CIRC-20396`
+- Circulaire DGS/SD7 A n° 2004-199 du 3 mai 2004 relative à la campagne 2004 de contrôle sanitaire de la qualité des eaux de baignade — `CIRC-14082`
+- INSTRUCTION N° 852/DEF/EMA/OL/4 relative aux modalités d'acquisition et de gestion des véhicules communs de la gamme commerciale au sein du ministère de la défense — `CIRC-11932`
+- Lutte contre l'hylobe — `CIRC-13482`
+- Déclaration en douane verbale pour la mise en libre pratique — `CIRC-7894`
+- INSTRUCTION N° 162/DEF/DCCM/SD/LOG/VIVRES relative au recueil et exploitation des informations nécessaires à l'amélioration de la qualité des approvisionnements et de la restauration au sein de la marine nationale — `CIRC-12945`
+- Recouvrement de l'impôt direct — `CIRC-10829`
+- Transit communautaire / commun : Agrément dun nouveau modèle de scellé spécial pour les expéditeurs agréés — `CIRC-6868`
+- Abrogation des règles de circulation applicables aux fruits à cidre et à poiré — `CIRC-13607`
+- CIRCULAIRE DHOS/E4/DGAS/2C/2004/207 du 5 mai 2004 relative au rafraichissement de l-air des locaux des etablissements de sante et des etablissements medico-sociaux — `CIRC-17711`
+- Droit spécifique sur les eaux et les boissons non alcoolisées. Exonération aux motifs d'expéditions communautaires ou d'exportations — `CIRC-14470`
+- Décision DM-T/P n° 32 936 du 05/05/04 relative à l’approbation du « Guide professionnel EDF pour l’élaboration des plans d’inspection » — `CIRC-28899`
+- CIRCULAIRE N° 8401/DEF/DCSSA/RH/PM/MS modifiant la circulaire n° 3853/DEF/DCSSA/RH/PM/MS du 3 mars 2004 (BOC, p. 1772) relative aux procédures d'attribution et de cessation de la nouvelle bonification indiciaire applicable aux militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-8097`
+- INSTRUCTION N° 305/DEF/DCCM/SD/LOG/HCP relative aux délivrances d'effets d'habillement par les salons d'habillement des services du commissariat de la marine au personnel militaire de la marine — `CIRC-19425`
+- Réforme du financement des associations intervenant dans le secteur présentenciel — `CIRC-15304`
+- Circulaire relative à l'application de la réforme de surendettement - Entrée en application de la procédure de rétablissement personnel — `CIRC-2651`
+- INSTRUCTION NA?A 20708/DEF/SGA/DAJ/D/2/P/REG - DEF/DCCM/DREM fixant les r?sgles d'attribution de primes et d'indemnisation cons??cutives ? la d??couverte d'engins de guerre dans le domaine public maritime jusqu'? 20 milles marins des c?Ztes — `CIRC-4744`
+- Instruction P-R sur la comptabilité de l'etat - tome 1 - système comptable et nomenclatures - volume 3 - titre 8 — `CIRC-20047`
+- Aide financiere communautaire a l'equipement de certains navires de peche en systemes de surveillance par satellite — `CIRC-7659`
+- INSTRUCTION N° 1855/DEF/DCCAT/ABF/AF/1 portant organisation de la surveillance administrative et technique des clubs sportifs et artistiques par le commissariat de l'armée de terre — `CIRC-14775`
+- Prime a l'abattage ou a l'exportation des bovins - Campagne 2004 — `CIRC-7689`
+- Consolidation des dispositions relatives aux modalités d'avancement en échelon et en groupe des ouvriers d'Eat du ministère de l'intérieur — `CIRC-8509`
+- Denonciations d'affiliation en matiere d'assurance des non salaries agricoles contre les accidents du travail et les maladies professionnelles (ATEXA) — `CIRC-17405`
+- Formation aide directe laitiA?re et PMTVA — `CIRC-3901`
+- CPER animation biologique — `CIRC-15512`
+- Circulaire interministérielle n° 219 du 12 mai 2004 définissant les actions à mettre en oeuvre au niveau local pour détecter, prévenir et lutter contre les conséquences sanitaires d'une canicule — `CIRC-9445`
+- Circulaire n° 213 du 12 mai 2004 définissant les actions à mettre en oeuvre au niveau local pour détecter, prévenir et lutter contre les conséquences sanitaires d'une canicule — `CIRC-16613`
+- Conditions de police sanitaire exigees pour la diffusion de semence porcine — `CIRC-8079`
+- Gestion du programme Objectif 3 cofinancé par le Fonds social européen (programmation 2000-2006) — `CIRC-618`
+- INDEMNITES COMPENSATOIRES DE HANDICAPS NATURELS (ICHN) - Campagne 2004 — `CIRC-5178`
+- INDEMNITES COMPENSATOIRES DE HANDICAPS NATURELS (ICHN) - Campagne 2004 — `CIRC-7726`
+- Reglementation des semis, plantations et replantations d'essences forestieres — `CIRC-9572`
+- Baccalaureats professionnels TCVPHJ et TVCQVS: correctifs — `CIRC-5577`
+- CIRCULAIRE N° 249/DEF/CEMM relative à la symbolique militaire — `CIRC-4007`
+- INSTRUCTION NA?A 1289/DEF/EMAA/B/EMP/CDT/ADJ/FORM modifiant l'instruction n°800/DEF/EMAA/3/OPS/OPE du 7 aout 1990 (BOC, p. 2994) relative à l'instruction aérienne dans les unités de chasse et de reconnaissance — `CIRC-3596`
+- INSTRUCTION N° 1290/DEF/EMAA/B/EMP/CDT/ADJ/FORM modifiant l'instruction n° 801/DEF/EMAA/3/OPS/OPE du 13 septembre 1989 (BOC, p. 4868) portant réglementation de la délivrance des diplômes de qualification des pilotes de chasse ou de reconnaissance et des navigateurs de combat — `CIRC-13400`
+- INSTRUCTION N° 3157/DEF/DCSEA/SDA/2/RFR/512/41 modifiant l'instruction n° 1360/DEF/DCSEA/SDA/2/RFR du 26 février 2004 (BOC, p. 1630) relative à la formation technique du 2e degré des militaires du rang engagés volontaires du service des essences des armées — `CIRC-16498`
+- La nouvelle réglementation concernant le miel — `CIRC-2210`
+- INSTRUCTION N° 301225 relative à la durée de séjour, aux congés et à la rémunération des congés des ouvriers de l'État relevant du ministère de la défense mutés dans les départements d'outre-mer, en Polynésie française, en Nouvelle-Calédonie ou à l'étranger — `CIRC-18930`
+- INSTRUCTION N° 707/DEF/EMAT/PRH/DS - N° 2497/DEF/EMSAM/DEP relative à la formation individuelle de spécialité des officiers de carrière, sous contrat, volontaires ou de réserve, ainsi que du personnel civil de catégories A et B du domaine de spécialités « réglementation et activités juridiques » — `CIRC-6969`
+- INSTRUCTION N° 709/DEF/EMAT/PRH/DS relative au domaine de spécialités « techniques d'opérations d'infrastructure » et à la formation individuelle de spécialité du personnel militaire de carrière, sous contrat, volontaire, de réserve et du personnel civil du domaine — `CIRC-4113`
+- Navigation maritime. Régime fiscal et douanier de la navigation de plaisance commerciale — `CIRC-16920`
+- Responsabilités des chefs de service en matière d'hygiène et de sécurité du travail. Mise en place des agents chargés de la mise en oeuvre des règles d'hygiène et de sécurité (ACMO) — `CIRC-3314`
+- Relative à la mise en œuvre de la loi no 2004-228 du 15 mars 2004 encadrant, en application du principe de laïcité, le port de signes ou de tenues manifestant une appartenance religieuse dans les écoles, collèges et lycées publics — `CIRC-1937`
+- INSTRUCTION N° 301238/DEF/SGA/DFP/PER/3 instituant une indemnité de départ volontaire en faveur de certains ouvriers de la société nationale GIAT industries placés sous le régime défini par le décret n° 90-582 du 9 juillet 1990 (BOC, p. 2574) — `CIRC-20529`
+- Circulaire du 21 mai 2004 portant diffusion d'une application informatique d'attente (SATURNINS) pour faciliter la gestion des risques liés au plomb et à l'insalubrité pour les services Santé/Environnement — `CIRC-18044`
+- CIRCULAIRE DHOS/P2/2004/236 du 24 mai 2004 relative a la mise en oeuvre du decret (2003-1270 du 23 decembre 2003) portant modification de dispositions statutaires relatives au corps des adjoints techniques et modifiant le decret(91- 868 du 5 septembre 1991) portant statuts particuliers des personnels techniques de la fonction publique hospitaliere — `CIRC-6136`
+- Circulaire DHOS/E 2004-238 du 24 mai 2004 relative au dispositif d'alerte — `CIRC-11350`
+- Circulaire DRT n° 2004/06 du 24 mai 2004 relative à la motivation des conclusions écrites du médecin du travail sur l'aptitude médicale du salarié et des décisions de l'inspecteur du travail prises en application de l'article L.241-10-1 du code du travail — `CIRC-2116`
+- Prime Herbagere Agroenvironnementale (PHAE) — `CIRC-10480`
+- Prime Herbagere Agroenvironnementale (PHAE) — `CIRC-7435`
+- le contingent dachat en franchise de TVA et le régime des AI2 à limportation — `CIRC-12192`
+- Actions éducatives et innovantes à caractère scientifique et technique et ateliers scientifiques et techniques — `CIRC-1939`
+- Bruit des infrastructures de transports terrestres — `CIRC-26703`
+- Circulaire relative a la nomination aux emplois de chef de mission en administration centrale et dans les services deconcentres du ministere de l'agriculture, de l'alimentation, de la peche et des affaires rurales — `CIRC-14920`
+- Contribution des collectivités territoriales et des établissements publics de coopération intercommunale (E.P.C.I.) à l'Aide Publique au développement (A.P.D.) — `CIRC-10494`
+- INSTRUCTION NA?A 9459/DEF/DCSSA/RH/FORM/FG relative ? la pr??paration au concours d'admission au centre pr??parant au dipl?Zme d'??tat d'infirmier ? l'??cole du personnel param??dical des arm??es, dans le cadre de la promotion et de la r??orientation professionnelle — `CIRC-5474`
+- Poseidom -mesures en faveur de la production de canne a sucre dans les departements d'outre-mer. Modalites de mise en uvre de l'aide au transport du bord du champ au centre de reception concernant le departement de la Reunion — `CIRC-12503`
+- CIRCULAIRE DHOS/O/DGS/2004/245 du 27 mai 2004 relative a l-appel a projets aupres des centres hospitaliers universitaires en vue de l-obtention du label de - centre de reference pour la prise en charge de maladies rares- — `CIRC-16004`
+- CIRCULAIRE DHOS/O/DGS/2004/245 du 27 mai 2004 relative a l-appel a projets aupres des centres hospitaliers universitaires en vue de l-obtention du label de - centre de reference pour la prise en charge de maladies rares- — `CIRC-25960`
+- Décision DM-T/P n° 32 969 du 28/05/04 relative à l’approbation de guides professionnels — `CIRC-28781`
+- Décision DM-T/P n° 32 974 du 28/05/04 relative à la reconnaissance d’un cahier technique professionnel pour le contrôle en service des équipements sous pression utilisés en réfrigération et conditionnement de l'air — `CIRC-28612`
+- INSTRUCTION N° 330/DEF/DCCM/SDILOG/AF modifiant l'instruction n° 11/DEF/DCCM/LOG/AF du 26 juin 2003 (BOC, p. 5231) relative au droit de tirage du ressort du commissariat de la marine — `CIRC-13903`
+- CIRCULAIRE N° 342/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 264/DEF/DCCM/SD/LOG/HCP du 6 juin 2001 (BOC, p. 3679) relative aux allocations en effets spéciaux des bâtiments de surface, des sous-marins et des formations de l'aéronautique navale — `CIRC-11066`
+- Taxe au profit de l'Office national interprofessionnel des produits de la mer et de l'aquaculture (OFIMER) — `CIRC-2855`
+- Taxe intérieure de consommation sur les produits pétroliers : Carburants autorisés : volume maximal d'essences plombées pouvant être autorisé pour l'utilisation par des véhicules de collection en application de l'article 9 ter de l'arrêté du 22 décembre 1978 modifié — `CIRC-7035`
+- CIRCULAIRE DHOS/G/2004/251 du 3 juin 2004 relative a l-exercice des pouvoirs de controles au sein des etablissements de sante prevus aux articles L. 6115-1, L. 6116-1 et 2 du code de la sante publique — `CIRC-5818`
+- Gestion de l'initiative EQUAL, cofinancée par le Fonds social européen (programmation 2000-2006) — `CIRC-670`
+- Le contrôle hiérarchisé de la dépense dans les établissements publics nationaux — `CIRC-14520`
+- Taxe annuelle sur les logements vacants — `CIRC-14973`
+- Plan de surveillance relatif a Phytophtora ramorum — `CIRC-11078`
+- Preretraite des chefs d'exploitation agricole pour 2004 — `CIRC-21798`
+- CIRCULAIRE N° 512030/DEF/CDES/EM/BPEG/MR relative à l'admission au cours supérieur d'état-major en 2007 — `CIRC-21709`
+- INSTRUCTION N° 3667/DEF/DCSEA/SDA/2/PM/RES relative à l'établissement et à la transmission des états de proposition pour la médaille des services militaires volontaires concernant le personnel du service des essences des armées (à jour de son 1er modificatif) — `CIRC-35347`
+- Conditions de conservation et de service de certaines cartouches de glaces à l'italienne vendues en distributeurs automatiques — `CIRC-2211`
+- Mesures en faveur de la transformation directe de la canne a sucre produite dans les departements d'outre-mer en sirop de sucre ou en rhum agricole — `CIRC-17480`
+- Aide directe aux producteurs laitiers (prime aux produits laitiers et paiements supplementaires: ADL). Determination de l'assiette de l'aide pour certaines situations particulieres. Mise en controle sur place — `CIRC-14940`
+- CIRCULAIRE DHOS/02/2004/257 du 9 juin 2004 relative a la diffusion du guide de bonnes pratiques d-une demarche palliative en etablissement — `CIRC-6407`
+- Certificat informatique et internet (C2i.) niveau 2 « Métiers du droit » — `CIRC-1941`
+- Gestion des subventions globales sous-mesure 10B du programme objectif 3 cofinancé par le Fonds social européen (programmation 2000 - 2006) — `CIRC-702`
+- INSTRUCTION N° 1900/DEF/DCSSA/AST/TEC/MDA relative aux attributions, à l'organisation et au fonctionnement du centre de transfusion sanguine des armées — `CIRC-11609`
+- Indemnisation des eleveurs de porcs en cas d'abattage sur ordre de l'administration — `CIRC-12689`
+- Incidences de l'arrêt de la cour administrative d'appel de Lyon du 5 décembre 2002 sur les modalités d'autorisation de l'exécutif local à signer un marché public — `CIRC-16125`
+- CIRCULAIRE DHOS/SDO/OPRC/2004/264 du 11 juin 2004 relative au programme 2004 de soutien aux consultations d-oncogenetique, aux laboratoires effectuant des examens d-oncogenetique moleculaire constitutionnelle et aux reseaux d-oncogenetique portant sur des cancers rares — `CIRC-10661`
+- CIRCULAIRE N° 563/DEF/DCCM/ADM/SDPS relative à la constitution et à l'instruction des dossiers de demande de validation des services accomplis dans une administration publique, en qualité de fonctionnaire ou d'agent non titulaire par les officiers et non officiers avant leur incorporation dans le personnel militaire de la défense — `CIRC-43562`
+- CIRCULAIRE N° 563/DEF/DCCM/ADM/SDPS relative à la constitution et à l'instruction des dossiers de demande de validation des services accomplis dans une administration publique, en qualité de fonctionnaire ou d'agent non titulaire par les officiers et non officiers avant leur incorporation dans le personnel militaire de la défense — `CIRC-6722`
+- Controle de l'assiduite scolaire — `CIRC-12180`
+- Mise en uvre du principe de laicite dans l'enseignement agricole public — `CIRC-8232`
+- Informations sur le service national des archives de La Poste (SNA) et son réseau de responsables territoriaux archives. Relance d’une politique de collecte des archives définitives des entités territoriales de La Poste et cas particulier des dossiers de personnel — `CIRC-217`
+- Instruction 23000 DNA du 15 juin 2004 relative à l'établissement des cartes d'approche et d'atterrissage à vue et des cartes des aires de stationnement publiées dans la partie VAC ATLAS DES HELISTATIONS du manuel d'information aéronautique — `CIRC-28027`
+- Décision DM-T/P n° 33012 du 16/06/04 relative à l'approbation d'un guide professionnel établi par le CFBP pour la fabrication et l'exploitation des bouteilles d'emmagasinage de gaz de pétrole liquéfiés — `CIRC-28785`
+- Modalites de mise en oeuvre de l\_arrete du 3 juin 2004 modifiant l\_arrete du 20 juin 2003 fixant les modalites d\_encadrement et les conditions d\_organisation et de pratique de certaines activites physiques dans les centres de vacances et les centres de loisirs sans hebergement — `CIRC-14591`
+- Optimisation de la gestion budgétaire et comptable des collectivités territoriales - accélération de la production des comptes par la réduction de la journée complémentaire — `CIRC-7710`
+- CIRCULAIRE INTERMINISTERIELLE DREES/MCP/2004/278 du 17 juin 2004 relative au suivi statistique et à l'évaluation par l'Etat du revenu minimum d'insertion et du contrat insertion-revenu minimum d'activité — `CIRC-13974`
+- CIRCULAIRE DHOS/SDO/01/DGS/SD5D/DGAS/PHAN/3B/ 2004/280 du 18 juin 2004 relative a la filiere de prise en charge sanitaire, medico-sociale et sociale des traumatises cranio-cerebraux et des traumatises medullaires — `CIRC-16188`
+- Circulaire du 18/06/04 relative aux procédures d’information et de recommandation et d’alerte et aux mesures d’urgence — `CIRC-28740`
+- INSTRUCTION N° 17410/DEF/GEND/RH/RF/REC modifiant l'instruction n° 41820/DEF/GEND/RH/RF/REC du 13 octobre 2003 (BOC, p. 7018) relative au recrutement des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale — `CIRC-7604`
+- INSTRUCTION N° 370/DEF/DCCM/SD/LOG/HCP relative aux confections en mesure industrielle et en taille exceptionnelle des effets de sortie et de service courant — `CIRC-9894`
+- INSTRUCTION N° 4154250/DEF/DGA/DRH modifiant l'instruction n° 219490/DEF/DGA/DRH du 18 avril 2002 (BOC, p. 2981) relative à la mobilité des ingénieurs, cadres technico-commerciaux et des techniciens de la délégation générale pour l'armement — `CIRC-7128`
+- CIRCULAIRE N°DSS/2B/2004/282 du 21 juin 2004 qui annule et remplace les dispositions de la circulaire (DSS/2B/2004/272 du 15 juin 2004) relative a l’aide aux organismes logeant a titre temporaire des personnes défavorisées et a l’aide a la gestion des aires d’accueil des gens du voyage prévues a l’article l 851-1 du code de la sécurité sociale — `CIRC-17328`
+- CIRCULAIRE N° 4049/DEF/DCSEA/SDA/1/403 - DEF/DCSEA/SDE/2/MAINT/SOUT/242/2 relative au suivi des matériels consommables surveillés « B » du service des essences des armées — `CIRC-16844`
+- INSTRUCTION N° 21222/DEF/SGA/DMPA/SDP/BL modifiant l'instruction n° 21473/DEF/SGA/SDP/DL du 29 avril 1999 (BOC, p. 2916) relative à l'organisation et au fonctionnement du bureau interarmées du logement en région Ile-de-France — `CIRC-17112`
+- Circulaire du 23 juin 2004 nouveaux Etats membres de l'Union européenne et dispense de l'épreuve théorique générale — `CIRC-26938`
+- Dispositif de temps partiel pour les personnels enseignants du second degre en formation initiale — `CIRC-18363`
+- Dispositif de temps partiel pour les personnels enseignants du second degre en formation initiale — `CIRC-6432`
+- CIRCULAIRE N° 1217/DEF/DCCM/PERS/MIL relative à la préparation par correspondance au concours interne de recrutement d'officiers du corps technique et administratif de la marine, cycle 2004-2005 — `CIRC-20811`
+- CIRCULAIRE N° 8656/DEF/COFAT/DEF/BCF/FISO relative à la formation générale du domaine de spécialités « musique » — `CIRC-8657`
+- CIRCULAIRE DHOS/M1/P2/2004/291 du 25 juin 2004 relative a la reconnaissance des diplomes permettant d-exercer une profession medicale et paramedicale consecutivement a l-elargissement de l-Union europeenne — `CIRC-15518`
+- Circulaire UHC/DU3/14 n° 2004-36 du 28 juin 2004 relative à la taxe locale d’équipement et portant application de l’article 80 de la loi n° 2003-699 du 30 juillet 2003 relative à la prévention des risques technologiques et naturels et à la réparation des dommages, modifiant l’article 1585 C du code général des impôts (texte non paru au Journal officiel) — `CIRC-27317`
+- Circulaire n° 2005-61 UHC/QC 2 du 28 juin 2004 relative à l’application des règles de construction et à la qualité technique de la construction (texte non paru au Journal officiel) — `CIRC-27273`
+- Codification des ministères et services. Identification des ordonnateurs - Gestion 2004 — `CIRC-10347`
+- INSTRUCTION N° 2042/DEF/DCSSA/AST/TEC/MDA modifiant l'instruction n° 1900/DEF/DCSSA/AST/TEC/MDA du 9 juin 2004 (BOC, p. 3619) relative aux attributions, à l'organisation et au fonctionnement du centre de transfusion sanguine des armées — `CIRC-11241`
+- CIRCULAIRE N° 512344/DEF/CDES/EM/BPEG/ PR relative à l'admission à l'enseignement militaire supérieur du 2e degré par la voie de l'enseignement militaire supérieur scientifique et technique en 2006 — `CIRC-15327`
+- Charte de fonctionnement du reseau des — `CIRC-16864`
+- Circulaire du 29 juin 2004 délivrance des permis de conduire français en échange des permis de conduire turcs — `CIRC-26941`
+- Débiteurs de la dette douanière et de la T.V.A. à limportation selon le mode daccomplissement de la déclaration en détail — `CIRC-12998`
+- INSTRUCTION N° 24501/DEF/DCMAT/SDSI relative à la procédure d'attribution et d'utilisation des numéros d'identification pour les articles réalisés par le service du matériel de l'armée de terre — `CIRC-13220`
+- INSTRUCTION N° 941/DEF/EMAT/PRH/DS - N° 1276/DEF/EMAT/CAB/SIRPAT relative au domaine de spécialités communication — `CIRC-7507`
+- Activités de sécurité privée — `CIRC-9909`
+- CIRCULAIRE N° 130/DEF/DPMM/1 relative à la procédure de recueil des desiderata des officiers de la marine : amélioration de bulletin de desiderata — `CIRC-9792`
+- CIRCULAIRE N° 18900/DEF/GEND/RH/RF/FORM relative à l'enregistrement des titres de la gendarmerie nationale au répertoire national des certifications professionnelles et à la procédure de validation des acquis de l'expérience — `CIRC-16023`
+- CIRCULAIRE N° 2043/DEF/DCMAA/ED/R relative à la surveillance exercée au sein des services, établissements et unités du service du matériel de l'armée de l'air — `CIRC-7553`
+- CIRCULAIRE N° 620/DEF/DPMM/2/ASC modifiant la circulaire n° 175/DEF/DPMM/2/E du 20 janvier 2000 (BOC, p. 839) relative aux conditions de recrutement, d'admission en stage et à l'emploi des plongeurs d'hélicoptères de la marine nationale — `CIRC-15109`
+- Décret relatif aux interdictions concernant certaines confiseries gélifiées — `CIRC-2212`
+- INSTRUCTION N° 1/DEF/EMM/OPL/STN relative à la chaîne logistique de la marine, principes d'organisation — `CIRC-25914`
+- INSTRUCTION N° 1677/DEF/DCMAA/ED/R relative à la mission, à l'organisation, aux attributions et au fonctionnement des escadrons de soutien munitions — `CIRC-17569`
+- INSTRUCTION N° 301736 modifiant l'instruction n° 301926/DEF/DFP/PER/3 du 18 juillet 2003 (BOC, p. 5623) relative aux congés annuels et au paiement des jours fériés au personnel ouvrier de l'État du ministère de la défense en service en métropole et dans les départements et les territoires d'outre-mer, à l'exception du personnel à statut ouvrier muté dans les départements et territoires d'outre-mer ou dans certains ports ou bases françaises en territoire étranger — `CIRC-19605`
+- CIRCULAIRE N° 634/DEF/DPMM/2/ASC modifiant la circulaire n° 177/DEF/DPMM/2/ASC du 23 octobre 2002 (BOC, p. 7906) relative à la liste des formations comportant des postes d'officiers mariniers à compétence sous-marines et à qualification « atomicien porte-avions nucléaire » — `CIRC-6296`
+- INSTRUCTION N° 528/DEF/DPMM/SICM/OFF modifiant l'instruction n° 198/DEF/DPMM/SICM/OFF du 26 février 2002 (BOC, p. 1654) relative au concours d'admission en première année à l'école navale ouvert au personnel militaire de la marine — `CIRC-6328`
+- Les animaux de plus de 12 mois abattus dans le cadre de mesures de police sanitaire font l'objet d'un test de dépistage de la tremblante. Cette surveillance s'effectue désormais sur un échantillon dont de taille minimale est définie par cette note de serv — `CIRC-10229`
+- Une nouvelle édition du vademecum fièvre aphteuse sous forme d'un livret et d'un CD rom destinés aux vétérinaires sanitaires a été tirée à 5000 exemplaires. Cette note précise les conditions de diffusion de ce document — `CIRC-13893`
+- Circulaire du 5 juillet 2004 relative à la quatrième campagne de surveillance de la teneur en nitrates des eaux douces au titre de la directive n° 91/676/CEE du 12 décembre 1991 concernant la protection des eaux contr la pollution par les nitrates à partir de sources agricoles, dite directive « nitrates » — `CIRC-27533`
+- Circulaires MSPS/DGS/SD 7 A et MEDD/DE/SDPGE/BERE n° 309 et 12 du 05/07/04 relatives à la quatrième campagne de surveillance de la teneur en nitrate des eaux douces au titre de la directive n° 91/676/CEE du 12 décembre 1991 concernant la protection des eaux contre la pollution par les nitrates à partir de sources agricoles, dite directive nitrates — `CIRC-28731`
+- INSTRUCTION N° 9400/DEF/DCMAT/SDT relative aux actes techniques de la maintenance — `CIRC-12204`
+- Circulaire N° 19280/DEF/GEND/RH/P/CH relative à la médaille des services militaires volontaires — `CIRC-25698`
+- Formation de tuteurs pour les attaches nommes a des postes de secretaire general — `CIRC-13381`
+- Procédures d'attribution de l'appellation — `CIRC-437`
+- Circulaire n° 040402 du 7 juillet 2004 relative à l’arrêté du 2 février 2004 relatif aux formations de site, aux qualifications montagne et aux équipements requis pour le vol en montagne en avion — `CIRC-27925`
+- Mobilité des personnels ITRF : ouverture d'un site web "bourse à l'emploi" — `CIRC-1944`
+- CIRCULAIRE DHOS/P1/2004/337 du 8 juillet 2004 relative a l-utilisation des credits du Fonds pour la Modernisation des Etablissements de Sante Publics et Prives (PMESPP), volet Ressources Humaines, au titre de l-annee 2004 — `CIRC-6568`
+- CIRCULAIRE N°DGS/SD6C/2004/324 du 8 juillet 2004 relative à lévolution technique isofonctionnelle avec possibilité dadaptations légères de lapplication informatique de gestion HOPSY des dossiers des personnes hospitalisées sans leur consentement en raison de troubles mentaux, utilisée par les DDASS — `CIRC-15142`
+- Généralisation d’une éducation à l’environnement pour un développement durable (EEDD) - rentrée 2004 — `CIRC-1945`
+- Attribution de l'échelonnement indiciaire prévu pour les professeurs bi-admissibles à l'agrégation — `CIRC-1954`
+- Décision DM-T/P n° 33 058 du 09/07/04 relative à l'approbation d'un guide professionnel d'établissement de plans d'inspection de Gaz de France — `CIRC-28609`
+- INSTRUCTION N° 390/DEF/EMM/OPL/STN relative à l'organisation de la restauration collective à terre dans la marine — `CIRC-7758`
+- Rappel des règles générales d'attribution des points de nouvelle bonification indiciaire (NBI) dite « Durafour » — `CIRC-3138`
+- CIRCULAIRE du 12 juillet 2004 relative à la diffusion auprès des communes d'un logiciel de traitement des plaintes portant sur les bruits de voisinage — `CIRC-14571`
+- Mise en place des prets bonifies pour les investissements dans le secteur des peches maritimes et de l'aquaculture — `CIRC-12983`
+- modalit??s de constitution des coll?sges r??gionaux: formalit??s et calendrier — `CIRC-3564`
+- regime juridique de la cessation progressive d'activite issu de la loi n° 2003-775 du 21 aout 2003 portant reforme des retraites — `CIRC-17705`
+- Approbation et controle par les services de l'Etat des codes de bonnes pratiques sylvicoles, institues par la loi d'orientation sur la foret du 9 juillet 2001 — `CIRC-11971`
+- Circulaire du 13/07/04 relative aux Installations classées. Stratégie de maîtrise et de réduction des émissions atmosphériques toxiques pour la santé — `CIRC-28806`
+- Circulaire interministérielle N°DIF/DGAS/DESCO/DIV/DPM/2004/351 du 13 juillet 2004 relative aux Réseaux d’Ecoute, d’Appui et d’Accompagnement des Parents, REAAP — `CIRC-2883`
+- Respect de la laïcité et prévention des manifestations d'intolérance religieuse — `CIRC-13772`
+- Risques particuliers à l'enseignement de l'EPS et au sport scolaire — `CIRC-1946`
+- la prsente circulaire prcise les conditions de mise en oeuvre de la redistribution des quantits de rfrence pour les producteurs livrant en laiterie dans les dpartements, au titre de la campagne 2004/2005 — `CIRC-12217`
+- Enquete influenza aviaire 2004 : transmission des prelevements aux laboratoires, protocoles d'analyses et enregistrement des informations — `CIRC-13733`
+- Epreuve de spécialité de mathématiques en série littéraire applicable à compter de la session 2005 de l'examen — `CIRC-2790`
+- Organisation du service départemental d'auxiliaires de vie scolaire - rentrée 2004 — `CIRC-1948`
+- Recouvrement des produits des établissements publics nationaux — `CIRC-18650`
+- Associations inscrites de droit local pour l'exercice public d'un culte Application des articles 200 et 238 bis du code général des impôts — `CIRC-18151`
+- INSTRUCTION NA?A 1220/DEF/EMAA/B/EMP/SO relative ? l'utilisation du brevet militaire de conduite et du permis de conduire civil au sein de l'arm??e de l'air — `CIRC-5690`
+- INSTRUCTION NA?A 809/DEF/SGA - NA?A 949/DEF/EMAA relative ? l'organisation de l'action sociale dans l'arm??e de l'air — `CIRC-5159`
+- INSTRUCTION N° 809/DEF/SGA - N° 949/DEF/EMAA relative à l'organisation de l'action sociale dans l'armée de l'air — `CIRC-43499`
+- INSTRUCTION N° 810/DEF/SGA - N° 70/DEF/EMAT relative à l'organisation de l'action sociale dans l'armée de terre — `CIRC-18884`
+- INSTRUCTION N° 810/DEF/SGA - N° 70/DEF/EMAT relative à l'organisation de l'action sociale dans l'armée de terre — `CIRC-43496`
+- INSTRUCTION N° 811/DEF/SGA - N° 130/DEF/CEMM relative à l'organisation de l'action sociale dans la marine — `CIRC-19693`
+- INSTRUCTION N° 811/DEF/SGA - N° 130/DEF/CEMM relative à l'organisation de l'action sociale dans la marine — `CIRC-43498`
+- INSTRUCTION N° 504093/DEF/SGA/DFP/AS/AF relative à la surveillance administrative et technique des établissements gérés par l'institution de gestion sociale des armées — `CIRC-11519`
+- CIRCULAIRE DHOS/OPRC/2004/346 du 22 juillet 2004 relative a un appel a projets en vue du renforcement des personnels de recherche clinique en cancerologie — `CIRC-15346`
+- INSTRUCTION N° 22/DEF/DPMM/SPAHMM relative au contrôle de l'aptitude médicale à la plongée subaquatique et au travail en milieu hyperbare du personnel de la marine — `CIRC-17820`
+- INSTRUCTION N° 534/DEF/DCCAT/ABF/AF/1 modifiant l'instruction n° 1850/DEF/DCCAT/ABF/AF/1 du 9 janvier 2003 (BOC, p. 1227) relative au traitement en procédure automatisée de la comptabilité des deniers des corps de troupe et des bureaux des états-majors et services — `CIRC-18074`
+- Mise en oeuvre du Schéma national des véloroutes et voies vertes — `CIRC-25772`
+- CIRCULAIRE N° 234/DEF/DCCM/LOG/COMB relative à l'admission aux fournitures de la marine dhuiles pour commandes hydrauliques marine (CHM) — `CIRC-20929`
+- CIRCULAIRE du 23 juillet 2004 relative à un questionnaire d'enquête sur les plaintes concernant la qualité de l'air intérieur — `CIRC-6322`
+- INSTRUCTION N° 12766/DEF/DCSSF/SDT relative à lemploi des gazoles de navigation dans la marine — `CIRC-14313`
+- Aide financiere communautaire a l'equipement de certains navires de peche en systemes de surveillance par satellite dans le cadre du reglement (CE) n° 2371/2002 du Conseil du 20 decembre 2002 relatif a la conservation et a l'exploitation durable des resso — `CIRC-13142`
+- Circulaire du 26 juillet 2004 relative aux modalit??s de financement et de d??concentration de la proc??dure de r??sorption de l'habitat insalubre dans les DOM — `CIRC-4824`
+- Comptes financiers des établissements publics nationaux à caractère administratif, à caractère scientifique et technologique et à caractère scientifique, culturel et professionnel — `CIRC-7395`
+- Instauration d'une contribution de solidarite pour l'autonomie au profit des personnes agees et des personnes handicapees — `CIRC-3704`
+- Modification de l'annexe 5 en ce qui concerne la mesure i.6.7 de la circulaire DEPSE/SDEAC2003-7001-DAF/SDAB/C2003-1502 du 28 janvier 2003 — `CIRC-15079`
+- CIRCULAIRE N° 9401/DEF/DCMAT/SDT/CM relative à l'organisation de la maintenance des matériels ressortissant au service du matériel au sein des formations de l'armée de terre — `CIRC-17558`
+- Circulaire DHOS/Cellule/GRD 2004-362 du 27 juillet 2004 relative aux actions à conduire par les établissements de santé dans le cadre de l'application de plan Vigipirate — `CIRC-20825`
+- Circulaire DPACI/RES n° 2004-015 du 27 juillet 2004 relative aux archives relatives à la Politique de la ville. NOR : SANX0430605C — `CIRC-2930`
+- Circulaire DPACI/RES n° 2004-015 du 27 juillet 2004 relative aux archives relatives à la Politique de la ville. NOR : SANX0430605C — `CIRC-2933`
+- Informations relatives aux délibérations fiscales à prendre par les collectivités territoriales en 2004 pour application différée — `CIRC-9262`
+- Publicité des listes d'aptitude à la promotion interne dans le cadre d'emplois des administrateurs territoriaux. Exercice du contrôle de légalité — `CIRC-8036`
+- Rapport annuel apicole 2003 — `CIRC-10924`
+- suspension de la mesure H du PDRN -gestion de la file d'attente des dossiers de prime au boisement de terres agricoles (mesure H2 du PDRN) — `CIRC-3899`
+- Circulaire DGS/SD7 A 2004-364 du 28 juillet 2004 relative aux modalités d'évaluation et de gestion des risques sanitaires face à des situations de prolifération de micro-algues (cyanobactéries) dans des eaux de zones de baignades et de loisirs nautiques — `CIRC-18364`
+- INSTRUCTION N° 28/DEF/DPMM/FORM relative aux bilans de formation — `CIRC-19455`
+- CIRCULAIRE N° 9402/DEF/DCMAT/SDT/CM relative aux conditions d'autorisation des formations de l'armée de terre, habilitées à exécuter des opérations de maintenance du premier niveau technique d'intervention, à effectuer des opérations de maintenance du second niveau technique d'intervention — `CIRC-18274`
+- CIRCULAIREDU 29 JUILLET 2004 relative aux missions des DDASS et DRASS dans le domaine de la radioprotection — `CIRC-4684`
+- Circulaire du 29 juilet 2004 relative aux missions des directions régionales et départementales des affaires sanitaires et sociales dans le domaine de la radioprotection — `CIRC-10591`
+- Instruction du 29 juillet 2004 relative à l'accueil des navires en difficulté dans des lieux de refuge — `CIRC-26891`
+- Traitement des délais amiables et de droit dans l'application SISPEO — `CIRC-16133`
+- CIRCULAIRE N° 21500/DEF/GEND/RH/RF/CE relative aux modalités d'organisation du concours d'admission au cycle d'études 2005-2006 du diplôme d'état-major de la gendarmerie — `CIRC-17402`
+- CIRCULAIRE relative aux modalités d'organisation en 2005 du concours d'admission au cours de formation initiale de l'école des officiers de la gendarmerie nationale ouvert aux titulaires d'un diplôme de fin de deuxième cycle de l'enseignement supérieur ou d'un diplôme d'un institut d'études politiques — `CIRC-6659`
+- Circulaire N°DSS/DIV/DGFAR/2004/366 du 30 juillet 2004 relative à l’exonération de cotisations sociales patronales applicable aux entreprises implantées en zones franches urbaines — `CIRC-2763`
+- Circulaire N°DSS/DIV/DGFAR/2004/366 du 30 juillet 2004 relative à l’exonération de cotisations sociales patronales applicable aux entreprises implantées en zones franches urbaines — `CIRC-2768`
+- Circulaire N°DSS/DIV/DGFAR/2004/367 du 30 juillet 2004 relative à l’exonération de cotisations sociales patronales en faveur des associations implantées dans une zone de redynamisation urbaine ou dans une zone franche urbaine — `CIRC-2770`
+- Circulaire du 30 juillet 2004 modifiant l’annexe II de la circulaire du 17 août 1998 relative à la loi n° 96-1236 du 30 décembre 1996 sur l’air et l’utilisation rationnelle de l’énergie (mesures concernant la circulation des véhicules) — `CIRC-26587`
+- Circulaire du 30/07/04 modifiant l’annexe II de la circulaire du 17 août 1998 relative à la loi n° 96-1236 du 30 décembre 1996 sur l’air et l’utilisation rationnelle de l’énergie (mesures d’urgence concernant la circulation des véhicules) — `CIRC-28881`
+- Circulaire n° DGS/SD5C/DHSO/E2/DRT/CT1/CT2/2004/382 du 30 juillet 2004 relative aux précautions à observer dans les services d'anatomie et cytologie pathologiques, les salles d'autopsie, les chambres mortuaires et les laboratoires de biologie "spécialisés ATNC", vis à vis du risque de transmission des agents transmissibles conventionnels (ATC) et non conventionnels (ATNC) — `CIRC-3508`
+- Expérimentation au 1er janvier 2005 de l'instruction budgétaire et comptable M71 applicable aux régions Présentation des tables de transposition Modalités de reprise de la balance de sortie 2004 à la balance d'entrée 2005 — `CIRC-9085`
+- CIRCULAIRE N°DGS/DHOS/SD6A/E2/2004/371 du 2 août 2004 relative aux consultations de dépistage anonyme et gratuit (CDAG) — `CIRC-8236`
+- Nouveau dispositif d'evaluation des personnels de direction — `CIRC-17738`
+- Nouveau dispositif d'evaluation des personnels de direction — `CIRC-5563`
+- CIRCULAIRE DHOS/E4/E2/DGAS/2C/DGS/7A/377 du 3 aout 2004 relative aux materiels de prevention et de lutte contre les fortes chaleurs dans les etablissements de sante et les etablissements d-hebergement pour personnes agees — `CIRC-16503`
+- CIRCULAIRE DHOS/F1/2004/375 du 3 aout 2004 relative a l-enquete portant sur la consommation des medicaments innovants et couteux dans les etablissements hors dotation globale — `CIRC-14950`
+- CIRCULAIRE NA?DHOS/DGS/DSS/2004/378 du 3 ao?\>t 2004 relative ? la procedure de fixation, de suivi et de r??vision, par les directeurs dA?Agence r??gionale de lA?hospitalisation, de la liste des ??tablissements de sant?? pour lesquels lA?assurance maladie prend en charge les d??fibrillateurs cardiaques implantables et les stimulateurs cardiaques implantables (DCI) avec stimulation atrio-bi-ventriculaire pour resynchronisation dits "triple chambre" (STC) inscrits sur la liste des produits et prestations (LPP) pr??vue ? l'article L.165-1 du code de la s??curit?? sociale, en application de l'article 24 de la loi de finances de la s??curit?? sociale (LFSS) pour 2004 — `CIRC-5164`
+- CIRCULAIRE N° 13030/DEF/PMAT/EG/B relative à la procédure de désignation des bénéficiaires et de signalement des droits à la nouvelle bonification indiciaire — `CIRC-12737`
+- Circulaire DHOS/E4/E2/DGAS/2C/DGS/7A n° 377 du 3 août 2004 relative aux matériels de prévention et de lutte contre les fortes chaleurs dans les établissements de santé et les établissements d'hébergement pour personnes âgées — `CIRC-12341`
+- INSTRUCTION N° 21700/DEF/GEND/RH/RF/FORM relative à la formation du deuxième degré des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale spécialités « administration et gestion du personnel » et « gestion logistique et financière » — `CIRC-20850`
+- INSTRUCTION N° 860/DEF/EMAT/OE/ES/214 relative à l'application de la nouvelle bonification indiciaire dans l'armée de terre — `CIRC-11701`
+- INSTRUCTION N°DGS/SD6B/2004/381 du 3 août 2004 relative à la commande de matériels dinjection stérile auprès de lINPES et demandes de renouvellement des distributeurs automatiques — `CIRC-10778`
+- Circulaire du premier ministre du 2 mars 2004 relative a la charte de l'accueil des usagers — `CIRC-3140`
+- Circulaire relative à la mise en œuvre de patrouilles équestres par la gendarmerie départementale — `CIRC-26423`
+- Circulaire interministérielle DGS/DPPR n° 2004-413 du 06/08/04 relative à la prévention du risque sanitaire liéaux légionelles dû aux tours aéro-réfrigérantes humides — `CIRC-28400`
+- CIRCULAIRE N° 366/DEF/DCCM/ADM/ALIM fixant la liste des formations de l'aéronautique navale ouvrant droit à l'indemnité supplémentaire de vivres n° 5. (Visée par le contrôle financier le 29 juillet 2004 sous le n° 7749.) — `CIRC-18902`
+- Etablissements publics sociaux et médicaux-sociaux — `CIRC-9487`
+- CIRCULAIRE N°DSS/2B/2004/391 du 11 août 2004 relative à la date de l’ouverture du droit aux prestations familiales en faveur des enfants titulaires du certificat de l’OMI délivré à l’issue de la procédure de regroupement familial — `CIRC-16796`
+- Conventions de coordination des polices municipales et des forces de sécurité de l'Etat — `CIRC-14372`
+- aides financieres de l'Etat et de l'OFIMER aux investissements concernant la flotte de peche et les installations a terre — `CIRC-4351`
+- Décision DM – T/P n° 33 105 du 12/08/04 relative à la reconnaissance d’un cahier technique professionnel pour le contrôle en service des réservoirs sous talus destinés au stockage de gaz inflammables liquéfiés — `CIRC-28395`
+- Intervention des directions régionales et départementales de la jeunesse et des sports (DRDJS), des directions départementales de la jeunesse et des sports (DDJS) et des établissements nationaux du ministère de la jeunesse, des sports et de la vie associative (MJSVA) dans le domaine des sports de nature — `CIRC-25773`
+- Lettre-circulaire n° 2004-12 du 13 août 2004 à l'attention des chefs d'établissements et personnes ou organismes chargés des vérifications des installations électriques — `CIRC-1999`
+- Allégations relatives à l'absence d'OGM — `CIRC-2214`
+- Circulaire DSS/94166 du 16 août 2004 relative à la nature et durée de la conservation des pièces justificatives de gestion budgétaire — `CIRC-12723`
+- Lettre circulaire du 16 ao?\>t 2004 du P?Zle national de lutte contre l'habitat indigne relative aux conditions d'utilisation d'??l??ments statistiques FILOCOM en vue du pr??-rep??rage de zones susceptibles de receler des situations d'habitat priv?? indigne — `CIRC-5692`
+- obligations de service et heures supplementaires applicables aux personnels enseignants dispensant un enseignement en formation initiale scolaire en coherence avec le logiciel — `CIRC-19899`
+- Financement des missions locales — `CIRC-2645`
+- Note de service DGS/SD5B n° 2004-397 du 18 août 2004 relative au protocole de gestion et de communication à l'attention du public autour du risque alimentaire lié à Salmonella SPP dans des denrées alimentaires — `CIRC-10241`
+- Allocation différentielle de fin de mandat — `CIRC-3592`
+- Circulaire du 19/08/04 relative aux installations classées - élevages de porcs. Utilisation de nouvelles références de rejet — `CIRC-28415`
+- Loi du 26 juillet 2004 modifiant les conditions d'expulsion des étrangers visés par l'article 26 de l'ordonnance du 2 novembre 1945 Proposition de rédaction d'un télégramme au préfet — `CIRC-19325`
+- Mise en uvre pour les secteurs des fruits et legumes des mesures annoncees par le Premier ministre le 8 octobre 2002 — `CIRC-6357`
+- Paiement des frais de justice — `CIRC-6596`
+- Modalites d'application de la mesure formation du Plan de developpement rural national pour l'annee 2004 — `CIRC-18288`
+- Note du 23 août 2004 relative à l'application de l' « instruction » du 8 mai 1981 relative aux études de stabilité pour les bateaux à passagers — `CIRC-26901`
+- Rapport annuel filiere equine-annee 2003 — `CIRC-11525`
+- CIRCULAIRE DHOS/F4/2004/410 du 26 aout 2004, relative aux conditions d-exercice de l-eligibilite par les etablissements de sante pour leurs achats d-electricite — `CIRC-9776`
+- Mise en oeuvre de l'article L. 421-14 du code de l'éducation relatif au contrôle des actes des établissements publics locaux d'enseignement — `CIRC-17189`
+- Elections des délégués cantonaux de la MSA -Exercice de la tutelle et du contrôle-Composition de la Commission Electorale — `CIRC-19628`
+- Formation et validation des acquis des personnes responsables des travaux de brûlage dirigé et/ou d'incinération — `CIRC-12512`
+- Formation et validation des acquis des personnes responsables des travaux de brûlage dirigé et/ou d'incinération — `CIRC-18283`
+- Formation à l'application informatique 'Contrôles RDR' — `CIRC-14551`
+- INSTRUCTION N° 04/208327/DEF/DGA relative au cadre d'emploi des contrôleurs de la circulation aérienne d'essais et de réception — `CIRC-15565`
+- Formalités requises en matière de preuve des exportations de biens bénéficiant de lexonération de la taxe sur la valeur ajoutée — `CIRC-12563`
+- INSTRUCTION N° 302194/DEF/DFP/PER/3 modifiant l'instruction ministérielle n° 19449/DEF/DFP/PER/3 du 29 avril 1997 (BOC, 2003, p. 6439 ; BOEM 355-0\*) instituant un complément exceptionnel de restructuration en faveur de certains ouvriers du ministère de la défense — `CIRC-12976`
+- CIRCULAIRE DHOS/F4/2004/420 du 6 septembre 2004, relative a la competence du directeur en matiere de marches publics — `CIRC-13520`
+- CIRCULAIRE N° 15664/DEF/DCSSA/RH/FORM/FG relative aux inscriptions à une formation aux premiers secours pour l'année 2005 — `CIRC-11781`
+- CIRCULAIRE N° 04-207355/DEF/DGA/DRH/PE/OAF relative à l'avancement des officiers en chef de 2e classe du corps technique et administratif de l'armement au grade d'officier en chef de 1re classe du corps technique et administratif de l'armement — `CIRC-16172`
+- Entretien d'évaluation des personnels de direction — `CIRC-1953`
+- Programme national de surveillance sérologique de la brucellose et de la maladie d'Aujeszky chez les sangliers sauvages — `CIRC-8527`
+- Circulaire relative à l'entrée en vigueur de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `CIRC-11989`
+- CIRCULAIRE DHOS/SDO/05/2004/440 du 13 septembre 2004 relative aux officines de pharmacie — `CIRC-17545`
+- INSTRUCTION N° 1150/DEF/EMAT/PRH/EG/OFF modifiant l'instruction n ° 507/DEF/EMAT/PRH/APP/RES du 25 mars 1999 (BOC, p. 2227) relative au recrutement, à l'emploi et à la formation des volontaires aspirants de l'armée de terre — `CIRC-9382`
+- Mesures visant à prévenir, signaler les actes à caractère raciste ou antisémite en milieu scolaire et sanctionner les infractions — `CIRC-25840`
+- Réalisation ou réhabilitation des aires d'accueil et de grands passages des gens du voyage — `CIRC-19795`
+- Usines exercées de raffinage. Entrées de produits finis ou semi-finis destinés à être mis en oeuvre. Suivis comptable et physique — `CIRC-10201`
+- Concours particulier de la dotation générale de décentralisation (D.G.D) au titre des ports maritimes départementaux de commerce et de pêche en 2004 — `CIRC-16996`
+- Concours particulier de la dotation générale de décentralisation (D.G.D) relatif à la compensation des accroissements de charges résultant de la souscription de contrats destinés à garantir les communes et leurs groupements contre les risques contentieux liés à la délivrance des autorisations d'utilisation du sol. Exercice 2004 — `CIRC-10200`
+- Répartition du concours particulier créé au sein de la dotation générale de décentralisation au titre de l'établissement et de la mise en oeuvre des documents d'urbanisme Exercice 2004 — `CIRC-14331`
+- Nouvelles dispositions concernant l'intercommunalité introduites par la loi liberté et responsabilités locales — `CIRC-14059`
+- relative à la mise en exploitation de nouveaux tapis roulants assurant un transport à vocation touristique ou sportive dans les stations de montagne — `CIRC-26898`
+- Document de l'INRS ED 1506 - Guide sur la prévention des risques dans les laboratoires d'enseignement en chimie — `CIRC-16514`
+- LETTRE CIRCULAIRE N°DGAS/DHOS/2C/O3/2004/452 du 16 septembre relative aux centres locaux d’information et de coordination (CLIC) et aux réseaux de santé gérontologiques — `CIRC-3372`
+- Note nA? DGS/SD5C/DHOS/E2/DGAS/SD2/2004/444 du 17 septembre 2004 diffusant un avis du Conseil sup??rieur d'hygi?sne publique de France - section maladies transmissibles - relatif ? la prophylaxie chez les personnes ? risque lors d'une ??pid??mie de grippe dans une collectivit??, en p??riode de circulation du virus grippal — `CIRC-4800`
+- Diffusion des recommandations du ministre de l'intérieur relatives à la sécurité incendie dans les établissements recevant du public — `CIRC-12308`
+- L'enseignement du français au collège — `CIRC-1958`
+- Olympiades académiques de mathématiques — `CIRC-1957`
+- Proc??dure de d??pistage des enc??phalopathies spongiformes transmissibles chez les bovins et les petits ruminants par le test Bio-Rad TeSeE? — `CIRC-3500`
+- Programme de développement de la validation des acquis de l'expérience au sein de l'enseignement supérieur agricole (VAE sup agri) cofinancé par le Fonds social européen — `CIRC-14056`
+- CIRCULAIRE NA?A 264/DEF/SHOM/EM modifiant la circulaire nA? 263/SHOM/EM du 13 mars 1973 (mention au BOC, 1982, p. 3357) relative ? la conservation des groupes d'avis aux navigateurs — `CIRC-3659`
+- CIRCULAIRE N° 14185/DEF/CAB/SDBC/DECO/A/B fixant les conditions de proposition pour la Légion d'honneur, la médaille militaire et l'ordre national du Mérite du personnel appartenant ou n'appartenant pas à l'armée active (contingents 2005) — `CIRC-18453`
+- INSTRUCTION NA?A 671/DEF/DPMM/2/SG modifiant l'instruction nA? 90/DEF/DPMM/2/SG du 4 d??cembre 2002 (BOC, 2003, p. 186) relative ? l'emploi en m??tropole du personnel militaire non officier de la marine — `CIRC-3994`
+- Instruction de tri et de conservation pour les archives produites et reçues par les directions régionales des affaires culturelles — `CIRC-223`
+- Relèvement des seuils de contrôle à l'exportation — `CIRC-554`
+- Avenant n°3 à la circulaire DPEI/SPM/SDCPV/C2002-4006 du 22 février 2002 relative à la mise en uvre par l'ONIFLHOR du financement de certaines dépenses d'investissements dans le secteur des serres horticoles et de la production hors sol de plein air de p — `CIRC-15885`
+- Circulaire DRT n° 2004/09 du 22 septembre 2004 relative au titre II de la loi 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social — `CIRC-2720`
+- INSTRUCTION N° 640/DEF/DPMM/SCIM/OFF modifiant l'instruction n° 311/DEF/DPMM/SICM/OFF du 11 avril 2002 (BOC, p. 3136) relative aux concours d'admission en première année à l'école navale — `CIRC-7990`
+- CIRCULAIRE N°DGS/DHOS/DGAS/2004/464 du 23 septembre 2004 relative à la mise en place de consultations — `CIRC-2850`
+- CIRCULAIRE N° 11903/DEF/COFAT/DF/BCF/FI/SO modifiant la circulaire n° 8637/DEF/COFAT/DEF/BCF/FI/SO du 24 juin 2004 (BOC, p. 3879) relative au déroulement de l'action de formation et à l'attribution du brevet supérieur de technicien de l'armée de terre — `CIRC-12560`
+- Circulaire n° 213 du 12 mai 2004 définissant les actions à mettre en oeuvre au niveau local pour détecter, prévenir et lutter contre les conséquences sanitaires d'une canicule — `CIRC-15068`
+- Loi n° 2003-775 du 21 août 2003 portant réforme des retraites — `CIRC-20382`
+- Circulaire relative à la procédure de transposition en droit interne des directives et décisions cadres négociées dans le cadre des institutions européennes — `CIRC-2066`
+- - Formation des Agents Charges de la Mise en A?uvre des regles d'hygiene et de securite — `CIRC-3903`
+- INSTRUCTION N° 2887/DEF/DCSSA/AST/TEC/MDA modifiant l'instruction n° 1900/DEF/DCSSA/AST/TEC/MDA du 9 juin 2004 (BOC, p. 3619) relative aux attributions, à l'organisation et au fonctionnement du centre de transfusion sanguine des armées — `CIRC-8489`
+- Mise en œuvre de la sanction éducative de stage de formation civique — `CIRC-1702`
+- CIRCULAIRE N° 8505/DEF/EMAT/CAB/DISCIP/CP modifiant la circulaire n° 5000/DEF/EMAT/CAB/DISCIP du 2 juillet 2004 (BOC, p. 4350) relative à la mise en uvre des procédures concernant les événements graves — `CIRC-8366`
+- INSTRUCTION N° 106/DEF/DPMM/SDG relative à l'avis d'opportunité et de sécurité relatifs au personnel désigné pour une unité de la force océanique stratégique ou concourant à son fonctionnement — `CIRC-4063`
+- INSTRUCTION N° 2500/DEF/DCSSA/AST/AME relative à l'organisation et au fonctionnement du centre d'expertise médicale du personnel plongeur — `CIRC-14193`
+- Instruction budgétaire et comptable M71 - Dispositions d'accompagnement de l'expérimentation de l'instruction budgétaire et comptable M71 — `CIRC-21170`
+- Traitement et conservation des archives produites et reçues par les délégations régionales du Centre national de la fonction publique territoriale — `CIRC-228`
+- CIRCULAIRE DHOS/SDE/E1/2004/471 du 4 octobre 2004 relative a la convention definissant les conditions d-intervention des associations de benevoles dans les etablissements de sante et comportant une convention type — `CIRC-5828`
+- INSTRUCTION N° 153/DEF/CCC relative à l'ameublement outre-mer et à l'étranger du personnel de la défense et de leur famille — `CIRC-6655`
+- Application du décret n°2004-102 du 30 janvier 2004 relatif à la tenue des agents de police municipale — `CIRC-16276`
+- Circulaire du 5 octobre 2004 relative à la concertation applicable aux projets de travaux, d'aménagements et d'ouvrages de l'Etat et des collectivités locales — `CIRC-28003`
+- Circulaire du 5 octobre 2004 relative à la concertation applicable aux projets de travaux, d'aménagements et d'ouvrages de l'Etat et des collectivités locales — `CIRC-29549`
+- Circulaire interministérielle du 5 octobre 2004 relative à l'évaluation des incidences des programmes et projets de travaux, d'ouvrages ou d'aménagements susceptibles d'affecter de façon notable les sites Natura 2000 — `CIRC-27177`
+- L'activité de formateur interne — `CIRC-15354`
+- Simplification du régime d'entrée en vigueur, de transmission et de contrôle des actes des EPLE — `CIRC-1959`
+- Aides aux bâtiments d'élevage-Gestion transitoire — `CIRC-5762`
+- Aides aux bâtiments d'élevage-Gestion transitoire — `CIRC-8705`
+- Circulaire DGS/SD5C nA? 2004-373 du 11 octobre 2004 relative à la pratique de la vaccination par le vaccin antituberculeux BCG, et à la pratique des tests tuberculiniques — `CIRC-4938`
+- Circulaire du 11/10/04 d’application de l’arrêté ministériel du 12 février 2003 relatif aux prescriptions applicables aux installations classées soumises à autorisation sous la rubrique 2730 (traitement des cadavres, des déchets ou des sous-produits d’origine animale à l’exclusion des activités visées par d’autres rubriques de la nomenclature) — `CIRC-28359`
+- Circulaire du 11/10/04 relative aux Installations classées – épandage des laits non collectés — `CIRC-28516`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-21007`
+- Mise en oeuvre des nouveaux critères de maturité de la norme kiwi (Rce 1673/2004 du 24 septembre 2004) — `CIRC-2600`
+- R??forme du paiement de l'imp?Zt sur le revenu aff??rent aux plus-values immobili?sres sur les acquisitions effectu??es par les collectivit??s publiques — `CIRC-5487`
+- Usage des feux de croisement de jour — `CIRC-16955`
+- Concours général agricole des produits session 2005 — `CIRC-18570`
+- Formation des agents des DDAF récemment chargés de la gestion des aides directes — `CIRC-21121`
+- Rapport annuel piscicole 2003 — `CIRC-8718`
+- Aide financi?sre communautaire ? l'??quipement de certains navires de p??che en syst?smes de surveillance par satellite dans le cadre du r?sglement (CE) nA? 2371/2002 du Conseil du 20 d??cembre 2002 relatif ? la conservation et ? l'exploitation durable des resso — `CIRC-5703`
+- CIRCULAIRE N° 18061/DEF/DCSSA/RH/PM/PAT relative à l'application des dispositions de l'article 46 du décret n° 2004-534 du 14 juin 2004 au titre de l'année 2005 — `CIRC-8820`
+- Mise en uvre d'un dispositif d'échanges de droits à prime (PMTVA) et droits à produire (quotas laitiers) entre des producteurs mixtes ou déjà spécialisés, au titre de l'année 2005 (pour les droits à primes) et au titre de la campagne laitière 2005-2006 ( — `CIRC-19575`
+- Mise en uvre d'un dispositif d'échanges de droits à prime (PMTVA) et droits à produire (quotas laitiers) entre des producteurs mixtes ou déjà spécialisés, au titre de l'année 2005 (pour les droits à primes) et au titre de la campagne laitière 2005-2006 ( — `CIRC-21105`
+- Fièvre catarrhale du mouton - modalités de levée des APDI en Corse — `CIRC-16931`
+- INSTRUCTION N° 7370/DEF/DCG/SDAF/BRDP modifiant l'instruction n° 1402/MA/SEA du 13 janvier 1961 (BO/G, p. 411, BO/M, p. 648, BO/A, p. 811) sur les conditions d'occupation des logements militaires — `CIRC-13137`
+- INSTRUCTION N° 691/DEF/DPMM/SICM/OFF modifiant l'instruction n° 198/DEF/DPMM/SICM/OFF du 26 février 2002 (BOC, p. 1654) relative aux concours d'admission en première année à l'école navale ouverts au personnel militaire de la marine — `CIRC-15096`
+- Majoration des pensions des veuves et orphelins attribuées au titre du Code des pensions militaires d'invalidité et des victimes de la guerre — `CIRC-17877`
+- Pr??ts bonifi??s ? l'agriculture- Tables de subvention ??quivalente- Taux des pr??ts calamit??s — `CIRC-5301`
+- Réforme de la compensation des pertes de taxe professionnelle par le prélèvement sur les recettes de l'Etat au titre de la compensation des pertes de bases de taxe professionnelle et de redevances des mines des communes et de leurs groupements — `CIRC-8271`
+- Attribution aux personnels enseignants des premier et second degrés relevant du MEN d'une certification complémentaire dans certains secteurs disciplinaires — `CIRC-1960`
+- CIRCULAIRE NÂ°Â 1015/DEF/DCCM/ADM/SDPS modifiant la circulaire nÂ° 789/DEF/DCCM/ADM/SDPS du 24 juillet 2003 (BOC, p. 5598) organisant le fonctionnement du centre d'administration marine des indemnitÃ©s de dÃ©placement — `CIRC-17360`
+- Circulaire du 19 octobre 2004 relative aux dispositions applicables au stationnement des autocaravanes dans les communes — `CIRC-27499`
+- Circulaire du 19/10/04 relative à la réforme de l'administration territoriale de l'Etat (création de pôles régionaux - organisation des préfectures de région) — `CIRC-28356`
+- INSTRUCTION N° 29190/DEF/GEND/RH/RF/REC modifiant l'instruction n° 41820/DEF/GEND/RH/RF/REC du 13 octobre 2003 (BOC, p. 7018) relative au recrutement des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale — `CIRC-20440`
+- INSTRUCTION N° 29200/DEF/GEND/RH/RF/REC modifiant l'instruction n° 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 (BOC, 2003, p. 1129) relative au recrutement des sous-officiers de gendarmerie — `CIRC-18646`
+- Modalités relatives aux pratiques vaccinales — `CIRC-3277`
+- Organisation des procédures disciplinaires dans les EPLE — `CIRC-1961`
+- relative à la remise en exploitation de tapis roulants assurant un transport à vocation touristique ou sportive dans les stations de montagne — `CIRC-26826`
+- Instruction n° I. 2004-02 du 20 octobre 2004 relative à l’assistance à maîtrise d’ouvrage subventionnable par l’ANAH (texte non paru au Journal officiel) — `CIRC-27312`
+- INSTRUCTION N° 16000/DEF/CAB/SDBC/DECO/A/5 fixant les modalités d'application du décret n° 82-358 du 21 avril 1982 modifié, portant création de la médaille de la défense nationale (à jour de son 3e modificatif) — `CIRC-35267`
+- Taxes pour le développement de certaines industries. Taxe au profit de l'OFIMER — `CIRC-2862`
+- Taxes pour le développement des industries de l'ameublement, de l'horlogerie, bijouteire, joaillerie, orfèvrerie, de l'habillement, du cuir, maroquinerie, ganterie, chaussure. Taxe au profit de l'OFIMER — `CIRC-2856`
+- CIRCULAIRE NA?A 110966/DEF/PMAT/BAR/1/DECO relative ? l'??tablissement et ? la transmission des propositions pour la m??daille de la d??fense nationale concernant le personnel militaire de l'arm??e de terre — `CIRC-4149`
+- CIRCULAIRE N°DSS/DACI/2004/501 du 22 octobre 2004 relative aux procédures simplifiées concernant le maintien au régime français de sécurité sociale des travailleurs salariés détachés à l’étranger — `CIRC-9316`
+- Circulaire du 25/10/04 relative à l’inspection des Installations Classées - Plan National Santé-Environnement (PNSE) — `CIRC-28464`
+- INSTRUCTION NA?A 2095/DEF/EMA/LORH/LIA - NA?A 04-141/DGA/DPMM/MCO relative ? la politique harmonis??e en mati?sre de documentation technique ??lectronique au sein du minist?sre de la d??fense — `CIRC-4820`
+- Circulaire no 2004-60 du 26 octobre 2004 relative à la mise en œuvre par les directions régionales de l’équipement des partenariats dans le cadre des observatoires régionaux des transports — `CIRC-28025`
+- CIRCULAIRE N° 16700/DEF/GEND/PM/AF/RAF modifiant la circulaire n° 10000/DEF/GEND/LOG/ADM du 12 avril 1990 (BOC, p. 1401 ; BOEM 652-2) relative à l'habillement des personnels de la gendarmerie placés en position d'activité ou de service détaché — `CIRC-7800`
+- CIRCULAIRE N°DSS/SD3/2004/512 du 27 octobre 2004 relative au cumul de revenus professionnels et d’une pension de vieillesse servie par le régime général de sécurité sociale, le régime des salariés agricoles et certains régimes spéciaux — `CIRC-9145`
+- Gestion des objets et A?uvres d'art en d??p?Zt au MAAPAR — `CIRC-4025`
+- Participation d'agents du Ministère de l'agriculture de la pêche et des affaires rurales à des missions à l'étranger — `CIRC-13643`
+- Participation d'agents du Ministère de l'agriculture de la pêche et des affaires rurales à des missions à l'étranger — `CIRC-13677`
+- CIRCULAIRE DHOS/2004/516 du 28 octobre 2004 relative aux comites de patients au sein des etablissements de sante exercant une activite de traitement du cancer — `CIRC-19594`
+- CIRCULAIRE DHOS/O1/DGS/DGAS/2004/517 du 28 octobre 2004 relative a l-elaboration des SROS de l-enfant et de l-adolescent — `CIRC-4757`
+- INSTRUCTION N° 2837/DEF/EMAA/B.EMP/ADJ/FORM relative à la formation et au perfectionnement des militaires de la spécialité 3721 « entraînement physique militaire et sportif » — `CIRC-18626`
+- Circulaire du 29/10/04 relative au stockage de chlore gazeux liquéfié sous pression lorsque la quantité totale susceptible d’être présente dans l’installation est supérieure ou égale à 18 tonnes — `CIRC-28784`
+- Conditions exigées pour enseigner les travaux pratiques de soins esthétiques dans les établissements préparant au CAP «esthétique-cosmétique» (soins-conseil-vente), au baccalauréat professionnel «esthétique-cosmétique-parfumerie» et au BTS «esthétique-cosmétique» — `CIRC-1962`
+- Bourses nationales de l'enseignement supérieur agricole court et long ; Etablissements publics et privés sous contrat ; FORMATION INITIALE — `CIRC-25892`
+- CIRCULAIRE DU 3 NOVEMBRE 2004 relative au plan national santé environnement (PNSE) définissant les actions à mettre en — `CIRC-14322`
+- Circulaire du le 03/11/04 relative au plan national santé environnement (PNSE) définissant les actions à mettre en œuvre au niveau local pour détecter, prévenir et lutter contre les pollutions de l’environnement ayant un impact sur la santé — `CIRC-28895`
+- Circulaire relative à l'allocation specifique de chomage partiel pour conges payes — `CIRC-596`
+- INSTRUCTION N° 30650/DEF/GEND/RH/RF/FORM relative à la formation des premier et second niveaux du personnel des corps de soutien technique et administratif de la gendarmerie nationale spécialité « restauration collective » — `CIRC-20369`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/P1/2004/523 du 4 novembre 2004 relative a mise en oeuvre du fonds national de prevention des accidents du travail et des maladies professionnelles dans la fonction publique territoriale et dans la fonction publique hospitaliere — `CIRC-6217`
+- CIRCULAIRE N° 20085/DEF/DCCAT/LOG/REG modifiant la circulaire n° 3450/DEF/DCCAT/LOG/REG du 29 juillet 2002 (BOC, 2003, p. 6647) relative à la gestion des procédures d'élimination des matériels dans les organismes du commissariat de l'armée de terre — `CIRC-9849`
+- CIRCULAIRE N° 2198/DEF/DCCM/PERS/MIL relative au concours ouvert en 2005 pour le recrutement d'officiers du corps technique et administratif de la marine — `CIRC-20488`
+- CIRCULAIRE du 4 novembre 2004 relative à la prévention des cancers en milieu professionnel — `CIRC-18916`
+- Etablissements publics de santé — `CIRC-9927`
+- Réduction générale de cotisations issue de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l'emploi — `CIRC-26649`
+- Secteur r??gimes ??conomiques et destination particuli?sre- Le r??gime douanier du perfectionnement actif — `CIRC-4051`
+- CIRCULAIRE N° 3497/DEF/DCCA/FIN/R/1 modifiant la circulaire n° 14447/DEF/DCCA/FIN/R/1 du 22 août 2001 (BOC, p. 4878) relative aux classements indiciaires — `CIRC-8478`
+- Instruction I n° 2004-03 du 5 novembre 2004 relative aux primes pour la remise sur le marché locatif de logements vacants (texte non paru au Journal officiel) — `CIRC-27523`
+- Instruction I n° 2004-04 du 5 novembre 2004 relative aux aides de l’ANAH aux travaux réalisés dans les parties communes des immeubles situés dans le périmètre d’une OPAH « copropriétés dégradées » et présentant des pathologies lourdes (texte non paru au Journal officiel) — `CIRC-27149`
+- Circulaire n° 2004-59 UHC/DU 3 du 8 novembre 2004 relative à la revalorisation annuelle de la participation pour non-réalisation d’aires de stationnement (texte non paru au Journal officiel) — `CIRC-27108`
+- Circulaire relative au r??seau national des coordonnateurs r??gionaux de l'emploi — `CIRC-4751`
+- Conditions de dérogation à l'obligation de dépôt auprès de l'Etat des fonds des collectivités territoriales et de leurs établissements publics — `CIRC-9397`
+- Information sur les modifications apportées au Plan de Développement Rural National (PDRN) et diffusion du point 9 du PDRN relatif à la description des mesures — `CIRC-11619`
+- Mise en uvre des entretiens d'évaluation - Précisions — `CIRC-14517`
+- Circulaire du 09/11/04 relative à l’assainissement des zones usées urbaines. Exécution de l’arrêt de la Cour de justice des Communautés européennes du 23 septembre 2004 en ce qui concerne l’insuffisance de la désignation des zones sensibles à l’eutrophisation dans les bassins Artois-Picardie, Loire-Bretagne, Rhône-Méditerranée et Seine-Normandie. Identification des objectifs de traitement plus poussé. Saisine des comités de bassin — `CIRC-28613`
+- INSTRUCTION N° 2800/DEF/DCSSA/AST/AME relative à l'organisation et au fonctionnement de la commission médicale de l'aéronautique de défense — `CIRC-8819`
+- INSTRUCTION N° 489/DEF/SHOM/PERS relative aux objectifs et à l'organisation des commissions « ressources humaines » des spécialités « hydrographe » et « météorologiste-océanographe » — `CIRC-10921`
+- Mise en uvre des mesures d'indemnisation dans le cadre de la lutte contre la Sharka sur les arbres fruitiers — `CIRC-10095`
+- CIRCULAIRE N°DGS/SD5C/DHOS/E2/2004/532 du 10 novembre 2004 relative au dépistage obligatoire au cours de la grossesse de l'antigène HBs du virus de l'hépatite B (VHB) et à la vaccination des nouveau-nés de femmes porteuses de l'antigène du virus de lhépatite B — `CIRC-6846`
+- Directive interministérielle relative à la politique nationale d’exercices de défense et de sécurité — `CIRC-1996`
+- Dispositif relatif à l'abaissement de l'âge de la retraite pour les fonctionnaires ayant commencé tôt leur activité professionnelle. Dispositif relatif aux fonctionnaires détachés - application de la réforme des retraites — `CIRC-3142`
+- INSTRUCTION N° 260/DEF/DCCM/PERS/FORM relatif au stage de formation des commissaires élèves à l'école d'application des officiers de marine — `CIRC-6538`
+- Note du 10 novembre 2004 relative à la convention d'échange de données automatisé entre le bureau d'aide juridictionnelle et la caisse des règlements pécuniaires des avocats concernant les décisions d'admission — `CIRC-2231`
+- Accompagnement par un personnel de l'établissement scolaire d'un élève blessé ou malade — `CIRC-13843`
+- Circulaire du 15/11/04 relative à la réforme des commissions administratives présidées par les préfets — `CIRC-28716`
+- Circulaire relative à l'accès des solliciteurs professionnels dans les casernes de gendarmerie — `CIRC-26424`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-13144`
+- Circulaire du 16/11/04 relative à la réforme de l’administration départementale de l’Etat — `CIRC-28872`
+- Comptabilité auxiliaire de la dépense. Rejets d'écritures des dépenses payables sans ordonnancement — `CIRC-7001`
+- Contrôle des conditions de paiement des pensions — `CIRC-19246`
+- Instruction P-R sur la comptabilité de l'état - tome 3 - opérations patrimoniales et de trésorerie — `CIRC-20787`
+- Temps partiel - prise en compte pour la retraite — `CIRC-3145`
+- INSTRUCTION N° 13008/DEF/PMAT/EG/B modifiant l' instruction n° 1447 /DEF/PMAT/EG/B du 25 octobre 1999 (BOC, p. 5089), relative aux conditions d'attribution du diplôme de qualification supérieure de l'armée de terre — `CIRC-14677`
+- Circulaire du 18 novembre 2004. Impact de l'article 29 de la loi n° 2004-439 du 26 mai 2004 (relative au divorce) sur l'instruction des demandes d'aide juridictionnelle devant le bureau d'aide juridictionnelle près la cour de cassation en matière sociale — `CIRC-2233`
+- Circulaire du 18/11/04 relative au choix des valeurs toxicologiques de référence dans les évaluations de risque — `CIRC-28567`
+- INSTRUCTION N° 210/DEF/DCCM/ADM/UNITES modifiant l'instruction n° 11/DEF/DCCM/ADM/UNITES du 11 janvier 2003 (BOC, p. 1050) relative à la mise en uvre de procédures formalisées de contrôle interne de l'administration au sein des formations de la marine relevant des autorités de commandement — `CIRC-17997`
+- Place et rôle des personnels infirmiers de la PJJ — `CIRC-1696`
+- Place et rôle des personnels infirmiers de la protection judiciaire de la jeunesse — `CIRC-3311`
+- CIRCULAIRE N° 10365/DEF/DCSSF/SDT relative à l'utilisation, au suivi et à lentretien des flexibles — `CIRC-12561`
+- Modalités d'application du décret n° 99-469 du 4 juin 1999 relatif au désendettement des rapatriés réinstallés dans une profession non salariée — `CIRC-27687`
+- Circulaire n° 2004-63 équipement-écologie du 22 novembre 2004 relative à la concertation entre les services de l’environnement et les services de l’équipement pour l’élaboration et l’instruction des projets routiers du réseau national — `CIRC-29530`
+- Mise à jour des requêtes permettant l'interrogation de la base nationale ESST (BN ESST) par un dispositif de type Infocentre — `CIRC-18727`
+- CIRCULAIRE N°DSS/2B/2004/552 du 23 novembre 2004 qui abroge certaines des dispositions de la CIRCULAIRE (DSS/4A/99/03 du 05 janvier 1999) relative à la notion de charge effective et permanente d’enfants pour l’ouverture du droit aux prestations familiales — `CIRC-9945`
+- Circulaire DCE 2004/09 du 24/11/04 relative à la consultation du public en application de l’article 14 de la directive 2000/60/CE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l’eau — `CIRC-28577`
+- Circulaire du 24 novembre 2004 relative aux Maisons de Justice et du Droit et aux antennes de justice — `CIRC-2491`
+- Circulaire du 24/11/04 relative à la résorption des décharges non autorisées — `CIRC-28557`
+- Concertation entre services aménageurs et services régionaux de l'archéologie et à la perception de la redevance au titre de la réalisation d'infrastructures linéaires de transports — `CIRC-364`
+- Décentralisation des ports maritimesd'intérêt national — `CIRC-27029`
+- INSTRUCTION NA?A 1332/DEF/SGA - NA?A 2269/DEF/EMA relative ? l'organisation de l'action sociale outre-mer et ? l'??tranger — `CIRC-3397`
+- Maisons de justice et du droit et antennes de justice — `CIRC-1692`
+- Mise à disposition de personnels des services déconcentrés et des établissements d'enseignement agricole durant le 42ème Salon International de l'Agriculture (SIA) 114ème Concours Général Agricole (CGA) — `CIRC-18848`
+- Procédures d'habilitation des organismes de formation, de désignation des jurys et de certification, concernant le Brevet professionnel de la jeunesse, de l'éducation populaire et du sport spécialité Pêche de loisir co-signée par le ministre de la jeune — `CIRC-13116`
+- Qualification des personnes en charge de l'encadrement de la pêche — `CIRC-16459`
+- Circulaire DGS/SD7A/2004/557 du 25 novembre 2004 relative aux mesures correctives à mettre en oeuvre pour réduire la dissolution du plomb dans l'eau destinée à la consommation humaine — `CIRC-18789`
+- Examen du baccalauréat - Candidats très fortement handicapés — `CIRC-1990`
+- CIRCULAIRE N°DGS/DHOS/DSS/DREES/2004/569 du 26 novembre 2004 relative à l'amélioration des conditions de réalisation des interruptions volontaires de grossesse: pratique des IVG en ville et en établissements de santé — `CIRC-13988`
+- Circulaire du 26 novembre 2004 relative à la déclinaison de la politique de l’Etat en département dans le domaine de l’eau et organisation de la police de l’eau et des milieux aquatiques — `CIRC-27100`
+- Circulaire du 26/11/04 relative à la déclinaison de la politique de l’Etat en département dans le domaine de l’eau et à l’organisation de la police de l’eau et des milieux aquatiques — `CIRC-28709`
+- Circulaire du 26/11/04 relative à l’inspection des Installations Classées – action « sites pollués au plomb » — `CIRC-28384`
+- Dotations aux collectivités locales — `CIRC-10267`
+- INSTRUCTION N° 440/DEF/EMM/MG/AG relative à l'organisation et fonctionnement du bureau des passages de l'état-major de la marine — `CIRC-19020`
+- Lettre ministérielle du 26 novembre 2004 relative aux modalités de mise en œuvre de la distinction entre périodes cotisées et non cotisées pour le calcul du minimum de pension — `CIRC-7272`
+- Note du 26 novembre 2004 relative à la réglementation applicable aux certificats communautaires et certificats de bateaux — `CIRC-26607`
+- Ouverture d'Espaces NetPublic dans les établissements scolaires — `CIRC-25842`
+- Procédure de suivi des cumuls pension/emploi pour les orphelins infirmes majeurs — `CIRC-26764`
+- Aide financière communautaire à l'équipement de certains navires de pêche en systèmes de surveillance par satellite dans le cadre du règlement (CE) n° 2371/2002 du Conseil du 20 décembre 2002 relatif à la conservation et à l'exploitation durable des ressources halieutiques dans le cadre de la politique commune de la pêche. Modificatif — `CIRC-20607`
+- CIRCULAIRE N° 327/ALFAN/ADP/SECUPTF relative au contrôle de fonctionnement des détecteurs de voie deau à bord des bâtiments de surface — `CIRC-15025`
+- Circulaire relative à l'incidence de l’expression en trimestres des périodes de services auxiliaires validés sur l’application de la condition de 15 ans de services effectifs fixée par l’article L 4, 1° du code des pensions civiles et militaires de retraite pour l’ouverture d’un droit à pension — `CIRC-2411`
+- Enquête relative à l'influenza aviaire en 2004 : compléments d'information aux deux premières notes — `CIRC-17826`
+- INSTRUCTION N° 2353/DEF/DCSS/AJA/CBDS modifiant l'instruction n° 1528/DEF/DCSSA/AAF/AAGDS du 17 juillet 2003 (BOC, p. 5290) relative à l'emploi et la fourniture des sceaux de l'État dans les organismes du service de santé des armées — `CIRC-8738`
+- Indemnisation des frais de changement de résidence des fonctionnaires soumis à obligation de mobilité — `CIRC-1965`
+- Pour une politique de la langue en région — `CIRC-100`
+- Circulaire du 06/12/04 relative au bilan de Fonctionnement - Installations classées (hors élevage) – Application de l’arrêté du 29 juin 2004 relatif au bilan de fonctionnement prévu par le décret n° 77-1133 du 21 septembre 1977 modifié — `CIRC-28894`
+- CIRCULAIRE DHOS/F4/2004/583 du 7 decembre 2004 relative a relative au recours aux centrales d-achat et aux societes de referencement par les etablissements publics de sante — `CIRC-12725`
+- INSTRUCTION N° 498/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 341/DEF/DCCM/SD/LOG/HCP du 6 juin 2002 (BOC, p. 4229) relative à l'habillement des volontaires dans les armées servant dans la marine nationale — `CIRC-10191`
+- INSTRUCTION N° 5476/DEF/EMAT/BRI/REPREMIL/4 modifiant l'instruction n° 2600/DEF/EMAT/BRI/CRF/20 du 5 octobre 1995 (BOC, 2004, p. 7725) relative aux conditions d'admission et à la formation des stagiaires étrangers dans l'armée de terre — `CIRC-11733`
+- Circulaire UHC/DU 3 n° 2004-66 du 9 décembre 2004 relative à l’actualisation annuelle des valeurs de base pour le calcul de la taxe locale d’équipement, des taxes assimilées et de la redevance d’archéologie préventive (texte non paru au Journal officiel) — `CIRC-27460`
+- Relèvement des taux de cotisation d'assurance maladie à compter du 1er janvier 2005 — `CIRC-26807`
+- Circulaire du 10/12/04 relative à la mise en conformité des usines d’incinération d’ordures ménagères avec les dispositions de l’arrêté ministériel du 20 septembre 2002 — `CIRC-28215`
+- INSTRUCTION N° 330/DEF/DCCM/OAG modifiant l'instruction n° 2/DEF/DCCM/OAG du 19 décembre 2003 (BOC, 2004, p. 469) relative aux missions et organisation des organismes extérieurs relevant de la direction centrale du commissariat de la marine — `CIRC-16548`
+- CIRCULAIRE DHOS/DGS/E2/5C/2004/599 du 13 decembre 2004 relative a la mise en oeuvre du programme national de lutte contre les infections nosocomiales 2005/2008 dans les etablissements de sante — `CIRC-12592`
+- CIRCULAIRE INTERMINISTERIELLE du 13 décembre 2004 relative aux pôles de compétence bruit — `CIRC-12448`
+- FEMMES ET SPORT - Priorités d'action du ministère de la jeunesse, des sports et de la vie associative — `CIRC-25774`
+- INSTRUCTION N° 1576/DEF/EMAT/PRH/EG/OFF modifiant l'instruction n° 694/DEF/EMAT/PRH/EG/OFF du 7 juin 2002 (BOC, p. 4538) fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement des concours d'admission ouverts aux sous-officiers de carrière ou sous contrat de l'armée de terre, titulaires de l'un des brevets donnant accès à l'échelle de solde n° 4, au titre des écoles de formation des officiers du corps technique et administratif en vue de leur recrutement comme officiers des services (concours OAES) — `CIRC-14382`
+- INSTRUCTION N° 808/DEF/DPMM/SICM/OFF modifiant l'instruction n° 917/DEF/DPMM/SICM/OFF du 20 octobre 2003 (BOC, p. 7178) relative aux concours d'admission sur titres en deuxième année de l'école navale et de recrutement sur titres dans le corps des officiers de marine et dans le corps des officiers spécialisés de la marine — `CIRC-16805`
+- Circulaire NOR : SANN0430731C du 14 décembre 2004 relative aux conditions d’application de la loi sur le nom de famille aux personnes acquérant la nationalité française — `CIRC-29386`
+- Baccalauréat S biologie-écologie : instructions relatives à l'épreuve pratique de biologie-écologie — `CIRC-6254`
+- CIRCULAIRE N° 343/ALFAN/ADP/SECUPTF relative aux contrôles des installations de production de mousse et deau dopée à bord des bâtiments de surface — `CIRC-10359`
+- Circulaire DGS/SD7A/2004/602 du 15 décembre 2004 relative à la gestion du risque sanitaire en cas de dépassement des limites de qualité des eaux destinées à la consommation humaine pour les paramètres antimoine, arsenic, fluor, plomb et sélénium en application des articles R. 1321-26 à R. 1321-36 du code de la santé publique — `CIRC-10513`
+- Décision du 15/12/04 portant création du Comité national de suivi et d’évaluation de la première consultation du public au titre de la directive-cadre sur l’eau — `CIRC-28798`
+- INSTRUCTION N° 45/DEF/DPMM/3/E relative à la prise en compte des activités de la réserve militaire de la marine nationale — `CIRC-21760`
+- Circulaire DRT n° 2004/10 du 16 décembre 2004 concernant les dispositions sur "la journée de solidarité" résultant des articles 2 à 5 de la loi n° 2004-626 du 30 juin 2004 relative à la solidarité pour l'autonomie des personnes âgées et des personnes handicapées — `CIRC-2362`
+- Règles de TVA applicables au service public d'assainissement non collectif et au raccordement aux systèmes d'assainissement collectif — `CIRC-13111`
+- CIRCULAIRE N° 2509/DEF/DCSSA/AAF/AAGDS modifiant la circulaire n° 2963/DEF/DCSSA/AAF/AAGDS du 20 décembre 1990 (BOC, p. 4710) relative aux modalités d'application de la prise en charge de la clientèle — `CIRC-10358`
+- Circulaire UHC/IUH1 n° 2005-4 du 17 décembre 2004 relative à la réalisation des aires d’accueil et de grands passages destinées aux gens du voyage (texte non paru au Journal officiel) — `CIRC-27467`
+- INSTRUCTION NA?A 443/DEF/EMM/PL/FIN modifiant l'instruction nA? 5/DEF/EMM/PL/FIN du 5 f??vrier 2004 (BOC, p. 1414) organisant la d??concentration des choix financiers en mati?sre de d??placement du personnel de la marine — `CIRC-5075`
+- INSTRUCTION N° 303252/DEF/SGA/DFP modifiant l'instruction n° 154/DEF/SGA du 20 février 1995 (mention au BOC, p. 1347) relative à la nomenclature des professions ouvrières — `CIRC-14600`
+- Circulaire du 20 décembre 2004 relative aux nouvelles missions des directions départementales et régionales des affaires sanitaires et sociales pour la gestion du risque radon dans les lieux ouverts au public — `CIRC-4326`
+- Conséquences du transfert de la mission de conseil fiscal aux collectivités territoriales des C.D.A. aux services du Trésor public — `CIRC-26308`
+- INSTRUCTION N° 303316/DEF/SGA/DFP/PER/1 fixant la répartition des sièges des représentants du personnel au groupe central de coordination de la formation professionnelle continue du personnel civil du ministère de la défense — `CIRC-6776`
+- Instruction P-R sur la comptabilité de l'État - tome 1 - système comptable et nomenclatures - volume 2 - titre 4 — `CIRC-14319`
+- Lettre circulaire du 20 décembre 2004 relative à la protection des installations de distribution de l'air dans les établissements recevant du public contre une contamination chimique ou biologique — `CIRC-6113`
+- Aides ? l'installation — `CIRC-4289`
+- Assurance obligatoire des salari??s agricoles contre les accidents du travail - classement des salari??s des Maisons Familiales Rurales — `CIRC-3503`
+- CIRCULAIRE DSS/2B/2004/618 du 21 décembre 2004 relative à l'allocation de rentrée scolaire — `CIRC-15927`
+- Circulaire du 21 décembre 2004 utilisation du rétroviseur extérieur droit lors de l'examen du permis de conduire — `CIRC-26956`
+- Décision du 21/12/04 portant approbation du programme de travail de l’inspection générale de l’environnement — `CIRC-28860`
+- Entrée en vigueur de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `CIRC-17896`
+- Information des acteurs de prévention du ministère au sujet des accidents du travail dont sont victimes ses agents — `CIRC-12068`
+- Information des acteurs de prévention du ministère au sujet des accidents du travail dont sont victimes ses agents — `CIRC-8885`
+- Pr??ts bonifi??s ? l'agriculture- Taux des pr??ts calamit??s — `CIRC-3544`
+- Modifications et précisions à la note de service N2003-2047 du 2 juillet 2003 relative aux modules locaux à l'initiative des établissements (MIL, MAP et MAR) — `CIRC-14857`
+- Circulaire DE/MAGE/BEMA 04/N 18 n° 2004-08 DCE du 23/12/04 relative à la constitution et la mise en œuvre du réseau de sites de référence pour les eaux douces de surface (cours d’eau et plans d’eau) en application de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l’eau — `CIRC-28847`
+- Circulaire DE/MSIE bn° 17 du 23 décembre 2004 relative au schéma directeur des données sur l’eau — `CIRC-27314`
+- Circulaire du 23/12/04 relative au schéma directeur des données sur l’eau 2002 — `CIRC-28754`
+- Guide d'application du décret du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique : assiette, taux de cotisation, acquisition des droits et liquidation des prestations — `CIRC-26269`
+- INSTRUCTION N° 36000/DEF/GEND/RH/RF/REC modifiant l'instruction n° 17700/DEF/GEND/RH/RF/REC du 22 juin 2004 (BOC, p. 4559) relative à la constitution des dossiers de candidature et de préparation aux concours d'admission à l'école des officiers de la gendarmerie nationale — `CIRC-20344`
+- Instruction P-R sur la comptabilit?? de l'??tat - tome 1 - syst?sme comptable et nomenclatures - volume 2 - titre 4 — `CIRC-4724`
+- PAC - pr??sentation des r??gimes douaniers applicables ? limportation de produits relevant du secteur du sucre — `CIRC-5750`
+- Cl?Zture des comptes des organismes de mutualit?? sociale agricole de l'exercice comptable 2004 — `CIRC-4089`
+- Elections des délégués cantonaux de la MSA - Missions de la Commission Electorale et déroulement des opérations durant les journées des 1er et 2 février 2005 — `CIRC-21774`
+- Mise à jour du recueil d'instructions relatif aux prêts spéciaux calamités — `CIRC-20975`
+- Précisions sur la mise en uvre de la mesure agro-environnementale 0205A Diversification des cultures dans l'assolement dite mesure rotationnelle hors CTE, hors CAD, dans les 9 régions concernées (Aquitaine, Bourgogne, Champagne-Ardenne, Centre, Ile-d — `CIRC-15686`
+- Précisions sur la mise en uvre de la mesure agro-environnementale 0205A Diversification des cultures dans l'assolement dite mesure rotationnelle hors CTE, hors CAD, dans les 9 régions concernées (Aquitaine, Bourgogne, Champagne-Ardenne, Centre, Ile-d — `CIRC-16571`
+- CIRCULAIRE DHOS/E2/2004/630 du 27 decembre 2004 relative a la vente de medicaments au public par les pharmacies a usage interieur de certains etablissements de sante — `CIRC-16313`
+- CIRCULAIRE DHOS/F4/DSS/SD2/2004/631 du 27 decembre 2004 relative aux informations que les etablissements de sante doivent transmettre aux caisses d-assurance maladie en cas d-accident impliquant un tiers responsable — `CIRC-9034`
+- CIRCULAIRE NA?A 2084 du minist?sre de la fonction publique et de la r??forme de l'??tat et du minist?sre de l'??conomie, des finances et de l'industrie relative aux prestations individuelles d'action sociale ? r??glementation commune, taux applicables en 2005 — `CIRC-5081`
+- INSTRUCTION N° 36100/DEF/GEND/RH/ETG modifiant l'instruction n° 1600/P/DEF/GEND/P/ETG du 15 janvier 1993 (BOC, 1994, p. 675) relative à la notation des militaires d'active de la gendarmerie — `CIRC-14416`
+- INSTRUCTION N° 7847/DEF/DCSEA/SDA/2/RFR modifiant l'instruction n° 1670/DEF/DCSEA/SDA/2/EEF/512/21 du 10 mars 2003 (BOC, p. 2815) relative à la formation des ingénieurs militaires des essences — `CIRC-17906`
+- Circulaire 28/12/04 relative aux thèmes d’action nationale de l’inspection des installations classées pour l’année 2005 — `CIRC-28713`
+- Décision du 28/12/04 portant nomination des représentants du ministère de l’écologie et du développement durable au sein du groupement d’intérêt public GIP-ATEN — `CIRC-28357`
+- Mise à jour, pour l'exercice 2005, des circulaires budgétaires et comptables applicables aux régions et à leurs établissements publics (M51), aux associations syndicales de propriétaires et aux syndicats mixtes de l'article L.5721-2 du code général des collectivités territoriales (nomenclatures M1-M5-M7) — `CIRC-13622`
+- Régime de retraite additionnelle de la fonction publique — `CIRC-6595`
+- Régime fiscal des boissons alcooliques. Taxe sur certaines boissons alcooliques dite taxe "Prémix" — `CIRC-21348`
+- Circulaire relative aux modalités de révision de la situation des titulaires d’allocations temporaires d’invalidité — `CIRC-2629`
+- Note du 29 décembre 2004 ayant pour objet les nouvelles caractéristiques minimales des véhicules d'examen des catégories E(B), C, D, E©, et E(D) (mesures dérogatoires à l'arrêté du 29 décembre 2004) — `CIRC-26981`
+- Aides aux bâtiments d'élevage - Gestion transitoire — `CIRC-13412`
+- Instruction P-R sur la comptabilité de l'État - tome 1 - système comptable et nomenclatures - volume 2 - titre 6 — `CIRC-21821`
+- Questionnaire sur les actions sanitaires menées au sein de la filière piscicole dans l'année 2004 — `CIRC-9848`
+- Transfert aux régions et aux départements de fractions de tarifs de TIPP et de TSCA : informations utiles à la préparation des budgets primitifs pour 2005 — `CIRC-10606`
+- Amélioration des conditions de délivrance de la carte nationale d'identité par application du concept de la possession d'état de Français aux personnes nées à l'étranger — `CIRC-15690`
+- Instruction n° 19008 modifiant l'instruction n° 53400/DEF/CC/DECO du 14 décembre 1979 (BOC, p. 5190) relative à l'application des décisions n° 205842 à 205845/DEF/CC/DECO du 14 décembre 1979 portant attribution de la médaille d'outre-mer avec agrafes en vermeil « Tchad », « Mauritanie », « Liban » et « Zaïre » — `CIRC-19070`
+
+## 2005
+
+- Transport de tabacs manufacturés par des particuliers en provenance des nouveaux Etats membres de l'Union européenne — `CIRC-6715`
+- Orientations sur la politique d'éducation artistique et culturelle des ministères de l'éducation nationale, de l'enseignement supérieur et de la recherche et de la culture et de la communication — `CIRC-190`
+- Apiculture - Risques d'introduction en France du petit coléoptère de la ruche — `CIRC-8598`
+- Circulaire relative à l'extension aux anciens prisonniers français de l’A.L.N. et du F.L.N. du bénéfice du décret n° 73-74 du 18 janvier 1974 et des textes subséquents — `CIRC-2410`
+- Circulaire n°05-003 du 05/01/05 concernant les articles du code des douanes relatifs aux produits pétroliers et à la taxe générale sur les activités polluantes (mis à jour au 1er janvier 2005) — `CIRC-28172`
+- INSTRUCTION N° 185/DEF/DCMAT/SDA/RM/RD modifiant l'instruction n° 27001/DEF/DCMAT/SDA/RM/RD du 12 octobre 2001 (BOC, p. 5580) relative à la comptabilité et à la gestion du matériel ressortissant au matériel de l'armée de terre en approvisionnement, en attente ou mis à la disposition d'organismes extérieurs — `CIRC-7583`
+- INSTRUCTION N° 20079/DEF/SGA/DAJ/D/2/P/DSE relative aux incidents ou accidents survenus dans des établissements relevant du ministère de la défense ou dans des établissements comprenant des installations classées dont la police est assurée par l'inspection des installations classées de la défense — `CIRC-7208`
+- INSTRUCTION modifiant l'instruction n° 12021/DEF/CAB/SDBC/DECO du 26 mai 2003 (BOC, p. 5279) relative à l'application de la décision n° 8014 du 3 avril 2003 (BOC, p. 4589) fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République de Côte d'Ivoire » — `CIRC-19328`
+- Séjours scolaires courts et classes de découvertes dans le premier degré — `CIRC-191`
+- BOD modificatif du BOD n°6594 du 22 mars 2004 relatif à la redevance sur les déchets dexploitation des navires — `CIRC-19294`
+- CIRCULAIRE N° 101/DEF/DCCM/ADM/UNITES relative aux indicateurs de pilotage du contrôle externe des formations et organismes de la marine relevant des autorités de commandement — `CIRC-7328`
+- Détention et circulation en métropole des rhums traditionnels des départements d'outre-mer admissibles au bénéfice du droit de consommation à tarif réduit (art. 403 I 1° du CGI) — `CIRC-6367`
+- Etablissements publics de santé — `CIRC-6139`
+- Guide d'application du décret du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique : taux de cotisation, acquisition des droits et liquidation des prestations — `CIRC-3146`
+- PRODUITS PETROLIERS REGIME D'EXONERATION DE TIPP POUR UN USAGE AUTRE QUE CARBURANT OU COMBUSTIBLE DE CHAUFFAGE — `CIRC-19519`
+- Viabilité économique des exploitations agricoles — `CIRC-12699`
+- relative à l'évolution des textes applicables en matière de sécurité des remontées mécaniques — `CIRC-26870`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/DGS/DSS/DGAS/D AP/2005/27 du 10 janvier 2005 relative a l-actualisation du guide methodologique relatif a la prise en charge sanitaire des personnes detenues et a leur protection sociale — `CIRC-13600`
+- CIRCULAIRE N°DSS/DACI/2005/15 du 10 janvier 2005 relative à la mise en œuvre de la carte européenne d’assurance maladie (CEAM) (Eléments complémentaires). \[Circulaire CEAM n° 3\] — `CIRC-20153`
+- Circulaire DHOS/E4/DGS/SD7B/DRT/CT2 n° 2005/34 du 11 janvier 2005 relative au conditionnement des déchets d'activités de soins à risques infectieux et assimilés — `CIRC-19129`
+- Contingentement des rhums traditionnels des départements d'outre-mer. Modification de la répartition entre les distilleries du contingent économique d'exportation (département de la Martinique) — `CIRC-17125`
+- INSTRUCTION N° 200033/SGA/DFP/FM/4 modifiant à l'instruction n° 202019/SGA/DFP/FM/4 du 30 octobre 1997 (BOC, 1998, p. 605) relative à l'affiliation rétroactive à l'assurance vieillesse du régime général de la sécurité sociale et à l'institution de retraite complémentaire des agents non titulaires de l'État et des collectivités publiques (IRCANTEC) des militaires radiés des cadres sans avoir droit à une pension militaire de retraite ou à une solde de réforme — `CIRC-20612`
+- INSTRUCTION N° 200033/SGA/DFP/FM/4 modifiant à l'instruction n° 202019/SGA/DFP/FM/4 du 30 octobre 1997 (BOC, 1998, p. 605) relative à l'affiliation rétroactive à l'assurance vieillesse du régime général de la sécurité sociale et à l'institution de retraite complémentaire des agents non titulaires de l'État et des collectivités publiques (IRCANTEC) des militaires radiés des cadres sans avoir droit à une pension militaire de retraite ou à une solde de réforme — `CIRC-43574`
+- INSTRUCTION N° 32/DEF/EMAT/PRH/DS modifiant l'instruction n° 976/DEF/EMAT/PRH/DS/32 - 1897/DEF/EMAT/LOG/SAN du 15 septembre 2003 (BOC, p. 6395) relative à la formation individuelle de spécialité des militaires du rang sous contrat du domaine de spécialités santé — `CIRC-10221`
+- INSTRUCTION N° 33/DEF/EMAT/PRH/DS/32 modifiant l'instruction n° 1045/DEF/EMAT/PRH/DS/32 - 2060/DEF/EMAT/LOG/SAN du 29 septembre 2003 (BOC, p. 6785) relative à la formation individuelle de spécialité des sous-officiers de carrière et sous contrat du domaine de spécialités santé — `CIRC-8593`
+- Protection des cimetières et des lieux de sépulture — `CIRC-17260`
+- Questionnaire sur les actions de police sanitaire menées au sein de la filière apicole au cours de l'année 2004 et tableau de synthèse des dépenses de la filière dans l'année 2003 — `CIRC-21657`
+- TVA applicable à certaines prestations de transport effectuées par des entreprises étrangères imposables auprès du service des douanes — `CIRC-18024`
+- CIRCULAIRE N° 649/DEF/DCSSA/RH/RA/RES relative à l'établissement des travaux d'avancement aux différents grades des officiers de réserve du service de santé des armées soumis aux lois et règlements applicables aux officiers pour l'année 2005 — `CIRC-18864`
+- Circulaire présentant les dispositions du décret n° 2004-1406 du 23 décembre 2004 modifiant le décret n° 91-1266 du 19 décembre 1991 portant application de la loi n° 91-647 du 10 juillet 1991 relative à l'aide juridique et le décret n° 78-262 du 8 mars 1978 portant fixation du tarif des notaires (adaptation des règles en matière d'aide juridictionnelle et de tarif des notaires aux nouvelles procédures de divorce) — `CIRC-2236`
+- Instruction interministérielle relative aux systèmes traitant des informations classifiées de défense de niveau Confidentiel défense — `CIRC-1281`
+- CIRCULAIRE DHOS/O4/DGS/SD2B/2005/33 du 13 janvier 2005 relative a l-application de l-article 38 de la loi L 2004-800 du 6 aout 2004 relative a la bioethique — `CIRC-7358`
+- CIRCULAIRE INTERMINISTERIELLE DGS/SD2C/DGCL/2005/ 26 du 13 janvier 2005 relative a la decentralisation des aides accordees aux eleves et etudiants paramedicaux et aux etudiants sages-femmes — `CIRC-5477`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/SD2C/DGCL/2005/ 26 du 13 janvier 2005 relative à la — `CIRC-2978`
+- CIRCULAIRE N° 300092/DEF/SGA/DFP/PER/2 relative aux facilités accordées aux maîtres ouvriers et aux ouvriers professionnels du ministère de la défense candidats au titre de « meilleur ouvrier de France » — `CIRC-12841`
+- Facilités en temps bénéficiant aux fonctionnaires titulaires de mandats municipaux — `CIRC-26226`
+- INSTRUCTION N° 39/DEF/EMAT/PRH/EG/SO/MDR modifiant l'instruction n° 506/DEF/EMAT/PRH/APP-RES du 25 mars 1999 (BOC, p. 2349) relative aux volontaires de l'armée de terre — `CIRC-12060`
+- Plans d'investissements (PI). Prêts spéciaux de modernisation (PSM), prêts spéciaux d'élevage (PSE) et prêts aux productions végétales spéciales (PPVS) — `CIRC-11118`
+- Plans d'investissements (PI). Prêts spéciaux de modernisation (PSM), prêts spéciaux d'élevage (PSE) et prêts aux productions végétales spéciales (PPVS) — `CIRC-20855`
+- CIRCULAIRE DHOS/O3/DSS/UNCAM/2005/63 du 14 janvier 2005 relative aux orientations propres a l-evolution de la repartition territoriale des professionnels de sante liberaux et aux modalites operationnelles de definition des zones geographiques en vue de l-attribution d-aides aux medecins generalistes — `CIRC-11264`
+- CIRCULAIRE DHOS/P1/2005/47 du 14 janvier 2005 relative a la fin des suspensions de pensions — `CIRC-10408`
+- CIRCULAIRE DHOS/P1/2005/48 du 14 janvier 2005 relative a l-indemnisation du chomage des agents du secteur public — `CIRC-10584`
+- CIRCULAIRE N° 780/DEF/DCSSA/RH/FORM/FG modifiant la circulaire n° 20746/DEF/DCSSA/RH/FORM/FG du 24 novembre 2003 (BOC, 2004, p. 6) relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées, cycle 2005/2006 — `CIRC-18114`
+- Modalités d'intervention continue des éducateurs de la PJJ auprès de l'ensemble des mineurs incarcérés — `CIRC-3275`
+- Modalités de délivrance du visa d'élimination des documents papier transférés sur support numérique ou micrographique — `CIRC-282`
+- CIRCULAIRE N° 105/DEF/DCCM/LOG/COMB relative à la liste des huiles de graissage pour moteurs diesels marins thermiquement chargés admises aux fournitures de la marine — `CIRC-13702`
+- CIRCULAIRE N° 106/DEF/DCCM/LOG/COMB relative à la liste des huiles de graissage pour moteurs diesels marins de grade SAE 30 admises aux fournitures de la marine — `CIRC-9026`
+- Circulaire du 17/01/05 relative à la décentralisation des plans d’élimination des déchets ménagers et assimilés (PEDMA) – Bilan planification au 31 décembre 2004 — `CIRC-28484`
+- Circulaire du 17/01/05 relative à la gestion des résidus d'épuration des fumées d'incinération d'ordures ménagères — `CIRC-28839`
+- Circulaire du 17/01/05 relative à l’inspection des Installations Classées – Surveillance des eaux souterraines — `CIRC-28848`
+- INSTRUCTION N° 1269/DEF/DCMAT/SDA/RM/RD modifiant l'instruction n° 7601/DEF/DCMAT/SDA/RM/RD du 1er février 2000 (BOC, p. 1879) sur la comptabilité et la gestion des matériels ressortissant au matériel de l'armée de terre et au service des essences des armées détenus par les formations de l'armée de terre — `CIRC-20676`
+- Laboratoires agrées pour la réalisation du dépistage sérologique de l'arthrite encéphalite caprine a virus (C.A.E.V.) — `CIRC-7555`
+- Surveillance médicale des élèves et étudiants des établissements d'enseignement agricole, instructions relatives à la mise en uvre de l'avis médical dans le cadre de la procédure de dérogation à l'interdiction d'utilisation des machines dangereuses et d' — `CIRC-8876`
+- CIRCULAIRE DHOS/P2/2005/32 du 18 janvier 2005 relative a la mise en oeuvre de la formation d-adaptation a l-emploi des permanenciers auxiliaires de regulation medicale — `CIRC-11825`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/F4/F2/O1/DDSC/ SDSP/BSIS/2005/31 du 18 janvier 2005 relative a la prise en charge financiere des interventions effectuees depuis le 1er janvier 2004 par les SDIS a la demande de la regulation du centre 15, en cas de carence constatee des transporteurs sanitaires prives — `CIRC-10768`
+- CIRCULAIRE N° 111/DEF/DCCM/SD/LOG/HCP relative à la délivrance des vêtements de travail au personnel civil de la marine — `CIRC-7158`
+- Circulaire du 18/01/2005 n°05.00.271.001.1 pour l’application de l'arrêté du 7 juillet 2004 relatif aux modalités de contrôle des chronotachygraphes numériques — `CIRC-1790`
+- INSTRUCTION N° 13005/DEF/PMAT/EG/S/OFF modifiant l'instruction n° 1184/DEF/PMAT/EG/A/1 du 27 novembre 2002 (BOC, p. 8210) relative à l'orientation et à la réorientation des sous-officiers — `CIRC-16563`
+- INSTRUCTION NÂ°Â 13006/DEF/PMAT/EG//S/OFF modifiant l'instruction nÂ° 11023/DEF/PMAT/EG/S/OFF du 6 octobre 2003 (BOC, p. 6933) relative aux qualifications d'acquis professionnels des sous-officiers — `CIRC-26106`
+- Modalités d'autorisation des communes à utiliser des machines à voter — `CIRC-20007`
+- Situation des fonctionnaires et agents civils de l'État candidats à une fonction publique élective — `CIRC-26245`
+- CIRCULAIRE N° 1028/DEF/DCSSA/RH/FORM/FG modifiant la circulaire n° 55/DEF/DCSSA/RH/FORM/FG du 4 janvier 2005 (BOC, p. 252) relative à la formation au diplôme d'État d'infirmier de bloc opératoire des militaires infirmiers et techniciens des hôpitaux des armées, des sous-officiers armée de terre, service de santé, des sous-officiers armée de l'air et des officiers mariniers (spécialité infirmier), cycle 2006/2008 — `CIRC-20877`
+- Circulaire du 19/01/05 relative aux programmes d’actions de prévention des inondations par bassins versants sur les années 2003 à 2007 : modalités de pilotage et de suivi — `CIRC-28205`
+- INSTRUCTION N° 103/DEF/EMM/PROG/PFLI relative aux principes et organisation pour la prise en compte des matériels mobiles d'armement de première dotation des programmes de bâtiments — `CIRC-5347`
+- Archivage des documents produits par les administrations des parcs naturels régionaux — `CIRC-238`
+- CIRCULAIRE N° 149/DEF/DCCM/PERS/MIL relative au concours ouvert en 2005 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 3e classe, d'officiers mariniers et de secrétaires administratifs de l'administration centrale ou des services extérieurs du ministère chargé des armées — `CIRC-11997`
+- Responsabilité des comptables publics au titre des déficits constatés dans les écritures de leurs régisseurs — `CIRC-26309`
+- Circulaire relative à l'exercice du pouvoir d'inspection et à la pratique du contrôle dans la gendarmerie — `CIRC-26425`
+- INSTRUCTION N° 142/DEF/DPMM/2/SG modifiant l'instruction n° 90/DEF/DPMM/2/SG du 4 décembre 2002 (BOC, 2003, p. 186) relative à l'emploi en métropole du personnel militaire non officier de la marine — `CIRC-14592`
+- Pensions de retraite dont les titulaires bénéficient de l'allocation supplémentaire de l'article L. 815-2 du Code de la sécurité sociale — `CIRC-15866`
+- CIRCULAIRE N° 116/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 416/DEF/DCCM/SD/LOG/HCP du 19 juillet 2002 (BOC, p. 5906) relative aux allocations de vêtements et équipements spéciaux de la gendarmerie maritime — `CIRC-7617`
+- Exercice de la profession de moniteur de ski — `CIRC-25777`
+- Fonctionnement et organisation du pôle national des métiers de l'encadrement du ski et de l'alpinisme — `CIRC-25776`
+- Plan de modernisation des bâtiments d'élevage pour les filières bovines, ovines et caprines — `CIRC-7735`
+- Annexe sports mecaniques de l\_arrete du 20 juin 2003 fixant les modalites d\_encadrement et les conditions d\_organisation et de pratique dans les sejours de vacances declares et dans les centres de loisirs sans hebergement habilites de certaines activites physiques et sportives — `CIRC-10159`
+- CIRCULAIRE N° 130/DEF/EMM/PL/ORA modifiant la circulaire n° 52/DEF/EMM/PL/ORA du 8 décembre 2004 (BOC, p. 7742) relative aux procédures d'information des hautes autorités civiles et militaires à mettre en uvre lors de la survenance d'événements graves ou importants dans une formation relevant de la marine nationale — `CIRC-12930`
+- Facilités en temps bénéficiant aux fonctionnaires titulaires de mandats municipaux — `CIRC-3148`
+- INSTRUCTION N° 300163/DEF/SGA/DFP modifiant l'instruction n° 301926/DEF/DFP/PER/3 du 18 juillet 2003 relative aux congés annuels et au paiement des jours fériés aux personnels ouvriers de l'État du ministère de la défense en service en métropole et dans les départements et territoires d'outre-mer, à l'exception des personnels à statut ouvrier mutés dans les départements et territoires d'outre-mer ou dans certains ports ou bases françaises en territoire étranger — `CIRC-20990`
+- INSTRUCTION N° 96/DEF/EMAA/BORH/ORG modifiant l'instruction n° 900/DEF/EMAA/BORH/CDP/SCP du 3 mars 2003 (BOC, p. 3133) relative aux tenues du personnel militaire de l'armée de l'air — `CIRC-16062`
+- Instruction P-R sur la comptabilité de l'état - tome 1 - système comptable et nomenclatures - volume 1 - titre 2 — `CIRC-19733`
+- Instruction du 25 janvier 2005 relative à la prise en compte des évolutions des coûts dans la fixation des prix des marchés publics de bâtiment et de génie civil (Journal officiel du 4 février 2005) — `CIRC-27912`
+- Lettre minist??rielle du 25 janvier 2005 relative ? la majoration de dur??e d'assurance au profit des personnes ayant ??lev?? un enfant ouvrant droit ? l'allocation d'??ducation sp??ciale et ? son compl??men — `CIRC-4830`
+- Questionnaire sur les actions de police sanitaire menées en l'an 2004 au sein de la filière équine — `CIRC-21429`
+- INSTRUCTION N° 103/DEF/SHOM/AAJ relative à la surveillance administrative et technique au sein du service hydrographique et océanographique de la marine — `CIRC-12634`
+- Valeur en douane-réforme de la procédure dajustement- — `CIRC-14896`
+- Circulaire UHC/QC3 n° 2005-2 du 27 janvier 2005 relative à l’abrogation des ordonnances préfectorales non conformes avec la réglementation ascenseurs (texte non paru au Journal officiel) — `CIRC-27299`
+- Circulaire n° 08-192 du 24 décembre 2008 fixant les dispositions applicables aux chefs d’équipe de la direction générale de l’aviation civile et de l’établissement public de Météo-France — `CIRC-27851`
+- Contribution sociale généralisée. Cotisations d'assurance maladie — `CIRC-14080`
+- Emploi du terme « maison » sur l’étiquetage des produits de chocolat — `CIRC-2215`
+- INSTRUCTION N° 05-2117/DEF/DGA/DRH relative aux modalités pratiques d'organisation et de déroulement des concours d'admission à l'école nationale supérieure des ingénieurs des études et techniques d'armement, définies par l'arrêté du 15 octobre 2004 — `CIRC-18826`
+- INSTRUCTION N° 2470/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 19290/DEF/GEND/RH/RF/FORM du 6 juillet 2004 (BOC, p. 4931) relative au diplôme de qualification militaire gendarmerie — `CIRC-9044`
+- Instruction budgétaire et comptable applicable aux offices publics d'habitations à loyer modéré et aux offices publics d'aménagement et de construction soumis aux règles de la Comptabilité publique — `CIRC-4004`
+- CIRCULAIRE N° 22/DEF/DCCM/LOG/AF relative à la porcelaine de réception et cristallerie spéciale — `CIRC-16940`
+- CIRCULAIRE N° DGS/SD7A/2005/ 59 du 31 JANVIER 2005 relative à l'élaboration et à la mise en oeuvre d'un plan d'action départemental de protection des captages servant à la production d'eau destinée à la consommation humaine ainsi qu'aux moyens des DDASS et DRASS dans le domaine de l'eau nécessaires pour effectuer ce plan — `CIRC-17872`
+- Concours particulier créé au sein de la dotation générale de décentralisation (DGD) au titre des ports maritimes départementaux de commerce et de pêche. Fixation du taux de concours pour l'année 2005 — `CIRC-6891`
+- Décision n° 2005/103/CE du 31/01/05 établissant un mécanisme pour l’attribution aux producteurs et aux importateurs de quotas d’hydrochlorofluorocarbures pour les années 2003 à 2009 conformément au règlement CE n° 2037/2000 du Parlement européen et du Conseil — `CIRC-28524`
+- INSTRUCTION N° 114/DEF/EMAT/PRH/DS - N° 1053/DEF/COFAT/DF/BFG/PEDAGOGIE relative au domaine de spécialités « formation » et à la formation individuelle de spécialité du personnel militaire de carrière ou sous contrat ainsi que du personnel civil du domaine — `CIRC-11466`
+- INSTRUCTION N° 277/DEF/EMA/LORH/LIA relative à la politique interarmées d'acquisition des armements de petit calibre au sein du ministère de la défense — `CIRC-18253`
+- INSTRUCTION N° 278/DEF/EMA/LORH/LIA relative à la politique interarmées d'acquisition des matériels d'optique et d'optronique au sein du ministère de la défense — `CIRC-17407`
+- Réforme du financement du service public de l'équarrissage (SPE), paiement direct de certains bénéficiaires du SPE — `CIRC-9986`
+- STAGE — `CIRC-10809`
+- Taxes pour le développement des industries de l'ameublement, du cuir, la maroquinerie, la ganterie, la chaussure, de l'horlogerie, bijouterie, joaillerie, orfèvrerie, de l'habillement — `CIRC-2866`
+- CIRCULAIRE DHOS/G/2005/57 du 2 fevrier 2005 relative a la laicite dans les etablissements de sante — `CIRC-7833`
+- INSTRUCTION N° 130/DEF/EMAT/PRH/EG/OFF modifiant l'instruction n° 694/DEF/EMAT/PRH/EG/OFF du 7 juin 2002 (BOC, p. 4538) fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement des concours d'admission ouverts aux sous-officiers de carrière ou sous contrat de l'armée de terre, titulaires de l'un des brevets donnant accès à l'échelle de solde n° 4, au titre des écoles de formation des officiers du corps technique et administratif en vue de leur recrutement comme officiers des services (concours OAES) — `CIRC-15133`
+- Dotation générale de décentralisation (DGD) des départements pour 2005 — `CIRC-6510`
+- Dotation générale de décentralisation (DGD) des régions pour 2005 — `CIRC-6964`
+- INSTRUCTION N° 3320/DEF/GEND/RH/RF/REC modifiant l'instruction n° 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 (BOC, 2003, p. 1129) relative au recrutement des sous-officiers de gendarmerie — `CIRC-21593`
+- Lettre interministérielle du 4 février 2005 relative à la prise en charge des majorations de pensions pour enfants versées par la Caisse nationale d'assurance vieillesse des travailleurs salariés (CNAVTS) à la Caisse nationale des industries électriques et gazières (CNIEG) — `CIRC-7228`
+- Modification le BOD entrepôt douanier concernant le taux de change — `CIRC-11897`
+- CIRCULAIRE DHOS/O1/2005/67 du 7 fevrier 2005 relative a l-organisation des transports de nouveau nes nourrissons et enfants — `CIRC-15098`
+- Mise à jour des nomenclatures M1-M5-M7 et M51 pour l'exercice budgétaire 2005 — `CIRC-19860`
+- Arrêt des visites de mortalité en élevage effectuées par les vétérinaires sanitaires sur les bovins âgés de plus de 24 mois - Arrêt de la participation financière de l'Etat aux euthanasies effectuées sur les bovins âgés de plus de 24 mois pour cause de maladie par les vétérinaires sanitaires - Diminution du tarif pour les prélèvements d'obex de bovins âgés de plus de 24 mois effectués par les vétérinaires sanitaires dans les équarrissages — `CIRC-21635`
+- Circulaire n° 2005-9 du 8 février 2005 relative aux procédures de publicité et de concurrence préalable à la conclusion des conventions d’aménagement (texte non paru au Journal officiel) — `CIRC-27073`
+- Courrier BSEI n° 05-34 du 08/02/05 relatif à la réparation ou modification d'équipements fabriqués sous le régime du décret du 2 avril 1926 ou du décret du 18 janvier 1943 modifié, modalités d'application de l'article 28 de l'arrêté du 15/03/00 relatif à l'exploitation des équipements sous pression — `CIRC-28687`
+- Circulaire n° 2005-15 du 9 février 2005 sur l’exploitation en France en travail aérien d’aéronefs immatriculés à l’étranger — `CIRC-27926`
+- CIRCULAIRE DHOS/E4/2005/82 du 11 fevrier 2005 relative a la creation de poles interregionaux specialises dans l-accueil des personnes obeses — `CIRC-17752`
+- Circulaire du 11/02/05 relative aux Installations classées : programme triennal d’actions des DDSV - relations DRIRE/DDSV — `CIRC-28748`
+- Compensation financière des transferts de compétences prévue, pour 2005, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `CIRC-14839`
+- Informations fiscales utiles à la préparation des budgets primitifs locaux pour 2005 — `CIRC-14842`
+- Opérations detransfert aux caisses d'allocations familiales du service des prestations familiales dues aux agents de l'Etat en fonction en métropole, revalorisation de la base mensuelle de calcul des allocations familiales et autres mesures — `CIRC-2237`
+- CIRCULAIRE N°DGS/SD6C/2005/88 du 14 février 2005 relative à la commission départementale des hospitalisations psychiatriques (CDHP) — `CIRC-15250`
+- Circulaire du 14/02/05 relative aux élevages classés pour la protection de l’environnement – Bilan de Fonctionnement — `CIRC-28751`
+- Formation r??forme de la Politique Agricole Commune — `CIRC-4264`
+- INSTRUCTION N° 902/DEF/DGA/DRH relative à la réserve de la délégation générale pour l'armement — `CIRC-16006`
+- Agents communaux autres que les policiers municipaux appelés à exercer des missions de police sur la voie publique — `CIRC-18299`
+- CIRCULAIRE N°DSS/2A/2005/90 du 15 février 2005 relative au crédit d’impôt au titre des contrats d’assurance complémentaire de santé individuels — `CIRC-12013`
+- Contrôles sur place et réductions relatifs à la conditionnalité des aides — `CIRC-13324`
+- Contrôles sur place et réductions relatifs à la conditionnalité des aides — `CIRC-16636`
+- Définition des missions des techniciens des établissements publics de l'enseignement technique agricole (TEPETA) appartenant à la branche d'activité intitulée — `CIRC-14534`
+- Fièvre catarrhale du mouton - surveillance sérologique des bovins dans les départements de Corse - année 2005 — `CIRC-18506`
+- Mise en application du règlement (CE) 178/2002 du Parlement européen et du Conseil du 28 janvier 2002 établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l’Autorité européenne de sécurité des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires — `CIRC-2216`
+- CIRCULAIRE FP/4 NA?A 2089 du minist?sre de la fonction publique et de la r??forme de l'??tat relative ? l'aide m??nag?sre ? domicile pour les fonctionnaires civils de l'??tat retrait??s et leurs ayants cause portant modification de la participation de l'??tat et du bar?sme des ressources prises en compte pour l'acc?ss ? la prestation — `CIRC-3610`
+- CIRCULAIRE N° 20014/DEF/DCCAT/LOG/REG modifiant la circulaire n° 3450/DEF/DCCAT/LOG/REG du 29 juillet 2002 (BOC, 2003, p. 6647) relative à la gestion des procédures d'élimination des matériels dans les organismes du commissariat de l'armée de terre — `CIRC-10569`
+- Courrier du 16/02/05 relative aux pollutions des sols d’origines diverses et multiples autour de l’établissement ECMM à Bègles — `CIRC-28644`
+- INSTRUCTION N° 2580/DEF/GEND/PM/AF/RAF modifiant l'instruction n° 25200/DEF/GEND/LOG/ADM du 21 septembre 1983 (BOC, p. 7775) relative à l'organisation et au fonctionnement des foyers dans la gendarmerie — `CIRC-11316`
+- Circulaire relative à la mise en place des conventions d'objectifs et de moyens visant au développement de l'apprentissage — `CIRC-1240`
+- Cotisations afférentes aux rémunérations des emplois gagés — `CIRC-3149`
+- CIRCULAIRE N° 375/DEF/DCSSA/AJA/CBDS modifiant la circulaire n° 690/DEF/DCSSA/AAF/AAGDS du 9 mars 1995 (BOC, p. 1613) relative aux conditions de reversement des archives des organismes subordonnés à la direction centrale du service de santé des armées — `CIRC-18835`
+- Codification des textes relatifs à l'entrée et au séjour des étrangers et au droit d'asile. Application de l'ordonnance n° 2004-1248 du 24 novembre 2004 relative à la partie législative du code de l'entrée et du séjour des étrangers et du droit d'asile — `CIRC-8629`
+- Evolution de l'organisation de l'action éducative en milieu ouvert et des investigations en lien avec les contrats d'objectifs et de moyens 2005 — `CIRC-3273`
+- Financement de la décentralisation aux départements du revenu minimum d'insertion (RMI) — `CIRC-8810`
+- Formation des personnes ressources RDR — `CIRC-5813`
+- INSTRUCTION N° 15068/DEF/DCSSF/SDT relative au maintien et contrôle de la qualité des carburants d'aviation utilisés dans la marine — `CIRC-25975`
+- INSTRUCTION N° 528/DEF/EMAA/BEMP/CM relative à l'emploi du personnel navigant de réserve des unités navigantes de l'armée de l'air — `CIRC-6014`
+- PAC - secteur du sucre - modificatif DA n°04-083 du 23/12/04 — `CIRC-20431`
+- CIRCULAIRE N° 3505/DEF/DCSSA/AST/TEC/EPID relative au calendrier vaccinal dans les armées — `CIRC-14185`
+- Circulaire du 21/02/05 relative aux installations classées – application de la réglementation aux plumes et duvets — `CIRC-28690`
+- Circulaire n° 2005-16 du 21 février 2005 relative aux cellules économiques régionales de la construction (texte non paru au Journal officiel) — `CIRC-27916`
+- Convention pluriannuelle d'objectifs entre le ministère de la jeunesse, des sports et de la vie associative et la fédération des parcs naturels régionaux de France — `CIRC-25778`
+- INSTRUCTION N° 3/DEF/EMM/HSCT relative à la préparation et exécution des interventions et des réparations dans les soutes à combustible ou à carburant des bâtiments de la flotte — `CIRC-8923`
+- Instruction aux services de contrôle pour l’application de la loi n° 94-665 du 4 août 1994 relative à l’emploi de la langue française — `CIRC-629`
+- Interventions des collectivit??s territoriales, de certains ??tablissements publics et du FNADT dans les actions pr??vues au Plan de D??veloppement Rural National - Enveloppes de droits ? engager 2005 — `CIRC-4954`
+- CIRCULAIRE N°DSS/2C/2005/100 du 22 février 2005 relative au recrutement, à la formation et à l’agrément des ingénieurs-conseils des services de prévention des caisses régionales d’assurance maladie et des caisses générales de sécurité sociale — `CIRC-20760`
+- Circulaire UHC/QC2 n° 2005-18 du 22 février 2005 relative à l’élimination des déchets d’amiante lié à des matériaux inertes (texte non paru au Journal officiel) — `CIRC-27566`
+- Circulaire n° 2005-18 UHC/QC2 du 22/02/05 relative à l’élimination des déchets d’amiante lié à des matériaux inertes — `CIRC-28832`
+- Conséquences des contentieux électoraux pour l'élection des délégués cantonaux de la mutualité sociale agricole — `CIRC-10540`
+- Instruction de tri et de conservation pour les archives reçues et produites par les services et établissements concourant à l'éducation nationale — `CIRC-281`
+- Modernisation des exploitations (chapitre 61.40, article 30). Aide à l'acquisition de matériel agricole en zone de montagne — `CIRC-21207`
+- Organisation de la scolarisation des mineurs placés en centre éducatif fermé — `CIRC-1688`
+- Circulaire interministérielle du 23/02/05 relative au financement par le fonds de prévention des risques naturels majeurs de certaines mesures de prévention — `CIRC-28265`
+- CIRCULAIRE DHOS/P1/2005/105 du 24 fevrier 2005 relative au rapatriement en metropole des fonctionnaires admis a la retraite dans un departement d-outre-mer et vice versa — `CIRC-9360`
+- CIRCULAIRE N° 2847/DEF/BOG/1 concernant le travail d'avancement aux grades d'officier général en 2006 (gendarmerie nationale) — `CIRC-10042`
+- CIRCULAIRE N° 2848/DEF/BOG/1 concernant le travail d'avancement aux grades d'officier général en 2006 (armée de terre) — `CIRC-9866`
+- CIRCULAIRE N° 2849/DEF/BOG/2 concernant le travail d'avancement aux grades d'officier général en 2006 (marine nationale) — `CIRC-7680`
+- CIRCULAIRE N° 2850/DEF/BOG/3 concernant le travail d'avancement aux grades d'officier général en 2006 (armée de l'air) — `CIRC-9936`
+- CIRCULAIRE N° 2851/DEF/BOG/2 concernant le travail d'avancement aux grades d'officier général en 2006 (service des essences des armées) — `CIRC-15619`
+- CIRCULAIRE N° 2852/DEF/BOG/3 concernant le travail d'avancement aux grades d'officier général en 2006 (délégation générale pour l'armement) — `CIRC-17607`
+- Circulaire NOR:SANN0530093C du 24 février 2005 relative à l’enquête diligentée par les services préfectoraux sur les demandes d’acquisition de la nationalité française par déclaration — `CIRC-29387`
+- INSTRUCTION N° 1169/DEF/CEMAA/CAB/CHANC/DECO modifiant l'instruction n° 26000/DEF/CEMAA/CAB/CHANC/DECO du 9 septembre 2004 (BOC, p. 6545) relative aux décorations et récompenses susceptibles d'être accordées aux militaires de l'armée de l'air — `CIRC-7153`
+- Recensement des pertes de bases de la taxe professionnelle et des diminutions de ressources de redevances des mines (année 2005 - métropole et Outre-mer) — `CIRC-15306`
+- Simplification des procédures de détachement (Décret N° 2005-165 du 22 février 2005) — `CIRC-26253`
+- CIRCULAIRE FP/4 N° 2087-5/BJPM/05/725 du ministère de la fonction publique et de la réforme de l'État et du ministère de l'économie, des finances et de l'industrie relative à la suppression de l'aide à l'amélioration de l'habitat des fonctionnaires civils et militaires retraités — `CIRC-10969`
+- Circulaire interministérielle DGS/SD7B/2005/273 du 25 février 2005 relative à la prise en compte des effets sur la santé de la pollution de l'air dans les études d'impact des infrastructures routières — `CIRC-17343`
+- Comprendre et analyser les dossiers du programme de maîtrise des pollutions d'origine agricole (PMPOA2) — `CIRC-18474`
+- INSTRUCTION NA?A 5800/DEF/GEND/RH/RF/FORM relative ? la formation des premier et second niveaux du personnel des corps de soutien technique et administratif de la gendarmerie nationale sp??cialit?? A\< imprimeur de labeur A\> — `CIRC-4720`
+- Informations relatives au PAINTBALL - activité physique et obligation de déclaration — `CIRC-25779`
+- Circulaire DCE 2006/13 relative à la désignation des masses d'eau fortement modifiées et des masses d'eau artificielles en application de l'article 11 du décret 2005-475 du 16 mai 2005 relatif aux schémas directeurs d'aménagement — `CIRC-27194`
+- Circulaire UHC/MA1 n° 2005-17 du 28 février 2005 relative aux conditions d’exercice des missions d’ingénierie publique concurrentielle dans le cadre d’un groupement momentané d’entreprises public/privé (texte non paru au Journal officiel) — `CIRC-27107`
+- Liste annuelle des agents de direction et des agents comptables agréés et en fonction au 1er janvier 2005 dans les organismes nationaux, les caisses de mutualité sociale agricole, les associations régionales des organismes de mutualité sociale agricole, l — `CIRC-10131`
+- CIRCULAIRE N° 9405/DEF/DCMAT/SDT relative à l'entretien des matériels de l'aviation légère de l'armée de terre — `CIRC-8897`
+- Circulaire du 01/03/05 relative à l’inspection des installations classées - sites et sols pollués. Conséquences de l’arrêt de la Cour de Justice des Communautés Européennes dit « Van de Walle » — `CIRC-28565`
+- Prime au maintien du troupeau de vaches allaitantes CAMPAGNE 2005 — `CIRC-13902`
+- Circulaire DE / SDAGF / BDE n°3 du 2 mars 2005 relative à la définition de la notion de cours d'eau — `CIRC-27441`
+- Circulaire du 02/03/05 relative à la définition de la notion de cours d'eau — `CIRC-28576`
+- Circulaire du 2 mars 2005 relative à la définition de la notion de cours d'eau — `CIRC-27326`
+- Décision n° 2005-10 du 02/03/05 relative aux options générales en matière de gestion des déchets radioactifs de haute activité et de moyenne activité à vie longue — `CIRC-28317`
+- INSTRUCTION N° 323/DEF/SGA modifiant l'instruction n° 504093/DEF/SGA/DFP/AS/AF du 20 juillet 2004 (BOC, p. 4673) relative à la surveillance administrative et technique des établissements gérés par l'institution de gestion sociale des armées — `CIRC-7610`
+- INSTRUCTION N° 6270/DEF/GEND/RH/FR/REC modifiant l'instruction n° 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 (BOC, 2003, p. 1129) relative au recrutement des sous-officiers de gendarmerie — `CIRC-8159`
+- Modification de la participation financière de l'Etat à la lutte contre la maladie d'Aujeszky sur l'ensemble du territoire national — `CIRC-11165`
+- Note d'information DGS/SD7A n° 2005/315 du 03 mars 2005 — `CIRC-9152`
+- Surcotisation pour la retraite des fonctionnaires entrés en CPA avant 2004 et des fonctionnaires en temps partiel de droit pour donner des soins — `CIRC-26243`
+- CIRCULAIRE N° 2469/DEF/COFAT/DF/BFD/GEN modifiant la circulaire n° 15394/DEF/COFAT/DEF/BCF du 12 décembre 2003 (BOC, 2004, p. 129) relative à l'habilitation des cadres pour la mise en uvre des explosifs — `CIRC-9209`
+- Compensations versées aux collectivités locales pour les exonérations relatives à la fiscalité locale décidées par l'Etat — `CIRC-19626`
+- CIRCULAIRE N°DGS/DHOS/2B/O4/2005/122 du 7 mars 2005 relative à la mise à jour de la liste des — `CIRC-2877`
+- CIRCULAIRE N°DGS/DHOS/SD6B/O2/2005/121 du 7 mars 2005 relative au système d'information pour les consultations destinées aux jeunes consommateurs de cannabis et autres substances psycho-actives et leurs familles — `CIRC-18889`
+- Elections des membres des conseils d'administration, conditions d'éligibilité à la fonction d'administrateur de la MSA — `CIRC-19858`
+- INSTRUCTION N° 131/DEF/EMM/PL/ORA relative aux missions et organisation des bureaux conseils militaires — `CIRC-15465`
+- Circulaire interministérielle n° DGAS/DGS/DHOS/3C/2005/124 du 8 mars 2005 relativeà la prise en charge des personnes atteintes d'autisme et de TED — `CIRC-8601`
+- Note d'alerte DRT du 08 mars 2005 sur les substances chimiques, relative au recyclage de piles : risque d'exposition de travailleurs à des substances CMR de catégories 1 et 2 — `CIRC-1940`
+- Politique de prise en charge des personnes atteintes d'autisme et de troubles envahissants du développement (ted) — `CIRC-193`
+- CIRCULAIRE DHOS/DGS/2005/129 du 9 mars 2005 relative a l-appel a projets aupres des centres hospitaliers universitaires en vue de l-obtention du label de - centre de reference pour une maladie ou un groupe de maladies rares - — `CIRC-9443`
+- CIRCULAIRE DHOS/M2/P1/133 du 9 mars 2005 relative au cumul de revenus professionnels et d-une pension de vieillesse pour les medecins et les infirmiers — `CIRC-3957`
+- Mise en place par l'ONIFLHOR d'un programme d'aide à l'appui technique dans le secteur de la fleur coupée — `CIRC-16554`
+- Mise en place par l'ONIFLHOR d'un programme d'aide à l'investissement de production et de post-production dans le secteur de la fleur coupée — `CIRC-7138`
+- Opérations de contrôle du transport des produits de la pêche — `CIRC-14345`
+- Soutien aux exploitations viticoles en situation financière difficile — `CIRC-11444`
+- Fixation des taux d'imposition des quatre taxes directes locales en 2005 — `CIRC-6731`
+- Procédures d'ouverture des recrutements — `CIRC-26228`
+- Aide financière communautaire à l'équipement de certains navires de pêche en systèmes de surveillance par satellite dans le cadre du règlement (CE) n° 2371/2002 du Conseil du 20 décembre 2002 relatif à la conservation et à l'exploitation durable des ressources halieutiques dans le cadre de la politique commune de la pêche. Navires de 15 à 18 mètres — `CIRC-12139`
+- INSTRUCTION N° 500/DEF/CAB/SDBC/BCAC relative aux attributions et au fonctionnement du bureau du courrier de l'administration centrale et des cabinets du ministère de la défense — `CIRC-21409`
+- Aide financière communautaire à l'équipement de certains navires de pêche en systèmes de surveillance par satellite dans le cadre du règlement (CE) n° 2371/2002 du Conseil du 20 décembre 2002 relatif à la conservation et à l'exploitation durable des ressources halieutiques dans le cadre de la politique commune de la pêche. Navires de plus de 24 mètres dérogataires — `CIRC-15084`
+- CIRCULAIRE N° 206/DEF/DCCM/SD/LOG/HCP modifiant la circulaire n° 111/DEF/DCCM/SD/LOG/HCP du 18 janvier 2005 (BOC, p. 536) relative à la délivrance des vêtements de travail au personnel civil de la marine — `CIRC-18877`
+- Utilisation des documents sanitaires d'accompagnement en élevage de sélection-multiplication — `CIRC-21527`
+- CIRCULAIRE DHOS/DSS/DGAS/2005/141 du 16 mars 2005 relative a la prise en charge des soins urgents delivres a des etrangers residant en France de maniere irreguliere et non beneficiaires de l-Aide medicale de l-Etat (Article L 254-1 du code de l-action sociale et des familles, issu de l'article 97 de la loi de finances rectificative pour 2003 du 30 decembre 2003) — `CIRC-18852`
+- Circulaire DILTI-DRT n° 2005/01 du 15 mars 2005 relative aux dispositions de la loi sur l'assurance maladie en matière de lutte contre le travail dissimulé — `CIRC-2372`
+- Recrutement et situation juridique des agents non-titulaires — `CIRC-8227`
+- CIRCULAIRE N°DHOS/DSS/DGAS/2005/141 du 16 mars 2005 relative à la prise en charge des soins urgents délivrés à des étrangers résidant en France de manière irrégulière et non bénéficiaires de l'Aide médicale de l'Etat (Article L. 254-1 du code de l'action sociale et des familles, issu de l'article 97 de la loi de finances rectificative pour 2003 du 30 décembre 2003) — `CIRC-20733`
+- Correctif à la note de service DGER/POFEGTP/N2003-2098 relative aux épreuves E et F du BEPA option Entretien et aménagement des espaces naturels et ruraux — `CIRC-15961`
+- Loi n° 99-5 du 6 janvier 1999 relative aux animaux dangereux et errants et à la protection des animaux — `CIRC-11690`
+- Action éducative en matière d'aménagements de peine - éléments de méthode — `CIRC-3271`
+- CIRCULAIRE N° 7240/DEF/DCMAT/SDA/RM/RD modifiant la circulaire n° 34646/DCMAT/EA/1 du 5 septembre 1972 (BOC/G, p. 1041) relative à l'exploitation, par les organismes du matériel, des procès-verbaux et rapports de pertes, destructions, détériorations, déficits ou excédents de matériels — `CIRC-21788`
+- INSTRUCTION N° 1342/DEF/DCMAA/ED/R relative à la mission, à l'organisation, aux attributions et au fonctionnement du centre de documentation de l'armée de l'air n o 18.602 — `CIRC-17032`
+- INSTRUCTION N° 4945/DEF/DCSSA/RH/FORM/FG modifiant l'instruction n° 20233/DEF/DCSSA/RH/ENS/2 du 7 octobre 2002 (BOC, p. 7840) relative à l'organisation des centres d'instruction des infirmiers anesthésistes diplômés d'État, à la sélection des candidats et à la conduite de l'enseignement en vue de l'obtention du diplôme d'État d'infirmier anesthésiste — `CIRC-20390`
+- Instruction P-R sur la comptabilité de l'État - tome 1 - système comptable et nomenclatures - volume 2 - titre 5 — `CIRC-19800`
+- insertion professionnelle et sociale des jeunes — `CIRC-2649`
+- CIRCULAIRE DHOS/P2/2005/150 du 21 mars 2005 fixan t les modalites de mise en oeuvre du decret 2004-819 du 18 aout 2004 relatif a l-application aux corps de la fonction publique hospitaliere des dispositions de l-article 29-3 de la loi 90-568 du 2 juillet 1990 modifiee relative a l-organisation du service public de la poste et des telecommunications — `CIRC-13837`
+- Circulaire du 21/03/05 relative à la mise en place et modalités de fonctionnement du pôle « environnement et développement durable » auprès du préfet de région — `CIRC-28537`
+- INSTRUCTION N° 313/DEF/EMAT/OE/ORG/1/314 modifiant l'instruction n° 370/DEF/EMAT/OE/ORG/1/314 du 25 mars 2004 (BOC, p. 2221) relative à l'organisation des sports équestres dans l'armée de terre — `CIRC-10055`
+- Missions du service social du personnel au Ministère de la Justice - Organisation du service social du personnel — `CIRC-3310`
+- Brevet de technicien supérieur agricole option Production horticole : compléments d'instructions relatifs au stage principal — `CIRC-11278`
+- CIRCULAIRE DHOS/P2/DGEFP/2005/155 du 22 mars 2005 relative a la mise en oeuvre des contrats aides a partir de 2005 dans les etablissements publics de sante, etablissements sanitaires et sociaux, etablissements medico-sociaux publics — `CIRC-6248`
+- CIRCULAIRE N°DGS/6D/DHOS/O1/2005/290 du 22 juin 2005 relative à la prise en charge des interruptions volontaires de grossesse (IVG) dans les établissements de santé et en médecine de ville pendant la période dété — `CIRC-13329`
+- Recouvrement de l'impôt direct — `CIRC-6152`
+- pilotage du programme — `CIRC-2647`
+- Mention du lieu de naissance sur la carte nationale d'identit?? et le passeport pour les Fran??ais n??s en Alg??rie avant le 3 juillet 1962 — `CIRC-4237`
+- Orientation relative à la mise en œuvre de la protection judiciaire en faveur des jeunes majeurs — `CIRC-1684`
+- Préretraite, Aide à la transmission des exploitations (ATE) et Aide à la réinsertion professionnelle (ARP) des chefs d'exploitation agricole pour 2005 — `CIRC-9528`
+- Répartition du concours particulier créé au sein de la dotation générale de décentralisation des départements en faveur de la lecture publique. Exercice 2005 — `CIRC-20894`
+- Circulaire DRT n° 2005/04 du 24 mars 2005 relative à l'application de l'arrêté du 1er mars 2004 relatif aux vérifications des appareils et accessoires de levage, de l'arrêté du 2 mars 2004 relatif au carnet de maintenance des appareils de levage et de l'arrêté du 3 mars 2004 relatif à l'examen approfondi des grues à tour (parus au Journal officiel de la République française le 31 mars 2004 — `CIRC-1963`
+- Circulaire SDFE/DPS n° 2005-166 du 24 mars 2005 relative à la mise en œuvre du plan global de lutte contre les violences faites aux femmes 2005-2007 — `CIRC-182`
+- Complément extensification - année 2004 — `CIRC-19124`
+- Comptabilité de l'Etat — `CIRC-15711`
+- INSTRUCTION N° 216/DEF/DPMM/SICM/OFF modifiant l'instruction n° 917/DEF/DPMM/SICM/OFF du 20 octobre 2003 (BOC, p. 7178) relative aux concours d'admission sur titres en deuxième année de l'école navale et de recrutement sur titres dans le corps des officiers de marine et dans le corps des officiers spécialisés de la marine — `CIRC-16829`
+- Mise en oeuvre de la loi du 13 août 2004 relative aux libertés et responsabilités locales. Elaboration des conventions locales de mise à disposition des services — `CIRC-6340`
+- INSTRUCTION N° 1372/DEF/CGA relative à la carte d'identité militaire des membres des corps militaires du contrôle général des armées — `CIRC-20131`
+- Instruction n° 13010/DEF/PMAT/EG/B relative à l'attribution des armes et des services ( à jour de son 2e modificatif) — `CIRC-32121`
+- Mise en oeuvre des dispositions de l'article 1er de la loi du 13 aout 2004 relative aux libertés et responsabilités locales, concernant le schéma régional de développement économique — `CIRC-10870`
+- CIRCULAIRE DHOS/P1/2005/173 du 29 mars 2005 relat ive aux prestations a caractere social versees aux agents des etablissements mentionnes a l-article 2 du titre IV du statut general de la fonction publique — `CIRC-3563`
+- INSTRUCTION NA?A 965/DEF/DPMM/2/RA modifiant l'instruction nA? 31/DEF/DPMM/2/A du 15 mars 2002 (BOC, p. 2173) relative ? l'admission dans le corps des officiers mariniers de maistrance — `CIRC-5198`
+- INSTRUCTION N° 501573/DEF/SGA/DFP/AS/AF relative à l'aide spécifique aux séjours linguistiques — `CIRC-10035`
+- INSTRUCTION N° 501573/DEF/SGA/DFP/AS/AF relative à l'aide spécifique aux séjours linguistiques — `CIRC-43512`
+- Mission d'animation et de développement des territoires de l'enseignement et de la formation professionnelle agricoles publics et des établissements d'enseignement et de formation professionnelle agricoles privés dont l'association ou l'organisme responsa — `CIRC-7405`
+- Circulaire DE/SD/ATD CP/BS DPE n° 68 du 30/03/05 relative au renforcement de l’expertise en DIREN en vue de l’évaluation de l’état des eaux — `CIRC-28787`
+- CIRCULAIRE DGS/SP3/95 N°29 du 31 mars 1995 relative au traitement de substitution pour les toxicomanes dépendants des opiacés — `CIRC-10786`
+- CIRCULAIRE N° 961/DEF/SGA/DSPRS/DSDE/BEG/JCN relative à l'instruction des demandes de pension pour des infirmités liées à l'exposition à des rayonnements ionisants, à des lasers ou des ondes électromagnétiques — `CIRC-19560`
+- CIRCULAIRE N° 961/DEF/SGA/DSPRS/DSDE/BEG/JCN relative à l'instruction des demandes de pension pour des infirmités liées à l'exposition à des rayonnements ionisants, à des lasers ou des ondes électromagnétiques — `CIRC-43622`
+- Circulaire DE / SDATDCP / BSDPE / n° 7 du 31 mars relative à l'exercice des missions de police de l'eau, des milieux aquatiques et de la pêche en eau douce des services de police de l'eau et des brigades départementales du CSP — `CIRC-27230`
+- Circulaire du 31 mars 2005 relative politique du 1% paysage et développement sur le réseau routier national — `CIRC-23658`
+- Circulaire du 31 mars 2005 relative à la politique du "1% paysage et développement" sur le réseau routier national — `CIRC-27397`
+- INSTRUCTION NA?A 237/DEF/DPMM/SICM/OFF modifiant l'instruction nA? 198/DEF/DPMM/SICM/OFF du 26 f??vrier 2002 (BOC, p. 1654) relative aux concours d'admission en premi?sre ann??e ? l'??cole navale ouverts au personnel militaire de la marine — `CIRC-5536`
+- relative à la politique du 1% paysage et développement» — `CIRC-26626`
+- Décision BSEI n° 05-95 du 01/04/05 relative à la reconnaissance d'un cahier technique professionnel pour les équipements sous pression à paroi vitrifiée — `CIRC-28457`
+- Décision BSEI n° 05-96 du 01/04/05 relative à l'utilisation de tubes conformes à la norme NF EN 10216-2 n'ayant pas subi d'essai hydraulique de résistance en usine pour la construction de canalisations de transport de vapeur ou d'eau surchauffée — `CIRC-28654`
+- Décision BSEI n° 05-96 du 01/04/05 relative à l'utilisation de tubes conformes à la norme NF EN 10216-2 n'ayant pas subi d'essai hydraulique de résistance en usine pour la construction de canalisations de transport de vapeur ou d’eau surchauffée — `CIRC-28648`
+- Décision n° 05-95 du 01/04/05 relative à la reconnaissance d’un cahier technique professionnel pour les équipements sous pression à paroi vitrifiée — `CIRC-28190`
+- Apiculture - Risques d'introduction en France du petit coléoptère de la ruche — `CIRC-6670`
+- CENTRES ÉDUCATIFS FERMÉS Organisation de la scolarisation des mineurs placés en centre éducatif fermé — `CIRC-43585`
+- Circulaire DCE 2005/10 du 4 avril 2005 relative à la mise à jour du schéma directeur d’aménagement des eaux, à l’élaboration du programme de mesures en application des articles L. 212-2 et L. 212-2-1 du code de l’environnement et à l’élaboration des IXèmes programmes d'intervention des agences de l'eau — `CIRC-27116`
+- Circulaire DCE n° 2005-10 du 04/04/05 relative à la mise à jour du schéma directeur d’aménagement des eaux, à l’élaboration du programme de mesures en application des articles L. 212-2 et L. 212-2-1 du code de l’environnement et à l’élaboration des IXes programmes d’intervention des agences de l’eau — `CIRC-28578`
+- INSTRUCTION N° 9440/DEF/GEND/RH/RF/REC modifiant l'instruction n° 17700/DEF/GEND/RH/RF/REC du 22 juin 2004 (BOC, p. 4559) relative à la constitution des dossiers de candidature et de préparation aux concours d'admission à l'école des officiers de la gendarmerie nationale — `CIRC-18847`
+- Organisation de la scolarisation des mineurs placés en centre éducatif fermé — `CIRC-194`
+- Organisation du référendum — `CIRC-9550`
+- Organisation matérielle du référendum - circulaire aux maires — `CIRC-10146`
+- CIRCULAIRE du 5 avril 2005 relative à l' exploitation d'un questionnaire d'enquête sur les plaintes concernant la qualité de l'air intérieur — `CIRC-14047`
+- Circulaire du 05/04/05 relative à l’acceptation de déchets provenant d'usines d'incinération à l'arrêt dans les installations de traitement de déchets — `CIRC-28461`
+- INSTRUCTION N° 9600/DEF/GEND/RH/RF/REC modifiant l'instruction n° 9400/DEF/GEND/RH/RF/REC du 27 février 2002 (BOC, p. 1629) relative au contrôle de l'aptitude physique des candidats à l'engagement dans la gendarmerie en qualité de sous-officiers ou de volontaires — `CIRC-13491`
+- CIRCULAIRE N° 5330/DEF/GEND/PM/AF/RAF modifiant la circulaire n° 23100/DEF/GEND/LOG/ADM du 28 août 1985 (BOC, p. 5854) relative aux redevances des droits d'auteurs dues à l'occasion des représentations et manifestations organisées par la gendarmerie — `CIRC-13060`
+- CIRCULAIRE N° 6274/DEF/DCSSA/RH/FORM/FG relative à la formation au diplôme de cadre de santé des militaires infirmiers et techniciens des hôpitaux des armées cycle 2007/2008 — `CIRC-17448`
+- Circulaire DRT n° 2005/03 du 7 avril 2005 relative à la réforme de la médecine du travail — `CIRC-1967`
+- Circulaire DRT n° 2005/03 du 7 avril 2005 relative à la réforme de la médecine du travail — `CIRC-2120`
+- Directive interministérielle sur l'action des pouvoirs publics en cas d'événement entraînant une situation d'urgence radiologique — `CIRC-2022`
+- INSTRUCTION N° 69/DEF/CCC relative au pilotage des centres de production alimentaire et des cuisines centrales des armées — `CIRC-12022`
+- Lettre-circulaire du 07/04/05 relative à la mission déléguée de façade maritime Manche - mer du Nord — `CIRC-28528`
+- INSTRUCTION modifiant l'instruction n° 12021/DEF/CAB/SDBC/DECO du 26 mai 2003 (BOC, p. 5279) relative à l'application de la décision n° 8014 du 3 avril 2003 (BOC, p. 4589) fixant les conditions d'attribution de la médaille d'outre-mer avec agrafe en vermeil portant l'inscription « République de Côte d'Ivoire » — `CIRC-15756`
+- Modalités d'application des programme régionaux de la mesure formation du Plan de développement rural national pour l'année 2005 — `CIRC-16697`
+- conditions d'accès aux avantages de vieillesse aux bénéficiaires de l'AAH — `CIRC-2222`
+- Diffusion de la déclaration de politique qualité du Ministre de l'agriculture, de l'alimentation, de la pêche et de la ruralité — `CIRC-9990`
+- INSTRUCTION N° 487/DEF/EMAA/GMG/DRAA/CDT relative à la préparation du rappel du personnel soumis à l'obligation de disponibilité — `CIRC-9726`
+- INSTRUCTION N° 6611/DEF/DCSSA/RH/ACCV relative aux normes médicales d'aptitude applicables au personnel militaire du service de santé des armées — `CIRC-7509`
+- NOTE D’INFORMATION N DGAS/DGUHC/PIA/IUH1/2005/189 du 13 avril 2005 relative à la mise en œuvre du programme 2005 maisons relais-pensions de famille — `CIRC-1081`
+- Circulaire de 14/04/05 relative à l’impact sanitaire des installations de stockage de déchets ménagers et assimilés — `CIRC-28897`
+- Préparation de la rentrée scolaire 2005 — `CIRC-195`
+- Traitement des dossiers présentés par les sociétés de sécurité privée sur le fondement des articles 6 et 6-2 de la loi n° 83-629 du 12 juillet 1983 réglementant les activités privées de sécurité — `CIRC-21547`
+- Circulaire du 18 avril 2005 relative à l’épandage agricole des boues de stations d’épuration urbaines ; recommandations relatives aux contrôles du respect de la réglementation pour les services de police de l’eau et à l’information du public — `CIRC-27528`
+- Circulaire du 18/04/05 concernant la législation relative aux installations classées - Instruction des demandes d'autorisation : information des entreprises et maîtrise des délais — `CIRC-28298`
+- INSTRUCTION N° 136/DEF/DCCM/ADM/UNITES modifiant l'instruction n° 159/DEF/DCCM/ADM/UNITES du 24 juillet 2003 (BOC, p. 6259) relative aux dispositions administratives particulières du lycée naval de Brest — `CIRC-21463`
+- CIRCULAIRE N° 1719/DEF/DPMAA/SDPSOER/BDER/MDREV/CH relative à la notation en 2005 des militaires du rang engagés de l'armée de l'air — `CIRC-13059`
+- Circulaire du 20/04/2005 modifiant la circulaire du 23 décembre 2002 (DEVECO) — `CIRC-1507`
+- Question-Réponse DRT du 20 avril 2005 relatif à la mise en oeuvre de la journée de solidarité — `CIRC-2375`
+- circulaire DARES-DGEFP N° 2005-01 — `CIRC-1935`
+- Exécution des marchés publics par carte d'achat — `CIRC-10410`
+- INSTRUCTION N° 11360/DEF/GEND/RH/RF/REC modifiant l'instruction 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 relative au recrutement des sous-officiers de gendarmerie — `CIRC-13965`
+- Circulaire NOR:INTD0500051C du 22 avril 2005 relative à l'application de la loi n° 2003-1176 du 10 décembre 2003 modifiant la loi n° 52-893 du 25 juillet 1952 relative au droit d'asile — `CIRC-29170`
+- Dispositif interministériel « À l'école de la forêt » — `CIRC-196`
+- INSTRUCTION N° 142/DEF/DCCM/ADM/UNITES relative à la mise en oeuvre des modalités d'application de la procédure d'homologation des motifs symboliques dans la marine — `CIRC-19181`
+- INSTRUCTION N° 411/DEF/EMAT/PRH/DS relative aux actions de formation d'adaptation de l'interdomaine troupes aéroportées — `CIRC-20544`
+- INSTRUCTION N° 7194/DEF/DCSSA/RH/FORM/FG modifiant l'instruction n o 20280/DEF/DCSSA/RH/ENS/2 du 7 octobre 2002 (BOC, p. 7256), relative à l'attribution du brevet élémentaire de secrétaire du service de santé des armées — `CIRC-6370`
+- Mise en oeuvre de l'article 101 de la loi n° 2004-809 — `CIRC-450`
+- Mise en œuvre du décret n° 2004-738 du 26 juillet 2004 relatif à la mobilité des agents de France-Télécom vers les corps de fonctionnaires de l'État et de ses établissements publics — `CIRC-26231`
+- CIRCULAIRE DHOS/O1/2005/205 du 25 avril 2005 relative aux locaux, materiels techniques et dispositifs medicaux dans les etablissements de sante exercant l-activite - Traitement de l-insuffisance renale chronique par la pratique de l-epuration extrarenale - — `CIRC-10807`
+- CIRCULAIRE N° 11700/DEF/GEND/RH/RF/FORM relative aux formations aux techniques d'escortes d'autorité, de sécurisation de site et de conducteur d'autorité — `CIRC-21606`
+- Aides ? l'installation des jeunes agriculteurs (DJA et pr??ts MTS-installation) — `CIRC-5560`
+- Aides à l'installation des jeunes agriculteurs (DJA et prêts MTS-installation) — `CIRC-13560`
+- Avenant nA?4 ? la circulaire DPEI/SPM/SDCPV/C2002-4006 du 22 f??vrier 2002 relative ? la mise en A?uvre par l'ONIFLHOR du financement de certaines d??penses d'investissements dans le secteur des serres horticoles et de la production hors sol de plein air de p — `CIRC-4407`
+- Avenant nA?5 ? la circulaire DPEI/SPM/SDCPV/C2002-4004 du 22 f??vrier 2002 relative ? la mise en A?uvre par l'Oniflhor du programme de financement de certaines d??penses de modernisation dans le secteur des serres mara??ch?sres — `CIRC-5499`
+- CIRCULAIRE N° 640/DEF/EMAT/BPO/ICE/35 modifiant la circulaire n° 506/DEF/EMAT/BPO/3/D/DP/22 du 26 mars 2004 (BOC, p. 2388) relative à l'entretien des parachutes hors dotation dans l'armée de terre — `CIRC-12941`
+- Circulaire du 26/04/05 d’application du décret n° 2005-82 relatif à la création des comités locaux d’information et de concertation en application de l’article L. 125-2 du code de l’environnement — `CIRC-28507`
+- D??livrance, contr?Zle et validation des documents statistiques et certificats de r??exportation pour le thon rouge, le thon ob?sse et l'espadon — `CIRC-4715`
+- Déclarations de surface et paiements à la surface — `CIRC-9828`
+- Modalités de mises en uvre pour l'année 2005 de l'aide directe aux producteurs laitiers — `CIRC-10818`
+- Traitement des ruchers atteints de loque américaine et de loque européenne — `CIRC-20483`
+- Validation des forfaits 2005 applicables aux programmes opérationnels à partir de 2005 — `CIRC-7040`
+- Prévention des infractions commises au sein et aux abords des établissements scolaires — `CIRC-3212`
+- Accès au site Sinfotech du Cemagref (informations techniques et scientifiques à visée notamment pédagogique pour l'enseignement technique et supérieur public et privé) — `CIRC-17936`
+- CIRCULAIRE N° 825/DEF/DCSSA/AJA/CBDS/DS relative aux procédures de règlement des frais relatifs à des soins réalisés en milieu civil dans les collectivités d'outre-mer ainsi qu'à l'étranger — `CIRC-21422`
+- Instructions de tri et de conservation pour les archives produites et reçues par les écoles paramédicales — `CIRC-242`
+- Annonces de prix des fruits et légumes frais hors lieu de vente — `CIRC-2601`
+- CIRCULAIRE N°DHOS/O1/2005/214 du 29 avril 2005 relative à la programmation des fermetures de lits dans les établissements de santé publics ou privés — `CIRC-32218`
+- Circulaire DCE n° 2005-11 du 29/04/05 relative à la typologie nationale des eaux de surface (cours d’eau, plans d’eau, eau de transition et eaux côtières) en application de la directive 2000/60/DCE du 23 octobre 2000 du Parlement et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l’eau — `CIRC-28883`
+- Circulaire du 29 avril 2005 DCE 2005/11 relative à la typologie nationale des eaux de surface (cours d’eau, plans d’eau, eau de transition et eaux cotières) en application de la directive 2000/60/DCE du 23 octobre 2000 du Parlement européen et du Conseil établissant un cadre pour une politique communautaire dans le domaine de l'eau — `CIRC-27590`
+- Financement par le Fonds social européen, objectif 3, axe 1, mesure 1, du réseau des Missions locales et PAIO, programmation 2005 - 2006 — `CIRC-703`
+- Rapport annuel piscicole 2004 — `CIRC-4018`
+- Revalorisation des pensions civiles et militaires de retraite — `CIRC-4228`
+- Circulaire INTD0500053C du 2 mai 2005 relative aux modalités d'admission au séjour des ressortissants étrangers entrés en France, de manière isolée, avant l'âge de 18 ans, et ayant fait l'objet d'une mesure judiciaire de placement en structure d'accueil — `CIRC-29311`
+- Prime Herbagère Agroenvironnementale (PHAE), Mesure Agro-Environnementale Rotationnelle (MAER) — `CIRC-6373`
+- CIRCULAIRE N°DGS/SD6B/2005/217 du 3 mai 2005 relative à linterdiction de vente de tabac aux mineurs de moins de seize ans — `CIRC-18141`
+- Elaboration et procédure d'approbation des documents d'orientation et de gestion des forêts relevant du régime forestier : Directive régionale d'aménagement (DRA), schéma régional d'aménagement (SRA), aménagement forestier, règlement type de gestion fores — `CIRC-6821`
+- La soumission cautionnée de crédit denlèvement. Prise en compte de léchéance unique de paiement de la TVA le 25 du mois suivant — `CIRC-9547`
+- INSTRUCTION N° 6800/DEF/GEND/PM/AF/RAF modifiant l'instruction n° 18300/DEF/GEND/PM/LOG/ADM du 29 septembre 1999 (BOC, 2000, p. 167) relative à l'organisation et au fonctionnement des cercles dans la gendarmerie — `CIRC-8375`
+- Parrainage pour favoriser l'accès à l'emploi des personnes en difficulté d'insertion — `CIRC-2675`
+- Rapport annuel apicole 2004 — `CIRC-3959`
+- Circulaire interministérielle DGS/SD5A/SD5C/SD6A n° 2005-220 du 6 mai 2005 relative à la mise en oeuvre du transfert à l'Etat des compétences en matière de vaccination et de lutte contre le cancer, la tuberculose, la lèpre et les infections sexuellement transmissibles — `CIRC-16226`
+- CIRCULAIRE N° 13/DEF/DCCM/LOG/AF relative aux logements de représentation. Ameublement et objets mobiliers — `CIRC-8463`
+- Lettre circulaire du 9 mai 2005 relative ? la diffusion des CD Rom du Parc priv?? potentiellement indigne — `CIRC-4021`
+- Réforme de l'identification ovine et caprine — `CIRC-14997`
+- CIRCULAIRE DHOS/P2/2005/225 du 12 mai 2005 relative aux conditions d-exercice des professions de sante et aux sanctions penales applicables pour l-exercice illegal et l-usurpation de titre — `CIRC-18329`
+- CIRCULAIRE N° 16855/DEF/DCSSF/SDT relative au suivi en service par analyse dhuile — `CIRC-16752`
+- Circulaire du 12/05/05 relative aux installations de combustion de bois - Cas particulier des panneaux de particules - Inspection des installations classées — `CIRC-28642`
+- INSTRUCTION N° 8800/DEF/SGA/DAJ/D/2/P/DSE relative aux transports liés aux activités d'armement nucléaires et de propulsion nucléaire navale — `CIRC-13908`
+- INSTRUCTION modifiant l'instruction nA? 11990/DEF/CAB/SDBC/DECO du 28 ao?\>t 2003 (BOC, p. 5998) relative ? l'application de la d??cision nA? 11989 du 28 ao?\>t 2003 (BOC, p. 5997) fixant les conditions d'attribution de la m??daille d'outre-mer avec agrafe en vermeil portant l'inscription A\< R??publique d??mocratique du Congo A\> — `CIRC-4026`
+- Instruction du 16 mai 2005 sur le mouillage des pétroliers — `CIRC-26798`
+- Programmes permanents des concours externe et concours externe spécial, des second concours interne et second concours interne spécial et du troisième concours de recrutement de professeurs des écoles — `CIRC-3364`
+- Circulaire DGS/SD7A no 2005/227 du 17 mai 2005 relative ? la campagne de contr?Zle sanitaire de la qualit?? des eaux de baignade pour la saison baln??aire de lA?ann??e 2005 — `CIRC-4889`
+- Mise en uvre du décret n° 2004-586 du 16 juin 2004 fixant les conditions exceptionnelles d'intégration d'agents non titulaires des établissements publics chargés des parcs nationaux dans des corps de fonctionnaires de catégorie A — `CIRC-13700`
+- Prime à l'abattage ou à l'exportation des bovins - campagne 2005 — `CIRC-18271`
+- Soutien aux exploitations viticoles en situation financière difficile — `CIRC-8027`
+- Soutien aux exploitations viticoles en situation financière difficile — `CIRC-8105`
+- CIRCULAIRE N° 5107/DEF/COFAT/DEF/BCF/FI/SO modifiant la circulaire n° 8637/DEF/COFAT/DEF/BCF/FI/SO du 24 juin 2004 (BOC, p. 3879) relative au déroulement de l'action de formation et à l'attribution du brevet supérieur de technicien de l'armée de terre — `CIRC-14771`
+- CIRCULAIRE N°DSS/DACI/2005/232 du 18 mai 2005 relative aux conditions de prise en charge des soins reçus hors des territoires métropolitain et polynésien par des assurés d’un régime polynésien résidant en métropole et des assurés d’un régime métropolitain résidant en Polynésie française — `CIRC-17821`
+- Complète la circulaire DPEI/SDEPA/C2005-4011 du 9 février 2005 relative à la Prime spéciale aux bovins mâles - campagne 2005 — `CIRC-19753`
+- Complète la circulaire DPEI/SDEPA/C2005-4016 du 1er mars 2005 relative à la Prime au maintien du troupeau de vaches allaitantes - campagne 2005 — `CIRC-17060`
+- Complète la circulaire DPEI/SDEPA/C2005-4021 du 24 mars 2005 relative au complément extensif - année 2004 — `CIRC-10907`
+- Correctif à la Note de service DGER/POFEGTP/N2005-2010 du 18/02/2005 relative à la procédure en vue de délivrance d'un diplôme ou d'un titre de l'enseignement technique professionnel par la validation des acquis de l'expérience (VAE) — `CIRC-8024`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente- Taux des prêts calamités — `CIRC-8748`
+- INSTRUCTION N° 20037/DEF/DCCAT/LOG/REG - N° 20719/DEF/DCCA/LOG/BMSH/SPG modifiant l'instruction n° 3244/DEF/DCCAT/APP/REG - 31208/DEF/DCCA/LOG/MAT du 24 août 1999 (BOC, p. 4364) relative au barème n° 1 concernant les allocations de temps et de matières servant de base de calcul à la rémunération des travaux administratifs confiés aux maîtres ouvriers tailleurs en service dans les armées de terre et de l'air — `CIRC-9303`
+- INSTRUCTION N° 300/DEF/DPMM/SICM/OFF modifiant l'instruction n° 322/DEF/DPMM/SICM/OFF du 26 juin 2001 (BOC, p. 3917) relative au recrutement, à la scolarité et à l'administration des élèves en formation à l'école navale allemande, destinés à être recrutés comme officier de carrière de la marine nationale française — `CIRC-13788`
+- INSTRUCTION N° 492/DEF/EMAT/PRH/DS - N° 2631/DEF/EMSAM/DEP/PBF relative à la formation individuelle de spécialité des sous-officiers de carrière ou sous contrat et du personnel civil de catégorie B du domaine de spécialités « pilotage, comptabilité, budget, finances » — `CIRC-10429`
+- INSTRUCTION N° 8634/DEF/DCSSA/RH/FORM/FG modifiant l'instruction n° 19648/DEF/DCSSA/RH/FORM/FG du 15 novembre 2004 (BOC, p. 7471) relative à l'organisation du centre d'instruction des infirmiers de bloc opératoire diplômés d'État, à la sélection des candidats et à la conduite de l'enseignement en vue de l'obtention du diplôme d'État d'infirmier de bloc opératoire — `CIRC-13410`
+- Missions et rémunérations des architectes consultatns — `CIRC-374`
+- Circulaire du 20 mai 2005 présentant des dispositifs relatifs à l'accueil des victimes dans le cadre du procès pénal — `CIRC-2604`
+- Mise en place des pr??ts bonifi??s pour les investissements dans le secteur des p??ches maritimes et de l'aquaculture — `CIRC-5965`
+- CIRCULAIRE N° 17264/DEF/DCSSF/SDT relative au suivi en service par analyse dhuile du moteur diesel, de la station dhuile et des GTR des sous-marins nucléaires dattaque — `CIRC-17760`
+- Circulaire du 23/05/05 relative à la mise en œuvre du plan national d'action contre le bruit : renforcement et suivi de la police du bruit en matière de bruit de voisinage et des deux roues — `CIRC-28602`
+- Citation de fonctionnaires à comparaître comme civilement responsable pour les dommages causés par les mineurs — `CIRC-3267`
+- Conditions d'inscription sur la liste d'aptitude aux emplois d'agent de direction et d'agent comptable des organismes de mutualité sociale agricole — `CIRC-20262`
+- Fonctionnement des commissions de cotation des veaux de boucherie — `CIRC-6330`
+- CIRCULAIRE N° 05-129616/DEF/DGA/DRH/D relative à la notation des officiers des corps de l'armement en activité, à l'exclusion des officiers généraux, au titre de l'année 2005 — `CIRC-18001`
+- INSTRUCTION INTERMINISTÉRIELLE relative à l'engagement des armées en application du plan gouvernemental de vigilance, de prévention et de protection face aux menaces d'actions terroristes (« plan vigipirate ») et des plans d'intervention associés — `CIRC-7774`
+- INSTRUCTION N° 241/DEF/DGA/SMA relative à la comptabilité des matériels détenus par le service de la maintenance aéronautique — `CIRC-19904`
+- Action européenne de jumelage électronique (eTwinning) pour des partenariats scolaires en Europe — `CIRC-197`
+- CIRCULAIRE DHOS/OPRC/2005/243 du 25 mai 2005 relative a un appel a projets visant a mettre en oeuvre un programme exceptionnel de soutien financier en faveur de certains laboratoires hospitaliers qui pratiquent le diagnostic par genetique moleculaire de maladies rares, a l-exclusion des mutations rares de la mucoviscidose, de l-oncogenetique, des maladies neurologiques, musculaires, neuro-sensorielles et des retards mentaux — `CIRC-17471`
+- INSTRUCTION N° 3100/DEF/DCSSA/AST/TEC/EPID relative à la prophylaxie dans les armées de l'infection au virus de l'immunodéficience humaine et du syndrome d'immunodéficience acquise — `CIRC-8745`
+- Soutien aux caves coopératives viticoles en situation financière difficile : mise en place de prêts de consolidation — `CIRC-8964`
+- CIRCULAIRE DHOS/OPRC/2005/252 du 26 mai 2005 relative a l-organisation de la recherche clinique et au renforcement des personnels de recherche clinique — `CIRC-18859`
+- CIRCULAIRE DHOS/P1/2005/246 du 26 mai 2005 relative a l-utilisation des credits du Fonds pour la Modernisation des Etablissements de Sante Publics et Prives (FMESPP), volet Ressources Humaines, au titre de l-annee 2005 — `CIRC-20769`
+- INSTRUCTION N° 1021/DEF/DCSSA/AJA/CBDS modifiant l'instruction n° 1212/DEF/DCSSA/AAF/AAGDS du 20 avril 1995 (mention au BOC, p. 2522) relative à l'organisation et au fonctionnement des foyers des organismes de la logistique santé — `CIRC-13681`
+- INSTRUCTION N° 605860/DEF/SGA/DFP/APR/BFM modifiant l'instruction n° 602862/DEF/SGA/DFP/APR/BFM du 16 mars 2004 (BOC, p. 2274) relative aux modalités de financement des prestations liées à la reconversion des militaires — `CIRC-10278`
+- Mise en uvre de la conditionnalité pour le paiement des aides directes au titre de l'année 2005 — `CIRC-12696`
+- Mise en uvre de la conditionnalité pour le paiement des aides directes au titre de l'année 2005 — `CIRC-7870`
+- Mise en uvre par l'Oniflhor d'un programme relatif au financement de certaines dépenses de rénovation du verger — `CIRC-21790`
+- Taux de TVA applicable à certains appareillages et équipements spéciaux pour handicapés — `CIRC-12065`
+- CIRCULAIRE DHOS/O/2005/254 du 27 mai 2005 relative a l-elaboration des objectifs quantifies de l-offre de soins — `CIRC-15174`
+- CIRCULAIRE N°DSS/SD4/2005/255 du 27 mai 2005 relative à la mise en place des conciliateurs dans les caisses d’assurance maladie — `CIRC-11954`
+- Circulaire du 27 mai 2005 relative à l'information des acquéreurs et des locataires de biens immobiliers sur les risques naturels et technologiques majeurs — `CIRC-27450`
+- Evaluation financière des moyens que l'Etat consacre aux mutuelles de la fonction publique (subventions directes, mise à disposition de personnes et de locaux et autres aides indirectes) — `CIRC-26251`
+- Nouvelles modalités de partenariat Recherche - Développement - Formation : unités mixtes technologiques et réseaux mixtes thématiques — `CIRC-15762`
+- Circulaire relative à l'instruction des candidatures des juges des tribunaux de commerce aux fonctions de membre du conseil national des tribunaux de commerce — `CIRC-2654`
+- CIRCULAIRE DHOS/P2/2005/258 du 30 mai 2005 relative a la reconnaissance des diplomes d-infirmier detenus par des ressortissants d-un Etat membre de l-Union europeenne ou de l-Espace Economique Europeen acquis dans un Etat tiers — `CIRC-13201`
+- CPER animation biologique — `CIRC-17006`
+- Circulaire interministérielle DGFAR/SDEA/C2005-5025 du 30/05/05 relative aux programmes de maîtrise des pollutions d’origine agricole — `CIRC-28889`
+- Directive interministérielle relative à l'application de la convention internationale sur la notification rapide d'un accident nucléaire et de la décision du Conseil des Communautés européennes concernant des modalités communautaires en vue de l'échange rapide d'informations dans le cas d'une situation d'urgence radiologique — `CIRC-1298`
+- INSTRUCTION N° 5226/DEF/SGA/DAJ/CX/CPJ relative à la protection juridique des agents du ministère de la défense — `CIRC-17366`
+- PMPOA2 - Mesures de simplification — `CIRC-7097`
+- Réglementation budgétaire, financière et comptable des établissements publics à caractère scientifique, culturel et professionnel. Tome II - Exécution des opérations de dépenses et de recettes - Titre 1 - La procédure d'exécution des opérations de dépenses — `CIRC-17327`
+- CIRCULAIRE N° 1300/DEF/DCSSA/AST/TEC/EPID relative à la conduite à tenir en cas d'accident d'exposition au sang — `CIRC-8723`
+- Comptes financiers des ??tablissements publics nationaux ? caract?sre administratif, ? caract?sre scientifique et technologique et ? caract?sre scientifique, culturel et professionnel — `CIRC-5593`
+- Référendum du 29 mai 2005 — `CIRC-18224`
+- INSTRUCTION N° 399/DEF/DCSSA/HOP portant indemnité pour service hospitalier nocturne des militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-18531`
+- CIRCULAIRE N° 05-139848/DEF/DGA/DRH relative à l'établissement des propositions d'avancement concernant les ingénieurs et officiers des corps militaires d'active relevant de la délégation générale pour l'armement — `CIRC-11421`
+- Instruction relative aux règles d'emploi de la messagerie organique de la gendarmerie — `CIRC-26202`
+- Etablissement en qualité d'acheteur-revendeur de tabacs manufacturés — `CIRC-12608`
+- INSTRUCTION N° 9678/DEF/DCSSA/RH/FORM/FG modifiant l'instruction n° 19648/DEF/DCSSA/RH/FORM/FG du 15 novembre 2004 (BOC, p. 7471) relative à l'organisation du centre d'instruction des infirmiers de bloc opératoire diplômés d'État, à la sélection des candidats et à la conduite de l'enseignement en vue de l'obtention du diplôme d'État d'infirmier de bloc opératoire — `CIRC-20429`
+- INSTRUCTION NA?A 178/DEF/EMM/PROG/PFLI modifiant l'instruction nA? 103/DEF/EMM/PROG/PFLI du 19 janvier 2005 (BOC, p. 745), relative aux principes et organisation pour la prise en compte des mat??riels mobiles d'armement de premi?sre dotation des programmes de b??timents — `CIRC-3447`
+- CIRCULAIRE NA?A 15242/DEF/DCMAT/SDA/RM/RD modifiant la circulaire nA? 9405/DEF/DCMAT/SDT du 1er mars 2005 (BOC, p. 2144) relative ? l'entretien des mat??riels de l'aviation l??g?sre de l'arm??e de terre — `CIRC-5851`
+- CIRCULAIRE NA?A 1785/DEF/DCSSA/AST/TEC/EPID modifiant la circulaire nA? 3505/DEF/DCSSA/AST/TEC/EPID du 21 f??vrier 2005 (BOC, p. 2683) relative au calendrier vaccinal dans les arm??es — `CIRC-5248`
+- INSTRUCTION N° 1247/DEF/EMA/LORH/LIA modifiant l'instruction n° 2618/DEF/EMA/OL/4 du 13 décembre 2001 (BOC, 2002, p. 2918) relative aux procédures attachées à la démolition ou/et à la destruction des munitions par les entreprises extérieures au ministère de la défense implantées sur le territoire français — `CIRC-9535`
+- Circulaire du 10/06/05 relative aux installations classées. Application de l’arrêté du 25 juillet 1997 relatif aux installations de combustion soumises à déclaration sous la rubrique 2910 — `CIRC-28664`
+- Circulaire du Ministre de l’emploi, de la cohésion sociale et du logement, du Ministre délégué à la cohésion sociale et à la parité, en date du 13 juin 2005, adressée aux Préfets de région et de département, concernant la loi de programmation pour la cohésion sociale (dispositif de réussite éducative) — `CIRC-2808`
+- Courrier BSEI n° 05-197 du 13/06/05 relatif au contrôle après réparation des récipients sous pression transportables sous assurance de la qualité — `CIRC-28682`
+- INSTRUCTION N° 10300/DEF/EMAT/LOG/ASH - DEF/DCCAT/LOG/REG relative aux tenues et uniformes des militaires des armes et services de l'armée de terre — `CIRC-19910`
+- INSTRUCTION N° 3901/DEF/DCSEA/SDA/2/PM relative aux modalités d'attribution de la prime de responsabilité et de technicité pétrolières des officiers du service des essences des armées — `CIRC-16454`
+- INSTRUCTION modifiant l'instruction du 18 janvier 1984 (BOC, p. 2695) relative à la participation des armées à des missions relevant d'autres départements ministériels — `CIRC-9546`
+- Mesures d'urgence concernant le piment, les produits à base de piment, le curcuma et l'huile de palme — `CIRC-2743`
+- INSTRUCTION N° 4196/DEF/DCSSA/OSP/OORI/ORG relative à l'organisation et au fonctionnement du groupement médico-chirurgical des forces françaises stationnées à Djibouti « Bouffard » — `CIRC-7989`
+- Informations relatives aux délibérations fiscales à prendre par les collectivités territoriales en 2005 pour application différée — `CIRC-21440`
+- Organisation du stage de préparation à l'installation — `CIRC-15819`
+- Circulaire relative ? l'attribution de la prime ? la production de f??cule de pommes de terre et du paiement aux producteurs de pommes de terre destin??es ? la fabrication de f??cule (campagne 2005/2006) — `CIRC-4453`
+- Définition des thèmes culturels et socio-économiques des classes préparatoires au BTSA rénové pour les sessions 2006 et 2007 — `CIRC-20887`
+- INSTRUCTION N° 31/DEF/EMM/PL/ORA relative à l'organisation de la force maritime des fusiliers marins et commandos — `CIRC-32258`
+- Incidences de la loi n°2004-204 du 9 mars 2004 relative à l'adaptation de la justice à l'évolution de la criminalité sur les poursuites des infractions au code forestier — `CIRC-20132`
+- CIRCULAIRE NA?A 503118/DEF/SGA/DFP/AS/IR modifiant la circulaire nA? 504440/DEF/DFP/AS/IR du 15 juillet 1998 (BOC, p. 2601) modifi??e relative ? l'aide familiale et m??nag?sre ? domicile — `CIRC-4562`
+- INSTRUCTION NA?A 1294/DEF/EMA/LORH/LIA modifiant l'instruction interarm??es nA? 1007/DEF/EMA/OL/6 du 9 juin 1988 (BOC, p. 4941) sur le stockage des munitions — `CIRC-4743`
+- Missions des inspecteurs d'académie-inspecteurs pédagogiques régionaux et des inspecteurs de l'éducation nationale — `CIRC-198`
+- Circulaire DGS/SD7A/DHOS/E4/2005/286 du 20 juin 2005 relative au référentiel dinspection des mesures de prévention des risques liés aux légionelles dans les établissements de santé — `CIRC-18823`
+- Circulaire DRT n° 2005/05 du 20 juin 2005 relative au dispositif d'habilitation des intervenants en prévention des risques professionnels et visant à favoriser la mise en oeuvre de la pluridisciplinarité — `CIRC-1972`
+- Récolement des dépôts d'oeuvres d'art de l'Etat - récolement des dépôts du Fonds national d'art contemporain — `CIRC-377`
+- Mesure agro-environnementale rotationnelle — `CIRC-20433`
+- Mesures auxquelles doivent se conformer les importateurs, distributeurs et utilisateurs de gazole sous condition d'emploi ( fioul domestique) et d'émulsions d'eau dans du gazole sous conditions d'emploi pour les besoins du contrôle fiscal de ces produits.- Arrêté du 21 avril 2005 — `CIRC-7031`
+- Prime Herbagère Agroenvironnementale (PHAE) — `CIRC-18279`
+- Indemnit??s compensatoires de handicaps naturels (ICHN) - Campagne 2005 — `CIRC-5020`
+- Plan de surveillance relatif à Phytophthora ramorum — `CIRC-15984`
+- Programmes permanents des concours externes et internes du CAPLP et des CAFEP et CAER correspondants — `CIRC-2617`
+- CIRCULAIRE NA?A 138/DEF/DPMM/1/E modifiant la circulaire nA? 427/DEF/DPMM/1/E du 14 octobre 2004 (BOC, p. 7727) relative au suivi des chefs de quart de la marine. ??tablissement des carnets individuels de notes pour officiers de quart — `CIRC-4327`
+- Circulaire DRT n° 2005/07 du 23 juin 2005 relative à la mise en place des cellules régionales pluridisciplinaires d'appui en matière de santé au travail — `CIRC-2131`
+- Circulaire du 23/06/05 relative aux modalités de la révision de la délimitation des zones sensibles définies en application de la directive n° 91/271/CEE du 21 mai 1991 relative au traitement des eaux urbaines résiduaires à opérer avant la fin de l’année 2005 — `CIRC-28752`
+- Circulaire n° 2005-38 UHC/DU3 du 23 juin 2005 relative à la redevance d’archéologie préventive (texte non paru au Journal officiel) — `CIRC-27496`
+- Courrier BSEI n° 05-219 du 23/06/05 relatif à l'entrée en vigueur des dispositions modifiées de l'arrêté du 15 mars 2000 relatif à l'exploitation des équipements sous pression — `CIRC-28758`
+- INSTRUCTION N° 577/DEF/EMA/CAB/NP modifiant l'instruction n° 390/DEF/EMA/CAB du 9 mai 2003 (BOC, p. 6989) fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement du concours unique d'admission dans les écoles de formation des officiers des corps techniques (recrutement direct) — `CIRC-9076`
+- Redevance d'archéologie préventive — `CIRC-385`
+- Circulaire INTD0500063C du 24 juin 2005 relative à l'entrée en fonction de la MILAMI (mission de liaison du ministère de l'intérieur) — `CIRC-29314`
+- Mesures de protection vis à vis de la fièvre catarrhale du mouton — `CIRC-16899`
+- Circulaire DRT n° 2005/08 du 27 juin 2005 relative à la mise en oeuvre du décret du 1er septembre 2004 et de l'arrêté du 21 décembre 2004 — `CIRC-1974`
+- Additif à la circulaire DAF/SDFA/C2005-1502-DGFAR/SDEA/C2005-5003 du 13 janvier 2005 relative aux Plans d'investissements (PI), Prêts spéciaux de modernisation (PSM), prêts spéciaux d'élevage (PSE) et prêts aux productions végétales spéciales (PPVS) — `CIRC-11093`
+- Additif à la circulaire DAF/SDFA/C2005-1502-DGFAR/SDEA/C2005-5003 du 13 janvier 2005 relative aux Plans d'investissements (PI), Prêts spéciaux de modernisation (PSM), prêts spéciaux d'élevage (PSE) et prêts aux productions végétales spéciales (PPVS) — `CIRC-15134`
+- CIRCULAIRE N° 19020/DEF/GEND/RH/RF/CE relative à l'organisation, en 2005, de l'examen pour l'attribution du diplôme militaire supérieur de la gendarmerie — `CIRC-19251`
+- CIRCULAIRE N° 930/DEF/SGA relative aux stages de lycéens et d'étudiants des établissements publics et privés d'enseignement dans les organismes des armées — `CIRC-12230`
+- Indemnité forfaitaire pour travaux supplémentaires des chargés d’études documentaires en services déconcentrés — `CIRC-3303`
+- Prise en charge des frais d'opérations de secours. Application de la loi n°2004-811 du 13/08/2004, articles 27 et 28, modernisation de la sécurité civile — `CIRC-29243`
+- Application de l\_arrete du 20 juin 2003 modifie fixant les modalites d\_encadrement et les conditions d\_organisation et de pratique de certaines activites physiques dans les centres de vacances et les centres de loisirs sans hebergement — `CIRC-4862`
+- Circulaire 2005-41 du 30 juin 2005 relative à l’homologation de diverses armatures de précontrainte (11e décision) — `CIRC-29563`
+- Circulaire n° 2005-42 du 30 juin 2005 sanctions en matière de non-respect des restrictions affectant le permis de conduire — `CIRC-27007`
+- Convention cadre entre le ministère de la jeunesse, des sports et de la vie associative et le ministère délégué au tourisme — `CIRC-25780`
+- Modalit??s d'application du programme national de la mesure formation du Plan de d??veloppement rural national pour l'ann??e 2005 — `CIRC-4497`
+- Modalités d'application du programme national de la mesure formation du Plan de développement rural national pour l'année 2005 — `CIRC-15897`
+- CIRCULAIRE DHOS/DGS/O2/6C/2005/300 du 4 juillet 2005 relative a la promotion de la collaboration medicopsychologique en perinatalite — `CIRC-16516`
+- CIRCULAIRE N° 173/DEF/DCCM/ADM/UNITES modifiant la circulaire n° 200/DEF/DCCM/ADM/UNITES du 17 décembre 2003 (BOC, 2004, p. 208) mettant en service le registre des actes d'administration — `CIRC-9817`
+- Circulaire DGS/SD5C nA? 2005-303 du 4 juillet 2005 relative ? la transmission obligatoire de donn??es individuelles ? l'autorit?? sanitaire en cas de rougeole et la mise en oeuvre de mesures pr??ventives autour d'un cas ou de cas group??s — `CIRC-3803`
+- Circulaire du 04/07/05 relative à la gestion de la ressource en eau en période de sécheresse — `CIRC-28392`
+- Circulaire du 04/07/05 relative à la résorption des décharges non autorisées — `CIRC-28188`
+- Déclaration des établissements dans lesquels est pratiquée l'activité de karting — `CIRC-25783`
+- Enquête auprès des Centres de ressources et d'information des bénévoles (CRIB) — `CIRC-25782`
+- INSTRUCTION N° 19490/DEF/GEND/RH/RF/REC modifiant l'instruction n° 9400/DEF/GEND/RH/RF/REC du 28 février 2002 (BOC, p. 1629) relative au contrôle de l'aptitude physique des candidats à l'engagement dans la gendarmerie en qualité de sous-officiers ou de volontaires — `CIRC-18357`
+- INSTRUCTION N° 359/DEF/DPMM/FORM modifiant l'instruction n° 10/DEF/DPMM/FORM du 7 février 2005 (BOC, p. 891) relative à l'organisation générale de la formation dans les écoles dépendant de la direction du personnel militaire de la marine — `CIRC-9351`
+- CIRCULAIRE FP/4 N° 05-2097 du ministère de la fonction publique relative à l'aide ménagère à domicile au bénéfice des fonctionnaires civils de l'État et des ouvriers d'État retraités ainsi que de leurs ayants cause et portant modification de la participation de l'État — `CIRC-20067`
+- CIRCULAIRE N° 1259/DEF/EMAA/B/SOUTIEN relative à l'organisation, aux attributions et au fonctionnement du commandement du soutien technique des bases aériennes — `CIRC-11575`
+- Circulaire DGS/SD7 A no 2005-304 du 5 juillet 2005 relative aux modalités dévaluation et de — `CIRC-16957`
+- Circulaire relative aux modalités applicables au régime additionnel de la fonction publique — `CIRC-2409`
+- Départ anticipé à la retraite des fonctionnaires parents de 3 enfants, application des dispositions du 3° du I de l'article L24 du code des pensions civiles et militaires de retraite — `CIRC-26248`
+- Enquête relative à l'influenza aviaire en 2005 — `CIRC-10501`
+- Missions des services du secteur public de la PJJ en matière d'application des peines à l'égard des mineurs — `CIRC-1679`
+- Circulaire du 06/07/05 relative aux installations classées - circulaire d’application des deux arrêtés ministériels du 7 février 2005 fixant les règles auxquelles doivent satisfaire les élevages de bovins, volailles et/ou gibiers à plumes et de porcs - précisions concernant certaines notions relatives aux élevages — `CIRC-28836`
+- Circulaire interministérielle DGS/SD7A/2005/334/DGAL/SDSSA/C2005-8008 du 6 juillet 2005 relative aux conditions dutilisation des eaux et au suivi de leur qualité dans les entreprises du secteur alimentaire traitant des denrées animales et d'origine animale en application du code de la santé publique, articles R. 1321-1 et suivants. Contrôle de la conformité des eaux par les services officiels — `CIRC-6056`
+- Conditions d'utilisation des eaux et suivi de leur qualité dans les entreprises du secteur alimentaire traitant des denrées animales et d'origine animale en application du code de la santé publique, article R. 1321-1 et suivants. Contrôle de la conformité — `CIRC-19341`
+- Modification de la fiche d'information et de suivi des pr??l?svements d'obex de bovins ??g??s de plus de 24 mois effectu??s par les v??t??rinaires sanitaires dans les ??quarrissages — `CIRC-3931`
+- Circulaire DGS/SD7A/2005/305 du 7 juillet 2005 relative à la gestion des risques sanitaires liés aux eaux destinées à la consommation humaine et aux eaux de baignade en période de sécheresse susceptible de conduire à des limitations des usages de l'eau — `CIRC-8741`
+- Circulaire N°DGAS/MAS/2005/311 du 7 juillet 2005 relative à la création de l’allocation pour adulte handicapé à Mayotte — `CIRC-1141`
+- INSTRUCTION NA?A 19890/DEF/GEND/RH/RF/REC modifiant l'instruction nA? 41820/DEF/GEND/RH/RF/REC du 13 octobre 2003 (BOC, p. 7018) relative au recrutement des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale — `CIRC-4343`
+- INSTRUCTION N° 11800/DEF/DCSSA/RH/AU relative à la formation des aumôniers militaires — `CIRC-7139`
+- INSTRUCTION N° 19900/DEF/GEND/RH/RF/REC modifiant l'instruction n° 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 (BOC, 2003, p. 1129) relative au recrutement des sous-officiers de gendarmerie — `CIRC-7511`
+- Régime applicable, en matière de TVA, aux importations et exportations de gaz naturel et délectricité — `CIRC-10776`
+- CIRCULAIRE DHOS/E2/DGS/3A/2005/321 du 8 juillet 2 005 relative a la necessite de suivi des patients traites par la mitoxantrone — `CIRC-7409`
+- CIRCULAIRE N° 129/DEF/EMM/PL/AEM relative à l'information nautique — `CIRC-19585`
+- Concours particulier de la dotation générale de décentralisation (D.G.D.) au titre des ports maritimes départementaux de commerce et de pêche en 2005 — `CIRC-12106`
+- INSTRUCTION N° 215/DEF/EMM/OPL/DRE modifiant l'instruction n° 90/DEF/EMM/OPL/DRE du 26 août 2004 (BOC, p. 4955) relative aux minimums opérationnels de l'aviation navale — `CIRC-15043`
+- Circulaire n° 2005-37 relative au reclassement des agents devenus inapte — `CIRC-28096`
+- CIRCULAIRE DHOS/P1/2005/327 du 11 juillet 2005 re lative au recensement des actes de violence dans les etablissements mentionnes a l-article 2 du titre IV du statut general de la fonction publique — `CIRC-12079`
+- CIRCULAIRE N° 413/DEF/DPMM/SICM/OFF relative aux concours d'admission à l'école militaire de la flotte en 2006 — `CIRC-15527`
+- Circulaire DGS/SD5C/SD7A/DESUS n° 2005-323 du 11 juillet 2005 relative à la diffusion du guide d'investigation et d'aide à la gestion d'un ou plusieurs cas de légionellose — `CIRC-11506`
+- Circulaire du 11/07/05 relative aux activités professionnelles mettant en œuvre des matières premières contenant naturellement des radionucléides – Mise en œuvre des dispositions de l’arrêté du 25 mai 2005 — `CIRC-28185`
+- Instruction I n° 2005-03 du 12 juillet 2005 relative aux aides de l’ANAH à l’ingénierie des programmes d’amélioration de l’habitat privé (texte non paru au Journal officiel) — `CIRC-27160`
+- Le régime fiscal et douanier de l'avitaillement des bateaux- produits pétroliers — `CIRC-21416`
+- Suites à donner aux CONTRÔles administratifs et sur place — `CIRC-17534`
+- Accompagnement de la mise en uvre pédagogique des grilles horaires des diplômes — `CIRC-9729`
+- CIRCULAIRE DREES/DMSI/2005/330 du 13 juillet 2005 relative aux modifications apportées aux nomenclatures utilisées dans le répertoire FINESS — `CIRC-17935`
+- Circulaire UHC-FB4/DH2 n° 2005-44 du 13 juillet 2005 relative à l’application des dispositions de prévention des expulsions de la loi de programmation pour la cohésion sociale (texte non paru au Journal officiel) — `CIRC-27366`
+- D??classement des pr??ts bonifi??s ? l'agriculture distribu??s dans le cadre du r?sglement de d??veloppement rural — `CIRC-3609`
+- Définition des missions des techniciens des établissements publics de l'enseignement technique agricole (TEPETA) appartenant à la branche d'activité intitulée — `CIRC-18039`
+- Guide m??thodologique relatif au stage en entreprise des ??l?sves et ??tudiants des ??tablissements d'enseignement et de formation professionnelle agricoles — `CIRC-3831`
+- INSTRUCTION N° 13/DEF/EMM/PL/FIN relative à l'application du régime des masses dans la marine nationale — `CIRC-18971`
+- Instructions complémentaires relatives au Plan de modernisation des bâtiments d'élevage — `CIRC-19346`
+- Instructions complémentaires relatives au Plan de modernisation des bâtiments d'élevage — `CIRC-21225`
+- Circulaire du 15/07/05 relative aux missions et modalités d’intervention de l’INERIS par sa cellule d’appui aux situations d’urgence (CASU) dans le contexte général de l’aide aux pouvoirs publics en cas d’accident impliquant des substances dangereuses non radioactives — `CIRC-28827`
+- Service d'élimination des déchets ménagers - Nouvelles dispositions adoptées en loi de finances rectificative pour 2004 et en loi de finances initiale pour 2005 — `CIRC-17631`
+- CIRCULAIRE DHOS/OPRC/INCA/2005/335 du 18 juillet 2005 relative au programme 2005 de soutien aux tumorotheques hospitalieres : appel a projets en vue de la promotion de reseaux regionaux permettant l-acces a une tumorotheque de reference en faveur de tous les etablissements de sante traitant des patients atteints de cancer — `CIRC-15220`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/SD5A/SD5C/SD6A/DGCL/2005/342 du 18 juillet 2005 relative à la mise en uvre de la recentralisation des activités de dépistage du cancer, de vaccination, de lutte contre la tuberculose, la lèpre et les infections sexuellement transmissibles et aux orientations pour la négociation des conventions permettant lexercice de ces activités par les départements — `CIRC-19410`
+- CIRCULAIRE N° 833/DEF/EMA/EMP/4 relative à l'organisation des formations du domaine entraînement physique militaire et sportif dispensées à l'école interarmées des sports — `CIRC-11966`
+- CIRCULAIRE N° 9924/DEF/CAB/SDBC/DECO/A/B fixant les conditions de proposition pour la Légion d'honneur, la médaille militaire et l'ordre national du Mérite des personnels appartenant ou n'appartenant pas à l'armée active (contingent 2006) — `CIRC-7560`
+- INSTRUCTION N° 832/DEF/EMA/EMP/4 relative à la formation des spécialistes du domaine de l'entraînement physique militaire et sportif dans les forces armées (à jour de son 4e modificatif) — `CIRC-36045`
+- Réglementation financière et comptable des établissements publics nationaux à caractère administratif. Tome 1 : Organisation administrative et environnement juridique — `CIRC-14163`
+- CIRCULAIRE DHOS/OPRC/INCA/2005/338 du 19 juillet 2005 relative au programme 2005 de soutien aux consultations d-oncogenetique, a la constitution de deux bases de mutations et aux reseaux d-oncogenetique portant sur des cancers rares, en application du plan national de lutte contre le cancer — `CIRC-19314`
+- CIRCULAIRE N° 4710/DEF/DCSEA/SDA/2/RFR modifiant la circulaire n° 15761/DEF/DCSEA/SDA/2/PM/FORM/512/93 du 3 décembre 1997 (BOC, 1998, p. 164) relative aux indemnités d'enseignement pour le personnel militaire du service des essences des armées — `CIRC-9406`
+- Interventions des collectivités territoriales, de certains établissements publics et du FNADT dans les actions prévues au Plan de Développement Rural National — `CIRC-20052`
+- Note n° 05-7000 du 19 juillet 2005 relative aux heures supplémentaires, heures complémentaires, travaux de nuit et des dimanches et jours fériés des ouvriers de la DGAC et de Météo France — `CIRC-27947`

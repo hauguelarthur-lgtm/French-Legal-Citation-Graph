@@ -64,7 +64,9 @@ def order_key(num: str) -> tuple | None:
     can be compared. None if the number has no order ("Annexe", "unique").
     """
     m = re.match(
-        r"\s*(annexe\b.*?\bart\.?\s*)?(?:article\s+)?(?:(L\.?O|LP|[LRDA])[.\s*]*)?(?=\d)", num, re.I
+        r"\s*(annexe\b.*?\bart\.?\s*)?(?:article\s+)?(?:(L\.?O|LP|DEL|P[NS]|AN|[LRDA])[.\s*]*)?(?=\d)",
+        num,
+        re.I,
     )
     if not m:
         return None
@@ -110,14 +112,30 @@ def text_group(nature: str) -> str:
     return "LOI" if nature.startswith("LOI") else nature
 
 
+# How each kind of text is cited. People write "accord" for a convention, and the reverse.
+_TREATY = ("CONVENTION", "ACCORD", "PROTOCOLE", "TRAITE", "ARRANGEMENT")
+KINDS = {"TREATY": _TREATY, "KALI": ("CONVENTION", "ACCORD"), "CIRCULAIRE": ("CIRCULAIRE",)}
+NOT_CITED = {"ARRETE_EXTENSION", "ACTE_COLLECTIF", "AVENANT_COLLECTIF"}
+COMMON = set(
+    "conve accor proto trait aveno relat conce entre signe faite fait gouve repub franc natio "
+    "inter inter colle ensem annex dans avec pour cette celle leurs leur sont etre vigue arran "
+    "circu portant porta europ".split()
+)
+
+
+def subject(s: str) -> set[str]:
+    """The significant words of a title, cut to five letters: "franco-algérien" ~ "Algérie"."""
+    return {w[:5] for w in re.findall(r"[a-z]{4,}", fold(s))} - COMMON
+
+
 class Corpus:
     def __init__(self, db: sqlite3.Connection, articles: bool = True):
         self.db = db
         self.texts: dict[str, TextInfo] = {}
         self.by_ref: dict[str, list[str]] = defaultdict(list)  # "LOI:65-557", "LOI:1965-07-10"
         eu_acts: list[tuple[str, str]] = []
-        for i, nature, num, day, short, title, current, source, role in db.execute(
-            "SELECT id, nature, num, date, short, title, in_force, source, role FROM text"
+        for i, nature, num, day, short, title, current, source, role, subjects in db.execute(
+            "SELECT id, nature, num, date, short, title, in_force, source, role, subjects FROM text"
         ):
             label = title if nature == "CODE" else (short or title[:100])
             self.texts[i] = TextInfo(i, nature, label.rstrip(". "), title, bool(current),
@@ -125,6 +143,17 @@ class Corpus:
             group = text_group(nature)
             if nature == "CONSTITUTION":
                 self.by_ref["CONSTITUTION"].append(i)
+            if source in ("TREATY", "KALI", "CIRCULAIRE"):
+                # adopted on one day, signed by France on another
+                days = {day, *re.findall(r"date:(\S+)", subjects or "")}
+                for g in KINDS[source] if nature not in NOT_CITED else ():
+                    for d in days:
+                        self.by_ref[f"{g}:{d}"].append(i)
+                if num.startswith("OIT-"):
+                    self.by_ref[f"CONVENTION:{num}"].append(i)
+                if i.startswith("CEDH"):
+                    self.by_ref[i].append(i)
+                continue
             for key in {num, day} - {"", None}:
                 self.by_ref[f"{group}:{key}"].append(i)
             if source == "EU" and "/" in num:
@@ -168,6 +197,8 @@ class Corpus:
         reference; `hints` are the texts the official links of the source article point to.
         """
         found = self.by_ref.get(key, [])
+        if key.split(":")[0] in (*_TREATY, "CIRCULAIRE") and re.search(r":\d{4}-", key):
+            return self._find_act(found, tail, hints)
         if key == "CONSTITUTION" or not re.search(r":\d{4}-\d\d-\d\d$", key):
             current = [t for t in found if self.texts[t].in_force]
             pool = current or found
@@ -176,9 +207,9 @@ class Corpus:
             hinted = [t for t in pool if t in hints]
             if len(pool) == 1 or len(hinted) == 1:
                 return (hinted or pool)[0], "names the text"
-            return None, "several texts share this number" if pool else "text not in LEGI"
+            return None, "several texts share this number" if pool else "text not in the corpus"
         if not found:
-            return None, "text not in LEGI"
+            return None, "text not in the corpus"
         words = fold(tail).strip(" ,")
         described = re.match(
             r"(?:modifiee?\s+)?(relati|fixant|portant|pris|modifi|concernant|autoris|instituant|definissant|determinant|approuvant)",
@@ -190,11 +221,41 @@ class Corpus:
             if scores[0][0] >= 18 and (len(scores) == 1 or scores[0][0] > scores[1][0]):
                 return scores[0][1], "text found by date and title"
             if scores[0][0] < 18:
-                return None, "text not in LEGI"
+                return None, "text not in the corpus"
         hinted = [t for t in found if t in hints]
         if len(found) == 1 or len(hinted) == 1:
             return (hinted or found)[0], "text found by date"
         return None, "several texts share this date"
+
+    def _find_act(self, found: list[str], tail: str, hints: set[str]) -> tuple[str | None, str]:
+        """A treaty, agreement or circular of that day. The corpus does not have all of them, so
+        the date alone proves little: the subject must agree when one is given."""
+        if not found:
+            return None, "text not in the corpus"
+        if re.match(r"collective|nationale", tail):  # not an amendment signed the same day
+            found = [t for t in found if self.texts[t].nature == "CONVENTION_COLLECTIVE"
+                     or self.texts[t].source != "KALI"]  # fmt: skip
+            if not found:
+                return None, "text not in the corpus"
+        said = subject(tail)
+        if not said:  # "la convention du 28 juillet 1951"
+            treaties = [t for t in found if self.texts[t].source in ("TREATY", "EU")]
+            hinted = [t for t in found if t in hints]
+            if len(treaties) == 1 and len(found) == 1 or len(hinted) == 1:
+                return (hinted or treaties)[0], "text found by date"
+            return None, "several texts share this date"
+        scores = []
+        for t in found:
+            own = subject(self.texts[t].title)
+            common = len(said & own)
+            enough = common >= 2 or (common == 1 and min(len(said), len(own)) <= 2)
+            scores.append((common if enough else 0, t))
+        scores.sort(reverse=True)
+        if not scores[0][0]:
+            return None, "text not in the corpus"
+        if len(scores) > 1 and scores[1][0] == scores[0][0]:
+            return None, "several texts share this date"
+        return scores[0][1], "text found by date and title"
 
     def _shared(self, text: str, words: str) -> int:
         """Length of the beginning that `words` has in common with the title, after its date."""

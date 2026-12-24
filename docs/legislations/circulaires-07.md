@@ -1,0 +1,2654 @@
+# Circulaires — 2007 à 2009
+
+## 2007
+
+- CIRCULAIRE NA? 0-60989-2007/DEF/DCCM/PERS/MIL relative au concours ouvert en 2008 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 3e classe, d'officiers mariniers et de secr??taires administratifs de l'administration centrale ou des services ext??rieurs du minist?sre de la d??fense — `CIRC-3976`
+- CIRCULAIRE NA? 0-61014-2007/DEF/DCCM/PERS/MIL relative au concours ouvert en 2008 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 1re classe, dA?officiers des diff??rents corps dA?officiers de carri?sre de la marine et du corps des ing??nieurs des ??tudes et techniques dA?armement — `CIRC-4958`
+- CIRCULAIRE N° 0-61038-2007/DEF/DCCM/PERS/MIL relative au concours ouvert en 2008 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 1re classe, de commissaires sous contrat — `CIRC-21197`
+- CIRCULAIRE N° 0-61052-2007/DEF/DCCM/PERS/MIL relative au concours ouvert en 2008 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire principal, dofficiers du corps technique et administratif de la marine et dingénieurs des études et techniques darmement — `CIRC-6347`
+- Circulaire DNP/CFF N° 07/05 du 27 septembre 2007 relative à la Mise en oeuvre du plan de gestion du grand cormoran pour la campagne d'hivernage 2007/2008: cadrage technique national en ce qui concerne le volume maximal de prélèvements possibles par département et les conditions techniques des prélèvements — `CIRC-29579`
+- CIRCULAIRE N° 601738/DEF/SGA/DCSID/SDOR relative à linformation et à lorientation des ingénieurs des études et techniques de travaux maritimes — `CIRC-20208`
+- Circulaire n° 07-836 du 28 septembre 2007 relative à la création d’une commission d’information et de concertation sur les avis de vacances d’emploi d’ouvriers inter établissements — `CIRC-27779`
+- Circulaire n° 07-836 du 28 septembre 2007 relative à la création d’une commission d’information et de concertation sur les avis de vacances d’emploi d’ouvriers inter établissements — `CIRC-28105`
+- INSTRUCTION DHOS/P1/2007/359 du 28 septembre 2007 relative a l- elaboration des listes electorales en vue des elections des conseils departementaux de l- ordre national des infirmiers — `CIRC-7359`
+- Mise en place d'un plan de sauvetage sp??cifique pour la Guyane - modification de la date limite de d??p?Zt — `CIRC-4334`
+- Application de l'article L. 111-3-1 du code de l'urbanisme — `CIRC-6004`
+- Circulaire du 01/10/07 relative au contrôle de l’application de la réglementation applicable aux substances et préparations chimiques et de la teneur en solvants dans les peintures et les vernis — `CIRC-28440`
+- INSTRUCTION NA? 1706/DEF/EMA/SLI/LIA modifiant l'instruction interarm??es nA? 1255/DEF/EMA/SLI/LIA du 18 janvier 2007 relative aux principes d'identification et de codification des munitions — `CIRC-4580`
+- Note de service relative à l'intégration de l'enseignement supérieur agricole dans l'Espace européen de l'enseignement supérieur — `CIRC-16537`
+- CIRCULAIRE N° 2664/DEF/DCSSA/AJA/CBDS modifiant la circulaire n° 690/DEF/DCSSA/AAF/AAGDS du 9 mars 1995 relative aux conditions de reversement des archives des organismes subordonnés à la direction centrale du service de santé des armées — `CIRC-20115`
+- Dispositions applicables aux fonctionnaires et agents civils de l'Etat candidats à une fonction publique élective — `CIRC-17762`
+- Fonds d'allégement des charges en faveur des éleveurs de veaux de boucherie touchés par les conséquences de la crise économique affectant ce secteur de production - Circulaire modificative — `CIRC-7918`
+- Gestion des dérogations réglementaires dans le cadre de la fièvre catarrhale ovine (FCO) — `CIRC-10289`
+- Gestion des dérogations réglementaires dans le cadre de la fièvre catarrhale ovine (FCO) — `CIRC-19550`
+- Validation des forfaits 2007 applicables aux programmes opérationnels à partir de 2007 — `CIRC-15023`
+- CIRCULAIRE N° 338225/DEF/SGA/DRH-MD/SRHC/GCPC.2.2 relative à l'organisation du concours interne pour le recrutement des conseillers techniques de service social du ministère de la défense au titre de l'année 2007 — `CIRC-7985`
+- INSTRUCTION N° 0-62552-2007/DEF/DPMM/2/RA relative aux candidatures du personnel non officier pour l'attribution de congés du personnel navigant — `CIRC-26050`
+- INSTRUCTION N° 136419/DEF/GEND/RH/RF/FORM relative à la formation du premier degré des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale spécialité «auto-engins blindés» — `CIRC-18750`
+- 3 - VISIBILITE — `CIRC-26557`
+- 4 - ECLAIRAGE SIGNALISATION — `CIRC-26579`
+- Accompagnement à la saisie de la base de données GEFEX — `CIRC-20210`
+- Circulaire — `CIRC-14805`
+- Ouverture d'un recours direct des tiers contre les contrats publics — `CIRC-17158`
+- Procédure de mise à jour de la base de données GEFEX (Gestion des Fiches Exploitation) relatives aux exploitations agricoles et ateliers technologiques des établissements publics locaux de l'enseignement agricole — `CIRC-8692`
+- Importation en provenance de pays tiers de tabacs manufacturés par les particuliers — `CIRC-17244`
+- Rémunération des dirigeants des établissements publics de l'Etat à caractère administratifs et assimilés — `CIRC-2269`
+- Suspension de l’obligation vaccinale BCG chez les enfants et les adolescents — `CIRC-423`
+- CIRCULAIRE N°DGS/MC2/2007/370 du 9 octobre 2007 relative à lentrée en vigueur de la seconde phase de linterdiction de fumer dans les lieux à usage collectif — `CIRC-11764`
+- Circulaire du 9 octobre 2007 relative aux droits des victimes dans le procès pénal et à leur mise en œuvre — `CIRC-2606`
+- INSTRUCTION N° 0-62447-2007/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 294/DEF/DCCM/SD/LOG/HCP du 3 mai 2002 relative à l'habillement des volontaires aspirants et des élèves de l'école polytechnique incorporés dans la marine nationale — `CIRC-20659`
+- INSTRUCTION N° 137811/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 178230/DEF/GEND/RH/RF/FORM du 21 décembre 2006 relative à l'admission au collège interarmées de défense — `CIRC-8234`
+- Mise en uvre du chèque emploi service universel garde d'enfant de trois à six ans — `CIRC-7902`
+- Modalités d'attribution d'une attestation valant le certificat d'aptitude à la conduite en sécurité (CACES) aux élèves, stagiaires et apprentis de l'enseignement agricole préparant certains diplômes délivrés par le ministère de l'agriculture — `CIRC-9889`
+- Reconnaissance et contrôle des organisations de producteurs dans le secteur des fruits et légumes — `CIRC-19808`
+- Évolution de la prestation chèque emploi service universel - garde d'enfant de moins de trois ans ''CESU - garde d'enfant 0/3 ans'' — `CIRC-15262`
+- Aide aux travaux de nettoyage et de reconstitution des parcelles sinistrées par les tempêtes dans le cadre de la mesure 226 dispositif A du Plan de développement rural hexagonal (PDRH) — `CIRC-6268`
+- Aides en matière d'investissement des entreprises d'exploitation forestière — `CIRC-6680`
+- CIRCULAIRE N° 9392/CoFAT/DF/BCF/FI/SO modifiant la circulaire n° 8651/DEF/CoFAT/DEF/BCF/FI/SO du 24 juin 2004 relative à la préparation et à lépreuve daccès au deuxième niveau du brevet supérieur de technicien de larmée de terre du domaine de spécialités « musique » — `CIRC-19888`
+- Conditions de financement par des aides publiques (aides de l'Etat : programme 149, aides des collectivités locales et aides de l'Union européenne :PDRH - FEADER) des projets d'investissements forestiers ou d'actions forestières à caractère protecteur spé — `CIRC-6611`
+- Note n° 7-0861 SG/SDP2 du 10 octobre 2007 relative à l'assouplissement du régime du congé de maternité — `CIRC-27780`
+- Note n° 7-0861 SG/SDP2 du 10 octobre 2007 relative à l'assouplissement du régime du congé de maternité — `CIRC-28012`
+- VISITES TECHNIQUES COMPLEMENTAIRES — `CIRC-26574`
+- Gestion des archives des services déconcentrés de l'administration pénitentiaire — `CIRC-289`
+- INSTRUCTION N° 39650/DEF/GEND/RH/P/PSOCA modifiant l'instruction n° 33500/P/DEF/GEND/P/SOCA du 26 juillet 1994 pour l'application de l'arrêté du 3 novembre 1976 fixant les conditions dans lesquelles les sous-officiers de gendarmerie inscrits au tableau d'avancement peuvent exprimer leur choix en matière d'affectation — `CIRC-8420`
+- Circulaire du 12 octobre 2007 relative à l'information du public sur les particules en suspension dans l'air ambiant — `CIRC-26567`
+- Circulaire du 12/10/07 relative à l’information du public sur les particules en suspension dans l’air ambiant — `CIRC-28258`
+- Fiscalité des produits énergétiques - Régime fiscal des houilles, lignites et cokes — `CIRC-20503`
+- Note de service relative à la gestion du couvre-feu à Paris-Orly — `CIRC-28090`
+- Transfert de compétences en matière d'action culturelle. Mise à disposition des départements du parc automobile des bibliothèques centrales de prêts — `CIRC-102`
+- financement du réseau des missions locales et PAIO — `CIRC-2700`
+- INSTRUCTION N° 225/DEF/EMM/ORJ relative à la création et à l'organisation du centre d'entraînement à la survie et au sauvetage de l'aéronautique navale (à jour de son erratum du 21 octobre 2007) — `CIRC-18422`
+- INSTRUCTION N° 278/DEF/EMAT/SOUT/ASH - DEF/DCCAT/LOG/REG relative à lhabillement dans larmée de terre — `CIRC-18987`
+- Matériels forestiers de reproduction éligibles aux aides de l'Etat — `CIRC-18624`
+- Circulaire n° 0-63486-2007/DEF/DCCM/ADM/SDPS relative au changement de résidence du personnel militaire de la marine sur le territoire métropolitain de la France (à jour de son 1er modificatif) — `CIRC-27807`
+- Désignation d'inspecteurs coordonnateurs. Coordination du brevet d'Etat d'éducateur sportif option plongée subaquatique. Coordination du brevet professionnel de la jeunesse, de l'éducation populaire et du sport, spécialités activités du cirque et animation sociale — `CIRC-25843`
+- Modification de la circulaire du 2 janvier 2007 (modifiée 28 août 2007) indemnisation des pertes de chiffre d'affaires des éleveurs bovins situés dans la zone réglementée fièvre catarrhale ovine du nord de la France - extension de la période prise en — `CIRC-9716`
+- Parcours scolaire des élèves intellectuellement précoces ou manifestant des aptitudes particulières à l’école et au collège — `CIRC-424`
+- CIRCULAIRE N° 0-64325-2007/DEF/DPMM/SICM/OFF relative au recrutement d'élèves destinés à suivre le cycle de formation militaire et universitaire de l'école navale allemande, rentrée 2008 — `CIRC-13775`
+- CIRCULAIRE N° 339511/DEF/SGA/DRH-MD/SRHC/GCPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions d'analyste, au titre de l'année 2008 — `CIRC-7074`
+- CIRCULAIRE N° 339513/DEF/SGA/DRH-MD/SRHC/GCPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions de chef programmeur du ministère de la défense, au titre de l'année 2008 — `CIRC-5886`
+- CIRCULAIRE N° 344272/DEF/SGA/DRH-MD/SRHC/GCPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions de programmeur du ministère de la défense, au titre de l'année 2008 — `CIRC-26102`
+- CIRCULAIRE N° 344273/DEF/SGA/DRH-MD/SRHC/GCPC/2/1 relative à l'organisation d'un examen professionnel de vérification d'aptitude aux fonctions de chef d'exploitation du ministère de la défense, au titre de l'année 2008 — `CIRC-9400`
+- INSTRUCTION N° 0-54614-2007/DEF/EMM/CPM relative à la pratique des sports aériens par le personnel de la marine — `CIRC-7798`
+- Application du décret n 2007-1318 du 6 septembre 2007 relatif à l'évaluation comportementale des chiens pris en application de l'article L.211-14-1 du code rural, et de l'arrêté du 10 septembre 2007 relatif aux modalités d'inscription des vétérinaires sur une liste départementale en vue de réaliser des évaluations comportementales en application de l'article L.211-14-1 du code rural — `CIRC-9414`
+- Baccalauréat technologique, série STG : définition de l’épreuve orale de contrôle d’histoire-géographie — `CIRC-2129`
+- CIRCULAIRE N° 6552/DEF/DCSEA/SDA/2/RFR/511.51 relative au concours pour le recrutement de sous-officiers du service des essences des armées en 2008 — `CIRC-18819`
+- INSTRUCTION N° 0-62505-2007/DEF/EMM/ORJ modifiant l'instruction n° 27/DEF/EMM/PL/ORA du 2 août 2006 relative à l'organisation du commandement de la marine à Paris — `CIRC-12868`
+- CIRCULAIRE N°DGS/RI2/2007/383 du 23 octobre 2007 relative à la politique nationale de prévention des infections par le VIH et les IST en direction des patients migrants/étrangers — `CIRC-10545`
+- Circulaire fixant les modalités de recrutement et d'avancement dans le corps des adjoints administratifs des administrations de l'Etat au ministère de l'écologie, du développement et de l'aménagement durables — `CIRC-27958`
+- Circulaire n° 2007-60 du 23 octobre 2007 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-28049`
+- CIRCULAIRE N° 339816/DEF/SGA/DRH-MD/SRHC/GCPC/2/1 relative à l'organisation de l'examen professionnel pour l'accès au grade d'attaché principal d'administration du ministère de la défense au titre de l'année 2007 — `CIRC-6824`
+- CIRCULAIRE N° 9879/DEF/CoFAT/DF/BCF/FI/SO modifiant la circulaire n° 5611/DEF/CoFAT/DF/BCF/FI/SO du 7 juin 2007 relative à l'organisation de l'épreuve d'accès au deuxième niveau en 2008, du brevet supérieur de technicien de l'armée de terre du millésime 2009 — `CIRC-13036`
+- Courrier du 24/10/07 relative au classement du vin au titre de la nomenclature des installation classées — `CIRC-28616`
+- Mise en uvre du programme apicole français (2008-2010) — `CIRC-7936`
+- Pr??retraite pour les agriculteurs en difficult?? — `CIRC-5891`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente- Taux des prêts calamités — `CIRC-16148`
+- Avenant à la circulaire DPMA/SDPM/C2007-9622 du 13 septembre 2007 - Complément à la phase de sauvetage du Plan de Sauvetage et de Restructuration (PSR) du secteur de la pêche pour la région Nord Pas de Calais- Picardie — `CIRC-7625`
+- Circulaire DGT-DGESCO-DGFAR-DGER n° 2007/10 du 25 octobre 2007 relative à l'âge minimum de délivrance de la dérogation, prévue à l'article R 234-22 du code du travail, pour les élèves inscrits en enseignement professionnel ou technologique — `CIRC-2041`
+- Circulaire DGT-DGESCO-DGFAR-DGER n° 2007/10 du 25 octobre 2007 relative à l'âge minimum de délivrance de la dérogation, prévue à l'article R 234-22 du code du travail, pour les élèves inscrits en enseignement professionnel ou technologique — `CIRC-2078`
+- Circulaire interministérielle relative à la mise en oeuvre des expérimentations locales prévues par l'article 142 de la loi du 21 décembre 2006 de finances pour 2007 modifié et la loi du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat - revenu de solidarité active (RSA) — `CIRC-7773`
+- Démultiplication de la formation : inspecteur des services vétérinaires en abattoirs et ateliers de découpe, un métier d'aujourd'hui, un métier de demain — `CIRC-8005`
+- INSTRUCTION DHOS/P1/2007/387 du 25 octobre 2007co mpletant l-instruction DHOS/P1/2007/359 du 28 septembre 2007 relative a l-elaboration des listes electorales en vue des elections des conseils departementaux de l-ordre national des infirmiers — `CIRC-4651`
+- INSTRUCTION N° 896/DEF/EMAT/PRH/DS - N°934/CDNBC/PIL modifiant l'instruction n° 856/DEF/EMAT/PRH/DS - n° 223/DEF/CDNBC/PIL du 6 octobre 2005 relative à la formation individuelle de spécialité des officiers de carrière et sous contrat du domaine de spécialités « défense nucléaire, biologique et chimique » — `CIRC-7267`
+- Importation de tabacs manufacturés par les particuliers — `CIRC-7260`
+- Mise en A?uvre de la conditionnalit?? pour le paiement des aides (aides directes du 1er pilier et aides surfaciques du 2?sme pilier) au titre de l'ann??e 2007 — `CIRC-5861`
+- Mise en uvre de la conditionnalité pour le paiement des aides (aides directes du 1er pilier et aides surfaciques du 2ème pilier) au titre de l'année 2007 — `CIRC-10280`
+- Mise en uvre de la conditionnalité pour le paiement des aides (aides directes du 1er pilier et aides surfaciques du 2ème pilier) au titre de l'année 2007 — `CIRC-11502`
+- Plan Sport Emploi : recensement des emplois en 2006 et prévisions des créations en 2007 — `CIRC-25844`
+- Âge minimum de délivrance de la dérogation, prévue à l'article R 234-22 du code du travail, pour les élèves inscrits en enseignement professionnel ou technologique — `CIRC-23475`
+- Âge minimum de délivrance de la dérogation, prévue à l'article R 234-22 du code du travail, pour les élèves inscrits en enseignement professionnel ou technologique — `CIRC-9421`
+- CIRCULAIRE DHOS/O4/2007/389 du 29 octobre 2007 re lative aux activites interventionnelles par voie endovasculaire en neuroradiologie — `CIRC-14490`
+- CIRCULAIRE DHOS/O4/2007/390 du 29 octobre 2007 relative aux activites de soins de neurochirurgie — `CIRC-16288`
+- CIRCULAIRE DHOS/O4/2007/391 du 29 octobre 2007 relative aux activites de soins de traitement des grands brules — `CIRC-6366`
+- CIRCULAIRE N° 10066/DEF/CoFAT/DF/B/COORD/SYNT relative à la délivrance des titres professionnels inscrits au répertoire national des certifications professionnelles et à leur correspondance avec les diplômes militaires — `CIRC-9149`
+- Circulaire NOR:IMID0700008C du 29 octobre 2007 relative aux règles applicables à l'exercice d'une profession commerciale, industrielle ou artisanale par les étrangers relevant des dispositions du 2° de l'article L. 313-10 du CESEDA et de l'article L. 122-1 du code de commerce — `CIRC-29375`
+- Circulaire n° 2007-59 du 29 octobre 2007 relative à larevalorisation annuelle de la participation pour non-réalisation d’aires de stationnement (texte non paru au Journal officiel) — `CIRC-27594`
+- Contrôle des conditions de paiement des pensions — `CIRC-15364`
+- Mise en ligne du guide hygiène et sécurité en Sciences et Techniques des Agroéquipements — `CIRC-21291`
+- Circulaire du 30 octobre 2007 relative à la réforme de l’instruction des demandes d’aide juridictionnelle et des voies de recours à l’encontre des décisions rendues par les bureaux d’aide juridictionnelle — `CIRC-2257`
+- Circulaire sur la convention type SPE-MDPH — `CIRC-2815`
+- Clôture des paiements des dossiers FEOGA financés au titre de la programmation 1994-1999 dans le cadre de l'amélioration des conditions de transformation et de commercialisation des produits agricoles — `CIRC-21599`
+- Pr??sentation des mesures mises en A?uvre pour renforcer la r??activit?? du processus d'actualisation et de r??novation des r??f??rentiels de dipl?Zme relevant du minist?sre de l'agriculture et de la p??che — `CIRC-3486`
+- Application de la loi n° 93-122 du 29 janvier 1993 modifiée relative à la prévention de la corruption et à la transparence de la vie économique et des procédures publiques, du décret n° 2007-611 du 26 avril 2007 relatif à l'exercice d'activités privées par des fonctionnaires ou agents non titulaires ayant cessé temporairement ou définitivement leurs fonctions et à la commission de déontologie et du chapitre II du décret n° 2007-648 du 2 mai 2007 relatif au cumul d'activités des fonctionnaires, des agents non titulaires de droit public et des ouvriers des établissements industriels de l'Etat — `CIRC-26227`
+- INSTRUCTION DHOS/P3/2007/394 du 31 octobre 2007 completant la circulaire DHOS/P3/2007/350 du 20 septembre 2007 relative a l-application des decrets pris en application de l-accord inter fonction publique du 25 janvier 2006 et du protocole d-accord du 19 octobre 2006 relatif a la fonction publique hospitaliere — `CIRC-10941`
+- Indemnité compensatrice de jours de repos travaillés — `CIRC-18264`
+- Recouvrement de l'impôt direct — `CIRC-12569`
+- Réalisation de reportages sur la justice des mineurs — `CIRC-2332`
+- CIRCULAIRE DHOS/OPRC/SDE/2007/397 du 5 novembre 2007 relative au programme de recherche en qualite hospitaliere pour 2008 — `CIRC-8589`
+- CIRCULAIRE N°DSS/3A/2007/396 du 5 novembre 2007 relative à l’application du dispositif de retraite anticipée longue carrière aux pensions prenant effet à compter du 1er janvier 2008 — `CIRC-9082`
+- Réglementation des capsules représentatives de droits (CRD). Conditions de fabrication et d'utilisation — `CIRC-14854`
+- circ 07 067 du 5 novembre 2007 relative à l'instruction pour l'EPSF Modification et réparation des wagons citernes MD — `CIRC-29532`
+- Circulaire du 06/11/07 relative aux établissements classés ",Seveso seuil haut",, à la création des CLIC et à la composition du collège salariés — `CIRC-28673`
+- Circulaire du 06/11/07 relative à l’arrêté du 06 novembre 2007 relatif à la prévention des risques présentés par les dépôts et ateliers utilisant des peroxydes organiques — `CIRC-28420`
+- Note n° 7-0910 SG/SDP2 du 6 novembre 2007 relative à la mise en œuvre des dispositions relatives au temps partiel thérapeutique — `CIRC-27840`
+- modifiant la circulaire N°DGAS/2A/2007/112 du 22 MARS 2007 relative au développement de la bientraitance et au renforcement de la politique de lutte contre la maltraitance — `CIRC-31848`
+- CIRCULAIRE N° 17620/DEF/DCSSA/RH/PF modifiant la circulaire n° 14914/DEF/DCSSA/RH/PF du 17 septembre 2007 relative à l'admission au centre préparant au diplôme d'état d'infirmier de l'école du personnel paramédical des armées de Toulon en 2008, dans le cadre de la promotion et de la réorientation professionnelle — `CIRC-13933`
+- CIRCULAIRE N° 17625/DEF/DCSSA/RH/PF portant abrogation de textes — `CIRC-18008`
+- Champ d’application du décret n° 2007-1430 du 4 octobre 2007 portant application de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, fixant les éléments de rémunérations versés aux agents publics au titre des heures supplémentaires réalisées, et le taux de réduction des cotisations salariales de sécurité sociale — `CIRC-26296`
+- Courrier BSEI n° 07-289 du 07/11/07 relatif au remplacement de l'épreuve hydraulique de la requalification périodique par un essai de mise sous pression de gaz avec suivi de l'émission acoustique — `CIRC-28353`
+- Dotation générale de décentralisation ports maritimes de pêche et de commerce - Exercice 2007 — `CIRC-16800`
+- Note de modification de la circulaire DPEI/SSAI/C2002-4029 du 3 mai 2002, de l'Office national interprofessionnel des viandes, de l'??levage et de l'aviculture (OFIVAL) aux investissements collectifs pour la mise en march?? des animaux des esp?sces bovine et — `CIRC-4883`
+- Dotation globale d'équipement (DGE) des communes - exercice 2008 — `CIRC-14287`
+- Fonds d'allégement des charges en faveur des éleveurs bovins et ovins touchés par les conséquences des cas de fièvre catarrhale ovine (FCO) de sérotype 8 pour l'année 2007 — `CIRC-17789`
+- CIRCULAIRE N° 0-66348-2007/DEF/DCCM/ADM/UNITES modifiant la circulaire n° 101/DEF/DCCM/ADM/UNITES du 6 janvier 2005 relative aux indicateurs de pilotage du contrôle externe des formations et organismes de la marine relevant des autorités de commandement — `CIRC-19874`
+- Circulaire du 12 novembre 2007 relative au Fonds d'amortissement des charges d'électrification (FACE) et circulaire de 2002 relative à la participation du Fonds d'amortissement des charges d'électrification (FACE) au financement d'opérations de production décentralisée — `CIRC-26596`
+- Procédure d'examen des plans de restructuration du Plan de Sauvetage et de Restructuration (PSR) et modification de la circulaire DPMA/SDPM/C2007-9617 du 27 août 2007 — `CIRC-19412`
+- Formation des agents des directions départementales de l'agriculture et de la forêt (DDAF), des directions de l'agriculture et de la forêt (DAF) et des directions départementales de l'équipement et de l'agriculture (DDEA) récemment chargés de la gestion d — `CIRC-13695`
+- Information des élèves par les établissements scolaires — `CIRC-425`
+- Mise à jour du Règlement des archives spécifiques aux juridictions dépendant des cours d'appel de Colmar et de Metz (AD 91-4 du 10 juillet 1991) — `CIRC-292`
+- R??sultats des ??lections des repr??sentants du personnel ? la commission administrative paritaire des secr??taires administratifs et des assistants de service social du minist?sre de l'agriculture et de la p??che — `CIRC-4608`
+- CIRCULAIRE N° 0-73984-2007/DEF/DPMM/SICM/OFF relative aux concours d'admission en première année à l'école navale ouverts au personnel militaire, en 2009. Programme de français — `CIRC-7597`
+- Lettre circulaire du 14 novembre 2007 relative au plan daction durgence contre les « marchands de sommeil » — `CIRC-19057`
+- CIRCULAIRE N° 312135/DEF/SGA/DRH-MD/SRHC/RSSF/3 relative à l'indemnisation au titre du chômage des ouvriers de l'État involontairement privés d'emploi — `CIRC-11022`
+- FMDI - Répartition du fonds de mobilisation départementale pour l'insertion — `CIRC-11900`
+- INSTRUCTION N° 424107/DEF/SGA/DRH-MD - N° 34463/DEF/DGA/DRH modifiant l'instruction n° 1014/DEF/SGA - N° 163918/DEF/DGA du 20 juillet 2005 relative à l'organisation de l'action sociale à la délégation générale pour l'armement — `CIRC-11057`
+- Plan de modernisation des bâtiments d'élevage pour les filières bovine, ovine et caprine (PMBE) et aide à la mécanisation en zone de montagne — `CIRC-7167`
+- Plan de modernisation des bâtiments d'élevage pour les filières bovine, ovine et caprine (PMBE) et aide à la mécanisation en zone de montagne — `CIRC-7811`
+- Circulaire relative à la modification de l’organisation des circuits et acteurs des dépenses d’affiliations rétroactives des titulaires sans droits au sein du programme 741 "pensions civiles et militaires de retraite et allocations temporaires d’invalidité" ("PCMR et ATI") du compte d’affectation spéciale "pensions" (CAS Pensions) — `CIRC-2398`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/RI2/DHOS/DGT/DSS/2008/91 du 13 mars 2008 relative aux recommandations de prise en charge des personnes exposées à un risque de transmission du virus de l'immunodéficience humaine (VIH) — `CIRC-19344`
+- Décision n° 2007/747/CE du 19/11/07 concernant la reconnaissance des procédures de certification conformément à l’article 9 du règlement (CE) n° 761/2001 du Parlement européen et du Conseil permettant la participation volontaire des organisations à un système communautaire de management environnemental et d’audit (EMAS) et abrogeant la décision 97/264/CE — `CIRC-28532`
+- INSTRUCTION N° 6969/DEF/DCSEA/SDP relative à lorganisation du conseil technique « essences » exercée par le service des essences des armées, au profit des armées, de la gendarmerie, des directions et des services interarmées — `CIRC-19393`
+- Liste des établissements de crédit habilités à distribuer des prêts bonifiés à l'agriculture jusqu'en 2013 — `CIRC-13119`
+- Modification de la circulaire DGPEI / SPM / SDCPV / C 2006-4079 du 24 novembre 2006 - POSEI - aide forfaitaire d'adaptation de l'industrie sucrière des départements d'outre-mer à la réforme de l'organisation commune des marchés du sucre — `CIRC-12262`
+- Subvention en ligne — `CIRC-3162`
+- Dispositif d'aide au sauvetage et à la restructuration des entreprises du secteur veau de boucherie affectées par la hausse des coûts de production et le déséquilibre entre l'offre et la demande — `CIRC-13536`
+- Dispositif d'aide pour compenser les pertes des opérateurs du secteur veau de boucherie affectés par la hausse des coûts de production et le déséquilibre entre l'offre et la demande — `CIRC-20861`
+- Mise en conformité des statuts des associations foncières pastorales — `CIRC-9072`
+- POSEI : Mesures en faveur de la diversification des productions végétales, filières plantes aromatiques, à parfum et médicinales, action B2 du chapitre V du programme : actions en faveur des filières plantes aromatiques, à parfum et médicinales — `CIRC-6877`
+- CIRCULAIRE N° 160018/DEF/PMAT/GDA/RH/S/OFF relative à l'attribution du diplôme de qualification supérieure en 2008 — `CIRC-5300`
+- Circulaire DGS/SD7A/414 du 21 novembre 2007 relative à la prise en compte de la surveillance réalisée par le responsable de la production ou de la distribution d'eau dans le cadre du contrôle sanitaire des eaux destinées à la consommation humaine — `CIRC-8787`
+- Complément à phase de sauvetage du Plan de Sauvetage et de Restructuration (PSR) du secteur de la pêche pour les navires touchés par la fermeture de la pêche de l'anchois dans la sous zone CIEM VIII pour l'année 2007 — `CIRC-21451`
+- Gestion contractuelle des sites Natura 2000 en application des articles R414-8 à 18 du code de l'environnement — `CIRC-23831`
+- INSTRUCTION NA? 0-69801-2007/DEF/DPMM/SICM/OFF modifiant l'instruction nA? 497/DEF/DPMM/SICM/ENG du 30 mai 2001 relative au recrutement d'??l?sves officiers pilotes de l'a??ronautique navale destin??s ? servir en qualit?? d'officiers sous contrat de la sp??cialit?? pilote de l'a??ronautique navale — `CIRC-5587`
+- INSTRUCTION N° 850/DEF/EMAT/B/ORG/ORG/1/314 modifiant linstruction n° 370/DEF/EMAT/OE/ORG/1/314 du 25 mars 2004 relative à l'organisation des sports équestres dans l'armée de terre — `CIRC-15211`
+- Indemnité compensatrice de jours de repos travaillés — `CIRC-7995`
+- Liste des électeurs des membres élus de la commission de discipline des agents de direction et des agents comptables des organismes de mutualité sociale agricole — `CIRC-14829`
+- Mise en uvre du Programme Opérationnel FEP 2007-2013 - mesure 23 - aide publique à l'arrêt définitif des activités de pêche des navires pratiquant la pêche de l'anchois en zone CIEM VIII - — `CIRC-20058`
+- Mise en uvre du Programme Opérationnel FEP 2007-2013 - mesure 23 - aide publique à l'arrêt définitif des activités de pêche des navires thonailleurs - — `CIRC-10456`
+- Mise en uvre du Programme Opérationnel FEP 2007-2013 - mesure de l'article 23 - aide publique à l'arrêt définitif des activités de pêche — `CIRC-11504`
+- circulaire interministérielle proposant une méthodologie de gestion des enveloppes de crédits limitatifs dans les établissemebnst et services sociaux et médico-sociaux relevant d el'article R. 314-1 du code de l'action sociale et des familles et visant à prévenir les contentieux dela tarification — `CIRC-147`
+- circulaire interministérielle proposant une méthodologie de gestion des enveloppes de crédits limitatifs dans les établissemebnst et services sociaux et médico-sociaux relevant d el'article R. 314-1 du code de l'action sociale et des familles et visant à prévenir les contentieux dela tarification — `CIRC-148`
+- INSTRUCTION DHOS/P1/2007/417 du 22 novembre 2007 modifiant l-instruction DHOS/P1/2007/359 du 28 septembre 2007 relative a l-elaboration des listes electorales en vue des elections des conseils departementaux de l-ordre national des infirmiers — `CIRC-4042`
+- Infocentre des établissements publics nationaux - Clôture des comptes 2007 — `CIRC-14016`
+- Options du diplôme d'accompagnateur en moyenne montagne (AMM) — `CIRC-25845`
+- 13ème semaine de la langue française (14-24 mars 2008) — `CIRC-18481`
+- CIRCULAIRE NA?DSS/DACI/2007/418 du 23 novembre 2007 relative au b??n??fice de la couverture maladie universelle de base (CMU) et de la couverture maladie universelle compl??mentaire (CMUc) des ressortissants de la??Union Europ??enne, de la??Espace ??conomique europ??en et de la Suisse r??sidant ou souhaitant r??sider en France en tant qua??inactifs, ??tudiants ou demandeurs da??emploi — `CIRC-4279`
+- Mise en oeuvre de la nouvelle réglementation relative aux permis plaisance, aux demandes d'agrément, et aux autorisations d'enseigner, avant le 1er janvier 2008 — `CIRC-26738`
+- Circulaire du 26 novembre 2007 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-28063`
+- Dispositions générales applicables aux agents non titulaires de l’État. Modifications du décret du 17 janvier 1986 introduites par le décret du 12 mars 2007 — `CIRC-26531`
+- Décision BSEI N° 07-317 du 26/11/07 relative à la reconnaissance de normes et cahiers des charges pour l'exploitation sans surveillance permanente de certains générateurs de vapeur ou d'eau surchauffée — `CIRC-28859`
+- Décision BSEI n° 07-317 du 26/11/07 relative à la reconnaissance de normes et cahiers des charges pour l’exploitation sans surveillance permanente de certains générateurs de vapeur ou d’eau surchauffée — `CIRC-28198`
+- Traitement des demandes de paiement pour les dossiers de la transition RDR1- RDR2 relevant de la mesure g du PDRN (amélioration des conditions de transformation et de commercialisation des produits agricoles) — `CIRC-20087`
+- CIRCULAIRE NA? 0-76087-2007/DEF/DCCM/SD/LOG/HCP relative ? la proc??dure de l'??change standard assoupli — `CIRC-5189`
+- Décision BSEI n° 07-322 du 27/11/07 relative au contrôle périodique des réservoirs en matériau composite d'emmagasinage de gaz naturel destinés au fonctionnement des véhicules de transport en commun de personnes — `CIRC-28518`
+- Indemnité compensatrice de jours de repos travaillés (ICJRT) — `CIRC-21521`
+- Nouveau dispositif des procurations de ladministration des douanes — `CIRC-11945`
+- Questions-Réponses DGT du 17 novembre 2007 relative à la mise en oeuvre des allégements de cotisations sociales sur les heures supplémentaires (Loi n° 2007-1223 du 23 août 2007 en faveur du travail, l'emploi et du du pouvoir d'achat) — `CIRC-2990`
+- Soutien aux exploitations viticoles en situation financière difficile pour l'année 2007 — `CIRC-20106`
+- Attribution de postes FONJEP CRIB — `CIRC-9595`
+- CIRCULAIRE N° 0-76279-2007/DEF/EMM/LOGGEN relative à l'allocation en effets spéciaux destinés à l'équipement du personnel marin pompier branche sécurité, prévention et interventions terrestres — `CIRC-5481`
+- CIRCULAIRE N° 1576/DEF/DCSSA/BF/GFSP modifiant la circulaire n° 601/DEF/DCSSA/AAF/GF du 14 février 2000 relative aux frais de représentation et de réception faites dans le cadre du service par des autorités du service de santé des armées organiquement subordonnées à la direction centrale du service de santé des armées — `CIRC-16819`
+- Circulaire relative à la retraite anticipée des fonctionnaires de l’État handicapés. Majoration de pension — `CIRC-2366`
+- Dispositif interministériel de suivi des avis émis par la Commission nationale consultative des droits de l'homme — `CIRC-25593`
+- Fonds d'all??gement des charges en faveur des ??leveurs d'ovins allaitants touch??s par les cons??quences de la crise ??conomique affectant ce secteur de production — `CIRC-5218`
+- Fonds d'allégement des charges en faveur des éleveurs de veaux de boucherie touchés par les conséquences de la crise économique affectant ce secteur de production - Circulaire modificative — `CIRC-19376`
+- Fonds d'allégement des charges en faveur des éleveurs de veaux de boucherie touchés par les conséquences de la crise économique affectant ce secteur de production et n'ayant plus ou peu de veaux dans leurs ateliers — `CIRC-15924`
+- Mise en uvre de la réglementation relative à la fiche d'exposition aux agents chimiques dangereux et CMR et à la liste des travailleurs exposés aux agents chimiques dangereux et CMR — `CIRC-19065`
+- Programmation FEADER 2007-2013, instructions pour la gestion opérationnelle de Leader 2007-2013 — `CIRC-14818`
+- CIRCULAIRE N° 0-76514-2007/DEF/DCCM/LOG/AF relative à la gestion des portraits du Président de la République — `CIRC-14320`
+- CIRCULAIRE N° 0-78448-2007/DEF/DPMM/SICM/OFF modifiant la circulaire n° 0-47689-2007/DEF/DPMM/SICM/OFF du 7 août 2007 relative aux concours d'admission sur titres en deuxième année de l'école navale et de recrutement sur titres dans le corps des officiers de marine, en 2008 — `CIRC-10840`
+- CIRCULAIRE N° 7283/DEF/DCSEA/CGP relative aux coûts des formations dispensées par la base pétrolière interarmées du service des essences des armées — `CIRC-12590`
+- Circulaire DGT n°2007/11 du 30 novembre 2007 relative à la loi n°2007-1224 du 21 août 2007 sur le dialogue social et la continuité du service public dans les transports terrestres réguliers de voyageurs — `CIRC-2152`
+- Circulaire du 30/11/07 relative à la mise en œuvre de l'’ — `CIRC-28439`
+- Circulaire interministérielle n° 2007-53 DGUHC du 30 novembre 2007 relative à l’accessibilité des établissements recevant du public, des installations ouvertes au public et des bâtiments d’habitation (texte non paru au Journal officiel) — `CIRC-27607`
+- Formation d??livr??e pour l'exploitation d'un d??bit de boissons. Application des dispositions de la loi nA?2006-396 du 31 mars 2006 ins??rant un article L.3332-1 dans le code de la sant?? publique et du d??cret nA?2007-911 du 15 mai 2007 pris pour son application — `CIRC-4215`
+- INSTRUCTION N° 18112/DEF/EMAT/ES/BPMR relative à la protection contre lincendie dans larmée de terre — `CIRC-13562`
+- INSTRUCTION N°DGOS/PF2/DGS/PP/484 du 30 novembre 2011 relative à l’identification pour rappel et suivi des patientes porteuses de prothèses mammaires de la société Poly Implant Prothèse (PIP) — `CIRC-34415`
+- Lettre ministérielle du 30 novembre 2007 relative à l'allocation journalière de présence parentale et au congé de présence parentale — `CIRC-13235`
+- Brevet Informatique et Internet : Expérimentation du B2i. - adultes — `CIRC-1283`
+- CIRCULAIRE NA? 160019/DEF/PMAT/GDA/RH/S/OFF relative au recrutement de sous-officiers au titre de l'ann??e 2010, dans la sp??cialit?? A\< conducteur de travaux A\> du domaine A\< techniques des op??rations d'infrastructure A\> — `CIRC-4399`
+- INSTRUCTION DHOS/P1/2007/425 du 3 decembre 2007 relative aux elections des conseils departementaux de l-ordre des infirmiers — `CIRC-14438`
+- Mise en place d'un dispositif de soutien psychologique en faveur des agents du ministère de l'agriculture et de la pêche victimes d'une agression, d'une incivilité ou d'un événement traumatisant dans l'exercice de leurs fonctions — `CIRC-17241`
+- Traitement national des oppositions au transfert du certificat d'immatriculation — `CIRC-21456`
+- CIRCULAIRE N° 0-78004-2007/DEF/DPMM/SICM/OFF relative aux épreuves écrites des concours d'admission à l'école militaire de la flotte en 2008 — `CIRC-11200`
+- CIRCULAIRE N°DGS/DUS/DP2/2007/427 du 4 décembre 2007 relative à l’évaluation de la — `CIRC-2987`
+- Instruction budgétaire et comptable applicable aux offices publics de l'habitat soumis aux règles de la Comptabilité publique — `CIRC-11524`
+- Lettre circulaire du 4 décembre 2007 relative à la mise en oeuvre du plan d'action d'urgence contre les "marchands de sommeil" — `CIRC-21043`
+- Aide de minimis compensant partiellement la perte de marge brute subie par les éleveurs d'ovins allaitants touchés par la crise — `CIRC-14456`
+- INSTRUCTION N° 164655/DEF/GEND/RH/RF/FORM modifiant linstruction n° 21700/DEF/GEND/RH/RF/FORM du 3 août 2004 relative à la formation du deuxième degré des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale - spécialités « administration et gestion du personnel » et « gestion logistique et financière » — `CIRC-9655`
+- INSTRUCTION N° 892/DEF/EMAT/PS/BORG/ORG.2/321 relative à lorganisation du centre interarmées de coordination de la logistique des opérations — `CIRC-14040`
+- Lettre ministérielle du 5 décembre 2007 relative aux modalités d'application du dispositif de volontariat associatif — `CIRC-13228`
+- Mise en uvre financière de la circulaire DPMA/SDPM/C2007-9626 du 12 novembre 2007 (définissant la procédure d'examen des plans de restructuration du Plan de Sauvetage et de Restructuration (PSR) et modification de la circulaire DPMA/SDPM/C2007-9616 du 27 août 2007) — `CIRC-14904`
+- CIRCULAIRE DHOS/P2/2007/429 du 6 decembre 2007 fixant le cout horaire moyen dans la fonction publique hospitaliere servant de base au calcul de la compensation financiere dans le cadre de la mise en oeuvre de la mutualisation des credits d-heures syndicales — `CIRC-4219`
+- CIRCULAIRE N° 7357/DEF/DCSEA/SDA/2/RFR/511-41 relative au concours sur titres pour le recrutement dans le corps des ingénieurs militaires des essences du service des essences des armées au titre de l'année 2008 — `CIRC-7397`
+- CIRCULAIRE N° 7358/DEF/DCSEA/SDA/2/RFR/511-41 relative au concours sur épreuves pour le recrutement dans le corps des ingénieurs militaires des essences du service des essences des armées au titre de l'année 2008 — `CIRC-21165`
+- Circulaire DGT n° 2007/15 du 6 décembre 2007 relative à l'arrêt temporaire d'activité mentionné au II de l'article L. 231-12 du code du travail — `CIRC-2044`
+- Circulaire du 6 décembre 2007 relative à la production opérationnelle de la vigilance crues — `CIRC-27505`
+- Guide de procédure en cas d'accident sur le lieu de travail — `CIRC-21616`
+- Guide de procédure en cas d'accident sur le lieu de travail — `CIRC-8726`
+- INSTRUCTION N° 897/DEF/EMAT/PS/BORG/ORG1/316 relative au commandement organique terre de l'outre-mer et de l'étranger — `CIRC-12650`
+- Procédure d'alerte fièvre aphteuse — `CIRC-17652`
+- CIRCULAIRE N°DGS/2007/430 du 7 décembre 2007 relative au programme régional d'accès à la prévention et aux soins des personnes les plus démunies (PRAPS) — `CIRC-17072`
+- Circulaire du 10 décembre 2007 relative à l'obligation de détention de l'attestation scolaire de sécurité routière de second niveau (ASSR 2) ou de l'attestation de sécurité routière (ASR) — `CIRC-26919`
+- Circulaire du 10 décembre 2007 relative à l’actualisation annuelle des valeurs de base pour le calcul de la taxe locale d’équipement, des taxes assimilées et de la redevance d’archéologie préventive (texte non paru au Journal officiel) — `CIRC-27134`
+- INSTRUCTION DHOS/P3/2007/435 du 10 decembre 2007 completant la circulaire DHOS/P3/2007/350 du 20 septembre 2007 relative a l-application de l-accord inter fonction publique du 25 janvier 2006 et du protocole d'accord du 19 octobre 2006 relatif a la fonction publique hospitaliere — `CIRC-17440`
+- INSTRUCTION NA? 0-76224-2007/DEF/DPMM/2/ASC modifiant l'instruction nA? 22/DEF/DPMM/2/ASC du 9 juillet 2007 relative au brevet sup??rieur adapt?? — `CIRC-5223`
+- La coopération décentralisée — `CIRC-13004`
+- TIR – Liste des marchandises exclues au 1er janvier 2008 — `CIRC-18776`
+- CIRCULAIRE N° 160020/DEF/PMAT/GD/RH/OFF modifiant la circulaire n° 160005/DEF/PMAT/EG/OFF du 19 mars 2007 relative aux places offertes pour les concours de l'enseignement militaire supérieur en 2007-2008 — `CIRC-9468`
+- PMBE - Note méthodologique de l'appel à candidature — `CIRC-17799`
+- Politique de diffusion des données/1 - données attachées aux surfaces objet des aides du 1er pilier (dont le Registre Parcellaire Graphique) — `CIRC-20507`
+- Aide d'urgence en faveur des organisations actives dans la transformation et/ou la commercialisation des produits agricoles consécutivement aux dégâts causés par le cyclone DEAN — `CIRC-14966`
+- CIRCULAIRE DHOS/F2/2007/438 du 12 decembre 2007 relative a la procedure de validation des projets au plan Hopital 2012 — `CIRC-9748`
+- CIRCULAIRE N° 0-79669-2007/DEF/DPMM/SICM/OFF modifiant la circulaire n° 0-47689-2007DEF/DPMM/SICM/OFF du 7 août 2007 relative aux concours d'admission sur titres en deuxième année de l'école navale et de recrutement sur titres dans le corps des officiers de marine, en 2008 — `CIRC-9141`
+- Mise en uvre du chèque emploi service universel préfinancé, garde d'enfant de trois à six ans — `CIRC-7744`
+- Préparations naturelles mises sur le marché en tant que produit phytopharmaceutique ou matière fertilisante — `CIRC-2593`
+- R??sultats des ??lections des repr??sentants du personnel ? la commission administrative paritaire des adjoints techniques de formation et de recherche du minist?sre de l'agriculture et de la p??che — `CIRC-3769`
+- Suspension de l'étude virologique (PCR première intention) au sein des élevages de palmipèdes — `CIRC-19612`
+- Baccalauréat technologique, série STG : aménagement de l’épreuve d’histoire-géographie pour certains candidats présentant un handicap — `CIRC-2132`
+- Baccalauréats général et technologique : définition de l’épreuve facultative de langue des signes française (LSF) — `CIRC-2130`
+- Circulaire du 13 décembre 2007 situation des examens du permis de conduire — `CIRC-26979`
+- Conservation des dossiers de contentieux fiscal papier après leur numérisation — `CIRC-294`
+- Instruction relative au contrôle interne comptable au ministère de la défense — `CIRC-25552`
+- Recouvrement des sommes dues au titre des contrats d'assurance sur la vie en déshérence — `CIRC-6696`
+- Recouvrement des taxes d'urbanisme — `CIRC-9959`
+- Circulaire NOR : IMIK0700010C du 14 décembre 2007 relative au droit au séjour en France des étrangers ayant conclu un pacte civil de solidarité (PACS) — `CIRC-29276`
+- Circulaire SDFE/RHAG n° 2007-442 du 14 décembre 2007 relative à la répartition régionale des crédits du programme 137 (égalité entre les hommes et les femmes) délégués au titre de l'exercice 2008 — `CIRC-189`
+- Circulaire interministerielle aux préfets du 14 décembre 2007 "Plan d’action en faveur de la mise en oeuvre des mesures prévues par la loi du 11 février 2005 en matière d’accessibilité" — `CIRC-27319`
+- CIRCULAIRE N°DSS/DGAS/2B/2007/443 du 17 décembre 2007 relative à la revalorisation des prestations familiales servies dans les départements d’outre-mer au 1er janvier 2008 — `CIRC-11719`
+- CIRCULAIRE N°DSS/DGAS/2B/2007/444 du 17 décembre 2007 relative à la revalorisation des prestations familiales en métropole au 1er janvier 2008 — `CIRC-6840`
+- Circulaire de la DAGE 2007-18/B du 17 décembre 2007 relative aux missions des coordonnateurs régionaux en travail social — `CIRC-3268`
+- Circulaire du 17 décembre 2007, additif à la circulaire du 8 décembre 2006 relative à la mise en conformité de la collecte et du traitement des eaux usées — `CIRC-27472`
+- Budgets des organismes de Mutualité Sociale Agricole pour 2008 et 2009 — `CIRC-19944`
+- CIRCULAIRE N° 0-82092-2007/DEF/DCCM/PERS/MIL relative au recrutement au choix d'un officier du corps technique et administratif de la marine en 2008 — `CIRC-13955`
+- CIRCULAIRE N°DSS/2007/446 du 18 décembre 2007 relative à relative au congé de soutien familial — `CIRC-12052`
+- Circulaire DGT n° 2007/18 du 18 décembre 2007 relative à la continuité de l'activité des entreprises et aux conditions de travail et d'emploi des salariés du secteur privé en cas de pandémie grippale — `CIRC-2047`
+- Condition d'échanges d'animaux vivants en provenance du Royaume Uni — `CIRC-9770`
+- R??sultats des ??lections des repr??sentants du personnel ? la commission consultative paritaire des emplois de direction des ??tablissements publics locaux d'enseignement et de formation professionnelle agricoles (EPLEFPA) — `CIRC-5428`
+- Réforme de la dotation régionale d'équipement scolaire et de la dotation départementale d'équipement des collèges en projet de loi de finances 2008 — `CIRC-21257`
+- Application du décret 2007-1470 du 15 octobre 2007 relatif à la formation professionnelle tout au long de la vie des fonctionnaires de l’Etat — `CIRC-26300`
+- Avenant n 4 à la circulaire DPEI/SDCPV/C2005-4071 du 20 décembre 2005, relative à la mise en uvre par l'Oniflhor d'un programme relatif au financement de certaines dépenses de rénovation du verger — `CIRC-8020`
+- CIRCULAIRE N°DGS/DUS/DAGPB/2007/447 du 19 décembre 2007 relative, d une part, à l arrêt de la délivrance et à la caducité des certificats de dératisation et d exemption de dératisation des navires et, d autre part, à l organisation de la délivrance des nouveaux certificats de contrôle sanitaire ou dexemption de contrôle sanitaire des navires, en application du règlement sanitaire international (2005) de l OMS — `CIRC-13353`
+- Circulaire DGS-DUS/DAGPB/2007/ 447 du 19 décembre 2007 relative d'une part, à l'arrêt de la délivrance et à la caducité des certificats de dératisation et d'exemption de dératisation des navires, et d'autre part, à l'organisation de la délivrance des nouveaux certificats de contrôle sanitaire ou d'exemption de contrôle sanitaire des navires, en application du réglement sanitaire international (2005) de l'OMS — `CIRC-6580`
+- Delta signature électronique version 16/12/2007 — `CIRC-13858`
+- Formalit??s et modalit??s doctroi du statut dop??rateur ??conomique agr???? (OEA) — `CIRC-4300`
+- INSTRUCTION N° 0-79093-2007/DEF/DPMM/FORM modifiant l'instruction n° 10/DEF/DPMM/FORM du 7 février 2005 relative à l'organisation générale de la formation dans les écoles dépendant de la direction du personnel militaire de la marine — `CIRC-6423`
+- Mesures adoptées par la CICTA en novembre 2006 — `CIRC-13878`
+- Mise en uvre du dispositif — `CIRC-11069`
+- CIRCULAIRE N° 24693/DEF/DCMAT/SDA/AAC/CB relative à la valorisation des immobilisations corporelles et des stocks gérés par le service du matériel de l'armée de terre — `CIRC-14349`
+- Circulaire du 20 décembre 2007 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-28112`
+- Circulaire interministérielle DGT-DPM n° 2007/19 du 20 décembre 2007 relative à l'application des articles L.763-1 (L.7123-1) et suivants du code du travail relatifs à l'emploi des mannequins et aux agences de mannequins — `CIRC-2732`
+- Circulaire relative au d??roulement des op??rations ??lectorales lors des ??lections au suffrage universel direct — `CIRC-3785`
+- Commission départementale de la sécurité des transports de fonds — `CIRC-8121`
+- INSTRUCTION N° 1496/DEF/EMA/ORH/OR modifiant linstruction n° 1192/DEF/EMA/OL/2 du 29 mai 2001 relative à lorganisation générale et au soutien des organismes extérieurs de la direction du service national outre-mer — `CIRC-20823`
+- Modalités de mise en oeuvre de la réduction de cotisations salariales de sécurité sociale prévue à l’article 3 du décret n° 2007-1430 du 4 octobre 2007 portant application aux agents publics de l’article 1er de la loi n° 2007-1223 du 2l août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Dispositions applicables à l’ensemble des personnels de l’Etat — `CIRC-26537`
+- Répartition du Fonds de solidarité entre les communes de la région d'Ile de France (FSRIF) au titre de l'exercice 2008. Recensement des dépenses réelles de fonctionnement — `CIRC-19734`
+- CIRCULAIRE DHOS/OPRC/2007/449 du 21 decembre 2007 relative au programme de soutien aux techniques innovantes couteuses hors champ du cancer pour 2008 — `CIRC-19652`
+- Création et expérimentation du certificat informatique et internet (C2i.) niveau 2 « métiers de l'ingénieur » — `CIRC-1003`
+- INSTRUCTION NA? 1863/DEF/DCCAT/AG/DC/ALIM relative ? la prise en charge par lA???tat de lA?alimentation du personnel militaire de lA?arm??e de terre — `CIRC-4065`
+- INSTRUCTION N° 1173/DEF/CAB/SDBC/DECO/C1 modifiant l'instruction n° 35900/DEF/CAB/SDBC/DECO du 27 septembre 1995 relative à l'attribution de la croix du combattant volontaire avec barrettes « guerre 1939-1945 », « Indochine », « Corée », « Afrique du Nord » et « missions extérieures » — `CIRC-7972`
+- Modalités de mise en œuvre de la réduction de cotisations salariales de sécurité sociale prévue à l'article 3 du décret n°2007-1430 du 4 octobre 2007 portant application de la loi n°2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat - Dispositions applicables à l'ensemble des personnels de l'Etat — `CIRC-2284`
+- Modalités de mise en œuvre de la réduction de cotisations salariales de sécurité sociale prévue à l'article 3 du décret n°2007-1430 du 4 octobre 2007 portant application de la loi n°2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat - Dispositions applicables à l'ensemble des personnels de la fonction publique hospitalière — `CIRC-2280`
+- Modalités de mise en œuvre de la réduction de cotisations salariales de sécurité sociale prévue à l'article 3 du décret n°2007-1430 du 4 octobre 2007 portant application de la loi n°2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat - Dispositions applicables à l'ensemble des personnels des collectivités territoriales — `CIRC-2282`
+- Note n° 2006-15 du 22 décembre 2006 relative aux montants des subventions d’assistance à maîtrise d’ouvrage à compter du 1er janvier 2007 (texte non paru au Journal officiel) — `CIRC-27283`
+- Circulaire BRTICP/2007-392/CD du 24/12/07 relative à l' exclusion de certains phénomènes dangereux concernant les véhicules- citernes et wagons-citernes transportant des substances toxiques non-inflammables — `CIRC-28300`
+- Clôture des comptes de l'exercice comptable 2007 des organismes de mutualité sociale agricole (MSA) — `CIRC-20774`
+- Conditions de décentralisation des personnels en charge de l'aménagement foncier — `CIRC-8942`
+- Fièvre Catarrhale Ovine - Certification des ruminants aux échanges intra communautaires — `CIRC-21800`
+- Formation des agents des directions d??partementales de l'agriculture et de la for??t (DDAF), directions de l'agriculture et de la for??t (DAF), et des directions d??partementales de l'??quipement et de l'agriculture (DDEA) r??cemment charg??s de la gestion de l — `CIRC-4080`
+- Formation des agents des directions départementales de l'agriculture et de la forêt (DDAF), directions de l'agriculture et de la forêt (DAF), et des directions départementales de l'équipement et de l'agriculture (DDEA) récemment chargés de la gestion de l — `CIRC-17864`
+- Prime aux petits ruminants (PPR) : Année 2008 — `CIRC-6250`
+- Prime à la brebis (PB) et prime supplémentaire (PS) : année 2008 — `CIRC-8992`
+- relative à la passation des marchés publics d'assurances — `CIRC-2091`
+- Circulaire du 26 décembre 2007 relative à l'extension de la période de contrôle à partir du 1er janvier 2008 — `CIRC-26797`
+- Compensation financière des transferts de compétences prévue, pour 2008, par la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `CIRC-10292`
+- Circulaire DCE 2007/25 du 27/12/07 relative à la constitution et à la mise en œuvre du programme de surveillance (contrôles opérationnels) pour les eaux littorales (eaux côtières et eaux de transition) — `CIRC-28328`
+- Cofinancement des missions locales et des permanences d'accueil, d'information et d'orientation (PAIO) par le Fonds social européen au titre des programmes opérationnels de la période 2007-2013 au titre des opérations d'accompagnement renforcé au bénéfice des jeunes de bas niveau de qualification — `CIRC-651`
+- INSTRUCTION N° 160129/DEF/GEND/RH/RF/REC modifiant l'instruction n° 23100/DEF/GEND/RH/RF/REC du 24 mai 2002 (BOC, 2003, p.1129 ; BOEM 651) relative au recrutement des sous-officiers de gendarmerie — `CIRC-16202`
+- Mise à jour pour l'exercice 2008, des circulaires budgétaires et comptables applicables aux associations syndicales de propriétaires et aux syndicats mixtes de l'article L. 5721-2 du code général des collectivités territoriales (nomenclature M1-M5-M7) — `CIRC-18874`
+- Modification des barèmes d'attribution des prestations interministérielles d'action sociale destinées à la prise en charge partielle, par chèques emploi dervice universels préfinancés, des frais de garde engagés par les agents de l'État, parents d'enfants âgés de moins de trois ans et de trois ans à six ans — `CIRC-26262`
+- Circulaire de la DPJJ 2007-L 1 du 28 décembre 2007 relative à la campagne budgétaire 2008 des établissements et services concourant à la mission de protection judiciaire de la jeunesse — `CIRC-1053`
+- Conservation des documents comptables et des pièces justificatives des organismes de protection sociale agricole — `CIRC-7459`
+- INSTRUCTION N° 312726/DEF/SGA/DRH-MD portant sur les dispositions fixées par l'arrêté ministériel du 10 avril 2007 pris en application du décret n° 2006-781 du 3 juillet 2006 et fixant les barèmes indemnitaires et les modalités d'indemnisation des personnels civils du ministère de la défense dans le cadre de leurs déplacements temporaires — `CIRC-6915`
+- Instruction commune DGT-DPJJ-DGAS du 28 décembre 2007 relative à la protection des jeunes accueillis dans les établissements et services sociaux et médicaux-sociaux visés à l'article L. 312-1 du code de l'action sociale et des familles, ainsi que les établissements et services conventionnés ou habilités par la protection judiciaire de la jeunesse — `CIRC-2050`
+- Instruction commune DGT-DPJJ-DGAS du 28 décembre 2007 relative à la protection des jeunes accueillis dans les établissements et services sociaux et médicaux-sociaux visés à l'article L.312-1 du code de l'action sociale et des familles, ainsi que les établissements et services conventionnés ou habilité par la protection judiciaire de la jeunesse — `CIRC-2070`
+- Annexe technique - Modalités de recueil des charges prévisionnelles et réelles mensuelles relatives aux activités des IPCSR — `CIRC-26978`
+- CIRCULAIRE DHOS/P1/2007/453 du 31 decembre 2007 relative a l-obligation d'obtenir l-attestation de formation aux gestes et soins d'urgence pour l-exercice de certaines professions de sante — `CIRC-19090`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/O1/DDSC/BSIS/2 007/457 du 31 decembre 2007 relative a la necessite d-etablir une mise en coherence des schemas departementaux d-analyse et de couverture des risques (SDACR) et des schemas regionaux d-organisation sanitaire (SROS) — `CIRC-3998`
+- Circulaire du 31 décembre 2007 réserve nationale — `CIRC-26931`
+- Circulaire relative à l’assistance au titre de l’aide juridictionnelle des personnes étrangères dans le cadre du contentieux du titre de séjour avec obligation de quitter le territoire français ou des majeurs protégés poursuivis pour une contravention des quatre premières classes et relative à la majoration des plafonds de ressources applicable au demandeur dont le descendant est titulaire d’une carte d’invalidité — `CIRC-2258`
+- Instruction budgétaire et comptable applicable aux services publics locaux industriels et commerciaux — `CIRC-15381`
+- Instruction n° 2007-04 du 31 décembre 2007 relative à l’adaptation des loyers conventionnés (texte non paru au Journal officiel) — `CIRC-27526`
+- Instruction n° I. 2007-02 du 31 décembre 2007 relative à l’adaptation des interventions de l’Agence nationale de l’habitat pour la mise en œuvre de la loi instituant le droit au logement opposable (texte non paru au Journal officiel) — `CIRC-27212`
+- Instruction n° I.2007-03 du 31 décembre 2007 relative aux subventions de l’Anah dans le cadre de la lutte contre l’habitat indigne (texte non paru au Journal officiel) — `CIRC-27357`
+- Réforme du statut des correspondants de l'action sociale du ministère de l'intérieur, de l'outre-mer et des collectivités territoriales — `CIRC-5193`
+
+## 2008
+
+- Contribution employeur au CAS Pensions due par les ??tablissements d'enseignement agricole publics au titre des emplois gag??s des CFA/CFPPA et des ??tablissements d'enseignement sup??rieur pour l'ann??e 2008 — `CIRC-4504`
+- Contribution employeur au CAS Pensions due par les établissements d'enseignement agricole publics au titre des emplois gagés des CFA/CFPPA et des établissements d'enseignement supérieur pour l'année 2008 — `CIRC-6749`
+- Modalités de mise en oeuvre de la réduction de cotisations salariales de sécurité sociale prévue à l'article 3 du décret n°2007-1430 du 4 octobre 2007 portant application de la loi n°2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat — `CIRC-2278`
+- Plan de lutte contre la PPC chez les sangliers sauvages dans le Nord Est de la France - mesures concernant les sangliers sauvages — `CIRC-18563`
+- CIRCULAIRE INTERMINISTERIELLE N° DGS/SDEA2/ DPPR/MB/2008/02 du 3 janvier 2008 relative à la réhabilitation acoustique des établissements recevant de jeunes enfants — `CIRC-27315`
+- CIRCULAIRE NA? 40000/DEF/DCCAT/ORH/PM/RFM modifiant la circulaire nA? 41020/DEF/DCCAT/ORH/PM/RFM du 25 juin 2007 relative au concours d'admission dans le corps des commissaires de l'arm??e de terre au grade de commissaire commandant au titre du recrutement 2009 — `CIRC-4079`
+- Circulaire du 3 janvier 2008 relative à la réhabilitation acoustique des établissements recevant de jeunes enfants — `CIRC-13832`
+- Circulaire relative à la politique d'intervention du ministère chargé de l'emploi en faveur de l'accès aux compétences clés des personnes en insertion professionnelle — `CIRC-1219`
+- INSTRUCTION N° 7/DEF/DCSSA/AST/TEC/MDA relative à l'organisation et au fonctionnement du soutien dentaire dans les armées — `CIRC-10449`
+- Le volontariat associatif\_ Les modalites de declaration annuelle des donnees sociales des volontaires associatifs et le role des administrations en matiere de controle et leur outil — `CIRC-5285`
+- Dotation Globale d'Equipement (DGE) des départements — `CIRC-8508`
+- INSTRUCTION N° 13000/DEF/PMAT/DIR/RH/LEG modifiant l'instruction n° 11014/DEF/PMAT/EG/B du 1er juillet 2003 relative à l'admission à l'école spéciale militaire de Saint-Cyr et au recrutement au grade de lieutenant, sur titres, parmi les jeunes gens et les militaires sous contrat titulaires d'un diplôme du troisième cycle universitaire ou d'un titre reconnu équivalent — `CIRC-9597`
+- Organisation des élections municipales et cantonales des 9 et 16 mars 2008 — `CIRC-10894`
+- Produits énergétiques - taxe générale sur les activités polluantes - Prélèvement sur les carburants — `CIRC-9277`
+- Circulaire IMIN0800012C du 7 janvier 2008 relative à l'application de l'article 40 de la loi du 20 novembre 2007 relatif à la délivrance de cartes de séjour portant la mention « salarié » au titre de l'admission exceptionnelle au séjour — `CIRC-29275`
+- Financement et plafonnement des dépenses électorales - Financement des partis politiques — `CIRC-13363`
+- Mise en oeuvre de l'article 1er de la loi du 13 août 2004 relative aux libertés et responsabilités locales : rapport annuel sur les dépenses consacrées aux aides d'Etat en 2007 par les collectivités territoriales et leurs groupements — `CIRC-21569`
+- Proc??dure de gestion de r??sultats positifs en brucellose sur des porcs destin??s ? l'export — `CIRC-4059`
+- Procédure d'agrément des géomètres-experts en aménagement foncier rural — `CIRC-16135`
+- Produits p??troliers - R??gime fiscal privil??gi?? du gazole sous conditions d'emploi — `CIRC-3722`
+- Programme annuel 2008 du service des nouvelles des marchés. Désignation des coordonnateurs nationaux d'enquêtes et des experts nationaux par produits du réseau déconcentré du service des nouvelles des marchés pour l'année 2008 — `CIRC-21341`
+- Déroulement des enquêtes et établissement des rapports des services déconcentrés de l'ITEPSA relatifs aux accidents du travail et maladies professionnelles — `CIRC-14669`
+- Exercice du contrôle : guides méthodologiques mis au point par le comité hygiène et sécurité en application du rapport de juin 2005 — `CIRC-6835`
+- INSTRUCTION N° 21/DEF/EMA/ESMG relative à la tenue des aumôniers militaires — `CIRC-10493`
+- Livret d'accueil relatif à l'hygiène, la sécurité, la prévention et les conditions de travail à destination des agents des services vétérinaires chargés d'inspection en abattoirs — `CIRC-6939`
+- Passage à la nouvelle réglementation du permis plaisance. Délivrance des demandes d'agréments et des autorisations d'enseigner — `CIRC-26711`
+- Recommandations à l’intention des personnels, des enseignants, des étudiants et des élèves de l’enseignement — `CIRC-466`
+- CIRCULAIRE N° 300050/DEF/PMAT/RSV/GI relative à l'établissement des travaux d'avancement aux différents grades d'officier de réserve de l'armée de terre en 2008 — `CIRC-13496`
+- CIRCULAIRE N° 300051/DEF/PMAT/RES/GI relative à l'établissement des travaux d'avancement aux grades de sous-officiers de réserve de l'armée de terre, autre que celui de major de réserve, pour l'année 2008 — `CIRC-12381`
+- Mise à jour des listes d'organisations de producteurs (par filière) avant mise en ligne sur le site Internet du ministère — `CIRC-10519`
+- Mobilité au titre de la rentrée 2008 des enseignants-chercheurs des établissements d'enseignement supérieur agricole publics (1er semestre) — `CIRC-9953`
+- Mobilité au titre de la rentrée 2008 des enseignants-chercheurs des établissements d'enseignement supérieur agricole publics (2ème semestre) — `CIRC-15141`
+- Baccalauréat technologique, série ST2S : définition de l’épreuve de mathématiques — `CIRC-2133`
+- Extension de la compétence de la trésorerie de Toulouse amendes — `CIRC-13012`
+- CIRCULAIRE N° 0-83524-2007/DEF/DPMM/SICM/OFF relative à la commission des épreuves sportives des concours externes dadmission en première année à lécole navale en 2008 — `CIRC-18096`
+- Circulaire du 11/01/08 relative à la consultation du public en 2008 sur les projets de SDAGE, le rapport environnemental et le programme de mesures qui y sont attachés — `CIRC-28876`
+- Revalorisation des conditions d’attribution du chèque-vacances aux agents actifs et aux fonctionnaires retraités de la fonction publique de l’État — `CIRC-26234`
+- INSTRUCTION N° 115/DEF/DCSSA/AST/TEC/MDA relative à l'intervention du service de santé des armées en cas d'accident à caractère radiologique en temps de paix — `CIRC-12266`
+- INSTRUCTION N° 117/DEF/DCSSA/AST/TEC/MDA relative aux conditions médicales d'attribution des congés liés à l'état de santé des militaires — `CIRC-17385`
+- Institution d'un comité d'hygiène et de sécurité compétent pour la direction de l'agriculture et de la forêt de Mayotte — `CIRC-15408`
+- Précisions relatives aux modalités de mise en œuvre des analyses microbiologiques de denrées alimentaires et d'exploitation des résultats — `CIRC-31621`
+- CIRCULAIRE N° 2008-1030/DEF/DCSSF/SDT relative à lemploi des produits hydrofuges de protection — `CIRC-18070`
+- CIRCULAIRE N° 319/DEF/CoFAT/DF/BCF/FI/SO modifiant la circulaire n° 5611/DEF/CoFAT/DF/BCF/FI/SO du 7 juin 2007 relative à l'organisation de l'épreuve d'accès au deuxième niveau en 2008, du brevet supérieur de technicien de l'armée de terre du millésime 2009 — `CIRC-10074`
+- Inspection en hygiène et sécurité au ministère de l'agriculture et de la pêche — `CIRC-7512`
+- Arrêt de la distribution des prêts spéciaux de modernisation — `CIRC-15889`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/F4/DGCP/5B/16 du 16 janvier 2008 relative au delai de paiement des depenses des etablissements publics de sante — `CIRC-21467`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/F4/DSS/1A/DGCP /5C/2008/11 du 16 janvier 2008 relative aux modalites de versement des ressources des etablissements publics de sante et des etablissements de sante prives mentionnes aux b et c de l-article L 162-22-6 du code de la securite sociale par les caisses d-assurance maladie mentionnees a l-article R 174-1 du code de la securite sociale — `CIRC-12220`
+- Circulaire de la DAP n° 061/RH2 du 16 janvier 2008 relative au régime indemnitaire de l’ensemble des personnels des services déconcentrés de l’administration pénitentiaire — `CIRC-3263`
+- Gestion du programme pour l'installation et le développement des initiatives locales (PIDIL) pour la période 2007-2013 — `CIRC-20650`
+- Note de service DGS/EA3/10 du 16 janvier 2008 relative à la procédure de signature des chartes « Départements actifs du PNNS » — `CIRC-16584`
+- Prêts MTS-CUMA — `CIRC-15387`
+- CIRCULAIRE N° 0-2826-2008/DEF/DCCM/PERS/MIL modifiant la circulaire n° 0-82092-2007/DEF/DCCM/PERS/MIL du 18 décembre 2007 relative au recrutement au choix d'un officier du corps technique et administratif de la marine en 2008 — `CIRC-17223`
+- CIRCULAIRE N° 1/DEF/DPMM/2/RA relative à l'attribution de qualifications professionnelles complémentaires au personnel non officier de la marine — `CIRC-17788`
+- Note du 17/01/08 relatif au Classement des bains de traitement de surfaces contenant du trioxyde de chrome — `CIRC-28640`
+- Sectionnement électoral et conséquences électorales de la création d'une commune associée — `CIRC-13697`
+- circulaire DGEFP n° 2008-02 du 17 janvier 2008 relative à la programmation territorialisée des politiques de l'emploi 2008 — `CIRC-2568`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/F4/DGCP/5C/200 8/14 du 18 janvier 2008 portant diverses precisions d-ordre budgetaire et comptable pour le 1er janvier 2008 (instruction budgetaire et comptable M21) — `CIRC-7207`
+- Circulaire relative au recrutement et à l'avancement des adjoints techniques des administrations de l'Etat — `CIRC-27847`
+- Circulaire relative à l'accessibilité aux personnes handicapées et à mobilité réduite des véhicules de transport public urbain en date du 18 février 2008 — `CIRC-26609`
+- Circulaire relative à la retraite additionnelle fonction publique — `CIRC-27932`
+- INSTRUCTION N° 251/DEF/EMM/ORJ relative aux détachements des formations de fusiliers marins outre-mer et à l'étranger, organisation — `CIRC-15489`
+- Instruction n° 767/DEF/DCSSA/RH/PF relative à la formation initiale des militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-29936`
+- CIRCULAIRE NA? 777/DEF/DCSSA/RH/PF relative ? l'ouverture d'un concours de s??lection militaire, au titre de l'ann??e 2008, pour l'acc?ss au cursus de formation au dipl?Zme de cadre de sant?? — `CIRC-3863`
+- Dispositif de formation au logiciel MATISSE (Ministère Agriculture Travail Inspection Sociale Sécurité Emploi) pour les agents des services de l'ITEPSA — `CIRC-15006`
+- INSTRUCTION N° 776/DEF/DCSSA/RH/PF relative à la formation initiale et l'attribution du brevet de secrétaire médical du service de santé des armées — `CIRC-12582`
+- MODALITÉS D’ÉVALUATION ET DE TITULARISATION DES STAGIAIRES LAURÉATS DES CONCOURS DE — `CIRC-683`
+- Renouvellement des membres ??lus de la commission de discipline des agents de direction et des agents comptables des organismes de mutualit?? sociale agricole - Modalit??s pratiques des ??lections — `CIRC-3936`
+- Admission à la retraite des personnels relevant de la sous-direction des personnels d’encadrement - campagne 2009 — `CIRC-684`
+- Aides consécutives aux pertes des entreprises d'abattages et de mise en marché affectées par la contamination d'animaux par la dioxine — `CIRC-19429`
+- CIRCULAIRE N° 50/DEF/DCSSA/CH relative aux filières de notations en 2008 et aux règles de fusionnement des travaux d'avancement, au titre de l'année 2009 des militaires et techniciens des hôpitaux des armées et des sous-officiers féminins du service de santé des armées — `CIRC-6092`
+- Compensation financière des transferts de compétences prévue pour 2008 par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales : Eléments définitifs votés dans le cadre de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008. Loi n°2007-1824 du 25 décembre 2007 de finances rectificative pour 2007 — `CIRC-13072`
+- Enqu??te relative ? la psittacose en 2008 et en 2009 — `CIRC-5815`
+- Modalités de fonctionnement du Haut Conseil de la coopération agricole, de l'agrément et du contrôle des coopératives — `CIRC-20955`
+- Orientation des futurs bacheliers vers l'enseignement supérieur en vue de la rentrée 2008 : modalités spécifiques aux lycées — `CIRC-3003`
+- Propositions d'avancement des personnels pour 2009 — `CIRC-18653`
+- Recensement des communes connaissant des difficult??s financi?sres particuli?sres justifiant l'attribution d'une subvention exceptionnelle au titre de l'ann??e 2008 — `CIRC-3445`
+- Élaboration et diffusion des bilans de campagne du service des nouvelles des marchés en 2008 — `CIRC-16182`
+- CIRCULAIRE NA?DSS/3A/2008/17 du 23 janvier 2008 relative ? la mise en ??uvre de la r??glementation et aux modalit??s de contr?Zle des r??gularisations de cotisations arri??r??es et des rachats pour aide familial agricole — `CIRC-5930`
+- CIRCULAIRE NDSS/3A/2008/17 du 23 janvier 2008 relative à la mise en uvre de la réglementation et aux modalités de contrôle des régularisations de cotisations arriérées et des rachats pour aide familial agricole — `CIRC-22346`
+- Circulaire du 23/01/08 relative aux thèmes d’action nationale de l’inspection des installations classées pour l’année 2008 — `CIRC-28572`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente- Taux des prêts calamités — `CIRC-11879`
+- Recommandations pédagogiques concernant le renforcement de l'enseignement relatif aux produits phytosanitaires, notamment en matière de préservation de la santé et de l'environnement — `CIRC-10503`
+- Soutien aux éleveurs de porcs touchés par les conséquences de la crise économique touchant ce secteur de production — `CIRC-18108`
+- CIRCULAIRE N° 0-61420-2007/DEF/EMM/CPM modifiant la circulaire n° 364/DEF/EMM/RH/CPM du 23 juin 2006 relative à la description des insignes spéciaux de l'aéronautique navale — `CIRC-13874`
+- CIRCULAIRE N° 0-73442-2007/DEF/EMM/CPM modifiant la circulaire n° 365/DEF/EMM/RH/CPM du 23 juin 2006 relative aux insignes de certificats et mentions du personnel de la marine — `CIRC-12765`
+- CIRCULAIRE N° 0-75920-2007/DEF/EMM/CPM modifiant la circulaire n° 363/DEF/EMM/RH/CPM du 23 juin 2006 relative aux insignes du personnel des équipages de la flotte titulaire d'un brevet de spécialité du service général — `CIRC-20261`
+- CIRCULAIRE N° 481/DEF/DCSEA/SDA/2/RFR relative à l'attribution en 2009 du brevet supérieur de technicien « essences » aux sous-officiers du service des essences des armées — `CIRC-9334`
+- Circulaire du 24 janvier 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-27863`
+- INSTRUCTION N° 359/DRH-AA/BARAA/24/501/CDT relative aux plaques d'identité des personnels militaires de l'armée de l'air — `CIRC-15384`
+- Opérations de mutation des inspecteurs de l’éducation nationale - année 2008-2009 — `CIRC-1158`
+- Aide exceptionnelle en faveur des foyers non imposables se chauffant au fioul — `CIRC-16136`
+- Décision BSEI n° 08-032 du 25/01/08 relative à la requalification périodique des réservoirs de gaz de pétrole liquéfiés aériens dits "petit vrac" fabriqués antérieurement à l’année 1973 — `CIRC-28218`
+- Modifications apportées à compter de l'exercice 2008 à l'instruction budgétaire et comptable M4. Mesures diverses d'accompagnement — `CIRC-7861`
+- Baccalauréats général et technologique session 2008 : épreuves de français - Dispositions concernant les — `CIRC-467`
+- Circulaire DGS/SDEA4 no 2008-20 du 28 janvier 2008 relative au nouveau site internet relatif à la — `CIRC-12679`
+- Eviscération des coquilles St Jacques en cas de contamination par des toxines ASP. Mise en application de la décision 2002/226/CE du 15 mars 2002 — `CIRC-17337`
+- INSTRUCTION N° 0-6079-2008/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 225/DEF/DCCM/SD/LOG/HCP du 20 mars 2003 relative au régime d'habillement des marins pompiers — `CIRC-9176`
+- Prolongation de délai dans le cadre du FAC calamités Tarn-et-Garonne — `CIRC-13486`
+- Circulaire du 29/01/08 relative à la définition des eaux closes (modalités d’application des articles L. 431-4 et R. 431-7 du code de l’environnement) — `CIRC-28685`
+- Circulaire interministérielle du 29 janvier 2008 relative à la surveillance des intoxications au monoxyde de carbone et aux mesures à mettre en œuvre — `CIRC-6792`
+- Identification des compétences et des missions des correspondants sur les sports de nature du ministère de la santé, de la jeunesse et des sports dans la base de données des personnes ressources Sports de nature (BDPRSN) — `CIRC-25847`
+- Instruction interministérielle relative au déclenchement et à la mise en place des dispositifs particuliers de sûreté aérienne — `CIRC-1329`
+- Mise en place des surveillants d'externat et maîtres d'internat pour la rentrée 2008 — `CIRC-12908`
+- Mise en place du brevet professionnel responsable d'exploitation agricole BPREA rénové — `CIRC-14101`
+- Modifications apportées à compter de l'exercice 2008 à l'instruction budgétaire et comptable M71, Mesures d'accompagnement relatives au traitement des intérêts courus non échus (ICNE) — `CIRC-16402`
+- circulaire du 29 janvier 2008 relative à la définition des eaux closes (modalités d’application des articles L. 431-4 et R.431-7 du code de l’environnement) — `CIRC-27207`
+- ENVIE D\_AGIR\_ Orientations et objectifs 2008 — `CIRC-9696`
+- Lettre circulaire du 30 janvier 2008 — `CIRC-27077`
+- Mise en uvre des prestations interministérielles CESU - garde d'enfant 0/3 ans — `CIRC-6576`
+- Mise en uvre des prestations interministérielles CESU - garde d'enfant 3/6 ans — `CIRC-17143`
+- Procédure de paiement des indemnités de formation versées à des formateurs internes intervenant pour les services du ministère de l'agriculture et de la pêche — `CIRC-7749`
+- Revalorisation des conditions d'attribution du chèque-vacances au bénéfice des agents actifs et aux fonctionnaires retraités de la fonction publique de l'Etat — `CIRC-10328`
+- Circulaire DE n°3 du 31 janvier 2008 relative aux avertissements pluviométriques et à l’information régulière pluviométrique transmis par Météo-France aux services de prévision des crues (SPC) — `CIRC-28296`
+- Circulaire DGS/EA4/2008/30 du 31 janvier 2008 relative à la sécurité sanitaire des eaux minérales naturelles — `CIRC-13041`
+- Circulaire du 31/01/08 relative aux avertissements pluviométriques et à l’information régulière pluviométrique transmis par Météo-France aux services de prévision des crues (SPC) — `CIRC-28804`
+- Courrier du 31/01/08 relatif à l’étanchéité des cuvettes de rétention dans un dépôt de liquides inflammables — `CIRC-28522`
+- Etablissements publics de santé — `CIRC-4203`
+- INSTRUCTION N° 31-512-11/DEF/DCAGF - N° 34/DEF/DRH-AA relative à l'organisation, aux attributions et au fonctionnement du groupement des écoles d'administration de l'armée de l'air — `CIRC-9172`
+- INSTRUCTION N° 310234/DEF/SGA/DRH-MD modifiant l'instruction n° 154/DEF/SGA du 20 février 1995 relative à la nomenclature des professions ouvrières — `CIRC-8940`
+- Mise en place d'un service de m??decine de pr??vention dans les services d??concentr??s et ??tablissements publics d'enseignement relevant du minist?sre de l'agriculture et de la p??che — `CIRC-5810`
+- Circulaire NOR:IMIG0800017C du 1er février 2008 relative aux conditions de délivrance de la carte de séjour « compétences et talents » — `CIRC-29273`
+- Circulaire n° 2000-98 du 28 décembre 2000 relative aux modalités d'élaboration des grands — `CIRC-26899`
+- INSTRUCTION N° 1700/DEF/DCSSA/RH/AU relative aux aumôniers militaires de réserve et aux aumôniers admis à l'honorariat de leur grade — `CIRC-11477`
+- Organisation de stages de remise à niveau proposés aux élèves présentant en fin d'école primaire des difficultés — `CIRC-468`
+- Organisation matérielle et déroulement des élections municipales et cantonales des 9 et 16 mars 2008 — `CIRC-9344`
+- Recouvrement de l'impôt direct — `CIRC-7892`
+- Utilisation des machines à voter à l'occasion des élections municipales et cantonales des 9 et 16 mars 2008 — `CIRC-17886`
+- Mise en uvre par Viniflhor d'un programme relatif au financement de certaines dépenses de rénovation du verger — `CIRC-9772`
+- Animation agriculture biologique et animation des MAE territorialis??es — `CIRC-3806`
+- Circulaire interministérielle DGS/EA4/DE/SEOM/2008/33 du 4 février 2008 relative au premier recensement des eaux de baignade dans les Départements d'Outre-Mer — `CIRC-5790`
+- Fièvre catarrhale ovine - Vecteurs — `CIRC-5867`
+- INSTRUCTION N° 102/DEF/EMM/RH/PRH relative aux normes médicales d'aptitude applicables au personnel militaire de la marine nationale (à jour de son 6e modificatif) — `CIRC-32762`
+- Taxe intérieure de consommation sur le gaz naturel (TICGN) — `CIRC-11052`
+- Délais de paiement des établissements publics de santé — `CIRC-21141`
+- Financement des actions d'insertion professionnelle des personnes handicapées /FIPHFP — `CIRC-9021`
+- INSTRUCTION N° 131/DEF/EMAT/BPRH45/DEF/EMAT/BPMR relative à la délivrance, dans larmée de terre, des autorisations de conduite des équipements de travail mobiles automoteurs et des appareils de levage de charges ou de personnes — `CIRC-18309`
+- Laboratoires agréés pour le diagnostic sérologique de la fièvre aphteuse — `CIRC-7644`
+- SPORT, FAMILLE ET PRATIQUES FEMININES - Bilan de l'action du ministère de la santé de la jeunesse et des sports en 2007 et concours "Femmes et sport" 2008 — `CIRC-25848`
+- CIRCULAIRE N°DSS/DACI/2008/38 du 6 février 2008 relative au versement des allocations familiales conventionnelles en application de la convention de sécurité sociale signée entre la France et la Tunisie le 26 juin 2003 — `CIRC-18460`
+- Circulaire DCE 2008/25 du 6 février 2008 relative au classement des cours d’eau au titre de l’article L.214-17-I du code de l’environnement et aux obligations qui en découlent pour les ouvrages NOR : DEV00803331C — `CIRC-27576`
+- Contribution employeur au CAS Pensions due par les établissements d'enseignement agricole publics au titre des emplois gagés des CFA/CFPPA et des établissements d'enseignement supérieur pour l'année 2008 - Précisions sur la gestion des cotisations URSSAF — `CIRC-18434`
+- Contribution employeur au CAS Pensions due par les établissements d'enseignement agricole publics au titre des emplois gagés des CFA/CFPPA et des établissements d'enseignement supérieur pour l'année 2008 - Précisions sur la gestion des cotisations URSSAF — `CIRC-7316`
+- Dispositif d'aide ? la mise aux normes des b??timents d'??levage porcin en vue de l'application des normes relatives au bien-??tre des truies gestantes — `CIRC-4983`
+- Dispositif d'aide pour compenser la baisse d'activité des entreprises d'abattage du secteur cunicole — `CIRC-20453`
+- Dispositif d'aide à la cessation volontaire de l'activité d'élevage de pigeons de chair — `CIRC-14912`
+- Prime à l'abattage (PAB) campagne 2008 (DOM uniquement) — `CIRC-19003`
+- Prime à l'abattage ou à l'exportation des bovins campagne 2008 — `CIRC-11514`
+- Programme communautaire POSEI-banane France concernant la Guadeloupe et la Martinique, gestion de l'aide POSEI — `CIRC-15812`
+- Rôle de l'institution judiciaire en matière de prévention de la délinquance — `CIRC-1389`
+- INSTRUCTION N° 2023/DEF/DCSSA/RH/GPM/MS relative aux engagements en qualité de militaire infirmier et technicien des hôpitaux des armées — `CIRC-17470`
+- Mise à jour des nomenclatures comptables M1-M5-M7 pour l'exercice budgétaire 2008 — `CIRC-16881`
+- CIRCULAIRE NA? 0-1590-2008/DEF/DPMM/SICM/OFF relative aux cours de pr??paration par correspondance aux concours d'admission en premi?sre ann??e ? l'??cole navale ouverts au personnel militaire de la marine, cycle 2008 — `CIRC-5426`
+- Circulaire du 8 Février 2008. Présentation des dispositions du décret n° 2007-1605 du 13 novembre 2007 instituant le juge délégué aux victimes — `CIRC-2608`
+- INSTRUCTION N° 0-8775-2008/DEF/DPMM/SICM/OFF modifiant l'instruction n° 198/DEF/DPMM/SICM/OFF du 26 février 2002 relative aux concours d'admission en première année à l'école navale ouverts au personnel militaire de la marine — `CIRC-17227`
+- Modifications apportées à compter de l'exercice 2008 à l'instruction budgétaire et comptable M71. Mesures d'accompagnement relatives au traitement des intérêts courus non échus (ICNE) — `CIRC-5059`
+- Note du 8 février 2008 ayant pour objet la motocyclette Yamaha MT - 03 — `CIRC-26990`
+- CIRCULAIRE N° 0-10626-2008/DEF/DCCM/PERS/MIL modifiant la circulaire n° 0-82092-2007/DEF/DCCM/PERS/MIL du 18 décembre 2007 relative au recrutement au choix d'un officier du corps technique et administratif de la marine en 2008 — `CIRC-9328`
+- CIRCULAIRE N° 08-42311/DEF/DGA/DRH/SDGS relative à la notation 2008 des officiers des corps de larmement — `CIRC-17875`
+- Retenue à la source sur les indemnités de fonction des élus locaux — `CIRC-3509`
+- CIRCULAIRE DHOS/P2/2008/47 du 12 fevrier 2008 relative a la consultation des donnees prud-homales — `CIRC-3768`
+- CIRCULAIRE DHOS/P2/2008/48 du 12 fevrier 2008 fixant le cout horaire moyen dans la fonction publique hospitaliere servant de base au calcul de la compensation financiere dans le cadre de la mise en oeuvre de la mutualisation des credits d-heures syndicales — `CIRC-15800`
+- CIRCULAIRE N° 0-10743-2008/DEF/DCCM/LOG/COMB relative à ladmission aux fournitures de la marine de pâtes pour joints et filetages — `CIRC-7000`
+- Circulaire DGT/DSS/5B/2008/46 du 12 février 2008 relative à la loi n°2008-111 pour le pouvoir d'achat — `CIRC-29384`
+- INSTRUCTION NÂ° 2258/DEF/DCSSA/RH/GPM/MS relative Ã l'avancement d'Ã©chelon des militaires infirmiers et techniciens des hÃ´pitaux des armÃ©es — `CIRC-14018`
+- Opérations de mutation des inspecteurs d’académie-inspecteurs pédagogiques régionaux - année 2008-2009 — `CIRC-686`
+- INSTRUCTION N° 22000/DEF/GEND/RH relative aux normes d'aptitude médicale des personnels militaires de la gendarmerie (à jour de son 2e modificatif) — `CIRC-35348`
+- INSTRUCTION N° 384/DEF/DCSSA/AST/AME modifiant l'instruction n° 2800/DEF/DCSSA/AST/AME du 9 novembre 2004 relative à l'organisation et au fonctionnement de la commission médicale supérieure du personnel navigant des armées — `CIRC-10614`
+- Mise en place des personnels relevant de la filière de formation et de recherche pour la rentrée scolaire 2008 — `CIRC-19032`
+- CIRCULAIRE N° 0-8201-2008/DEF/DPMM/SICM/OFF relative à la commission des épreuves sportives des concours sur titres en 2008 — `CIRC-9652`
+- CIRCULAIRE N° 177/DEF/SGA relative à la qualité de ressortissant de l'action sociale des armées — `CIRC-18165`
+- CIRCULAIRE N° 177/DEF/SGA relative à la qualité de ressortissant de l'action sociale des armées — `CIRC-43484`
+- Formation (initiale et continue) des membres des comités et commissions hygiène et sécurité (période 2007-2009) - complément à la note du 12 juin 2007 (SG/SRH/SDDPRS/N2007-1143 et DGER/SDSFRD/N2007-2076) — `CIRC-12967`
+- Formation (initiale et continue) des membres des comités et commissions hygiène et sécurité (période 2007-2009) - complément à la note du 12 juin 2007 (SG/SRH/SDDPRS/N2007-1143 et DGER/SDSFRD/N2007-2076) — `CIRC-9471`
+- Habilitation des structures pour encadrer le diagnostic accompagné durant l'année 2008 — `CIRC-12591`
+- INSTRUCTION N° 187/DEF/EMAT/PRH/PP modifiant l'instruction n° 1416/DEF/EMAT/PRH/EG/OFF du 28 novembre 2005 fixant les conditions de candidature et les modalités pratiques d'organisation et de déroulement des concours d'admission à l'école spéciale militaire de Saint-Cyr — `CIRC-21381`
+- Instruction budgétaire et comptable applicable aux communes et aux établissements publics communaux et intercommunaux à caractère administratif - Tome 4 : Les documents budgétaires — `CIRC-25548`
+- Proc??dure op??ratoire pour le contr?Zle sur place en 2008 des exploitations bovines, ovines, caprines et porcines d'??levage : contr?Zle unique dans le cadre de l'identification et l'enregistrement des bovins, ovins, caprins, porcins, de la conditionnalit?? et des demandes d'aides animales bovines (PMTVA, ADMCA et PAB) et ovines (Prime ? la Brebis et PPR) — `CIRC-5885`
+- Procédure d'aide de l'Office National Interprofessionnel de l'Elevage et de ses Productions (Office de l'Elevage) relative à la mise en uvre de dispositions complémentaires de celles arrêtées par la circulaire DGPEI/SDEPA/C2007-4027 du 18 avril 2007 et permettant la prise en compte des pertes des entreprises exportatrices d'animaux vivants dans le cadre de la crise de la fièvre catarrhale en 2006-2007 — `CIRC-10882`
+- Prolongation de délai dans le cadre du FAC en faveur des agriculteurs du Nord touchés par les conséquences des orages des 23 juillet et 8 août 2007 et précision concernant la transparence GAEC — `CIRC-11042`
+- CIRCULAIRE N° 0-10936-2008/DEF/DCCM/PERS/MIL relative à l'organisation des épreuves écrites du concours semi-direct pour le recrutement d'officiers du corps technique et administratif de la marine en 2008 — `CIRC-9577`
+- CIRCULAIRE N° 2561/DEF/BOG.3 relative au travail d'avancement aux grades d'officier général en 2009 (délégation générale pour l'armement) — `CIRC-12741`
+- CIRCULAIRE N° 2562/DEF/BOG.1 relative au travail d'avancement aux grades d'officier général en 2009 (gendarmerie nationale) — `CIRC-9659`
+- CIRCULAIRE N° 2563/DEF/BOG.2 relative au travail d'avancement aux grades d'officier général en 2009 (service des essences des armées) — `CIRC-19804`
+- CIRCULAIRE N° 2564/DEF/BOG.3 relative au travail davancement aux grades dofficier général en 2009 (armée de lair) — `CIRC-20147`
+- CIRCULAIRE N° 2565/DEF/BOG/2 relative au travail d'avancement aux grades d'officier général en 2009 (marine nationale) — `CIRC-10101`
+- CIRCULAIRE N° 2566/DEF/BOG.1 relative au travail d'avancement aux grades d'officier général en 2009 (armée de terre) — `CIRC-17351`
+- Circulaire DE/MAGE/LPDI n° 5 du 15 février 2008 relative aux instructions pour l'application de l'arrêté interministériel du 22 juin 2007 relatif à la collecte, au transport, au traitement des eaux usées des agglomérations d'assainissement ainsi qu'à la surveillance de leur fonctionnement et de leur efficacité et aux dispositifs d'assainissement non collectif, recevant une charge brute de pollution organique supérieure à 1,2 kg/j de DBO. Instructions applicables à l'assainissement collectif (texte non paru au Journal officiel) — `CIRC-27360`
+- Circulaire DE/MAGE/LPDI n° 5 du 15/02/08 relative aux instructions pour l’application de l’arrêté interministériel du 22 juin 2007 relatif à la collecte, au transport, au traitement des eaux usées des agglomérations d’assainissement ainsi qu’à la surveillance de leur fonctionnement et de leur efficacité et aux dispositifs d’assainissement non collectif, recevant une charge brute de pollution organique supérieure à 1,2 kg/j de DBO. Instructions applicables à l’assainissement collectif — `CIRC-28544`
+- Circulaire n° 6/DE du 15/02/08 relative à l’application des redevances prévues aux articles L. 213-10-1 et suivants du code de l’environnement — `CIRC-28240`
+- Note du 15 février 2008 relative à la qualité des accompagnateurs des candidats au permis de conduire — `CIRC-26951`
+- CIRCULAIRE NA? 105002/DEF/PMAT/GDA/RH/S/OFF relative aux modalit??s de classement en 2008 des militaires de l'arm??e de terre, de carri?sre ou servant sous contrat, dans les diff??rentes ??chelles de solde mensuelle — `CIRC-5475`
+- Centralisation de la facturation des abonnements aux prestations du SNM — `CIRC-12460`
+- Circulaire du 18 février 2008 relative à l’homologation des véhicules de transport de marchandises dangereuses — `CIRC-29546`
+- DGF 2008-Répartition de la dotation forfaitaire de la dotation globale de fonctionnement des communes — `CIRC-18400`
+- Dotation globale de fonctionnement (DGF) des départements et des collectivités d'Outre-mer pour l'année 2008 — `CIRC-12621`
+- Dotation globale de fonctionnement(DGF) des départements pour l'année 2008 — `CIRC-14392`
+- INSTRUCTION N° 0-2265-2008/DEF/DPMM/2/RA modifiant l'instruction n° 10/DEF/DPMM/2/RA du 25 juillet 2007 relative à l'attribution du brevet de maîtrise — `CIRC-19102`
+- INSTRUCTION N° 2608/DEF/CAB relative aux pyramides fonctionnelles du personnel militaire du ministère de la défense — `CIRC-3425`
+- Instruction DGT du 18 février 2008 relative à la protection de la santé en milieu de travail contre les risques liés à l'exposition aux substances chimiques sous la forme de particules de taille nanométrique — `CIRC-2053`
+- Modalités de mise en œuvre et d'exécution de la mesure d'activité de jour — `CIRC-1385`
+- Remboursement des frais de déplacement des personnels des établissements publics relevant de la mission "sport, jeunesse et vie associative" pour des déplacements à I'initiative de I'administration centrale — `CIRC-25850`
+- Répartition de la dotation globale de fonctionnement des régions pour 2008 — `CIRC-17147`
+- Répartition du produit des amendes relatives à la circulation routière : exercice 2007 — `CIRC-18810`
+- Service public de l'équarrissage - Modèles d'arrêtés de réquisition — `CIRC-21651`
+- CIRCULAIRE N° 7836/DEF/EMA/CNSD/DEHN modifiant la circulaire n° 6725/DEF/EMA/CNSD/DEHN du 18 décembre 2007 relative à la formation et à l'enseignement des techniques d'interventions opérationnelles rapprochées au sein des armées — `CIRC-19571`
+- Fixation de la valeur forfaitaire des produits de l'annexe IV du règlement (CE) n 104/2000 du Conseil du 17 décembre 1999 portant organisation commune de marché dans le secteur des produits de la pêche et de l'aquaculture, au titre de la campagne 2008 — `CIRC-14665`
+- Fonctionnement des commissions interdépartementales de cotation des bovins destinés à l'engraissement (ou bovins maigres) — `CIRC-10900`
+- INSTRUCTION NA? 26/DEF/CCAA/SP modifiant l'instruction nA? 338/DEF/CCC/SP du 20 d??cembre 2002 relative ? la solde du personnel militaire des trois arm??es, de la gendarmerie, de la d??l??gation g??n??rale de l'armement et de certains services communs — `CIRC-6172`
+- INSTRUCTION N° 24418/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 178230/DEF/GEND/RH/RF/FORM du 21 décembre 2006 relative à l'admission au collège interarmées de défense — `CIRC-11788`
+- INSTRUCTION N° 24419/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 108980/DEF/GEND/RH/RF/FORM du 1er août 2007 relative à l'admission au collège interarmées de défense — `CIRC-19603`
+- MOBILITE - circulaire générale Février 2008 — `CIRC-10527`
+- Modificatif à la note de service SG/SRH/GESPER/N2008-1008 et DGER/SDEPC/N2008-2004 relative à la mobilité au titre de la rentrée 2008 des enseignants-chercheurs des établissements d'enseignement supérieur agricole publics (1er semestre) — `CIRC-9798`
+- Police des lieux de sépulture: Aménagement des cimetières - Regroupements confessionnels des sépultures — `CIRC-13981`
+- Aide au développement et au maintien du troupeau de vaches allaitantes (ADMCA) campagne 2008 (application uniquement dans les DOM) — `CIRC-20892`
+- CIRCULAIRE N°DSS/5C/2008/61 du 20 février 2008 relative aux conditions d'application par les organismes de sécurité sociale du droit de communication institué aux article L,114-19 et suivants du code de la sécurité sociale — `CIRC-10443`
+- INSTRUCTION N° 800/DEF/DCSSA/AST/AME relative à l'aptitude médicale aux emplois du personnel navigant des forces armées (à jour de son 1er modificatif) — `CIRC-29810`
+- Instruction modifiant l'instruction n° 312130/DEF/SGA/DRH-MD du 14 novembre 2007 relative aux dispositions particulières applicables aux techniciens à statut ouvrier — `CIRC-26397`
+- Prime au maintien du troupeau de vaches allaitantes campagne 2008 — `CIRC-13013`
+- Prophylaxies bovines - conventions Etat / GDS - ann??e 2008 — `CIRC-3737`
+- Apurement des amendes et produits divers prescrits, ainsi que des différences en moins constatées au cours d'exercices pour lesquels le Trésorier-payeur général a obtenu décharge ou quitus — `CIRC-15543`
+- CIRCULAIRE N° 2840/DEF/DCSSA/RH/PF relative aux cycles d'enseignement organisés pour l'attribution du diplôme technique aux officiers du corps technique et administratif du service de santé des armées, cycle 2009/2011 — `CIRC-7274`
+- Organisation d'un cycle de formation permettant aux sportifs de haut niveau de se présenter au concours de sélection sur épreuves pour accéder au corps des professeurs de sport (session 2010 du concours de recrutement des professeurs de sport réservé aux sportifs de haut niveau). Examen probatoire 2008 — `CIRC-25851`
+- Préparation de la liste d’aptitude d’accès des maîtres contractuels ou agréés à l’échelle de rémunération de professeur agrégé - année 2008-2009 MEN DAF D1 — `CIRC-687`
+- CIRCULAIRE N° 2939/DEF/DCSSA/RH/PF relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées, cycle 2008/2009 — `CIRC-11712`
+- Circulaire DGS/EA4 2008-65 du 22 février 2008 relative aux dispositions réglementaires applicables aux piscines ouvertes au public, à l'utilisation des produits et procédés de traitement de l'eau et notamment à ceux mettant en oeuvre des lampes à rayonnement ultraviolet (UV) pour la déchloramination des eaux — `CIRC-21189`
+- Monte équine - exigences sanitaires — `CIRC-12179`
+- Baccalauréat technologique, série ST2S - Épreuves de français, de philosophie, d’EPS, de langue — `CIRC-470`
+- Baccalauréats général et technologique. Cinéma et audiovisuel. Épreuve obligatoire de spécialité de la série L et — `CIRC-469`
+- Circulaire DGAS/MAS no 2008-70 du 25 février 2008 relative à la domiciliation des personnes sans domicile stable — `CIRC-1150`
+- Circulaire IMIM0800021C du 25 février 2008 relative au statut du rapport médical rédigé par le médecin agréé (ou le praticien hospitalier) à l'attention du médecin inspecteur de santé publique (ou, à Paris, du médecin chef du service médical) — `CIRC-29258`
+- Circulaire du 25 février 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-28131`
+- Circulaire n° 8 DE/ATDCP/BAE du 25/02/08 relative au renouvellement des membres des comités de bassin dans les conditions prévues par l’article D. 213-17 du code de l’environnement — `CIRC-28225`
+- Publication par voie electronique des subventions versees aux associations de droit francais et aux fondations reconnues d\_utilite publique et transmission des informations — `CIRC-3573`
+- Circulaire BRTICP/2007-482/LMA du 26/02/08 relative à la maîtrise de l'urbanisme autour des stockages de produits agropharmaceutiques soumis à autorisation — `CIRC-28214`
+- Pr??retraite des agriculteurs des d??partements d'outre-mer — `CIRC-4058`
+- CIRCULAIRE N°DGS/MC2/2008/79 du 28 février 2008 relative à la mise en place des centres de soins, d'accompagnement et de prévention en addictologie et à la mise en place des schémas régionaux médico-sociaux d'addictologie — `CIRC-10041`
+- Fin du Bulletin Epidémiologique Vétérinaire — `CIRC-17228`
+- Informations fiscales utiles à la préparation des budgets primitifs locaux pour 2008 — `CIRC-20098`
+- Note n° 8-0137 SG/SDP2 du 28 février 2008 relative à l'exonération des heures supplémentaires dans la fonction publique — `CIRC-27783`
+- Note n° 8-0137 SG/SDP2 du 28 février 2008 relative à l'exonération des heures supplémentaires dans la fonction publique — `CIRC-27938`
+- Sécurité incendie — `CIRC-15310`
+- Appel de candidatures pour le poste de directeur du LEGTA de Pouembout (Nouvelle-Calédonie). Rentrée scolaire : Février 2009 — `CIRC-14252`
+- Application des lois — `CIRC-2735`
+- Communication de la liste des établissements publics de coopération intercommunale (EPCI) et des communes éligibles à la DDR en 2008 — `CIRC-21167`
+- Programme de lutte contre les violences sexuelles dans le sport, dispositifs mis en oeuvre. Diffusion des outils de communication — `CIRC-25852`
+- 6 - STRUCTURE, CARROSSERIE — `CIRC-26550`
+- 7 - EQUIPEMENTS — `CIRC-26566`
+- Attestations descriptives des parcours de formation ; grilles nationales de référence — `CIRC-2789`
+- CIRCULAIRE DHOS/F2/F3/2008/80 du 3 mars 2008 relative au financement en 2008 par le FMESPP et/ou recettes assurance maladie DAF du volet investissement du plan sante mentale (PRISM) — `CIRC-8080`
+- CIRCULAIRE NA? 0-15871-2008/DEF/DCCM/LOG/COMB relative ? lA?admission aux fournitures de la marine de fluides pour transmissions hydrauliques de grade ISO VG 150 HM — `CIRC-5683`
+- Circulaire du 03/03/2008 relative à la perturbation par les aérogénérateurs du fonctionnement des radars fixes de l’aviation civile, de la défense nationale, de Météo-France et des ports et navigation maritime et fluviale — `CIRC-27158`
+- Circulaire du 3 mars 2008 sur les perturbations par les aérogénérateurs du fonctionnement des radars de l'aviation civile, de la Défense nationale, de Météo France et des ports et navigation maritime et fluviale — `CIRC-26548`
+- Gestion du régime d'assurance chômage des offices publics de l'habitat — `CIRC-10222`
+- Avenant à la circulaire DPMA/SDPM/C2007-9630 du 21 novembre 2007 relative à la mise en uvre du Programme Opérationnel FEP 2007-2013 - mesure 23 - aide publique à l'arrêt définitif des activités de pêche des navires thonailleurs - — `CIRC-12849`
+- Décision BSEI n° 08-063 du 04/03/08 relative au contrôle en service des réservoirs de stockage de gaz de pétrole liquéfiés dit « moyen et gros vrac » — `CIRC-28674`
+- Fixation des taux d'imposition des quatre taxes directes locales en 2008 — `CIRC-19911`
+- INSTRUCTION NA? 20263/DEF/SGA/DAJ/D2P/EGL portant abrogation d'un texte — `CIRC-3856`
+- INSTRUCTION NA? 20264/DEF/SGA/DAJ/D2P/EGL portant abrogation d'un texte — `CIRC-3676`
+- INSTRUCTION N° 28425/DEF/GEND/PM/AF/RAF modifiant l'instruction n° 18300/DEF/GEND/PM/LOG/ADM du 29 septembre 1999 relative à l'organisation et au fonctionnement des cercles dans la gendarmerie — `CIRC-10968`
+- INSTRUCTION N° 347/DEF/EMA/SLI/SDO modifiant l'instruction n° 120/MA/EMA/EMPL/BTMAS du 12 janvier 1966 relative aux transports aériens effectués par moyens militaires sur demande d'administrations publiques étrangères au département de la défense (édition 1974) — `CIRC-9313`
+- Modalités d'inscription sur la liste d'aptitude des praticiens-conseils des régimes agricoles, des candidats exerçant dans le service de contrôle médical d'autres régimes de sécurité sociale et de ceux ayant quitté les services de contrôle médical de la m — `CIRC-17495`
+- Plan de modernisation des bâtiments d'élevage (PMBE) - mesure 121A : état des lieux de l'exploitation en matière de gestion des effluents, cahier des charges — `CIRC-14354`
+- CIRCULAIRE DHOS/F1/F2/F4/2008/85 du 5 mars 2008 relative a un outil de centralisation des EPRD initiaux des etablissements de sante publics et prives anterieurement sous dotation globale — `CIRC-11780`
+- Circulaire du 05/03/2008 n°63 sur la mise en œuvre de la réforme des FAF de l’artisanat dans les chambres régionales de métiers — `CIRC-1514`
+- Fonds d'allégement des charges en faveur des éleveurs bovins et ovins touchés par les conséquences des cas de fièvre catarrhale ovine (FCO) de sérotype 8 découverts à compter de 2007 — `CIRC-15193`
+- Information concernant la distribution des pr??ts ? l'installation - Formulaire d'attribution des aides ? l'installation — `CIRC-5009`
+- Information concernant la distribution des prêts à l'installation - Formulaire d'attribution des aides à l'installation — `CIRC-7723`
+- Questionnaire sur les actions de police sanitaire men??es au sein de la fili?sre apicole au cours de l'ann??e 2007 et synth?sse des actions men??es en 2006 — `CIRC-3586`
+- Questionnaire sur les actions sanitaires menées au sein de la filière piscicole au cours de l'année 2007 — `CIRC-11126`
+- Circulaire modificative à la circulaire DPEI/SDEPA/C2008-4002, SG/DAFL/SDFA/C2008-1503 du 23 janvier 2008 Soutien aux éleveurs de porcs touchés par les conséquences de la crise économique touchant ce secteur de production — `CIRC-10832`
+- Création du certificat informatique et internet (C2i.) niveau 2 métiers de l'environnement et de l'aménagement durable — `CIRC-3184`
+- DGF 2008 - Répartition de la dotation de compensation des EPCI — `CIRC-17097`
+- Dotation d'intercommunalité des EPCI à fiscalité propre - Année 2008 — `CIRC-8834`
+- Mise en uvre du plan de sortie de flotte — `CIRC-20384`
+- Plan pour une pêche durable et responsable - Mise en place d'une mesure d'aide en faveur des navires de pêche et des marins les plus concernés par le contexte économique depuis le 1er février 2008 — `CIRC-17968`
+- Prorogation du dispositif de remboursement partiel de la taxe intérieure sur les produits pétroliers et de la taxe intérieure de consommation sur le gaz naturel pour les livraisons effectuées au cours de l'année 2007 — `CIRC-4876`
+- Suppression de l'exonération fiscale des importations de déchets neufs d'industrie et de matières de récupération — `CIRC-17860`
+- Taxe pour le développement des industries de l'ameublement et des industries du bois — `CIRC-2875`
+- CIRCULAIRE N° 0-16019-2008/DEF/DPMM/1/RA modifiant la circulaire n° 1071/DEF/DPMM/1/RA du 19 décembre 2006 relative aux candidatures des officiers de carrière de la marine pour l'attribution de congés du personnel navigant — `CIRC-14072`
+- CIRCULAIRE N° 0-17302-2008/DEF/DCCM/PERS/MIL modifiant la circulaire n° 0-10936-2008/DEF/DCCM/PERS/MIL du 15 février 2008 relative à l'organisation des épreuves écrites du concours semi-direct pour le recrutement d'officiers du corps technique et administratif de la marine en 2008 — `CIRC-8967`
+- Circulaire NOR:IMIA0800024C du 7 mars 2008 relative aux conséquences de l'arrêt du Conseil d'Etat du 13 février 2008 - Association Forum Réfugiés, req. n° 295 443 - sur la procédure d'admission au séjour des demandeurs d'asile provenant de la République d'Albanie et de la République du Niger — `CIRC-29123`
+- Modalités de participation au mouvement des IA-DSDEN et des inspecteurs d’académie adjoints - année 2008- — `CIRC-689`
+- Recensement des pertes de bases de taxe de professionnelle et des rémunératrions et des diminutions de ressources de redevance des mines constatées dans les communes etr EPCI (année 208- Métropole et Outre-mer) — `CIRC-21828`
+- Aide au fonctionnement des communes minières : Gestion 2008 — `CIRC-21652`
+- Aides consécutives aux pertes des entreprises d'abattages et de mise en marché affectées par la contamination d'animaux par la dioxine - Modification de la circulaire du DGPEI/SDEPA/N2008-4002 du 22 janvier 2008 — `CIRC-19462`
+- Cumul d’activités et portant application de la loi n°83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires modifiée, notamment son article 25, et du décret n°2007-648 du 2 mai 2007 relatif au cumul d’activités des fonctionnaires, des agents non titulaires de droit public et des ouvriers des établissements industriels de l’État — `CIRC-26274`
+- Décision BSEI n° 08-067 du 11/03/08 relative à la reconnaissance d’un cahier technique professionnel relatif au contrôle en exploitation de certains équipements sous pression constitutifs d’installations non frigorifiques fonctionnant à basse température — `CIRC-28278`
+- Modalités de versement des compensations financières aux opérateurs éligibles au régime POSEI pêche de la Guyane et de la Réunion et de suivi de ce programme par l'OFIMER — `CIRC-14440`
+- Renouvellement des membres élus du comité des finances locales — `CIRC-7008`
+- CIRCULAIRE N° 2008-066019/DEF/DGA/DRH/SDCPS/PREV relative aux fiches emploi-nuisances mises en place à la délégation générale pour larmement et au suivi réglementaire dexposition des agents de la délégation générale pour l'armement — `CIRC-12301`
+- CIRCULAIRE N° 40325/DEF/DCCAT/ORH/PM/RFM modifiant la circulaire n° 41330/DEF/DCCAT/ORH/PM/RFM du 4 août 2006 relative au concours d'admission dans le corps des commissaires de l'armée de terre au grade de commissaire commandant au titre du recrutement 2008 — `CIRC-11178`
+- Circulaire du 13 mars 2008 relative au contrôle des dispositions concernant le conseiller à la sécurité pour le transport de marchandises dangereuses (guide du rapport annuel) — `CIRC-29543`
+- Circulaire du 13 mars 2008 relative à l’application de l’arrêté du 31 janvier 2008 relatif au registre et à la déclaration annuelle des émissions polluantes et des déchets — `CIRC-28505`
+- Circulaire du 13 mars 2008 échange des permis de conduire délivrés par l'île du Prince Edouard (Canada) — `CIRC-26944`
+- CIRCULAIRE N° DGS/PP/DHOS/E2/AFSSAPS/2008/92 du 14 mars 2008 relative à la surveillance des approvisionnements en immunoglobulines humaines normales et à la gestion des situations de tension — `CIRC-18022`
+- Circulaire relative à l'intégration dans le règlement intérieur national (RIN) des agents sous contrat à durée indéterminée (CDI) recrutés par la DGPA sur la base de l'article 4 de la loi du 11 janvier 1984 — `CIRC-27944`
+- CIRCULAIRE NA? 172759/DEF/GEND/RH/P/CH relative ? l'attribution par la soci??t?? nationale de sauvetage en mer, de dipl?Zmes d'honneur et de lettres de f??licitations, aux militaires de la gendarmerie — `CIRC-4466`
+- CIRCULAIRE N° 36734/DEF/GEND/RH/P/PO relative à la préparation en 2008 du travail d'avancement des officiers de carrière et sous contrat — `CIRC-12244`
+- CIRCULAIRE N° 4267/DEF/DCSSA/RH/PF relative aux épreuves des concours pour l'attribution du niveau de qualification de praticien certifié du service de santé des armées — `CIRC-18051`
+- Circulaire DGAS/MAS no 2008-94 du 17 mars 2008 relative à la mise en œuvre de la subsidiarité de l’allocation de parent isolé — `CIRC-1249`
+- Circulaire NOR:IMIA0800025C du 17 mars 2008 relative à la réforme des modalités d'accueil et d'accompagnement des demandeurs d'asile — `CIRC-29272`
+- Mise en place des comit??s d'hygi?sne et de s??curit?? des directions d??partementales de l'??quipement et de l'agriculture et des directions d??partementales des services v??t??rinaires — `CIRC-3804`
+- Comptes financiers des établissements publics nationaux à caractère administratif et à caractère scientifique, culturel et professionnel — `CIRC-17843`
+- Démultiplication de la formation HACCP spécifique aux établissements du secteur de l'alimentation animale — `CIRC-15733`
+- Fièvre catarrhale ovine - BAL dédiée et Foire aux Questions (FAQ) — `CIRC-7120`
+- Gestion des capacités et antériorités de pêche pour les stocks faisant l'objet de mesures de reconstitution — `CIRC-18245`
+- Instruction DGT n° 2008/02 du 18 mars 2008 relative aux services de contrôle pour l'application de l'article L.762-1 (L.7121-5) du code du travail — `CIRC-2758`
+- Mise en oeuvre des politiques educatives locales — `CIRC-20512`
+- Modification de présentation, de reclassement et de production des pièces justificatives de recettes de l'État - Droits constatés — `CIRC-12422`
+- Plan de surveillance relatif au champignon Gibberella circinata, forme sexuée de Fusarium circinatum — `CIRC-11990`
+- Plan pour une p??che durable et responsable - Compl??ment ? la circulaire DPMA/SDPM/C2008-9602 du 6 mars 2008 relative ? la mise en place d'une mesure d'aide en faveur des navires de p??che et des marins les plus concern??s par le contexte ??conomique depuis le 1er f??vrier 2008 — `CIRC-5449`
+- Appel à projet mesures pour la préservation des espèces protégées sur les exploitations agricoles des EPLEFPA — `CIRC-17247`
+- CIRCULAIRE NA? 0-19131-2008/DEF/DCCM/PERS/MIL relative au recrutement d'un officier commissionn?? au profit du service technique et des march??s g??n??raux du commissariat de la marine en 2008 — `CIRC-3669`
+- Instructions relatives au redémarrage de la distribution des prêts MTS-JA en 2008 — `CIRC-10127`
+- PLANIFICATION AUDITS –SUIVI ACTIVITE-QUALIFICATION — `CIRC-26553`
+- Programmation 2007-2013 - Gestion des enveloppes financières d'autorisation d'engagement des crédits du FEADER dans le cadre du Programme de Développement Rural Hexagonal — `CIRC-25711`
+- Réforme de l'organisation des services territoriaux de l'Etat — `CIRC-30044`
+- Titre emploi simplifié agricole (TESA) : Rappel et mise à jour des dispositions en vigueur, extension à l'emploi des salariés étrangers — `CIRC-13934`
+- Droit à l'information sur la retraite ; préparation des estimations indicatives globales (EIG) des agents nés en 1952 et 1953 — `CIRC-7394`
+- INSTRUCTION N° 0-9391-2008/DEF/DPMM/FORM relative à l'organisation et au fonctionnement de l'école des fusiliers marins — `CIRC-10808`
+- Modalit??s de gestion du temps partiel annualis?? — `CIRC-5576`
+- Modalités de mise en œuvre et d'exécution de la mesure d'activité de jour — `CIRC-3258`
+- Retraite anticipée des fonctionnaires handicapés. Majoration de pension — `CIRC-5839`
+- Répartition des quotes-parts DSU/DSR et DNP de la dotation d'aménagement des communes et circonscriptions territoriales d'outre-mer au titre de l'année 2008 — `CIRC-6739`
+- CIRCULAIRE N° 1644/DEF/DCSEA/SDA/2/PM/NOA modifiant la circulaire n° 852/DEF/DCSEA/SDA/2/PM/OA du 13 février 2008 relative à la procédure sur la notation des officiers, des sous-officiers et des militaires du rang d'active du service des essences des armées affectés auprès d'organismes extérieurs au service des essences des armées ou hors métropole — `CIRC-19399`
+- CIRCULAIRE N° 443/DEF/DCSSA/CH relative au travail d'avancement dans la réserve pour l'année 2008 des militaires du service de santé des armées — `CIRC-8356`
+- Circulaire relative à l'Incidence sur la pension de retraite d’une décision rétroactive relative à la carrière intervenue postérieurement à la radiation des cadres — `CIRC-2365`
+- Lettre du Directeur de l'eau aux préfets relatif à la déclaration des rejets de polluants et transfert de déchets des stations d’épuration des eaux usées d’une capacité de traitement supérieure ou égale à 6000 kg/j de DBO5 — `CIRC-27233`
+- Mise en oeuvre et suivi du contrat d'autonomie — `CIRC-2702`
+- Application du décret n° 2008-15 du 4 janvier 2008 relatif à la mobilité et au détachement des fonctionnaires des corps recrutés par la voie de l'Ecole nationale d'administration — `CIRC-26292`
+- CIRCULAIRE DHOS/F4/DGCP/5C/2008/98 du 25 mars 2008 relative a l-etat des previsions de recettes et de depenses — `CIRC-8841`
+- CIRCULAIRE DHOS/O2/O3/CNAMTS/2008/100 du 25 mars 2008 relative au referentiel national d-organisation des reseaux de sante en soins palliatifs — `CIRC-5643`
+- Circulaire du 25 mars 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-28058`
+- Compensations à verser en 2008 aux collectivités locales pour les exonérations relatives à la fiscalité locale décidées par l'Etat — `CIRC-12223`
+- Dotation globale d'équipement (DGE) des communes pour 2008 — `CIRC-13037`
+- INSTRUCTION DHOS/P1/2008/97 du 25 mars 2008 relat ive aux elections des conseils regionaux de l-ordre des infirmiers — `CIRC-17639`
+- INSTRUCTION NA? 13002/DEF/EMAT/PRH/PP modifiant l'instruction nA? 60/DEF/EMAT/PRH/EG/OFF du 14 janvier 2004 relative aux conditions d'obtention du brevet technique d'??tudes militaires g??n??rales — `CIRC-6090`
+- INSTRUCTION N° 20340/DEF/SGA/DAJ/D2P/EGL relative aux inventions brevetables des agents du ministère de la défense — `CIRC-12167`
+- INSTRUCTION N° 35575/DEF/GEND/RH/RF/REC modifiant l'instruction n° 10000/DEF/GEND/RH/RF/REC du 14 novembre 2005 relative à l'engagement en qualité de sous-officiers de gendarmerie — `CIRC-11397`
+- INSTRUCTION N° 35692/DEF/GEND/RH/RF/REC modifiant l'instruction n° 41820/DEF/GEND/RH/RF/REC du 13 octobre 2003 relative au recrutement des sous-officiers des corps de soutien technique et administratif de la gendarmerie nationale — `CIRC-20886`
+- INSTRUCTION N° 374/DEF/EMAT/PRH/PP modifiant l'instruction n° 493/DEF/EMAT/PRH/SC du 27 juin 2006 relative à l'admission à l'école d'état-major — `CIRC-14324`
+- INSTRUCTION N° 502111/DEF/SGA/DCSID/SDOR/SPM relative à la notation annuelle des ingénieurs des études et techniques de travaux maritimes — `CIRC-12775`
+- Insertion des travailleurs handicapés - Fournitures et prestations proposées par les entreprises adaptées (EA) et les établissements et services d'aide par le travail (ESAT) — `CIRC-8246`
+- Instruction du 25 mars 2008 prise en application des dispositions relatives aux limitations de temps de vol et aux exigences en matière de repos des équipages de la sous-partie Q de l'annexe III (EU-OPS) du règlement (CEE) n° 3922/91 modifié relatif à l'harmonisation de règles techniques et de procédures administratives dans le domaine de l'aviation civile, ainsi qu'en application de l'arrêté du 25 mars 2008 pris en application dudit règlement et relatif aux dispositions à prendre par l'autorité en vue de la mise en œuvre desdites dispositions — `CIRC-27910`
+- Liste annuelle des agents de direction et des agents comptables agréés et en fonction au 1er janvier 2008 dans les organismes nationaux, les caisses de mutualité sociale agricole, les associations régionales des organismes de mutualité sociale agricole, l — `CIRC-18401`
+- Mise en uvre de la conditionnalité pour le paiement des aides soumises à conditionnalité au titre de l'année 2008 — `CIRC-8520`
+- Mise en uvre de la conditionnalité pour le paiement des aides soumises à conditionnalité au titre de l'année 2008 — `CIRC-9092`
+- Répartition de la dotation particulière élu local pour 2008 — `CIRC-10958`
+- CIRCULAIRE DHOS/O/INCa/2008/101 du 26 mars 2008 relative a la methodologie de mesure des seuils de certaines activites de soins de traitement du cancer — `CIRC-10135`
+- Circulaire DGFAR/SDER/ n° C2008-5014 et DE/SDMAGE/BPREA/n° 2008-9 du 26/03/08 relative aux modalités de mise en oeuvre du 4ème programme d’action dans les zones vulnérables au titre de la directive n° 91/676/CEE du 12 décembre 1991, concernant la protection des eaux contre la pollution par les nitrates à partir de sources agricoles, dite directive « nitrates » — `CIRC-28422`
+- Circulaire du 26 mars 2008 relative à la mise en oeuvre des opérations de maîtrise d'oeuvre urbaine et sociale spécifique insalubrité (MOUS insalubrité) — `CIRC-16596`
+- Fièvre catarrhale ovine - Vaccination broutards — `CIRC-15544`
+- Modalités de mise en œuvre du 4ème programme d’action dans les zones vulnérables au titre de la directive n° 91/676/CEE du 12 décembre 1991, concernant la protection des eaux contre la pollution par les nitrates à partir de sources agricoles, dite directive « nitrates » — `CIRC-27570`
+- Attribution de la dotation de développement rural des communes et circonscriptions territoriales d'outre-mer au titre de l'année 2008 — `CIRC-13582`
+- Dotation g??n??rale de d??centralisation A??rodromes — `CIRC-4342`
+- Elections municipales et cantonales - Scrutin des 9 et 16 mars 2008 — `CIRC-4505`
+- Pensions de retraite dont les titulaires bénéficient de l'allocation de solidarité aux personnes âgées et de l'allocation supplémentaire vieillesse de l'ancien Art L. 815-2 du Code de la Sécurité sociale — `CIRC-18397`
+- Tableau des taux des heures supplémentaires d'enseignement, de surveillance et de suppléance. Codification des heures supplémentaires du personnel enseignant et de surveillance — `CIRC-14650`
+- Taux ISOE part fixe et modulable — `CIRC-17222`
+- Taux ISOE part fixe et modulable — `CIRC-18949`
+- CIRCULAIRE N° 0-15915-2008/DEF/DPMM/SICM/OFF relative au recrutement au choix d'officiers spécialisés de la marine en 2009 — `CIRC-17474`
+- Circulaire du 28/03/2008 du Ministre d'Etat, ministre de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire, du Ministre de l'économie, de l'industrie et de l'emploi et du Ministre de l'enseignement supérieur et de la recherche, aux Préfets de région relative à la stratégie régionale d'innovation — `CIRC-1561`
+- Dotation de développement rural pour 2008 — `CIRC-14084`
+- Fièvre catarrhale ovine - Vaccination - Mise à disposition vaccin BTV 1 — `CIRC-9299`
+- Fièvre catarrhale ovine - Vaccination - Mise à disposition vaccin BTV 8 - Petits ruminants — `CIRC-15180`
+- Rage canine : mesure de gestion des animaux ayant divagué et des animaux-contacts — `CIRC-10308`
+- Recueil des candidatures des personnels enseignants du second degré titulaires aux stages de — `CIRC-690`
+- Répartition de la dotation générale de décentralisation (DGD) des régions pour 2008 — `CIRC-16981`
+- BOD Introduction relative à la circulation des produits énergétiques — `CIRC-7046`
+- CIRCULAIRE N° 1791/DEF/DCSEA/SDA/2/RFR/511/51 relative à l'admission au choix au stage de formation des sous-officiers du service des essences des armées en 2008 — `CIRC-17685`
+- Circulaire du 1er avril 2008 relative à l'affectation de quotas d'émission de gaz à effet de serre pour les nouvelles installations ou pour les installations ayant fait l'objet d'une extension - Période 2008-2012 — `CIRC-26600`
+- Conventions de mandats passées par des collectivités et établissements publics locaux et maniement des fonds publics par une personne privée — `CIRC-15274`
+- Indemnisation des pertes d'activit?? des op??rateurs de commercialisation d'animaux vivants des fili?sres bovine et ovine ayant subi un pr??judice du fait de la fi?svre catarrhale ovine — `CIRC-3889`
+- Plan Végétal pour l'Environnement (PVE) — `CIRC-20277`
+- Protection du consommateur - Réglementations sanitaires - Organisation générale des contrôles à l’importation des animaux vivants et des produits animaux soumis à contrôle vétérinaire — `CIRC-8656`
+- Demande de congé formation professionnelle pour les agents contractuels d'enseignement en contrat à durée déterminée ou indéterminée, à la date 1er septembre 2008 — `CIRC-11840`
+- Note n° 8-0247 SG/SDP2 du 2 avril 2008 relative au cumul d'activités — `CIRC-27785`
+- Note n° 8-0247 SG/SDP2 du 2 avril 2008 relative au cumul d'activités — `CIRC-28032`
+- Attribution de la dotation de solidarité rurale en 2008 — `CIRC-18123`
+- Formation professionnelle tout au long de la vie des agents publics du champ jeunesse et sports \_ objectifs et modalites de mise en oeuvre de l\_entretien de formation — `CIRC-4210`
+- Les comptes consolidés dans les établissements publics nationaux — `CIRC-21021`
+- Liste des candidats admis à la liste d'aptitude des directeurs d'EPLEFPA au titre de la rentrée scolaire 2009 — `CIRC-6577`
+- CONTROLE DES SYSTEMES EMBARQUES DE CONTROLE DES EMISSIONS POLLUANTES DU VEHICULE « OBD » — `CIRC-26547`
+- Préparation de la rentrée 2008 — `CIRC-472`
+- Circulaire DGT n° 2008/06 du 10 avril 2008 relative à l'élaboration des listes électorales prud'homales — `CIRC-1794`
+- CIRCULAIRE DHOS/E4/2008/114 du 7 avril 2008 relative a la prevention des coupures electriques dans les etablissements de sante — `CIRC-8142`
+- Fièvre catarrhale ovine - Vaccination - Mise à disposition vaccin BTV 8 pour 150 000 bovins destinés à l'Italie — `CIRC-17830`
+- Précisions concernant la mise en uvre des CAD à partir de l'année 2007 — `CIRC-17160`
+- Répartition de la dotation de solidarité urbaine et de cohésion sociale (DSU) au titre de 2008 — `CIRC-17765`
+- Répartition de la dotation nationale de péréquation (DNP) pour l'année 2008 — `CIRC-18602`
+- Circulaire DGT 2008/05 du 8 avril 2008 relative à l'entrée en vigueur du nouveau code du travail — `CIRC-2153`
+- Fonds d'allègement des charges (FAC) et prise en charge des cotisations sociales agricoles en faveur des chefs d'exploitations ou d'entreprises agricoles touchés par les conséquences de la tempête Klaus du 23 au 25 janvier 2009 — `CIRC-17354`
+- LETTRE MINISTERIELLE DSS/2A du 8 avril 2008 relative aux modalités d'application des dispositions du décret n° 2008-88 du 28 janvier 2008 intéressant la CMU complémentaire et l'ACS — `CIRC-21180`
+- Plan de surveillance relatif à Phytophthora ramorum — `CIRC-11307`
+- Prolongation de d??lai dans le cadre de l'aide de minimis compensant partiellement la perte de marge brute subie par les ??leveurs d'ovins allaitants touch??s par la crise — `CIRC-4981`
+- Réseau des villes et pays d'art et d'histoire — `CIRC-413`
+- Instructions relatives au redémarrage de la distribution des prêts MTS-JA en 2008 — `CIRC-12845`
+- CIRCULAIRE N° 105005/DEF/PMAT/GD/RH/OFF relative à l'attribution du brevet technique d'études militaires générales en 2008 — `CIRC-20439`
+- CIRCULAIRE N°DGS/MC4/2008/140 du 10 avril 2008 relative aux hospitalisations psychiatriques sans consentement en 2005 - Transmission du rapport d'activité pour 2007 — `CIRC-13434`
+- Cofinancement des encéphalopathies spongiformes transmissibles (EST) et de la fièvre catarrhale ovine (FCO) : enquête financière et technique — `CIRC-7481`
+- Information DGT n° 2008/04 du 10 avril 2008 relative à la mise en oeuvre de la journée de solidarité — `CIRC-2417`
+- Mise en uvre du plan de sortie de flotte - Liste complémentaire — `CIRC-11726`
+- Éligibilité des demandeurs aux régimes d'aides relevant du SIGC — `CIRC-10152`
+- Éligibilité des demandeurs aux régimes d'aides relevant du SIGC — `CIRC-20689`
+- Éligibilité des demandeurs aux régimes d'aides relevant du SIGC — `CIRC-25707`
+- Circulaire n° 49500/DEF/GEND/OE/SDSPSR/PA relative aux modalités d'attribution des permissions, des congés de fin de campagne et des autorisations d'absence aux militaires de la gendarmerie nationale (à jour de son 1er modificatif) — `CIRC-30646`
+- Instruction DCS/D du 11 avril 2008 fixant la liste des moyens et matériels pour la réalisation des épreuves pratiques du certificat de formation à la sécurité (CFS) — `CIRC-27787`
+- Mise en uvre du Programme opérationnel FEP - mesure 1.2 article 24 1-v -arrêt temporaire d'activité lié à la fermeture de la pêche de l'anchois dans la sous zone CIEM VIII du 1er avril au 30 juin 2008 — `CIRC-17106`
+- Accompagnement des pêcheurs professionnels en eau douce du Rhône touchés par les interdictions de commercialisation des poissons du fait de la pollution par les PCB — `CIRC-10348`
+- CIRCULAIRE DHOS/DSS/DREES/UNCAM/2008/130 du 14 avril 2008 relative aux nouvelles modalites operationnelles de definition des zones geographiques de repartition des medecins generalistes — `CIRC-21361`
+- Dotation Globale d'Equipement (DGE) des départements - Attributions de l'exercice 2008 et bilan de l'exercice 2007 — `CIRC-17861`
+- ORGANISATION ET DEROULEMENT DES OPERATIONS DE CONTROLE DES VEHICULES — `CIRC-26558`
+- Réseau sanitaire de surveillance des troubles des abeilles — `CIRC-10504`
+- circulaire du 14 avril 2008 relative au traitement des demandes de réparation des dégâts miniers consécutifs à l'exploitation de Charbonnages de France — `CIRC-28583`
+- CONTROLE DES EMISSIONS A L’ECHAPPEMENT DES VEHICULES A MOTEUR A ALLUMAGE PAR COMPRESSION — `CIRC-26561`
+- Circulaire du 15 avril 2008 relative au rapport sur les événements survenus lors d'un transport par autobus ou autocar — `CIRC-26682`
+- Circulaire modificative des circulaires DPMA/SDPM/C2007-9627, DPMA/SDPM/C2007-9629 et DPMA/SDPM/C2007-9630 du 21/11/2007 relatives à la mise en oeuvre du Programme Opérationnel FEP 2007-2013 - mesure 23 - aide publique à l'arrêt définitif des activités de pêche — `CIRC-21107`
+- Dispositif 2008 de formation à l'appropriation de la programmation de développement rural : programme de développement rural hexagonal (PDRH) — `CIRC-11704`
+- Dispositif 2008 de formation à l'appropriation de la programmation de développement rural : programme de développement rural hexagonal (PDRH) — `CIRC-7795`
+- INSTRUCTION N° 310699/DEF/SGA/DRH-MD modifiant l'instruction n° 318 du 16 mars 2000 relative au rappel des droits et obligations des différentes catégories d'ouvriers de l'État employés par le ministère de la défense — `CIRC-15781`
+- Circulaire du 16 avril 2008 relative aux mesures du conseil de modernisation des politiques publiques relatives à l'ingénierie publique concurrentielle — `CIRC-29566`
+- INSTRUCTION N° 455/DEF/EMAT/PRH/PP modifiant l'instruction n° 492/DEF/EMAT/BPRH/SC du 27 juin 2006 relative à l'admission au collège interarmées de défense — `CIRC-21258`
+- Populations de référence pour le calcul des indemnités des maires et pour l'application des dispositions du statut des élus municipaux — `CIRC-17372`
+- Réforme de la dotation départementale d'équipement des collèges — `CIRC-14248`
+- Réforme de la dotation régionale d'équipement scolaire — `CIRC-15580`
+- Circulaire DGS/DUS/RI1 n° 2008-138 du 17 avril 2008 relative aux modalités de mise en oeuvre du plan anti-dissémination du chikungunya et de la dengue en métropole — `CIRC-8201`
+- Conséquences des dispositions de l'arrêté du 21 février 2007 complétant l'arrêté du 18 septembre 1985 par l'introduction d'une équivalence SMI pour les activités équestres assimilables à une production hors-sol — `CIRC-20180`
+- Relative au contrôle administratif et technique des établissements de formation et des formateurs au permis de conduire les bateaux de plaisance à moteur — `CIRC-26895`
+- Épreuve d’anglais, langue de complément au baccalauréat général - sessions 2009 et 2010 — `CIRC-2107`
+- Accès aux fonctions d’agent comptable d’établissement public à caractère scientifique, culturel et professionnel - — `CIRC-691`
+- BOD op??rateurs rectification Delta C — `CIRC-4492`
+- Accès par liste d’aptitude à l’échelle de rémunération de professeurs des écoles - année scolaire 2008-2009 — `CIRC-692`
+- Activation des Droits à Paiement Unique (DPU) - campagne 2008 — `CIRC-12259`
+- Baccalauréat technologique, série ST2S : définitions des épreuves de “biologie et physiopathologie humaines” et de “sciences et techniques sanitaires et sociales” — `CIRC-2141`
+- Circulaire du 21 avril 2008 relative aux schémas d'aménagement et de gestion des eaux — `CIRC-27503`
+- Circulaire du 21/04/2008 relative aux schémas d’aménagement et de gestion des eaux — `CIRC-27371`
+- Dispositif d'aide pour compenser la baisse d'activité des organisations de producteurs du secteur cunicole — `CIRC-17199`
+- Indemnisation des pertes des laiteries et des vendeurs directs affectés par la découverte de laits contaminés par la dioxine — `CIRC-6485`
+- Préparation des tableaux d’avancement pour l’accès à l’échelle de rémunération de professeur agrégé hors — `CIRC-694`
+- Tableaux d’avancement des maîtres contractuels ou agréés du second degré - année 2008-2009 — `CIRC-693`
+- Tri et conservation des archives des délégués du médiateur de la République — `CIRC-297`
+- INSTRUCTION N° 0-20222-2008/DEF/EMM/ORJ modifiant l'instruction n° 99/DEF/EMM/PL/ORA du 26 janvier 2006 relative à la désignation au commandement — `CIRC-15654`
+- INSTRUCTION N° 13004/DEF/PMAT/DIR/RH/LEG modifiant l'instruction n° 2000/DEF/PMAT/EG/B du 26 avril 2002 relative aux engagements au titre de l'armée de terre — `CIRC-14784`
+- circulaire n°11 du 22 avril 2008 relative aux offices de l'eau d'outre-mer consititués en application de l'article L 213-3 du code de l'environnement — `CIRC-27514`
+- CIRCULAIRE N° 0-13355-2008/DEF/DPMM/SICM/OFF relative à la préparation par correspondance des concours d'admission à l'école militaire de la flotte en 2009 — `CIRC-8492`
+- CIRCULAIRE N° 53915/DEF/GEND/PM/AF /RAF modifiant la circulaire n° 9400/DEF/GEND/LOG/ADM du 7 avril 1988 relative à l'élimination des matériels dans la gendarmerie — `CIRC-19220`
+- CIRCULAIRE N° 53927/DEF/GEND/PM/AF/RAF modifiant la circulaire n° 22650/DEF/GEND/LOG/ADM du 12 août 1988 relative à la constatation et aux imputations des pertes, destructions, détériorations, excédents et déficits comptables de matériels dans la gendarmerie — `CIRC-20745`
+- Fi?svre catarrhale ovine - Vaccination - Bovins - Transhumance - INRA - Testage - Cheptels exp??rimentaux - D??partements du Nord-Est — `CIRC-3400`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Transhumance - INRA - Testage - Cheptels expérimentaux — `CIRC-11590`
+- INSTRUCTION N° 3172/DEF/DCSID/BPCG relative à la mise en oeuvre du pilotage au sein du service d'infrastructure de la défense — `CIRC-9961`
+- Mise en place d'un outil constitué de 12 indicateurs de vulnérabilité permettant le suivi de la situation des CFA et CFPPA — `CIRC-19930`
+- Préretraite pour les agriculteurs en difficulté — `CIRC-17564`
+- ??tats membres ou r??gions de la Communaut?? europ??enne b??n??ficiant d'un statut communautaire au regard de la maladie d'Aujeszky — `CIRC-5409`
+- Aide à la réduction de l'apport en azote par réduction volontaire des cheptels en élevage hors sol et par réduction volontaire d'activité laitière dans certains bassins versants bretons — `CIRC-10098`
+- Circulaire du 24/04/08 relative à l’arrêté du 15 janvier 2008 relatif à la protection contre la foudre de certaines installations classées — `CIRC-28841`
+- Circulaire du secrétaire d'Etat chargée de la Politique de la ville, du secrétaire d'Etat chargé de l'emploi, en date du 24 avril 2008, adressée aux Préfets de région et de département, au directeur général de l'ANPE, à la Présidente du Conseil national des missions locales sur la mise en œuvre du contrat d’autonomie — `CIRC-2635`
+- Circulaire interministérielle du 24 avril 2008 relative à la prévention des noyades pour lannée 2008 — `CIRC-6185`
+- FCO - Aide au maintien des animaux dans les exploitations - mars juin 2008 — `CIRC-4590`
+- FCO - Aide à l'adaptation de l'engraissement d'animaux - avril septembre 2008 — `CIRC-15126`
+- Programme d'aides aux investissements de modernisation sanitaire dans les élevages de palmipèdes de la filière prêt-à-gaver — `CIRC-8965`
+- Répartition de la dotation générale de décentralisation (DGD) des départements pour 2008 — `CIRC-13504`
+- Visite sanitaire obligatoire en élevage bovin - campagne 2007-2008 — `CIRC-16376`
+- mise en oeuvre du contrat d'autonomie — `CIRC-2699`
+- note du 24 avril 2008 relatives aux procédures et modalités de délivrance des dérogations aux spécifications techniques d'interopérabilité — `CIRC-26948`
+- Circulaire du 25 avril 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-27921`
+- Admission temporaire des marchandises — `CIRC-4948`
+- Circulaire 12/DE du 28/04/08 relative à la mise en œuvre du rapport sur le prix et la qualité des services publics d’eau et d’assainissement en application du décret n ° 2007-675 du 2 mai 2007 — `CIRC-28696`
+- Circulaire interministérielle DGS/SDEA4/DE/2008/323 du 28 avril 2008 mise en oeuvre du rapport sur le prix et la qualité des services publics d'eau et d'assainissement en application du décret n° 2007-675 du 2 mai 2007 — `CIRC-16140`
+- Conditions d'inscription sur la liste d'aptitude aux emplois d'agent de direction et d'agent comptable des organismes de mutualit?? sociale agricole — `CIRC-5048`
+- Etablissements publics de santé — `CIRC-21733`
+- Intégration au régime de paiement unique des secteurs de la tomate destinée à la transformation et des cerises bigarreau destinées à la transformation — `CIRC-15432`
+- Mise en uvre et contrôle des dispositions communautaires relatives à la pêche du thon rouge en Atlantique et Méditerranée — `CIRC-17094`
+- circulaire n°12/DE du 28 avril 2008 relative à la mise en oeuvre du rapport sur le prix et la qualité des services publics d'eau et d'assainissement en application du décret n°2007-675 du 2 mai 2007 — `CIRC-27380`
+- Affectation des personnels enseignants du second degré, d’éducation et d’orientation en Nouvelle-Calédonie et à — `CIRC-695`
+- Aide ménagère à domicile pour les fonctionnaires retraités et leurs ayants-cause — `CIRC-21439`
+- CIRCULAIRE DHOS/O1/F2/F3/F1/2008/147 du 29 avril 2008 relative au developpement de la chirurgie ambulatoire dans les etablissements de sante — `CIRC-11485`
+- CIRCULAIRE N° 58070/DEF/GEND/RH/RF/CE relative à l'organisation du concours d'admission au collège interarmées de défense, session 2009 — `CIRC-6440`
+- Détachement de fonctionnaires dans le corps des professeurs des écoles - rentrée 2008 — `CIRC-26538`
+- Détachement de fonctionnaires dans les corps de personnels enseignants, d’éducation et d’orientation — `CIRC-473`
+- Développement de l'éducation artistique et culturelle — `CIRC-26539`
+- Fièvre catarrhale ovine - Vaccination - Préparation des commandes à partir de juin - Enregistrement des commandes dans SIGAL — `CIRC-10023`
+- Instruction du 29 avril 2008 relative à la conformité des aéronefs sous marques provisoires au règlement des radiocommunications de l’Union internationale des télécommunications — `CIRC-27857`
+- Paquet hygiène et agrément (entreposage) — `CIRC-15899`
+- Taxe sur les métaux précieux, les bijoux, les objets dart, de collection et dantiquité — `CIRC-18303`
+- CIRCULAIRE N° 2637/DEF/DCSEA/SDA/2/PM/NOA modifiant la circulaire n° 852/DEF/DCSEA/SDA/2/PM/NOA du 13 février 2008 relative à la procédure sur la notation des officiers, des sous-officiers et des militaires du rang d'active du service des essences des armées affectés auprès des organismes extérieurs au service des essences des armées ou hors métropole — `CIRC-19479`
+- Formation de spécialisation des IEN responsables du secteur de l’ASH - année 2008-2009 — `CIRC-697`
+- INSTRUCTION NA? 0-67473-2007/DEF/DPMM/SICM/OFF modifiant l'instruction nA? 322/DEF/DPMM/SICM/OFF du 26 juin 2001 relative au recrutement, ? la scolarit?? et ? l'administration des ??l?sves en formation ? l'??cole navale allemande, destin??s ? ??tre recrut??s comme officier de carri?sre de la marine nationale fran??aise — `CIRC-5386`
+- Liste des candidats admis à la liste d'aptitude de directeurs d'exploitation agricole ou atelier technologique - Rentrée scolaire 2009 — `CIRC-15513`
+- Liste des candidats admis à la liste d'aptitude de directeurs de CFPPA ou de CFA au titre de la rentrée scolaire 2009 — `CIRC-8784`
+- Rage canine : situation au 30 avril 2008 et rappel des recommandations aux vétérinaires — `CIRC-13257`
+- Recensement des instituteurs ayants droit pour la répartition de la dotation spéciale instituteurs (DSI) 2008 — `CIRC-12694`
+- CIRCULAIRE DHOS/F4/2008/150 du 2 mai 2008 relative a la facturation et au paiement des soins urgents delivres en 2007 et 2008 a des etrangers residant en France de maniere irreguliere et non beneficiaires de l-Aide medicale de l-Etat (article L. 254-1 du code de l-action sociale et des familles) — `CIRC-18797`
+- Instruction n° 310815/DEF/SGA/SRHC/DRH-MD/RSSF/1 relative à l'exercice du droit syndical au ministère de la défense (à jour de son 1er modificatif) — `CIRC-31523`
+- CIRCULAIRE DHOS/F2/F3/2008/151 du 5 mai 2008 relative au financement par le fonds pour la modernisation des etablissements de sante publics et prives (FMESPP ) du projet visant au renforcement de la securite en radiotherapie par l-acquisition de dosimetres in vivo — `CIRC-8284`
+- Circulaire du 5 mai 2008 relative à l'organisation de l'élection annuelle 2008 des juges consulaires (accompagnée de ses 4 annexes) — `CIRC-2679`
+- Durée d'utilité administrative des documents comptables détenus par les ordonnateurs — `CIRC-299`
+- Les activités de pêche de loisir en milieu maritime - Champ d'application de l'article L.212-1 du code du sport — `CIRC-25853`
+- Protection fonctionnelle des agents publics de l’État — `CIRC-26293`
+- CIRCULAIRE N°DGS/DHOS/RI/E2/2008/154 du 6 mai 2008 relative au bilan des activités de lutte contre les — `CIRC-2985`
+- Lettre ministérielle du 6 mai 2008 relative à la mise en œuvre du point I de l'article 110 de la loi n° 2007 -1786 du 19 décembre 2007 de financement de la sécurité sociale pour 2008 — `CIRC-9080`
+- Rapport d'activité des agents chargés de la mise en uvre des règles d'hygiène et de sécurité (ACMO) — `CIRC-16776`
+- circulaire du 6 mai 2008 relative aux nouvelles procédures de cession du foncier public — `CIRC-28104`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/2A/2008/155 du 07 mai 2008 relative aux modalités d'attribution immédiate de la protection complémentaire en matière de santé — `CIRC-15195`
+- CIRCULAIRE NA?DGS/MC4/2008/160 du 7 mai 2008 relative ? la d??signation des r??f??rents r??gionaux pour le suivi de lA?application informatique HOPSY — `CIRC-4629`
+- Circulaire du 7 mai 2008 relative à l’agrément des grands emballages reconstruits et au transport dans ces grands emballages de marchandises dangereuses — `CIRC-29565`
+- Formation à destination des élu(e)s et nouveaux (nouvelles) élu(e)s ASMA — `CIRC-17854`
+- INSTRUCTION N° 2676/DEF/DCSEA/SDA/2/PM/RES relative à la réserve militaire du service des essences des armées — `CIRC-12639`
+- INSTRUCTION N° 4750/CEAM/DIR/XP/ESOPE relative au recrutement, à l'instruction et à la formation professionnelle des parachutistes navigants expérimentateurs — `CIRC-10306`
+- Modernisation du fonds social de l'assurance maladie des exploitants agricoles (FAMEXA) — `CIRC-12297`
+- Organisation de la journée de solidarité dans la fonction publique de l’État — `CIRC-26276`
+- Baccalauréat technologique, série ST2S : définition de l’épreuve de sciences physiques et chimiques — `CIRC-2144`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/DHOS/DAP/DPJJ/MC1/2008/158 du 13 mai 2008 relative à la prise en charge sanitaire des mineurs incarcérés — `CIRC-7089`
+- Circulaire DGEFP n°2008-08 relative à la gestion du fonds européen d'ajustement à la mondialisation — `CIRC-3065`
+- Circulaire interministérielle DGS/DHOS/DGAS/DDSC/DGT/DUS/UAR/2008/156 du 13 mai 2008 relative aux nouvelles dispositions contenues dans la version 2008 du plan national canicule et précisant les actions à mettre en oeuvre au niveau local pour détecter, prévenir et lutter contre les conséquences sanitaires d'une canicule — `CIRC-14962`
+- Circulaire relative à la gestion du fonds europeen d'ajustement à la mondialisation (FEM) — `CIRC-589`
+- INSTRUCTION NA? 61685/DEF/GEND/RH/RF/FORM modifiant l'instruction nA? 52800/DEF/GEND/RH/RF/FORM du 10 avril 2007 relative ? la formation des candidats de la gendarmerie nationale ? l'examen du dipl?Zme d'arme — `CIRC-5769`
+- Modules de formation d’initiative nationale pour la scolarisation des élèves handicapés — `CIRC-698`
+- NOR: SJSP0830413C - Prise en charge sanitaire des mineurs incarcérés, détenus en QM ou en EPM — `CIRC-1380`
+- Note du 13 mai 2008 sur la modification de l'autorité centrale chargée de l'expédition et de la réception des demandes d'aide judiciaire formulées dans le cadre de litiges transfrontaliers civils et commerciaux en application de la directive n° 2003/8/CE du Conseil du 27 janvier 2003 — `CIRC-2259`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/P2/DGAS/5B/200 8/162 du 14 mai 2008 d-application du decret 2008-454 du 14 mai 2008 relatif aux modal tes d-indemnisation de jours accumules sur le compte epargne-temps des agents de la fonction publique hospitaliere et du decret 2008-456 du 14 mai 2008 relatif au financement des heures supplementaires dans la fonction publique hospitaliere — `CIRC-17095`
+- CIRCULAIRE N° 2008-14407/DEF/DCSSF/SDT relative aux règles dentretien des moteurs Diesel Pielstick PA6 STC — `CIRC-16486`
+- CIRCULAIRE N° 2008-15907/DEF/DCSSF/SDT relative aux règles dentretien des moteurs Baudouin 6 R123 SR utilisés en propulsion sur les RP10 — `CIRC-19610`
+- CIRCULAIRE N° 2008-15998/DEF/DCSSF/SDT relative aux règles dentretien des moteurs diesel Volvo Penta type TAMD 41 en service sur les bâtiments de la marine nationale — `CIRC-7101`
+- Circulaire SDFE/DPS n°2008-159 du 14 mai 2008 relative à la mise en place des « référents » pour les femmes victimes de violence au sein du couple — `CIRC-183`
+- Fi?svre Catarrhale Ovine - Conditions de mouvements de certains bovins vaccin??s dans le cadre des ??changes avec l'Italie — `CIRC-4897`
+- Fi?svre catarrhale ovine - Vaccination - Bovins - Mise ? disposition vaccin BTV 8 — `CIRC-5380`
+- INSTRUCTION N° 0-24227-2008/DEF/DPMM/2/RA modifiant l'instruction n° 21/DEF/DPMM/2/RA du 14 mai 2007 relative à l'attribution du brevet supérieur technique — `CIRC-10412`
+- Résultats des élections des représentants du personnel à la commission administrative paritaire des adjoints techniques des établissements d'enseignement agricole publics — `CIRC-6349`
+- CIRCULAIRE NA? 7827/DEF/DCSSA/RH/GPM/MS relative ? la pr??paration et ? l'ex??cution du plan annuel de mutation outre-mer des militaires infirmiers et techniciens des h?Zpitaux des arm??es — `CIRC-5796`
+- Circulaire du 15/05/2008 relative à la réorganisation de l’échelon régional du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire — `CIRC-27459`
+- INSTRUCTION N° 827/DEF/EMA/SLI/DO relative au soutien interarmées des opérations — `CIRC-7453`
+- Mise en place du personnel non titulaire enseignant ou d'éducation (faisant fonction de CPE) et pour la rentrée scolaire 2008 : agents contractuels d'enseignement nationaux (ACEN-CDI) et agents contractuels d'enseignement nationaux (ACEN-CDD) — `CIRC-15588`
+- INSTRUCTION N° 63939/DEF/GEND/RH/RF/FORM modifiant l'instruction n° 108980/DEF/GEND/RH/RF/FORM du 1er août 2007 relative à l'admission au collège interarmées de défense — `CIRC-17466`
+- RECTIFICATIF URGENT - Renouvellement des membres élus du comité des finances locales — `CIRC-9253`
+- Taxe spéciale sur les huiles destinées à lalimentation humaine — `CIRC-17375`
+- Abrogation de la procédure dachat revente — `CIRC-16509`
+- Note de service relative au Fonds de coopération de la jeunesse et de l'éducation populaire (FONJEP) — `CIRC-8524`
+- Développement de l'éducation artistique et culturelle — `CIRC-20101`
+- Prévention des risques liés à l'alcool — `CIRC-7908`
+- CIRCULAIRE DHOS/P2/F2/2008/165 du 21 mai 2008 relative a l-utilisation des credits du Fonds pour la Modernisation des Etablissements de Sante Publics et Prives (FMESPP), volet Ressources Humaines, au titre de l-annee 2008 — `CIRC-12233`
+- CIRCULAIRE N° 2952/DEF/DCSEA/SDA/2/PM/NOA relative aux modalités d'admission des sous-officiers du service des essences des armées servant sous-contrat dans le corps des sous-officiers de carrière du service des essences des armées autres que celui des majors et des sous-officiers de la spécialité « soutien pétrolier » du service des essences des armées servant sous-contrat dans le corps des sous-officiers de carrière de la spécialité « soutien pétrolier » du service des essences des armées autres que celui des majors pour l'année 2008 — `CIRC-16867`
+- INSTRUCTION NA? 0-36442-2008/DEF/DCCM/SD/LOG/HCP modifiant l'instruction nA? 294/DEF/DCCM/SD/LOG/HCP du 3 mai 2002 relative ? l'habillement des volontaires aspirants et des ??l?sves de l'??cole polytechnique incorpor??s dans la marine nationale — `CIRC-4716`
+- INSTRUCTION N° 0-36403-2008/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 217/DEF/DCCM/SD/LOG/HCP du 19 mars 2003 relative au régime d'habillement du personnel des musiques des équipages de la flotte — `CIRC-9324`
+- INSTRUCTION N° 0-36429-2008/DEF/DCCM/SD/LOG/HCP modifiant l'instruction n° 538/DEF/DCCM/SD/LOG/HCP du 20 octobre 2003 relative au régime d'habillement du personnel de la réserve militaire — `CIRC-7429`
+- Instruction interministérielle sur l'expérimentation de la mixité scolaire choisie, dite "busing", au sein de communes volontaires, pour y contribuer à l'égalité des chances — `CIRC-2173`
+- Relative au titre de nationalité délivré aux navires de plaisance de moins de 7 mètres se rendant dans les eaux maritimes étrangères — `CIRC-26631`
+- Règles de procédure en matière de contrôle des structures — `CIRC-16778`
+- CIRCULAIRE N° 0-28450-2008/DEF/DPMM/1/E relative au suivi des chefs de quart de la marine et à l'établissement des carnets individuels de notes pour officiers de quart — `CIRC-15604`
+- Circulaire du 22 mai 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-27927`
+- Circulaire relative aux modalités de rétribution de l'avocat intervenant au titre de l'aide juridictionnelle dans le cadre des pôles de l'instruction et adaptation des protocoles d'amélioration de la défense de l'article 91 du décret du 19 décembre 1991 — `CIRC-2260`
+- Gestion des droits a paiement unique - campagne 2008 — `CIRC-7410`
+- INSTRUCTION N° 0-35241-2008/DEF/DPMM/FORM modifiant l'instruction n° 60/DEF/DPMM/FORM du 21 juillet 2006 relative à la formation des militaires étrangers dans les écoles de la marine — `CIRC-10827`
+- Nouvelle offre de cautionnement au comptant — `CIRC-17339`
+- Opérations de mutation des personnels de direction - rentrée 2009 — `CIRC-699`
+- Organisation de la journ??e de solidarit?? au minist?sre de l'agriculture et de la p??che — `CIRC-4987`
+- Programme communautaire POSEI-banane France concernant la Guadeloupe et la Martinique, gestion de l'aide POSEI — `CIRC-6836`
+- Stages en Allemagne de professeurs d’allemand du 2nd degré - appel à candidatures pour l’année 2008 — `CIRC-700`
+- circulaire du 22/05/2008 de la ministre de l'Economie, de l'industrie et de l'emploi et du Ministre du budget, des comptes publics et de la fonction publique aux Préfets de Région relative à l'élargissement du champ des crédits d'intervention des DRIRE inscrits en 2008 sur le programme 134 — `CIRC-1566`
+- CIRCULAIRE N°DGS/PP1/2008/174 du 23 mai 2008 relative aux déclarations d'intérêts des membres, des experts et des spécialistes délibérant au sein des comités de protection des personnes — `CIRC-7742`
+- Déploiement des "internats d'excellence" — `CIRC-2171`
+- Détachements sur des emplois d’IA-IPR - année 2008-2009 — `CIRC-701`
+- Plan pour une pêche durable et responsable - Définition des modalités du deuxième versement de l'aide mise en place en faveur des navires de pêche et des marins les plus concernés par le contexte économique depuis le 1er février 2008 — `CIRC-15978`
+- relative à l'introduction de la mammographie numérique dans le dépistage organisé du cancer du sein — `CIRC-10326`
+- Application du dispositif de dissolution administrative des associations ou groupements de supporters violents — `CIRC-4681`
+- Attribution d'une aide sociale exceptionnelle aux marins pêcheurs salariés — `CIRC-17892`
+- CIRCULAIRE N° 3033/DEF/DCSEA/SDA/2/RFR/511/53 relative au recrutement par concours des majors du service des essences des armées au titre de l'année 2009 — `CIRC-14788`
+- CIRCULAIRE N° 36000/DEF/GEND/RH/P/CH relative à l'attribution de décorations et de récompenses aux militaires en service dans la gendarmerie grièvement ou mortellement blessés dans l'accomplissement de leur devoir (à jour de son 1er modificatif) — `CIRC-31877`
+- Circulaire 2008 mesures agroenvironnementales — `CIRC-20754`
+- INSTRUCTION N° 8414/DEF/DCSSA/RH/PF relative à l'organisation des concours pour l'attribution du titre d'assistant des hôpitaux des armées, de la qualification de praticien confirmé et de praticien certifié du service de santé des armées — `CIRC-14295`
+- Modernisation de l'offre de prestations d'action sociale individuelle ministérielle. Mise en uvre de l'extension de l'aide au double loyer (ADL) — `CIRC-12306`
+- Plan de sauvetage et de restructuration : dans le cadre de la phase de restructuration, mise en place des audits financiers et techniques des entreprises de pêche maritime — `CIRC-10605`
+- Circulaire sur les arrêts de travaux (articles 91 et 93 du code minier et 43 à 50 du décret n° 2006-649 du décret travaux miniers et police des mines) du 27 mai 2008 — `CIRC-27615`
+- Convention conclue entre le MAP et le CNASEA relative à la mise en oeuvre du Programme de Développement Rural Hexagonal (PDRH) — `CIRC-25708`
+- INSTRUCTION N° 0-31694-2008/DEF/DPMM/2/RA modifiant linstruction n° 10/DEF/DPMM/2/RA du 25 juillet 2007 relative à l'attribution du brevet de maîtrise — `CIRC-9760`
+- INSTRUCTION N° 13005/DEF/PMAT/DIR/RH/LEG modifiant l'instruction n° 1220/DEF/PMAT/EG/B du 7 juillet 2000 relative aux officiers sous contrat de l'armée de terre — `CIRC-17866`
+- Instruction n° 25000/DEF/GEND/RH/P/CH fixant les modalités d'attribution et de gestion des récompenses pour les militaires servant dans la gendarmerie nationale (à jour de son deuxième modificatif) — `CIRC-30402`
+- circulaire du 27 mai 2008 fixant les modalités d'application des articles 91 à 93 du code minier et 43 à 50 du décret n°2006-649 du 2 juin 2006 relatif aux travaux miniers, aux travaux de stockage souterrain et à la police des mines et des stockages souterrains — `CIRC-28840`
+- instruction du 27/05/2008 liée à la création du Secrétariat d’Etat chargé de l’aménagement du territoire — `CIRC-27173`
+- Campagne 2008 de collecte des donn??es suivi financier des ??tablissements — `CIRC-4895`
+- INSTRUCTION N° 230430/DEF/SGA/DRH-MD/SPGRH/FM/1 relative aux congés des militaires liés à la famille — `CIRC-18879`
+- INSTRUCTION N° 92/DEF/EMAA/AAGF portant organisation du commandement des forces aériennes — `CIRC-19338`
+- Mise en place d'une aide exceptionnelle pour la Corse — `CIRC-14952`
+- Mise en uvre de la mesure 511 Assistance technique des programmes de développement rural (PDR) — `CIRC-19044`
+- Prévention des risques liés au tabac — `CIRC-14902`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente — `CIRC-18537`
+- Rénovation des fichiers de collecte de déclarations des éducateurs sportifs et des établissements d'activités physiques et sportives : création de fichiers nationaux — `CIRC-25854`
+- monsieur le president de l-association francaise des hemophiles — `CIRC-17025`
+- Circulaire du 30 mai 2008 relative à l’application du décret n° 2007- 882 du 14 mai 2007 relatif à certaines zones soumises à contraintes environnementales et modifiant le code rural, codifié sous les articles R. 114-1 à R. 114-10 — `CIRC-27442`
+- Circulaire du 30/05/08 relative à l’application du décret n° 2007-882 du 14 mai 2007 relatif à certaines zones soumises à contraintes environnementales et modifiant le code rural, codifié sous les articles R. 114-1 à R. 114-10 — `CIRC-28427`
+- ENTRETIEN PROFESSIONNEL — `CIRC-760`
+- Instruction du 30 mai 2008 relative aux aéronefs immatriculés au registre français et exploités par une compagnie étrangère — `CIRC-27975`
+- Mise en application du décret n 2007- 882 du 14 mai 2007, relatif à certaines zones soumises à contraintes environnementales et modifiant le code rural, codifié sous les articles R. 114-1 à R. 114-10 — `CIRC-23950`
+- Mise en oeuvre du décret n° 2008-201 du 28 février 2008 portant classement catégoriel des marins aux cultures marines — `CIRC-26732`
+- Taxe sur les métaux précieux, les bijoux, les objets d'art, de collection et d'antiquité — `CIRC-20967`
+- application du décret no 2007-882 du 14 mai 2007 relatif à certaines zones soumises à contraintes environnementales et modifiant le code rural, codifié — `CIRC-20644`
+- Circulaire du 01/06/08 relative au reversement des redevances perçues par les services d'eau et dues aux agences de l'eau — `CIRC-28727`
+- Circulaire n°15 du 1er juin 2008 relative au reversement des redevances perçues par les services d’eau et dues aux agences de l’eau — `CIRC-27204`
+- Dossier technique d'évaluation - Titre professionnel de conducteur(trice) dans le transport routier de marchandises sur tous véhicules (CTRMTV) — `CIRC-26936`
+- CIRCULAIRE NA? 2008-19752/DEF/DCSSF/SDT relative aux r?sgles dA?entretien des moteurs Baudoin 4D106 et 6D106 — `CIRC-5497`
+- CIRCULAIRE NA? 8792/DEF/DCSSA/GPM/PAT relative ? la candidature des personnels de l'arm??e de terre au concours d'acc?ss au centre pr??parant au dipl?Zme d'??tat d'infirmier de l'??cole du personnel param??dical des arm??es de Toulon — `CIRC-3741`
+- CIRCULAIRE N° 2008-21361/DEF/DCSSF/SDT relative aux règles dentretien des moteurs Volvo Penta TAMD 165 — `CIRC-13040`
+- CIRCULAIRE N° 2008-21364/DEF/DCSSF/SDT relative aux règles dentretien des moteurs MWM D.226 en service dans la marine nationale (bâtiments remorqueurs de sonars, bâtiments d'instruction à la navigation et Glaive) — `CIRC-17692`
+- CIRCULAIRE N° 2008-21370/DEF/DCSSF/SDT relative aux règles dentretien des moteurs ABC 8MDZC-1000-179 utilisés en moteurs de propulsion sur les RC 50 et le bâtiment de soutien à la plongée Alizé — `CIRC-15632`
+- Désignation des délégués des conseils municipaux et de leurs suppléants en vue de l'élection des sénateurs — `CIRC-21504`
+- Nouveau dispositif de procuration de ladministration des douanes — `CIRC-21744`
+- Circulaire du 3 juin 2008 relative aux nouvelles dispositions réglementaires en matière de qualité de l'électricité distribuée aux usagers sur les réseaux publics de distribution d'électricité (et son guide "mode d'emploi" de l'évaluation de la qualité de l'électricité sur les réseaux publics de distribution d'électricité) — `CIRC-26597`
+- Contrôles sur place et réductions relatifs à la conditionnalité des aides 2008 — `CIRC-8028`
+- Enregistrement dans SIGAL des informations relatives à la sélection aléatoire ou non des exploitations contrôlées au titre de l'identification — `CIRC-7609`
+- Fièvre catarrhale ovine - Aide complémentaire à l'indemnisation des euthanasies et des mortalités — `CIRC-16483`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 — `CIRC-11343`
+- Note de Service relative aux Modules d'Adaptation Professionnelle (MAP) du Baccalauréat professionnel Conduite et Gestion de l'Exploitation Agricole (CGEA) et de ses options Systèmes à dominante cultures Systèmes à dominante élevage Elevage et valorisation du cheval Vigne et vin — `CIRC-10718`
+- Risques présentés par les fendeuses de bûches à vis horizontale anciennes et mise en conformité — `CIRC-10552`
+- CIRCULAIRE N° 2008-21360/DEF/DCSSF/SDT relative aux règles dentretien des moteurs diesel SEMT Pielstick PA4-200 VGDS en service sur les patrouilleurs type P 400 — `CIRC-18997`
+- CIRCULAIRE N° 75000/DEF/GEND/CAB relative à la présentation des textes destinés à être insérés au Mémorial de la gendarmerie (à jour de son 1er modificatif) — `CIRC-29811`
+- CIRCULAIRE N°DHOS/P1/2008/180 du 5 juin 2008 relative aux axes et actions de formation prioritaires, à caractère pluriannuel, concernant lensemble des fonctionnaires des établissements relevant de larticle 2 de la loi du 9 janvier 1986 portant statut général de la fonction publique hospitalière — `CIRC-11363`
+- CIRCULAIRE N°DSS/2A/2008/179 du 5 juin 2008 relative à la mise en œuvre de la franchise prévue au III de l'article L. 322-2 du code de la sécurité sociale — `CIRC-21136`
+- Circulaire relative à la mise en uvre de l'arrêté du 7 mai 2008 relatif à l'attribution de quotas en provenance de la réserve nationale pour la livraison pour la période allant du 1er avril 2008 au 31 mars 2009 — `CIRC-14699`
+- Généralisation de l’accompagnement éducatif de la rentrée 2008 — `CIRC-474`
+- INSTRUCTION N° 301579/DEF/PMAT/RES/GI relative à la notation des officiers de réserve de larmée de terre — `CIRC-10336`
+- Mise en place de l'accompagnement éducatif à compter de la rentrée 2008 dans les écoles élémentaires de — `CIRC-475`
+- Organisation du temps d'enseignement scolaire et de l'aide personnalisée dans le premier degré — `CIRC-476`
+- CIRCULAIRE DHOS/P3/2008/184 du 6 juin 2008 relati ve a la mise en oeuvre du decret 2008-60 du 17 janvier 2008 relatif a la mobilite des agents de La Poste vers les corps de fonctionnaires de la fonction publique hospitaliere — `CIRC-19166`
+- CIRCULAIRE N°DSS/2A/2008/181 du 6 juin 2008 relative aux modalités d'application de la procédure d'évaluation des ressources selon les éléments de train de vie pour le bénéfice de certaines prestations sociales — `CIRC-9610`
+- Circulaire interministérielle n°DIF/DIV/DGAS/DGESCO/DAIC/2008/188 du 06 juin 2008 relative à la mise en oeuvre de la Politique d'accompagnement à la scolarité pour l'année scolaire 2008/2009 — `CIRC-2786`
+- INSTRUCTION N° 616/DEF/EMAT/PRH/DS - 3915/DEF/ESAG/DEP/PIL/TOI relative à la formation individuelle de spécialité des officiers de carrière, sous contrat, volontaires ou de réserve du domaine de spécialités « techniques d'opérations d'infrastructure » — `CIRC-11036`
+- mise en oeuvre de la politique d'accompagnement à la scolarité pour l'année 2008/2009 — `CIRC-3332`
+- Aide à l'installation des personnels de l'État — `CIRC-26241`
+- CIRCULAIRE N° 504744/DEF/SGA/DCSID/SDOR relative à la gestion de la mobilité des ingénieurs des études et techniques de travaux maritimes pour l'année 2009 — `CIRC-15608`
+- INSTRUCTION N° 0-34961-2008/DEF/DPMM/SICM/OFF modifiant l'instruction n° 497/DEF/DPMM/SICM/ENG du 30 mai 2001 relative au recrutement d'élèves officiers pilotes de l'aéronautique navale destinés à servir en qualité d'officiers sous contrat de la spécialité pilote de l'aéronautique navale — `CIRC-17249`
+- INSTRUCTION N° 655/DEF/EMAT/PRH/PP modifiant l'instruction n° 812/DEF/EMAT/PRH/EG/SO/MDR du 6 mai 2004 relative aux normes médicales d'aptitude applicables au personnel militaire de l'armée de terre — `CIRC-20116`
+- Mise en œuvre de l’entretien de carrière et du bilan de carrière — `CIRC-26252`
+- Prêt mobilité — `CIRC-26222`
+- Agrément sanitaire des centres de collecte de sperme d'équidés — `CIRC-20080`
+- Bilan annuel 2007 et tutelle des ??tablissements de l'??levage — `CIRC-4610`
+- Bilan annuel 2007 et tutelle des établissements de l'élevage — `CIRC-13265`
+- CIRCULAIRE N° 3324/DEF/DCSEA/SDA/2/RFR/512.24 relative à lenseignement militaire supérieur, admission au cycle de formation 2009  2011 du brevet technique, et brevet de qualification militaire supérieure 2009 — `CIRC-20900`
+- Circulaire DGT n° 2008/07 du 10 juin 2008 relative à l'inscription sur les listes électorales prud'homales et à l'éligibilité aux élections prud'homales des maîtres et des ducumentalistes des établissements d'enseignement privés sous contrat — `CIRC-1799`
+- Circulaire DGT n° 2008/08 du 10 juin 2008 relative à l'organisation des élections prud'homales — `CIRC-1793`
+- Circulaire NOR:IMIA0800028C du 10 juin 2008 relative à l'accueil en France de ressortissants irakiens — `CIRC-29120`
+- Conditions d’application du décret n° 2007-1573 du 6 novembre 2007 relatif aux établissements et services du secteur public de la protection judiciaire de la jeunesse — `CIRC-3191`
+- Définition des épreuves E4, E6 et E7 du baccalauréat professionnel Conduite et Gestion de l'Exploitation Agricole (CGEA) rénové — `CIRC-7367`
+- INSTRUCTION N° 2405/DEF/CEMAA/C/PERS relative aux dépistages de la toxicomanie et de la consommation excessive d'alcool applicables aux militaires — `CIRC-10908`
+- Majoration aménagement foncier au titre de la dotation globale d'équipement (DGE) des départements - Attributions de l'exercice 2008 — `CIRC-19282`
+- Relative à la procédure pour la délivrance des duplicata du permis de conduire les navire de plaisance à moteur — `CIRC-26696`
+- Circulaire n° 081020 du 11 juin 2008 relative aux badges d’accès aux installations de la navigation aérienne de la direction générale de l’aviation civile — `CIRC-28119`
+- INSTRUCTION NA? 11092/DEF/DCMAT/SDA/RM/RD modifiant l'instruction nA? 18601/DEF/DCMAT/SDA/RM/RD du 25 mars 2003 relative aux proc??dures de d??classement et dA???limination des mat??riels ressortissant au mat??riel de lA?arm??e de terre — `CIRC-4316`
+- Instruction relative à la radiation des personnels de la réserve opérationnelle et à leur admission à l'honorariat — `CIRC-25665`
+- Mesures d'aides en faveur des serristes touchés par les conséquences de la crise économique affectant ce secteur de production — `CIRC-13799`
+- Prévention des cancers d'origine professionnelle dans la fonction publique territoriale — `CIRC-3536`
+- Aides aux étudiants. Fonds national d'aide d'urgence — `CIRC-3185`
+- Instruction n° 677/DEF/EMAT/PRH/PP relative au recrutement, à la scolarité et à l'administration des élèves officiers en formation initiale en Allemagne, en vue d'être recrutés comme officier de carrière de l'armée de terre française (à jour de son 1er modificatif) — `CIRC-30647`
+- Modalités d’attribution des bourses d’enseignement supérieur sur critères sociaux et des aides au mérite et à la mobilité internationale - année 2008-2009 — `CIRC-25613`
+- Mise en œuvre du décret n° 2008-539 du 6 juin 2008 relatif à l’instauration d’une indemnité dite de garantie individuelle du pouvoir d’achat — `CIRC-2953`
+- Mise en œuvre du décret n° 2008-539 du 6 juin 2008 relatif à l’instauration d’une indemnité dite de garantie individuelle du pouvoir d’achat — `CIRC-2954`
+- Mise en œuvre du décret n° 2008-539 du 6 juin 2008 relatif à l’instauration d’une indemnité dite de garantie individuelle du pouvoir d’achat — `CIRC-2956`
+- Mise en œuvre du décret n° 2008-539 du 6 juin 2008 relatif à l’instauration d’une indemnité dite de garantie individuelle du pouvoir d’achat — `CIRC-2958`
+- Relative à l'organisation des épreuves théoriques pour l'obtention du permis de conduire les bateaux de plaisance à moteur — `CIRC-26763`
+- Accompagnement des pêcheurs professionnels en eau douce du Rhône touchés par les interdictions de commercialisation des poissons du fait de la pollution par les PCB — `CIRC-6913`
+- Agrément sanitaire des établissements et des personnes dans le cadre de la monte publique artificielle des bovins — `CIRC-10387`
+- CIRCULAIRE DHOS/F1/2008/196 du 16 juin 2008 relative au guide de retraitement comptable des etablissements de sante anterieurement sous dotation globale — `CIRC-19830`
+- CIRCULAIRE N° 0-42015-2008/DEF/EMM/ADMIN modifiant la circulaire n° 150/DEF/EMM/ADMIN du 27 décembre 2006 relative à lorganisation et au fonctionnement des restaurants gérés par le service du commissariat de la marine — `CIRC-7693`
+- Instructions relatives au redémarrage de la distribution des prêts MTS-JA en 2008 — `CIRC-13112`
+- Programme de surveillance vétérinaire de la fièvre West Nile — `CIRC-18623`
+- Affectation de personnels de direction en Nouvelle-Calédonie, à Wallis-et-Futuna, en Polynésie française, à — `CIRC-766`
+- Circulaire du 17/06/08 relative aux études de dangers des installations pyrotechniques — `CIRC-28294`
+- Mise en uvre par l'ONIPPAM d'une aide relative à la reconstitution du potentiel de production des huiles essentielles. Circulaire modificatrice à la circulaire DGPEI/SDCPV/C2007-4034 du 4 mai 2007, prévoyant un élargissement du dispositif à l'ensemble des parcelles arrachées en 2005, 2006 et 2007 — `CIRC-10728`
+- Éligibilité des demandeurs aux régimes d'aides relevant du SIGC — `CIRC-19277`
+- Éligibilité des demandeurs aux régimes d'aides relevant du SIGC — `CIRC-21826`
+- Circulaire DGAS/SD 3A no 2008-182 du 18 juin 2008 relative à la campagne du fonds interministériel pour l’accessibilité aux personnes handicapées des bâtiments anciens et ouverts au public qui appartiennent à l’Etat (FIAH) pour l’année 2008 — `CIRC-27249`
+- INSTRUCTION N° 3520/DEF/DCSEA/SDA/2/PM/ADJ relative à l'attribution d'une prime réversible des spécialités critiques en faveur de certains militaires non officiers du service des essences des armées — `CIRC-14292`
+- Programme communautaire POSEI-banane France concernant la Guadeloupe et la Martinique, gestion des attributions de références complémentaires de la réserve — `CIRC-13148`
+- Rapport d'inspection hygiène et sécurité du site de Savigny — `CIRC-1032`
+- Tableau des taux des heures supplémentaires d'enseignement, de surveillance et de suppléance. Codification des heures supplémentaires du personnel enseignant et de surveillance — `CIRC-10799`
+- CIRCULAIRE N° 81770/DEF/GEND/RH/SDC/CE relative à l'organisation, en 2008, de l'examen pour l'attribution du diplôme de qualification militaire gendarmerie — `CIRC-7264`
+- Circulaire DGT n° 2008/09 du 19 juin 2008 fixant les nouvelles modalités d'attribution du Fonds de l'amélioration des conditions de travail (FACT) — `CIRC-2055`
+- FCO - Aide ? l'adaptation de l'engraissement d'animaux - avril septembre 2008 - modification de la note DGPEI/SDEPA/2008-4020 — `CIRC-3819`
+- FCO - Aide au maintien des animaux dans les exploitations - mars juin 2008 - modification de la note DGPEI/SDEPA/2008-4019 — `CIRC-5724`
+- INSTRUCTION N° 1380/DEF/DCSSA/AST/VET relative à la délivrance et au renouvellement des attestations de conformité des engins de transport de denrées périssables adaptés au soutien des forces armées en situation d'opération ou d'entraînement et à l'identification de ces engins de transport — `CIRC-21149`
+- Mise en oeuvre du contrat PACTE — `CIRC-20535`
+- Modalité de gestion en 2008 des crédits déconcentrés des programmes 102 et 103 — `CIRC-2547`
+- Ouverture d'une nouvelle plate-forme Internet dénommée — `CIRC-20226`
+- Révision du Code des Pratiques Loyales des Glaces Alimentaires (CPLGA) — `CIRC-2594`
+- CIRCULAIRE N° 68000/DEF/GEND/RH/P/CH relative à l'admission dans l'ordre des Palmes académiques — `CIRC-15438`
+- Circulaire du 20 juin 2008 relative ? l'informatisation du domaine de l'habitat et du b??timent g??r?? par les services d??concentr??s — `CIRC-5831`
+- Circulaire du 20 juin 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-27897`
+- Circulaire relative à la mise en œuvre des politiques régionales concertées de formation en faveur des personnes handicapées — `CIRC-2837`
+- Mesure 121 du PDRH - diffusion de fiches de procédure concernant les visites sur place, la publicité européenne, le critère d'amélioration du niveau global des résultats de l'exploitation — `CIRC-20891`
+- Programmation 2007-2013 - Gestion des enveloppes financières d'autorisation d'engagement des crédits du FEADER dans le cadre des PDR des DOM — `CIRC-17240`
+- CIRCULAIRE DHOS/P2/2008/207 du 23 juin 2008 relative a la prevention des cancers d' origine professionnelle dans la fonction publique hospitaliere — `CIRC-3808`
+- Circulaire du 23 juin 2008 PV/MS-292/2008 relative à la maîtrise de la publicité — `CIRC-27250`
+- Circulaire du 23 juin 2008 échange des permis de conduire délivrés par la province d'Alberta (Canada) — `CIRC-26932`
+- Décision BSEI 08-140 du 23/06/08 relative à la composition du dossier à remettre au service chargé du contrôle en application de l'article 32 du décret n° 85-1108 du 15 octobre 1985 modifié (constat préalable à la mise en service - CMS) — `CIRC-28548`
+- Evaluation de l\_action du ministere en matiere de vie associative — `CIRC-14098`
+- Instruction sur les vérifications de la conformité des systèmes de gestion de la sécurité au code ISM (Rév.3) — `CIRC-26856`
+- Liste des navires retenus au titre de la bourse d'échange — `CIRC-19746`
+- Mise en uvre de l'extension du plan de sortie de flotte 2007-2008 — `CIRC-19179`
+- Mise en uvre du plan de sortie de flotte Thonaille - liste des navires retenus — `CIRC-14225`
+- Plan de renforcement de la sûreté des juridictions — `CIRC-2677`
+- Circulaire du 24 juin 2008 relative à l’application de l’arrêté du 31 octobre 2005 relatif aux dispositions techniques pour le choix et le remplacement de l’énergie des maisons individuelles — `CIRC-27218`
+- Classes préparatoire aux grandes écoles. Délivrance d'une attestation descriptive du parcours de formation aux étudiants en CPGE — `CIRC-3188`
+- Contrat cadre de partenariat en santé publique — `CIRC-17867`
+- Enquête relative à l'influenza aviaire en 2008 — `CIRC-10451`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 — `CIRC-18635`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 — `CIRC-9619`
+- INSTRUCTION N° 396/DEF/EMAT/PS/ORG/2/322 modifiant l'instruction n° 935/DEF/EMAT/OE/ORG/1/310 du 29 septembre 2005 relative à l'organisation et au fonctionnement du centre de doctrine d'emploi des forces — `CIRC-10580`
+- Remboursement d'une fraction de la TIPP sur le gazole utilisé par les véhicules routiers de 7,5 tonnes et plus, destinés au transport de marchandises. Remboursement d'une fraction de la TIPP sur le gazole utilisé par les exploitants de transport public en commun de voyageurs — `CIRC-9058`
+- Application du décret n° 2008-568 du 16 septembre 1985 relatif au régime particulier de certaines positions des fonctionnaires de l'Etat et à certaines modalités de mise à disposition et de cessation définitive de fonctions — `CIRC-2951`
+- CIRCULAIRE N° 105014/DEF/PMAT/GDA/RH/S/OFF relative à lorientation et à la réorientation des sous-officiers pour lannée 2009 — `CIRC-21815`
+- Circulaire NOR:IMIG0800029C du 25 juin 2008 relative à l'organisation de l'immigration professionnelle — `CIRC-29257`
+- Circulaire du 25/06/08 relative à la délimitation des zones humides en application des articles L. 214-7-1 et R. 211-108 du code de l'environnement — `CIRC-28653`
+- INSTRUCTION N° 0-47032-2008/DEF/DPMM/2/SG modifiant l'instruction n° 91/DEF/DPMM/2/SG du 13 septembre 2007 relative aux affectations outre-mer et à l'étranger du personnel militaire non officier de la marine — `CIRC-10925`
+- Mise en uvre du Programme opérationnel FEP - mesure 1.2 article 24 1-i -arrêt temporaire d'activité du 9 juin au 28 novembre 2008 pour les navires pêchant le cabillaud dans les sous zones CIEM IV c et CIEM VII d — `CIRC-19263`
+- Piscicultures qualifiées au regard des maladies réputées contagieuses des poissons — `CIRC-13458`
+- circulaire relative à la délimitation des zones humides en application des articles L.214-7-1 et R.211-108 du code de l’environnement — `CIRC-27431`
+- Circulaire du Délégué interministériel à la ville en date du 26 juin 2008, adressée aux Préfets de région (pour information) et aux Préfets de département (pour attribution) sur la mise en œuvre territoriale du volet « Gestion urbaine de proximité » dans le cadre de la dynamique Espoir Banlieues — `CIRC-2698`
+- Circulaire du Ministre du logement et de la ville, de la secrétaire d'Etat chargée de la Politique de la ville, en date du 26 juin 2008, Espoir Banlieues : une dynamique pour la France – Comité interministériel des villes du 20 juin 2008 — `CIRC-2607`
+- Conditions de financement par des aides publiques (aides de l'Etat : programme 149, aides des collectivités locales et aides de l'Union européenne :PDRH - FEADER) des projets d'investissements forestiers ou d'actions forestières à caractère protecteur spé — `CIRC-8752`
+- Instruction du 26 juin 2008 relative aux règles techniques et procédures administratives applicables au transport commercial par aéronef — `CIRC-28069`
+- Emergence et diffusion de pratiques agricoles durables : stratégie de l'enseignement agricole — `CIRC-13184`
+- INSTRUCTION N° 459/DEF/CAB/CSRM/SP relative à la réserve citoyenne — `CIRC-17503`
+- Mise en uvre d'un dispositif d'échanges de droits à prime au maintien du troupeau de vaches allaitantes (PMTVA) et de droits à produire (quotas laitiers) entre des producteurs mixtes ou déjà spécialisés, détenteurs de ces droits au titre de l'année 2008 (pour les droits à primes) et au titre de la campagne laitière 2008-2009 (pour les quotas laitiers) — `CIRC-12450`
+- Prise en compte de l'agriculture biologique dans l'enseignement agricole en conformité avec le plan Agriculture Biologique : Horizon 2012 — `CIRC-18672`
+- Renouvellement des membres du Comité des Finances locales — `CIRC-21187`
+- Fonds d'allégement des charges en faveur des éleveurs d'ovins allaitants touchés par les conséquences de la crise économique affectant ce secteur de production pour l'année 2008 — `CIRC-16409`
+- Circulaire NDGS/EA4 n° 2008-215 du 30 juin 2008 relative à la diffusion d'outils d'inspection destinés à renforcer la sécurité sanitaire de l'eau destinée à la consommation humaine — `CIRC-11914`
+- Circulaire du 30 juin 2008 relative à la résorption des déficits quantitatifs en matière de prélèvement d'eau et gestion collective des prélèvements d'irrigation — `CIRC-27515`
+- Circulaire du 30/06/08 relative à la résorption des déficits quantitatifs en matière de prélèvement d'eau et gestion collective des prélèvements d'irrigation — `CIRC-28179`
+- CONTROLE DE CONFORMITE DES FREINOMETRES A L’INSTALLATION- PRESCRIPTIONS RELATIVES AUX VERIFICATIONS PERIODIQUES ET AUX MAINTENANCES — `CIRC-26564`
+- Circulaire du 01/07/08 relative aux Installations classées - Circulaire d'accompagnement de l'arrêté du 18 avril 2008 relatif aux réservoirs enterrés de liquides inflammables et à leurs équipements annexes soumis à autorisation ou à déclaration au titre de la rubrique 1432 de la nomenclature des installations classées pour la protection de l'environnement — `CIRC-28533`
+- Circulaire du 1er juillet 2008 relative au système d'échange de quotas d'émission de gaz à effet de serre. Période 2008-2012. Application de l'arrêté du 31 mars 2008 — `CIRC-26593`
+- Modalités d'application du règlement (CE) n° 1234/2007 "OCM unique" modifié par le 361-2008, article 113 ter et annexe XI bis du 22 octobre 2007 (ancien règlement 700/2007 du Conseil du 11 juin 2007) relatif à la commercialisation de la viande issue de bovins âgés de douze mois au plus et de son règlement d'application n° 566/2008 — `CIRC-2595`
+- Suivi de la réforme du permis plaisance — `CIRC-26809`
+- CIRCULAIRE N° 88992/DEF/GEND/RH/SDC/CE relative à l'organisation, en 2009, de l'examen pour l'attribution du diplôme d'arme (DA) de la gendarmerie — `CIRC-9923`
+- Circulaire du Ministre du budget, des comptes publics et de la fonction publique, en date du 3 juillet 2008, adressée aux Ministres, au sercétariat général et à la direction des ressources humaines sur le parcours d’accès au carrière de la fonction publique territoriale, hospitalière et de l’Etat (Pacte) — `CIRC-2682`
+- Commissions consultatives paritaires compétentes à l'égard de certains agents non titulaires exerçant leurs — `CIRC-479`
+- Commissions consultatives paritaires compétentes à l'égard des agents non titulaires exerçant des fonctions d'enseignement, d'éducation, d'orientation, de surveillance et d'accompagnement des élèves et relevant du MEN — `CIRC-3183`
+- INSTRUCTION N° 72/DEF/CCAA/SP modifiant l'instruction n° 338/DEF/CCC/SP du 20 décembre 2002 (BOC 2005, p. 1059 ; BOEM 520-0.1.1) relative à la solde du personnel militaire des trois armées, de la gendarmerie, de la délégation générale de l'armement et de certains services communs — `CIRC-10713`
+- Instructions pédagogiques. Enseignement de la Shoah à l'école élémentaire — `CIRC-25577`
+- Lettre ministérielle du 3 juillet 2008 relative à la situation de M et Mme X : allocation de présence parentale — `CIRC-14478`
+- Parcours d'accès aux carrières de la fonction publique territoriale, hospitalière et de l'État (PACTE) — `CIRC-2957`
+- Prix de l'Académie des sciences "La main à la pâte®" — `CIRC-478`
+- Application par les collectivités territoriales des règles communautaires de concurrence relatives aux aides publiques aux entreprises chargées de la gestion d'un service d'intérêt économique général (SIEG) — `CIRC-15210`
+- CIRCULAIRE DGAS/DHOS/2C/F2/2008/221 du 4 juillet 2008 relative a l-allocation de moyens exceptionnels d-assurance maladie au benefice des services de soins infirmiers a domicile, des etablissements hebergeant des personnes agees, des unites de soins de longue duree et des etablissements pour personnes handicapees pour l-ete 2008 — `CIRC-8846`
+- CIRCULAIRE N° 0-49580-2008/DEF/DPMM/SRM/OFF relative aux concours d'admission à l'école militaire de la flotte en 2009 — `CIRC-12444`
+- Circulaire DGS/DUS/2008/220 du 4 juillet 2008 relative au soutien santé lors lors de la mise en oeuvre du DCI pour la sécurisation NRNC des évènements liès à la PFUE — `CIRC-14431`
+- Circulaire annuelle UHC/DH2 du 4 juillet 2008 relative à la fixation du loyer maximal des conventions (texte non paru au Journal officiel) — `CIRC-27112`
+- Circulaire du 04/07/08 relative à la procédure concernant la gestion des sédiments lors de travaux ou d’opérations impliquant des dragages ou curages maritimes et fluviaux — `CIRC-28630`
+- Circulaire du 04/07/2008 n°8.00.340.001.1 relative au récipients-mesures — `CIRC-1791`
+- Circulaire du 04/07/2008 relative à l’application des dispositions prévues par le décret n° 2005-791 du 12 juillet 2005 relatif aux personnes qualifiées pour conduire des visites dans les musées et monuments historiques et modifiant le décret n° 94-490 du 15 juin 1994 — `CIRC-1690`
+- Circulaire du 4 juillet 2008 relative ? la mise en oeuvre de la politique du logement et ? la programmation des financements aid??s de lA?Etat pour 2008 — `CIRC-4730`
+- Circulaire du 4 juillet 2008 relative aux procédures relatives à la gestion des sédiments lors de travaux ou d’opérations impliquant des dragages ou curages maritimes et fluviaux — `CIRC-27163`
+- Circulaire du 4 juillet 2008 relative à la présentation des modalités de calcul du plafond de la part non proportionnelle au volume d'eau consommé de la facture d'eau — `CIRC-27316`
+- Décision BSEI n° 08-159 du 04/07/08 portant approbation d'un guide professionnel relatif à l’établissement de plans d'inspection — `CIRC-28671`
+- INSTRUCTION N° 0-50791-2008/DEF/DCCM/ADM/UNITES modifiant linstruction n° 0-57154-2007/DEF/DCCM/ADM/UNITES du 26 septembre 2007 relative à la comptabilité des cercles et des foyers de la marine — `CIRC-19600`
+- Bourses nationales de l'enseignement secondaire maritime et au fonds social lycéen — `CIRC-26765`
+- Circulaire DGT/DACG n°2008/10 du 7 juillet 2008 rappellant le positionnement de l'inspecteur du travail dans la lutte contre l'emploi d'étrangers sans titre de travail et le travail dissimulé dans un contexte marqué par diverses évolutions institutionnelles et juridiques — `CIRC-2155`
+- Circulaire DGT/DACG n°2008/10 du 7 juillet 2008 relative au rappel du positionnement de l'inspection du travail dans la lutte contre l'emploi d'étrangers sans titre de travail et le travail dissimulé afin d'en rechercher la meilleure opérationnalité, dans un contexte marqué par diverses évolutions institutionnelles et juridiques — `CIRC-2154`
+- Circulaire du 07/07/08 relative à la « redevance pour pollutions diffuses et registre des ventes tenu par les organismes agréés pour la distribution de produits phytopharmaceutiques » — `CIRC-28371`
+- Circulaire du 7 juillet 2008 relative à l'attestation de conformité délivrée par les organismes reconnus sur certains navires professionnels — `CIRC-26608`
+- Codification des ministères et services - Identification des ordonnateurs - Gestion 2008 — `CIRC-18522`
+- Décision BSEI n° 08-156 du 07/07/08 portant approbation de cahiers des charges en application de l'arrêté du 13 juillet 2000 modifié portant règlement de sécurité de la distribution de gaz combustible par canalisations — `CIRC-28292`
+- Lettre ministérielle du 7 juillet 2008 relative à l'évolution de la durée d'assurance applicable après 2008 dans le régime général, les régimes alignés, le régime des exploitants agricoles, les régimes des professions libérales et le régime des avocats — `CIRC-19037`
+- CIRCULAIRE N°DSS/A4/2008/224 du 8 juillet 2008 portant application du décret n°2007-1500 du 18 octobre 2007 relatif à la responsabilité personnelle et pécuniaire des agents comptables des organismes de sécurité sociale — `CIRC-11709`
+- CONCOURS DE RECRUTEMENT DE PERSONNELS GÉRÉS PAR LA DIRECTION GÉNÉRALE DES — `CIRC-773`
+- Circulaire du 08/07/08 relative au contrôle de la sécurité des ouvrages hydrauliques au titre des dispositions mises en place par le décret 2007-1735 du 11 décembre 2007 (art. R. 214-112 à R. 214-147 du code de l’environnement) — `CIRC-28315`
+- Circulaire du 8 juillet 2008 Contrôle de la sécurité des ouvrages hydrauliques au titre des dispositions mises en place par le décret 2007-1735 du 11 décembre 2007 (articles R. 214-112 à R. 214-147 du code de l’environnement) — `CIRC-27148`
+- Circulaire du 8 juillet 2008 relative au contrôle de la sécurité des ouvrages hydrauliques au titre des dispositions mises en place par le décret 2007-1735 du 11 décembre 2007 (art.R214-112 à R214-147 du code de l'environnement) — `CIRC-27196`
+- LISTE DES ORGANISMES AGREE POUR L'AUDIT REGLEMENTAIRE DES CENTRES NON RATTACHES — `CIRC-26543`
+- Modifie les points 2 (La formation préalable à l'agrément) et 3 (La prestation de serment) et ajoute un point 5 à la circulaire DGFAR/SDPS/C2005-5048 du 26 octobre 2005 relative à l'agrément et assermentation des agents de contrôle des organismes de mutua — `CIRC-14906`
+- CIRCULAIRE N° 0-49887-2008/DEF/DCCM/PERS/MIL relative à la préparation par correspondance au concours ouvert en 2009 pour le recrutement dans le corps des commissaires de la marine, au grade de commissaire de 3e classe, d'officiers mariniers et de secrétaires administratifs de l'administration centrale ou des services extérieurs du ministère de la défense - cycle 2008-2009 — `CIRC-17713`
+- Circulaire du 09/07/08 relative aux règles méthodologiques pour la caractérisation des rejets toxiques accidentels dans les installations classées — `CIRC-28389`
+- Circulaire interministérielle DGS/RI1/DNP/DGAl n° 2008-253 du 9 juillet 2008 relative aux mesures visant à limiter la circulation du virus West Nile en France métropolitaine — `CIRC-15810`
+- Circulaire interministérielle DGS/SDEA1/DPPR/2008/225 du 9 juillet 2008 relative à la mise en uvre de lappareil de prétraitement par désinfection des déchets dactivités de soins à risques infectieux « ECODAS T150 » — `CIRC-13648`
+- Circulaire relative au recouvrement des frais avancés par l'Etat au titre de l'AJ et à la présentation de la procédure transitoire de rétablissement de crédits — `CIRC-2261`
+- Echelonnement indiciaire des corps et des emplois des personnels civils et militaires de l'État. Modification du décret n° 48-1108 du 10 juillet 1948 portant classement hiérarchique des grades et emplois des personnels de l'État relevant du régime général des retraites — `CIRC-2946`
+- INSTRUCTION N° 301830/DEF/PMAT/RES modifiant l'instruction n° 480940/DEF/PMAT/RES du 21 juin 2006 relative au recrutement, à l'accès ou à la reprise d'activité dans la réserve opérationnelle de l'armée de terre — `CIRC-17423`
+- Mesures visant ? limiter la circulation du virus West Nile en France m??tropolitaine — `CIRC-5074`
+- Mise en oeuvre des sessions de sensibilisation relatives au programme de lutte contre les violences sexuelles dans le sport — `CIRC-25855`
+- Mise en place des services universitaires et des services interuniversitaires des activités physiques, sportives et de plein air dans l'enseignement supérieur — `CIRC-25869`
+- Organisation de l'activité rugby dans l'enseignement agricole pour l'année scolaire 2008-2009 — `CIRC-14002`
+- Aide à l'installation des personnels de l'Etat (AIP) — `CIRC-18552`
+- CIRCULAIRE DHOS/P2/2008/227 du 10 juillet 2008 relative a la participation des agents publics hospitaliers a la preparation des elections prud'homales — `CIRC-11460`
+- CIRCULAIRE N° 0-51628-2008/DEF/DCCM/OAG relative aux attributions du centre des allocations financières de la marine — `CIRC-19845`
+- Circulaire interministérielle n° 0632 du 10 juillet 2008 relative à la réglementation concernant la gestion sanitaire des zones de production de mollusques bivalves vivants pour les toxines lipophiles — `CIRC-15685`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 — `CIRC-14941`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - Intervet — `CIRC-6920`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 — `CIRC-18052`
+- Mise en uvre du Programme opérationnel FEP - mesure 1.2 article 24 1-v -arrêt temporaire d'activité lié à la fermeture de la pêche de l'anchois dans la sous zone CIEM VIII du 1er avril au 30 juin 2008 — `CIRC-18809`
+- Prêt mobilité — `CIRC-6108`
+- CIRCULAIRE N°DSS/2B/2007/250 du 21 juin 2007 relative à la revalorisation au 1er juillet 2007 des plafonds d'attribution de certaines prestations familiales servies dans les départements d'outre-mer et au montant de l'allocation de garde d'enfant a domicile — `CIRC-17989`
+- Circulaire interministérielle n° DGS/EA3/DEGESCO/B3/2008/229 du 11 juillet 2008 relative à linterdiction de la consommation des boisons énergisantes dans les établissements scolaires — `CIRC-10379`
+- Circulaire relative à la conférence nationale du handicap — `CIRC-2813`
+- Diagnostic de sécurité des passages à niveau — `CIRC-26823`
+- Interdiction de la consommation des boissons énergisantes dans les établissements scolaires — `CIRC-480`
+- Parcours de découverte des métiers et des formations — `CIRC-2164`
+- Circulaire additive à la circulaire du 30 octobre 2007 relative à la réforme de l'instruction des demandes d'AJ et des voies de recours à l'encontre des décisions rendues par les BAJ — `CIRC-2262`
+- Circulaire du 15 juillet 2008 relative au plan d'évolution des centres d'étude technique de l'Equipement (CETE) — `CIRC-29550`
+- Circulaire du 15/07/08 relative au classement et au renouvellement de classement des parcs naturels régionaux et à la mise en œuvre de leurs chartes — `CIRC-28169`
+- Circulaire du 15/07/2008 relative au classement ou renouvellement de classement des PNR et mise en œuvre de leurs chartes — `CIRC-27080`
+- Concours « Trophée civisme et défense » et « Prix Armées Jeunesse » - édition 2008-2009 — `CIRC-481`
+- INSTRUCTION NA? 1195/DEF/EMA/SLI/SDO relative ? l'organisation g??n??rale de la cha??ne des acheminements strat??giques — `CIRC-5632`
+- Note d'orientation pour la formation continue des personnels en 2009-2010-2011 — `CIRC-14022`
+- CIRCULAIRE DHOS/E2/F/MT2A/2008/236 du 16 juillet 2008 relative au financement de la mission d-interet general (MIG) - actions de prevention et d-education therapeutique relatives aux maladies chroniques - et portant sur la mise en place d-un suivi de l-activite d-education therapeutique dans les etablissements de sante — `CIRC-10824`
+- CIRCULAIRE DHOS/E3/2008/234 du 16 juillet 2008 relative a la mise en oeuvre de l-identification des prescriptions hospitalieres executees en ville — `CIRC-21251`
+- CIRCULAIRE DHOS/F2/2008/233 du 16 juillet 2008 relative a l-equilibre financier des etablissements de Sante — `CIRC-16422`
+- Dispositions générales applicables aux agents non titulaires de la fonction publique territoriale. Modifications du décret du 15 février 1988 introduite par le décet du 24 décembre 2007 — `CIRC-10635`
+- INSTRUCTION DHOS/P3/2008/235 du 16 juillet 2008 relative a la mise en place des commissions regionales d-equivalence pour l-acces aux concours de la fonction publique hospitaliere — `CIRC-14469`
+- CIRCULAIRE N° 4300/DCSEA/SDE1/TD relative au transport des échantillons de produits distribués par le service des essences des armées hors métropole — `CIRC-10622`
+- Circulaire BRTICP/2008-351/CBO du 17/07/08 relative aux règles pour le classement au titre de la nomenclature des installations classées des réservoirs mobiles quasi-permanents sur les sites — `CIRC-28504`
+- Circulaire du 17 juillet 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-27879`
+- Conditions de décentralisation des personnels techniciens ouvriers et de service des établissements publics locaux d'enseignement et de formation professionnelle agricoles — `CIRC-12577`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 — `CIRC-12602`
+- INSTRUCTION N° 0-52786-2008/DEF/EMM/EFF modifiant linstruction n° 145/DEF/EMM/RH/EFF  117/DEF/DPMM/DIR du 29 avril 2004 relative à la gestion des emplois de la réserve opérationnelle (marine) — `CIRC-10982`
+- PACTE - Recrutements au titre de 2007 — `CIRC-12415`
+- CIRCULAIRE DHOS/E2/AFSSAPS/HAS/INCA/2008/240 du 18 juillet 2008 relative au dispositif d-observation et d-evaluation des pratiques de prescription des produits facturables en sus des prestations d-hospitalisation, cibles au niveau national — `CIRC-17505`
+- CIRCULAIRE DHOS/F/ATIH/2008/228 du 18 Juillet 2008 relative au demarrage de la campagne de controle T2A 2008, et au bilan de la campagne de controle 2007 — `CIRC-6827`
+- CIRCULAIRE N° 0-54325-2008/DEF/DPMM/SRM/OFF relative au recrutement annuel dofficiers sous contrat en 2009 — `CIRC-14034`
+- Circulaire interministérielle N°DGAS/SDFE/1A/DPS/2008/238 du 18 juillet 2008 relative à l'expérimentation de l'accueil familial des femmes victimes de violences au sein du couple — `CIRC-181`
+- INSTRUCTION DHOS/P1/2008/239 du 18 juillet 2008 relative a la designation des representants des usagers amenes a sieger aux chambres disciplinaires de 1ere instance de l-ordre des masseurs kinesitherapeutes et des pedicures podologues — `CIRC-16127`
+- Instruction DGEFP relative à la gestion du FEM pour le cofinancement des credits de l'Etat verses au titre du CTP — `CIRC-606`
+- Actualisation des donn??es chiffr??es utilis??es pour assimiler les centres d??partementaux de gestion de la fonction publique territoriale ? des communes pour la cr??ation des emplois fonctionnels administratifs de direction et de certains emplois de grade de ces ??tablissements — `CIRC-4701`
+- CIRCULAIRE N°DSS/DACI/2008/242 du 21 juillet 2008 relative à la prise en charge des soins reçus dans un autre Etat membre de l’UE – EEE — `CIRC-9557`
+- Définition des thèmes culturels et socio-économiques des classes préparatoires au BTSA pour les sessions 2009 et 2010 — `CIRC-13330`
+- FIPHFP insertion professionnelle des personnes handicap??es dans la fonction publique — `CIRC-5510`
+- Fi?svre catarrhale ovine - Vaccination - Bovins - Mise ? disposition vaccin BTV 8 - Intervet — `CIRC-5580`
+- Fi?svre catarrhale ovine - Vaccination - Petits ruminants - Mise ? disposition vaccin BTV 1 — `CIRC-4840`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - SPACE — `CIRC-9030`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 — `CIRC-6748`
+- Fièvre catarrhale ovine - enquêtes — `CIRC-11201`
+- INSTRUCTION N° 0-48613-2008/DEF/EMM/ORJ modifiant linstruction n° 24/DEF/EMM/ORJ du 3 mai 2007 relative à lorganisation de la force maritime de laéronautique navale — `CIRC-11517`
+- Mesures sociales accompagnant le plan de sortie de flotte 2008. Allocation complémentaire de ressources en faveur des marins à la pêche, cofinancée par le Fonds Européen pour la Pêche (FEP) — `CIRC-11362`
+- Mesures sociales accompagnant le plan de sortie de flotte 2008. Cessation anticipée d'activité en faveur des marins de la pêche, cofinancée par le Fonds européen pour la pêche (FEP) — `CIRC-13564`
+- Modalités de mise en oeuvre des décrets n° 2008-366, 2008-367, 2008-368 et 2008-369 du 17 avril 2008 instituant :- une prime de restructuration de service et une allocation d’aide à la mobilité du conjoint,- un complément indemnitaire en faveur de certains fonctionnaires de l’Etat à l’occasion d’opérations de restructuration,- une indemnité de départ volontaire,- une indemnité temporaire de mobilité — `CIRC-2942`
+- Organisation des élections sénatoriales du 21 septembre 2008 — `CIRC-21462`
+- Sensibilit?? ? la tremblante atypique des tests rapides utilis??s pour la surveillance des enc??phalopathies spongiformes transmissibles (EST) chez les ovins et les caprins — `CIRC-4366`
+- CIRCULAIRE N°DSS/2A/2B/3A/2008/245 du 22 juillet 2008 relative aux modalités de contrôle de la condition de résidence pour le bénéfice de certaines prestations sociales — `CIRC-20630`
+- Circulaire DGS/SDEA4 n° 2008-243 du 22 juillet 2008 relative aux mesures à mettre en uvre pour les eaux destinées à la consommation humaine et les eaux de baignades au cours de la période de sécheresse et de canicule — `CIRC-16121`
+- Circulaire DGT n° 2008/11 du 22 juillet 2008 relative à l'examen de la demande d'homologation d'une rupture conventionnelle d'un contrat à durée indéterminée — `CIRC-2755`
+- Contribution du programme ACTES à la modernisation du contrôle de légalité et du contrôle budgétaire — `CIRC-8319`
+- INSTRUCTION N° 311402/DEF/SGA/DRH-MD modifiant l'instruction n° 154/DEF/SGA modifiée du 20 février 1995 relative à la nomenclature des professions ouvrières — `CIRC-19705`
+- INSTRUCTION N° 849/DEF/EMAT/PRH/DS - 1262/DEF/EMAT/CAB/SIRPAT relative à la formation individuelle de spécialité des officiers, sous-officiers et militaires du rang, volontaires ou de réserve, ainsi que du personnel civil du domaine de spécialités « communication » — `CIRC-12870`
+- Informations relatives aux délibérations fiscales à prendre par les collectivités territoriales en 2008 pour application différée — `CIRC-6887`
+- circulaire modificative des circulaires : DPMA/SDPM/C2007-9627, DPMA/SDPM/C2007-9629, DPMA/SDPM/C2007-9630, DPMA/SDPM/C2008-9609 — `CIRC-11483`
+- Accès à la 1ère classe et à la hors-classe du corps des personnels de direction - année 2009 — `CIRC-780`
+- Affectation des personnels enseignants spécialisés du premier degré en Nouvelle-Calédonie et à — `CIRC-817`
+- CAHIER DES CHARGES DU DISPOSITIF DE CONTROLE DU REGLAGE DES FEUX D’ECLAIRAGE DU VEHICULE — `CIRC-26556`
+- CIRCULAIRE N° 0-57192-2008/DEF/DCCM/ADM/UNITES modifiant la circulaire n° 200/DEF/DCCM/ADM/UNITÉS du 17 décembre 2003 mettant en service le registre des actes d'administration — `CIRC-12355`
+- Coopérative scolaire — `CIRC-482`
+- Instruction n° 311375/DEF/SGA/DRH-MD/SRHC/RSSF1 relative à la composition des commissions consultatives paritaires des agents non titulaires du ministère de la défense et à l'élection des représentants du personnel à ces commissions — `CIRC-29001`
+- Mises à disposition de la Polynésie française des personnels enseignants spécialisés du premier — `CIRC-787`
+- Modalités de titularisation et organisation de l'année de la formation des professeurs stagiaires relevant de l'enseignement agricole public issus des concours externes, internes et troisième concours 2008 et issus de la liste d'aptitude — `CIRC-8288`
+- Organisation et évaluation de l'année de stage des conseillers principaux d'éducation stagiaires issus des concours externe et interne. Année scolaire 2008-2009 — `CIRC-13298`
+- Présentation des dispositifs d'appui à la préparation aux concours internes 2009 et 2010 d'accès au corps des ingénieurs de l'agriculture et de l'environnement (IAE) — `CIRC-8004`
+- organisation de la réalisation des Plans de Réduction du Bruit dans l'Environnement et de leur contenu pour les infrastructures routières nationales et ferroviaires, les plus circulées, en tenant compte particulièrement de la politique nationale de résorption des points noirs du bruit. Les PPBE des axes dont la cartographie était requise en 2007 étaient à réaliser pour le 18 juillet 2008. Il conviendra de respecter au mieux cette échéance — `CIRC-26769`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/E3/DGFP/5B/200 8/DSS/252 du 24 juillet 2008 relative a la generalisation de la teletransmission aux caisses des elements de facturation, selon les normes B2 et NOEMIE, dans les etablissements de sante anterieurement en dotation globale — `CIRC-4568`
+- Formation des auxiliaires de vie scolaire — `CIRC-483`
+- Initiation et randonnée accompagnées en véhicule nautique à moteur par des stagiaires du BPJEPS « motonautisme » — `CIRC-26813`
+- Postes d'enseignement et d'éducation relevant de l'A.E.F.E. - rentrée 2009 — `CIRC-837`
+- Taux horaire des indemnités allouées au personnel non examinateur (SMIC horaire) pour participation aux examens et concours de l'enseignement agricole, applicable à compter du 1er juillet 2008, — `CIRC-13442`
+- Accompagnement territorial du redéploiement des armées — `CIRC-75`
+- CIRCULAIRE N° 0-56111-2008/DEF/DPMM/SRM/OFF relative au concours dadmission en première année à lécole navale ouvert au personnel militaire de la marine, en 2009 — `CIRC-11114`
+- Circulaire de la DSJ 2008 – 05 AB1 du 25 juillet 2008 relative à l’indemnisation des conseillers prud’hommes et portant application du décret no 2008-560 du 16 juin 2008 — `CIRC-3256`
+- Circulaire relative à l'indemnisation des conseillers prud'hommes et portant application du décret n° 2008-560 du 16 juin 2008 (accompagnée de ses 7 annexes) — `CIRC-2799`
+- Guide 2008 pour la saisie des voeux d'affectation par internet à l'usage des lauréats des concours I.T.R.F — `CIRC-849`
+- Instruction relative à la procédure applicable aux mouvements réalisés par oleoduc — `CIRC-6465`
+- Opérations de mutation des personnels de direction - rentrée 2009 — `CIRC-858`
+- Questions-Réponses DGT du 25 juillet 2008 concernant les forfaits en jours pour les cadres — `CIRC-2420`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/5C/SG/SAFSL/SDTPS/BACS/2008/255 du 28 juillet 2008 relative au redressement d’assiette sur la base d’une rémunération forfaitaire institué par les articles L.741-10-2 du code rural et L.242-1-2 du code de la sécurité sociale — `CIRC-6600`
+- Mise en place de r??f??rents nationaux et de personnes ressources — `CIRC-3875`
+- Modalités de mise en uvre et de gestion de l'indemnité compensatoire de contraintes environnementales (ICCE) — `CIRC-23050`
+- Prolongation de délai dans le cadre des mesures de crise mises en place en faveur des éleveurs de porcs (FAC et prêts de crise) — `CIRC-24558`
+- Prolongation de délai dans le cadre du fonds d'allégement des charges en faveur des éleveurs d'ovins allaitants touchés par les conséquences de la crise économique affectant ce secteur de production pour l'année 2008 — `CIRC-24966`
+- Validation des télé-déclarations en dehors des heures douverture du bureau — `CIRC-16921`
+- recommandation de sécurité immédiate concernant la mise en sécurité de certaines cabines de téléphériques évoluant en France — `CIRC-26689`
+- Circulaire du Ministre de l'intérieur, de l'outre mer et des collectivités territoriales, du Ministre du budget, des comptes publics et de la fonction publique, n°B10/2008/300 en date du 29 juillet 2008, adressée aux préfets de région (pour attribution), au Ministre d'Etat, aux Ministres, au secrétariat général; sur la mise en œuvre, des allocations pour la diversité de la fonction publique, au titre de l’année universitaire 2008/2009 — `CIRC-2626`
+- Circulaire relative à la diffusion et à la répartition de la documentation dans les unités de gendarmerie — `CIRC-26427`
+- Exécution 2008 du programme SPORT — `CIRC-25857`
+- INSTRUCTION N° 1454/DEF/PMAT/DIR/RH/LEG relative aux opérations administratives à effectuer à l'occasion du service hors métropole — `CIRC-4064`
+- Offices publics de l'habitat — `CIRC-6052`
+- Rappel sur la procédure d'alerte fièvre aphteuse — `CIRC-10251`
+- Régime indemnitaire des agents comptables par adjonction de service de l'enseignement agricole public. Modalités de paiement à partir de l'année 2008 — `CIRC-15714`
+- Traitement de la procédure de groupage dans le cadre de la télé-procédure — `CIRC-14718`
+- Candidatures à des postes dans des établissements de la Mission laïque française à l'étranger - — `CIRC-859`
+- Circulaire du Premier Ministre, en date du 30 juillet 2008, adressée aux Préfets de région et de département relative à la mise en place des délégués du Préfet dans les quartiers prioritaires de la Politique de la ville — `CIRC-3144`
+- Circulaire n° 52319 SG (Premier ministre) du 30 juillet 2008 relative à la mise en place des délégués du préfet dans les quartiers prioritaires de la politique de la ville — `CIRC-2818`
+- Circulaire relative aux engagements de gestion des propriétés non bâties situées en zones humides permettant de bénéficier des dispositions de l'article 1395 D du code général des impôts instituant une exonération temporaire de la taxe foncière sur les pr — `CIRC-24883`
+- Contrôles sur place et réductions relatifs à la conditionnalité des aides pour la campagne 2008 — `CIRC-18263`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 1 — `CIRC-17600`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 — `CIRC-16916`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 - Dotation complémentaire — `CIRC-7733`
+- Instruction relative au role de l'Etat dans l'accompagnement des restructurations, le reclassement des salaries licencies et la revitalisation des bassins d'emplois — `CIRC-581`
+- Préparation de la répartition de la dotation globale de fonctionnement des communes, des établissements publics de coopération intercommunale (EPCI) à fiscalité propre, des départements et de la dotation globale d'équipement des communes et des départements au titre de l'année 2009 — `CIRC-14740`
+- Réglementation des transferts de droits à prime dans les secteurs bovin et ovin — `CIRC-8935`
+- CIRCULAIRE N° 0-62196-2008/DEF/DPMM/SDG relative à la procédure dattribution du congé pour convenances personnelles non rémunéré — `CIRC-13896`
+- Circulaire du 31 juillet 2008 relative aux engagements de gestion des propriétés non bâties situées en zones humides permettant de bénéficier des dispositions de l’article 1395 D du code général des impôts instituant une exonération temporaire de la taxe foncière sur les propriétés non bâties — `CIRC-27225`
+- Fièvre catarrhale ovine - identification et recensement des foyers en lien avec la circulation virale — `CIRC-7524`
+- Mise en uvre du Programme opérationnel FEP - mesure 1.2 article 24 1-v -arrêt temporaire d'activité lié à la fermeture de la pêche de l'anchois dans la sous zone CIEM VIII du25 juillet au 31 décembre 2008 — `CIRC-14905`
+- CIRCULAIRE N° 327425/DEF/SGA/DRH-MD/GCPC relative à l'application des dispositions des décrets n° 2007-1470 du 15 octobre 2007 et n° 2007-1942 du 26 décembre 2007 sur la formation tout au long de la vie des agents de l'État — `CIRC-43597`
+- CIRCULAIRE N° 327425/DEF/SGA/DRH-MD/GCPC relative à l'application des dispositions des décrets n° 2007-1470 du 15 octobre 2007 et n° 2007-1942 du 26 décembre 2007 sur la formation tout au long de la vie des agents de l'État (à jour de son 2e modificatif) — `CIRC-34188`
+- Elaboration des budgets opérationnels de programme 2009-2011 — `CIRC-1033`
+- Plan Végétal pour l'Environnement (PVE) — `CIRC-23416`
+- Certification C2i. niveau 1 : organisation générale, modalités de préparation et de certification — `CIRC-1148`
+- Circulaire interministérielle N°SDFE/DPS/DGAS/DGALN/2008/260 du 04 août 2008 relative à l'hébergement et au logement des femmes victimes de violences — `CIRC-1342`
+- Circulaire interministérielle SDFE/DPS/DGAS/DGALN n°2008-260 du 4 août 2008 relative à l’hébergement et au logement des femmes victimes de violences — `CIRC-184`
+- Labellisation 2008-2009 des pôles des filières d'accès au sport de haut niveau — `CIRC-25858`
+- Liste des navires retenus au titre de la bourse d'échange — `CIRC-15748`
+- Plan pour une p??che durable et responsable - D??finition des modalit??s du deuxi?sme versement de l'aide mise en place en faveur des navires de p??che et des marins les plus concern??s par le contexte ??conomique depuis le 1er f??vrier — `CIRC-4122`
+- CIRCULAIRE N° 330218/DEF/SGA/DRH-MD relative à la mise en uvre de l'entretien professionnel et de la reconnaissance de la valeur professionnelle des attachés d'administration du ministère de la défense — `CIRC-10275`
+- Circulaire DGEC n° 807067 du 05/08/08 relative au régime des transports de gaz par canalisations — `CIRC-28442`
+- Fièvre catarrhale ovine - vaccination - BTV8 - enquête - stock — `CIRC-6130`
+- INSTRUCTION N° 230637/DEF/SGA/DRH-MD/FM/4 pour l'application aux ayants cause des militaires décédés ou disparus au cours des opérations extérieures, des dispositions prévues en matière de délégation de solde — `CIRC-43493`
+- INSTRUCTION N° 230637/DEF/SGA/DRH-MD/FM/4 pour l'application aux ayants cause des militaires décédés ou disparus au cours des opérations extérieures, des dispositions prévues en matière de délégation de solde (à jour de son 1er modificatif) — `CIRC-35920`
+- Instruction de traitement, tri et conservation des archives produites par les services déconcentrés du Trésor - Comptabilité générale et dépôts et services financiers — `CIRC-302`
+- Module 4 du dispositif de formation relatif à la valorisation non alimentaire de la biomasse et à ses filières (additif à la note de service SG/SRH/SDDPRS/N2008-1089 ou DGPEI/SPM/N2008-4013 du 25 mars 2008) — `CIRC-7650`
+- Réforme du régime de la mise à disposition des fonctionnaires de l’Etat — `CIRC-2944`
+- Fièvre catarrhale ovine - Indemnisation des euthanasies et des mortalités — `CIRC-8959`
+- INSTRUCTION N° 311515/DEF/SGA/DRH-MD/SRHC/RSSF relative à l'attribution d'une allocation spécifique de cessation anticipée d'activité à certains ouvriers de l'État, fonctionnaires et agents non titulaires relevant du ministère de la défense — `CIRC-8439`
+- PACTE - Recrutements au titre de 2008 — `CIRC-10453`
+- Relative à la délivrance de l'option « eaux intérieures » suite à l'utilisation d'un bateau faiblement motorisé; application de l'article 13 du décret n° 2007-1167 du 2 août 2007 — `CIRC-26794`
+- Travail à temps partiel des personnels enseignants du premier degré exerçant dans les écoles — `CIRC-484`
+- Circulaire du 07/08/2008 relative aux dispositions transitoires relatives à l’équipement commercial de la loi de modernisation de l’économie — `CIRC-27270`
+- Facilités d’horaires accordées aux pères ou mères de famille fonctionnaires et employés des services publics à l’occasion de la rentrée scolaire — `CIRC-2945`
+- CIRCULAIRE DHOS/F2/F3/F1/DSS/A1/2008/264 du 08 aout 2008 relative a la campagne tarifaire 2008 des etablissements de sante — `CIRC-14464`
+- Fonds structurels européens - Gestion de subventions globales par les collectivités territoriales et les établissements publics de coopération intercommunale (EPCI) — `CIRC-13436`
+- INSTRUCTION N° 2008-31819/DEF/DCSSF/SDT relative aux vérifications périodiques et à l'entretien des lignes de mouillage — `CIRC-20626`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 1 — `CIRC-16925`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - Intervet — `CIRC-20026`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - Sommet de l'Elevage — `CIRC-7060`
+- Fonds d'épargne forestière (FEF) destiné aux collectivités territoriales, sections de communes, syndicats intercommunaux de gestion forestière, syndicats mixtes de gestion forestière, sections de communes et groupements syndicaux forestiers — `CIRC-22200`
+- INSTRUCTION DHOS/P3/2008/265 du 12 aout 2008 prise pour l-application des dispositions de l-article 49 de la loi 2007-148 du 2 fevrier 2007 de modernisation de la fonction publique — `CIRC-15892`
+- Mise en œuvre du décret n ° 2008-338 du 14 avril 2008 fixant les nouveaux taux de calcul des contributions patronales et des cotisations salariales à la pêche et aux cultures marines — `CIRC-26894`
+- Modification de l'annexe 6 de la note de service DGAL/SDSPA/N2008-8098 du 24 avril 2008 - Visite sanitaire obligatoire en élevage bovin - campagne 2007-2008 — `CIRC-9784`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente — `CIRC-22861`
+- CIRCULAIRE N° 302042/DEF/PMAT/RES/GI relative au recrutement au choix au grade de major de réserve de l'armée de terre en 2008 — `CIRC-9682`
+- Circulaire DEB/PVEM n°08/04 Du 13/08/2008 relative au Programme de réalisation de nouveaux plans nationaux de restauration en 2009 — `CIRC-29575`
+- Circulaire DGS/RI1 n° 2008-275 du 13 août 2008 relative à l'application de la recommandation de vaccination par le BCG des enfants et adolescents exposés au risque de tuberculose — `CIRC-16808`
+- INSTRUCTION N° 383205 modifiant l'instruction n° 301238/DEF/DFP/PER/3 du 19 mai 2004 instituant une indemnité de départ volontaire en faveur de certains ouvriers de la société nationale GIAT industries placés sous le régime défini par le décret n° 90-582 du 9 juillet 1990 — `CIRC-14229`
+- Opération "Escrime-toi pour 2010" d'accompagnement des championnats du monde d'escrime 2010 à Paris et pratique de l'escrime "Premières touches" dans les écoles élémentaires — `CIRC-29474`
+- Circulaire du 18 août 2008 relative aux attributions des délégués ministériels de zone — `CIRC-27844`
+- Circulaire du 18 novembre 2008 relative à la prise en compte de l'environnement dans la procédure d'aménagement foncier agricole et forestier — `CIRC-29531`
+- Fièvre catarrhale ovine - Vaccination - Petits ruminants - Mise à disposition vaccin BTV 8 — `CIRC-11156`
+- Assistants d'éducation — `CIRC-861`
+- CIRCULAIRE N° 0-55877-2008/DEF/DPMM/SRM/OFF relative au concours d'admission sur titres en deuxième année de l'école navale et de recrutement sur titres dans le corps des officiers de marine, en 2009 — `CIRC-8789`
+- Conditions de mise en œuvre du programme de la langue des signes française à l’école primaire — `CIRC-2167`
+- NOTE D'INFORMATION INTERMINISTERIELLE du 21 août 2008 relative à l'enquête nationale relative à la lutte contre l'habitat indigne portant sur l'année 2007 — `CIRC-7392`
+- CIRCULAIRE DHOS/DGAS/G3/5B/2008/281 du 22 aout 2008 relative aux modalites de versement de la contribution prevue a l-article 116 de la loi 86-33 du 9 janvier au benefice du Centre national de gestion des praticiens hospitaliers et des personnels de direction de la Fonction publique hospitaliere — `CIRC-12704`
+- Note de service : Renouvellements des contrats d’objectifs triennaux (COT) entre l’Etat et les entreprises adaptées (EA) au 1er janvier 2009 — `CIRC-2820`
+- Orientation sur les priorités interministérielles fixées à la formation professionnelle tout au long de la vie des fonctionnaires de l'État (année 2009) — `CIRC-2937`
+- Réforme de la carte des agences comptables des EPLE — `CIRC-485`
+- Circulaire du 25 août 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics + Rectificatif — `CIRC-27942`
+- Cycle sup??rieur de management du minist?sre de l'agriculture (CSMA) — `CIRC-5566`
+- Prolongation de délai dans le cadre du fonds d'allégement des charges mis en place en faveur des agriculteurs touchés par les conséquences de calamités agricoles reconnues par un arrêté préfectoral qui mettait en place des prêts bonifiés calamités — `CIRC-22111`
+- Répartition du concours particulier créé au sein de la dotation générale de décentralisation au titre de l'établissement et de la mise en oeuvre des documents d'urbanisme. Exercice 2008 — `CIRC-11003`
+- CIRCULAIRE NA? 2008-25933/DEF/DCSSF/SDT relative ? la conduite et ? l'entretien courant des circuits hydrauliques des lignes propulsives — `CIRC-5183`
+- Mise en oeuvre de la loi n° 2008-790 du 20 août 2008 créant un droit d'accueil au profit des élèves des écoles maternelles et élémentaires — `CIRC-15790`
+- Mise en œuvre de la loi n° 2008-790 du 20 août 2008 créant un droit d'accueil au profit des élèves des écoles maternelles et élémentaires — `CIRC-25834`
+- Note de service relative au dispositif national d'appui à la prise de fonction des nouveaux enseignants et formateurs contractuels pour l'année scolaire 2008 - 2009 — `CIRC-18857`
+- Thèmes des Travaux Pratiques Encadrés en classe de première de baccalauréat général série S biologie-écologie-agronomie — `CIRC-8971`
+- Appel à propositions d'action contribuant aux missions de développement des territoires au sein des établissements publics locaux d'enseignement et de formation professionnelle agricole. Pour la réalisation de l'action, les établissements dont la proposition sera retenue bénéficieront d'une décharge équivalente à un tiers temps d'enseignement pour un ingénieur titulaire (IGREF ou IAE) ou un personnel titulaire de l'équipe pédagogique — `CIRC-16264`
+- CIRCULAIRE N° 7055/DEF/CoFAT/DF/BFD/RGE relative à l’obtention du brevet d’aptitude de spécialité du deuxième degré du domaine « renseignement », nature de filière « recherche humaine », spécialité « missions spéciales » — `CIRC-5053`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - FORT DODGE — `CIRC-7014`
+- Fièvre catarrhale ovine - Vaccination - Bovins et petits ruminants- Mise à disposition vaccin BTV 1 — `CIRC-16835`
+- Appel à projets 2009 pour le dispositif expérimental concernant les ingénieurs (IGREF, IAE ) chefs de projet de partenariat au sein des établissements publics locaux d'enseignement et de formation professionnelle agricoles — `CIRC-16380`
+- Appel à projets 2009 pour le dispositif expérimental concernant les ingénieurs (IGREF, IAE ) chefs de projet de partenariat au sein des établissements publics locaux d'enseignement et de formation professionnelle agricoles — `CIRC-20902`
+- Fi?svre catarrhale ovine - Vaccination - Bovins - Mise ? disposition vaccin BTV 8 - INTERVET et FORT DODGE — `CIRC-4168`
+- Nominations à l'Institut universitaire de France - rentrée 2009 — `CIRC-671`
+- Composition et fonctionnement des instances de la vie lycéenne — `CIRC-680`
+- Dépôt et instruction des candidatures à un poste de personnel d'encadrement relevant de — `CIRC-862`
+- INSTRUCTION N° 0-56998-2008/DEF/DPMM/3/RA relative à la disponibilité dans la réserve militaire — `CIRC-4690`
+- Élection des délégués pour la vie lycéenne à la rentrée scolaire 2008-2009 — `CIRC-658`
+- Fièvre catarrhale ovine - Détermination des périmètres interdits — `CIRC-21789`
+- INSTRUCTION N° 49000/DEF/GEND/RH/GP/PRM relative à la réserve citoyenne — `CIRC-14190`
+- Rectificatif à la note de service SG/SRH/SDDPRS/N2008-1167 du 15 juillet 2008 relative à la note d'orientation pour la formation continue des personnels en 2009-2010-2011 — `CIRC-16353`
+- Modalités de mise à jour des informations relatives aux établissements dans l'application Genome web — `CIRC-8364`
+- Épreuve E1 Français du baccalauréat technologique STAV — `CIRC-9596`
+- CIRCULAIRE N° 105018/DEF/PMAT/GDA/RH/S/OFF relative à l'attribution du diplôme de qualification supérieure en 2009 — `CIRC-9490`
+- CIRCULAIRE N° 2008-33085/DEF/DCSSF/SDT relative aux règles dentretien applicables aux moteurs Wartsila 16V32LNE utilisés sur les bâtiments de projection et de commandement type Mistral — `CIRC-16251`
+- Conditions d'application du décret n° 2008-382 du 21 avril 2008 relatif aux emplois d'expert de haut niveau et de directeur de projet des administrations de l'État et de ses établissements publics — `CIRC-26342`
+- Conditions d'application du décret n° 2008-382 du 21 avril 2008 relatif aux emplois d'expert de haut niveau et de directeur de projet des administrations de l'État et de ses établissements publics — `CIRC-2935`
+- Consultation des ??quipes p??dagogiques sur le projet de r??f??rentiels de certification et de formation du brevet de technicien sup??rieur agricole option Viticulture-A?nologie - domaine professionnel — `CIRC-5956`
+- Dispositif de préparation au concours de recrutement CAPESA INTERNE -section Mathématiques — `CIRC-11412`
+- Dispositif de préparation au concours interne de recrutement PLPA2 - section information-documentation — `CIRC-6537`
+- Dispositif de préparation au concours interne de recrutement PLPA2 - section sciences et techniques des agro-équipements — `CIRC-19272`
+- Dispositif de préparation au concours interne de recrutement PLPA2 - section éducation socio-culturelle — `CIRC-13673`
+- Fièvre catarrhale ovine - Vaccination - Bovins et petits ruminants- Mise à disposition vaccin BTV 1 — `CIRC-19931`
+- Mise en uvre des journées régionales (2009) et des journées nationales (2010) de la coopération internationale — `CIRC-13150`
+- Programme "Brigitte Sauzay" — `CIRC-630`
+- Programme "Voltaire" - campagne 2009 — `CIRC-631`
+- Recueil des propositions pour la campagne de primes 2008 — `CIRC-6704`
+- Suppression des postes FONJEP CRIB — `CIRC-11670`
+- CIRCULAIRE N° 13002/DEF/DCMAT/SDT/AE/PL relative à l'organisation et à l'exécution du maintien en condition du matériel de vol de pente dans les corps de troupe — `CIRC-18630`
+- CIRCULAIRE N° 13634/DEF/DCSSA/RH/PF relative à l'admission au centre préparant au diplôme d'état d'infirmier de l'école du personnel paramédical des armées de Toulon en 2009, dans la cadre de la promotion et de la réorientation professionnelle — `CIRC-13281`
+- Circulaire NOR:IMIG0800039C du 5 septembre 2008 relative aux dispositions du décret n° 2008-634 du 30 juin 2008 relatif aux autorisations de travail délivrées à des étrangers et modifiant le code du travail — `CIRC-29255`
+- Indemnités compensatoires de handicaps naturels (ICHN) - Campagne 2008 — `CIRC-23373`
+- Mesures de FAC en faveur des ostréiculteurs spécialisés en production de naissains et de demi-élevage touchés par les conséquences des mortalités ostréicoles affectant ce secteur de production — `CIRC-11979`
+- Mesures en faveur des ostréiculteurs touchés par les conséquences des mortalités ostréicoles affectant ce secteur de production — `CIRC-8448`
+- Régime d'attribution de concessions de logements aux fonctionnaires de la police nationale — `CIRC-31988`
+- CIRCULAIRE DHOS/P1/2008/287 du 8 septembre 2008 relative aux remontees statistiques des DDASS, DRASS, s-agissant des ressortissants communautaires (commande de la commission europeenne — `CIRC-21054`
+- CIRCULAIRE N° 0-68163-2008/DEF/DCCM/LOG/COMB relative à l'admission aux fournitures de la marine de graisses pour matériel alimentaire — `CIRC-9634`
+- CIRCULAIRE N° 0-68164-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 320/DEF/DCCM/LOG/COMB du 13 septembre 2000 relative aux solvants dégraissants de sécurité admis aux fournitures de la marine — `CIRC-16587`
+- Concours externes du CAPES et CAFEP correspondant - session 2009 — `CIRC-863`
+- Définition des épreuves obligatoires de langues vivantes en séries S.T.G. et S.T.2S. applicables à compter de la session 2009 de l'examen — `CIRC-2137`
+- Libéralisation des conditions financières du détachement des fonctionnaires de l’État, territoriaux et hospitaliers — `CIRC-26343`
+- Règles particulières applicables à la communication des données couvertes par le secret médical — `CIRC-3166`
+- Réforme du régime de la mise à disposition des fonctionnaires de l'Etat — `CIRC-3165`
+- Appel à candidature pour une inscription au titre de la rentrée scolaire 2010 sur les listes d'aptitude aux emplois de direction de 1ère et de 2ème classes — `CIRC-21062`
+- Circulaire DEB/PVEM NQ 08/05 du 09/09/2008 relative à la Mise en oeuvre du plan de gestion du grand cormoran pour la campagne d’hivernage 2008/2009: cadrage technique national en ce qui concerne le volume maximal de prélèvements possibles par département et les conditions techniques des prélèvements — `CIRC-29577`
+- INSTRUCTION N° 18/DEF/EMM/MDR/SST relative à l'entretien et à la vérification des équipements sportifs en service dans les organismes de la marine (à jour de son 1er modificatif) — `CIRC-32908`
+- CIRCULAIRE N° 2008-33899/DEF/DCSSF/SDT relative aux règles dentretien applicables aux moteurs Baudoin 6 S108 S utilisés sur les pontons grues automoteurs — `CIRC-19875`
+- CIRCULAIRE N° 2008-33903/DEF/DCSSF/SDT relative aux règles dentretien applicables aux moteurs Baudoin 6 S111 SR utilisés sur les pontons grues automoteurs — `CIRC-19411`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - Intervet — `CIRC-9796`
+- Modalités de titularisation et organisation de l'année de la formation des professeurs stagiaires relevant de l'enseignement agricole public issus des concours externes, internes et troisième concours 2008 et issus de la liste d'aptitude (Additif à la note de service DGER/SDEDC/N2008-2089 du 23 juillet 2008) — `CIRC-16577`
+- Procédures d'accueil, dans un établissement d'enseignement agricole, des élèves et étudiants de l'enseignement supérieur court en situation de handicap — `CIRC-7941`
+- Circulaire NOR:IMIM0800040C du 11 septembre 2008 relative au démantèlement des obstacles à la libre circulation aux frontières terrestres intérieures — `CIRC-29256`
+- Conduite à tenir en cas d'absence de notification d'arrivée des navires relevant du régime des inspections renforcées — `CIRC-26622`
+- Demandes de principe des personnels de l'enseignement public agricole technique pour la rentrée scolaire 2009 — `CIRC-10665`
+- Fiscalité des produits énergétiques - Régime fiscal du gaz naturel — `CIRC-12385`
+- Nouvelle offre de cautionnement des droits au comptant — `CIRC-7111`
+- Reclassement des personnels enseignants en CDI — `CIRC-14151`
+- CIRCULAIRE DHOS/OPRC/2008/289 du 12 septembre 2008 relative au programme hospitalier de recherche Clinique -PHRC- 2009 — `CIRC-15444`
+- Association des services départementaux de l'architecture et du patrimoine (SDAP) à la préparation et à l'élaboration des schémas territoriaux éoliens et des zones de développement de l'éolien (ZDE). Rôle des SDAP dans l'implantation d'aérogénérateurs hors ZDE — `CIRC-407`
+- CIRCULAIRE DHOS/O2/O1/DGS/MC3/2008/291 du 15 septembre 2008 relative a la mise en oeuvre du volet sanitaire du plan Alzheimer 2008-2012 — `CIRC-17556`
+- CIRCULAIRE n° DHOS/O2/O1/DGS/MC3/2008/291 du 15 septembre 2008 — `CIRC-566`
+- CIRCULAIRE n° DHOS/O2/O1/DGS/MC3/2008/291 du 15 septembre 2008 — `CIRC-574`
+- Circulaire BSEI n° 08-178 du 15/09/08 relative à la sécurité des canalisations de transport — `CIRC-28733`
+- Circulaire du 15 septembre 2008 relative à l’étude de l’impact des classements des cours d’eau sur les différents usages de l’eau — `CIRC-31656`
+- Concours Jeunes ambassadeurs des sciences en Inde, 2008-2009 — `CIRC-633`
+- Thèmes d'études pour l'épreuve de spécialité de la série S.T.G. - session 2009 — `CIRC-2138`
+- Brucellose des bovinés : application de l'arrêté du 22 avril 2008 — `CIRC-12059`
+- Dispositif de formation sur les deuxième et troisième modules du logiciel CASCADE (Création Assistance Suivi et Contrôle des Autorisations et Déclarations dans le domaine de l'Eau) à destination des agents des services de police de l'eau — `CIRC-18939`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - Intervet — `CIRC-9972`
+- INSTRUCTION N° 14278/DEF/DCSSA/RH/PF relative aux programmes et aux modalités de déroulement des concours ouverts pour l'attribution du niveau de qualification de praticien professeur agrégé — `CIRC-16277`
+- Modification de la note de service relative à la conservation des notes obtenues à l'examen — `CIRC-2139`
+- Programme préparatoire à l'épreuve A2 du brevet de technicien "métiers de la musique" - session — `CIRC-673`
+- Additif de la note de service DGER/SDEDC/N2008-2013 : dispositif de préparation au concours de recrutement PLPA2 - section information-documentation — `CIRC-19956`
+- CIRCULAIRE N°DGS/MC2/2008/292 du 17 septembre 2008 relative aux modalités d'application de la seconde phase de l'interdiction de fumer dans les lieux à usage collectif — `CIRC-18394`
+- Concours particulier de la dotation générale de décentralisation (DGD) relatif à la compensation des accroissements de charges résultant de la souscription de contrats destinés à garantir les communes et leurs groupements contre les risques contentieux liés à la délivrance des autorisations d'utilisation du sol. Exercice 2008 — `CIRC-7828`
+- INSTRUCTION N° 0-36766-2008/DEF/EMM/ORJ modifiant linstruction n° 31/DEF/EMM/PL/ORA du 16 juin 2005 relative à lorganisation de la force maritime des fusiliers marins et commandos — `CIRC-7863`
+- Possibilité de valider certains services de non titulaires accomplis en CFA et CFPPA — `CIRC-13763`
+- Questions-Réponses DGT mis à jour le 17 septembre 2008 relatif à la rupture conventionnelle en application de la loi n° 2008-596 du 25 juin 2008, du décret n° 2008-715 du 18 juillet 2008 et de l'arrêté ministériel du 18 juillet 2008 — `CIRC-2762`
+- Réduction de TIC en faveur des biocarburants — `CIRC-8006`
+- Circulaire IMIK0800041C du 18 septembre 2008 relative à la mise en oeuvre de la nouvelle politique d’immigration professionnelle — `CIRC-29118`
+- Fonds structurels européens - gestion de subventions globales par les collectivités territoriales et les établissements publics de coopération intercommunale (EPCI) — `CIRC-21374`
+- INSTRUCTION N° 5257/DEF/DCSEA/SDA relative au contrôle de la condition physique du militaire pour le service des essences des armées (à jour de son 1er modificatif) — `CIRC-35109`
+- Instruction du 19 septembre 2008 fixant la liste des classes et types d’avions et la liste des types d’hélicoptères — `CIRC-28127`
+- Actions de formation continue destinées aux enseignants en fonction dans les établissements — `CIRC-864`
+- CIRCULAIRE NA? 5304/DEF/DCSEA/SDA/2/RFR relative ? la pr??paration par correspondance au concours d'admission au dipl?Zme technique essences de l'enseignement militaire sup??rieur du 1er degr?? — `CIRC-3758`
+- Comptes épargne-temps des directeurs et directeurs adjoints des établissements publics locaux d'enseignement et de formation professionnelle agricole — `CIRC-10066`
+- Comptes épargne-temps des directeurs et directeurs adjoints des établissements publics locaux d'enseignement et de formation professionnelle agricole — `CIRC-17294`
+- Concours général agricole des produits session 2009 — `CIRC-23801`
+- Mise en uvre d'un plan de sortie de flotte pour les navires pêchant l'anchois prévu par l'arrêté du ministre de l'agriculture en date du 29 juillet 2008 — `CIRC-16532`
+- Mise à disposition de personnels des services déconcentrés et des établissements d'enseignement agricole durant le 46ème Salon International de l'Agriculture (SIA) et le 118ème Concours Général Agricole (CGA) — `CIRC-23759`
+- Évaluation de l'éducation physique et sportive à compter de la session 2009 — `CIRC-2146`
+- Circulaire du 23 septembre 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics + Rectificatif — `CIRC-28103`
+- Circulaire interministérielle du 23 septembre 2008 relative à la surveillance des intoxications au monoxyde de carbone — `CIRC-18824`
+- Fièvre catarrhale ovine - Sommet de l'Elevage — `CIRC-9801`
+- INSTRUCTION N° 50192/DEF/SGA/DAJ/APM/BPA/SRH modifiant linstruction n° 50201/DEF/SGA/DAJ/APM/PERS du 22 août 2007 relative au recrutement des sous-officiers commis greffiers de carrière du service de la justice militaire — `CIRC-8141`
+- Prolongation de délai dans le cadre du fonds d'allégement des charges mis en place en faveur des serristes touchés par les conséquences de la crise économique affectant ce secteur de production — `CIRC-23349`
+- Actualisation des laboratoires agréés pour le dépistage de l'anémie infectieuse des équidés, l'artérite virale équine et la métrite contagieuse équine — `CIRC-17699`
+- Cette note de service annule la circulaire du 8 juillet 1986 (organisation des BPA par certificats) — `CIRC-16017`
+- Circulaire d'application du décret n° 2008-843 du 25 août 2008 rezlatif au fonds de solidarité en faveur des collectivités territoriales et de leurs groupements touchés par des catastrophes naturelles — `CIRC-4941`
+- Fièvre catarrhale ovine - Vaccination - Bovins - Mise à disposition vaccin BTV 8 - Dotation complémentaire - Enquête — `CIRC-12531`
+- Rectificatif à la note de service SG/SRH/SDDPRS/N2008-1210 du 16/09/2008 relative au dispositif de formation sur les deuxième et troisième modules du logiciel CASCADE — `CIRC-13278`
+- Réforme des taxes locales sur la publicité — `CIRC-15277`
+- Circulaire DGT n°2008/15 du 25 septembre 2008 relatives aux dispositions financières applicables aux élections prud'homales — `CIRC-1795`
+- Accès à la hors-classe des conseillers d'administration scolaire et universitaire - année 2009 — `CIRC-891`
+- Accès à la hors-classe des inspecteurs de l'Éducation nationale - année 2009 — `CIRC-865`
+- INSTRUCTION N° 2001/DEF/DGSIC relative à la mise en oeuvre de la lutte informatique défensive au sein du ministère de la défense — `CIRC-18086`
+- Parution du programme national de formation (PNF) pour l'année 2009 et modalités d'inscription — `CIRC-17836`
+- Parution du programme national de formation (PNF) pour l'année 2009 et modalités d'inscription — `CIRC-9678`
+- Prévention de certaines maladies chez les animaux aquatiques et mesures de lutte contre ces maladies — `CIRC-13709`
+- Qualité des photographies sur le permis plaisance — `CIRC-26869`
+- Régime fiscal du carburant utilisé pour des essais dans l'industrie automobile et du carburant contenu dans les réservoirs des véhicules neufs — `CIRC-10073`
+- Financement des structures chargées du programme régionnal d'animation des missions locales — `CIRC-2703`
+- Application par les collectivités territoriales des règles communautaires de concurrence relative aux aides publiques aux entreprises chargées de la gestion d'un service d'intérêt économique général (SIEG) - élaboration du rapport 2008 - présentation harmonisée de données — `CIRC-17082`
+- Circulaire d'application du décret n 92-376 du 1er avril 1992 modifié fixant les modalités d'organisation et de tenue des consultations électorales prévues à l'article 4 de la loi n 91-411 du 2 mai 1991 modifiée — `CIRC-7202`
+- Circulaire relative aux attributions des échelons de commandement de la gendarmerie outre-mer — `CIRC-25600`
+- Instruction n° 080322/DGAC/DTA du 30 septembre 2008 relative à la doctrine d’emploi de la gendarmerie des transports aériens — `CIRC-27900`
+- Application GINA - Mise en service — `CIRC-26817`
+- CIRCULAIRE DHOS/OPRC/2008/302 du 1er octobre 2008 relative au recensement des techniques innovantes couteuses hors champ du cancer en vue de preparer l-appel a projets du programme national de soutien pour 2009 — `CIRC-9815`
+- Circulaire du 01/10/08 accompagnant les arrêtés relatifs aux dépôts de papier et carton relevant de la rubrique 1530 de la nomenclature des installations classées — `CIRC-28326`
+- Circulaire du 1er octobre 2008 relative aux unités touristiques nouvelles en montagne — `CIRC-27248`
+- PROCEDURE DE CONTROLE DE LA CONFORMITE DU DISPOSITIF DE CONTROLE DU REGLAGE DES FEUX D’ECLAIRAGE DU VEHICULE — `CIRC-26603`
+- Réponses de la DPJJ au rapport 2007 des inspecteurs hygiène et sécurité (IHS) — `CIRC-3255`
+- CIRCULAIRE NÃ‚Â° 2008-37890/DEF/DCSSF/SDT relative au suivi en service par analyse dÃ‚Â’huile des moteurs diesels gÃƒÂ©nÃƒÂ©rateurs, des stations dÃ‚Â’huile intÃƒÂ©rieure et extÃƒÂ©rieure et du groupe turbines rÃƒÂ©ducteur des sous-marins nuclÃƒÂ©aires lanceurs dÃ‚Â’engins type Ã‚Â« Le Triomphant Ã‚Â» — `CIRC-26100`
+- Circulaire du directeur général de l'action sociale, du délégué interministériel à la ville, en date du 2 octobre 2008 sur l’identification des projets innovants et expérimentaux pour l’accueil de la petite enfance, sur les territoires en CUCS — `CIRC-2638`
+- Fièvre catarrhale ovine - procédures de diagnostic adaptées à la situation 2008 — `CIRC-20946`
+- Journée franco-allemande du 22 janvier 2009 — `CIRC-679`
+- Mesure d'activité de jour — `CIRC-668`
+- Épreuve de physique-chimie : évaluation des capacités expérimentales, baccalauréat série S - — `CIRC-678`
+- CIRCULAIRE DHOS/O1/2008/305 du 03 octobre 2008 relative aux decrets 2008-377 du 17 avril 2008 reglementant l- activite de soins de suite et de readaptation — `CIRC-18785`
+- Circulaire DEB/PEVM N° 08/07 du 03 octobre 2008 relative aux Eléments de cadrage, d'organisation et de méthodologie pour la conduite des plans nationaux d'actions pour les espèces menacées — `CIRC-29571`
+- Circulaire du 3 octobre 2008 relative à la mise en oeuvre dans les juridictions de la loi n° 2008-644 du 1er juillet 2008 créant de nouveaux droits pour les victimes et améliorant l'exécution des peines — `CIRC-2610`
+- Circulaire du Délégué interministériel à la ville, du Directeur Général de l’action sociale, en date du 3 octobre 2008, adressée aux Préfets de région et de département relative à l’identification des projets innovants et expérimentaux pour l’accueil de la petite enfance sur les territoires CUCS — `CIRC-2891`
+- Circulaire DGT n° 2008/17 du 5 octobre 2008 relative au détachement transnational de travailleurs en France dans le cadre d'une prestation de services — `CIRC-2751`
+- CIRCULAIRE N° 08-278681/DEF/DGA/DRH/SDGS relative à lavancement des officiers des corps de larmement au titre de lannée 2009 (hors officiers généraux) — `CIRC-8911`
+- Déploiement du C2i® niveau 2 "métiers du droit" : contenus, nouvelles modalités de validation et suivi de la — `CIRC-669`
+- Exonération partielle en début d'activité des cotisations dues au régime de protection sociale des personnes non salariées agricoles — `CIRC-15887`
+- Fièvre catarrhale ovine - Vaccination - Mise à disposition vaccin BTV 8 — `CIRC-17956`
+- Fièvre catarrhale ovine - vaccination - état d'avancement - enquête — `CIRC-19714`
+- Instruction commune de la DSJ et de la DAF du 6 octobre 2008 concernant la modification de la circulaire SJ. 03‑13 du 10 septembre 2003 relative aux archives des juridictions de l’ordre judiciaire (partie relative aux tribunaux d’instance et aux conseils de prud’hommes) — `CIRC-43452`
+- Modification de la circulaire SJ. 03-13 du 10 septembre 2003 relative aux archives des juridictions de l’ordre judiciaire (partie relative aux tribunaux d’instance et aux conseils de prud’hommes) — `CIRC-304`
+- Programmes opérationnels FSE relevant des objectifs — `CIRC-664`
+- CIRCULAIRE NA? 0-76231-2008/DEF/EMM/ALNUC modifiant la circulaire nA? 000-77784-2006/DEF/EMM/ALNUC du 6 avril 2007 relative ? la dotation, ? lA?emploi et au suivi en service des ??lectropompes submersibles dA???puisement A\< GRINDEX MAJOR N A\> — `CIRC-5105`
+- CIRCULAIRE N° 0-71723-2008/DEF/DPMM/SRM/BM relative à l'affectation de personnel dans les centres d'information et de recrutement des forces armées marine — `CIRC-26046`
+- Changements de corps et avancements de grade pour les corps relevant de la filière formation recherche de l'enseignement supérieur agronomique et vétérinaire — `CIRC-21342`
+- Nouvelle prolongation de délai dans le cadre du FAC en faveur des éleveurs bovins et ovins touchés par les conséquences des cas de fièvre catarrhale ovine (FCO) de sérotype 8 pour l'année 2007 — `CIRC-24890`
+- Règles d'attribution des parts de bourses dans les écoles de la marine marchande à la rentrée scolaire 2008-2009 — `CIRC-26885`
+- Supplément familial de traitement - Organisation du contrôle de scolarité 2008/2009 — `CIRC-16437`
+- CIRCULAIRE DHOS/F2/DSS/1A/DGAS/5C/2C/CNSA/2008/30 7 du 08 octobre 2008 relative aux operations de fongibilite et transferts pris en compte pour la determination des objectifs de depenses sanitaires et medicosociaux — `CIRC-3770`
+- CIRCULAIRE N DGAS/DGS/DHOS/2008/309 du 08 octobre 2 008 relative au plan autisme 2008-2010 : diffusion et mise en œuvre — `CIRC-19422`
+- CIRCULAIRE N° 8261/DEF/CoFAT/DF/BFG/LANGUES relative à l'organisation des certificats militaires de langue française pour l'année 2009 — `CIRC-6957`
+- Mise en A?uvre des modalit??s de formation professionnelle tout au long de la vie (FPTLV) dans les services du minist?sre de l'agriculture et de la p??che — `CIRC-5065`
+- Circulaire du 09/10/2008 du Ministre de l'Economie, de l'industrie et de l'emploi aux directeurs régionaux de l'industrie, de la recherche et de l'environnement sous couvert des Préfets de région relative à la mobilisation pour le soutien des entreprises — `CIRC-1568`
+- Montants maximaux bruts mensuels des indemnités de fonction des titulaires de mandats locaux applicables à partir du 1er octobre 2008 — `CIRC-14804`
+- CIRCULAIRE N° 0-74907-2008/DEF/DCCM/ADM/UNITES relative aux prix officiels des denrées et montant de l'indemnité de vivres payés applicables à compter du 1er octobre 2008 — `CIRC-17311`
+- Circulaire n°2008-18 du 10 octobre 2008 relative à l'organisation territoriale de l'inspection du travail dans le cadre de la fusion des services — `CIRC-2157`
+- Organisation territoriale de l'inspection du travail dans le cadre de la fusion des services — `CIRC-20511`
+- Formation des agents des directions départementales de l'agriculture et de la forêt (DDAF), des directions de l'agriculture et de la forêt (DAF) et des directions départementales de l'équipement et de l'agriculture (DDEA) récemment chargés de la gestion d — `CIRC-21933`
+- CIRCULAIRE DREES/ESPAS/2008/310 du 13 octobre 2008 relative à la réalisation de l'enquête auprès des établissements et services en faveur des enfants et adultes en difficulté sociale en 2008 (ES 2008) — `CIRC-12054`
+- CIRCULAIRE N° 0-77206-2008/DEF/EMM/EXPERT/CN modifiant la circulaire n° 219/DEF/EMM/ALNUC du 23 juin 2006 relative au domaine demploi, suivi en service et dotations du détecteur individuel dhydrogène sulfuré (H2S) — `CIRC-16817`
+- Dispositif de formation relatif à la méthanisation agricole — `CIRC-20217`
+- Indemnit??s de responsabilit?? allou??es aux r??gisseurs d'avances et de recettes au titre de l'ann??e 2008 (services d??concentr??s uniquement) — `CIRC-5209`
+- Modalités de conservation des documents d'accompagnement des bovins abattus — `CIRC-310`
+- ASMA nationale : stages BAFA pour la période du 1er octobre 2008 au 30 septembre 2009 — `CIRC-12707`
+- CIRCULAIRE N° 0-76066-2008/DEF/DPMM/SRM/OFF relative au recrutement d'élèves destinés à suivre le cycle de formation militaire et universitaire de l'école navale allemande, rentrée scolaire 2009 — `CIRC-6426`
+- Circulaire DGALN/DHUP du 14 octobre 2008 relative à la prévention des expulsions locatives (texte non paru au Journal officiel) — `CIRC-27156`
+- Circulaire de la Ministre de l'enseignement supérieur et de la recherche, en date du 14 octobre 2008, adressée aux recteurs d'académie et aux chanceliers des universités sur l’ouverture sociale des filières longues de l’enseignement supérieur — `CIRC-2644`
+- Circulaire modifiant la circulaire DPMA/SDAEP/C2008-9623 du 31 juillet 2008 relative à la mise en uvre du Programme opérationnel FEP - mesure 1.2 article 24 1-v -arrêt temporaire d'activité lié à la fermeture de la pêche de l'anchois dans la sous zone CIEM VIII du 25 juillet au 31 décembre 2008 — `CIRC-15291`
+- Circulaire interministérielle du 15 octobre 2008 relative à la campagne 2008-2009 de prévention et d'information sur le risque d'intoxication au monoxyde de carbone et sur les incendies domestiques — `CIRC-13476`
+- Dotation globale d'équipemnt (DGE) des communes - exercice 2009 — `CIRC-14201`
+- Déploiement du programme 142 sur l'application Chorus — `CIRC-10732`
+- Déploiement du programme 142 sur l'application Chorus — `CIRC-17036`
+- Guide en vue de prévenir et de traiter les situations de stress et de harcèlement — `CIRC-11543`
+- Instruction du 15 octobre 2008 relative à la mention "groupe lourd" du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière (BEPECASER) — `CIRC-26972`
+- Nouvelle Prolongation de délai dans le cadre du fonds d'allégement des charges en faveur des éleveurs d'ovins allaitants touchés par les conséquences de la crise économique affectant ce secteur de production pour l'année 2008 — `CIRC-22803`
+- relative au renforcement des missions d'inspection et de contrôle au titre de la lutte contre la maltraitance des personnes âgées et des personnes handicapées — `CIRC-31870`
+- Évaluation de l'EPS aux examens du baccalauréat professionnel, du brevet des métiers d'art, du CAP et du BEP — `CIRC-1139`
+- Instruction du 16 septembre 2008 relative à la mention "deux roues" du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière (BEPECASER) — `CIRC-26965`
+- Instruction pour constater l'innavigabilit?? des navires inscrits au plan de sortie de flotte — `CIRC-5503`
+- Réglementation applicable aux armes déclarées sur un imprimé modèle 13 — `CIRC-17562`
+- CIRCULAIRE DHOS/P2/2008/314 du 17 octobre 2008 relative a la communication des listes d' electeurs dans le cadre des elections des representants elus au conseil d' administration de la Caisse Nationale de Retraites des Agents de Collectivites Locales (CNRACL) — `CIRC-9263`
+- INSTRUCTION N° 135500/DEF/GEND/SRH relative à la gestion des dossiers individuels des militaires de la gendarmerie nationale (à jour de son 1er modificatif) — `CIRC-34296`
+- Instruction pour constater l'innavigabilité des navires inscrits au plan de sortie de flotte — `CIRC-26822`
+- Liste d'aptitude à l'emploi d'administrateur civil au titre de l'année 2008 — `CIRC-2932`
+- Parlement des enfants 2008-2009 — `CIRC-640`
+- Application du décret n°2008-107 du 4 février 2008 modifiant le code de l'organisation judiciaire et relatif à la justice des mineurs (magistrats coordonnateurs) — `CIRC-1371`
+- Concours externes de l'agrégation d'éducation physique et sportive - session 2009 — `CIRC-866`
+- Modalités de la surveillance 2008-2009 de l'influenza aviaire chez les appelants utilisés pour la chasse au gibier d'eau en application de l'arrêté ministériel du 1er août 2006 fixant les mesures sanitaires concernant l'usage des appelants utilisés pour la chasse du gibier d'eau — `CIRC-11778`
+- CIRCULAIRE N° 2008-40956/DEF/DCSSF/SDT relative aux règles dentretien applicables aux moteurs Wärtsilä 18V200 utilisés sur les bâtiments de projection et de commandement — `CIRC-21563`
+- Circulaire BRTICP/2008-347/CBO du 21/10/08 relative à l'instruction des études de dangers sur les ouvrages d'infrastructures de transport de matières dangereuses — `CIRC-28226`
+- Instruction du 21 octobre 2008 des études de dangers sur les ouvrages d'infrastructures de transport de matières dangereuses — `CIRC-29542`
+- Prorogation du dispositif de remboursement partiel de la taxe intérieure sur les produits pétroliers et de la taxe intérieure de consommation sur le gaz naturel - livraison du 1er semestre 2008 — `CIRC-5392`
+- relative à la sécurité des systèmes de transport public guidés — `CIRC-26641`
+- Conditions et modalités de la vaccination antirabique des animaux domestiques — `CIRC-7098`
+- Accès à la hors-classe des inspecteurs d'académie-inspecteurs pédagogiques régionaux - année — `CIRC-867`
+- Appel ? candidature pour la s??lection des personnels aptes, au titre de la rentr??e scolaire 2009, ? occuper les fonctions de directeur d'exploitation agricole ou d'atelier technologique — `CIRC-4198`
+- Appel à candidature pour la sélection des personnels aptes, au titre de la rentrée scolaire 2009 à occuper les fonctions de directeur de CFPPA ou de CFA — `CIRC-13309`
+- Circulaire du 23 octobre 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics — `CIRC-27971`
+- Circulaire interministérielle DSC/DGS/DUS/DGAS/DHOS n°2008-320 du 23 octobre 2008 précisant les actions à mettre en oeuvre au niveau local pour prévenir et faire face aux conséquences sanitaires propres à la période hivernale — `CIRC-9829`
+- Collecte et diffusion des sujets de l'option internationale du baccalauréat (O.I.B.) par le service inter-académique des examens et concours (SIEC) — `CIRC-2108`
+- Groupement de spécialités de B.T.S. pour l'évaluation ponctuelle en langue vivante étrangère - session 2009 — `CIRC-674`
+- Obligations de service des professeurs techniques de l'enseignement maritime — `CIRC-26793`
+- Baccalauréat général et technologique session 2009 - Cas des candidats qui se présentent à nouveau à l'épreuve orale de français — `CIRC-1994`
+- Circulaire du 24/10/08 relative aux modalités de calcul de la redevance perçue par les agences de l'eau sur les rejets de chaleur en rivière et en mer — `CIRC-28898`
+- Circulaire du 24/10/2008 relative à l'urbanisme commercial – application de l’article 102 de la LME — `CIRC-27345`
+- INSTRUCTION NA? 2694/DEF/DCSSA/AJA/CBDS modifiant l'instruction nA? 1528/DEF/DCSSA/AAF/AAGDS du 17 juillet 2003 relative ? l'emploi et la fourniture des sceaux de l'??tat dans les organismes du service de sant?? des arm??es — `CIRC-5621`
+- INSTRUCTION NA? 38401/DEF/DCMAT/SDT relative ? l'initialisation ponctuelle des articles de ravitaillement dans le r??f??rentiel du syst?sme d'information de la maintenance de l'arm??e de terre A\< SIMAT A\> — `CIRC-5152`
+- PROTECTION DU PATRIMOINE CULTUREL — `CIRC-14506`
+- CIRCULAIRE N° 8916/DEF/CoFAT/DF/BCF/FI/SO modifiant la circulaire n° 4602/DEF/CoFAT/DF/BCF/FI/SO du 29 mai 2008 relative à l'organisation de l'épreuve d'accès au deuxième niveau en 2009 du brevet supérieur de technicien de l'armée de terre du millésime 2010 — `CIRC-13067`
+- Garantie individuelle du pouvoir d'achat - mise en place au ministère de l'agriculture et de la pêche — `CIRC-16109`
+- INSTRUCTION N° 139300/DEF/GEND/RH/SDC/BFORM relative à la gestion des compétences et au lien au service attaché à certaines formations — `CIRC-25664`
+- CIRCULAIRE DHOS/OPRC/E2/2008/324 du 28 octobre 2008 relative au programme de recherche en qualite hospitaliere pour 2009 — `CIRC-9474`
+- Consultation des équipes pédagogiques sur le projet de référentiels de certification et de formation du brevet de technicien supérieur agricole option Analyses agricoles, biologiques et biotechnologiques - domaine professionnel — `CIRC-17628`
+- Consultation des équipes pédagogiques sur le projet de référentiels de certification et de formation du brevet de technicien supérieur agricole option Industries agroalimentaires - domaine professionnel — `CIRC-9381`
+- Abrogation de la note de service DGAL/SDSPA/N2008-8025 du 04 février 2008 (pénurie de tuberculine) — `CIRC-7401`
+- Affectation des personnels enseignants du second degré, d'éducation et d'orientation à Saint-Pierre-et-Miquelon, — `CIRC-873`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/MCP/DGFIP/DFSL/2008/326 du 29 octobre 2008 relative au Plan comptable unique des organismes de sécurité sociale (PCUOSS) — `CIRC-7142`
+- Chambres d'agriculture - Budgets primitifs 2009 — `CIRC-11142`
+- Facturation des tests de dépistage des encéphalopathies spongiformes transmissibles (EST) par les laboratoires — `CIRC-16346`
+- Guide en vue de l'insertion professionnelle des agents handicapés — `CIRC-9367`
+- INSTRUCTION NA? 16758/DEF/DCSSA/RH/PF modifiant l'instruction nA? 14278/DEF/DCSSA/RH/PF du 16 septembre 2008 relative aux programmes et aux modalit??s de d??roulement des concours ouverts pour l'attribution du niveau de qualification de praticien professeur agr??g?? — `CIRC-4381`
+- Mises à disposition auprès de la Polynésie française de personnels enseignants, d'éducation, d'information et — `CIRC-883`
+- Mobilité des personnels enseignants du premier degré - rentrée scolaire 2009 — `CIRC-879`
+- Mouvement national à gestion déconcentrée : règles et procédures - rentrée scolaire 2009 — `CIRC-1167`
+- Organisation de l'inspection de l'apprentissage agricole — `CIRC-19333`
+- Organisation des concours de recrutement \_ session 2008\_2009 — `CIRC-8582`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente — `CIRC-24050`
+- Report des cong??s de l'ann??e 2008 sur 2009 — `CIRC-4464`
+- Stage découverte de l'emploi en EPLEFPA pour les élèves IAE fonctionnaires — `CIRC-20183`
+- Stage découverte de l'emploi en EPLEFPA pour les élèves IAE fonctionnaires — `CIRC-21156`
+- Suivi des agressions subies par les agents du ministère de l'agriculture et de la pêche — `CIRC-10378`
+- Additif à la circulaire n° 2164 du 13 juin 2008 relative à la mise en œuvre du décret n° 2008-539 du 6 juin 2008 relatif à l'instauration d'une indemnité dite de garantie individuelle du pouvoir d'achat — `CIRC-2923`
+- Entretien d'??valuation — `CIRC-3811`
+- INSTRUCTION N° 2002/DEF/DGSIC relative au comité directeur de l'organisation permanente de veille, alerte et réponse (OPVAR) — `CIRC-13831`
+- INSTRUCTION relative à la communication sur le Livre blanc sur la défense et la sécurité nationale — `CIRC-5895`
+- Instauration d'une idemnité dite de garantie individuelle du pouvoir d'achat (additif à la circulaire n° 2164 du 13 juin 2008 relative à la mise en oeuvre du décret n°2008-539 du 6juin 20058) — `CIRC-2112`
+- Mesures d'arrêt définitif de l'activité de pêche mis en uvre par les circulaires du 21 novembre 2007 et par l'arrêté du 29 juillet 2008. Précisions concernant les modalités de remboursement des aides d'urgence de sauvetage préalablement perçues lors du versement des aides du plan de sortie de flotte — `CIRC-10003`
+- circulaire DGEFP n° 2008-17 du 30 octobre 2008 relative à la programmation territorialisée des politiques de l'emploi 2008 et 2009 — `CIRC-2573`
+- Circulaire DGT n° 2008/19 du 31 octobre 2008 relative à la centralisation des résultats des élections prud'homales — `CIRC-1796`
+- Circulaire du 31 octobre 2008 relative aux études de dangers des barrages — `CIRC-28391`
+- Circulaire du 31/10/08 relative aux études de dangers des barrages — `CIRC-28688`
+- Concours général des métiers - session 2009 — `CIRC-661`
+- Gestion des archives des tribunaux de commerce et des tribunaux de l'ordre judiciaire à compétence commerciale et notamment du registre du commerce et des sociétés — `CIRC-305`
+- Instruction commune de la DSJ et de la DAF du 31 octobre 2008 concernant la gestion des archives des tribunaux de commerce et des tribunaux de l’ordre judiciaire à compétence commerciale et notamment du registre du commerce et des sociétés — `CIRC-43451`
+- Mise en uvre du dispositif de sélection des candidatures déposées au titre de l'appel à projets FEP axe 4 développement durable des zones côtières tributaires de la pêche et de l'aquaculture — `CIRC-15401`
+- Contrôle des conditions de paiement des pensions — `CIRC-12058`
+- INSTRUCTION N° 868/DEF/EMA/ORH/PRH fixant les modalités d'attribution du diplôme d'aptitude aux emplois d'officier supérieur (à jour de son 1er modificatif) — `CIRC-32964`
+- Résultats de l'enquête 2007 sur les archives des C(R)CI (chambres de commerce et d'industrie) — `CIRC-313`
+- Situation des Pays-Bas en matière de FCO : foyers de BTV6 — `CIRC-16151`
+- Visite des centres d'encaissement — `CIRC-9190`
+- Circulaire du 4 novembre 2008 relative à l'autoroute ferroviaire Perpignan-Luxembourg et au poids maximum des véhicules — `CIRC-26842`
+- Circulaire du 4 novembre 2008 suspension des échanges des permis de conduire délivrés par l'Equateur — `CIRC-26987`
+- Circulaire du 4 novembre 2008 échange des permis de conduir délivrés par Jersey, Guernesey et Man — `CIRC-26973`
+- Procédure applicable à l'instruction des dossiers d'avancement de grade (ratio promus/promouvables) — `CIRC-2905`
+- Précisions réglementaires-Parts sociales-Actes - Installation-Prêts Bonifiés - Années de campagne : 2007-2013 — `CIRC-22167`
+- Réforme des conditions de formations des agents de police municipale à l'usage des armes — `CIRC-6742`
+- CIRCULAIRE DREES/ESPAS/2008/328 du 05 novembre 2008, relative a l'enquête auprès des établissements qui dispensent les formations préparant aux diplômes du travail social visés au titre V du Code de l'action sociale et des familles (art. D451-11 à D451-104) — `CIRC-21794`
+- mise en oeuvre du projet personnalisé d'accès à l'emploi et à l'offre raisonnable d'emploi — `CIRC-2821`
+- Dispositif d'information et de formation continue offert aux agents souhaitant présenter leur candidature à la liste d'aptitude à l'emploi d'administrateur civil au titre de l'année 2009 — `CIRC-8615`
+- Etablissements publics de coopération intercommunale et syndicats mixtes. Paiement et financement des dépenses avant le vote de leur budget — `CIRC-13755`
+- INSTRUCTION N° 0-72411-2008/DEF/EMM/ORJ modifiant l'instruction n° 77/EMM/PL/ORG du 27 février 1986 relative au cérémonial dans la marine — `CIRC-6273`
+- INSTRUCTION N° 143435/DEF/GEND/RH/SDAP/BCHANC modifiant l'instruction n° 25000/DEF/GEND/RH/P/CH du 27 mai 2008 fixant les modalités d'attribution et de gestion des récompenses pour les militaires servant dans la gendarmerie nationale — `CIRC-21285`
+- Instruction du 6 novembre 2008 relative aux taux des indemnités forfaitaires d'enseignement pour l'examen du brevet pour l'exercice de la profession d'enseignant de la conduite automobile et de la sécurité routière (BEPECASER) — `CIRC-26982`
+- Programmes des concours externes de l'agrégation - session 2009 (rectificatif) — `CIRC-888`
+- Statut juridique des œuvres d'art réalisées par les mineurs au sein des établissements et services — `CIRC-3252`
+- BOD statut de lopérateur économique agréé (OEA) — `CIRC-21513`
+- CIRCULAIRE N° 0-82021-2008/DEF/DCCM/PERS/MIL relative au concours organisé en 2009 pour le recrutement dans le corps des commissaires de la marine, de personnel non officier et de fonctionnaires de catégorie B du ministère de la défense — `CIRC-16687`
+- Circulaire relative à l'examen professionnel d'accès au corps des contrôleurs du travail au titre de l'année 2008 — `CIRC-3359`
+- Circulaire relative à la doctrine nationale d’emploi des moyens de secours et de soins face à une action terroriste mettant en œuvre des matières chimiques — `CIRC-1349`
+- Note de service interministérielle n° DGS/EA3/DGAL/SDGPV/2008/333 du 7 novembre 2008 relative au transfert de compétences en matière de contrôle des cressonnières — `CIRC-12643`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/3A/2008/335 du 10 novembre 2008 relative aux régularisations d'arriérés de cotisations — `CIRC-8804`
+- Circulaire de la DACS 11‑08 D3 du 10 novembre 2008 relative aux notifications internationales des actes judiciaires et extrajudiciaires en matière civile et commerciale — `CIRC-43680`
+- Circulaire du 10 novembre 2008 relative à la revalorisation annuelle de la participation pour non-réalisation d’aires de stationnement (texte non paru au Journal officiel) — `CIRC-27324`
+- Accès au cycle de formation préparatoire au second concours de commissaire de la police nationale, ouverture de la session de sélection 2009 — `CIRC-7886`
+- Avance de frais de déplacement des regroupements disciplinaires TUTAC — `CIRC-18887`
+- FMDI - Répartition du fonds de mobilisation départementale pour l'insertion — `CIRC-19266`
+- INSTRUCTION N° 2008-43604/DEF/DCSSF/SDT modifiant l'instruction n° 01-4309/DEF/DCSSF/SDT du 18 septembre 2001 relative aux moteurs Baudouin type P 15, DK, DV, DP, DNP, DF et F11. Règles d'entretien — `CIRC-21611`
+- Lettre du président du comité d'hygiène et de sécurité ministériel, relative aux demandes de crédits hygiène et sécurité pour l'année 2009 — `CIRC-19802`
+- Modalités de mise en oeuvre des procédures d'aménagements pour l'accès des personnes handicapées aux diplômes sportifs, dans le cadre du brevet professionnel de la jeunesse, de l'éducation populaire et du sport (BP JEPS), du diplôme d'Etat de la jeunesse, de l'éducation populaire et du sport (DE JEPS) et du diplôme d'Etat supérieur la jeunesse, de l'éducation populaire et du sport (DES JEPS) — `CIRC-25859`
+- Amélioration de la prise en charge des mineurs placés en centre éducatif fermé — `CIRC-1369`
+- CIRCULAIRE DHOS/O1/2008/337 du 13 novembre 2008 relative au financement par le fonds pour la modernisation des etablissements de sante publics et prives ( FMESPP )des frais de la modernisation des infrastructures techniques des SAMU — `CIRC-17543`
+- CIRCULAIRE N° 0-84322-2008/DEF/EMM/EXPERT/CN modifiant la circulaire n° 521/DEF/EMM/OPL/STN du 17 octobre 2001 relative aux allocations des bâtiments de surface en contrôleurs de ronde sécurité électronique — `CIRC-18926`
+- Circulaire DGT n° 2008/20 du 13 novembre 2008 relative à la loi du 20 août 2008 portant rénovation de la démocratie sociale et réforme du temps de travail — `CIRC-2422`
+- Conditions d'application du décret n° 2008-646 du 30 juin 2008 portant diverses mesures relatives à certains emplois de l'encadrement supérieur de l'État — `CIRC-2842`
+- Annexe IV de la Convention MARPOL — `CIRC-26730`
+- CIRCULAIRE NÂ° 2008-41037/DEF/DCSSF/SDT relative aux rÃ¨gles d'entretien applicables aux moteurs Cummins KTA38DM utilisÃ©s sur les bÃ¢timents de projection et de commandement — `CIRC-26108`
+- Circulaire du Ministre d'Etat, du Secrétaire d'Etat à l'aménagement du territoire, du Secrétaire d'Etat aux Transports, en date du 14 novembre 2008, adressée aux Préfets de région et de département, relative au lancement du plan ville durable — `CIRC-3186`
+- Fonds d'allègement des charges (FAC) et prêts de consolidation en faveur des arboriculteurs touchés par les conséquences des épisodes de gel du printemps 2008 — `CIRC-23250`
+- INSTRUCTION N° 17394/DEF/DCSSA/RH/PF modifiant l'instruction n° 13326/DEF/DCSSA/RH/PFR du 8 août 2007 relative aux modalités de la formation des militaires infirmiers et techniciens des hôpitaux des armées au diplôme de cadre de santé — `CIRC-17253`
+- Instruction n° 0-74202-2008/DEF/EMM/PRH relative à la progression professionnelle des officiers de la spécialité de contrôleur de circulation aérienne (à jour de son 1er modificatif) — `CIRC-30870`
+- Éducation à la santé - Journée mondiale de lutte contre le Sida : 1er décembre 2008 — `CIRC-641`
+- CIRCULAIRE DHOS/O2/F2/DGAS/2C/CNSA/2008/340 du 17 novembre 2008 relative a la mise en oeuvre de l-article 46 de la loi de financement de la securite sociale pour 2006 modifiee concernant les unites de soins de longue duree — `CIRC-20073`
+- CIRCULAIRE N° 0-83259-2008/DEF/DCCM/ADM/UNITES modifiant la circulaire n° 366/DEF/DCCM/ADM/ALIM du 10 août 2004 fixant la liste des formations de l'aéronautique navale ouvrant droit à l'indemnité supplémentaire de vivres n° 5 — `CIRC-18671`
+- CIRCULAIRE N° 0-84311-2008/DEF/DCCM/PERS/MIL modifiant la circulaire n° 0-81903-2008/DEF/DCCM/PERS/MIL du 7 novembre 2008 relative au concours ouvert en 2009 pour le recrutement semi-direct d'officiers du corps technique et administratif de la marine — `CIRC-13529`
+- Circulaire du 17 novembre 2008 relative à la prise en charge de certains déchets radioactifs et de sites de pollution radioactive. Missions d’intérêt général de l’Andra — `CIRC-26595`
+- Circulaire du 17/11/08 relative à la prise en charge de certains déchets radioactifs et de sites de pollution radioactive. Missions d'intérêt général de l'Andra — `CIRC-28820`
+- Circulaire interministérielle DGS/SDEA1/DGEC/DGPR/ASN no 2008-349 du 17 novembre 2008 relative à la prise en charge de certains déchets radioactifs et de sites de pollution radioactive. Missions dintérêt général de lANDRA — `CIRC-20336`
+- Circulaire relative au transfert des données sociales (DADS-U). Fonctionnaires de l’État, civils et militaires détachés sur emplois ne conduisant pas à pension de l’État ou de la CNRACL. Application de l’article 8 du décret n° 2007-1796 du 19/12/2007 (cotisation et contribution dues pour la couverture des charges de pensions et allocations temporaires d’invalidité) — `CIRC-2426`
+- Emplois et procédure d'affectation des enseignants du second degré dans les établissements d'enseignement — `CIRC-892`
+- Mouvements des personnels ATOSS : règles et procédures - rentrée 2009 — `CIRC-896`
+- Aides d'urgence d'allègement des charges financières et sociales mises en place dans le cadre de la Conférence sur la situation économique de l'agriculture — `CIRC-24948`
+- Attribution d'une aide sociale exceptionnelle aux marins pêcheurs salariés - Plafonnement de l'aide — `CIRC-18873`
+- INSTRUCTION N° 1127/DEF/EMAT/PMF/DS/32  N° 13703/ELT/DEP/BPILMVT relative à la formation du personnel sous-officier de carrière, sous contrat ou de réserve du domaine de spécialités « mouvements-ravitaillements » — `CIRC-26148`
+- Indemnisation des jours accumulés sur le compte épargne- temps — `CIRC-6336`
+- Mesures de gestion des exploitations suspectes et confirmées infectées d'influenza aviaire faiblement pathogène — `CIRC-17383`
+- Mise en place d'une prime exceptionnelle en fin de gestion 2008 — `CIRC-14583`
+- Résultats des élections des représentants du personnel à la commission administrative paritaire des inspecteurs de la santé publique vétérinaire — `CIRC-21294`
+- méthodologie d'élaboration d'une évaluation de sûreté d'installation portuaire et d'une évaluation de sûreté portuaire — `CIRC-26680`
+- ASMA nationale : séjours en centres de vacances pour la période du 5 avril au 3 mai 2009 — `CIRC-20881`
+- Calcul du taux maximal de dépréciation — `CIRC-26637`
+- Circulaire DGT n° 2008/22 du 19 novembre 2008 relative aux chartres éthiques, dispositifs d'alerte professionnelle et au règlement intérieur — `CIRC-2734`
+- Circulaire DGT n°2008/21 du 19 novembre 2008 — `CIRC-1797`
+- Délais imputables aux services éducatifs de prise en charge des mesures éducatives — `CIRC-1034`
+- FCO - Surveillance sentinelle du territoire — `CIRC-4934`
+- INSTRUCTION N° 33304/DEF/DCMAT/BMU relative aux règles à respecter en matière de palettisation des munitions en vue de leur manutention, stockage et transport — `CIRC-11224`
+- Rapport annuel ruminants. Questionnaire 2008 — `CIRC-14267`
+- CIRCULAIRE N°DSS/2B/2008/342 du 20 novembre 2008 relative à la mise en œuvre du partage des allocations familiales en cas de résidence alternée de l'enfant au domicile de chacun des parents — `CIRC-18300`
+- Circulaire IMIG0800044C du 20 novembre 2008 relative à l'accord franco-gabonais relatif à la gestion concertée des flux migratoires et au codéveloppement du 5 juillet 2007 - Mise en oeuvre des dispositions relatives à l’admission au séjour et au travail — `CIRC-29116`
+- INSTRUCTION N° 2003/DEF/DGSIC portant code de bon usage des systèmes d'information et de communication du ministère de la défense — `CIRC-9002`
+- M??decine de pr??vention pour les enseignants et les documentalistes contractuels de droit public exer??ant dans les ??tablissements d'enseignement agricole priv??s sous contrat — `CIRC-5457`
+- Modalités de mise en oeuvre de la mesure formation, information et diffusion des connaissances scientifiques et des pratiques novatrices (dispositifs 111A et 111B) du plan de développement rural hexagonal (PDRH) — `CIRC-17139`
+- Modalités de mise en oeuvre de la mesure formation, information et diffusion des connaissances scientifiques et des pratiques novatrices (dispositifs 111A et 111B) du plan de développement rural hexagonal (PDRH) — `CIRC-24055`
+- Médecine de prévention pour les enseignants et les documentalistes contractuels de droit public exerçant dans les établissements d'enseignement agricole privés sous contrat — `CIRC-12543`
+- Surveillance m??dicale des agents des services d??concentr??s, des ??tablissements publics d'enseignement agricole et des ??tablissements publics nationaux (CEZ, INFOMA, ...). Passation des conventions avec les caisses locales de mutualit?? sociale agricole — `CIRC-5414`
+- Surveillance médicale des agents des services déconcentrés, des établissements publics d'enseignement agricole et des établissements publics nationaux (CEZ, INFOMA, ...). Passation des conventions avec les caisses locales de mutualité sociale agricole — `CIRC-12616`
+- Modalités d'octroi des aides pouvant accompagner les plans de restructuration du Plan de Sauvetage et de Restructuration (PSR) pour les petites et moyennes entreprises — `CIRC-19947`
+- Circulaire lettre d'orientation du Ministre de la santé, de la jeunsesse, des sports et de la vie associative, du secrétaire d'Etat au sports, à la jeunsesse et à la vie associative, en date du 24 novembre 2008, adressée au directeur général du CNDS sur la rationalisation de l’attribution des subventions et la meilleure insertion du CNDS, dans le dispositif issu de la réforme de l’administration territoriale — `CIRC-2690`
+- Dematerialisation des demandes et de l\_instruction des subventions — `CIRC-8717`
+- Mise en œuvre du livret scolaire à l'école — `CIRC-1140`
+- Organisation des élections à la commission administrative paritaire nationale des professeurs de l'École nationale — `CIRC-897`
+- Recensement des équipements sportifs, espaces et sites de pratiques (RES). Modalités d'intervention des services du ministère de la santé, de la jeunesse, des sports et de la vie associative pour l'actualisation et l'exploitation des données du RES — `CIRC-25860`
+- Tableau des taux des heures supplémentaires d'enseignement, de surveillance et de suppléance -Codification des heures supplémentaires du personnel enseignant et de surveillance — `CIRC-9250`
+- Circulaire du 25 novembre 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics (texte non paru au Journal officiel) — `CIRC-27902`
+- Comptabilité des postes comptables non centralisateurs du Trésor — `CIRC-18408`
+- Congés maladies, accidents du travail et maladies professionnelles : droits et procédures — `CIRC-19998`
+- Directives du Conseil d’administration du CNDS, concernant la répartition en 2009, des subventions attribuées au niveau local — `CIRC-2661`
+- Enqu??te annuelle 2009 relative au recensement des travailleurs handicap??s — `CIRC-3793`
+- Formation au module budget de gestion de Cocwinelle pour le calcul de co?\>ts et la mise en place d'indicateurs financiers pour les EPLEFPA — `CIRC-4133`
+- Infocentre des établissements publics nationaux - clôture des comptes 2008 — `CIRC-13576`
+- Instruction DGEFP n° 2008/19 relative au chômage partiel et à la prévention des licenciements — `CIRC-565`
+- Modalités de consultation proposées aux équipes pédagogiques — `CIRC-6076`
+- Opérations de mutation des conseillers d'administration scolaire et universitaire - rentrée 2009 — `CIRC-893`
+- Lancement de l'appel à projets de développement agricole et rural d'innovation et de partenariat pour l'année 2009 — `CIRC-10467`
+- CIRCULAIRE N° 0-86459-2008/DEF/DPMM/1/E modifiant la circulaire n° 0-28450-2008/DEF/DPMM/1/E du 22 mai 2008 relative au suivi des chefs de quart de la marine et à l'établissement des carnets individuels de notes pour officiers de quart — `CIRC-16688`
+- Conditions de délivrance de la carte nationale d'identité et du passeport aux personnes en possession d'un titre de circulation — `CIRC-10947`
+- INSTRUCTION NA? 0-86917-2008/DEF/DPMM/2 modifiant l'instruction nA? 000-84383-2006/DEF/EMM/CPM du 6 avril 2007 relative aux correspondants des pr??sidents du personnel non officier — `CIRC-4074`
+- Indus d'aide exceptionnelle de fin d'année due aux bénéficiaires du RMI, de la prime forfaitaire et du RSA mentionné à l'article 19 de la loi n°2007-1223 du 21 août 2007 — `CIRC-2229`
+- Note relative à la mise en oeuvre de la prime de restructuration de service, du complément indemnitaire et de l'indemnité de départ volontaire dans les services d'administration centrale — `CIRC-28071`
+- Note relative à la mise en oeuvre de la prime de restructuration de service, du complément indemnitaire et de l'indemnité de départ volontaire dans les services déconcentrés — `CIRC-27943`
+- Organisation des élections à la commission administrative paritaire nationale des bibliothécaires adjoints — `CIRC-898`
+- R??partition de la dotation sp??ciale instituteurs (DSI) : exercice 2008. Fixation du montant unitaire national de la DSI ? 2 751A?. Instruction concernant la d??termination du montant d??partemental de l'IRL — `CIRC-5030`
+- Répartition du produit des amendes de police relevées par les radars automatiques versé aux départements - Exercice 2008 — `CIRC-16826`
+- Vademecum de la carte des emplois 2009 — `CIRC-1603`
+- Circulaire du 28 novembre 2008 relative à l’actualisation annuelle des valeurs de base pour le calcul de la taxe locale d’équipement, des taxes assimilées et de la redevance d’archéologie préventive (art. 1585 D-I du code général des impôts) (texte non paru au Journal officiel) — `CIRC-27379`
+- CIRCULAIRE N° 161915/DEF/GEND/RH/SDC/BFORM relative à la formation des militaires de la gendarmerie nationale à la négociation de crise — `CIRC-16499`
+- Instruction n° 154200/DEF/GEND/SRH/SDPRH/BRFM relative à la notation des militaires de la gendarmerie nationale (à jour de son 2e modificatif) — `CIRC-30803`
+- Plan national maladies rares, designation des centres de competences et suivi des credits fleches des centres de reference des maladies rares — `CIRC-10594`
+- Prévention et traitement des troubles musculo-squelettiques (TMS) : document d'information élaboré par le comité d'hygiène et de sécurité ministériel (CHSM) — `CIRC-13964`
+- Évolution de la réglementation relative à la maladie d'Aujeszky — `CIRC-7348`
+- ASMA nationale : séjours linguistiques pour la période du 5 avril au 3 mai 2009 — `CIRC-5370`
+- CIRCULAIRE NA? 0-88554-2008/DEF/DPMM/2/ASC modifiant la circulaire nA? 0-42289-2007/DEF/DPMM/2/ASC du 28 juin 2007 relative aux conditions de recrutement et de s??lection du cours de plongeur de bord de la marine — `CIRC-4752`
+- Circulaire du 2 décembre 2008 de programmation et de gestion 2009 des droits à prestations des CETE — `CIRC-29567`
+- INSTRUCTION N° 154781/DEF/GEND/SRH/SDC/BFORM relative à la formation des sous-officiers de gendarmerie dans le domaine de la technicité « restauration collective » — `CIRC-9307`
+- Risque chimique - documentation formation — `CIRC-9218`
+- Concours externe et interne pour le recrutement des techniciens de formation et de recherche — `CIRC-10208`
+- Exemplarité de l'Etat au regard du développement durable dans le fonctionnement de ses services et de ses établissements publics, circulaire du premier ministre du 3 décembre 2008, n°5351/SG — `CIRC-27277`
+- Guide de lecture des études de danger des barrages — `CIRC-27619`
+- Baccalauréat session 2009 - Inscription aux épreuves facultatives d'arts de la série ST2S — `CIRC-1995`
+- CIRCULAIRE DHOS/E2/F2/2008/354 du 04 decembre 2008 relative au financement par le fonds pour la modernisation des etablissements de sante publics et prives ( FMESPP ) des mesures d-interessement prevues par les accords d-amelioration des pratiques hospitalieres — `CIRC-7053`
+- Demande de congé mobilité pour les personnels appartenant aux corps d'enseignement et d'éducation ; Demande de congé formation professionnelle pour les personnels affectés dans l'enseignement agricole — `CIRC-20575`
+- INSTRUCTION N° 1506/DEF/EMAA/B.SOUTIEN relative aux attributions et à l'organisation du centre multimodal des transports — `CIRC-13854`
+- ccès au corps des administrateurs civils - année 2009 — `CIRC-894`
+- CIRCULAIRE DHOS/F2/F3/2008/357 du 05 decembre 2008 relative au financement en 2008 par le FMESPP des operations d-investissement validees lors de la 1ere fenetre d-instruction du plan Hopital 2012 — `CIRC-5673`
+- CIRCULAIRE INTERMINISTERIELLE DHOS/F4/DGFiP/CL1B/ DSS/2008/355 du 05 decembre 2008 relative au traitement des creances dites de l-article 58 et aux avances 2005 et 2006 de la securite sociale — `CIRC-14688`
+- Formation préparant au diplôme de directeur d'établissement d'enseignement adapté et spécialisé — `CIRC-642`
+- Avenant à la circulaire DPMA/SDPM/C2008-9618 du 25 juin 2008- mise en oeuvre du Programme opérationnel FEP - mesure 1.2 article 24 1-i -arrêt temporaire d'activité du 9 juin au 28 novembre 2008 pour les navires pêchant le cabillaud dans les sous zones CIEM IV c et CIEM VII d — `CIRC-7463`
+- CIRCULAIRE DHOS/F2/F3/DSS/1A/2008/356 du 08 decembre 2008 relative a la campagne tarifaire 2008 des etablissements de sante — `CIRC-13877`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/2B/2008/370 du 22 décembre 2008 relative à la revalorisation au 1er janvier 2009 des plafonds d'attribution de certaines prestations familiales servies dans les départements d'outre-mer et au montant de l'allocation de garde d'enfant à domicile — `CIRC-12936`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/2B/2008/371 du 22 décembre 2008 relative à la revalorisation au 1er janvier 2009 des plafonds d'attribution de certaines prestations familiales servies en métropole et au montant de l'allocation de garde d'enfant à domicile — `CIRC-18597`
+- CIRCULAIRE NA? 0-89824-2008/DEF/DCCM/LOG/COMB modifiant la circulaire nA? 105/DEF/DCCM/LOG/COMB du 17 janvier 2005 relative ? la liste des huilles de graissage pour moteurs diesels marins thermiquement charg??s admises aux fournitures de la marine — `CIRC-4311`
+- CIRCULAIRE NA? 0-89829-2008/DEF/DCCM/LOG/COMB modifiant la circulaire nA? 174/DEF/DCCM/LOG/COMB du 27 mars 2002 relative ? l'admission aux fournitures de la marine d'une huile de graissage synth??tique pour compresseurs frigorifiques fonctionnant aux fluides frigorig?snes R 134 a et R 404 a — `CIRC-3585`
+- CIRCULAIRE N° 0-89822-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 0-15871-2008/DEF/DCCM/LOG/COMB du 3 mars 2008 relative à l'admission aux fournitures de la marine de fluides pour transmissions hydrauliques de grade ISO VG 150 HM — `CIRC-21313`
+- CIRCULAIRE N° 0-89823-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 279/DEF/DCCM/LOG/COMB du 14 septembre 2006 relative à l'admission aux fournitures de la marine d'une graisse marine pour fortes charges — `CIRC-17541`
+- CIRCULAIRE N° 0-89825-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 105/DEF/DCCM/LOG/COMB du 16 janvier 2006 relative à l'admission aux fournitures de la marine d'une graisse marine pour engrenages nus extérieurs de portique — `CIRC-18659`
+- CIRCULAIRE N° 0-89826-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 87/DEF/CMa 4 bis du 3 mars 1987 relative à la liste des liquides hydrauliques organiques résistant à l'inflammation (FHORI) admises aux fournitures de la marine — `CIRC-16822`
+- CIRCULAIRE N° 0-89828-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 140/DEF/DCCM/LOG/COMB du 5 mars 1998 relative aux huiles pour moteur à essence deux temps admises aux fournitures de la marine — `CIRC-18171`
+- CIRCULAIRE N° 0-89830-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 106/DEF/DCCM/LOG/COMB du 17 janvier 2005 relative à la liste des huiles de graissage pour moteurs diesels marins de grade SAE 30 admises aux fournitures de la marine — `CIRC-6526`
+- CIRCULAIRE N° 0-89831-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 234/DEF/DCCM/LOG/COMB du 23 juillet 2004 relative à l'admission aux fournitures de la marine d'huiles pour commandes hydrauliques marine (CHM) — `CIRC-17979`
+- CIRCULAIRE N° 0-89832-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 151/DEF/DCCM/LOG/COMB du 7 mars 2006 relative à la liste des huiles pour installations frigorifiques de grade ISO VG 100 admises aux fournitures de la marine — `CIRC-21321`
+- CIRCULAIRE N° 0-89835-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 323/DEF/DCCM/LOG/COMB du 21 novembre 1996 relative à l'admission aux fournitures de la marine des huiles pour le graissage des cylindres des catapultes du porte-avions Charles de Gaulle — `CIRC-9004`
+- CIRCULAIRE N° 0-89836-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 249/DEF/CMa 4 bis du 24 avril 1987 relative à la liste des huiles pour cylindre à vapeur (CVS) admises aux fournitures de la marine — `CIRC-12658`
+- CIRCULAIRE N° 0-89837-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 422/DEF/CMa 4 bis du 21 août 1986 relative à la liste des huiles compound admises aux fournitures de la marine — `CIRC-12084`
+- CIRCULAIRE N° 0-89838-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 235/DEF/DCCM/LOG/COMB du 19 avril 2001 relative à l'admission aux fournitures de la marine du lubrifiant synthétique des treuils du SLASM des frégates Tourville et De Grasse — `CIRC-17368`
+- CIRCULAIRE N° 0-89839-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 0-10743-2008/DEF/DCCM/LOG/COMB du 12 février 2008 relative à l'admission aux fournitures de la marine de pâtes pour joints et filetages — `CIRC-16608`
+- CIRCULAIRE N° 0-89840-2008/DEF/DCCM/LOG/COMB modifiant la circulaire n° 281/DEF/DCCM/LOG/COMB du 14 septembre 2006 relative à l'admission aux fournitures de la marine de graisses résistantes à l'eau de mer — `CIRC-14892`
+- Circulaire IMIG0800046C du 8 décembre 2008 relative à l'entrée de la Confédération suisse dans l’Espace Schengen — `CIRC-29115`
+- Circulaire du 08/12/2008 relative aux modalités de traitement des dossiers de demande d'autorisation d'exploitation commerciale reçus en préfecture jusqu'à la date du 26 novembre 2008 — `CIRC-585`
+- Mise en place des réseaux thématiques DGER — `CIRC-6231`
+- Note de service : Entreprises adaptées – Mise en œuvre de la gestion 2009 et CNASEA — `CIRC-2832`
+- Note dinformation à lattention des utilisateurs et usagers du système Delt@ C — `CIRC-7669`
+- Prolongation de délai dans le cadre du fonds d'allégement des charges en faveur des ostréiculteurs spécialisés en production de naissains et de demi-élevage touchés par les conséquences des mortalités ostréicoles affectant ce secteur de production — `CIRC-23609`
+- Subventions versees par l\_intermediaire du FONJEP aux associations agreees de jeunesse et d\_education populaire — `CIRC-16952`
+- Tableau des taux de vacation de copies applicables à compter du 1er octobre 2008, des taux horaires des indemnités allouées au personnel non examinateur (examens et concours de l'enseignement agricole), taux de vacations d'enseignement — `CIRC-6264`
+- Taux de l'indemnité de suivi et d'orientation des élèves (ISOE) part fixe et modulable — `CIRC-15990`
+- Union européenne : appel à propositions relatif au programme d'action dans le domaine de l'éducation et de la — `CIRC-643`
+- Circulaire du 9 décembre 2008 relative au référentiel d'évaluation au meeddat — `CIRC-27852`
+- Circulaire du 9 décembre 2008 relative à l'établissement d'une charte qualité de l'évaluation au meeddat — `CIRC-28130`
+- Formation de préparation au diplôme d'État de psychologie scolaire - année 2009-2010 — `CIRC-890`
+- Modification de la note de service DGPEI/SDEPA/N2008-4006 relative au dispositif d'aide à la mise aux normes des bâtiments d'élevage porcin en vue de l'application des normes relatives au bien-être des truies gestantes — `CIRC-22912`
+- Aides d'urgence d'allègement des charges financières mises en place dans le cadre de la Conférence sur la situation économique de l'agriculture. - Situation dans les DOM — `CIRC-23578`
+- CIRCULAIRE N° 0-89918-2008/DEF/EMM/EXPERT/CN modifiant la circulaire n° 0-41100-2008/DEF/EMM/LOGGEN du 24 juin 2008 relative à la dotation, à l'emploi et au suivi en service des lampes pour casques de sécurité feu F1 et F2 modèle marine (F2M) — `CIRC-18312`
+- CIRCULAIRE N° 0-89928-2008/DEF/EMM/EXPERT/CN modifiant la circulaire n° 360/DEF/EMM/OPL/STN du 4 juillet 2003 relative aux allocations en extincteurs spécifiques portatifs et mobiles dans la marine nationale (à jour de son erratum du 29 juillet 2003) — `CIRC-11326`
+- Examen professionnel de sélection pour l'accès au grade d'ingénieur de recherche hors classe du ministère de l'agriculture et de la pêche — `CIRC-14855`
+- Examen professionnel de sélection pour l'accès au grade de technicien de formation et de recherche de classe exceptionnelle du ministère de l'agriculture et de la pêche — `CIRC-20789`
+- Formation des agents des directions départementales de l'agriculture et de la forêt (DDAF), des directions de l'agriculture et de la forêt (DAF) et des directions départementales de l'équipement et de l'agriculture (DDEA) récemment chargés de la gestion de l'aide découplée et des aides directes couplées — `CIRC-21288`
+- Modalités d'inscription en sections préparatoires au BTSA dans les établissements publics et privés de formation initiale scolaire (rentrée 2009) — `CIRC-11474`
+- Circulaire N°DIF/DGAS/2B/DAIC/DGESCO/DIV/2008/361, du 11 décembre 2008, relative aux Réseaux d'Ecoute, d'Appui et d'Accompagnement des Parents (REAAP) — `CIRC-2899`
+- INSTRUCTION N° 0-87681-2008/DEF/EMM/ORJ modifiant l'instruction n° 131/DEF/EMM/PL/ORA du 7 mars 2005 relative aux missions et organisation des bureaux conseils militaires — `CIRC-20155`
+- INSTRUCTION N° 1262/DEF/DCCAT/BCF/FIN modifiant l'instruction n° 1836/DEF/DCCAT/ABF/AF/2 du 18 mai 2001 relative à l'exécution des dépenses de réception à caractère alimentaire — `CIRC-16823`
+- réseaux d'écoute, d'appui et d'accompagnement des parents. Echange, entraide et solidarité entre parents — `CIRC-3334`
+- CIRCULAIRE DREES/ESPAS/2008/362 du 12 décembre 2008 relative à l'organisation de la collecte des informations statistiques en matière d'action sociale et de santé auprès des Directions départementales des affaires sanitaires et sociales (DDASS) — `CIRC-14568`
+- CIRCULAIRE N° 68500/DEF/GEND/RH/SDAP/BCHANC relative à l'attribution de la médaille de l'aéronautique — `CIRC-17981`
+- Fonctionnaires détachés - Recouvrement des cotisations et contributions retraite des agents détachés. Abrogation de la circulaire interministérielle FP7 n° 2079-6C-04-2787 du 23 août 2004 — `CIRC-2730`
+- Utilisation des équipements de protection individuelle — `CIRC-26634`
+- Classement par catégorie des établissements publics locaux d'enseignement et de formation professionnelle agricole à compter du 1er janvier 2009 — `CIRC-7137`
+- Commissions portuaires de bien-être des gens de mer — `CIRC-26618`
+- Elections prud'homales - Scrutin du 3 décembre 2008 — `CIRC-4718`
+- INSTRUCTION N° 45001/DEF/GEND/SF/EL/MAT relative à l'habillement et aux tenues et uniformes des personnels « spécialistes » de la gendarmerie — `CIRC-12091`
+- INSTRUCTION N° 45002/DEF/GEND/SF/EL/MAT relative à l'habillement et aux tenues et uniformes des personnels de la gendarmerie. Détail des paquetages, composition des tenues — `CIRC-19126`
+- Instruction n° 45000/DEF/GEND/SF/EL/MAT relative à l'habillement et aux tenues et uniformes des personnels de la gendarmerie (à jour de son 3e modificatif) — `CIRC-30314`
+- Prime aux petits ruminants (PPR) pour l'année 2009 — `CIRC-22569`
+- Prime à la brebis (PB) et prime supplémentaire (PS) pour l'Année 2009 — `CIRC-22501`
+- Accès au corps des professeurs agrégés — `CIRC-895`
+- Accès au grade de professeur agrégé hors classe — `CIRC-25899`
+- Accès au grade de professeur agrégé hors classe — `CIRC-662`
+- Accès aux corps des professeurs certifiés et des professeurs d'éducation physique et sportive — `CIRC-663`
+- Aide exceptionnelle en faveur des foyers non imposables sur le revenu se chauffant au fioul — `CIRC-15545`
+- Avancement au grade de directeur de centre d'information et d'orientation — `CIRC-676`
+- Avancement de grade des chargés d'enseignement d'éducation physique et sportive et des — `CIRC-677`
+- Avancement de grade à la hors-classe des professeurs certifiés, des professeurs de lycée — `CIRC-666`
+- Avancement de grade à la hors-classe des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive et des conseillers principaux d'éducation — `CIRC-25898`
+- CIRCULAIRE NA? 19206/DEF/DCSSA/RH/GPM/MS relative aux modalit??s de d??compte des permissions annuelles des militaires infirmiers et techniciens des h?Zpitaux des arm??es en cours de formation — `CIRC-4931`
+- Circulaire DIV/DGAFP du ministre du logement et de la ville, du ministre du budget, des comptes publics et de la fonction publique aux préfets de region et de département ainsi qu'à Mesdames et Messieurs les secrétaire généraux des minstère, du 16 décembre 2008 relative à la mise en oeuvre de la circulaire du premier ministre du 30 juillet 2008 relative aux délégués du préfet dans les quartiers de la politique de la ville - Eléments de gestion — `CIRC-2826`
+- Circulaire du Ministre du logement et de la ville, du Ministre du budget, des comptes publics et de la fonction publique, en date du 16 décembre 2006, adressée aux ministres, aux Préfets de région et de département, aux secrétaires généraux des ministères sur la mise en œuvre de la circulaire du Premier ministre du 30 juillet 2008, relative aux déléguées du Préfet, dans les quartiers de la Politique de la ville — `CIRC-2693`
+- Examen professionnel pour l'accès au grade de technicien de laboratoire de classe supérieure du corps des techniciens de laboratoire des administrations de l'Etat et de ses établissements publics — `CIRC-13846`
+- Fièvre catarrhale ovine - Vaccination - Campagne 2008-2009 - Bovins - Mise à disposition vaccins BTV 1 et BTV 8 - Animaux destinés aux échanges — `CIRC-18386`
+- Fièvre catarrhale ovine - Vaccination - Campagne 2008-2009 - Petits ruminants - Mise à disposition vaccins BTV 1 et BTV 8 — `CIRC-20716`
+- Intégration des adjoints d'enseignement et des chargés d'enseignement — `CIRC-25868`
+- Intégration des adjoints d'enseignement et des chargés d'enseignement — `CIRC-26408`
+- Intégration des adjoints d'enseignement et des chargés d'enseignement — `CIRC-665`
+- Lancement de l'appel ? projets de recherche appliqu??e et d'innovation dans le domaine des maladies du bois de la vigne — `CIRC-5403`
+- Mise en place pour la rentrée scolaire 2009 des personnels enseignants et conseillers principaux d'éducation de l'enseignement technique agricole et sous statut agriculture de l'enseignement maritime — `CIRC-8347`
+- Revalorisation du montant de l'aide au double loyer (hors régions Ile-de-France, Rhône-Alpes, Languedoc-Roussillon et PACA) — `CIRC-8212`
+- Affectation des assistants de langues vivantes étrangères dans les écoles et les établissements du second degré — `CIRC-725`
+- Autorisations d'absence pouvant être accordées à l'occasion des principales fêtes religieuses des différentes confessions pour l'année 2009 — `CIRC-2667`
+- CIRCULAIRE N° 0-31897-2008/DEF/EMM/MDR/SST relative à la saisie et au suivi des accidents en service du personnel militaire de la marine — `CIRC-12305`
+- Calendrier des fêtes légales — `CIRC-2676`
+- Circulaire du 17 décembre 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics — `CIRC-27835`
+- Circulaire n° 8-0174 SG/SDP2 du 17 décembre 2008 relative aux congés annuels des agents de la DGAC — `CIRC-27856`
+- INSTRUCTION N° 0-89282-2008/DEF/EMM/ORJ modifiant l'instruction n° 60/DEF/EMM/PL/ORA du 7 avril 2006 relative à la tenue à jour du journal de bord — `CIRC-10228`
+- Indemnisation des jours accumulés sur le compte épargne-temps au 31 décembre 2007 — `CIRC-19249`
+- Mise en uvre du plan de sortie de flotte, défini par l'arrêté du 29 juillet 2008, pour les navires pêchant l'anchois — `CIRC-11614`
+- Modification de la note de service DGAL/SDSPA/N2008-8242 du 16 septembre 2008, relative à la brucellose des bovinés — `CIRC-21377`
+- Organisation des sixièmes rencontres des directeurs d'exploitation et d'atelier technologique autour de la thématique: Eau territoire, société, un enjeu pour les exploitations et ateliers technologiques de l'enseignement agricole — `CIRC-18036`
+- Circulaire (lettre) du Ministre de l’Education nationale et du Secrétaire d’Etat auprès de la Ministre du logement et de la ville chargée de la Politique de la ville adressée à Mesdames et Messieurs les Préfets de département (pour attribution), Mesdames et Messieurs les Recteurs (pour attribution), Mesdames et Messieurs les Préfets de région (pour information) en date du 18 décembre 2008 relative au décrochage scolaire dans le cadre de la mise en oeuvre des décisions du CIV du 20 juin 2008 — `CIRC-2858`
+- Circulaire du 18 décembre 2008 relative à la suppression de l’indice Fourniture de plantes (FP) et à la création de l’indice Fourniture de végétaux (FV) — `CIRC-27951`
+- Mentions à faire figurer sur le DAU en cas dimportation par des sociétés non établies en France — `CIRC-14721`
+- Plan Espoir Banlieues. Décrochage scolaire : mise en oeuvre des décisions du Comité interministériel des villes — `CIRC-650`
+- Remboursement d'une fraction de la taxe int??rieure de consommation sur les carburants utilis??s par les exploitants de taxis — `CIRC-5792`
+- CIRCULAIRE DHOS/E2/AFSSAPS/2008/366 du 19 decembre 2008 relative aux mesures a mettre en place par les etablissements de sante en vue de la substitution des conditionnements de certains medicaments injectables suite a des modifications d-etiquetage — `CIRC-17359`
+- Convention de budget opérationnel de programme pour 2009 — `CIRC-1036`
+- INSTRUCTION N° 0-92639-2008/DEF/DPMM/SRM/EQUIP modifiant l'instruction n° 32/DEF/DPMM/SRM/EQUIP du 27 mai 2008 relative au recrutement du personnel non officier dans la marine nationale — `CIRC-8181`
+- CIRCULAIRE DAGPB/DREES/2008/372 du 22 décembre 2008 relative à la mise en place d'une procédure d'évaluation de la qualité et de la pertinence des travaux de recherche menés à l'initiative de la DREES — `CIRC-7499`
+- Circulaire du 22/12/08 relative au risque de défaillance d'entreprises et d'apparition de sites pollués orphelins — `CIRC-28668`
+- Démultiplication de la formation Inspections ante et post mortem des lots de volailles et lagomorphes — `CIRC-21009`
+- Instruction du 22 décembre 2008 pris en application de l’arrêté du 22 décembre 2008 relatif à la mise en œuvre des systèmes de gestion de la sécurité pour les entreprises de transport aérien public et les organismes de maintenance — `CIRC-27920`
+- Le secteur Culture de l'ASMA propose pour le premier semestre de 2009 ses activités — `CIRC-21242`
+- Mise en œuvre du recueil IBC amendé — `CIRC-26889`
+- Procédure relative à la mise en oeuvre de la délivrance des titres de formation professionnelle maritime par la validation des acquis de l'expérience — `CIRC-26785`
+- Produits énergétiques - Instruction relative aux taux de TIPP sur les supercarburants et le gazole applicables au 1er janvier 2009 — `CIRC-18956`
+- Bourses concernant le spectacle vivant . Circulaire fixant les conditions d’attribution des bourses d’enseignement initial sur critères sociaux pour l’année scolaire 2008/2009 — `CIRC-454`
+- CIRCULAIRE DHOS/O1/2008/374 du 23 decembre 2008 r elative au projet de dematerialisation du premier certificat de sante de l-enfant et au financement de regions volontaires selectionnees — `CIRC-17980`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/2B/DGAS/2008/376 du 23 décembre 2008 relative à la revalorisation des prestations familiales servies dans les départements d'outre-mer au 1er janvier 2009 — `CIRC-19986`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/2B/DGAS/2008/377 du 23 décembre 2008 relative à la revalorisation des prestations familiales en métropole au 1er janvier 2009 — `CIRC-10648`
+- CIRCULAIRE N° 0-62469-2008/DEF/EMM/CPM modifiant la circulaire n° 365/DEF/EMM/RH/CPM du 23 juin 2006 relative aux insignes de certificats et mentions du personnel de la marine — `CIRC-14778`
+- CIRCULAIRE N° 105023/DEF/RH-AT/PRH/OFF modifiant la circulaire n° 105007/DEF/PMAT/GD/RH/OFF du 22 avril 2008 relative aux places offertes pour les concours de l'enseignement militaire supérieur en 2008-2009 — `CIRC-8639`
+- CIRCULAIRE N° 19587/DEF/DCSSA/RH/PF relative à l'attribution du brevet de secrétaire médical du service de santé des armées par équivalence — `CIRC-19897`
+- Circulaire du 23 décembre 2008 relative aux modalités d’attribution des concessions, régime d’occupation et gestion administrative des logements de service accordés aux agents participant à l’exercice des missions de la direction générale l’aviation civile — `CIRC-27810`
+- Instruction du 23/12/2009 relative aux visites techniques triennales effectuées par les services déconcentrés pour les bateaux utilisés dans le cadre de la formation pratique aux permis plaisances — `CIRC-26698`
+- Note de diffusion BRTICP/2008-638/OA du 23/12/08 relative à la modélisation des effets liés au phénomène de pressurisation de bac atmosphérique à toit fixe de liquides inflammables — `CIRC-28780`
+- Négociation préalable dans le cadre du droit d'accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire — `CIRC-727`
+- relative à la mise en oeuvre du congé de représentation des usagers dans les instances de santé publique — `CIRC-10766`
+- Convention type pour les élèves de lycée professionnel — `CIRC-1142`
+- Courrier BRTICP/2008-592/CD du 24/12/08 relatif aux citernes mobiles d'ammoniac à usage agricole — `CIRC-28707`
+- Courrier du 24/12/08 relative aux Citernes mobiles d’ammoniac à usage agricole — `CIRC-28864`
+- Décision BSEI n° 08-252 du 24/12/08 portant habilitation d'un organisme de contrôle chargé d'effectuer des analyses, expertises ou contrôles sur les canalisations de distribution de gaz combustible — `CIRC-28741`
+- Fiches de signalement et d'enquête administrative concernant l'accidentologie dans le sport — `CIRC-25861`
+- « L'allemand des relations internationales » — `CIRC-26479`
+- CIRCULAIRE NA? 50276/DEF/SGA/DAJ/APM/BPA/SRH relative au stage de formation pr??alable ? l'attribution du certificat de formation initiale officier de justice militaire pour le premier semestre 2009 — `CIRC-5804`
+- CIRCULAIRE DHOS/F1/F2/2008/381 du 29 decembre 2008 relative au financement par le fonds pour la modernisation des etablissements de sante publics et prives des investissements realises pour la generalisation du recueil d-information medicalisee en psychiatrie des etablissements de sante publics et prives — `CIRC-9510`
+- Circulaire NOR:IMIM0800048C du 29 décembre 2009 relative à la compétence exclusive du ministre pour signer les mémoires interjetant appel devant le Conseil d’Etat des ordonnances rendues par le juge des référés statuant sur le fondement de l’article L. 521-2 du code de justice administrative, sur des litiges nés de refus de séjour assortis d'une obligation de quitter le territoire français — `CIRC-29373`
+- Circulaire du 29 décembre 2008 relative à la formation obligatoire de 3 heures pour les titulaires du permis B depuis le 1er janvier 2007 souhaitant conduire une motocyclette légère — `CIRC-26970`
+- Compensation financière des transferts de compétences prévue, pour 2009, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion — `CIRC-17258`
+- Orientation de l'utilisation des crédits de formation interministérielle déconcentrée pour l'année 2009 - (mission « Direction de l'action du gouvernement », programme « Fonction publique ») — `CIRC-2566`
+- Orientation de l'utilisation des crédits de formation interministérielle déconcentrée pour l'année 2009 - (mission « Direction de l'action du gouvernement », programme « Fonction publique ») — `CIRC-26375`
+- Orientation de l'utilisation des crédits de formation interministérielle déconcentrée pour l'année 2009 - (mission « Direction de l'action du gouvernement », programme « Fonction publique ») — `CIRC-26376`
+- Additif à l'instruction n°08-068JS relative aux activités de pêche de loisir en milieu maritime - Champ d'application de l'article L.212-1 du code du sport — `CIRC-25862`
+- CIRCULAIRE DHOS/F2/2008/386 du 30 decembre 2008 relative a une subvention exceptionnelle pour les ecoles et instituts de formation des personnels paramedicaux et de sages-femmes — `CIRC-5561`
+- CIRCULAIRE INTERMINISTERIELLE du 30 décembre 2008 relative à la prévention des intoxications collectives au monoxyde de carbone dans les lieux de spectacle et de culte et aux mesures à mettre en œuvre — `CIRC-16166`
+- Certificat de formation à la gestion associative — `CIRC-11814`
+- Chambres départementales d'agriculture - Augmentation de la taxe additionnelle à la taxe sur le foncier non bâti (taxe pour frais de chambre d'agriculture) en 2009 — `CIRC-22321`
+- Circulaire NOR:IMIC0800049C du 30 décembre 2008 relative à la révision générale des politiques publiques ; résorption des stocks de dossiers de demandes de naturalisation par décret — `CIRC-29114`
+- Décision du 30/12/2008 n° 08.00.382.001.1 relative aux informations devant être consignées dans le carnet métrologique pour les compteurs d'eau froide — `CIRC-1792`
+- Mise en oeuvre de l\_organisation territoriale de la deconcentration du CDVA — `CIRC-15362`
+- Orientations 2009 pour la mise en oeuvre du programme Envie d\_agir — `CIRC-6169`
+- Attribution des aides exceptionnelles de fin d'année aux bénéficiaires du revenu minimum d'insertion, du revenu de solidarité active et de la prime forfaitaire — `CIRC-2980`
+- Circulaire du 30 décembre 2008 relative au montant des plafonds de ressources, des correctifs pour charges familiales et des tranches de ressources pour l’admission à l’aide juridictionnelle en 2009 — `CIRC-2263`
+- Circulaire interministérielle HFDS/DPSN/2008/389 du 31 décembre 2008 relative à l'organisation actuelle de la défense et de la sécurité dans le domaine des affaires sanitaires — `CIRC-11806`
+- Modalites de mise en oeuvre de la 3eme mesure du programme d\_action triennal du SESJVA propose dans le cadre de la dynamique Espoir banlieues \_DEB\_ — `CIRC-9554`
+- Tri et conservation des archives produites par les services de contrôle sanitaire vétérinaire et phytosanitaire, et par les laboratoires publics d'analyses — `CIRC-1035`
+- Tri, traitement et conservation des documents produits ou reçus par les services déconcentrés de l'office national des anciens combattants — `CIRC-307`
+
+## 2009
+
+- Plans d'action régionaux pour une politique de l'offre alimentaire sûre, diversifiée et durable — `CIRC-21036`
+- Circulaire relative à l'institution par l'Union européenne de visas nationaux de long séjour ayant valeur concomitante de visa uniforme de court séjour (visas D+C) — `CIRC-30947`
+- Circulaire du 05/01/09 relative à la mise en oeuvre de la deuxième phase de l'action nationale de recherche et de réduction des substances dangereuses pour le milieu aquatique présentes dans les rejets des installations classées pour la protection de l'environnement (ICPE) soumises à autorisation — `CIRC-28431`
+- Harmonisation du montant de la subvention de fonctionnement en matière de restauration collective commune entre le MEEDDAT et le MAP dans le cadre de la réforme de l'administration départementale de l'Etat — `CIRC-9255`
+- Régime fiscal des houilles, liginites et cokes — `CIRC-12434`
+- CIRCULAIRE NA? 782/DEF/GEND/RH/SDC/BCE relative aux modalit??s d'organisation en 2009 du concours sur ??preuves d'admission ? l'??cole des officiers de la gendarmerie nationale ouvert aux capitaines ou officiers de grade correspondant issus du corps des officiers des armes de l'arm??e de terre, des corps des officiers de marine ou des officiers sp??cialis??s de la marine ou des corps des officiers de l'air, des officiers m??caniciens de l'air et des officiers des bases de l'air — `CIRC-4476`
+- CIRCULAIRE N° 787/DEF/GEND/RH/SDC/BCE relative aux modalités d'organisation en 2009 du concours sur épreuves d'admission à l'école de formation des officiers du corps technique et administratif de la gendarmerie nationale ouvert aux militaires de la gendarmerie titulaires d'un diplôme de fin d'enseignement de second cycle de l'enseignement secondaire général, technologique ou professionnel ou titre reconnu équivalent, ou d'un autre titre ou diplôme classé au moins au niveau IV — `CIRC-9418`
+- CIRCULAIRE N° 788/DEF/GEND/RH/SDC/BCE relative aux modalités d'organisation en 2009 du concours d'admission sur titres à l'école de formation des officiers du corps technique et administratif de la gendarmerie nationale ouvert aux candidats titulaires d'un diplôme conférant le grade de master — `CIRC-9206`
+- CIRCULAIRE N° 791/DEF/GEND/RH/SDC/BCE relative aux modalités d'organisation en 2009 du concours sur épreuves d'admission dans le corps des officiers de la gendarmerie nationale ouvert aux majors de gendarmerie et aux adjudants-chefs de gendarmerie inscrits au tableau d'avancement — `CIRC-17977`
+- CIRCULAIRE NÂ° 780/DEF/GEND/RH/SDC/BCE relative aux modalitÃ©s d'organisation en 2009 du concours sur Ã©preuves d'admission Ã l'Ã©cole des officiers de la gendarmerie nationale ouvert aux candidats titulaires d'un diplÃ´me validant la fin de premiÃ¨re annÃ©e du grade de master ou d'un certificat de scolaritÃ© validant l'annÃ©e prÃ©cÃ©dant celle de l'attribution du grade de master et aux fonctionnaires civils de l'Ãtat, des collectivitÃ©s territoriales, d'un Ã©tablissement public ou d'un organisme international, comptant au moins cinq ans de service dans un corps de catÃ©gorie A ou assimilÃ© — `CIRC-12869`
+- CIRCULAIRE relative aux modalités d'organisation en 2009 du concours sur épreuves d'admission à l'école des officiers de la gendarmerie nationale ouvert aux sous-officiers de carrière de gendarmerie titulaires d'un diplôme classé au moins au niveau II, d'un diplôme de fin de second cycle de l'enseignement secondaire général, technologique ou professionnel, du diplôme d'arme de la gendarmerie nationale « technicien supérieur de la sécurité publique » ou du certificat d'officier de police judiciaire de la gendarmerie nationale — `CIRC-26199`
+- Circulaire relative aux épreuves sportives comportant la participation de véhicules terrestres à moteur sur la voie publique — `CIRC-26203`
+- Création d'une consultation de conseil conjugal et familial — `CIRC-9045`
+- FCO - campagne de vaccination 2008-2009 - attribution des doses — `CIRC-9644`
+- Fonds d'allègement des charges (FAC) et prêts de consolidation en faveur des arboriculteurs touchés par les conséquences des épisodes de gel du printemps 2008 — `CIRC-24748`
+- Répartition du Fonds de solidarité entre les communes de la région d'Ile-de-France (FSRIF) au titre de l'exercice 2009 - Recensement des dépenses réelles de fonctionnement — `CIRC-20591`
+- Voyages solidaires en famille ??t?? 2009 — `CIRC-4843`
+- Voyages subventionnés par l'ASMA nationale 2009 — `CIRC-10427`
+- CIRCULAIRE N° 0-92648-2008/DEF/DPMM/SRM/OFF relative aux concours dadmission en première année à lécole navale réservés aux militaires non officiers et volontaires aspirants en service dans la marine, en 2010 — `CIRC-12914`
+- CIRCULAIRE N°DHOS/E4/2009/02 du 07 janvier 2009 relative à la prévention des coupures électriques dans des — `CIRC-2687`
+- CIRCULAIRE n° DHOS/E4/2009/02 du 07 janvier — `CIRC-569`
+- Circulaire NOR:IMIG0900051C du 7 janvier 2009 relative au regroupement familial - Article L. 411-5 du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA) - Condition de ressources — `CIRC-29110`
+- Constitution de la r??serve sanitaire — `CIRC-4220`
+- Enquête statistique expérimentale réalisée au 1er février 2009 sur le suivi des élèves et étudiants des établissements d'enseignement technique agricole publics et privés — `CIRC-10175`
+- Généralisation de la fiche descriptive à l'ensemble des postes offerts à la mobilité — `CIRC-7141`
+- Lancement de l'appel à projets de recherche finalisée et d'innovation des instituts techniques agricoles — `CIRC-12872`
+- Liste des centres d'ins??mination porcine et de quarantaine agr????s — `CIRC-5334`
+- Nomenclature d'exécution 2009 : guide d'imputation comptable (par compte et par ordre alphabétique) — `CIRC-1600`
+- Organisation actuelle de la défense et de la sécurité dans le domaine des affaires sanitaires — `CIRC-6186`
+- Taxe pour le développement de certaines industries — `CIRC-2878`
+- Taxe pour le développement des industries de l'horlogerie, bijouterie, joaillerie, orfèvrerie et des arts de la table — `CIRC-2876`
+- Barème de la retenue à la source libératoire de l'impôt sur le revenu sur les indemnités de fonction perçues par les élus locaux en 2009 — `CIRC-16821`
+- Circulaire interministérielle DGPR/DGS/DGT/DGCCRF/DGDDI du 8 janvier 2009 relative aux contrôles des substances et produits chimiques — `CIRC-29370`
+- Compensation financière des transferts de compétences prévue, pour 2008 et 2009, par la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales — `CIRC-16929`
+- INSTRUCTION N° 282/DEF/DICOD/STRAT/DES relative aux correspondants défense — `CIRC-19772`
+- Mobilité vers les postes ouverts au MEEDDAT — `CIRC-16657`
+- Présentation des priorités du programme national de pilotage de la direction générale de l'enseignement scolaire — `CIRC-513`
+- Établissements d'enseignement supérieur techniques privés et consulaires autorisés à délivrer un diplôme visé par le ministre chargé de l'enseignement supérieur - Écoles supérieures de commerce et de gestion — `CIRC-510`
+- CIRCULAIRE N° 521/DEF/DCMAT/SDT/BIS/ISS modifiant la circulaire n° 35710/DEF/DCMAT/SDT/PPMC du 5 juillet 2007 relative à l'organisation et au fonctionnement de la maintenance des matériels de défense nucléaire, biologique, chimique et assimilés dans les formations de l'armée de terre — `CIRC-6854`
+- Circulaire du Secrétaire d'Etat chargée de la Politique de la ville, du secrétaire d'Etat chargé des transports, en date du 9 janvier 2009, adressée aux Préfets de région et de département relative à la mise en oeuvre de l'appel à projets "des quartiersvers l'emploi : une nouvelle mobilité" — `CIRC-3127`
+- Circulaire du Secrétaire d'Etat chargée de la Politique de la ville, du secrétaire d'Etat chargé des transports, en date du 9 janvier 2009, adressée aux Préfets de région et de département, relative à la mise en oeuvre de l'appel à projet "Des quartiers vers l'emploi : une nouvelle mobilité" — `CIRC-3133`
+- Note n° 09-003 SG du 9 janvier 2009 relativeà la mise en œuvre du DIF à la DGAC — `CIRC-28067`
+- Démultiplication de la formation au risque pénal des cadres des services chargés de la sécurité sanitaire des aliments, des cadres des services chargés de la protection animale et des cadres des services chargés de la protection des végétaux — `CIRC-6399`
+- Instruction relative à la formation des candidats de la gendarmerie nationale à l'examen technique d'officier de police judiciaire — `CIRC-25666`
+- Organisation des élections à la commission administrative paritaire ministérielle des administrateurs civils affectés ou rattachés pour leur gestion au MEN et au MESR — `CIRC-704`
+- Prestation interministérielle d'action sociale — `CIRC-2553`
+- Autorisations d'absence pouvant être accordées à l'occasion des principales fêtes religieuses des différentes confessions - année civile 2009 — `CIRC-721`
+- Autorisations d'absence pouvant être accordées à l'occasion des principales fêtes religieuses des différentes confessions pour l'année 2009 — `CIRC-13408`
+- Calendrier des fêtes légales de l'année civile 2009 — `CIRC-6477`
+- Calendrier prévisionnel des Commissions Administratives ou Consultatives Paritaires — `CIRC-7593`
+- Centres de collecte de sperme des équidés agréés pour les échanges intra-communautaires — `CIRC-15443`
+- Instruction n° 284/DEF/EMM/ORJ relative aux missions et à l’organisation des sémaphores de la marine nationale — `CIRC-27814`
+- Renouvellement des délégués départementaux de l'Éducation nationale — `CIRC-515`
+- Appel de candidatures pour les postes vacants ou susceptibles de se libérer au cours de la rentrée scolaire 2009 de directeur d'établissement public local d'enseignement et de formation professionnelle agricole (01), directeur adjoint chargé de la formation initiale scolaire (02), directeur adjoint chargé de la formation professionnelle continue et de l'apprentissage (03) directeur adjoint chargé de l'exploitation et du développement agricole (04) (annule et remplace la note de service DGER/SDEDC/N2008-2155 du 22 décembre 2008) — `CIRC-18023`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/MC2/RI2/DSS/1A/DGAS/5C/2009/09 du 14 janvier 2009 relative à la campagne budgétaire pour l'année 2008 des établissements et services médico-sociaux accueillant des personnes confrontées à des difficultés spécifiques (ACT, CSAPA, CAARUD) — `CIRC-21545`
+- CIRCULAIRE N° 233/DEF/DCSSA/OSP/PRE relative à la gestion des trousses d'urgence aéronautique par l'armée de l'air, l'aviation légère de l'armée de terre et l'aviation navale — `CIRC-12900`
+- Circulaire du Ministre de l'enseignement supérieur et de la recherche, la Secrétaire d'Etat chargée de la Politique de la ville, en date du 14 janvier 2009, adressée aux Préfets de région (pour attribution), aux Recteurs (pour attribution) relative à l'ouverture sociale et à la promotion de l'excellence par la création de "cordées de la réussite" — `CIRC-3174`
+- FCO - Vaccination - Campagne 2008-2009 - Bovins et petits ruminants - Mise à disposition vaccins BTV 1 et BTV 8 — `CIRC-20300`
+- Fi?svre catarrhale ovine - Salon International de l'Agriculture - Salon International du Machinisme Agricole — `CIRC-4450`
+- Formation des agents des directions départementales de l'agriculture et de la forêt (DDAF), des directions de l'agriculture et de la forêt (DAF) et des directions départementales de l'équipement et de l'agriculture (DDEA) récemment chargés de la gestion de l'aide découplée et des aides directes couplées — `CIRC-22057`
+- Formation des agents des directions départementales de l'agriculture et de la forêt (DDAF), des directions de l'agriculture et de la forêt (DAF) et des directions départementales de l'équipement et de l'agriculture (DDEA) récemment chargés de la gestion de l'aide découplée et des aides directes couplées — `CIRC-6760`
+- INSTRUCTION N° 955/DEF/RH-AT/PRH/LEG relative à la formation des officiers d'active — `CIRC-13222`
+- Renforcement de l’apprentissage de l’anglais oral au collège et au lycée — `CIRC-2178`
+- CIRCULAIRE N° 723/DEF/DCSSA/RH/PF relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées, cycle 2009/2010 — `CIRC-18216`
+- Circulaire de recensement pour le remboursement par l'Etat de l'indemnité aux régisseurs des polices municipales — `CIRC-16669`
+- INSTRUCTION N° 0-313-2009/DEF/EMM/SEC modifiant l'instruction n° 22/DEF/EMM/MG/SEC du 16 juillet 2001 relative à la correspondance dans la marine — `CIRC-18140`
+- INSTRUCTION N° 11/DEF/EMM/ORJ relative à l'organisation de la fonction rayonnement dans la marine nationale — `CIRC-18861`
+- Mise en place, pour la rentrée scolaire 2009, des personnels de direction de CFA, CFPPA, exploitations agricoles, ateliers technologiques et responsables d'antenne. (annule et remplace la note de service DGER/SDEDC/N2008-2154 du 22 décembre 2008) — `CIRC-20347`
+- Modification de la note de service DGAL/SDSPA n°2008-8342 du 23 décembre 2008 (Fièvre catarrhale du mouton - Mouvements intra-communautaires) — `CIRC-10811`
+- Prestations interministérielles d'action sociale à réglementation commune. Taux applicables en 2009 — `CIRC-2552`
+- Réglementation des aides à l'immobiler d'entreprise-modification du décret 2007-1282 du 28/8/2007 relatif aux aides à l'investissement immobilier et à la location d'immeubles accordées aux entreprises par les collectivités territoriales et leurs groupements — `CIRC-29360`
+- CIRCULAIRE DREES/DMSI/2009/12 du 16 janvier 2009 relative aux dispositifs d'hébergement et de logement adapté — `CIRC-7982`
+- CIRCULAIRE INTERMINISTERIELLE N°DHOS/F4/DGFiP/CL1B/ 2009/14 du 16 janvier 2009 portant diverses précisions d'ordre budgétaire et comptable pour le 1er janvier 2009 (instruction budgétaire et comptable M21)s — `CIRC-2641`
+- CIRCULAIRE N° 25510/DEF/DCMAT/SDT/CR/MT relative à la gestion, au stockage, au transport, à l'emploi et à l'élimination des piles, des batteries de piles, des accumulateurs et des batteries d'accumulateurs ( à jour de son 1er modificatif) — `CIRC-31812`
+- CIRCULAIRE N° 450189/DEF/RH-AT/RESERVE/AD relative à l'établissement des travaux d'avancement aux différents grades d'officier de la réserve opérationnelle de l'armée de terre en 2009 — `CIRC-11269`
+- CIRCULAIRE N° 450203/DEF/RH-AT/RESERVE/AD relative à l'établissement des travaux d'avancement aux grades de sous-officiers de la réserve opérationnelle de l'armée de terre pour l'année 2009 — `CIRC-6235`
+- CIRCULAIRE n° DHOS/F4/DFIP/CL1B/2009/14 du 16 janvier 2009 — `CIRC-570`
+- Cycle de vie des données et dématérialisation des dossiers conservés par les maisons départementales des personnes handicapées (MDPH) — `CIRC-308`
+- Déclaration déchanges de biens entre Etats membres de la Communauté européenne — `CIRC-18155`
+- Eligibilité des infrastructures numériques haut et très haut débit au financement FEDER dans le cadre des Programmes Opérationnels 2007-2013 - objectif compétitivité et emploi — `CIRC-29536`
+- Expérimentation Quota individuel administré — `CIRC-19320`
+- Note du 16 janvier 2009 ayant pour objet le port du casque en examen du permis de conduire — `CIRC-26920`
+- Politique immobilière de l'Etat — `CIRC-3168`
+- Politique immobilière de l'Etat — `CIRC-3176`
+- Courrier du 17/01/09 relatif à la Nomenclature des IC - Classement des substances et préparations dangereuses présentant simultanément les phrases de risques R10 (R11) et R50 (R51) — `CIRC-28313`
+- CIRCULAIRE N° 472/DEF/SGA/DCSID/SDOR/BPO relative à linformation et à lorientation des ingénieurs des études et techniques de travaux maritimes — `CIRC-15791`
+- CIRCULAIRE N°DGAS/1C/2009/17 du 19 janvier 2009 relative à l’application de l’article 182 (III) de la loi n°2008-1425 du 27 décembre 2008 de finances pour 2009 portant suppression de la condition d’inactivité exigée pour l’accès à l’allocation aux adultes handicapés au titre de l’article L. 821-2 du code de la sécurité sociale — `CIRC-1120`
+- Circulaire n° 09-007 du 19/01/09 relative à la taxe générale sur les activités polluantes — `CIRC-28634`
+- FCO - formations entomologie - Codes EPICEA — `CIRC-12726`
+- Maladies à déclaration obligatoire autres que salmonelloses aviaires — `CIRC-20103`
+- Modification de la note de service DGAL/SDSPA/N2008-8288 du 19 novembre 2008, relative au questionnaire du rapport annuel ruminants 2008 — `CIRC-4246`
+- Taxe générale sur les activités polluantes – TGAP imprimés – Carton modificatif n°1 — `CIRC-14772`
+- CIRCULAIRE DGS/EA4/2009/18 du 20 janvier 2009 relative aux modalités de transmission aux collectivités locales des indicateurs relatifs à la qualité des eaux destinées à la consommation humaine et à la protection de la ressource en eau devant figurer dans le rapport annuel sur le prix et la qualité des services publics d'eau et d'assainissement en application de l'article L.2224-5 du code général des collectivités territoriales — `CIRC-3200`
+- CIRCULAIRE NA? 2009-2190/DEF/DCSSF/SDT relative ? la liste des sp??cifications techniques de la marine en vigueur au 1er janvier 2009 — `CIRC-5445`
+- CIRCULAIRE N°DGS/EA4/2009/18 du 20 janvier 2009 relative aux modalités de transmission aux collectivités locales des indicateurs relatifs à la qualité des eaux destinées à la consommation humaine et à la protection de la ressource en eau devant figurer dans le rapport annuel sur le prix et la qualité des services publics d'eau et d'assainissement en application de l'article L.2224-5 du code général des collectivités territoriales — `CIRC-19295`
+- CIRCULAIRE n° DHOS/M1/P3/2009/20 du 21 janvier 2009 — `CIRC-584`
+- Circulaire du 20/01/09 relative aux thèmes d'actions nationales de l'inspection des installations classées et de la sécurité industrielle pour l'année 2009 — `CIRC-28826`
+- Circulaire du Ministre de la santé et des sports, de la secrétaire d'Etat chargée à la Politique de la ville en date du 20 janvier 2009, adressée aux Préfets de région et de département sur la consolidation des dynamiques territoriales de santé, au sein des contrats urbains de cohésion sociale, et sur la préparation de la mise en place des contrats locaux de santé — `CIRC-2717`
+- Circulaire du Ministre de la santé et des sports, de la secrétaire d'Etat chargée à la Politique de la ville en date du 20 janvier 2009, adressée aux Préfets de région et de département sur la consolidation des dynamiques territoriales de santé, au sein des contrats urbains de cohésion sociale, et sur la préparation de la mise en place des contrats locaux de santé — `CIRC-2764`
+- Circulaire du Ministre de la santé et des sports, du secrétaire chargée de la Politique de la ville, en date du 20 janvier 2009, adressée aux Préfets de régions et de département sur la consolidation des dynamiques territoriales de santé, au sein des contrats urbains de cohésion sociale, et sur la préparation de la mise en place, des contrats locaux de santé — `CIRC-2671`
+- Circulaire n° 2009-18 du 20/01/09 relative aux modalités de transmission aux collectivités locales des indicateurs relatifs à la qualité des eaux destinées à la consommation humaine et à la protection de la ressource en eau devant figurer dans le rapport annuel sur le prix et la qualité des services publics d'eau et d'assainissement en application de l'article L. 2224-5 du code général des collectivités territoriales — `CIRC-28444`
+- Enquête du département des entrées dans la vie active du CEREQ relative aux sortants 2007 des établissements d'enseignement technique agricole publics et privés, des centres de formation d'apprentis publics et privés et des établissements d'enseignement supérieur, publics et privés — `CIRC-16321`
+- Indemnité horaire pour travail de nuit et majoration spéciale pour travail intensif aux fonctionnaires et agents contractuels des directions départementales des services vétérinaires (2ème semestre 2008) — `CIRC-16905`
+- LETTRE-CIRCULAIRE INTERMINISTERIELLE N°DGS/DIV/DP1/2009/68 du 20 janvier 2009 relative à la consolidation des dynamiques territoriales de santé au sein des contrats urbains de cohésion sociale et à la préparation de la mise en place des contrats locaux de santé — `CIRC-2781`
+- Aides d'urgence visant à l'allègement des charges financières des exploitations en difficulté suite à la conférence sur la situation économique de l'agriculture du 12 novembre 2008 — `CIRC-25060`
+- CIRCULAIRE N°DHOS/M1/P3/2009/20 du 21 janvier 2009 relative à l'organisation des concours de directeur — `CIRC-2663`
+- CIRCULAIRE n° DHOS/M1/P3/2009 du 21 janvier 2009 — `CIRC-567`
+- CIRCULAIRE n°DHOS/M1/P1/2009/20 du 21 janvier 2009 — `CIRC-564`
+- Circulaire du 21 janvier 2009 relative aux frayères et aux zones de croissance ou d’alimentation de la faune piscicole — `CIRC-29867`
+- Consultation des équipes pédagogiques sur le projet de référentiels de formation du domaine commun des brevets de technicien supérieur agricole et sur le module M11 — `CIRC-9359`
+- FCO - Vaccination - Campagne 2008-2009 - Bovins et petits ruminants - Mise à disposition vaccins BTV 1 et BTV 8 — `CIRC-10129`
+- Habilitation des organismes de conseil pour le systeme de conseil agricole — `CIRC-23773`
+- Liste des navires retenus au titre de la bourse d'échange dans le cadre du plan de sortie de flotte pour les navires pêchant l'anchois mis en uvre par l'arrêté du 29 juillet 2008 — `CIRC-20288`
+- CIRCULAIRE N° 40090/DEF/DCCAT/ORH/BGP/RF relative au concours pour l'admission de stagiaires étrangers en 2009 au cours supérieur du commissariat de l'armée de terre de Montpellier pour la formation de commissaires — `CIRC-9910`
+- CIRCULAIRE n°DHOS/02/F2/2009/23 du 22 janvier 2009 — `CIRC-559`
+- Circulaire n° 09-009 du 22/01/09 relative aux produits énergétiques, à la taxe générale sur les activités polluantes, à la taxe inérieure de consommation sur le gaz naturel, à la taxe intérieure de consommation sur charbon — `CIRC-28797`
+- Décret n° 2008-1191 du 17 novembre 2008 relatif aux commissions de réforme et au comité médical supérieur dans la fonction publique de l'État, dans la fonction publique territoriale et dans la fonction publique hospitalière — `CIRC-2550`
+- Référentiel de comptabilité budgétaire — `CIRC-1803`
+- Transfert des débits de boissons à consommer sur place et zones protégées — `CIRC-20662`
+- Diplôme de compétence en langue - Calendrier des sessions pour l'année scolaire 2009-2010 — `CIRC-519`
+- Directeurs d'établissement régional d'enseignement adapté et d'école régionale du premier degré - année 2009-2010 — `CIRC-706`
+- Dotation globale d'??quipement des d??partements — `CIRC-3666`
+- Orientations du ministère de l'intérieur en matière de lutte contre les dérives sectaires pour 2009 — `CIRC-17367`
+- Programme des opérations statistiques et de contrôle de gestion des directions d'administration centrale pour 2009 — `CIRC-723`
+- Présentation et organisation des plans de professionnalisation personnalisés — `CIRC-23176`
+- circulaire DGEFP n° 1 du 23 janvier 2009 relative aux contrats aidés du secteur marchand — `CIRC-2556`
+- Échanges et actions de formation à l'étranger - année 2009-2010 — `CIRC-709`
+- CIRCULAIRE N° 0-1504-2009/DEF/DPMM/SRM/OFF relative aux commissions des épreuves sportives des concours externes d'admission en première année à l'école navale et des concours sur titres d'admission en deuxième et troisième année de l'école navale en 2009 — `CIRC-9168`
+- CIRCULAIRE N°DHOS/RH/2009/26 du 26 janvier 2009 rel ative au recrutement d’assistants spécialistes dans les — `CIRC-2670`
+- CIRCULAIRE n° DHOS/RH/2009/26 du 26 janvier 2009 — `CIRC-573`
+- Circulaire du 26/01/09 relatif à la mise en œuvre des plans de préventions des risques technologiques (PPRT) — `CIRC-28545`
+- Circulaire n° 117300/DEF/GEND/RH/SDAP/BCHANC relative à l'attribution de la médaille d'honneur de la protection judiciaire de la jeunesse au personnel de la gendarmerie (à jour de son 1er modificatif) — `CIRC-31337`
+- Circulaire relative à la campagne budgétaire 2009 des établissements et services concourant à la mission de protection judiciaire de la jeunesse — `CIRC-1602`
+- Délais d'acheminement des échantillons d'obex des petits ruminants entre les laboratoires départementaux et le laboratoire national de référence — `CIRC-18369`
+- INSTRUCTION N° 13007/DEF/RH-AT/PRH/LEG relative à l'attribution de la prime de haute technicité aux sous-officiers de l'armée de terre — `CIRC-4314`
+- Instruction portant sur le tir de combat au sein de l'armée de l'air — `CIRC-26218`
+- Mise en A?uvre des prestations interminist??rielles CESU - garde d'enfant 0/3 ans et 3/6 ans — `CIRC-5034`
+- Note du 26 janvier 2009 à l'attention des préfets de région relative à la loi littoral et à la construction ou l'extension de stations d'épuration sur le territoire des communes littorales — `CIRC-29524`
+- Orientation des futurs bacheliers vers l'enseignement supérieur en vue de la rentrée 2009 — `CIRC-524`
+- Asma nationale secteur Croisières côtières — `CIRC-12911`
+- Budgets primitifs des intercommunalités à fiscalité propre 2009 — `CIRC-18525`
+- Budgets primitifs des régions 2009 — `CIRC-18462`
+- CIRCULAIRE NA? 0-4587-2009/DEF/DCCM/PERS/MIL relative ? l'organisation des ??preuves ??crites du concours semi-direct pour le recrutement d'officiers du corps technique et administratif de la marine en 2009 — `CIRC-4845`
+- CIRCULAIRE N° 693/DEF/SGA/DCSID/SDOR/BPO relative à la gestion de la mobilité des ingénieurs des études et techniques de travaux maritimes pour l'année 2010 — `CIRC-11550`
+- CIRCULAIRE N° 9719/DEF/GEND/SF/AF/RAF modifiant la circulaire n° 9400/DEF/GEND/LOG/ADM du 7 avril 1988 relative à l'élimination des matériels dans la gendarmerie — `CIRC-12951`
+- Circulaire du Ministre de l'éducation nationale, du secrétaire d'Etat chargée de la Politique de la ville, en date du 27 janvier 2009, adressée aux Préfets de département (pour attribution), aux Préfets de région (pour information), aux Recteurs (pour attribution) sur la création des médiateurs de réussite scolaire dans les établissements d’enseignement du 2° degré — `CIRC-2705`
+- Circulaire relative à la gestion de la mobilité des ingénieurs des études et techniques de travaux maritimes pour l'année 2010 — `CIRC-25635`
+- Expérimentation du C2i® niveau 2 «métiers de l'environnement et de l'aménagement durables» — `CIRC-525`
+- INSTRUCTION N° 427/DEF/DCSEA/SDA/2/PM/ADJ modifiant l'instruction n° 785/DEF/DCSEA/SDA/2/ADJ du 12 février 2008 relative à la notation des officiers d'active et de la réserve opérationnelle du service des essences des armées — `CIRC-21522`
+- Indemnit??s pour le gardiennage des ??glises communales — `CIRC-4156`
+- Modification de la note de service DGAL/SDSPA n°2008-8342 du 23 décembre 2008 (protocole entre l'Espagne et la France sur la circulation des bovins et des ovins) — `CIRC-16975`
+- Note de service : Notification des effectifs de référence 2009 pour les entreprises adaptées (EA) — `CIRC-2825`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente — `CIRC-24762`
+- Ratios financiers établis à partir des budgets primitifs communaux 2009 — `CIRC-18944`
+- S??jours familiaux et s??jours sportifs subventionn??s par l'ASMA nationale — `CIRC-3941`
+- Statistiques sur les budgets primitifs départementaux - Exercice 2009 — `CIRC-16122`
+- Baccalauréat session 2009 - Inscription aux épreuves facultatives d'EPS évaluée en CCF de la série ST2S — `CIRC-2994`
+- Circulaire DGT 2009/02 du 28 janvier 2009 relative aux actions programmées et campagnes de contrôle en 2009 — `CIRC-25678`
+- Circulaire DGT-DSS n° 2009/01 du 28 janvier 2009 portant application de l'article 20 de la loi de financement de la sécurité sociale pour 2009 relatif aux frais de transport entre la résidence habituelle et le lieu de travail des salariés — `CIRC-2423`
+- Circulaire relative au cahier des charges techniques des éthylotests anti-démarrage équipant les véhicules à moteur — `CIRC-30028`
+- Circulaire relative à l'application des dispositions des articles L46 du code des pensions civiles et militaires de retraite — `CIRC-2359`
+- Circulaire relative à la modification des articles L 14 et L 25 bis du code des pensions de retraite par la loi de financement de la sécurité sociale ; durée d’assurance exigée pour un départ anticipé en qualité de fonctionnaire handicapé — `CIRC-2363`
+- Elections des représentants du personnel à la commission administrative paritaire des ingénieurs de l'agriculture et de l'environnement — `CIRC-9911`
+- INSTRUCTION N° 13008/DEF/RH-AT/PRH/LEG modifiant l'instruction n° 13010/DEF/PMAT/EG/B du 25 mars 2005 relative à l'attribution des armes et des services — `CIRC-18820`
+- Mise en œuvre du décret n° 2008-370 du 18 avril 2008 organisant les conditions d'exercice des fonctions, en position d'activité, dans les administrations de l'État — `CIRC-2536`
+- Régime fiscal privilégié du gazole sous condition d'emploi — `CIRC-10097`
+- Tableau d'avancement à la hors classe du corps des conseillers principaux d'éducation au titre de l'année 2009 — `CIRC-19006`
+- relative à la tenue d'assises régionales pour accompagner la mise en oeuvre du plan Alzheimer et maladies apparentées 2008-2012 — `CIRC-19574`
+- Application pour 2009 aux agents relevant du code des pensions civiles et militaires de l'État, du régime des pensions des ouvriers des établissements industriels de l'État ou affiliés à la CNRACL, des différentes revalorisations prévues aux articles L.16, L. 17, L. 22, L.28, L. 30 et L. 50 du code des pensions civiles et militaires de retraite — `CIRC-2492`
+- Application pour 2009 aux agents relevant du code des pensions civiles et militaires de l'État, du régime des pensions des ouvriers des établissements industriels de l'État ou affiliés à la CNRACL, des différentes revalorisations prévues aux articles L.16, L. 17, L. 22, L.28, L. 30 et L. 50 du code des pensions civiles et militaires de retraite — `CIRC-2546`
+- Congés pour recherches ou conversions thématiques - année 2009-2010 — `CIRC-724`
+- Examen professionnel pour l'accès au corps des attachés d'administration du ministère de l'agriculture et de la pêche — `CIRC-11810`
+- Formation à l'adaptation à l'emploi pour les lauréats aux concours externe et interne de technicien de laboratoire — `CIRC-15954`
+- Les pratiques commerciales déloyales — `CIRC-27825`
+- Aide exceptionnelle au déblaiement des routes et pistes forestières, à la réouverture des réseaux de fossés et à la reconstruction des infrastructures de DFCI, suite à la tempête Klaus du 24 janvier 2009 — `CIRC-8182`
+- Circulaire NOR:IMIG0900055C du 30 janvier 2009 relative aux dispositifs de la loi n° 2007-1631 du 20 novembre 2007 relative à la maîtrise de l’immigration, à l’intégration et à l’asile, à destination des publics migrants sollicitant un visa dans leur pays de résidence — `CIRC-29108`
+- Circulaire n° 10234/SDP du 30 janvier 2009 relative à l'indemnistation des jours stockés sur le CET et sur la modification d'un certain nombre de règles de gestion de ces comptes — `CIRC-27885`
+- Recensement des concours et examens organisés en 2008 par les collectivités non affiliées à un centre interdépartemental de gestion — `CIRC-19250`
+- CIRCULAIRE N° 14300/DEF/GEND/RH/SDAP/BCHANC relative à l'attribution des points négatifs et à l'organisation et au fonctionnement du conseil d'examen des faits professionnels — `CIRC-19009`
+- Circulaire relative à l’emploi en service de l’armement de dotation par les militaires de la gendarmerie — `CIRC-26428`
+- FCO - SIGAL - enquêtes — `CIRC-17119`
+- FCO - Vaccination - Campagne 2008-2009 - Bovins et petits ruminants - Mise ? disposition vaccins BTV 1 et BTV 8 — `CIRC-5618`
+- INSTRUCTION N° 0-1480-2009/DEF/EMM/PIL modifiant l'instruction n° 102/DEF/EMM/PIL du 27 juin 2008 relative à l'organisation et au fonctionnement de l'état-major de la marine — `CIRC-12533`
+- INSTRUCTION N° 9463/DEF/GEND/SRH modifiant l'instruction n° 22000/DEF/GEND/RH du 13 février 2008 relative aux normes d'aptitude médicale des personnels militaires de la gendarmerie — `CIRC-19779`
+- Rapport annuel porcin: questionnaire 2008 — `CIRC-12165`
+- Statistiques de recherches dans l'intérêt des familles des personnes majeures. Résultats définitifs 2007 - Premiers résultats 2008 — `CIRC-11687`
+- Budgets des organismes de mutualit?? sociale agricole — `CIRC-3991`
+- Dispositif d'accompagnement de la réforme de la voie professionnelle — `CIRC-7270`
+- Fiscalité de l'énergie Mesures applicables au 1er janvier 2009 — `CIRC-7306`
+- Grandes écoles - Calendrier des concours d'entrée - session 2009 — `CIRC-529`
+- Publication du décret n° 2008-1370 du 19 décembre 2008 pris pour l'application de l'article L. 214-1 du code de la consommation en ce qui concerne certains produits de la sucrerie (JORF du 21 décembre 2008) — `CIRC-2596`
+- CIRCULAIRE N°DGS/EA4/2009/35 du 04 février 2009 relative à l'investigation des épidémies d'infection liées à l'ingestion d'eau de distribution publique — `CIRC-6622`
+- Circulaire du 4 février 2009 relative à la limite des revenus d’activité entraînant suspension des pensions servies à des orphelins infirmes majeurs par la Caisse de retraites des marins (CRM) et la Caisse générale de prévoyance (CGP) — `CIRC-30260`
+- Fièvre catarrhale ovine - Foyers - Inactivité vectorielle — `CIRC-18441`
+- Instruction n° 101000/DEF/SGA/DRH-MD relative aux droits financiers du personnel militaire, de ses ayants droit et de ses ayants cause (à jour de son 9e modificatif) — `CIRC-35105`
+- Instruction relative aux entretiens de carrière des officiers de l'armée de l'air — `CIRC-26395`
+- Modification du BOD n° 6609 — `CIRC-16757`
+- Présentation des formations proposées par l'Institut de la gestion publique et du développement économique (IGPDE) — `CIRC-9903`
+- Prêts bonifiés à l'agriculture- Tables de subvention équivalente — `CIRC-25438`
+- circulaire DGS/EA4/2009/35 du 4 février 2009 relative à l'investigation des épidémies d'infection liées à l'ingestion d'eau de distribution publique — `CIRC-3195`
+- CIRCULAIRE N° 0-2754-2009/DEF/DPMM/3/E modifiant la circulaire n° 43/DEF/DPMM/3/E du 24 novembre 2005 relative à l'embarquement de réservistes ou d'anciens réservistes admis à l'honorariat à bord des bâtiments de la marine nationale et accueil dans les formations à terre — `CIRC-9420`
+- Examen professionnel pour l'accès au grade d'attaché principal d'administration du ministère de l'agriculture et de la pêche, session 2009 — `CIRC-9538`
+- INSTRUCTION N° 15009/DEF/GEND/SSF/EL/MAT modifiant l'instruction n° 45000/DEF/GEND/SF/EL/MAT du 15 décembre 2008 relative à l'habillement et aux tenues et uniformes des personnels de la gendarmerie — `CIRC-10520`
+- Inscription sur une liste d'aptitude à l'emploi d'ingénieur de l'agriculture et de l'environnement au titre de l'année 2009 — `CIRC-13306`
+- Régime d'exonération des taxes intérieures de consommation pour les produits énergétiques qui font l'objet d'un double usage ou qui sont utilisés dans un procédé de fabrication de produits minéraux non métalliques — `CIRC-20206`
+- Régime d'exonération des taxes intérieures de consommation pour les produits énergétiques utilisés pour la production d'électricité — `CIRC-13905`
+- TGAP imprim??s. Report du d??lai de d??claration des tonnages d'imprim??s ??mis en 2008 — `CIRC-4169`
+- relative à l'agrément des associations représentant les usagers dans les instances hospitalières ou de santé publique — `CIRC-16102`
+- CIRCULAIRE N° 0-1962-2009/DEF/DPMM/2/RA relative aux conditions et aux modalités pour le passage des épreuves de sélection professionnelle en 2009 — `CIRC-12549`
+- Circulaire relative aux conditions et aux modalités pour le passage des épreuves de sélection professionnelle en 2009 — `CIRC-25648`
+- INSTRUCTION N° 20195/DEF/SGA/DPMA/SDP/ENV relative à l'organisation et aux modalités de la gestion de la sécurité sanitaire des eaux destinées à la consommation humaine prélevées ou utilisées par le ministère de la défense — `CIRC-21761`
+- Instruction du 6 février 2009 relative à l'organisation des examens pour l'obtention du baccalauréat professionnel, spécialité « conduite et gestion des entreprises maritimes » et du baccalauréat spécialité « électromécanicien marine » — `CIRC-26834`
+- Accompagnement du brevet de technicien supérieur agricole Analyses de Laboratoires et Biotechnologies (ANABIOTEC) — `CIRC-12488`
+- Accompagnement du brevet de technicien supérieur agricole industries AgroAlimentaires — `CIRC-21001`
+- Accompagnement du brevet de technicien supérieur agricole viticulture-oenologie — `CIRC-20576`
+- Accompagnement du brevet professionnel Industries alimentaires (BP IA) et du brevet professionnel alimentaire Transformations alimentaires (BPA TA) rénovés — `CIRC-16130`
+- Application de l'arrêté du 21 janvier 2009 fixant les mesures de prophylaxie collective et de police sanitaire de l'hypodermose bovine — `CIRC-9811`
+- CIRCULAIRE N°DHOS/E3/2009/40 du 9 février 2009 rela tive à la fiabilisation de l'acquisition des droits des — `CIRC-2643`
+- CIRCULAIRE n° DHOS/E3/2009/40 du 9 février 2009 — `CIRC-577`
+- Devoir de mémoire. Mémoires de la traite négrière, de l'esclavage et de leurs abolitions — `CIRC-532`
+- Instruction n° 703/DEF/DPMM/3/RA relative à la notation annuelle du personnel militaire appartenant à la réserve opérationnelle de la marine — `CIRC-29941`
+- circulaire du 9 février 2009 relative à la valorisation des terrains des établissements publics ferroviaires dans le cadre de cessions pour la construction de logements sociaux — `CIRC-28052`
+- CIRCULAIRE N° 0-4428-2009/DEF/DPMM/FORM modifiant la circulaire n° 399/DEF/DPMM/FORM du 23 juillet 2008 relative aux programmes des connaissances sondées par les tests de niveau de formation supérieure — `CIRC-17284`
+- CIRCULAIRE N° 17094/DEF/GEND/SRH/SDC/BCE relative à l'organisation du concours d'admission au collège interarmées de défense - session 2010 — `CIRC-11408`
+- Circulaire interminist??rielle NA? DSS/3A/2009/45 du 10 f??vrier 2009 relative aux nouvelles r?sgles applicables en mati?sre de cumul emploi retraite — `CIRC-5255`
+- Enquête sur le cheminement scolaire des élèves de terminales des cycles conduisant aux CAPA, BTA, BAC PRO, BAC TECHNO et BAC S et aux apprentis en années terminales de CAPA, BTA, BP et BAC PRO, au cours de l'année scolaire 2004-2005 dans les établissements d'enseignement technique agricole et les centres de formation d'apprentis publics et privés — `CIRC-17592`
+- Fi?svre catarrhale ovine - Inactivit?? vectorielle — `CIRC-3523`
+- Formulaire de demande de PPS thon rouge — `CIRC-15505`
+- Programme national 2009 de formation continue des vétérinaires sanitaires du groupe d'activités n2 — `CIRC-8397`
+- Asma nationale - Secteur retraités (découvrir ou redécouvrir les plaisirs de la voile à bord du voilier de l'Asma sur l'Atlantique) — `CIRC-20168`
+- Asma nationale - secteur retrait??s (s??jour histoire et culture en Charente-Maritime ? Ol??ron du 15 au 20 juin 2009) — `CIRC-3900`
+- Assignation des pensions de l'Etat — `CIRC-4917`
+- CIRCULAIRE N° 09-47075/DEF/DGA/DRH/SDGS relative à la notation 2009 des officiers des corps de larmement — `CIRC-6226`
+- Candidatures à des postes dans des établissements d'enseignement de la Principauté de Monaco - année 2009-2010 — `CIRC-711`
+- Dispositif de formation relatif ? la valorisation non alimentaire de la biomasse et ? ses fili?sres — `CIRC-3919`
+- Les exportations de produits agricoles éligibles aux restitutions — `CIRC-6446`
+- Mise en place du réseau d'appui aux parcours professionnels et au management des structures (RAPS) — `CIRC-7211`
+- Second foyer d'influenza aviaire faiblement pathog?sne H5N3 en France — `CIRC-3781`
+- CIRCULAIRE N° 0-7053-2009/DEF/DCCM/ADM/UNITES modifiant la circulaire n° 366/DEF/DCCM/ADM/ALIM du 10 août 2004 fixant la liste des formations de l'aéronautique navale ouvrant droit à l'indemnité supplémentaire de vivres n° 5 — `CIRC-15816`
+- Circulaire du 12 février 2009 relative à la notification du programme 2009 des études régionales dans le domaine des transports — `CIRC-29564`
+- Circulaire du 12 février 2009 suspension des échanges des permis de conduire délivrés par la province de Terre-Neuve et Labrador (Canada) — `CIRC-26943`
+- INSTRUCTION N° 129/DEF/DRH-AA/SDAG/BPP/SPORT portant sur la formation et le perfectionnement des militaires de la spécialité 3721 « entraînement physique, militaire et sportif » dans l'armée de l'air — `CIRC-20394`
+- Instruction portant sur la formation et le perfectionnement des militaires de la spécialité 3721 « entraînement physique, militaire et sportif » dans l'armée de l'air — `CIRC-25608`
+- Instruction relative aux conditions et procédures applicables aux sous-officiers et officiers mariniers des armées et de la gendarmerie pour l'accès à l'un des corps relevant du statut des militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-25607`
+- Mise en oeuvre de l'article 1er de la loi du 13 août 2004 relative aux libertés et responsabilités locales : rapport annuel sur les dépenses consacrées aux aides d'Etat en 2008 par les collectivités territoriales et leurs groupements — `CIRC-15173`
+- Mise en place des commissions consultatives paritaires (CCP) compétentes à l'égard de certains agents non titulaires au ministère de l'agriculture et de la pêche (MAP) — `CIRC-20947`
+- CIRCULAIRE N° 0-5266-2009/DEF/DCCM/PERS/MIL relative à l'organisation des épreuves écrites des concours pour le recrutement interne des commissaires de la marine en 2009 — `CIRC-13172`
+- CIRCULAIRE N°DHOS/F2/F4/2009/50 du 13 février 2009 relative à l’outil de centralisation des EPRD initiaux des — `CIRC-2653`
+- Circulaire relative à la mise en œuvre de l'entretien professionnel et de la reconnaissance de la valeur professionnelle de certains agents non titulaires du ministère de la défense — `CIRC-26380`
+- Dotation Globale de Fonctionnement (DGF) des départements de métropole pour l'année 2009 — `CIRC-16784`
+- Dotation Globale de Fonctionnement (DGF) des départements et des collectivités d'outre-mer pour l'année 2009 — `CIRC-6428`
+- Enquête Internet : complémentaire 2009 au Bilan Social, auprès d'un échantillon de collectivités locales sur les mesures concernant la GIPA, les heures supplémentaires et le dispositif promus-promouvables — `CIRC-10182`
+- INSTRUCTION NA? 0-8193-2009/DEF/EMM/EFF modifiant l'instruction nA? 145/DEF/EMM/RH/EFF A? 117/DEF/DPMM/DIR du 29 avril 2004 relative ? la gestion des emplois de la r??serve op??rationnelle (marine) — `CIRC-3475`
+- Note n° 55108 SG/SDP5 du 13 février 2009 relative aux prestations d'action sociale - taux et quotiens 2009 — `CIRC-27962`
+- Papier sécurisé titres de sécurité des navires — `CIRC-26779`
+- accompagnement des entreprises de transport routier de marchandises — `CIRC-26613`
+- Affectation des personnels enseignants spécialisés du premier degré à Mayotte - rentrée 2009 — `CIRC-712`
+- Attributions de médailles aux manifestations agricoles en 2009 — `CIRC-9290`
+- CIRCULAIRE N° 0-6666-2009/DEF/DCCM/PERS/MIL modifiant la circulaire n° 0-4587-2009/DEF/DCCM/PERS/MIL du 27 janvier 2009 relative à l'organisation des épreuves écrites du concours semi-direct pour le recrutement d'officiers du corps technique et administratif de la marine en 2009 — `CIRC-6922`
+- CIRCULAIRE N° 2594/DEF/CAB relative au contrôleur général des lieux de privation de liberté — `CIRC-12002`
+- Etablissements publics de sant?? — `CIRC-5015`
+- INSTRUCTION N° 0-6471-2009/DEF/EMM/ORJ modifiant l'instruction n° 99/DEF/EMM/PL/ORA du 26 janvier 2006 relative à la désignation au commandement — `CIRC-9906`
+- Prime à l'abattage (PAB) - campagne 2009 (DOM uniquement) — `CIRC-24275`
+- Prime à l'abattage ou à l'exportation des bovins campagne 2009 — `CIRC-24024`
+- R??partition du produit des amendes relatives ? la circulation routi?sre : exercice 2008 — `CIRC-5162`
+- Admission à la retraite des personnels relevant de la direction de l'encadrement - campagne 2009-2010 — `CIRC-533`
+- Attribution de permis de mise en exploitation des navires de p??che au mois de janvier 2009 pour la fa??ade Atlantique-Manche-Mer du Nord et pour la fa??ade M??diterran??e — `CIRC-3477`
+- Informations fiscales utiles à la préparation des budgets primitifs locaux pour 2009 — `CIRC-13761`
+- Le secteur culture de l'ASMA vous propose pour l'été 2009 des stages sur les sites de Beg-Meil et Mégève, ainsi que la possibilité d'assister aux premiers festivals — `CIRC-17176`
+- Modalit??s d'attribution de bourses de stage ? l'??tranger aux ??tudiants des ??tablissements d'enseignement sup??rieur (ing??nieurs, v??t??rinaires, paysagistes), inscrits en formation initiale scolaire, visant un grade de Master et pr??parant un dipl?Zme national relevant du Minist?sre de l'Agriculture et de la P??che — `CIRC-3914`
+- Modalités d'attribution de bourses de stage individuel en entreprise à l'étranger pour les élèves préparant un Baccalauréat technologique, un Baccalauréat professionnel, un Brevet de Technicien Agricole ou un Brevet de Technicien Supérieur Agricole, en formation initiale scolaire dans les établissements d'enseignement agricole, jusqu'à la fin de l'année civile budgétaire 2009 — `CIRC-12781`
+- Modalités d'attribution des allocations d'échanges linguistiques pour les élèves des classes de CAPA, BEPA, Seconde, 1ère et Terminale (voyageant en groupe), en formation initiale scolaire dans les établissements d'enseignement agricole jusqu'à la fin de l'année civile 2009 — `CIRC-15955`
+- Organisation de la commission générale de la marine marchande pour les examens de la marine marchande-session 2009 — `CIRC-26802`
+- Rapport sanitaire apicole 2007 — `CIRC-14070`
+- Recensement des communes connaissant des difficultés financières particulières justifiant l'attribution d'une subvention exceptionnelle au titre de l'année 2009 — `CIRC-10080`
+- Recrutement au titre de la liste d'aptitude parmi les ingénieurs de l'agriculture et de l'environnement, les ingénieurs de recherche du ministère de l'agriculture et de la pêche, et les ingénieurs de recherche du CEMAGREF, pour leur admission dans le corps des ingénieurs du génie rural des eaux et des forêts — `CIRC-20090`
+- Statistiques sur la fiscalité directe locale en 2009 - Communes et groupements de communes — `CIRC-21645`
+- Statistiques sur la fiscalité directe locale en 2009 - Départements — `CIRC-19258`
+- Statistiques sur la fiscalité directe locale en 2009 - Régions — `CIRC-19957`
+- CIRCULAIRE NA?DGS/SDEA2/2009/55 du 18 f??vrier 2009 relative ? l'informatisation des proc??dures li??es — `CIRC-4038`
+- Circulaire du 18 février 2009 relative à la commission départementale d'aménagement commercial (CDAC), collecte et communication des informations relatives aux activités des CDAC — `CIRC-44052`
+- Circulaire du 18/02/2009 relative à la commission départementale d’aménagement commercial (CDAC) — `CIRC-582`
+- Circulaire du 18/02/2009 relative à la commission départementale d’aménagement commercial (CDAC) – collecte et communication des informations relatives aux activités des CDAC — `CIRC-579`
+- DGF 2009 - R??partition de la dotation forfaitaire de la dotation globale de fonctionnement des communes — `CIRC-4867`
+- FCO - Vaccination - Campagne 2008-2009 - Bovins - Mise à disposition vaccins BTV 1 et BTV 8 — `CIRC-13258`
+- Mesures en faveur des ostréiculteurs touchés par les conséquences des mortalités ostréicoles de 2008 affectant ce secteur de production. Modification des conditions générales d'accès et prolongation du délai de mise en uvre et de gestion des prêts de crise — `CIRC-19438`
+- Mise en place du dispositif national de diagnostic de performance énergétique des exploitations agricoles dans le cadre du plan performance énergétique (PPE) — `CIRC-23474`
+- Naturalisations : communicabilité des dossiers de naturalisation ; déconcentration de la procédure — `CIRC-1044`
+- Organisation de l'épreuve de contrôle pour le baccalauréat professionnel - session 2009 — `CIRC-43591`
+- Organisation de l'épreuve de contrôle pour le baccalauréat professionnel - session 2009 — `CIRC-536`
+- Plan de Performance Énergétique (PPE) des entreprises agricoles — `CIRC-25434`
+- Prolongation de délai dans le cadre du Fonds d'allègement des charges (FAC) et des prêts de consolidation en faveur des arboriculteurs touchés par les conséquences des épisodes de gel du printemps 2008 — `CIRC-21954`
+- Répartition de la dotation globale de fonctionnement des régions pour 2009 — `CIRC-19054`
+- Résultats des élections des représentants du personnel à la commission administrative paritaire des techniciens supérieurs des services du ministère chargé de l'agriculture — `CIRC-15451`
+- circulaire relative au suivi de la recherche d'emploi — `CIRC-3167`
+- Elaboration du Parcours de l'excellence sportive (PES) — `CIRC-25863`
+- Programme national de pilotage de la formation continue des personnels des services déconcentrés et des établissements d'enseignement supérieur — `CIRC-612`
+- Revalorisation du RMI au 1er janvier 2009 — `CIRC-2230`
+- CIRCULAIRE N° 2905/DEF/BOG.2 concernant le travail d'avancement aux grades d'officier général en 2010 (service des essences des armées) — `CIRC-11358`
+- CIRCULAIRE N° 2906/DEF/BOG.3 concernant le travail d'avancement aux grades d'officier général en 2010 (délégation générale pour l'armement) — `CIRC-15584`
+- CIRCULAIRE N° 2907/DEF/BOG.3 concernant le travail davancement aux grades dofficier général en 2010 (armée de lair) — `CIRC-15796`
+- CIRCULAIRE N° 2918/DEF/BOG.2 concernant le travail d'avancement aux grades d'officier général en 2010 (marine nationale) — `CIRC-18825`
+- CIRCULAIRE N° 2919/DEF/BOG.1 concernant le travail d'avancement aux grades d'officier général en 2010 (armée de terre) — `CIRC-19123`
+- CIRCULAIRE N° 2920/DEF/BOG.1 concernant le travail d'avancement aux grades d'officier général en 2010 (gendarmerie nationale) — `CIRC-18013`
+- CIRCULAIRE N°DHOS/F4/2009/56 du 20 février 2009 rel ative aux contrats passés par des établissements de — `CIRC-2656`
+- CIRCULAIRE n° DHOS/F4/2009/56 — `CIRC-558`
+- CIRCULAIRE n° DHOS/F4/2009/56 du 20 février 2009 — `CIRC-583`
+- CIRCULAIRE n° DHOS/RH/2009/82 du 20 mars 2009 — `CIRC-557`
+- Circulaire concernant le travail d'avancement aux grades d'officier général en 2010 (délégation générale pour l'armement) — `CIRC-25612`
+- Circulaire concernant le travail d'avancement aux grades d'officier général en 2010 (gendarmerie nationale) — `CIRC-25614`
+- Circulaire concernant le travail d'avancement aux grades d'officier général en 2010 (service des essences des armées) — `CIRC-25610`
+- Informatisation de la gestion du r??gime TIR — `CIRC-5167`
+- Circulaire n° 09-013 du 20/02/09 relative aux produits énergétiques, taxe générale sur les activités polluantes, taxe intérieure de consommation sur le gaz naturel, taxe intérieure de consommation sur le charbon — `CIRC-28177`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/MC2/MILDT/2009/63 du 23 février 2009 relative à l'appel à projet pour la mise en oeuvre des mesures relatives aux soins, à l'insertion sociale et à la réduction des risques du plan gouvernemental de lutte contre les drogues et les toxicomanies 2008- 2011 concernant le dispositif médico-social en addictologie — `CIRC-5304`
+- CIRCULAIRE N°DHOS/E3/2009/60 du 23 février 2009 rel ative à la définition et au suivi des ressources et des — `CIRC-2646`
+- CIRCULAIRE N°DHOS/E3/2009/60 du 23 février 2009 rel ative à la définition et au suivi des ressources et des — `CIRC-2666`
+- CIRCULAIRE n° DHOS/E3/2009/60 du 23 février 2009 — `CIRC-576`
+- Examen professionnel de sélection pour l'accès au grade d'ingénieur de recherche hors classe du ministère de l'agriculture et de la pêche — `CIRC-15409`
+- Examen professionnel de sélection pour l'accès au grade de technicien de formation et de recherche de classe exceptionnelle du ministère de l'agriculture et de la pêche — `CIRC-6410`
+- INSTRUCTION N° 285/DEF/EMA/SLI/SDO modifiant linstruction n° 120/MA/EMA/EMP/BTMAS du 12 janvier 1966 relative aux transports aériens effectués par moyens militaires sur demande dadministrations publiques étrangères au département de la défense — `CIRC-16605`
+- Instruction relative au recrutement des officiers sous contrat et volontaires officiers aspirants gérés par la direction centrale du commissariat de la marine — `CIRC-25624`
+- Instruction relative à l'accès au cours du brevet d'aptitude technique des quartiers-maîtres et matelots de la flotte — `CIRC-25623`
+- MOBILITE - circulaire générale - FEVRIER 2009 — `CIRC-12314`
+- Modalités d'inscription en classes préparatoires post BTSA-BTS-DUT : classes préparatoires aux concours C d'admission aux ENSA, aux ENIT, aux ENV, à la FIF-AgroParisTech-ENGREF et à l'entrée à l'ENGEES, classe préparatoire aux concours d'admission aux écoles nationales supérieures du paysage et classe préparatoire à la licence pour la rentrée scolaire 2009 — `CIRC-17563`
+- Obligation de payer par virement les cotisations et contributions dues aux caisses de mutualité sociale agricole (MSA) par les entreprises qui ont été redevables de plus de 150.000 euros de cotisations et contributions au titre de l'année civile précédente — `CIRC-16369`
+- Aide au developpement et au maintien du cheptel de vaches allaitantes (ADMCA) - application uniquement dans les DOM - campagne 2009 — `CIRC-22188`
+- Conditions de vérification de la justification de l'aptitude professionnelle pour les activités régies par le titre 1er de la loi du 12 juillet 1983 — `CIRC-9711`
+- Entrée en vigueur de la carte professionnelle des salariés participant aux activités privées de sécurité définies à l'article 1er de la loi n°83-629 du 12 juillet 1983 — `CIRC-9509`
+- Lancement de la campagne 2010 du droit à l'information sur la retraite pour les agents titulaires nés en 1954 et 1955. Rôle des assurés et des gestionnaires de proximité dans la préparation des estimations indicatives globales (EIG) — `CIRC-12197`
+- Mobilit?? au titre de la rentr??e 2009 des enseignants-chercheurs des ??tablissements d'enseignement sup??rieur agricole publics (1er semestre) — `CIRC-3930`
+- Mobilit?? au titre de la rentr??e 2009 des enseignants-chercheurs des ??tablissements d'enseignement sup??rieur agricole publics (2?sme semestre) — `CIRC-3965`
+- Mobilité au titre de la rentrée 2009 des enseignants-chercheurs des établissements d'enseignement supérieur agricole publics (1er semestre) — `CIRC-20772`
+- Mobilité au titre de la rentrée 2009 des enseignants-chercheurs des établissements d'enseignement supérieur agricole publics (2ème semestre) — `CIRC-9007`
+- Modalit??s de mise en A?uvre d'un plan de sortie de flotte pour les navires figurant dans les p??cheries sensibles d??fini par l'arr??t?? du ministre de l'agriculture en date du 26 d??cembre 2008 pris en application de l'article 23 du r?sglement (CE) n1198/2006 du 27 juillet 2006 relatif au Fonds europ??en pour la p??che — `CIRC-5000`
+- Prime au maintien du troupeau de vaches allaitantes - campagne 2009 — `CIRC-23282`
+- Produits ??nerg??tiques. Taxe g??n??rale sur les activit??s polluantes. Taxe int??rieure de consommation sur la gaz naturel. Taxe int??rieure de consommation sur le charbon. Mesures applicables ? compter du 1er janvier 2009 — `CIRC-4044`
+- Prophylaxie de l'hypodermose bovine - Gestion de la campagne 2008-2009 — `CIRC-19735`
+- Recensement des pertes de bases de taxe professionnelle et des diminutions de ressources de redevance des mines constatées dans les communes et EPCI (année 2009 - Métropole et Outre-mer) — `CIRC-14993`
+- Action éducative structurée par les activités de jour, accompagnée de ses annexes et du référentiel de démarches et d'outils pédagogiques des activités de jour — `CIRC-1367`
+- Bilan du rapport annuel ruminants 2007 — `CIRC-9620`
+- Examen professionnel pour l'accès au corps des attachés d'administration du ministère de l'agriculture et de la pêche — `CIRC-7652`
+- Formation d'adaptation à l'emploi pour les lauréats aux concours externes et internes de techniciens de laboratoire — `CIRC-13438`
+- Gestion des enveloppes financières d'autorisation d'engagement dans l'outil informatique OSIRIS — `CIRC-25712`
+- Guide de bonnes pratiques pour la conservation des produits de chocolat — `CIRC-2597`
+- INSTRUCTION N° 0-92739-2008/DEF/EMM/PIL relative à la création du centre fonctionnel des systèmes d'information — `CIRC-18995`
+- INSTRUCTION N° 0-92740-2008/DEF/EMM/PIL relative à la création de lantenne technique Lamalgue — `CIRC-18284`
+- INSTRUCTION N° 0-92741-2008/DEF/EMM/PIL relative à la création du centre informatique des applications métiers — `CIRC-11717`
+- Mise en place des commissions consultatives paritaires (CCP) instituées auprès du secrétaire général du ministère de l'agriculture et de la pêche pour les agents non titulaires dont la gestion est assurée en administration centrale — `CIRC-15140`
+- Nominations au choix dans le corps des secrétaires administratifs du ministère de l'agriculture et de la pêche - note destinée au secteur de l'enseignement — `CIRC-12753`
+- Nominations au choix des secr??taires administratifs au grade de secr??taire administratif de classe sup??rieure du minist?sre de l'agriculture et de la p??che - note destin??e au secteur de l'enseignement — `CIRC-3967`
+- Nominations au choix des secrétaires administratifs au grade de secrétaire administratif de classe exceptionnelle du ministère de l'agriculture et de la pêche - note destinée au secteur de l'enseignement — `CIRC-12626`
+- Plans locaux de formation des directions d'administration centrale pour 2009 — `CIRC-13126`
+- Plans locaux de formation des services déconcentrés hors directions départementales de l'équipement et de l'agriculture (DDEA) pour l'année 2009 — `CIRC-19370`
+- Circulaire du 26 Février 2008 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics — `CIRC-29584`
+- Note relative au recrutement des travailleurs handicapés dans le corps des professeurs certifiés et dans le corps des professeurs de lycée professionnel agricole relevant du ministère chargé de l'agriculture par la voie contractuelle donnant vocation à titularisation ( décret n95-979), session 2009 — `CIRC-16428`
+- Note relative au recrutement des travailleurs handicapés dans le corps des professeurs certifiés et dans le corps des professeurs de lycée professionnel agricole relevant du ministère chargé de l'agriculture par la voie contractuelle donnant vocation à titularisation ( décret n95-979), session 2009 — `CIRC-17726`
+- CIRCULAIRE N° 0-11854-2009/DEF/EMM/EXPERT/CN modifiant la circulaire n° 419/DEF/EMM/OPL/STN du 16 juillet 2001 fixant la dotation en appareils de protection à port permanent (A3P) et en cartouches filtrantes de combat des formations de la marine nationale — `CIRC-4654`
+- Circulaire n° 1008/DEF/DCSEA/SDA/2/PM/OA relative à la procédure sur la notation des officiers, des sous-officiers et des militaires du rang d'active du service des essences des armées affectés auprès d'organismes du service des essences des armées en métropole (à jour de son 1er modificatif) — `CIRC-30459`
+- Circulaire relatif au recrutement au choix au grade de lieutenant au titre de l'année 2010 dans le corps technique et administratif du service des essences des armées parmi les personnels sous-officiers — `CIRC-25686`
+- Circulaire relative à la procédure sur la notation des officiers, des sous-officiers et des militaires du rang d'active du service des essences des armées affectés auprès d'organismes extérieurs au service des essences des armées ou hors métropole — `CIRC-25579`
+- Gestion des archives dans le cadre de la réforme de l'organisation des services territoriaux de l'Etat — `CIRC-1021`
+- Gestion des ressources humaines dans le cadre de l'organisation de l'administration départementale de l'État — `CIRC-2459`
+- IInstruction relative aux modalités de détection des fraudes par traçage des carburants — `CIRC-25662`
+- Instruction relative au cycle de formation et de perfectionnement au commandement — `CIRC-25631`
+- Instruction relative à l'habillement du personnel non officier masculin de la marine nationale — `CIRC-25625`
+- La gestion des ressources humaines dans le cadre de l'organisation de l'adminsitration départementale de l'Etat — `CIRC-3333`
+- Modalités de production et diffusion des tableaux de bord de la PJJ — `CIRC-1037`
+- Formation des cadres aux principes fondamentaux du management — `CIRC-3476`
+- CIRCULAIRE N° DGS/EA2/2009/66 du 02 mars 2009 relative à une enquête sur la mise en oeuvre — `CIRC-25583`
+- Circulaire relative aux modalités d’attribution du diplôme d’aptitude aux emplois d’officier supérieur de l’armée de terre, pour 2010 — `CIRC-25642`
+- Circulaire relative à la mise en oeuvre du plan de mobilisation pour l'emploi dans le secteur culturel — `CIRC-1968`
+- Formation d'adaptation à l'emploi pour les lauréats aux concours internes de techniciens de laboratoire, spécialité C (Technologie agroalimentaire) — `CIRC-10956`
+- L'application des dispositions du titre IV livre IV relatives aux délais de paiement après la loi de modernisation de l'économie du 4 août 2008 — `CIRC-2598`
+- CIRCULAIRE NA? 0-12433-2009/DEF/EMM/EXPERT/CN modifiant la circulaire nA? 000-77449-2006/DEF/EMM/ALNUC du 20 f??vrier 2007 relative ? la dotation , emploi et suivi en service du lot d'??pontillage hydraulique — `CIRC-4112`
+- Circulaire N°DGAS/MAS/2009/19 du 03 mars 2009 relative aux conditions d'attribution de la prime de solidarité active exceptionnelle aux ménages à revenus modestes — `CIRC-2064`
+- Instruction du 3 mars 2009 fixant le contenu de la formation complémentaire aux zones exiguës prise en application de l'arrêté du 6 mai 1995 modifié relatif aux aérodromes et autres emplacements utilisés par des hélicoptères — `CIRC-27903`
+- Les exportations de produits agricoles éligibles aux restitutions — `CIRC-18814`
+- Situation des personnes qui perçoivent des DPU au regard des règles d'affiliation du régime de protection sociale des non salariés agricoles — `CIRC-6475`
+- Candidats déclarés aptes à exercer les fonctions de directeur de CFA et CFPPA au titre de la rentrée scolaire 2009 — `CIRC-8672`
+- Candidats déclarés aptes à exercer les fonctions de directeur exploitation agricole et atelier technologique au titre de la rentrée scolaire 2009 — `CIRC-17768`
+- Circulaire NOR:IMIK0900059C du 4 mars 2009 relative au rétablissement des contrôles aux frontières intérieures avec la Belgique, le Luxembourg, l'Allemagne, la Confédération suisse, l'Italie et l'Espagne, à l'occasion du sommet de l'OTAN des 3 et 4 avril 2009 à Strasbourg — `CIRC-29245`
+- Circulaire du 4 mars 2009 concernant les notes d'orientation de la Commission relatives aux règlements (CEE) n° 3821/85 du 20 décembre 1985 et (CE) n° 561/2006 du 15 mars 2006 — `CIRC-26697`
+- Fixation des taux d'imposition des quatre taxes directes locales en 2009 — `CIRC-8166`
+- Nominations au choix dans le corps des attachés d'administration du ministère de l'agriculture et de la pêche — `CIRC-20295`
+- Nominations au choix des attachés d'administration au grade d'attaché principal du ministère de l'agriculture et de la pêche — `CIRC-13796`
+- Note d'orientation et de cadrage pour la mise en uvre d'un réseau d'épidémio-surveillance dans le domaine végétal — `CIRC-16312`
+- Organisation des relations entre le Gouvernement et le Parlement dans le cadre de la nouvelle procédure parlementaire à compter du 1er mars 2009 — `CIRC-3306`
+- Promotions au choix pour l'acc?ss au grade d'adjoint administratif principal de 1?sre classe du minist?sre de l'agriculture et de la p??che — `CIRC-5835`
+- Promotions au choix pour l'accès au grade d'adjoint administratif de 1ère classe du ministère de l'agriculture et de la pêche — `CIRC-13526`
+- Promotions au choix pour l'accès au grade d'adjoint administratif principal de 2ème classe du ministère de l'agriculture et de la pêche — `CIRC-17772`
+- Reversement des registres matricules du recrutement militaire, classes 1937 et 1938 — `CIRC-1051`
+- ASMA nationale : séjours en centres de vacances et centre international de vacances et de loisirs pour la période du 2 juillet au 1er septembre 2009 — `CIRC-16243`
+- Circulaire du 5 mars 2009 pour la relance relative à l'hébergement — `CIRC-1352`
+- Circulaire modifiant la circulaire n° 0-4587-2009/DEF/DCCM/PERS/MIL du 27 janvier 2009 relative à l'organisation des épreuves écrites du concours semi-direct pour le recrutement d'officiers du corps technique et administratif de la marine en 2009 — `CIRC-25688`
+- Circulaire portant abrogation de plusieurs circulaires — `CIRC-25681`
+- Instruction portant abrogation de l'instruction n° 1607/DEF/DCSSA/RHENS/2 du 21 juin 1994 modifiée, relative au concours de recrutement et au cycle de formation des infirmiers principaux de deuxième classe — `CIRC-25682`
+- Les formations propos??es par l'institut de formation de l'environnement (IFORE) — `CIRC-3567`
+- C2i® niveau 2 « métiers de la santé » : contenus, modalités de préparation et de certification et suivi de la généralisation — `CIRC-545`
+- Circulaire mobilité 2009 des agents du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire — `CIRC-28061`
+- Circulaire relative aux modalités d'attribution pour 2009 du pécule modulable d'incitation à une seconde carrière — `CIRC-25640`
+- Attribution de la dotation de développement rural des communes et circonscriptions territoriales d'outre-mer au titre de l'année 2009 — `CIRC-16747`
+- DGF 2009 - Répartition de la dotation de compensation des EPCI — `CIRC-12429`
+- INSTRUCTION N° 163/DEF/EMA/ORH/OR modifiant linstruction n° 955/DEF/EMA/OL/2 du 28 mai 1996 relative à l'absence irrégulière et à la désertion — `CIRC-12636`
+- Aides d'urgence d'allègement des charges financières mises en place dans le cadre de la Conférence sur la situation économique de l'agriculture - Assouplissement dans les DOM — `CIRC-23903`
+- Circulaire relative à la formation au sauvetage secourisme du travail dans la gendarmerie nationale — `CIRC-26204`
+- Fonds d'allègement des charges (FAC) et prise en charge des cotisations sociales agricoles en faveur des chefs d'exploitations ou d'entreprises agricoles touchés par les conséquences de la tempête Klaus du 23 au 25 janvier 2009 — `CIRC-18317`
+- Fonds d'allègement des charges (FAC) et prise en charge des cotisations sociales agricoles en faveur des chefs d'exploitations ou d'entreprises agricoles touchés par les conséquences de la tempête Klaus du 23 au 25 janvier 2009 — `CIRC-23152`
+- INSTRUCTION N° 3771/DEF/DCSSA/PF relative à l'organisation et aux modalités de déroulement des concours sur titres ouverts, pour l'attribution du niveau de qualification hospitalière de praticien certifié (à jour de son 1er modificatif) — `CIRC-32027`
+- Nombre de postes à pourvoir aux concours et à l'examen professionnel (promotion interne) pour le recrutement de techniciens supérieurs des services du ministère chargé de l'agriculture — `CIRC-15739`
+- Note du 10 mars 2009 relative à la mise en œuvre de la réforme de l'indemnisation des conseillers prud'hommes — `CIRC-2775`
+- Précisions et prolongation de délai dans le cadre des aides d'urgence visant à l'allègement des charges financières des exploitations en difficulté suite à la conférence sur la situation économique de l'agriculture du 12 novembre 2008 — `CIRC-24739`
+- Règlement technique d'examen des variétés de sorgho en vue de leur inscription au catalogue officiel français — `CIRC-16791`
+- CIRCULAIRE N° 0-14353-2009/DEF/CEMM relative à la notation des officiers généraux de la marine année 2009 — `CIRC-16600`
+- Circulaire mobilité des chargés d'études documentaires du corps interministériel géré par le ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire — `CIRC-27931`
+- Suppression du paiement par traites des recettes du fonds forestier national (FFN) à compter du 1er janvier 2009 dans le cadre des contrats en cours concernant les prêts en travaux — `CIRC-10507`
+- CIRCULAIRE DU MINISTRE DU TRAVAIL, DES RELATIONS SOCIALES, DE LA FAMILLE,DE LA SOLIDARITE ET DE LA VILLE, LE SECRETAIRE D’ETAT EN CHARGE DE LA POLITIQUE DE LA VILLE, ET DE LA SECRETAIRE D’ETAT CHARGE DE LA POLITIQUE DE LA VILLE, ET DE LA GARDE DES SCEAUX, MINISTRE DE LA JUSTICE portant sur la mise en œuvre des décisions du comité interministériel des villes (CIV)du 20 juin 2008 — `CIRC-2819`
+- CIRCULAIRE N° 100005/DEF/RH-AT/PRH/S/OFF relative aux modalités de classement en 2009 des militaires de l'armée de terre, de carrière ou servant sous contrat, dans les différentes échelles de la solde mensuelle — `CIRC-10486`
+- CIRCULAIRE N°DSS/DGAS/2C/2009/75 du 12 mars 2009 relative à l’application de l’article L. 133-4-4 du code de la sécurité sociale concernant la déduction des sommes remboursées au titre des soins de ville par l’assurance maladie sur les forfaits de soins alloués aux établissements d’hébergement pour personnes âgées dépendantes et aux établissements de santé dispensant des soins de longue durée comprenant un hébergement destiné à des personnes âgées — `CIRC-2706`
+- Circulaire promotion des fonctionnaires de catégorie B dans le corps interministériel des chargés d'études documentaires au titre de 2010 — `CIRC-27869`
+- Circulaire relative aux modalités de classement en 2009 des militaires de l'armée de terre, de carrière ou servant sous contrat, dans les différentes échelles de la solde mensuelle — `CIRC-25637`
+- Concours interne pour le recrutement d'élèves ingénieurs de l'agriculture et de l'environnement — `CIRC-21427`
+- Fièvre Catarrhale Ovine - Conditions de mouvements des ruminants sur le territoire national, dans le cadre des échanges communautaires et avec la Suisse — `CIRC-13528`
+- Mise en œuvre des décisions du Comité interministériel des villes (CIV) du 20 juin 2008 — `CIRC-1365`
+- Modification des modalités de prélèvement prévues par la note de service N2008-8319 déjà modifiée relative au plan de contrôle de la contamination des denrées alimentaires par les radionucléides sur le territoire français — `CIRC-10069`
+- Plans locaux de formation des futures directions départementales de l'Equipement et de l'Agriculture pour l'année 2009 — `CIRC-12110`
+- Procédure de dépôt des candidatures pour l'inscription sur la liste d'aptitude conduisant à une nomination en qualité de professeur certifié de l'enseignement agricole (PCEA) au titre de la rentrée scolaire 2009/2010 — `CIRC-10068`
+- Tableau d'avancement à la hors classe du corps des professeurs certifiés de l'enseignement agricole au titre de l'année 2009 — `CIRC-12046`
+- Tableau d'avancement à la hors classe du corps des professeurs de lycée professionnel agricole au titre de l'année 2009 — `CIRC-8204`
+- Circulaire modifiant la circulaire n° 1008/DEF/DCSEA/SDA/2/PM/OA du 27 février 2009 relative à la procédure sur la notation des officiers, des sous-officiers et des militaires du rang d'active du service des essences des armées affectés auprès d'organismes du service des essences des armées en métropole — `CIRC-25582`
+- INSTRUCTION N° 32000/DEF/GEND/SRH/SDGP/BPO fixant, dans la gendarmerie, les conditions d'exécution du travail d'avancement des officiers — `CIRC-20860`
+- Instruction modifiant l'instruction n° 550/DEF/DPMM/1/E du 20 décembre 2002 relative aux qualifications et diplômes professionnels des officiers de la marine (gérés par la direction du personnel militaire de la marine) — `CIRC-25628`
+- CIRCULAIRE N° 2009-10233/DEF/DCSSF/SDT relative à la liste des lubrifiants et des fluides hydrauliques à utiliser dans les installations des pontons grues automoteurs — `CIRC-18501`
+- Circulaire relative aux travaux préparatoires pour l’avancement des officiers de la marine — `CIRC-25668`
+- Circulaire( lettre) du Ministre du travail des relations sociales, de la famille, de la solidarité et de la ville, du Secrétaire d’Etat chargée de la Politique de la ville, en date du 16 mars, aux délégués du Préfet — `CIRC-2807`
+- Dédouanement à lexportation des produits agricoles dans DELTA C et D — `CIRC-14479`
+- Délégation de missions administratives relatives à la surveillance sanitaire des exploitations au regard des MRC - conventions Etat / GDS - année 2009 — `CIRC-20327`
+- Détention d'arme au titre de la défense - Annulation par le Conseil d'Etat du b) de l'article 1er du décret n°2007-314 du 7 mars 2007 qui modifie l'article 31 du décret n° 95-589 du 6 mai 1995 relatif à l'application du décret du 18 avril 1939 fixant le régime des matériels de guerre, armes et munitions — `CIRC-11475`
+- Liste de laboratoires agréés pour le dépistage sérologie de l'IBR (Rhinotrachéite infectieuse bovine) — `CIRC-12417`
+- Mouvement des personnels ATOSS - Possibilités d'accueil offertes aux agents de catégorie B infirmiers et aux agents de catégorie C - rentrée 2009 — `CIRC-717`
+- Prestations interministérielles d'action sociale à réglementation commune — `CIRC-18390`
+- CIRCULAIRE N° 100006/DEF/RH-AT/PRH/OFF relative à l'attribution du brevet technique d'études militaires générales en 2009 — `CIRC-14685`
+- CIRCULAIRE N°DHOS/F2/F3/F1/DSS/1A/2009/78 du 17 mar s 2009 relative à la campagne tarifaire 2009 des — `CIRC-2648`
+- CIRCULAIRE n° DHOS/F2/F3/F1/DSS/1A/2009/78 du 17 mars 2009 — `CIRC-580`
+- Circulaire DGT n° 2009-5 du 17 mars 2009 relative à l'application des dispositions législatives et réglementaires concernant la modernisation du marché du travail — `CIRC-1565`
+- Circulaire DGT n° 2009/04 du 17 mars 2009 relative à la rupture conventionnelle d'un contrat à durée indéterminée — `CIRC-2765`
+- Circulaire DGT n° 2009/05 du 17 mars 2009 relative à l'application des dispositions législatives et réglementaires concernant la modernisation du marché du travail — `CIRC-2766`
+- Circulaire DGT n°2009-04 du 17 mars 2009 relative à la rupture conventionnelle d'un contrat à durée indéterminée — `CIRC-1578`
+- Circulaire N° DSS/DACI/2009/77 du 17 mars 2009 relative à la validation des périodes de chômage par l'assurance vieillesse au titre des règlements communautaires de coordination en matière de sécurité sociale — `CIRC-18385`
+- Circulaire relative à l'attribution du brevet technique d'études militaires générales en 2009 — `CIRC-25639`
+- Définition des épreuves E4, E6 et E7 du baccalauréat professionnel Conduite et Gestion de l'Exploitation Agricole (CGEA) rénové — `CIRC-10985`
+- Note de présentation du Système National d'Appui à l'enseignement agricole — `CIRC-18545`
+- Promotion au choix des personnels de laboratoire de la catégorie C dans le corps des techniciens de laboratoire des administrations de l'Etat et de ses établissements publics au titre de l'année 2009 — `CIRC-16416`
+- Promotion au choix pour l'acc?ss au grade de technicien de laboratoire de classe exceptionnelle des administrations de l'Etat et de ses ??tablissements publics au titre de l'ann??e 2009 — `CIRC-4774`
+- Promotion au choix pour l'acc?ss au grade de technicien de laboratoire de classe sup??rieure des administrations de l'Etat et de ses ??tablissements publics au titre de l'ann??e 2009 — `CIRC-5263`
+- Promotion au choix pour l'accès au grade de technicien de classe principale des techniciens des établissements publics de l'enseignement technique agricole au titre de l'année 2009 — `CIRC-20081`
+- Revalorisation au 1er septembre 2008 des rentes viagères dues au titre de la législation sur les accidents du travail et les maladies professionnelles (livre IV du Code de la Sécurité sociale) — `CIRC-8668`
+- Appel de candidatures : 3 postes dans le 2ème cercle — `CIRC-17173`
+- Application de l'instruction du Premier ministre du 3 décembre 2008 relative à l'exemplarité de l'État au regard du développement durable — `CIRC-10560`
+- CET \* — `CIRC-8822`
+- CIRCULAIRE N° 1932/DEF/CoFAT/DF/BCF/FI/SO modifiant la circulaire n° 4602/DEF/CoFAT/DF/BCF/FI/SO du 29 mai 2008 relative à l'organisation de l'épreuve d'accès au deuxième niveau en 2009 du brevet supérieur de technicien de l'armée de terre du millésime 2010 — `CIRC-6654`
+- Circulaire du 18 mars 2009 relative à la création de l'index Travaux Publics 07b - Fourniture et battage de palplanches définitivement incorporées aux ouvrages (TP07b) — `CIRC-29585`
+- Circulaire modifiant la circulaire n° 4602/DEF/CoFAT/DF/BCF/FI/SO du 29 mai 2008 relative à l'organisation de l'épreuve d'accès au deuxième niveau en 2009 du brevet supérieur de technicien de l'armée de terre du millésime 2010 — `CIRC-25643`
+- Circulaire relative à l'organisation de l'examen pour l'attribution du diplôme militaire supérieur en 2010 — `CIRC-25644`
+- Circulaire relative à l’organisation du recrutement de sous-officiers commis greffiers de carrière du service de la justice militaire pour le cycle 2009-2010 — `CIRC-25615`
+- Laboratoires agréés et reconnus pour les analyses de salmonelles dans les troupeaux de volailles (modification 2) — `CIRC-20552`
+- Circulaire relative aux circuits de notation pour le cycle 2008-2009 et de fusionnement du personnel militaire d'active de l'armée de terre pour l'année 2010 — `CIRC-25646`
+- Circulaire relative à l’organisation de la formation initiale et au recyclage des moniteurs de sauvetage-secourisme du travail et des moniteurs des premiers secours désirant devenir moniteurs sauveteurs-secouristes du travail — `CIRC-25611`
+- Dépôt et instruction des candidatures à un poste dans les écoles européennes - rentrée scolaire 2009-2010 — `CIRC-718`
+- Modalités de mise en uvre d'un plan de sortie de flotte pour les navires pêchant le thon rouge à la senne en Méditerranée — `CIRC-9163`
+- Programme de formation de l'encadrement supérieur proposé par la Direction générale de l'administration et de la fonction publique (DGAFP) pour l'année 2009 — `CIRC-16257`
+- réforme du disposition de soutien à l'emploi des jeunes en entreprise — `CIRC-2668`
+- CIRCULAIRE N°DHOS/RH3/2009/82 du 20 mars 2009 fixan t le coût horaire moyen dans la fonction publique — `CIRC-2684`
+- Circulaire du 20/03/09 relative aux produits énergétiques, à la taxe générale sur les activités polluantes, à la taxe intérieure de consommation sur le gaz naturel et à la taxe intérieure de consommation sur le charbon — `CIRC-28510`
+- Circulaire du 20/03/2009 n°447 relative au recensement et suivi des litiges en matière d’aménagement commercial — `CIRC-586`
+- Circulaire promotion 2009 des agents du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire — `CIRC-28018`
+- Paiement par avance de restitution à lexportation — `CIRC-20541`
+- Fiches pratiques à destination des correspondants immobiliers — `CIRC-1050`
+- Circulaire du 23 mars 2009 relative à la territorialisation de la mise en œuvre du Grenelle de l'environnement — `CIRC-27898`
+- Dispositif d'aide à la mise aux normes des bâtiments d'élevage porcin en vue de l'application des normes relatives au bien-être des truies gestantes pour l'année 2009 — `CIRC-22090`
+- Instruction relative à la formation linguistique dans les armées — `CIRC-26398`
+- Pharmacovigilance et vaccination contre la fièvre catarrhale ovine — `CIRC-19281`
+- Plan annuel de surveillance relatif au nématode du pin (Bursaphelenchus xylophilus) en France — `CIRC-13751`
+- Professeurs agrégés affectés dans l'enseignement supérieur - année 2008-2009 — `CIRC-1049`
+- Valorisation des mises à disposition de lieux et espaces du domaine de l'Etat — `CIRC-1215`
+- Admission des étudiants en C.P.G.E. - rentrée 2009 — `CIRC-1023`
+- Aides à l'installation des jeunes agriculteurs (DJA et prêts MTS-installation) — `CIRC-22373`
+- Circulaire DGS/DUS/2009/84 du 24 mars 2009 rappelant les actions à mettre en oeuvre au niveau local pour la prise en charge des personnes à haut risque vital et des personnes hospitalisées à domicile en prévision et en situation d'évènement climatiques extrêmes — `CIRC-9642`
+- Circulaire relative à l'organisation du concours 2009 d'admission au collège interarmées de défense — `CIRC-25647`
+- Dispositif Indicateurs d'activité des DDSV du 1er janvier au 31 décembre 2009 — `CIRC-17891`
+- Déclarations de surface et paiements à la surface — `CIRC-25504`
+- Elections des représentants du personnel à la commission administrative paritaire des contrôleurs sanitaires des services — `CIRC-16392`
+- Elections des représentants du personnel à la commission administrative paritaire des techniciens des établissements publics de l'enseignement technique agricole — `CIRC-11959`
+- Elections des représentants du personnel à la commission consultative paritaire du personnel ouvrier de l'hydraulique — `CIRC-17531`
+- Fi?svre catarrhale ovine - Concours d'animaux de Boucherie de Montlucon du 24 au 26 mars 2009 — `CIRC-5217`
+- Fièvre catarrhale ovine - Concours d'animaux de Boucherie d'Autun les 23 et 24 mars 2009 — `CIRC-12162`
+- Fièvre catarrhale ovine - Concours d'animaux de Boucherie de Feurs du 20 au 22 mars 2009 — `CIRC-19543`
+- Fièvre catarrhale ovine - Concours d'animaux de Boucherie de St Yrieix Bourdelas à St Yrieix la Perche les 20 et 21 mars 2009 — `CIRC-9454`
+- Fièvre catarrhale ovine - Concours d'animaux de Boucherie de Tonnay Boutonne le 30 mars 2009 — `CIRC-16083`
+- Fièvre catarrhale ovine - Concours d'animaux de Boucherie de Varenne sur Allier du 27 au 29 mars 2009 — `CIRC-16232`
+- Fièvre catarrhale ovine - concours de Lezay du 19 au 20 mars 2009 — `CIRC-19340`
+- Instruction relative aux actions de lutte contre la prolifération des armes de destruction massive et de leurs vecteurs — `CIRC-1354`
+- Règlement technique d'examen des variétés de betterave sucrière en vue de leur inscription au catalogue officiel français — `CIRC-17291`
+- Animation agriculture biologique et animation des MAE territorialisées — `CIRC-24973`
+- Conditions de production des fromages export??s vers les ??tats-Unis — `CIRC-4536`
+- LETTRE CIRCULAIRE INTERMINISTERIELLE N° DSS/3A/DB/2009/261 du 25 mars 2009 relative à la revalorisation des pensions de vieillesse au 1er avril 2009 — `CIRC-29283`
+- Nomination sur les emplois fonctionnels supérieurs d'inspecteurs d'académie, directeurs des services départementaux de l'éducation nationale et d'inspecteurs d'académie adjoints — `CIRC-2748`
+- Note modificative de la note de service DGAL/SDSPA/N2009-8087 du 19 mars 2009 relative à la délégation de missions administratives de la surveillance sanitaire des exploitations au regard des MRC - conventions Etat / GDS - année 2009 — `CIRC-8324`
+- Note relative au recrutement de techniciens supérieurs des services du ministère chargé de l'agriculture, par la voie contractuelle, en application du décret n 95-979 du 25 août 1995, portant sur le recrutement des travailleurs handicapés — `CIRC-6773`
+- Programme de littérature de la classe terminale de la série littéraire pour l'année scolaire 2009-2010 — `CIRC-621`
+- Épreuves de langues et cultures de l'Antiquité - session 2010 — `CIRC-2921`
+- Campagne 2009 de collecte des données — `CIRC-12623`
+- Equivalences des titres de la marine nationale avec les titres de la marine marchande — `CIRC-26804`
+- Ficalité des produits énergétiques. Régime fiscal du gaz naturel — `CIRC-21040`
+- Fièvre catarrhale ovine - Concours d'animaux de Boucherie de Bressuire du 27 au 29 mars 2009 — `CIRC-18728`
+- Instruction relative à l'enseignement du secourisme dans l'armée de terre — `CIRC-25622`
+- Instruction relative à l'organisation des assises départementales de la bientraitance en faveur des personnes âgées — `CIRC-31874`
+- Liste annuelle des agents de direction et des agents comptables agréés et en fonction au 1er janvier 2009 dans les organismes nationaux, les caisses de mutualité sociale agricole, les associations régionales des organismes de mutualité sociale agricole, l — `CIRC-11747`
+- Liste des candidats admis à la liste d'aptitude des directeurs d'EPLEFPA au titre — `CIRC-11095`
+- Programme des opérations statistiques et de contrôle de gestion des directions d'administration centrale – 2009 — `CIRC-720`
+- Circulaire du 27 mars 2009 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics — `CIRC-26536`
+- Instruction n° 38801/DEF/GEND/SRH/SDC/BFORM relative à la formation des premier et deuxième degrés des sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale – spécialité « armurerie-pyrotechnie » — `CIRC-29008`
+- Chèques vacances au bénéfice des agents de l'État — `CIRC-2439`
+- Fiscalité écologique. Taxe générale sur les activités polluantes — `CIRC-7393`
+- Produits pétroliers. Droits et taxes applicables aux produits énergétiques à compter du 1er avril 2009 — `CIRC-8026`
+- Protection contre le risque amiante — `CIRC-26754`
+- Présentation des dispositions de l’ordonnance n° 2007-392 portant extension et adaptation de l’aide juridictionnelle en matière pénale en Nouvelle-Calédonie et dans les îles Wallis et Futuna, du décret n° 2007-1151 et du décret n° 2009-10 — `CIRC-2567`
+- Rémunération de certains services rendus par l’État consistant en une valorisation de son patrimoine immatériel — `CIRC-1200`
+- CIRCULAIRE N°DHOS/RH2/2009/91 du 31 mars 2009 relat ive à l' organisation des XXII° Expériences en — `CIRC-2678`
+- CIRCULAIRE n°DHOS/RH2/2009/91 du 31 mars 2009 — `CIRC-560`
+- Circulaire modifiant la circulaire n° 709/DEF/DCSSA/CH du 12 février 2009 relative aux filières de notation en 2009 et aux règles de fusionnement des travaux d’avancement, au titre de l’année 2010 des officiers du service de santé des armées — `CIRC-25687`
+- Conservation des dossiers de personnes inscrites au répertoire des métiers — `CIRC-1055`
+- Dotation de développement rural pour 2009 — `CIRC-29233`
+- INSTRUCTION N° 13009/DEF/RH-AT/PRH/LEG relative au recrutement au grade de lieutenant dans le corps des officiers des armes et dans le corps technique et administratif parmi les officiers sous contrat (à jour de son 1er modificatif) — `CIRC-33200`
+- Instruction budgétaire et comptable applicable aux établissements publics sociaux et médico-sociaux — `CIRC-25532`
+- Modalités et calendrier d'élaboration des sujets d'épreuves écrites des examens de l'enseignement technique agricole pour la session 2010 — `CIRC-16052`
+- Note de service relative à l'organisation des épreuves écrites des concours d'admission dans les établissements d'enseignement supérieur en 2009 — `CIRC-25891`
+- Séjours professionnels annuels à l'étranger destinés aux enseignants titulaires du premier et du second degré - année scolaire 2009-2010 — `CIRC-551`
+- Thèmes concernant l'enseignement de « culture générale et expression » en deuxième année de B.T.S — `CIRC-1029`
+- Affectation et modalités de stage des lauréats des concours de l'enseignement du second degré — `CIRC-1043`
+- Circulaire modifiant la circulaire n° 4472/DEF/DCSEA/SDA/2/RFR/512-16 du 30 juillet 2008 relative au calendrier des stages organisés par le service des essences des armées — `CIRC-25630`
+- Circulaire modifiant la circulaire n° 4472/DEF/DCSEA/SDA/2/RFR/512-16 du 30 juillet 2008 relative au calendrier des stages organisés par le service des essences des armées — `CIRC-26451`
+- Guide de notation 2009 des personnels portant sur l'année 2008 — `CIRC-9769`
+- Règles d'articulation des aides du MAP au titre du Plan de Performance Energétique des entreprises agricoles (PPE) avec les autres aides aux investissements, notamment le FEDER — `CIRC-25889`
+- Répartition de la dotation nationale de péréquation pour 2009 — `CIRC-29235`
+- Rétablissement des taux MTS-CUMA à compter du 1er janvier 2009 — `CIRC-23574`
+- Appels à candidatures nationaux pour les unités de méthanisation et les bancs d'essai moteur dans le cadre du PPE — `CIRC-25890`
+- Circulaire du 2 avril 2009 Relative à la redevance pour pollution de l’eau d’origine non domestique — `CIRC-29995`
+- L'enseignement supérieur Culture en région dans les secteurs des arts plastiques et du spectacles vivant — `CIRC-3389`
+- Mise en uvre par le FISAC (Fonds d'intervention pour les services, l'artisanat et le commerce) d'une mesure de prêts à taux 0 accordés suite au gel survenu durant le printemps 2008 — `CIRC-24498`
+- Répartition de la dotation de solidarité urbaine et de cohésion sociale pour 2009 — `CIRC-29234`
+- CIRCULAIRE N°DHOS/OPRC/DGS/DSS/2009/95 du 03 avril 2009 relative à la procédure de — `CIRC-25573`
+- CIRCULAIRE N°DHOS/OPRC/DGS/DSS/2009/95 du 03 avril 2009 relative à la procédure de — `CIRC-2580`
+- CIRCULAIRE n° DHOS/PORC/DGS/DSS/2009/95 du 03 avril 2009 — `CIRC-578`
+- Circulaire relative à la formation d'état-major du diplôme d'aptitude aux emplois d'officier supérieur en 2009 — `CIRC-25675`
+- Instruction sur la tarification et le recouvrement des frais occasionnés par l'inspection d'un navire étranger immobilisé à la suite d'un contrôle au titre de l'état du port — `CIRC-26621`
+- Liste de laboratoires agréés pour la détection d'organismes nuisibles sur végétaux et produits végétaux — `CIRC-20907`
+- Liste des laboratoires agréés pour la recherche des résidus de chlordécone dans les produits d'origine végétale — `CIRC-11662`
+- Application de larticle 2 ter du code des douanes — `CIRC-15010`
+- Avenant n°1 à la convention de budget opérationnel de programme pour 2009 — `CIRC-1596`
+- Instruction relative au diplôme d'aptitude aux emplois d'officiers supérieurs des commissaires de l'air — `CIRC-25672`
+- Pièces justificatives des dépenses du secteur public local — `CIRC-25534`
+- Circulaire n° 0-17604-2009/DEF/DPMM/SCCF relative aux taux de cotisation au fonds commun des cercles et des foyers — `CIRC-26213`
+- Inspecteurs d'académie-inspecteurs pédagogiques régionaux et inspecteurs de l'Éducation nationale — `CIRC-3019`
+- Prise en compte de Natura 2000 dans les documents d'aménagement des forêts relevant du régime forestier — `CIRC-22913`
+- CIRCULAIRE DGS/EA4/2009/96 du 8 avril 2009 relative à l'organisation d'une enquête nationale sur les causes d'abandon des captages d'eau destinée à la consommation humaine — `CIRC-3187`
+- CIRCULAIRE N°DHOS/O2/DGAS/3SD/DGS//MC4/CNSA/2009/97 du 08 avril 2009 relative aux — `CIRC-25572`
+- CIRCULAIRE N°DHOS/O2/DGAS/3SD/DGS//MC4/CNSA/2009/97 du 08 avril 2009 relative aux — `CIRC-2581`
+- Circulaire n° 0-17078-2009/DEF/DPMM/2/RA relative à l'organisation des épreuves de sélection professionnelle, parties écrites — `CIRC-29000`
+- Circulaire relative au recrutement au choix d’officiers spécialisés de la marine en 2010 — `CIRC-26314`
+- Compétences des différents pouvoirs adjudicateurs en administration centrale - Rôle du responsable ministériel des achats désigné pour le ministère de l'agriculture et de la pêche — `CIRC-13573`
+- Evolutions à venir en matière de traçabilité des ovins et des caprins-présentation générale du système de traçabilité par lot des petits ruminants — `CIRC-10065`
+- Fonds d'allègement des charges (FAC) et prise en charge des cotisations sociales agricoles en faveur des chefs d'exploitations ou d'entreprises agricoles touchés par les conséquences de la tempête Klaus du 23 au 25 janvier 2009 — `CIRC-22671`
+- Instruction n° 300131/DEF/RH-AT/PRH/LEG relative à la réserve citoyenne (à jour de son 1er modificatif) — `CIRC-29451`
+- Instruction n° 6045/DEF/DCSSA/RH/PF relative à la formation d'infirmier de bloc opératoire pour les militaires infirmiers et techniciens des hôpitaux des armées (à jour de son 1er modificatif) — `CIRC-31516`
+- Mesures de protection des troupeaux contre la prédation mises en uvre dans le cadre du dispositif intégré en faveur du pastoralisme (323 C) du PDRH — `CIRC-25308`
+- Mise en uvre du plan de sortie de flotte, défini par l'arrêté du 29 juillet 2008, pour les navires figurant dans des pêcheries sensibles — `CIRC-10317`
+- Commentaire technique de l'arrêté du 22 juin 2007 relatif à l'assainissement collectif (partie 1 et partie 2) — `CIRC-27418`
+- Instruction relative à l'exécution des condamnations pécuniaires prononcées contre l'Etat — `CIRC-25540`
+- Modification de la note de service DGAL/SDSPA/SDSSA/N2007-8150 du 18/06/2007 relative ? la fabrication de g??latine et collag?sne destin??s ? la consommation humaine, ? l'alimentation animale et pour des usages techniques : articulation entre les r?sglements — `CIRC-4419`
+- 5 - LIAISON AU SOL — `CIRC-26583`
+- Avenant n°2 aux conventions de budget opérationnel de programme pour 2009 — `CIRC-1598`
+- CIRCULAIRE N°DSS/DACI/2009/98 du 10 avril 2009 relative à la revalorisation du barème des allocations familiales transférables servies en application de la convention générale de sécurité sociale du 9 juillet 1965 entre la France et le Maroc — `CIRC-2628`
+- Note relative à la campagne 2008 des entretiens professionnels et de formation et instruction générale relative à l'entretien professionnel et à l'entretien de formation des personnels du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire au titre de l'année 2008 — `CIRC-27875`
+- Activation des Droits à Paiement Unique (DPU) - campagne 2009 — `CIRC-22832`
+- Archivage de la documentation cadastrale — `CIRC-1372`
+- Bilan d'activité des comités et commissions d'hygiène et de sécurité pour l'année 2008 — `CIRC-13920`
+- CIRCULAIRE N° DHOS/O4/INCa/2009/105 du 14 avril 2009 relative aux autorisations de traitement — `CIRC-2583`
+- CIRCULAIRE N°DSS/DACI/2009/103 du 14 avril 2009 relative à la revalorisation du barème de remboursement des prestations familiales prévu à l'article 47 de la convention générale du 12 juin 1979 entre le gouvernement de la République française et le gouvernement de la République du Mali sur la sécurité sociale — `CIRC-2631`
+- Circulaire N° DGS/DUS/2009/101 du 14 avril 2009 relative au dispositif centralisé de réception et de gestion des alertes — `CIRC-2113`
+- Circulaire du 14 avril 2009 relative au renforcement de la politique locale et nationale de sécurité routière en 2009 — `CIRC-30247`
+- Mise en œuvre de la prime de fonctions et de résultats — `CIRC-2438`
+- Réseau de surveillance des troubles des abeilles — `CIRC-21147`
+- Appel de candidatures pour les postes vacants ou susceptibles d'être vacants à la rentrée scolaire laire 2009 de directeurs et directeurs adjoints d'EPLEFPA — `CIRC-15834`
+- Contrat de Fin de Carrière ou Contrat de Départ pour les ingénieurs de l'agriculture et de l'environnement — `CIRC-21134`
+- Conventionnement départemental 2009 relatif à la mission de service public déléguée aux ODASEA par les préfets ( DDAF ou DDEA) — `CIRC-22755`
+- Demande de congé de formation professionnelle pour les agents contractuels d'enseignement nationaux à la date 1er septembre 2009 — `CIRC-14125`
+- Demande de congé de formation professionnelle pour les agents contractuels d'enseignement nationaux à la date 1er septembre 2009 — `CIRC-19988`
+- Elections des représentants du personnel aux commissions administratives paritaires des ingénieurs de recherche, ingénieurs d'études, assistants ingénieurs et techniciens de formation et de recherche du ministère chargé de l'agriculture — `CIRC-18831`
+- Elections des représentants du personnel aux commissions administratives paritaires des techniciens de laboratoire et des adjoints techniques de laboratoire des établissements d'enseignement agricole publics — `CIRC-20251`
+- Mise en uvre du contrôle interne comptable de l'Etat. Actions à mener au sein des structures régionales (DRAAF, DAF (DOM) en 2009 avec l'appui des cellules de qualité comptable des trésoreries générales de région (CQC) — `CIRC-10962`
+- Modalités de paiement des vacations des jurys d'examens pour la session 2009 — `CIRC-15977`
+- Publication des tableaux d'avancement du corps des inspecteurs de la santé publique vétérinaire - au titre de l'année 2009 — `CIRC-11336`
+- Additif à la note de service N2008-2110 du 11 septembre 2008 relative au reclassement — `CIRC-18960`
+- Lettre circulaire DGT n° 08 du 16 avril 2009 relative à la mise en oeuvre du décret du 1er septembre 2004 et de l'arrêté du 21 décembre 2004 — `CIRC-3385`
+- Mise en place d'un outil constitué de 12 indicateurs de vulnérabilité permettant le suivi de la situation des CFA et CFPPA — `CIRC-20308`
+- CIRCULAIRE N°DGS/EA2/2009/106 du 17 avril 2009 relative à la campagne d’information du public sur la qualité de l’air intérieur — `CIRC-25587`
+- Circulaire DGT n°2008/09 du 17 avril 2009 relative à la compétence territoriale des membres de l'inspection du travail saisis d'un réglement intérieur unique — `CIRC-26324`
+- Circulaire relative à l'admission au choix au stage de formation des sous-officiers du service des essences des armées en 2009 — `CIRC-26310`
+- CIRCULAIRE N°DHOS/RH3/2009/108 du 20 avril 2009 relative à l’utilisation des crédits du — `CIRC-25549`
+- CIRCULAIRE N°DHOS/RH3/2009/108 du 20 avril 2009 relative à l’utilisation des crédits du — `CIRC-2586`
+- Circulaire relative au concours sur titres ouvert en 2009 pour le recrutement au grade de commissaire de 2e classe dans le corps des commissaires de la marine — `CIRC-26315`
+- Indemnité de départ volontaire - Aides aux restructurations — `CIRC-28948`
+- Modifiant la note de service n° 2005-083 du 16 mai 2005 fixant les programmes permanents des concours externe et concours externe spécial, des second concours interne et second concours interne spécial et du troisième concours de recrutement de professeurs des écoles — `CIRC-2745`
+- Note n° 55351 SG/SDP5 du 20 avril 2009 Additif à la note n° 55108 SGSDP5 du 13 février 2009 relative aux prestations d'action sociale — `CIRC-27929`
+- acces aux fonctions d'agent comptable d'établissement public à caractère scientifique, culturel et professionnel — `CIRC-26325`
+- Instruction relative à l'organisation et au fonctionnement du bureau central d'administration du personnel militaire du service de santé des armées — `CIRC-27048`
+- Circulaire n°09-060 JS du 22 avril 2009 relative à la prévention du décrochage scolaire et à l'accompagnement des jeunes sortant sans diplome du système scolaire — `CIRC-3061`
+- Dotation globale d'équipement (DGE) des départements - Attributions de l'exercice 2009 et bilan de l'exercice 2008 — `CIRC-28132`
+- Instruction n°09-060JS; circulaire datée du 22 avril 2009 relative à la prévention du décrochage scolaire et à l’accompagnement des jeunes sortant sans diplôme du système scolaire — `CIRC-2920`
+- Répartition de la dotation générale de décentralisation des régions pour 2009 — `CIRC-28133`
+- Circulaire du 23 avril 2009 relative à la mise en place du contrôle des hôtels de tourisme demandant leur classement dans la catégorie 5 étoiles durant la période transitoire — `CIRC-2966`
+- Circulaire relative aux concours d'admission en 2010 des militaires non-officiers aux écoles de formation spécialisées en vue de leur recrutement comme officiers des armes (recrutement 2011) et des sous-officiers aux écoles de formation des officiers du corps technique et administratif de l'armée de terre en vue de leur recrutement comme officiers des services (recrutement 2011) — `CIRC-26313`
+- Fonds de solidarité des communes de la région d'Ile-de-France (FSRIF) au titre de 2009 — `CIRC-27811`
+- Programme de bourses pour étudiants arabisants et étudiants chercheurs sur le monde arabe — `CIRC-3363`
+- Transposition aux maîtres contractuels et agréés des établissements d’enseignement privés sous contrat des dispositions applicables aux fonctionnaires en matière de congés et de disponibilités — `CIRC-3033`
+- Circulaire relative aux modalités de traitement des demandes de carte et de retraite du combattant pour les ressortissants résidant en Algérie — `CIRC-26178`
+- Circulaire relative à la conversion du niveau de note des militaires du rang de réserve — `CIRC-26391`
+- Orientations pédagogiques pour les enseignements généraux et professionnels adaptés dans le second degré — `CIRC-3037`
+- Plan de mise en oeuvre en 2009 de la nouvelle offre de services aux collectivités locales — `CIRC-29112`
+- Rectification ? linitiative du service DELTA — `CIRC-4067`
+- Circulaire de la DPJJ du 27 avril 2009 relative au renouvellement de la deuxième liste des assesseurs des tribunaux pour enfants de la métropole — `CIRC-28907`
+- Circulaire du 27 avril 2009 relative à l'application aux tuyauteries sur site de la circulaire du 29 septembre 2005 relative à l'appréciation de la démarche de maîtrise des risques, de la circulaire du 3 octobre 2005 relative aux Plans de Prévention des Risques Technologiques et de la circulaire du 4 mai 2007 relative à la maîtrise de l'urbanisation autour des installations classées — `CIRC-29596`
+- INSTRUCTION N°DHOS/RH3/2009/114 du 27 avril 2009 relative au plan de mobilisation — `CIRC-25589`
+- Instruction relative aux règles d'attribution et de gestion de la nouvelle bonification indiciaire dans l'armée de l'air — `CIRC-26436`
+- Recensement des contraventions dressées en 2008 par les services de police en vue de la répartition du produit des amendes relatives à la circulation routière : Exercice 2009 — `CIRC-27786`
+- CIRCULAIRE N°DHOS/O1/F2/2009/118 du 28 avril 2009 relative au financement par le fonds pour la modernisation des établissements de santé publics et privés (FMESPP) des unités cognitivo-comportementales (UCC) en SSR identifiées dans le cadre du Plan Alzheimer — `CIRC-25591`
+- Circulaire de la DAP RH2 du 28 avril 2009 relative à la mise en œuvre des primes liées à la restructuration des services déconcentrés de l’administration pénitentiaire — `CIRC-28909`
+- Circulaire du 28 avril 2009 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics — `CIRC-26534`
+- Circulaire n° 1130/DEF/DCSSA/CH relative aux recours administratifs dans le domaine de l'administation des militaires du service de santé des armées à l'exclusion des recours de nature financière (à jour de son erratum) — `CIRC-28950`
+- La dotation départementale d'équipement des collèges pour 2009 — `CIRC-27772`
+- La dotation régionale d'équipement scolaire pour 2009 — `CIRC-27764`
+- Nomination sur les emplois fonctionnels de secrétaires généraux d'académie, secrétaires généraux d'établissements publics d'enseignement supérieur, administrateurs de l'éducation nationale, de l'enseignement supérieur et de la recherche en rectorat, inspection académique, établissement public local d'enseignement, université et dans le réseau des oeuvres universitaires et scolaires — `CIRC-26321`
+- circulaire relative à l'appel à projets régional 2009 dans le cadre du plan national "bien vieillir" — `CIRC-25654`
+- Circulaire relative à l'avancement des sous-officiers d'active du service des essences des armées au titre de l'année 2010 — `CIRC-27663`
+- CIRCULAIRE INTERMINISTERIELLE N°DHOS/RH1/DGES/B3/2009/123 du 30 avril 2009 relative à l’attribution de l’année-recherche durant le troisième cycle des études médicales, pharmaceutiques et odontologiques — `CIRC-25592`
+- CIRCULAIRE N°DGS/EA3/2009/119 du 30 avril 2009 relative à une enquête sur l'activité desservices santé-environnement des DDASS, des DRASS et des services communaux d'hygiène etde santé en matière d'inspection et de contrôle en hygiène alimentaire, au cours de l'année 2008 — `CIRC-25806`
+- CIRCULAIRE N°DGS/EA4/2009/122 du 30 avril 2009 relative à la campagne de contrôle sanitaire de la qualité des eaux de baignade pour la saison balnéaire de l'année 2009 — `CIRC-25809`
+- Circulaire concernant les décrets modifiant le décret du 6 juin 1984, le décret relatif au Conseil national des universités et le décret fixant les conditions de classement à l'entrée dans le corps des maîtres de conférences et des professeurs des universités — `CIRC-25571`
+- Circulaire de la DPJJ du 30 avril 2009 relative au renouvellement de la deuxième liste des assesseurs des tribunaux pour enfants des départements et territoires d’Outre-mer — `CIRC-28906`
+- Circulaire portant sur les épreuves de la sélection de niveau 2 des militaires techniciens de l'air, session 2009 — `CIRC-29011`
+- Répartition de la dotation générale de décentralisation (DGD) des départements pour 2009 — `CIRC-29501`
+- droits et taxes applicables aux produits énergétiques à compter du 1er mai 2009 — `CIRC-26320`
+- Circulaire relative au concours interne d'admission dans le corps des commissaires de l'armée de terre au grade de commissaire commandant et de commissaire lieutenant-colonel au titre du recrutement 2010 — `CIRC-26440`
+- Circulaire DGEFP n°2009-13 du 5 mai 2009 relative au développement et au financement des écoles de la deuxième chance — `CIRC-29141`
+- Circulaire modifiant la circulaire n° 000-41191-2007/DEF/EMM/PMS du 29 juin 2007 relative à la mise en œuvre de l’indemnité forfaitaire de congé des militaires — `CIRC-26433`
+- Circulaire n°2009-074 du 5 mai 2009 relative au développement et au financement des écoles de la deuxième chance — `CIRC-29060`
+- Droits dus par les sociétés. Droits exigibles au cours de l'existence de la société. Transformation de sociétés. Transformation des institutions de retraite supplémentaire (IRS) en institutions de prévoyance ou en institutions de gestion de retraite supplémentaire (IGRS) — `CIRC-25598`
+- INSTRUCTION N° 13012/DEF/RH-AT/PRH/S-OFF relative aux qualifications d'acquis professionnels des sous-officiers (à jour de son 1er modificatif) — `CIRC-33523`
+- INSTRUCTION N° 13013/DEF/RH-AT/PRH/OFF relative au diplôme technique de l'enseignement militaire supérieur scientifique et technique de l'armée de terre (à jour de son 1er modificatif) — `CIRC-35025`
+- Impôt sur le revenu. Réduction d impôt au titre des dons aux œuvres versés par les particuliers. Actualisation du seuil de versement au profit d organismes qui procèdent à la fourniture de repas ou de logement. Actualisation du barême pour l évaluation des frais de véhicules engagés par les bénévoles — `CIRC-25595`
+- Mise en oeuvre du baccalauréat professionnel spécialité — `CIRC-29129`
+- Circulaire DSNA/D-N°090103 du 6 mai 2009 portant sur la mise en doute de la compétence pratique des contrôleurs — `CIRC-30040`
+- Circulaire du 07/05/2009 relative au "FISAC - Intempéries" - Aide exceptionnelle aux entreprises commerciales, artisanales et de services sinistrées à la suite des intempéries survenues du 24 au 27 janvier 2009 — `CIRC-25726`
+- Circulaire relative aux épreuves de la sélection n° 3 pour le personnel d'active et de réserve, session 2009 — `CIRC-27665`
+- ESPOIR BANLIEUES — `CIRC-25727`
+- Modalités des procédures de dérogation relatives à la communication de documents d'origine statistique comportant des données d'ordre privé — `CIRC-29489`
+- CIRCULAIRE INTERMINISTERIELLE N° DSS/2A/2009/128 du 11 mai 2009 relative au recouvrement par les organismes de sécurité sociale de la participation forfaitaire et des franchises prévues au II et III de l’article L. 322-2 du code de la sécurité sociale — `CIRC-25865`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/DHOS/DGAS/DSC/DGT/DUS/UAR/2009/127 du 11 mai 2009 relative aux nouvelles dispositions contenues dans la version 2009 du plan national canicule et à l’organisation de la permanence des soins propres à la période estivale — `CIRC-25856`
+- CIRCULAIRE INTERMINISTERIELLE N°DSS/2B/2009/129 du 11 mai 2009 relative aux conditions d'attribution de la prime exceptionnelle de 150 € versée aux familles modestes — `CIRC-25864`
+- Documentation foncière des bureaux de Noisy-le-Sec (93) - Mesures à caractère temporaire — `CIRC-25866`
+- Fonds de compensdation pour la TVA (FCTVA) — `CIRC-29629`
+- Siège et ressort des conservations des hypothèques - Mesure provisoire — `CIRC-26444`
+- Communication dans le cadre des programmes de développement rural (FEADER) — `CIRC-25901`
+- Communication dans le cadre des programmes de développement rural (FEADER) — `CIRC-25902`
+- Communication dans le cadre des programmes de développement rural (FEADER) — `CIRC-25907`
+- Conditions d'emploi des crédits de l'aide personnalisée de retour à l'emploi (APRE) — `CIRC-26484`
+- Impôt sur le revenu. Dispositions générales. Quotient familial. Commentaire de l'article 93 de la loi de finances rectificative pour 2007 (loi n° 2007-1824 du 25 décembre 2007, JO du 28 décembre 2007) — `CIRC-25872`
+- Impôt sur le revenu. Prime pour l'emploi. Acompte forfaitaire et acompte mensuel — `CIRC-25871`
+- Impôt sur le revenu. Réduction d'impôt en faveur de l'investissement locatif (SCELLIER). Article 31 de la loi n° 2008-1443 du 30 décembre 2008 de finances rectificative pour 2008, III de l'article 48 de la loi n° 2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l'exclusion — `CIRC-25867`
+- Mise en œuvre des nouvelles modalités de calcul et de remise des majorations de retard dues par les ressortissants des régimes de protection sociale agricole — `CIRC-25911`
+- coditions d'emploi des crédits de l'aide personnalisée de retour à l'emploi (APRE) — `CIRC-26447`
+- Circulaire du 13 mai 2009 relative au contenu des dossiers transmis au comité technique permanent des barrages et ouvrages hydrauliques en appui d’une demande d’avis portant sur un barrage neuf à construire ou un barrage existant substantiellement modifié — `CIRC-29598`
+- Circulaire relative à la pratique de la médiation familiale dans les maisons de justice et du droit et dans les Points d'accès au droit — `CIRC-29465`
+- Dispositions communes à diverses catégories de revenues. Bénéfices industriels et commerciaux. Bénéfices non commerciaux. Bénéfices agricoles. Exonération des plues-values réalisées par les petites entreprises. Article 37 de la loi de finances rectificative pour 2005 — `CIRC-26405`
+- Résultats détaillés des élections aux commissions consultatives paritaires (CCP) compétentes à l'égard de certains agents non titulaires et placées auprès du secrétaire général du ministère de l'agriculture et de la pêche — `CIRC-25912`
+- Circulaire fixant les conditions de proposition pour la Légion d'honneur, la médaille militaire et l'ordre national du Mérite des personnels appartenant ou n'appartenant pas à l’armée active (contingents 2010) — `CIRC-29067`
+- Circulaire n° 612069/DEF/RH-AT/CCM relative à la gestion de la mobilité du personnel militaire de l'armée de terre pour 2010 (année A) — `CIRC-30121`
+- Circulaire n° 7880/DEF/DCSSA/RH/PF relative au concours probatoire d'admission au cycle de formation d'infirmier de bloc opératoire d'État 2010-2012 — `CIRC-28925`
+- Prorogation du dispositif de remboursement partiel de la TIPP et de la TICGN - Livraisons du 2ème semestre 2008 — `CIRC-26386`
+- Renforcement du caractère opérationnel dans le dispositif du ministère de l'intérieur dans la lutte contre les dérives sectaires — `CIRC-29626`
+- Soutien aux éleveurs de porcs touchés par les conséquences de la crise économique touchant ce secteur de production — `CIRC-25908`
+- Mise en place de classes préparatoires intégrées (CPI) — `CIRC-28967`
+- Modalités d'application du dispositif d'intégration dans les cadres d'emplois de la fonction publique territoriale de certains agents titulaires d'un emploi spécifique de catégorie A — `CIRC-26913`
+- Affectation des personnels enseignants du second degré, d'éducation et d'orientation en Nouvelle-Calédonie et à Wallis-et-Futuna - rentrée 2010 — `CIRC-26394`
+- Circulaire DGT n°2009/13 du 19 mai 2009 relative à la loi des revenus du travail — `CIRC-26446`
+- Circulaire du 19 mai 2009 relative aux modalités de mise en oeuvre des dispositions instituant les établissement publics territoriaux de bassin (EPTB) — `CIRC-29016`
+- Circulaire du 19 mai 2009 relative à l’organisation, au fonctionnement et au contrôle des fonds de dotation — `CIRC-30104`
+- Erasmus : Conditions nationales d'éligibilité des établissements d'enseignement supérieur — `CIRC-29814`
+- Missions des corps d'inspection : Inspecteurs d'académie-inspecteurs pédagogiques régionaux et Inspecteurs de l'Education nationale affectés dans les académies — `CIRC-26379`
+- Modalités d’application aux personnels de l’éducation nationale du décret n° 2008-368 du 17 avril 2008 instituant une indemnité de départ volontaire — `CIRC-26485`
+- Modification de la nomenclature d'objet social des associations dite 'nomenclature WALDEC' — `CIRC-29134`
+- Note de présentation du dispositif d'accompagnement des gestionnaires locaux agricoll (GLA) pour améliorer la gestion des annuaires Melagri et Agricoll — `CIRC-26339`
+- Note de service relative à la retraite additionnelle de la fonction publique de l'Etat (RAFP) Recensement des rémunérations complémentaires — `CIRC-26332`
+- Instruction n° 105/DEF/DPMM/3/RA portant attributions et organisation du bureau de la réserve militaire et du bureau maritime des matricules — `CIRC-27682`
+- Préparation de la rentrée 2009 — `CIRC-29651`
+- Arrêté du 12 mai 2009 portant nomination des membres du Comité de l'abus de droit fiscal — `CIRC-26328`
+- Circulaire DGT 2009/14 du 22 mai 2009 relative à l'organisation d'élections prud'homales complémentaires — `CIRC-26449`
+- Note de service relative au suivi de la campagne de vaccination 2009 contre la fièvre catarrhale ovine par les groupements de défense sanitaire et paiement des vétérinaires sanitaires — `CIRC-26337`
+- Note de service relative à la mise en place des agents contractuels d’enseignement nationaux (ACEN-CDI et ACEN-CDD) enseignant ou d’éducation ainsi que des agents contractuels de l'enseignement technique (ACET) de l'enseignement technique agricole et sous statut agriculture de l'enseignement maritime pour la rentrée scolaire 2009 — `CIRC-26327`
+- Préparation des administrations publiques et des organismes qui en dépendent à l'espace unique de paiement en euros (Single Euro Payments Area) SEPA et à la mise en place d'un comité interministériel — `CIRC-26993`
+- SIPV-GEUDI v 3.4 - mise en production de la nouvelle gestion des prélèvements et analyses ainsi que des fonctionnalités liées ; mise en production de la gestion des Produits Phytopharmaceutiques Non Utilisables ; révision de la gestion des droits utilisateurs — `CIRC-26338`
+- Circulaire du Ministre de l'éducation nationale et de la secrétaire d'Etat chargée de la Politique de la ville relative au développement des "internats d'excellence" et des plans académiques de l'internat — `CIRC-29059`
+- Additif à la note de service DGER/SDEDC/N2009-2057 relative à la mise en place des agents contractuels d'enseignement nationaux (ACEN-CDI et ACEN-CDD) enseignant ou d'éducation ainsi que des agents contractuels de l'enseignement technique (ACET) de l'enseignement technique agricole et sous statut agriculture de l'enseignement maritime pour la rentrée scolaire 2009 — `CIRC-26490`
+- Circulaire n° 090494 du 25 mai 2009 Relative au conventionnement des entreprises ou organismes de formation à la sûreté de l’aviation civile — `CIRC-29319`
+- Instruction relative à la préparation des arrêtés de transfert au syndicat des transports de la région d'Île-de-France des services ou parties de services de l'Etat chargés du plan de déplacement urbain, de l'organisation et du fonctionnement des transports scolaires et des frais de déplacement des élèves et étudiants handicapés — `CIRC-29616`
+- Remboursement d’une fraction de la TIPP sur le gazole utilisé par les véhicules routiers de 7, 5 tonnes et plus, destinés au transport de marchandises — `CIRC-26353`
+- participation de l'ETAT aux conventions d'accompagnement et au pacte territorial pour l'insertion — `CIRC-26441`
+- Circulaire DGEFP n°2009-15 du 26 mai 2009 relative aux Plans Régionaux d'Insertion professionnelle des Travailleurs Handicapés (PRITH) — `CIRC-29142`
+- Circulaire d'application du règlement (CE) n° 861/2007 du Parlement européen et du Conseil du 11 juillet 2007 instituant une procédure européenne de règlement des petits litiges — `CIRC-29460`
+- Circulaire de présentation synthétique des principales dispositions de la loi n° 2009-526 du 12 mai 2009 de simplification et de clarification du droit et d'allègement des procédures — `CIRC-29462`
+- Circulaire n° 35192/DEF/GEND/SRH/SDGP/BPSOGV/2SOGCGV relative à la préparation des tableaux d'avancement pour 2010 des sous-officiers de gendarmerie — `CIRC-28926`
+- Conditions d'inscription sur la liste d'aptitude aux emplois d'agent de direction et d'agent comptable des organismes de mutualité sociale agricole au titre de l'année 2010/Report des dates d'envoi des candidatures — `CIRC-26412`
+- Examen professionnel pour l'accès au corps des ingénieurs de l'agriculture et de l'environnement — `CIRC-26411`
+- Note de service relative à l'examen professionnel pour l'accès au corps des ingénieurs de l'agriculture et de l'environnement — `CIRC-26409`
+- Plan pour une pêche durable et responsable - définition des modalités du versement de l'aide mise en place en faveur des navires de pêche et des marins les plus concernés par le contexte économique spécifique à la Guadeloupe depuis le 1er janvier 2009 — `CIRC-26415`
+- mise en œuvre du Programme opérationnel FEP - mesure 1.2 article 24 1-v -arrêt temporaire d'activité lié à la fermeture de la pêche de l'anchois dans la sous zone CIEM VIII du 1 avril au 30 juin 2009 — `CIRC-26417`
+- Circulaire DGEFP n°2009-17 du 27 mai 2009 relative à la mise en oeuvre de l'activité partielle de longue durée — `CIRC-29143`
+- Circulaire n° 63515/DEF/GEND/SRH/SDC/BCE relative à l'organisation, en 2009, de l'examen pour l'attribution du diplôme de qualification militaire de la gendarmerie (D.Q.M.G) — `CIRC-28927`
+- Droits d'enregistrement. Mutations à titre onéreux de meubles. Cessions de droits sociaux. Cession de parts de GAEC, d'EARL et de sociétés civiles à objet principalement agricole — `CIRC-26385`
+- Modalités de mise en oeuvre des campagnes de distribution d'iode dans les périmètres PPI — `CIRC-29950`
+- Prêts bonifiés accordés dans le cadre des appels à projets et destinés au financement des coûts de mobilisation et de stockage des bois issus des parcelles sinistrées par la tempête Klaus du 24 janvier 2009 — `CIRC-26494`
+- modificatif n 2 à la note de service DGER/SDEDC/N2009-2043 du 15 avril 2009 relative au deuxième mouvement des personnels de direction d'EPLEFPA pour la rentrée scolaire 2009 — `CIRC-26413`
+- prêts bonifiés accordés aux communes forestières suite à la tempête Klaus du 24 janvier 2009 — `CIRC-26493`
+- prêts bonifiés en faveur des pépiniéristes forestiers et des entreprises de reboisement pour la reconstitution des forêts d'Aquitaine, de Midi-Pyrénées et du Languedoc-Roussillon sinistrées par la tempête Klaus du 24 janvier 2009 — `CIRC-26495`
+- Action en recouvrement - Plan d'apurement échelonné — `CIRC-27771`
+- Circulaire du 28 mai 2009 relative aux véhicules endommagés — `CIRC-29057`
+- Circulaire du 28 mai 2009 relative à divers indices et index : ingénierie, produits de marquage routier, transport routier, végétaux et graines, frais divers, bâtiment, travaux publics — `CIRC-28993`
+- Circulaire du 28 mai 2009 relative à la loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion et concernant le développement de l’offre de logement — `CIRC-29050`
+- Circulaire du 28 mai 2009 relative à la loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion et concernant le logement locatif social — `CIRC-29049`
+- Circulaire du 28 mai 2009 relative à la loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion et concernant le parc privé — `CIRC-29048`
+- Circulaire du 28 mai 2009 relative à la loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion et concernant les dispositions diverses — `CIRC-29043`
+- Circulaire du 28 mai 2009 relative à la loi n°2009-323 du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion et concernant l’urbanisme et la planification — `CIRC-29044`
+- Circulaire du 28 mai 2009 sur le développement des internats d'excellence et des plans académiques de l'internat — `CIRC-29329`
+- Circulaire n° 0-29358-2009/DEF/DCCM/SD/LOG/HCP relative à la nomenclature générale des imprimés, registres, manuels et documents en usage dans la marine — `CIRC-28921`
+- Commission nationale des impôts directs et des taxes sur le chiffre d'affaires — `CIRC-26453`
+- Commissions consultatives paritaires - aménagement du délai laissé aux organisations syndicales pour désigner leurs représentants appelés à occuper les sièges qui leur ont été attribués — `CIRC-26506`
+- Développement des "internats d'excellence" et des plans académiques de l'internat — `CIRC-26522`
+- Instruction relative aux dispositions générales de l'ORSEC maritime, de l'ORSEC zonale et de l'ORSEC départementale pour faire face aux évènements maritimes majeurs — `CIRC-29338`
+- Publication de la convention entre la République française et la République fédérale d'Allemagne en vue d'éviter les doubles impositions en matière d'impôts sur les successions et sur les donations signée à Paris le 12/10/2006 — `CIRC-26452`
+- SG/SRH/SDMEC/N2009-1137 — `CIRC-26460`
+- examen professionnel d'accès au corps des secrétaires administratifs relevant du ministère chargé de l'agriculture — `CIRC-26410`
+- Campagne d'information des fonctionnaires territoriaux par l'Etablissement de retraite additionnelle de la fonction publique (ERAFP) — `CIRC-29135`
+- Election des représentants du personnel à la commission administrative paritaire nationale compétente à l'égard des magasiniers des bibliothèques — `CIRC-27823`
+- Elections des représentants de la France au Parlement européen scrutin du 7 juin 2009 - (6 juin pour certains départements ou collectivités d'Outre-Mer) — `CIRC-26458`
+- Bénéfices non commerciaux. exonération des sommes perçues dans le cadre de l’attribution du prix Nobel et des récompenses internationales de niveau équivalent — `CIRC-26461`
+- Circulaire du 2 juin 2009 relative à la prestation unique de soutien à la scolarité pour les agents du ministère (MEEDDAT) — `CIRC-28992`
+- Plafonnement des impositions directes en fonction du revenu - Auto liquidation du plafonnement par le contribuable - Article 38 de la loi de finances pour 2009 (loi n° 2008-1425 du 27/12/2008) — `CIRC-26459`
+- Politique agricole commune – Dédouanement à l'exportation des produits agricoles dans DELTA C et D – carton modificatif n°1 — `CIRC-26514`
+- Appel à candidatures pour la mise à jour de la liste des laboratoires agréés pour la réalisation des analyses officielles dans le domaine de la microbiologie des aliments — `CIRC-26488`
+- Circulaire n° 8834/DEF/DCSSA/RH/GPM/MS fixant la liste des titres et diplôme requis pour l'accès à l'un des corps relevant du statut des militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-29005`
+- Conventionnement départemental 2009 relatif à la mission de service public déléguée aux ODASEA par les préfets ( DDAF ou DDEA) / Plafonds du volet optionnel concernant l'accompagnement des agriculteurs en difficulté — `CIRC-26496`
+- Elections à la commission nationale des enseignants-chercheurs relevant du ministre chargé de l'agriculture (CNECA) — `CIRC-26492`
+- Instruction relative à la remise à niveau professionnelle des réservistes exerçant des prérogatives d'agent de police judiciaire et à la formation d'agent de police judiciaire adjoint des personnels de la réserve opérationnelle de la gendarmerie nationale — `CIRC-28919`
+- dispositif 'agriculteurs en difficulté' — `CIRC-27675`
+- Impôt sur le revenu - Réduction d'impôt en faveur des contribuables qui souscrivent pour la première fois leur déclaration d'impôt sur le revenu par voie électronique — `CIRC-26483`
+- Instruction n° 2482/DEF/DCSSA/OSP/PRE/APR relative à l'application au sein du service de santé des armées de la politique générale de mise en oeuvre de la nomenclature interarmées « système OTAN » — `CIRC-29006`
+- Mesures sociales accompagnant le plan de sortie de flotte 2009. Allocation complémentaire de ressources en faveur des marins à la pêche, cofinancée par le Fonds Européen pour la Pêche (FEP) — `CIRC-26503`
+- Mesures sociales accompagnant le plan de sortie de flotte 2009. Cessation anticipée d'activité en faveur des marins de la pêche, cofinancée par le Fonds européen pour la pêche (FEP) — `CIRC-26505`
+- Mise en place du réseau d'appui aux parcours professionnels et au management desstructures (RAPS) — `CIRC-26508`
+- Participation de la police nationale au plan de mobilisation pour l'emploi - Conclusion de contrats d'accompagnement dans l'emploi (CAE) adossés au dispositif des adjoints de sécurité (ADS) — `CIRC-29130`
+- Participation de la police nationale au plan de mobilisation pour l'emploi - Conclusion de contrats d'accompagnement dans l'emploi (CAE) adossés au dispositif des adjoints de sécurité (ADS) — `CIRC-29131`
+- Participation de la police nationale au plan de mobilisation pour l'emploi - Conclusion de contrats d'accompagnement dans l'emploi (CAE) adossés au dispositif des adjoints de sécurité (ADS) — `CIRC-29132`
+- Participation de la police nationale au plan de mobilisation pour l'emploi - Conclusion de contrats d'accompagnement dans l'emploi (CAE) adossés au dispositif des adjoints de sécurité (ADS) — `CIRC-29133`
+- arrêté interministériel du 4 juin 2009 fixant les listes d'assesseurs appelés à siéger à la commission de conciliation et d'expertise douanière — `CIRC-28138`
+- Circulaire du 5 juin 2009 relative au contentieux du droit au logement opposable (DALO) décisions des commissions de médiation - contentieux spécifique - gestion des dépenses — `CIRC-30032`
+- Circulaire du 5 juin 2009 relative à la prolongation des Contrats urbains de cohésion sociale pour une année supplémentaire en 2010 — `CIRC-29326`
+- Demandes d’ouverture d’équipements cinématographiques soumises à autorisation préalable dans le cadre de la mise en œuvre de la loi de modernisation de l’économie — `CIRC-28846`
+- CIRCULAIRE N°DGS/RI1/2009/156 du 08 juin 2009 relative aux modalités de mise en oeuvre du plan anti-dissémination du chikungunya et de la dengue en métropole — `CIRC-26519`
+- Instruction n° 008298/DEF/SGA/DMPA/SDP/ENV relative à la gestion des déchets contenant de l'amiante — `CIRC-29002`
+- Majoration aménagement foncier au titre de la dotation globale d'équipement (DGE) des départements - Attributions de l'exercice 2009 — `CIRC-29136`
+- Réévaluation des additifs destinés à l’alimentation des animaux — `CIRC-26532`
+- TRANSFERTS DE L'ÉTRANGER OU A DESTINATION DE L'ÉTRANGER DE SOMMES, TITRES OU VALEURS — `CIRC-28139`
+- Transport de tabacs manufacturés par des particuliers en provenance des nouveaux Etats membres de l'Union européenne — `CIRC-27827`
+- CIRCULAIRE INTERMINISTERIELLE N°DGAS/5B/DGFIP/2009/157 du 09 juin 2009 — `CIRC-26917`
+- CIRCULAIRE INTERMINISTERIELLE N°DGS/EA2/2009/158 du 09 juin 2009 relative à l'information sur les modifications en cours du système de surveillance des intoxications au monoxyde de carbone mis en place par la circulaire DGS/SD7C/DDSC/SDGR/2005/552 du 14 décembre 2005 — `CIRC-28915`
+- Instruction du 9 juin 2009 déploiement de CHORUS – organisation budgétaire et comptable des services déconcentrés et ses annexes 1 à 4 — `CIRC-30038`
+- Appel de candidatures pour les postes vacants ou susceptibles de se libérer au cours de la rentrée scolaire 2009 de directeur d'établissement public local d'enseignement et de formation professionnelle agricole (01), de directeur adjoint chargé de la formation initiale scolaire (02) et de directeur adjoint chargé de l'exploitation et du développement agricole (04) — `CIRC-26908`
+- CIRCULAIRE DSS/MCP/4A/2009/159 du 10 juin 2009 relative à la gouvernance comptable des organismes de sécurité sociale (selon les modalités prévues par les décrets N°2009-386 et N°2009-387 du 7 avril 2009) — `CIRC-28977`
+- CIRCULAIRE relative à la poursuite de l'activité des — `CIRC-27651`
+- Dispositif de mise en œuvre d'opérations pilotes relatives à l'autonomie pédagogique des établissements — `CIRC-26914`
+- Déploiement de Chorus - organisation budgétaire et comptable des services déconcentrés — `CIRC-26911`
+- INSTRUCTION N° 3/DEF/DPMM/SDG relative à l'enregistrement des services aériens effectués par le personnel (à jour de son 1er modificatif) — `CIRC-29817`
+- Modalités de recrutement des agents contractuels d'enseignement nationaux enseignants ou d'éducation pour la rentrée scolaire 2009 — `CIRC-26915`
+- Nombre de places offertes au concours interne et à l'examen professionnel pour l'accès au corps des ingénieurs de l'agriculture et de l'environnement — `CIRC-26912`
+- Taxe sur la valeur ajoutée. Régime applicable aux quotas d'émission de gaz à effet de serre — `CIRC-26520`
+- Tri, traitement et conservation des documents produits ou reçus par les directions interrégionales et interdépartementales des Anciens combattants : révision de la circulaire AD 2000-3 et DEF/SGA/DMPA/SDAB/849 du 26 octobre 2000 — `CIRC-28947`
+- Calendrier de la session 2009 des baccalauréats général et technologique dans les académies de la Guadeloupe, de la Guyane, de la Martinique et de la Réunion — `CIRC-29664`
+- Circulaire du 11 juin 2009 relative au versement des subventions aux collectivités territoriales et à leurs groupements soutenant l’accession populaire à la propriété dans le cadre d’un Pass-foncier — `CIRC-28978`
+- Circulaire du 11 juin 2009 relative au versement des subventions aux collectivités territoriales et à leurs groupements soutenant l’accession populaire à la propriété dans le cadre d’un Pass-foncier — `CIRC-29046`
+- Circulaire relative au diplôme technique en 2011 — `CIRC-28956`
+- Extension du contrôle sur demande en matière de crédit d'impôt recherche (Article 69 V de la loi de finances pour 2008 n° 2007-1822 du 24 décembre 2007) — `CIRC-28136`
+- Fermetures des collèges dégradés — `CIRC-29663`
+- Instruction n° 1377/DEF/CEMAA/C.PERS relative à la mise en œuvre de la discipline au sein de l'armée de l'air — `CIRC-29414`
+- Laboratoires agréés opérationnels pour les analyses bactériologiques, entomologiques, mycologiques, nématologiques et virologiques pour la détection d'organismes nuisibles sur végétaux et produits végétaux — `CIRC-27676`
+- Soutien aux éleveurs de porcs touchés par les conséquences de la crise économique touchant ce secteur de production — `CIRC-26909`
+- Utilisation de la mention valorisante 'fermier' pour les œufs de poules pondeuses — `CIRC-26910`
+- Avenant n°1 à la circulaire du 26 janvier 2009 relative à la campagne budgétaire 2009 des établissements et services concourant à la mission de protection judiciaire de la jeunesse — `CIRC-31233`
+- CIRCULAIRE N°DHOS/F4/F2/2009/161 du 12 juin 2009 relative au retraitement comptable 2008 des établissements de santé antérieurement sous dotation globale — `CIRC-27041`
+- Circulaire DGEFP n°2009-24 relative à la mise en oeuvre du contrat d'accompagnement formation — `CIRC-29145`
+- Circulaire du 12 juin 2009 Relative à l’information sur le dispositif d'intervention sur la population de loups pour la période 2009-2010 — `CIRC-29052`
+- Circulaire du 12 juin 2009 relative à l'établissement des diagnostics de sécurité des tunnels routiers d’une longueur supérieure à 300 mètres — `CIRC-30023`
+- Circulaire fixant pour la période du 1er janvier au 31 décembre 2009 les tarifs applicables aux prestations accessoires dues par les titulaires de logements de représentation — `CIRC-28957`
+- Instruction DGEFP n°2009-23 relative au plan d'urgence pour l'emploi des jeunes / siganture des avenants aux contrats d'objectifs et de moyens relatifs à la moderisation et au développement de l'apprentissage — `CIRC-29144`
+- Circulaire du 15 juin 2009 relative à la dotation de développement urbain pour 2009 — `CIRC-29325`
+- Circulaire relative à la mise en oeuvre du revenu supplémentaire de solidarité — `CIRC-27690`
+- Circulaire relative à la mise en oeuvre du revenu supplémentaire temporaire d'activité (RSTA) — `CIRC-29776`
+- Dotation de développement urbain pour 2009 (DDU) — `CIRC-29126`
+- Information jurisprudence - Décision rendue par le Conseil d'Etat en cassation - Arrêt n° 274000 du 16/02/2009 — `CIRC-27066`
+- Réforme de l'administration territoriale de la mer et du littoral — `CIRC-29733`
+- Taxe sur les huiles destinées à l'alimentation humaine — `CIRC-27658`
+- Validation des procédés alternatifs de traitement des sous-produits animaux dans les usines de compostage ainsi que les usines de produits techniques mettant sur le marché du lisier transformé — `CIRC-29408`
+- CIRCULAIRE N°DSS/FSS/DHOS/E2/SG/2009/180 du 16 juin 2009 relative aux actions — `CIRC-29020`
+- Calendrier session 2009 du baccalauréat général et technologique dans les académies de la Guadeloupe, de la Guyane, de la Martinique et de la Réunion — `CIRC-27059`
+- Impôt sur le revenu - Crédit d'impôt pour dépenses d'équipement de l'habitation principale en faveur des économies d'énergie et du développement durable. Equipements complémentaires éligibles en cas d'usage des eaux de pluie à l'intérieur des habitations. Commentaires de l'arrêté du 3/10/2008, JO du 18/10/2008 — `CIRC-27649`
+- Information jurisprudence - Décision rendue par la Cour administrative d'appel de Nantes - Arrêt n° 07NT02858 du 2 février 2009 — `CIRC-27661`
+- Instruction relative au titre d'habilitation des inspecteurs du travail dans les armées en service en Nouvelle-Calédonie — `CIRC-29065`
+- Référencement des méthodes officielles pour la détection et l'identification des stéroïdes, corticostéroïdes, β-agonistes, thyréostatiques et hormones de croissance — `CIRC-27063`
+- Résultats des élections des représentants du personnel à la commission administrative paritaire des contrôleurs sanitaires des services du ministère de l'agriculture — `CIRC-27647`
+- Résultats des élections des représentants du personnel à la commission administrative paritaire des techniciens des établissements publics de l'enseignement technique agricole — `CIRC-27646`
+- CIRCULAIRE N°DHOS/RH1/2009/164 du 17 juin 2009 relative à l'accueil des stagiaires dans le — `CIRC-27685`
+- Convention d'habilitation des établissements de crédit à distribuer des prêts bonifiés à la forêt pour la période 2009-2010 à la suite de la tempête Klaus du 24 janvier 2009 — `CIRC-27644`
+- Mise en oeuvre de la conditionnalité des aides 2009 — `CIRC-27060`
+- Mission des DRAAF en matière d'emploi - Fixation des objectifs nationaux d'actions prioritaires des services déconcentrés en matière d'emploi agricole, agroalimentaire, forestier et rural pour 2009 — `CIRC-27643`
+- Modification de la note de service DGAL/SDSPA n°2009-8085 du 12 mars 2009 (FCO - Conditions de mouvements des ruminants sur le territoire national, dans le cadre des échanges communautaires et avec la Suisse) — `CIRC-27674`
+- additif à la note de service DGER/SDEDC/N2009-2066 du 10 juin 2009 relative au troisième mouvement des personnels de direction d'EPLEFPA pour la rentrée scolaire 2009 — `CIRC-27641`
+- Circulaire IMIC0900070C du 18 juin 2009 relative au prix de l'intégration et de soutien à l'intégration — `CIRC-29176`
+- Circulaire relatif au concours d’admission à l’école militaire de la flotte, au titre du corps des officiers spécialisés de la marine en 2010 et sa préparation par correspondance — `CIRC-28960`
+- Fièvre catarrhale ovine - Procédures diagnostiques - Année 2009 — `CIRC-27640`
+- Fièvre catarrhale ovine - désinsectisation — `CIRC-27639`
+- Recensement des instituteurs ayants droit pour la répartition de la dotation spéciale instituteurs (DSI) 2009 — `CIRC-29127`
+- circulaire du 18 juin 2009 relative à la mise en œuvre des recommandations du Haut comité pour la transparence et l'information sur la sécurité nucléaire — `CIRC-30201`
+- relative à la sécurité des personnes hébergées dans des établissements médico-sociaux en cas de défaillance d’énergie — `CIRC-29372`

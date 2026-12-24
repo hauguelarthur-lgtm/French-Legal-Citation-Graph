@@ -1,0 +1,1978 @@
+# Circulaires — 2017 à 2026
+
+## 2017
+
+- Note technique du 26 décembre 2017 relative à la mise en œuvre du suivi des substances de l’état chimique des eaux de surface dans le biote dans le cadre de la directive cadre sur l’eau conformément à la directive 2013/39/UE du Parlement européen et du Conseil DU 12 AOÜT 2013 — `CIRC-42938`
+- CIRCULAIRE N° 2828/ARM/DCSEA/SD-RH/GDC/PM/RFR relative aux épreuves de sélection professionnelle des sous-officiers du service des essences des armées au titre de l’année 2018 — `CIRC-43001`
+- CIRCULAIRE N° DGOS/R1/2017/357 du 27 décembre 2017 relative à la deuxième délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2017 — `CIRC-42874`
+- Circulaire relative à la mise en oeuvre de la réforme du dispositif d'aide au fret prévu par l'article 71 de la loi n0 2017-256 du 28 février 2017 relative à l'égalité réelle outre-mer — `CIRC-42875`
+- INSTRUCTION N° 17006/ARM/SGA/DAJ relative à l’organisation du recrutement des sous-officiers commis greffiers de carrière du service de la justice militaire — `CIRC-43025`
+- INSTRUCTION N° 2023/ARM/EMM/ORT relative à l'organisation et au fonctionnement du centre d’expérimentations pratiques et de réception de l’aéronautique navale — `CIRC-43000`
+- Instruction du 27 décembre 2017 relative à l’entraînement en aéro-club des personnels relevant de la direction générale de l’aviation civile titulaires d’une licence aéronautique — `CIRC-42904`
+- Tarifs des droits sur les alcools, les boissons alcooliques et les boissons non alcooliques applicables au 1er janvier 2018 — `CIRC-42856`
+- CIRCULAIRE N° 2831/ARM/DCSEA/SDRH/BGC/PM/CHANCELLERIE relative à la procédure de notation des officiers, d’active et de la réserve opérationnelle du service des essences des armées pour l’année 2018 — `CIRC-43058`
+- CIRCULAIRE N° 2832/ARM/DCSEA/SDRH/BGC/SPM/CHANCELLERIE relative à la notation des sous-officiers et des engagés volontaires, d’active et de la réserve opérationnelle, du service des essences des armées pour l’année 2018 — `CIRC-43074`
+- CIRCULAIRE N° DGOS/R1/2017/355 du 28 décembre 2017 relative à la campagne tarifaire et budgétaire 2017 des établissements de santé — `CIRC-42892`
+- Convention de délégation de gestion relative à l'exécution des recettes non fiscales de l'Ecole nationale des Finances publiques — `CIRC-43210`
+- Convention de délégation de gestion relative à l’exécution des recettes non fiscales du service a compétence nationale Impôts Service — `CIRC-43211`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er janvier 2018 — `CIRC-42863`
+- INSTRUCTION N° DGOS/RH4/2017/354 du 28 décembre 2017 concernant la mise en œuvre du décret n°2017-1605 du 24 novembre 2017 relatif au travail temporaire des praticiens intérimaires dans les établissements publics de santé — `CIRC-42891`
+- Instruction n° 85219 du 28 décembre 2017 relative à la haute technicité des sous officiers de gendarmerie et à la prime afférente — `CIRC-42914`
+- circulaire du 28 décembre 2017 décision de délégation de signature du directeur interrégional des douanes et droits indirects à Metz — `CIRC-42861`
+- Accès au corps des professeurs agrégés par voie de liste d'aptitude — `CIRC-42883`
+- Accès aux corps des professeurs certifiés et des professeurs d'EPS par voie de liste d'aptitude — `CIRC-42886`
+- Avancement de grade des chargés d'enseignement d'EPS et des professeurs d'enseignement général de collège — `CIRC-42884`
+- Circulaire du 29 décembre 2017 relative à l'aide à la sécurité — `CIRC-42868`
+- Diplôme de compétence en langue — `CIRC-42877`
+- INSTRUCTION N° DGEFP/METH/2017/356 du 29 décembre 2017 relative à la notification et au pilotage des aides au poste 2018 dans les entreprises adaptées — `CIRC-43706`
+- INSTRUCTION N°DGCS/3A/DGOS/R4/2017/341 du 29 décembre 2017 relative à la mise en place d’une démarche de coopération renforcée entre établissements de santé médecine, chirurgie, obstétrique et établissements d’hébergement pour personnes âgées dépendantes dans le cadre de l’amélioration des parcours de santé des personnes âgées — `CIRC-42901`
+- Instruction modifiant l’instruction NOR INTK1607224J du 11 avril 2016 relative aux modalités de gestion des subventions pour travaux divers d’intérêt local accordées sur le programme 122 – action 01 « Aides exceptionnelles aux collectivités territoriales » — `CIRC-42872`
+- Intégration des adjoints d'enseignement et des chargés d'enseignement d'EPS dans certains corps enseignants du 2d degré — `CIRC-42885`
+- Modalités de gestion du suivi à mi-parcours des plans d'entreprise (PE) et de la demande de paiement de l'acompte mi -parcours pour les installations progressives pour les demandes d'aides à l'installation relevant de la programmation 2014-2020 et déposées à partir du 1er janvier 2015 — `CIRC-42887`
+
+## 2018
+
+- Convention de délégation de gestion relative à l'exécution des recettes non fiscales des services centraux de la direction générale des Finances publiques — `CIRC-43161`
+- Convention de délégation de gestion relative à l'exécution des recettes non fiscales du service de la documentation nationale du cadastre — `CIRC-43205`
+- Dispositions relatives aux aides couplées végétales à compter de la campagne 2015 — `CIRC-42907`
+- NOTE D'INFORMATION N° DGS/SP3/PP2/DSS/1C/DGOS/PF2/2018/1 du 2 janvier 2018 visant à préciser les structures autorisées à délivrer la spécialité NALSCUE® (naloxone) 0,9mg/0,1ml, solution pour pulvérisation nasale en récipient unidose ainsi que les modalités de facturation et de prise en charge de la spécialité, dans le cadre du dispositif post-ATU prévu à l'article L. 162-16-5-2 du code de la sécurité sociale — `CIRC-42881`
+- Registre de prévention des conflits d'intérêts — `CIRC-42876`
+- CIRCULAIRE N° 4118/ARM/RH-AT/EP/PRH/SOFF relative au recrutement au choix des sous-officiers d'origine rang parmi les caporaux-chefs et les brigadiers-chefs pour l'année 2018 — `CIRC-43021`
+- INSTRUCTION N° 13013/ARM/RH-AT/PRH/OFF relative au diplôme technique de l'enseignement militaire supérieur scientifique et technique de l'armée de terre — `CIRC-43055`
+- Mise en œuvre du Grand plan d'investissement — `CIRC-42879`
+- Prime à l'abattage (PAB) pour la campagne 2017 — `CIRC-42888`
+- CIRCULAIRE N° 39000/ARM/GEND/DPMGN/SDC/BFORM relative à la préparation physique opérationnelle et à la pratique du sport par les militaires de la gendarmerie nationale — `CIRC-42997`
+- Convention de délégation de gestion relative à l'exécution des recettes non fiscales de la direction des vérifications nationales et internationales — `CIRC-43251`
+- Lancement d'un appel à projets dans le cadre du réseau rural national — `CIRC-42906`
+- CIRCULAIRE N° 501019/ARM/RH-AT/EP/PRH/SOFF relative aux modalités de mise en oeuvre de la promotion fonctionnelle en 2019 — `CIRC-43032`
+- CIRCULAIRE N° 514700/ARM/CDEC/DEMS-TERRE relative aux modalités pratiques de la formation sanctionnée par le diplôme d'état-major pour le cycle 2017-2018 — `CIRC-43075`
+- CIRCULAIRE N° 514700/ARM/CDEC/DEMS-TERRE relative aux modalités pratiques de la formation sanctionnée par le diplôme d'état-major pour le cycle 2017-2018.(mis à jour de son erratum) — `CIRC-43786`
+- Circulaire du 5 janvier 2018 relative à la représentation des femmes et des hommes au sein des organismes consultatifs de la fonction publique de l’Etat — `CIRC-42890`
+- Convention de délégation de gestion relative à l'exécution des recettes non fiscales de la direction nationale des enquêtes fiscales — `CIRC-43253`
+- DÉPRÉCARISATION – Fixation du nombre de places offertes et de la date du début des épreuves orales du concours réservé pour l’accès au corps des ingénieurs de l’agriculture et de l'environnement réservé aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée — `CIRC-42905`
+- NOTE D’INFORMATION relative à la reprise de l’approvisionnement des vaccins contre l’hépatite B, ENGERIX B 20 microgrammes/1 ml® et HBVAXPRO 10 microgrammes® aux centres de vaccinations et aux centres gratuits d’information, de dépistage et de diagnostic des infections par les virus de l’immunodéficience humaine et des hépatites virales et des infections sexuellement transmissibles (CeGIDD) — `CIRC-43047`
+- Note d'information relative à la mise en œuvre pour 2018 de l'article 42 de la loi de finances pour 2014, dit dispositif de compensation péréquée (DCP) — `CIRC-42943`
+- Dépôt et instruction des candidatures à un poste dans les écoles européennes  rentrée scolaire 2018-2019 — `CIRC-42942`
+- INSTRUCTION N° 1750/ARM/EMAT/PS/BORG/POD relative à l'organisation du commandement dans l'armée de terre — `CIRC-43056`
+- INSTRUCTION N° DSS/SD2C/DGOS/PF1/2018/7 du 8 janvier 2018 relative aux informations que les établissements de santé doivent transmettre en cas d’accident entraînant un tiers responsable ou en cas d’accident du travail — `CIRC-42900`
+- NOTE D'INFORMATION N° DGOS/RH4/DGCS/4B/2018/6 du 8 janvier 2018 relative à la mise en œuvre du contrat dénommé PACTE modifié et de l’expérimentation du dispositif d’accompagnement des agents publics recrutés sur contrat à durée déterminée et suivant en alternance une préparation aux concours de catégorie A ou B de la fonction publique (« contrat PRAB ») — `CIRC-42894`
+- Note de service relative au mouvement des inspecteurs d'académie-inspecteurs pédagogiques régionaux - année scolaire 2018-2019 — `CIRC-42910`
+- Note de service relative à l'intégration directe dans le corps des inspecteurs d'académie-inspecteurs pédagogiques régionaux(IA-IPR) année scolaire 2018-2019 — `CIRC-42932`
+- Sections internationales américaines — `CIRC-42902`
+- CIRCULAIRE N° 4619/ARM/RH-AT/EP/PRH/SOFF relative à l'avancement en 2019 des sous-officiers de l'armée de terre — `CIRC-43060`
+- Concours externes supplémentaires de personnels enseignants du premier degré de l'enseignement public au titre des académies de Créteil et de Versailles - session 2018 — `CIRC-42922`
+- Convention de délégation de gestion pour la paye des agents du SARH et de la DINR entre le Service d'Appui aux Ressources Humaines (SARH) et la direction des impôts des non-résidents (DINR) — `CIRC-42897`
+- Convention de délégation relative à la gestion budgétaire de la DINR par le SARH (CSP CHORUS) entre le service d'Appui aux Ressources Humaines (SARH) et la direction des impôts des non-résidents (DINR) — `CIRC-42898`
+- Convention-cadre de délégation de gestion entre le service d'appui aux ressources humaines (SARH) et la direction des impôts des non-résidents (DINR) — `CIRC-42896`
+- INSTRUCTION N° DGCS/2A/2018/8 du 9 janvier 2018 relative à la mise en oeuvre des décrets n° 2016-1896 et n° 2016-1898 du 27 décembre 2016 portant diverses dispositions relatives aux mandataires judiciaires à la protection des majeurs — `CIRC-42951`
+- Modalités d'admission directe en deuxième ou troisième année des études médicales, odontologiques, pharmaceutiques ou de sage-femme — `CIRC-42912`
+- Note d'information relative aux plans de gestion de la sécurité sanitaire des eaux destinées à la consommation humaine — `CIRC-43090`
+- Circulaire du 10 janvier 2018 relative aux tarifs des droits sur les alcools, les boissons alcooliques et les boissons non alcooliques applicables pour l'année 2018 — `CIRC-42893`
+- INSTRUCTION N° 340122/ARM/RH-AT/PRH/OFF relative à l'attribution du diplôme d'état-major pour les officiers d'active — `CIRC-42998`
+- Instruction du gouvernement relative au lancement du programme « Action Cœur de ville » : identification des villes éligibles et premières orientations de mise en œuvre — `CIRC-42909`
+- Instruction relative à la mise en œuvre de la possibilité de majoration de l'indemnité de fonction des chefs de l'exécutif et présidents de l'assemblée délibérante des collectivités territoriales les plus importantes — `CIRC-42899`
+- Note de service relative aux opérations de mutation des inspecteurs de l'éducation nationale — `CIRC-42936`
+- CIRCULAIRE N° 17/ARM/DRH-AA/SDEF/BAF/DESC portant sur l’accession des militaires du rang engagés et des militaires musiciens de l’armée de l'air au certificat élémentaire - session 2018 — `CIRC-43261`
+- CIRCULAIRE N° 44/ARM/DCSEA/SD-RH/GDC/PM/GEST relative à l’admission au choix au stage de formation des sous-officiers du service des essences en 2018 — `CIRC-43002`
+- Circulaire n° DGEFP/SDPAE/MIP/MPP/2018/11 du 11 janvier 2018 relative aux parcours emploi compétences et au Fonds d'inclusion dans l'emploi en faveur des personnes les plus éloignées de l'emploi — `CIRC-42983`
+- Nombre de places à pouvoir à l’examen professionnel pour l’accès au corps des techniciens de formation et de recherche session 2017 (recrutement dans le premier grade/TFR de classe normale) — `CIRC-42908`
+- CIRCULAIRE N° 4718/ARM/RH-AT/PRH/SOFF relative à l'attribution de la prime de haute technicité aux sous-officiers de l'armée de terre au titre de l'année 2018 — `CIRC-43076`
+- Circulaire du 12 janvier 2018 relative à la simplification du droit et des procédures en vigueur — `CIRC-42917`
+- Délégations de gestion portant sur les documents « amendes » issus de l'application recouvrement des « amendes » AMD données par les comptables publics au responsable de l'établissement de services informatiques de Meyzieu — `CIRC-42911`
+- Instruction relative à la réduction des délais d'enregistrement des demandes d'asile aux guichets uniques — `CIRC-42919`
+- Note de service au détachement et à l'intégration dans le corps des personnels de direction pour l'année 2018 — `CIRC-42994`
+- CIRCULAIRE N° 276306/ARM/RH-AT/RH-FORM/BCF/SFIG/FGSO-E relative à la formation générale de premier niveau du personnel sous-officier du recrutement direct — `CIRC-43124`
+- Circulaire du 15 janvier 2018 relative au montant des plafonds de ressources, des correctifs pour charges familiales et des tranches de ressources pour l’admission à l’aide juridictionnelle à compter du 16 janvier 2018 — `CIRC-42958`
+- Circulaire du 15 janvier 2018 relative aux modalités de mise en œuvre de l’indemnité compensatrice de la hausse de la contribution sociale généralisée (CSG) instituée par le décret n° 2017-1889 du 30 décembre 2017 — `CIRC-42916`
+- INSTRUCTION N° 560/ARM/DGA/DO/SDAQ/GO relative aux missions et à l'organisation des unités de management de la direction des opérations — `CIRC-43052`
+- Modalités d’application du dispositif de labellisation et au conventionnement durable dans les domaines du spectacle vivant et des arts plastiques — `CIRC-42918`
+- Note de service relative au détachement dans le corps des inspecteurs de l'éducation nationale au titre de l'année 2018-2019 — `CIRC-42924`
+- CIRCULAIRE N° 169/ARM/EMA/CNSD/EIS/DGF relative à la formation instructeur sports de combat — `CIRC-43053`
+- CIRCULAIRE N° 522/ARM/SGA/DRH-MD relative à l’aide au parent exerçant un droit de visite et d’hébergement au profit de son ou ses enfants à la suite de la séparation du couple — `CIRC-43051`
+- CIRCULAIRE N° 522/ARM/SGA/DRH-MD relative à l’aide au parent exerçant un droit de visite et d’hébergement au profit de son ou ses enfants à la suite de la séparation du couple — `CIRC-43462`
+- Circulaire relative à la taxe affectée pour le développement des industries du bois — `CIRC-42921`
+- Compensations financières des transferts de compétences inscrites dans la loi de finances rectificative pour 2017 — `CIRC-42945`
+- Concours interne de recrutement d’élèves ingénieurs de l’agriculture et de l’environnement au titre de l’année 2018 — `CIRC-42930`
+- DÉPRÉCARISATION – Examen professionnalisé pour l’accès au 1er grade du corps des techniciens de formation et de recherche relevant du ministre chargé de l’agriculture réservé aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée — `CIRC-42929`
+- DÉPRÉCARISATION – Examen professionnalisé pour l’accès au corps des secrétaires administratifs relevant du ministre chargé de l’agriculture réservé aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée. Les lauréats seront affectés en administration centrale, dans les services déconcentrés du ministère de l'agriculture et de l’alimentation (MAA), dans les établissements d’enseignement technique et supérieur agricole et dans les établissements publics sous tutelle du MAA — `CIRC-42931`
+- Instruction relative aux compensations financières des transferts de compétences inscrites dans la loi de finances initiale pour 2018 — `CIRC-43150`
+- Note d'information relative aux compensations financières des transferts de compétences inscrites dans la loi de finances initiale pour 2018 — `CIRC-42944`
+- Recommandations relatives à l'organisation de la formation continue dans le domaine des premiers secours au titre de l'année 2018 — `CIRC-43061`
+- INSTRUCTION N° 497/ARM/DPMM/SRM/EQUIP relative au recrutement des élèves officiers pilotes de l'aéronautique navale — `CIRC-43142`
+- INSTRUCTION N° DGCS/SD2A/2018/16 du 19 janvier 2018 relative au développement du dispositif d’information et de soutien aux tuteurs familiaux — `CIRC-42950`
+- Instruction n° 207000 du 19 janvier 2018 relative aux mesures de sécurité à appliquer à l’instruction et à l’entraînement au tir — `CIRC-42957`
+- CIRCULAIRE N° 4019/ARM/RH-AT/EP/PRH/SOFF relative au recrutement des sous-officiers d'origine semi-directe en 2019 — `CIRC-43077`
+- INSTRUCTION N° DGCS/2018/18 du 22 janvier 2018 relative à l’application de la nomenclature des établissements et services sociaux et médico-sociaux accompagnant des personnes handicapées ou malades chroniques — `CIRC-42956`
+- INSTRUCTION N° 501062/ARM/DCSSA/RH/GRM/MITHA fixant pour les militaires infirmiers et techniciens des hôpitaux des armées le port de galons d'apparence de la hiérarchie militaire générale — `CIRC-43666`
+- Règlement du concours commun d'internat vétérinaire en clinique animale — `CIRC-42961`
+- CIRCULAIRE N° 512/ARM/BOG concernant l'avancement aux grades d'officier général en 2019 — `CIRC-43125`
+- INSTRUCTION N° 600/ARM/DCSSA/PC relative au soutien sanitaire des activités à risques dans les armées, directions et services — `CIRC-43139`
+- Mise en oeuvre de l'enseignement facultatif de langues et cultures de l'Antiquité — `CIRC-42946`
+- Note de service relative au détachement dans le corps des IA-IPR au titre de l'année 2018-2019 — `CIRC-42972`
+- INSTRUCTION N° 146/ARM/DCSEA/SDRH/BGC/PM/CHANC relative à l'attribution de la médaille d'outre-mer avec agrafe au personnel du service des essences des armées — `CIRC-43097`
+- Instruction du Gouvernement visant à donner une nouvelle impulsion à la résorption des campements illicites et des bidonvilles — `CIRC-42949`
+- NOTE D'INFORMATION N° DGOS/PF2/DSS/1C/2018/21 du 25 janvier 2018 relative à la prise en charge en sus des prestations d’hospitalisation, à titre dérogatoire et transitoire, de la spécialité ATENATIV 1000 UI, poudre et solvant pour solution injectable (Antithrombine III humaine) du laboratoire OCTAPHARMA dans un contexte de tensions d’approvisionnement de la spécialité équivalente — `CIRC-42947`
+- CIRCULAIRE N° 0-3169-2018/ARM/DPMM/FORM relative à l'admission en classes préparatoires à l'enseignement supérieur et en classes préparatoires aux grandes écoles du lycée naval de Brest pour l’année scolaire 2018-2019 — `CIRC-43188`
+- Circulaire du 26 janvier 2018 relative aux modalités d’évaluation et de notation des fonctionnaires des corps propres à l’administration pénitentiaire au titre de l’année 2017 — `CIRC-42959`
+- INSTRUCTION N° 161/ARM/DCSEA/DPS portant abrogation d'un texte — `CIRC-43073`
+- Mise en œuvre de la réglementation relative aux règles d'hygiène et de sécurité sur les chantiers forestiers et sylvicoles ; décret en Conseil d'État n° 2016-1678 du 5 décembre 2016, codifié aux articles R. 717-77 à R. 717-85 du code rural et de la pêche maritime, arrêté du 24 janvier 2017 modifiant l'arrêté du 31 mars 2011 relatif à la fiche de chantier prévue à l'article R. 717-78-1 du code rural et de la pêche maritime, arrêté du 24 janvier 2017 relatif aux travaux d'exploitation de chablis et d'abattage des arbres encroués pris en application de l'article R. 717-78-5 du code rural et de la pêche maritime — `CIRC-43037`
+- CIRCULAIRE N° 162/ARM/DCSEA/SDO/SDO4 relative à la définition et à la matérialisation des volumes des réservoirs fixes de stockage d’hydrocarbures des dépôts et établissements du service des essences des armées — `CIRC-43098`
+- CIRCULAIRE N° 169/ARM/DCSEA/SDRH/GDC/PM/CHANC relative aux conditions d’attribution du diplôme de qualification supérieure à des sous-officiers du service des essences des armées et à des sous-officiers de la spécialité « soutien pétrolier » du service des essences des armées au titre de l’année 2018 — `CIRC-43102`
+- Calendrier des sessions des examens conduisant à la délivrance du diplôme initial de langue française et du diplôme d'études en langue française en milieu scolaire pour l'année 2018 — `CIRC-42963`
+- Circulaire du 29 janvier 2018 relative à la mise en œuvre d'un plan d'action en faveur de la "filière Diesel" — `CIRC-43371`
+- Indice de référence applicable pour le calcul des indemnités de fonction des titulaires de mandats locaux en 2018 — `CIRC-42960`
+- Instruction relative à la transmission à la DGCL des budgets primitifs des grandes communes, des métropoles, des communautés urbaines, des grandes communautés d'agglomération et des établissements publics territoriaux (EPT) - exercice 2018 — `CIRC-42973`
+- Modification à la note de service MENH1721099N n° 2017-139 du 223 août 2017 relative à la mobilité des personnels de direction à la rentrée 2018 — `CIRC-42988`
+- Note d'information relative à la DGCL des états de notification fiscaux 1253 et 1259 - exercice 2018 — `CIRC-43062`
+- Note d'information relative à la transmission à la DGCL des budgets primitifs des régions, des départements, de la collectivité territoriale de Corse, de la métropole de Lyon et des collectivités territoriales unique de Martinique et de Guyane — `CIRC-42974`
+- Note technique du 29 janvier 2018 relative à la recherche de micropolluants dans les eaux brutes et dans les eaux usées traitées de stations de traitement des eaux usées et à leur réduction concernant les départements et régions d’outre-mer — `CIRC-43130`
+- Orientations et examens — `CIRC-42962`
+- Sections internationales portugaises — `CIRC-42964`
+- CIRCULAIRE N° 501144/ARM/RH-AT/EP/PRH/OFF relative à l'attribution du brevet technique d'études militaires générales en 2018 — `CIRC-43146`
+- INSTRUCTION N° 60/ARM/RH-AT/PRH/OFF relative aux conditions d'obtention du brevet technique d'études militaires générales — `CIRC-43099`
+- Aides animales pour la campagne 2017 — `CIRC-43036`
+- Circulaire du 31 janvier 2018 relative à la présentation et la mise en oeuvre des dispositions pénales prévues par la loi n°2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique — `CIRC-43109`
+- Conditions d'octroi des aides à l'installation. Valeur SMIC net annuel — `CIRC-42971`
+- INSTRUCTION N° 0-1097-2018/ARM/DPMM/PRH relative à la désignation des autorités de domaine de compétences et des experts métier — `CIRC-43143`
+- INSTRUCTION N° 395/ARM/DRH-AA/SDEF/BAF relative au cours spécial de l'école de l'air — `CIRC-43057`
+- Instruction relative à l’infocentre des établissements publics nationaux et des groupements d’intérêt public nationaux — `CIRC-42966`
+- Circulaire n° 6988 du 1er février 2018 relative à l'organisation, aux missions et à l'animation du réseau de référents "égalité professionnelle et diversité" (RED) de la gendarmerie nationale — `CIRC-43068`
+- Préparation des rapports annuels de performances de l'exercice 2017 — `CIRC-42965`
+- INSTRUCTION N° 12630/ARM/DCSCA/BGC/RES relative à la réserve opérationnelle des commissaires des armées — `CIRC-43123`
+- INSTRUCTION N° 500406/ARM/SGA/DCSID portant abrogation d'un texte — `CIRC-43138`
+- Lancement de la procédure budgétaire 2019 - réunions techniques — `CIRC-42975`
+- CIRCULAIRE N° 0-1136-2018/ARM/DPMM/SRM/OFF relative au recrutement au choix d’officiers spécialisés de la marine en 2019 — `CIRC-43228`
+- CIRCULAIRE N° 501619/ARM/DCSSA/RH/GRM/MITHA relative au passage des sous-officiers et officiers mariniers des armées sous le statut des militaires infirmiers et techniciens des hôpitaux des armées au titre de l’année 2018 — `CIRC-43183`
+- Calendrier de la session 2018 des baccalauréats général et technologique dans les académies de la Guadeloupe, de la Guyane, de la Martinique, de La Réunion et de Mayotte — `CIRC-43034`
+- INSTRUCTION N° 1200/ARM/EMAT/CAB relative à la conduite à tenir en cas d'événement aéronautique concernant les aéronefs exploités par l'armée de terre — `CIRC-43140`
+- INSTRUCTION N° 566/ARM/DGA/DO/UM\_TER relative aux missions et à l'organisation de l’unité de management « Opérations d’armement terrestres » de la direction des opérations — `CIRC-43122`
+- Note technique du 5 février 2018 relative à l’instruction des dossiers de déclaration au titre de la loi sur l’eau — `CIRC-43116`
+- CIRCULAIRE N° 2974/ARM/DGA/DRH/SDGS/OAC relative à la notation 2018 des officiers des corps de l’armement — `CIRC-43145`
+- CIRCULAIRE N° 501693/ARM/DCSSA/RH/PF2R relative à l’ouverture au titre de l’année 2018 d’un concours de sélection militaire en vue d’une admission en école de formation des infirmiers anesthésistes, cycle 2019-2021 — `CIRC-43169`
+- Circulaire du 6 février 2018 relative aux orientations de la politique de la ville pour 2018 — `CIRC-43083`
+- Circulaire du 6 février 2018 relative à la procédure de délivrance du titre unique de francisation et d’immatriculation des navires de commerce et de pêche — `CIRC-43082`
+- Concours EXTERNE et INTERNE de recrutement dans le corps des conseillers principaux d'éducation (CPE) (session 2018) — `CIRC-43038`
+- DÉPRÉCARISATION – session 2018 – Nombre de places offertes aux concours pour l’accès au corps des professeurs de lycée professionnel agricole (PLPA), des professeurs certifiés de l’enseignement agricole (PCEA réservés aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée — `CIRC-43045`
+- Nombre de places offertes aux concours externes et internes de recrutement dans le corps des professeurs certifiés de l’enseignement agricole (PCEA) et d'accès à la deuxième catégorie des emplois de professeur des établissements d'enseignement agricole privés (session 2018) — `CIRC-43040`
+- Nombre de places offertes aux concours externes et internes de recrutement dans le corps des professeurs de lycée professionnel agricole (PLPA) et d'accès à la quatrième catégorie des emplois de professeur des établissements d'enseignement agricole privés (session 2018) — `CIRC-43044`
+- Nombre de places offertes à l'examen professionnel d’accès au corps des secrétaires administratifs relevant du ministre chargé de l’agriculture — `CIRC-43042`
+- Nombre de places à pourvoir aux concours et à l'examen professionnel pour le recrutement dans le corps des techniciens supérieurs du ministère chargé de l'agriculture (recrutement dans le grade de technicien et dans le grade de technicien principal) — `CIRC-43039`
+- Note de service relative à l'accès par liste d'aptitude au corps des inspecteurs de l'éducation nationale — `CIRC-43035`
+- CIRCULAIRE N° 0-3706-2018/ARM/DPMM/2/COORD/NOTAV relative aux conditions et aux modalités pour le passage des épreuves de sélection professionnelle en 2018 — `CIRC-43147`
+- Concours externes et internes communs pour l’accès au corps des secrétaires administratifs (1er grade – SA de classe normale) – Session 2018 — `CIRC-43046`
+- NOTE D'INFORMATION N° DGS/PP2/DGOS/PF2/2018/27 du 8 février 2018 visant à rappeler aux pharmacies d’officine et aux établissements de santé leurs obligations prévues par le règlement délégué (UE) 2016/161 de la Commission du 2 octobre 2015 en fixant les modalités des dispositifs de sécurité, dans le cadre de la prévention de l’introduction dans la chaîne d’approvisionnement légale de médicaments falsifiés (sérialisation) — `CIRC-43096`
+- oncours externes et internes communs pour l’accès au corps des adjoints administratifs (2ème grade – adjoint administratif principal de 2ème classe) – Session 2018 — `CIRC-43043`
+- INSTRUCTION N° 568/ARM/DGA/DO/SDAQ relative aux missions et à l'organisation de l’unité de management avions de missions et de support de la direction des opérations — `CIRC-43218`
+- NOTE D'INFORMATION N°DGOS/PF2/DSS/1C/2018/29 du 9 février 2018 relative à la prise en charge en sus des prestations d’hospitalisation, à titre dérogatoire et transitoire, de la spécialité ANTITHROMBINA III BAXALTA 1000 UI, polvere e solvente per soluzione per infusione (Antithrombine III humaine) du laboratoire SHIRE France dans un contexte de tensions d’approvisionnement de la spécialité équivalente — `CIRC-43064`
+- Organisation des conférences immobilières 2018 — `CIRC-43048`
+- CIRCULAIRE N° 166/ARM/DRH-AA/SDEF/BAF/DESC relative aux épreuves de la sélection numéro 2 - session 2018 — `CIRC-43171`
+- CIRCULAIRE N° 883/ARM/EMAT/CAB/DISCIP relative à la mise en œuvre des procédures concernant les évènements graves dans l'armée de terre — `CIRC-43242`
+- Déploiement dans les préfectures de l'application iCatNat procédant à la dématérialisation de la procédure de reconnaissance de l'état de catastrophe naturelle — `CIRC-43067`
+- Mesures de « protection des troupeaux contre la prédation » mises en œuvre dans le cadre du règlement (UE) n°1305/2013 du Parlement et du Conseil du 17 décembre 2013 relatif au soutien au développement rural par le Fonds européen agricole pour le développement rural (Feader) en s'adossant sur les articles 20 « Service de base et rénovation des villages dans les zones rurales » (sous mesure 07.06) et 28 « mesure agroenvironnementale et climatique » (sous mesure 10.) — `CIRC-43071`
+- NOTE D’INFORMATION N° DGS/SP1/PP2/DGOS/PF2/DSS/1C/2018/34 du 12 février 2018 relative à la réorganisation de l’offre thérapeutique et des modalités de prise en charge des patientes, auparavant traitées dans certaines indications de gynécologie-obstétrique par la spécialité Cytotec®, du fait de son arrêt de commercialisation prévu le 1er mars 2018 — `CIRC-43087`
+- INSTRUCTION N° 3667/ARM/SGA/DRH-MD/SDPEP relative à l'avancement des officiers et à l'évaluation de leur potentiel — `CIRC-43445`
+- Instruction du Gouvernement du 13 février 2018 relative au déploiement du chèque énergie au niveau national en 2018 — `CIRC-43198`
+- CIRCULAIRE N° 502027/ARM/DCSSA/RH/GRM/MITHA relative à la sélection et à l’affectation des militaires infirmiers et techniciens des hôpitaux des armées à l’escadrille aérosanitaire 06560 « Étampes » — `CIRC-43223`
+- Capacité de stockage des effluents d’élevage — `CIRC-43293`
+- DÉPRÉCARISATION – Concours réservé pour l’accès au corps des ingénieurs d'études (statut formation recherche) relevant du ministre chargé de l’agriculture réservé aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée — `CIRC-43070`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/3B/5A/DGEFP/METH/2018/36 du 14 février 2018 relative aux modalités de mise en œuvre du dispositif d’emploi accompagné prévu par le décret n° 2016-1899 du 27 décembre 2016 modifié — `CIRC-43115`
+- INSTRUCTION N° 0-2767-2018/ARM/DPMM/PMS relative à l’indemnité spéciale de sécurité aérienne — `CIRC-43225`
+- INSTRUCTION N° 6/ARM/DPMM/1/E relative au suivi des carrières aéronautiques des pilotes de l'aéronautique navale — `CIRC-43226`
+- INSTRUCTION N° 7/ARM/DPMM/1/E relative au suivi des carrières aéronautiques du personnel navigant non pilote — `CIRC-43224`
+- INSTRUCTION N° 701/ARM/DCSSA/AA/NGA/GLB relative à l’organisation de la gestion logistique des biens « santé » du ministère des armées — `CIRC-43241`
+- INSTRUCTION N° 72/ARM/DRH-AA/SDEPRH-HP/BPECA relative aux règles d'attribution et de gestion de l'indemnité spéciale de sécurité aérienne — `CIRC-43258`
+- CIRCULAIRE N° 172/ARM/DRH-AA/SDEF/BAF/DESC relative à l’admission au cycle de formation des inspecteurs de sécurité de la défense en 2019 — `CIRC-43172`
+- Circulaire du 15 février 2018 relative au non versement de la rémunération au titre du premier jour de congé de maladie des agents publics civils et militaires — `CIRC-43069`
+- INSTRUCTION N° 1170/ARM/DRH-AA/SDEF/BAF relative à la progression professionnelle des instructeurs dans les unités écoles du personnel navigant de l’armée de l’air — `CIRC-43166`
+- CIRCULAIRE N° 1969/ARM/DRH-AA/SDGR/BGC relative au recrutement « rang » tardif sous-officier des militaires du rang engagés - session 2018 — `CIRC-43263`
+- Circulaire du 16 février 2018 relative à la déclaration d’intérêts des juges des tribunaux de commerce — `CIRC-43107`
+- Circulaire relative à l'habilitation des opérateurs du secteur du tabac dans la procédure d'homologation des prix — `CIRC-43081`
+- INSTRUCTION N° 2612/ARM/DRH-AA/SDGR/BGA relative à l’attribution de la qualification « titres de guerre » ouvrant droit à prime au personnel de l’armée de l’air — `CIRC-43381`
+- INSTRUCTION N° 812/ARM/RH-AT/PRH/LEG relative aux normes médicales d'aptitude applicables au personnel militaire de l'armée de terre — `CIRC-43165`
+- INSTRUCTION N° DGCS/3A/2018/44 du 16 février 2018 relative à la mise à jour du cahier des charges des plateformes d’accompagnement et de répit (PFR) et à la poursuite de leur déploiement dans le cadre du plan maladies neurodégénératives (PMND) 2014-2019 — `CIRC-43126`
+- Instruction relative à l'expérimentation territoriale d'un droit de dérogation reconnu au directeur général de l'agence régionale de santé — `CIRC-43204`
+- NOTE D'INFORMATION N° DGOS/RH4/PF5/2018/40 du 16 février 2018 relative à la mise en œuvre du compte personnel de formation dans la fonction publique hospitalière — `CIRC-43085`
+- Accès au grade de la hors-classe des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive, des psychologues de l'éducation nationale et des conseillers principaux d'éducation — `CIRC-43092`
+- Accès au grade de professeur agrégé hors-classe — `CIRC-43091`
+- Accès à l'échelon spécial du grade de classe exceptionnelle des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive, des psychologues de l'éducation nationale et des conseillers principaux d'éducation - année 2018 — `CIRC-43093`
+- Accès à l'échelon spécial du grade de classe exceptionnelle des professeurs des écoles année 2018 — `CIRC-43118`
+- Appel à projets « actions pour l’intégration des réfugiés » pour l'année 2018 — `CIRC-43084`
+- Avancement à la hors classe des professeurs des écoles au titre de l'année 2018 — `CIRC-43095`
+- CIRCULAIRE N° 185/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement d’élèves par concours sur titres pour une admission en classe de terminale à l’école d’enseignement technique de l’armée de l’air 722 de Saintes – concours 2018 — `CIRC-43189`
+- Circulaire d'application du décret n° 2017-854 du 9 mai 2017 modifiant le décret n° 84-431 du 6 juin 1984 fixant les dispositions statutaires communes applicables aux enseignants-chercheurs et portant statut particulier du corps des professeurs des universités et du corps des maîtres de conférences — `CIRC-43234`
+- Circulaire de transposition du protocole Parcours professionnel carrières et rémunérations (PPCR) et autres mesures statutaires relatives aux corps des chargés de recherche et des directeurs de recherche des établissements publics scientifiques et technologiques et de l'IFREMER — `CIRC-43232`
+- Diplôme national du brevet — `CIRC-43089`
+- INSTRUCTION N° DSS/1C/DGOS/PF2/2018/42 du 19 février 2018 relative à l’incitation à la prescription hospitalière de médicaments biologiques similaires, lorsqu’ils sont délivrés en ville — `CIRC-43152`
+- Instruction du Premier Ministre du 19 février 2018 relative à la mise en œuvre de la capacité nationale de renfort pour les interventions à bord des navires — `CIRC-43094`
+- Modalités de mises en oeuvre de l'enlèvement à la propriété, de l'enlèvement en suite d'importation et du travail à façon à l'aide de la téléprocédure EMCS-GAMMA — `CIRC-43086`
+- Organisation du baccalauréat général et technologique dans les centres ouverts à l'étranger - session 2018 — `CIRC-43088`
+- Transposition du PPCR et autres mesures statutaires relatives aux corps des CR et des DR des EPST et de l'IFREMER — `CIRC-43751`
+- Circulaire du 21 février 2018 concernant les préconisations relatives à la sélection des archives des tribunaux de commerce et des tribunaux de l’ordre judiciaire à compétence commerciale et notamment au registre du commerce et des sociétés — `CIRC-43722`
+- INSTRUCTION N° 0-3621-2018/ARM/DPMM/PRH relative à l’organisation de l’enseignement militaire supérieur du premier degré des administrateurs des affaires maritimes — `CIRC-43284`
+- INSTRUCTION N° 0-3694-2018/ARM/DPMM/PRH relative à l'organisation de l'enseignement militaire supérieur du deuxième degré des administrateurs des affaires maritimes — `CIRC-43285`
+- INSTRUCTION N° 0-3745-2018/ARM/DPMM/PRH relative à l'attribution du brevet de qualification militaire supérieure aux administrateurs des affaires maritimes — `CIRC-43283`
+- CIRCULAIRE N° 192/ARM/DRH-AA/SDGR/BGA/DGNAE relative à la détermination de la chaîne de notation 2018 du personnel militaire de l'armée de l'air (active et réserve) — `CIRC-43448`
+- Contributions indirectes - régime fiscal des boissons alcooliques et non alcooliques — `CIRC-43104`
+- INSTRUCTION N° 47/ARM/DRH-AA/SDGR/BGA relative aux principes généraux de la notation et de l’avancement du personnel militaire de l’armée de l’air — `CIRC-43144`
+- Instruction relative à la mise en œuvre de l'article L 1511-1 du code général des collectivités territoriales (CGCT) : rapport annuel sur les dépenses consacrées aux aides d'Etat en 2017 par les collectivités territoriales et leurs groupement — `CIRC-43148`
+- Baccalauréat, Série S — `CIRC-43111`
+- INSTRUCTION N° DGOS/PF4/DSS/1A/2018/46 du 23 février 2018 relative aux actes de biologie médicale et d’anatomopathologie hors nomenclatures éligibles au financement au titre de la mission d’intérêt général d’enseignement, de recherche, de rôle de référence et d’innovation G03, aux règles de facturation de ces actes et aux modalités de délégation — `CIRC-43106`
+- Instruction relative à la prise en charge des mineurs à leur retour de zone d'opérations de groupements terroristes (notamment la zone irako-syrienne) — `CIRC-43128`
+- CIRCULAIRE N° 500156/ARM/RH-AT/SDR/BC/EMS relative à l’organisation des concours d'admission au diplôme technique en 2019 — `CIRC-43185`
+- Education physique et sportive — `CIRC-43110`
+- Information du 26 février 2018 relative au niveau de connaissance de la langue française requis, à compter du 7 mars 2018, pour la délivrance d'une carte de résident ou d'une carte de résident portant la mention « résident de longue durée - UE » — `CIRC-43103`
+- CIRCULAIRE N° 219/ARM/DRH-AA/SDEF/BAF/DESC relative à l’accès à la spécialisation de conducteur de travaux de l’infrastructure de l’air par la formation – session 2018 – plan 2020 — `CIRC-43245`
+- CIRCULAIRE N° 502743/ARM/DCSSA/RH/PF2R relative à l’ouverture, au titre de l’année 2018, d’un concours de sélection militaire en vue d’une admission en école de formation des infirmiers de bloc opératoire diplômés d’État, cycle 2019-2021 — `CIRC-43227`
+- Concours et examen professionnel de recrutement d'inspecteurs et d'inspecteurs-élèves de santé publique vétérinaire — `CIRC-43119`
+- Concours pour l’accès au corps des inspecteurs de santé publique vétérinaire réservé aux agents contractuels remplissant les conditions fixées par la loi n°2012-347 du 12 mars 2012 modifiée — `CIRC-43121`
+- Diplôme national du brevet — `CIRC-43159`
+- Directives nationales du portail ORSEC — `CIRC-43105`
+- INSTRUCTION N° 1410/ARM/RH-AT/EP/PEMS/JC relative à l'allocation de l'indemnité spéciale de risque aéronautique — `CIRC-43281`
+- NOTE D'INFORMATION N°SG/PMND/DGCS/3A/CNSA/2018/48 du 27 février 2018 relative à la réalisation d'une enquête d'activité auprès des établissements et services accueillant des personnes atteintes de maladies neuro-dégénératives (mesures 89 et 96 du PMND) — `CIRC-43254`
+- Oeuvres et thèmes de référence pour les épreuves de l'enseignement artistique pour l'année scolaire 2018-2019 et la session 2019 — `CIRC-43133`
+- CIRCULAIRE N° 4518/ARM/RH-AT/EP/PRH/SOFF relative à l'admission dans le corps des sous-officiers de carrière de l'armée de terre en 2018 — `CIRC-43186`
+- CIRCULAIRE N° 504372/ARM/RH-AT/EP/PRH/LEG relative aux circuits de notation et de fusionnement du personnel militaire d'active et de réserve de l'armée de terre pour le cycle « 2017 - 2018 » — `CIRC-43170`
+- DÉPRÉCARISATION – Examen professionnalisé pour l’accès au corps des secrétaires administratifs relevant du ministre chargé de l’agriculture réservé aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée — `CIRC-43120`
+- INSTRUCTION GÉNÉRALE N° 2106/ARM/SGA/SPAC relative au périmètre du soutien général du service parisien de soutien de l'administration centrale et aux attributions des directeurs de site — `CIRC-43178`
+- INSTRUCTION N° 7000/ARM/DRH-AA/SDGR/BGA/DGNAE/DNA/NOFF relative à l’avancement des sous-officiers de l’armée de l’air — `CIRC-43303`
+- NOTE D'INFORMATION N° DGCS/3A/2018/60 du 2 mars 2018 relative à la diffusion des modèles type de conventions entre la résidence autonomie et un établissement d’hébergement pour personnes âgées dépendantes (EHPAD), un établissement de santé, un service de soins infirmiers à domicile (SSIAD) ou un service polyvalent d’aide et de soins à domicile (SPASAD) visant à favoriser l’accueil de personnes âgées dépendantes dans la résidence autonomie — `CIRC-43174`
+- INSTRUCTION N° 60/ARM/RH-AT/PRH/OFF relative aux conditions d'obtention du brevet technique d'études militaires générales — `CIRC-43179`
+- Instruction du Premier ministre du 5 mars 2018 relative à l’engagement et au financement des mesures de protection ou de lutte contre les pollutions marines (financement POLMAR de crise) — `CIRC-43155`
+- NOTE D’INFORMATION N° DGCS/SD1B/2018/56 du 5 mars 2018 relative à l’instruction du 10 juin 2016 relative à la domiciliation des personnes sans domicile stable — `CIRC-43202`
+- note d'information relative à la fin de la pénurie en vaccin monovalent adulte contre l’hépatite B et à la levée de l’ensemble des mesures de gestion — `CIRC-43136`
+- Circulaire du 6 mars 2018 relative à la médaille nationale de reconnaissance aux victimes du terrorisme — `CIRC-43221`
+- CIRCULAIRE N° 2098/ARM/SGA/SPAC relative à la détermination de l'avantage en nature résultant de l'utilisation à des fins privées d'un véhicule du ministère des armées — `CIRC-43164`
+- CIRCULAIRE N° 991/ARM/DCSCA/SDFIL/ORF\_ RHL fixant les modalités de gestion du fonds d'entraide interarmées des opérations extérieures — `CIRC-43141`
+- Circulaire du 7 mars 2018 relative à la campagne budgétaire 2018 des établissements et services concourant à la mission de protection judiciaire de la jeunesse — `CIRC-43219`
+- Dotation de soutien à l'investissement public local - exercice 2018 — `CIRC-43355`
+- Note d'information du 7 mars 2018 Instruction relative au rapport sur l'application par les collectivités territoriales du droit de l'Union européenne relatif aux aides publiques octroyées aux entreprises chargées de la gestion d'un service d'intérêt économique général (SIEG) — `CIRC-43154`
+- Instruction relative à l'exécution des marchés publics écrits et non écrits par carte d'achat dans le cadre des services de l’État — `CIRC-43187`
+- NOTE D'INFORMATION N° DGOS/PF2/DSS/1C/2018/63 du 8 mars 2018 relative à la prise en charge en sus des prestations d’hospitalisation, à titre dérogatoire et transitoire, de la spécialité PROLASTIN®-C 1g/20 mL poudre et solvant pour solution injectable (alpha-1 antitrypsine humaine) importée par le laboratoire LFB BIOMEDICAMENTS dans un contexte de tensions d’approvisionnement de la spécialité équivalente — `CIRC-43135`
+- NOTE D'INFORMATION N° DGOS/PF2/DSS/1C/2018/64 du 8 mars 2018 relative à la prise en charge en sus des prestations d’hospitalisation, à titre dérogatoire et transitoire, de la spécialité ANTITHROMBINE III BAXALTA, 500 UI/10 mL poudre et solvant pour solution pour perfusion (Antithrombine III humaine) du laboratoire SHIRE France dans un contexte de tensions d’approvisionnement de la spécialité équivalente — `CIRC-43134`
+- Circulaire du 9 mars 2018 relative à la lutte contre les violences sexuelles et sexistes dans la fonction publique — `CIRC-43173`
+- NOTE D'INFORMATION N° DGOS/PF1/2018/70 du 9 mars 2018 relative à l'organisation des revues de projets d'investissement 2018 bénéficiant d'un accompagnement financier de l'échelon national — `CIRC-43157`
+- NOTE D'INFORMATION N° DGOS/RH3/DGCS/4B/2018/67 du 9 mars 2018 relative à la protection de la santé des femmes enceintes exerçant dans les établissements publics sanitaires, sociaux ou médico-sociaux — `CIRC-43209`
+- Opérations prioritaires pour la répartition de la dotation d'équipement des territoires ruraux (DETR) en 2018 — `CIRC-43149`
+- Remboursement d’une fraction de la taxe intérieure de consommation sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs : Taux de remboursement pour le premier semestre 2018 — `CIRC-43200`
+- Remboursement d’une fraction de la taxe intérieure de consommation sur le gazole utilisé par les transporteurs routiers de marchandises — `CIRC-43199`
+- CIRCULAIRE N° 501032/ARM/SGA/DCSID/STG/SDPRH/BGPM/SGCI relative à l’organisation et au déroulement du concours sur titres ouvert en 2018 pour le recrutement dans le corps des ingénieurs militaires d’infrastructure de la défense au titre de l’article 5. du décret n° 2010-1239 du 20 octobre 2010 portant statut particulier du corps des ingénieurs militaires d’infrastructure de défense — `CIRC-43181`
+- CIRCULAIRE N° 501034/ARM/SGA/DCSID/STG/SDPRH/BGPM/SGCI relative à l’organisation et au déroulement du concours sur titres ouvert en 2018 pour le recrutement dans le corps des ingénieurs militaires d’infrastructure de la défense au titre de l’article 6.2. du décret n° 2010-1239 du 20 octobre 2010 portant statut particulier du corps des ingénieurs militaires d’infrastructure de la défense — `CIRC-43182`
+- INSTRUCTION N° 7538/ARM/SGA/DAF/SDQEFI relative au processus ministériel de préparation, de conduite et de suivi des projets d'externalisation ou de régie rationalisée optimisée — `CIRC-43255`
+- INSTRUCTION N° DGOS/R1/2018/71 du 12 mars 2018 relative aux coefficients applicables aux tarifs des établissements de santé mentionnés au d de l’article L. 162-22-6 du code de la sécurité sociale — `CIRC-43156`
+- Liste annuelle des agents de direction agréés et en fonction au 1er janvier 2018 dans les organismes nationaux, les caisses de mutualité sociale agricole, les associations régionales des organismes de mutualité sociale agricole, autres associations et groupements d'intérêt économique — `CIRC-43163`
+- Modificatif à la note de service MENH178994N n°2017-133 du 23 août 2017 relative à l'affectation des personnels de direction en Nouvelle-Calédonie, en Polynésie française, à Wallis et Futuna, à Saint-Pierre et Miquelon et à Mayotte à la rentrée 2018 — `CIRC-43162`
+- CIRCULAIRE N° 506522/ARM/RH-AT/RH-FORM/BCF/SCF/RES relative à la formation initiale à l'encadrement du personnel de la réserve opérationnelle de l'armée de terre — `CIRC-43343`
+- INSTRUCTION N° SG/DSSIS/DGOS/DGCS/CNAM/2018/72 du 13 mars 2018 relative à l’accompagnement en région de la généralisation du dossier médical partagé (DMP) — `CIRC-43291`
+- Instruction interministérielle portant simplification réglementaire de l'organisation des épreuves sportives et clarification des conditions d'indemnisation des services d'ordre — `CIRC-43160`
+- CIRCULAIRE N° 503407/ARM/DCSSA/CH-RH relative aux travaux d'avancement pour 2018 du personnel de la réserve opérationnelle du service de santé des armées — `CIRC-43942`
+- INSTRUCTION N° 160/ARM/CEMM relative aux rapports sur le moral du personnel militaire et civil de la marine — `CIRC-43326`
+- INSTRUCTION N° 430/ARM/EMM/ORT portant abrogation d’un texte — `CIRC-43327`
+- Remboursement d’une fraction de la TICPE sur le gazole utilisé par les exploitants de transport public en commun de voyageurs, au titre de l’article 265 octies du code des douanes — `CIRC-43215`
+- Remboursement d’une fraction de la TICPE sur le gazole utilisé par les véhicules routiers de 7,5 tonnes et plus destinés au transport de marchandises,au titre de l’article 265 septies du code des douanes — `CIRC-43214`
+- Accès aux fonctions d'agent comptable d'établissement public à caractère scientifique , culturel et professionnel (EPCSCP), à compter du 1er juillet 2018 — `CIRC-43235`
+- Instruction du Gouvernement du 15 mars 2018 relative à la médiation du préfet concernant la répartition des responsabilités et des charges financières concernant les ouvrages d’art de rétablissement des voies, prévue à l’article L.2123-10 du code général de la propriété des personnes publiques — `CIRC-43265`
+- CIRCULAIRE N° 503474/ARM/DCSSA/RH/PF2R relative à l’ouverture au titre de l’année 2018 d’un concours de sélection militaire pour l’accès au cursus de formation au diplôme de cadre de santé, cycle 2019-2020 — `CIRC-43345`
+- CIRCULAIRE N° 503475/ARM/DCSSA/RH/PF2R relative à l’enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées, cycle 2018-2019 — `CIRC-43184`
+- Mise en œuvre des articles 13 et 29 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 — `CIRC-43175`
+- Note du 16 mars 2018 relative à l’organisation des départs en congés bonifiés pour 2019 (saison « été ») et le premier trimestre 2020 (saison « hiver ») — `CIRC-43315`
+- Certification Création dans le secteur disciplinaire Langues et cultures de l'Antiquité — `CIRC-43249`
+- INSTRUCTION N° 12/ARM/CEMM/CAB/CHAN relative à la médaille de la protection militaire du territoire — `CIRC-43468`
+- INSTRUCTION N° DSS/2A/2C/3A/2018/77 du 19 mars 2018 relative à l’évolution des pensions d’invalidité, de l’allocation supplémentaire d’invalidité, des anciennes allocations du minimum vieillesse, de la majoration pour aide constante d’une tierce personne, des rentes d’incapacité permanente, de la prestation complémentaire pour recours à tierce personne et du capital décès au titre de l’année 2018 — `CIRC-43207`
+- MENH1801956N Note relative aux opérations de mutation postes à profil 2018-2019.pdf — `CIRC-43176`
+- Modalités de recrutement en classes préparatoires Adaptation technicien supérieur (ATS Bio/ ATS paysage) pour la rentrée scolaire 2018 — `CIRC-43191`
+- NOTE D'INFORMATION N° DGOS/R4/2018/78 du 19 mars 2018 relative à la mise en œuvre d’une enquête nationale pour l’observatoire national des centres spécialisés de l’obésité (oNCSO) pour renseigner les années 2016 et 2017 — `CIRC-43236`
+- NOTE D’INFORMATION N° DGOS/R2/DSS/1A/2018/80 du 19 mars 2018 relative à la mise en œuvre de l’article 80 de la LFSS pour 2017 — `CIRC-43290`
+- Note de service relative à la titularisation au 1er septembre 2018 des personnels de direction recrutés au 1er septembre 2017 — `CIRC-43180`
+- Régimes particuliers : Régime de la destination particulière — `CIRC-43168`
+- CIRCULAIRE N° 270099/ARM/RH-AT/COM FORM/BCF/SFIG/FGSO-E relative à la formation générale de premier niveau du personnel sous-officier du recrutement semi-direct — `CIRC-43282`
+- Circulaire du 20 mars 2018 relative à l'application du III de l’article 11 de la loi du 11 octobre 2013 relative à la transparence de la vie publique — `CIRC-43203`
+- Fixation du nombre de places offertes au concours interne de recrutement d’élèves ingénieurs de l’agriculture et de l’environnement au titre de l’année 2018 — `CIRC-43192`
+- Note de gestion du 20 mars 2018 relative à la mise en œuvre du nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) des agents d'autres ministères en position normale d'activité aux MTES/MCT — `CIRC-44236`
+- CIRCULAIRE N° 485/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement d'élèves par concours sur titres pour une admission à l'école d'enseignement technique de l'armée de l'air 722 de Saintes - formation au certificat d'aptitude professionnelle aéronautique, option systèmes - concours 2018 — `CIRC-43287`
+- Circulaire du 21 mars 2018 relative à la politique pénale — `CIRC-43222`
+- Instruction relative aux modalités de gestion des non-conformités dans les eaux destinées à la consommation humaine prévues par notes d’information pour l’année 2018 — `CIRC-43308`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/SD2B/2018/81 du 22 mars 2018 relative à la revalorisation au 1er avril 2018 des prestations familiales servies en métropole — `CIRC-43190`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/SD2B/2018/82 du 22 mars 2018 relative à la revalorisation au 1er avril 2018 des prestations familiales servies en Guadeloupe, en Guyane, en Martinique, à la Réunion, à Saint-Barthélemy, à Saint-Martin et à Mayotte — `CIRC-43194`
+- INSTRUCTION N° 25881/ARM/DCSSA/RH/PF2R relative à l'enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées — `CIRC-43286`
+- INSTRUCTION N° 631/ARM/SEA/DCSEA fixant l’organisation et les attributions de la direction de l’exploitation et de la logistique pétrolières interarmées — `CIRC-43257`
+- Mise en œuvre des aides de minimis appliquées au secteur agricole et forestier — `CIRC-43193`
+- NOTE D’INFORMATION N° DSS/1A/DGOS/R1/2018/83 du 22 mars 2018 relative à la réforme du circuit de facturation des soins et médicaments dispensés aux personnes écrouées — `CIRC-43394`
+- Circulaire du 23 mars 2018 relative à la Taxe affectée pour le développement des industries de l’habillement — `CIRC-43195`
+- Circulaire du 23 mars 2018 relative à l’expérimentation du télétravail au sein des services parisiens de l'Administration centrale du ministère de la justice (hors délégations interrégionales du Secrétariat général) — `CIRC-43220`
+- Circulaire sur la perception, à l'importation, de la taxe affectée sur les papiers, cartons et celluloses — `CIRC-43196`
+- INSTRUCTION N° 495/ARM/DRH-AA/SDEF/BAF/DESC relative aux concours d’admission externes à l’école de l’air sur épreuves et sur titres — `CIRC-43304`
+- INSTRUCTION N° DS/DSB3/2018/88 du 23 mars 2018 relative aux modalités de mise en œuvre des appels à projets dédiés aux investissements nationaux en matière d’équipements sportifs en 2018, conformément au décret n°99-1060 du 16 décembre 1999 relatif aux subventions de l’Etat pour des projets d’investissement — `CIRC-43233`
+- INSTRUCTION N° DS/DSB3/2018/88 du 23 mars 2018 relative aux modalités de mise en œuvre des appels à projets dédiés aux investissements nationaux en matière d’équipements sportifs en 2018, conformément au décret n°99-1060 du 16 décembre 1999 relatif aux subventions de l’Etat pour des projets d’investissement — `CIRC-43431`
+- Information relative à l’application de la loi n° 2018-187 du 20 mars 2018 permettant une bonne application du régime d’asile européen — `CIRC-43201`
+- Procédure et conditions d'habilitation des dispensateurs de formation aux actions de formation professionnelle continue pour l'obtention du certificat de compétence "protection des animaux dans le cadre de leur mise à mort" — `CIRC-43216`
+- Régime fiscal du gaz de pétrole liquéfié (GPL) — `CIRC-43267`
+- Droit de séjour applicable aux ressortissants britanniques — `CIRC-44592`
+- INSTRUCTION N° 10000/ARM/DGRIS/SPRI relative au fonctionnement de la direction générale des relations internationales et de la stratégie du ministère des armées — `CIRC-43446`
+- Note d'information relative aux informations fiscales utiles à la préparation des budgets primitifs locaux pour 2018 — `CIRC-43213`
+- Personnels enseignants du premier degré détachés dans le corps des psychologues de l'éducation nationale spécialité "éducation, développement et apprentissages" suite de la mise en place du corps des psychologues de l'éducation nationale au titre de la rentrée scolaire 2018 — `CIRC-43554`
+- Représentation équilibrée des femmes et des hommes pour la composition des listes de candidats aux élections professionnelles des organismes consultatifs de la fonction publique territoriale (Comités techniques, commissions administratives paritaires et commissions consultatives paritaires) — `CIRC-43212`
+- Épreuve d'évaluation des compétences expérimentales - Baccalauréat, série STL - session 2018 — `CIRC-43217`
+- CIRCULAIRE N° 501341/ARM/SGA/DCSID/STG/SDPRH/BGPM/SCHANC relative aux circuits de notation pour le cycle 2017 - 2018 et au fusionnement pour le tableau d'avancement 2018 des officiers du corps des ingénieurs militaires d’infrastructure de la défense d’active et de la réserve opérationnelle, et des aspirants — `CIRC-43259`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er avril 2018 — `CIRC-43208`
+- Note technique du 27 mars 2018 pour la mise en oeuvre des nouvelles dispositions issues du décret n°2017-1653 relatif à la signalisation maritime du 30 novembre 2017 — `CIRC-43268`
+- Instruction relative à l'accompagnement des candidats en situation de handicap ou présentant un trouble de santé invalidant dans le cadre de la procédure Parcoursup — `CIRC-43246`
+- Instruction relative à l'actualisation du statut commun des groupements d'intérêt public (GIP) — `CIRC-43295`
+- Examens professionnels pour l’avancement aux grades de secrétaire administratif de classe supérieure et de secrétaire administratif de classe exceptionnelle relevant du ministre chargé de l’agriculture — `CIRC-43238`
+- Accès à la classe exceptionnelle des professeurs agrégés, des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive, des conseillers principaux d'éducation, des psychologues de l'éducation nationale et des professeurs des écoles, à compter de l'année 2018 : modification — `CIRC-43248`
+- CIRCULAIRE N° 4989/ARM/DRH-AA/SDGR/BGA/DGA relative à l'admission à l'état de sous-officier de carrière de l'armée de l'air au titre de l'année 2018 — `CIRC-43305`
+- Concours général des lycées — `CIRC-43252`
+- Note technique du 30 mars 2018 portant sur les objectifs 2018 en termes de contrôle de la sécurité des navires — `CIRC-43269`
+- Circulaire du 3 avril 2018 présentant les dispositions des articles 15-4 du code de procédure pénale et 55 bis du code des douanes issus de la loi du 28 février 2017 relative à la sécurité publique, et de leurs dispositions réglementaires d'application, permettant aux agents des services d'enquête de s'identifier sous un numéro — `CIRC-43317`
+- INSTRUCTION N° 0-9557-2018/ARM/DPMM/FORM relative aux conditions et modalités de rémunération des agents civils et militaires affectés dans une unité de la marine participant à titre accessoire à des activités de formation et de recrutement au sein de la marine, de ses écoles et centres de formation — `CIRC-43661`
+- INSTRUCTION N° 125/ARM/DGA/SMQ/SDSE/SRO relative aux attributions du directeur de site de la direction générale de l’armement et du représentant local du délégué général pour l’armement — `CIRC-43447`
+- INSTRUCTION N° DSS/1B/CNAM/2018/91 du 3 avril 2018 relative à la mise en œuvre du contrat collectif pour les soins visuels — `CIRC-43397`
+- Instruction relative au contrôle sélectif au sein des organismes publics nationaux visés aux 4° à 6° de l'article 1 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique — `CIRC-43230`
+- Mouvements de mutation des agents du corps d'encadrement et d'application de la police nationale — `CIRC-43237`
+- NOTE D'INFORMATION N° DGS/VSS1/2018/85 du 03 avril 2018 relative à la surveillance du moustique Aedes albopictus en France métropolitaine en 2018 dans les départements classés au niveau albopictus 0, réalisée dans le cadre de la mise en oeuvre de l’instruction N° DGS/RI1/2015/125 du 16 avril 2015 et à la prévention et à la préparation de la réponse au risque de dissémination d’arboviroses dans les départements classés au titre des 1° et 2° de l’article 1er de la loi n° 64-1246 du 16 décembre 1964 — `CIRC-43264`
+- Note d'information relative aux modalités d'exercice de la compétence relative à la gestion des milieux aquatiques et à la prévention des inondations par les collectivités territoriales et leurs groupements — `CIRC-43229`
+- Note d'information relative au contrôle sanitaire et à la gestion des risques sanitaires liés à la présence du radon dans les eaux destinées à la consommation humaine — `CIRC-43296`
+- Note d'information relative aux taxes locales sur la consommation finale d’électricité — `CIRC-43262`
+- Note du 4 avril 2018 relative à l'attribution d'un prêt aux agents pour leurs enfants qui décohabitent pour suivre des études — `CIRC-43266`
+- Préparation des volets "performance" des projets annuels de performance (PAP) du PLF 2019 et élaboration des documents de politique transversale (DPT) — `CIRC-43231`
+- INSTRUCTION N° DGOS/R4/DGS/SP2/2018/94 du 5 avril 2018 relative à la compétence territoriale et au fonctionnement des comités de coordination de la lutte contre les infections sexuellement transmissibles et le virus de l’immunodéficience humaine (COREVIH) — `CIRC-43300`
+- NOTE D’INFORMATION relative à la gestion des risques sanitaires en cas de dépassement des limites de qualité pour le bore et le sélénium dans les eaux destinées à la consommation humaine — `CIRC-43368`
+- CIRCULAIRE N° 9406/ARM/SGA/DRH-MD relative à l’aide au séjour des familles des ressortissants de l’action sociale du ministère des armées blessés et hospitalisés — `CIRC-43280`
+- Délégations de gestion portant sur les actes de gestion et d'ordonnancement secondaire des dépenses et des recettes effectués par le centre de services partagés du service d'appui aux ressources humaines (SARH) dans le cadre du projet de mutualisation des fonctions supports budgétaires des DISI — `CIRC-43312`
+- Délégations de gestion portant sur les actes de gestion et d'ordonnancement secondaire des dépenses et des recettes effectués par le centre de services partagés du service d'appui aux ressources humaines dans le cadre de la mutualisation des fonctions supports budgétaires des DISI — `CIRC-43313`
+- Délégations de gestion portant sur les tâches de gestion et de saisie effectuées au sein de la DISI Paris-Champagne dans le cadre de la mutualisation des fonctions supports budgétaires des DISI — `CIRC-43310`
+- Délégations de gestion portant sur les tâches de gestion et de saisie effectuées au sein de la DISI Paris-Champagne dans le cadre du projet de mutualisation des fonctions supports budgétaires des DISI — `CIRC-43309`
+- Note d'information relative à la répartition de la dotation politique de la ville pour l'exercice 2018 — `CIRC-43270`
+- CIRCULAIRE N° 504735/ARM/DCSSA/CH-RH relative à l’admission à l’état de militaire de carrière des militaires infirmiers et techniciens des hôpitaux des armées soumis aux lois et règlements applicables aux sous-officiers servant en vertu d’un contrat pour l’année 2018 — `CIRC-43346`
+- Circulaire du 9 avril 2018 relative au traitement judiciaire des infractions commises en lien avec l'opération d'évacuation de la ZAD de Notre-Dame-des-Landes — `CIRC-43318`
+- Expérimentation d'un droit de dérogation reconnu au préfet — `CIRC-43250`
+- INSTRUCTION N° 9208/ARM/DCSSA/SDRH/PORH relative à l’entraînement physique militaire et sportif du service de santé des armées — `CIRC-43659`
+- INSTRUCTION N°DSS/SD1/1B/2018/100 relative aux modalités de mise en œuvre des protocoles de coopération entre ophtalmologiste et orthoptiste pour la réalisation du bilan visuel à distance — `CIRC-43372`
+- INSTRUCTION N° 10702/ARM/SGA/DRH-MD relative au recrutement dans la réserve opérationnelle — `CIRC-43377`
+- Circulaire du 11 avril 2018 relative à la présentation du répertoire des données à caractère personnel collectées dans le cadre des procédures judiciaires, dit Répertoire des Expertises (REDEX) — `CIRC-43316`
+- Instruction relative aux modalités de gestion des subventions pour travaux divers d'intérêt local accordées sur le programme 122 - action 01 "Aides exceptionnelles aux collectivités territoriales" — `CIRC-43586`
+- Organisation des Trophées de l'agro-écologie 2018-2019 au niveau régional — `CIRC-43292`
+- Produits locaux – surendettement des particuliers — `CIRC-43294`
+- CIRCULAIRE N° SG/2018/106 du 13 avril 2018 relative au cadre d’expérimentation pour les innovations organisationnelles prévu par l’article 51 de la LFSS pour 2018 — `CIRC-43337`
+- INSTRUCTION N° DGS/SDVSS/EA/MICOM/2018/103 du 13 avril 2018 relative à l'action des ARS en cas d'épisodes de pollution de l'air ambiant — `CIRC-43341`
+- Instruction du gouvernement relative au programme « Action Coeur de ville » : annonce des villes bénéficiaires et étapes d’élaboration des conventions-cadres pluriannuelles — `CIRC-43273`
+- Note d'information relative à la compensation des pertes de ressources de redevance des mines constatées en 2017 — `CIRC-43289`
+- CIRCULAIRE N° 505318/ARM/DCSSA/CH-RH relative à la notation 2018 des militaires de l’armée active du service de santé des armées — `CIRC-43674`
+- CIRCULAIRE N° 505320/ARM/DCSSA/CH-RH relative aux travaux d'avancement pour 2019 du personnel de l'armée active du service de santé des armées — `CIRC-43662`
+- Circulaire du 17 avril 2018 relative à la fiscalité applicable aux tabacs manufacturés — `CIRC-43275`
+- Calendrier des épreuves de l'examen du brevet de technicien - Session 2018 — `CIRC-43277`
+- Conseiller pédagogique pour les iles Wallis-et-Futuna — `CIRC-43278`
+- Programme de littérature en classe terminale de la série littéraire pour l'année scolaire 2018-2019 — `CIRC-43276`
+- INSTRUCTION N° 22/ARM/EMM/CMI/SEC relative à la correspondance officielle au sein de la marine — `CIRC-43795`
+- INSTRUCTION N° 596/ARM/DCSCA/SD\_REJ/BREG relative aux attributions, à l'organisation et au fonctionnement des organismes extérieurs du service du commissariat des armées — `CIRC-43301`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/2A/2018/107 du 20 avril 2018 fixant les montants de l’abattement mentionné à l’article L. 861-2 du code de la sécurité sociale pour les allocations versées au titre des moins d’avril 2018 à mars 2019 — `CIRC-43307`
+- Instruction du 23 avril 2018 portant sur l’organisation, les missions et le fonctionnement du commissariat aux transports et aux travaux publics et de bâtiment — `CIRC-44019`
+- Note d'information relative à la répartition du produit des amendes relatives à la circulation routière : exercice 2017 — `CIRC-43360`
+- Psychologues de l'éducation nationale stagiaires : modalités d'évaluation du stage et de titularisation — `CIRC-43369`
+- CIRCULAIRE N° 501880/ARM/RH-AT/EP/PRH/OFF relative aux places offertes pour les concours de l’enseignement militaire supérieur du second degré en 2018 — `CIRC-43349`
+- CIRCULAIRE N° 818/ARM/DCSEA/SD-RH/GDC/PM/RFR relative à l’enseignement militaire supérieur de deuxième degré - admission au cycle de formation 2018-2020 du brevet technique pour les officiers logisticiens des essences — `CIRC-43347`
+- Circulaire relative à la mise en oeuvre du contrôle interne budgétaire dans les ministères pour 2018 — `CIRC-43297`
+- aménagement d'épreuves d'examens pour les candidats en situation de handicap — `CIRC-43306`
+- Enseignement de la grammaire et du vocabulaire : un enjeu majeur pour la maîtrise de la langue française — `CIRC-43767`
+- Enseignement du calcul : un enjeu majeur pour la maîtrise des principaux éléments de mathématiques à l'école primaire — `CIRC-43768`
+- INSTRUCTION N° DGOS/R4/2018/109 du 25 avril 2018 relative à l’enquête FLASH à destination des agences régionales de santé (ARS) sur les permanences d’accès aux soins (PASS) — `CIRC-43322`
+- La résolution de problèmes à l'école élémentaire — `CIRC-43769`
+- Lecture : construire le parcours d'un lecteur autonome — `CIRC-43766`
+- CIRCULAIRE N° 853/ARM/DCSEA/SD-RH/GDC/PM/GEST relative au recrutement semi-direct des sous-officiers de la spécialité « soutien pétrolier » du service des essences des armées en 2019 — `CIRC-43348`
+- Circulaire fixant les droits et taxes applicables aux produits énergétiques à compter du 1er mai 2018 — `CIRC-43311`
+- Note de service relative à la mutation des personnels enseignants des premier et second degrés détenant la certification "français langue seconde" rentrée 2018 — `CIRC-43299`
+- Réduction du nombre de taxes à faible rendement dans le cadre de conférences de sécurisation et de conférences fiscales 2018 — `CIRC-43319`
+- CIRCULAIRE N° 728/ARM/EMM/EMO-M/DMOA relative à la liste des navires de guerre en essais et en service dans la marine nationale - Édition 2018 — `CIRC-43663`
+- Définition des thèmes culturels et socio-économiques des classes de BTSA pour les sessions 2019 et 2020 — `CIRC-43324`
+- Circulaire du 2 mai 2018 relative à la présentation des dispositions de l’article L.114-16 du code de la sécurité sociale modifié par la loi n°2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour l’année 2017 — `CIRC-43402`
+- Conférences de sécurisation — `CIRC-43321`
+- Examen professionnel pour l'avancement au grade d’ingénieur de recherche hors classe relevant du ministre chargé de l’agriculture — `CIRC-43323`
+- Examen professionnel pour l’avancement au grade de technicien de formation et de recherche de classe exceptionnelle (session 2018) — `CIRC-43330`
+- Examen professionnel pour l’avancement au grade de technicien de formation et de recherche de classe supérieure (session 2018) — `CIRC-43329`
+- INSTRUCTION N° 2824/ARM/CAB/C1 relative aux services rendus par le ministère des armées au profit de tiers à l’occasion des salons professionnels en France et à l’étranger — `CIRC-43378`
+- Note technique du 02 mai 2018 relative à l’exercice de la mission de contrôle des services publics d’assainissement non collectif-SPANC — `CIRC-43356`
+- 10 mai 2018 : journée nationale des mémoires de la traite, de l'esclavage et de leurs abolitions ; 23 mai 2018 journée nationale en hommage aux victimes de l'esclavage — `CIRC-43335`
+- CIRCULAIRE N° DGOS/R1/2018/113 du 4 mai 2018 relative à la première délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2018 — `CIRC-43339`
+- CIRCULAIRE N° DGOS/R1/2018/114 du 4 mai 2018 relative à la campagne tarifaire et budgétaire 2018 des établissements de santé — `CIRC-43338`
+- INSTRUCTION GÉNÉRALE N° 201/ARM/CGA sur l’exécution des missions de contrôle — `CIRC-43379`
+- Instruction interministérielle relative à la structure et au fonctionnement du réseau national des laboratoires « BIOTOX  PIRATOX » — `CIRC-43600`
+- Accès à la hors-classe des maîtres contractuels ou agréés à titre définitif des établissements d'enseignement privés sous contrat relevant de l'échelle de rémunération des professeurs des écoles - année 2018-2019 — `CIRC-44076`
+- CIRCULAIRE N° 506952/ARM/DCSSA/OSE/HR relative aux tarifs des prestations du service de santé des armées — `CIRC-43660`
+- CIRCULAIRE N° 922/ARM/DCSEA/SDRH/BGC/PM/CHANC relative au travail d'avancement de grade et à l'attribution des échelons exceptionnels pour l'année 2019 des officiers d'active du service des essences des armées — `CIRC-43382`
+- Dispositions applicables aux enseignants-chercheurs en cas de grève et d'absence de service fait — `CIRC-43748`
+- CIRCULAIRE N° 986/ARM/DCSEA/SDRH/GDC/PM/GEST relative à l’attribution au titre de l’année 2019 de l’échelon exceptionnel des majors du corps des sous-officiers du service des essences des armées — `CIRC-43383`
+- MOUVEMENT : Mise à disposition de la Nouvelle-Calédonie des personnels enseignants du second degré, d'éducation et psychologues de l'éducation nationale - rentrée scolaire de février 2019 — `CIRC-43434`
+- MOUVEMENT : affectation à Wallis-et-Futuna des personnels enseignants du second degré, d'éducation et psychologues de l'éducation nationale - rentrée scolaire février 2019 — `CIRC-43433`
+- CIRCULAIRE N° SG/2018/117 du 11 mai 2018 relative aux modalités de mise en oeuvre du fonds d'intervention régional en 2018 — `CIRC-43456`
+- Circulaire du 11 mai 2018 relative à la mise en œuvre des dispositions de l’article L3512-14 du code de la santé publique — `CIRC-43340`
+- INSTRUCTION PARTICULIÈRE N° 941/ARM/DCSEA/DPS relative à l’organisation de la comptabilité analytique du service des essences des armées — `CIRC-43670`
+- INSTRUCTION relative à l'exercice du contrôle préventif par le contrôle général des armées — `CIRC-43380`
+- Indemnités Compensatoires de Handicaps Naturels (ICHN) - Campagne 2018 — `CIRC-43725`
+- Instruction du Gouvernement du 14 mai 2018 relative aux orientations en matière d’attributions de logements sociaux situés dans les quartiers prioritaires de la politique de la ville — `CIRC-43432`
+- Circulaire du 15 mai 2018 relative au temps partiel pour raison thérapeutique dans la fonction publique — `CIRC-43366`
+- Circulaire du 15 mai 2018 relative à la mobilisation des départements ministériels et des établissements qui leurs sont rattachés en faveur de l'expertise technique internationale — `CIRC-43362`
+- INSTRUCTION N°DGCS/SD5C/DSS/SD1A/CNSA/DESMS/2018/121 du 15 mai 2018 relative aux orientations de l’exercice 2018 pour la campagne budgétaire des établissements et services médico-sociaux accueillant des personnes handicapées et des personnes âgées — `CIRC-43367`
+- Instruction N° DJEPVA/SD1B/2018/075 du 15 mai 2018 relative au fonds pour le développement de la vie associative (FDVA) et à l'utilisation de ses crédits déconcentrés — `CIRC-43699`
+- Instruction ministérielle relative à l'indemnisation des services d'ordre — `CIRC-43357`
+- Modalités de mise en œuvre d'un auto-diagnostic énergie-gaz à effet de serre (GES) pour les aides aux investissements liés à la performance énergétique dans le cadre du Plan de compétitivité et d'adaptation des exploitations agricoles (PCAE) — `CIRC-43364`
+- Circulaire du 17 mai 2018 relative à la mise en œuvre du dispositif expérimental d’accompagnement des agents publics recrutés sur contrat à durée déterminée et suivant en alternance une préparation au concours de catégorie A ou B de la fonction publique de l’Etat, dénommé « contrat PrAB » — `CIRC-43363`
+- INSTRUCTION N° DGEFP/SDPAE/2018/124 du 17 mai 2018 relative à la mise en oeuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et de la Garantie jeunes — `CIRC-43888`
+- CIRCULAIRE N° 1110/ARM/DRH-AA/SDGR/BGR/DCFE/CH relative à l'avancement des officiers et des sous-officiers de réserve, tableau de l'année 2018 — `CIRC-43797`
+- CIRCULAIRE N° 1969/ARM/DRH-AA/SDGR/BGC relative au recrutement « rang » tardif sous-officier des militaires du rang engagés - session 2018 — `CIRC-43798`
+- Dotation forfaitaire des communes pour l'exercice 2018 — `CIRC-43370`
+- INSTRUCTION N° 18-01463/ARM/CGA relative à l'exercice des attributions particulières exercées par le pôle travail du groupe des inspections spécialisées du contrôle général des armées pour certaines procédures administratives prévues par la quatrième partie du code du travail — `CIRC-43791`
+- INSTRUCTION N° 500681/ARM/SGA/DCSID/STG/SDPSI/BRMRI/SREG relative à l’organisation et au fonctionnement de la direction centrale du service d’infrastructure de la défense — `CIRC-43644`
+- INSTRUCTION N° 5200/ARM/GEND/DPMGN/SDC/BFORM relative à l'enseignement supérieur du deuxième degré — `CIRC-43467`
+- Instruction relative à la dotation de solidarité rurale pour l'exercice 2018 — `CIRC-43385`
+- Instruction relative à la dotation de solidarité urbaine et de cohésion sociale (DSU) pour l'exercice 2018 — `CIRC-43390`
+- Mise en oeuvre de la journée de solidarité — `CIRC-43780`
+- Note d'information relative à la notification des attributions individuelles de dotation globale de fonctionnement et à la communication des données de calcul — `CIRC-43391`
+- instruction conjointe relative à l'aide pour la compensation partielle des surcoûts de valorisation de la filière bois en Guyane au titre des activités de gestion, d'exploitation forestière et de première transformation du bois — `CIRC-43375`
+- Circulaire du 22 mai 2018 relative à l’application du décret n°2016-1056 du 3 août 2016 modifié portant création des comités locaux d’aide aux victimes et des espaces d'information et d'accompagnement des victimes d'actes de terrorisme — `CIRC-43727`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/SD1/SD5C/DGS/DSS/DB/2018/127 du 22 mai 2018 relative à la campagne budgétaire pour l'année 2018 des établissements et services médicosociaux accueillant des personnes confrontées à des difficultés spécifiques : appartements de coordination thérapeutique (ACT), Lits halte soins santé (LHSS), centres d'accueil et d'accompagnement à la réduction des risques pour les usagers de drogues (CAARUD), centres de soins, d'accompagnement et de prévention en addictologie (CSAPA), lits d'accueil médicalisé(LAM), et « Un chez soi d’abord » — `CIRC-43565`
+- INSTRUCTION INTERMINISTERIELLE N° DGS/VSS2/DGOS/DGCS/DGT/DGSCGC/2018/110 du 22 mai 2018 relative au Plan National Canicule 2017 reconduit en 2018 — `CIRC-43455`
+- INSTRUCTION N° DGCS/3C/CNSA/2018/126 du 22 mai 2018 relative au financement des Centres Régionaux d'Etudes, d'Actions et d'Informations (CREAI) en faveur des personnes en situation de vulnérabilité en 2018 — `CIRC-43675`
+- Instruction relative à la dotation d'intercommunalité — `CIRC-43389`
+- Instruction relative à la dotation d'intercommunalité — `CIRC-43564`
+- Instruction relative à la dotation de compensation des EPCI de la dotation globale de fonctionnement pour l'exercice 2018 — `CIRC-43384`
+- Instruction relative à la répartition de la dotation nationale de péréquation (DNP) pour l'exercice 2018 — `CIRC-43386`
+- Note d'information relative à la dotation d'aménagement des communes et circonscriptions territoriales d'outre-mer pour l'exercice 2018 — `CIRC-43388`
+- Bourses de lycée — `CIRC-43374`
+- INSTRUCTION N° DGCS/SD5/SD1/2018/130 du 23 mai 2018 relative à la campagne budgétaire du secteur "Accueil, hébergement et insertion" pour 2018 — `CIRC-43419`
+- INSTRUCTION N° DGOS/R2/2018/128 du 23 mai 2018 relative à l’anticipation et la prévention des tensions dans les structures de médecine d’urgence — `CIRC-43400`
+- Cadre juridique de l'action extérieure des collectivités territoriales et de son contrôle — `CIRC-43376`
+- INSTRUCTION N° 3629/ARM/DRH-AA/EFPN/MOSIM relative à la progression professionnelle des sous-officiers « moniteur simulateur de vol » de l'armée de l'air — `CIRC-43800`
+- Accès des professeurs de chaires supérieures au grade de professeur agrégé de classe exceptionnelle en 2017 — `CIRC-43457`
+- CIRCULAIRE N° 829/ARM/EMM/ASC relative à la collection individuelle d’habillement de sous-marinier — `CIRC-43809`
+- INSTRUCTION N° 40/ARM/DPMM/2/COORD/NOTAV relative à l’attribution du diplôme de qualification supérieure — `CIRC-43672`
+- Note d'information relative à la dotation globale de fonctionnement (DGF) des départements de métropole, des départements d'outre-mer et des collectivités d'outre-mer pour l'exercice 2018 — `CIRC-43387`
+- INSTRUCTION RELATIVE À LA RÉGIONALISATION DE LA TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES — `CIRC-43437`
+- Note d'information relative à la répartition du fonds national de péréquation des ressources intercommunales et communales (FPIC) pour l'exercice 2018 à destination de la métropole et des départements d'outre-mer, à l'exception de Mayotte — `CIRC-43399`
+- NOTE D’INFORMATION N° DGS/PP2/DGOS/PF2/2018/134 du 31 mai 2018 relative à l’actualisation de la hiérarchisation des indications des immunoglobulines humaines polyvalentes — `CIRC-43740`
+- Circulaire relative au remboursement d’une fraction de la TICPE sur les carburants utilisés par les exploitants de taxis au titre de l’article 265 sexies du code des douanes — `CIRC-43438`
+- INSTRUCTION N° DGOS/R4/DGCS/3A/2018/136 du 4 juin 2018 relative à l’articulation entre les SSIAD-SPASAD et les établissements d’HAD pour assurer la prise en charge continue du patient à son domicile — `CIRC-43651`
+- Instruction du 04 juin 2018 relative à la mise en œuvre du plan de relance de l’intermédiation locative dans le cadre du plan Logement d’abord — `CIRC-43646`
+- Examen professionnel pour l’accès au corps des attachés d’administration de l'État — `CIRC-43459`
+- Examens professionnels pour l’avancement aux grades de technicien principal et de chef technicien du ministère chargé de l’agriculture ouverts au titre de l'année 2018 — `CIRC-43460`
+- INSTRUCTION N° DGOS/R4/DGCS/3B/DGS/P4/2018/137 du 5 juin 2018 relative aux projets territoriaux de santé mentale — `CIRC-43485`
+- Note du 5 juin 2018 relative à la mesure judiciaire d’investigation éducative dans le cadre d’une procédure d’assistance éducative au bénéfice des mineurs de retour de zone d’opérations de groupements terroristes — `CIRC-43723`
+- CIRCULAIRE N° 819/ARM/DRH-AA/SDEF/BAF/DESC relative aux épreuves de la sélection promotionnelle des militaires du rang de la réserve opérationnelle pour l’accès au corps des sous-officiers de la réserve opérationnelle – Session 2018 — `CIRC-43985`
+- Circulaire relative aux conditions et modalités de mise en œuvre du télétravail au sein de l'administration centrale des MEN et MESRI — `CIRC-43777`
+- INSTRUCTION RELATIVE A LA MISE EN OEUVRE DU PRELEVEMENT A LA SOURCE PAR LES COLLECTIVITES TERRITORIALES, LEURS ETABLISSEMENTS PUBLICS ET LES ETABLISSEMENTS PUBLICS DE SANTE — `CIRC-43458`
+- CIRCULAIRE N° 103/ARM/RH-AT/CCM/MOB relative à la gestion de la mobilité du personnel militaire de l'armée de terre pour 2019 — `CIRC-43812`
+- CIRCULAIRE N° 516944/ARM/RH-AT/COM\_FORM/BCF/SCF/RES relative à la formation initiale des officiers de la réserve opérationnelle de l'armée de terre — `CIRC-44310`
+- Instruction relative au contenu et aux modalités d'organisation des mesures de compensation applicables aux ressortissants de l’Union européenne pour l'activité du surf — `CIRC-43806`
+- Note de gestion du 07 juin 2018 relative à la mise en œuvre à titre expérimental de l’indemnité kilométrique vélo à la direction générale de l’aviation civile, au bureau d’enquêtes et d’analyses pour la sécurité de l’aviation civile et à l’École nationale de l’aviation civile — `CIRC-43647`
+- Note d’information relative à la transmission à la DGCL des comptes administratifs des régions, des départements, de la métropole de Lyon, de la collectivité territoriale de Corse, des collectivités territoriales uniques de Martinique et de Guyane, des groupements de communes à fiscalité propre et des communes - exercice 2017 — `CIRC-43479`
+- Circulaire du 8 juin 2018 relative au suivi des mineurs à leur retour de zone d’opérations de groupements terroristes (notamment la zone irako-syrienne) – Instruction interministérielle du 23 février 2018 relative à la prise en charge des mineurs à leur retour de zone d’opérations de groupements terroristes révisant l’instruction du 23 mars 2017 — `CIRC-43726`
+- Concours réservé pour l’accès au corps des ingénieurs d'études (statut formation recherche) relevant du ministre chargé de l’agriculture réservé aux agents contractuels remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée — `CIRC-43637`
+- Contributions sur les boissons et préparations liquides pour boissons sucrées et édulcorées — `CIRC-43471`
+- INSTRUCTION N° 1129/ARM/DCSEA/SDRH/GDC/PM relative à l'attribution d'une prime réversible des compétences à fidéliser en faveur de certains militaires non officiers à solde mensuelle du service des essences des armées — `CIRC-43792`
+- INSTRUCTION N° 13001/ARM/RHAT/PRH/MDR relative aux modalités d'accès à l'échelon exceptionnel du grade de caporal-chef ou brigadier-chef — `CIRC-43794`
+- INSTRUCTION N° 511280/ARM/DCSSA/RH/PF2R relative à l’attribution de la qualité de spécialiste des hôpitaux militaires à titre étranger — `CIRC-43867`
+- INSTRUCTION N° DGCS/3B/CNSA/2018/184 du 8 juin 2018 relative à la répartition d'une partie de la contribution de la CNSA au financement des ARS pour le financement de l'expérimentation de projets d'habitat inclusif pour personnes handicapées — `CIRC-43822`
+- Contributions indirectes - Droit spécifique sur les eaux et les boissons non-alcoolisées - Surtaxe sur les eaux minérales — `CIRC-43475`
+- INSTRUCTION INTERMINISTERIELLE N° DGOS/RH1/DGESIP/A1-4/2018/142 du 11 juin 2018 relative aux modalités d’inscription dans les établissements de formations paramédicales non répertoriés dans la procédure nationale de préinscription Parcoursup — `CIRC-43833`
+- Note d'information relative au fonds de solidarité des communes de la région d'Ile-de-France (FSRIF) pour l'exercice 2018 — `CIRC-43575`
+- Rectificatif relatif à la vérification de l'engagement concernant le seuil maximal de revenu professionnel global de 3 SMIC — `CIRC-43638`
+- INSTRUCTION INTERMINISTERIELLE N° DGOS/PF1/DSS/1A/ DB/6BCS /DGIFP/CL2A/2018/ 144 du 12 juin 2018 relative à la mise en place du comité de pilotage (COPIL) du Grand Plan d’Investissement (GPI) dans le champ des investissements immobiliers hospitaliers — `CIRC-43807`
+- CIRCULAIRE N° 503806/ARM/RH-AT/SDR/BC/RDT relative aux concours des chefs de musique de 2e classe dans les armées en 2019, épreuves d’admissibilité et d’admission, modalités d’inscription, modalités et procédures d’intégration, programmes — `CIRC-43801`
+- INSTRUCTION N° 31417/ARM/DGA/DRH relative à la période d'ouverture des ingénieurs de l'armement — `CIRC-43882`
+- Renouvellement des jurys des concours d’accès aux instituts régionaux d’administration (IRA) Date limite de réponse : 15 août 2018 — `CIRC-43636`
+- CIRCULAIRE N° 311162/ARM/SGA/DRH-MD relative à la prime de service : problématique générale et règles de gestion pour les corps des fonctionnaires paramédicaux du ministère de la défense — `CIRC-43808`
+- INSTRUCTION N°DGOS/PF/2018/146 du 14 juin 2018 relative à l’accompagnement des établissements de santé pour la mise en œuvre du programme SIMPHONIE (simplification du parcours administratif hospitalier par la numérisation des informations échangées) — `CIRC-43728`
+- Relative aux modalités pratique d’enregistrement et de suivi des représentants en douane enregistrés — `CIRC-43531`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er juillet 2018 — `CIRC-43633`
+- INSTRUCTION N° 0-1641-2018/ARM/DPMM/PRH relative à l’attribution du brevet d’études militaires supérieures. Concours d’admission à l’école de guerre — `CIRC-43837`
+- INSTRUCTION N° DGOS/R1/2018/147 du 15 juin 2018 relative à la mise en œuvre de la campagne tarifaire régionale des établissements de santé financés sous OQN — `CIRC-43649`
+- Mise en place d'une mesure nationale d'aide à l'amélioration des peuplements forestiers (transformation) — `CIRC-43671`
+- Projet de loi de finances pour 2019 - Elaboration des documents de politique transversale — `CIRC-43616`
+- CIRCULAIRE N° 503659/ARM/RH-AT/SDR/BC/RSD relative à l'organisation des épreuves de sélection professionnelle en 2018 — `CIRC-43824`
+- Circulaire du 18 juin 2018 relative aux droits de port dans les ports maritimes : redevance sur les déchets d'exploitation des navires — `CIRC-43634`
+- Circulaire du 18 juin 2018 relative à l’organisation de l’élection annuelle 2018 des juges des tribunaux de commerce — `CIRC-43724`
+- Commémoration du Centenaire de la Première Guerre mondiale en 2018 — `CIRC-43668`
+- Convention de délégation de gestion relative au financement de projets de la direction générale des Finances publiques via le fonds de transformation ministériel du secrétariat général des ministères économiques et financiers — `CIRC-43630`
+- Education physique et sportive — `CIRC-43665`
+- Formation continue des enseignants — `CIRC-43667`
+- INSTRUCTION N° 12631/ARM/DCSCA/BGC/RES relative à la réserve citoyenne des commissaires des armées — `CIRC-43799`
+- INSTRUCTION N° 340122/ARM/RH-AT/EP/PRH/OFF relative à l'attribution du diplôme d'état-major pour les officiers d'active — `CIRC-43823`
+- INSTRUCTION N° DGOS/R4/2018/150 du 19 juin 2018 relative à l’appel à projet national pour l’identification de dispositifs de prise en charge globale du psycho traumatisme — `CIRC-43648`
+- INSTRUCTION N° DSS/SD1B/DGOS/PF3/CNAM/2018/151 du 19 juin 2018 relative à la mise en œuvre des contrats démographiques définis dans l’avenant n°1 à l’accord national destiné à organiser les rapports entre les centres de santé et les caisses d’assurance maladie signé le 23 mai 2017 et visant à améliorer la répartition des centres de santé médicaux et polyvalents sur le territoire — `CIRC-43773`
+- Transmission des articles budgétaires et fiscaux pour la préparation du PLF pour 2019 — `CIRC-43631`
+- CIRCULAIRE N° 1287/ARM/DCSEA/SDRH/BGC/PM/CHANC relative à l'avancement des sous-officiers d'active du service des essences des armées au titre de l'année 2019 — `CIRC-43811`
+- CIRCULAIRE N° 1288/ARM/DCSEA/SDRH/CELLULE\_RESERVES relative aux conditions d’ancienneté de grade pour l’avancement du personnel de la réserve opérationnelle du service des essences des armées pour l’année 2018 — `CIRC-43796`
+- CIRCULAIRE N° 13780/ARM/DGA/DRH/SDGS/OAC relative à l’avancement des officiers des corps de l’armement au titre de l’année 2019 (hors officiers généraux) — `CIRC-43895`
+- CIRCULAIRE N° 13787/ARM/DGA/DRH/SDGS/OAC relative aux notations 2018 des officiers de réserve des corps de l’armement — `CIRC-43916`
+- Circulaire relative à l’évolution du dispositif d’accompagnement des entreprises en difficulté — `CIRC-43697`
+- Circulaire du 21 juin 2018 relative à l’aide à l’installation des personnels de l’État (AIP) — `CIRC-43673`
+- Circulaire relative aux élections professionnelles de décembre 2018 — `CIRC-43747`
+- Instruction relative à la répartition du fonds de solidarité pour les départements de la région d’Ile-de-France (FSDRIF) pour l’exercice 2018 — `CIRC-43735`
+- Circulaire présentant les dispositions modifiées des articles 230-8 et 230-9 du code de procédure pénale relatifs aux fichiers d’antécédents judiciaires, résultant de la loi n°2018-493 du 20 juin 2018 relative à la protection des données personnelles et déclarées conformes à la Constitution par le Conseil constitutionnel dans sa décision n°2018-765 DC du 12 juin 2018 — `CIRC-43783`
+- INSTRUCTION N° 16821/ARM/SGA/DAF/RFC3 relative à la détermination de la valeur des biens meubles cédés gratuitement au titre du 8° de l'article L3212-2 du code général de la propriété des personnes publiques et n'ayant pas le statut de matériels de guerre et assimilés — `CIRC-43834`
+- INSTRUCTION N° 2900/ARM/DRH-AA/SDEF/BAF relative au recrutement et à l'instruction du personnel de la spécialisation radio de bord calibration — `CIRC-43913`
+- INSTRUCTION N° DGS/SP3/DSS/CNAM/2018/125 du 22 juin 2018 relative au dispositif de soutien par le fonds de lutte contre le tabac aux actions nationales prioritaires et aux programmes régionaux de réduction du tabagisme — `CIRC-43719`
+- INSTRUCTION N°DGS/SP1/DGOS/SDR4/DSS/SD2/DGCS/2018/143 du 8 juin 2018 relative à la mise en place du parcours de santé des migrants primo-arrivants — `CIRC-43755`
+- NOTE D'INFORMATION N° SG/2018/166 du 22 juin 2018 COMPLEMENTAIRE A LA CIRCULAIRE N° SG/2018/106 du 13 avril 2018 relative au cadre d’expérimentation pour les innovations organisationnelles prévu par l’article 51 de la LFSS pour 2018 - Fiche annexe « Modalités de mise en place et de fonctionnement de plateformes de dépôt et d’instruction des projets d’expérimentation » — `CIRC-43785`
+- CIRCULAIRE N° 1324/ARM/DCSEA/SD-RH/PM/RFR relative au recrutement sur titres des officiers logisticiens des essences en 2019 — `CIRC-43839`
+- CIRCULAIRE N° 1325/ARM/DCSEA/SD-RH/GDC/PM/RFR relative au concours sur titres pour le recrutement dans le corps des ingénieurs militaires des essences au grade d’ingénieur principal en 2019 — `CIRC-43838`
+- INSTRUCTION N° 1677/ARM/RH-AT/SDF relative au recrutement, à la scolarité et à l'administration des volontaires de l’armée de terre du centre d’enseignement technique de l’armée de terre — `CIRC-43835`
+- INSTRUCTION N° DGCS/3A/CNSA/2018/156 du 25 juin 2018 relative au financement d’actions de prévention destinées aux résidents des EHPAD par les conférences des financeurs de la prévention de la perte d’autonomie — `CIRC-43802`
+- Modalités d'attribution des bourses d'enseignement supérieur sur critères sociaux, des aides au mérite et des aides à la mobilité internationale pour l'année 2018-2019 — `CIRC-43754`
+- Note de service relative à l'admission à la retraite des personnels d'encadrement relevant de la sous-direction de la gestion des personnels d'encadrement, campagne 2019-2020 — `CIRC-43761`
+- Note de service relative à l'admission à la retraite des personnels relevant de la sous-direction de la gestion des carrières des personnels d'encadrement, campagne 2019-2020 — `CIRC-43762`
+- Circulaire relative aux exportations de matériels de guerre et matériels assimilés, aux importations de matériels de guerre, armes et munitions, aux transferts intracommunautaires de produits liés à la défense et au transit d'armes et de matériels de guerre — `CIRC-43692`
+- Circulaire relative aux importations, exportations, transferts intracommunautaires et aux transits d'armes à feu, munitions et leurs éléments — `CIRC-43691`
+- INSTRUCTION N° DGCS/DREES/DMSI/2018/157 du 27 juin 2018 relative à l’enregistrement des Maisons d’Accueil Hospitalières (MAH) dans le Fichier National des Établissements Sanitaires et Sociaux (FINESS) — `CIRC-43819`
+- Instruction ministérielle relative à l’organisation et à la coordination de la sûreté maritime et portuaire — `CIRC-43850`
+- INSTRUCTION N° 561/ARM/DGA/DO/SDAQ/GO relative aux missions et à l'organisation de l’unité de management avions de chasse et équipements de la direction des opérations — `CIRC-43892`
+- Circulaire relative aux biens et technologies à double usage — `CIRC-43849`
+- INSTRUCTION N° 777/ARM/EMAT/SCPP/B.PLANS relative au commandement de l'aviation légère de l'armée de terre — `CIRC-43836`
+- Note d'information relative aux élections des représentants du personnel aux comités techniques, aux commissions administratives paritaires et aux commissions consultatives paritaires des collectivités territoriales et de leurs établissements publics — `CIRC-43781`
+- Elections des représentants de parents d'élèves aux conseils des écoles et aux conseils d'administration des établissements publics locaux d'enseignement - Année scolaire 2018-2019 — `CIRC-43771`
+- Examens professionnalisés réservés aux agents non titulaires exerçant leurs fonctions sur le territoire des îles de Wallis et Futuna et remplissant les conditions fixées par la loi n° 2012-347 du 12 mars 2012 modifiée pour l’accès aux corps des techniciens supérieurs, des adjoints techniques et des adjoints administratifs relevant du ministre chargé de l’agriculture — `CIRC-43753`
+- Modalités des épreuves de spécialité de la série L ainsi que les modalités de l'épreuve facultative des séries L, ES et S du baccalauréat général : modification — `CIRC-43770`
+- Formation continue Priorités du plan national de formation en direction des cadres pédagogiques et administratifs du ministère de l'Education nationale — `CIRC-43744`
+- Note d'information du 3 juillet 2018 relative au fonds de péréquation des ressources perçues par les régions et la collectivité de Corse en 2018 — `CIRC-43757`
+- Taxe générale sur les activités polluantes — `CIRC-43741`
+- CIRCULAIRE N° 516143/ARM/RH-AT/FORM/MF/LM relative aux programmes d'enseignement des épreuves orales de mathématiques du concours littéraire sessions 2019 et 2020 et de langues anciennes des concours littéraire et sciences économiques et sociales session 2020 d’admission à l’école spéciale militaire de Saint-Cyr — `CIRC-43902`
+- Circulaire du 0 4 JUIL. 2018 Portant mise en oeuvre du décret n° 2017-1802 du 28 décembre 2017 relatif à l'acte de notoriété portant sur un immeuble situé en Corse, en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte ou à Saint-Martin — `CIRC-43784`
+- Formation Échanges et actions de formation à l'étranger pour les enseignants - année 2019-2020 — `CIRC-43745`
+- Note d'information du 4 juillet 2018 relative au fonds national de péréquation des droits de mutation à titre onéreux des départements au titre de l'exercice 2018 — `CIRC-43752`
+- lancement de l’enquête statistique annuelle portant sur la campagne 2017-2018 de ventes en France de plants forestiers — `CIRC-43829`
+- CIRCULAIRE N° 944/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement au choix de maîtres instructeurs session 2018 - plan 2019 — `CIRC-43940`
+- Circulaire n° 264 du 5 juillet 2018 relative à l'avancement des sous-officiers et militaires du rang de la réserve opérationnelle pour l'année 2018 — `CIRC-43910`
+- INSTRUCTION N° 201187/ARM/SGA/DRH-MD/FM/1 relative aux permissions, aux congés de fin de campagne, aux autorisations d'absence, aux quartiers libres des militaires et aux autorisations d’absence des militaires candidats à une élection politique — `CIRC-43881`
+- INSTRUCTION N° 597/ARM/EMA/PERF/PIL.STRAT relative à la normalisation fonctionnelle des infrastructures de restauration — `CIRC-43938`
+- CIRCULAIRE N° 4418/ARM/RH-AT/EP/PRH/SOFF relative au nombre de places ouvertes par domaines de spécialités aux épreuves de sélection professionnelle organisées en 2018 — `CIRC-43903`
+- INSTRUCTION N° 1221/ARM/RH-AT/PRH/OFF relative aux officiers sous contrat pilotes option avion de l'armée de terre — `CIRC-44326`
+- Note technique du 6 juillet 2018 relative aux modalités d’application de la procédure d'arrêt définitif des travaux miniers,du transfert des installations hydrauliques et hydrauliques de sécurité, et de la prévention et de la surveillance des risques miniers résiduels — `CIRC-43788`
+- Aides spécifiques à certains bacheliers — `CIRC-43775`
+- CIRCULAIRE N° 503678/ARM/RH-AT/SDR/BC/EMS relative à l’organisation et à la mise en œuvre des concours d’admission à l'enseignement militaire supérieur du deuxième degré dans l'armée de terre - concours 2019 — `CIRC-43884`
+- Circulaire du 9 juillet 2018 relative aux statuts d’emploi de la filière de direction — `CIRC-43853`
+- Circulaire relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l'État pour 2019 — `CIRC-43760`
+- Note de gestion du 9 juillet 2018 relative aux compléments de rémunération à compter de l’année 2018 pour les agents contractuels dits « Berkani » — `CIRC-43862`
+- Note de gestion du 9 juillet 2018 relative à la mise en œuvre du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) concernant les corps des officiers de port, officiers de port adjoints, architectes et urbanistes de l’État et les corps des infirmiers de catégorie A et B des administrations de l’État affectés aux MTES/MC — `CIRC-43864`
+- Note d’information relative aux compensations à verser en 2018 aux collectivités territoriales pour les exonérations relatives à la fiscalité locale décidées par l’État — `CIRC-43776`
+- INSTRUCTION N° 190/ARM/RH-AT/BPMF relative à la politique de la formation à vocation de recrutement dans les filières en tension — `CIRC-44327`
+- INSTRUCTION N° 20/ARM/DPMM/C.DPMM/LAMALGUE/BRM relative à l’organisation et à la conduite des périodes militaires d’initiation et de perfectionnement à la défense nationale de la marine nationale — `CIRC-43986`
+- INSTRUCTION N° SG/POLE SANTE-ARS/2018/168 du 10 juillet 2018 relative à la mise en place du comité stratégique pour la modernisation solidarités santé (COSMOSS) — `CIRC-43826`
+- NOTE D'INFORMATION N° DGOS/RH2/2018/169 du 10 juillet 2018 accompagnant le décret n° 2018-596 du 10 juillet 2018 relatif à l'établissement des listes nominatives des infirmiers et des pédicures-podologues salariés en vue de leur inscription au tableau de l'ordre et modifiant le décret n° 2016-746 du 2 juin 2016 relatif à l'établissement des listes nominatives des masseurs-kinésithérapeutes salariés en vue de leur inscription au tableau de l’Ordre — `CIRC-43778`
+- Note technique du 10 juillet 2018 fixant les modalités de gestion des aides sociales de l’enseignement secondaire dans les lycées professionnels maritimes sous tutelle du ministère de la transition écologique et solidaire au titre de l’année scolaire 2018-2019 — `CIRC-43840`
+- Candidature à une prime d'encadrement doctoral et de recherche PEDR Campagne 2018 — `CIRC-43831`
+- Circulaire du 11 juillet modifiant la circulaire du 23 mars 2018 relative à la taxe affectée pour le développement des industries des papiers, cartons et celluloses — `CIRC-43803`
+- Instruction n°2018-01 relative à l'appel à projet national pour l'identification du Centre national de ressources et de résilience — `CIRC-43782`
+- la présente instruction précise les critères d’éligibilité et les modalités de calcul des dotations des programmes mis en oeuvre au titre de la campagne 2018 dans le cadre des réserves (Corse et hexagone) de droits à paiement de base — `CIRC-43832`
+- Budgets 2019 et 2020 - conférences de répartition — `CIRC-43772`
+- Circulaire du 12 juillet 2018 relative à la mise en œuvre des allocations pour la diversité dans la fonction publique pour la campagne 2018 - 2019 — `CIRC-43804`
+- INSTRUCTION INTERMINISTERIELLE N°DGCS/5C/DGCL/DGFIP/170 du 12 juillet 2018 relative à l’état des prévisions de recettes et de dépenses (EPRD) des établissements et services sociaux et médico-sociaux publics gérés en M22 et à la mise à jour du plan comptable M22 au 1er janvier 2018 — `CIRC-43858`
+- Modalités de gestion des antériorités de captures et d’effort de pêche — `CIRC-43830`
+- Modalités de mise en oeuvre de l'article 11 de la LPFP dans l'élaboration des plafonds d'autorisation d'emplois au PLF 2019 — `CIRC-43774`
+- CIRCULAIRE N° 1518/ARM/DCSEA/SDO/SDO3/PTE relative au périmètre des délégations accordées à la direction du soutien logistique de la marine pour les matériels pétroliers — `CIRC-43893`
+- INSTRUCTION N° 19634/ARM/SGA/DRH-MD relative à l'organisation et au fonctionnement des maisons d’enfants favorisant un accueil avec responsabilité éducative du ministère des armées — `CIRC-43891`
+- INSTRUCTION N° 6000/ARM/DCSEA/SDO/SDO2 relative à l’exploitation (approvisionnement, stockage et distribution) des carburants par le service des essences des armées — `CIRC-43912`
+- NOTE D'INFORMATION N° DGOS/PF2/DSS/1C/2018/171 du 13 juillet 2018 relative à l’arrêt du soutien exceptionnel au financement de la spécialité Yondelis® (trabectédine) dans la prise en charge des patients atteints de sarcomes des tissus mous évolués — `CIRC-43817`
+- Note d'information relative à l'élaboration d'un bilan du dispositif relatif à la dispensation de l'activité physique adaptée prescrite par le médecin traitant à des patients atteints d'une "affection de longue durée" — `CIRC-43842`
+- CIRCULAIRE N° 16074/ARM/DGA/DRH/SDGS/OAC relative à l’attribution du brevet de qualification militaire supérieure aux ingénieurs des études et techniques de l'armement en 2018.(mis à jour de son erratum) — `CIRC-43931`
+- INSTRUCTION DGOS/R1/DSS/1A/2018/174 du 16 juillet 2018 relative aux priorités nationales de contrôles externes de la tarification à l’activité pour 2018 — `CIRC-43821`
+- INSTRUCTION N° 19819/ARM/SGA/DRH-MD/FM/2 relative à la participation aux frais de gardiennage des mobiliers dans le cadre des mutations avec changement de résidence outre-mer et à l'étranger des militaires — `CIRC-43934`
+- INSTRUCTION N° DGOS/RH4/DGCS/4B/2018/175 du 16 juillet 2018 relative aux orientations retenues pour 2019 en matière de développement des compétences des personnels des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière — `CIRC-43861`
+- Personnels enseignants, d'éducation, psychologues, d'encadrement et administratifs, sociaux, de santé et des bibliothèques. Concours, recrutements réservés et examens professionnels d'avancement de grade - session 2019 — `CIRC-43810`
+- Accueil de 15 000 collégiens de classe de troisième scolarisés dans les établissements des réseaux d'éducation prioritaire renforcée (REP +)en stage dans les administrations relevant de l'Etat et du secteur public hospitalier — `CIRC-43805`
+- INSTRUCTION N°DGCS/4B/2018/177 du 17 juillet 2018 relative à la mise en oeuvre d’une stratégie de promotion de la qualité de vie au travail dans les établissements médico-sociaux(EHPAD et établissements accueillant des personnes handicapées) — `CIRC-43854`
+- Instruction interministérielle n°201810028142 du 17 juillet 2018 relative à la publication du guide méthodologique relatif aux aménagements de peine et à la mise en liberté pour raison médicale — `CIRC-43943`
+- Note de gestion du 17 juillet 2018 relative à la procédure d'attribution des primes et indemnités de certains personnels contractuels du MTES et du MCT affectés en administration centrale ou en services déconcentrés à compter de 2018 — `CIRC-43866`
+- CIRCULAIRE N° 38984/ARM/DGA/DRH/SDGS/RS portant sur les modalités d’attribution d'une pension afférente au grade supérieur pour l’année 2019 — `CIRC-43941`
+- CIRCULAIRE N° 38987/ARM/DGA/DRH/SDGS/RS portant sur les modalités d’attribution du pécule modulable d’incitation au départ des militaires pour l’année 2019 — `CIRC-43896`
+- Instruction du gouvernement du 18 juillet 2018 relative à la mise en oeuvre du nouveau dispositif d’amélioration de la couverture en téléphonie mobile — `CIRC-43814`
+- Organisation de classes passerelles vers les sections de techniciens supérieurs — `CIRC-43816`
+- CIRCULAIRE N° 0-17824-2018/ARM/DPMM/DIR relative aux modalités d'attribution des leviers d'incitation d'aides aux départs pour l'année 2019 — `CIRC-43984`
+- Circulaire abrogeant diverses dispositions relatives à la réglementation des contributions indirectes — `CIRC-43843`
+- Circulaire du 19 juillet 2018 relative à la procédure de signalement des alertes émises par les agents publics dans le cadre des articles 6 à 15 de la loi n°2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique, et aux garanties et protections qui leur sont accordées dans la fonction publique — `CIRC-43813`
+- INSTRUCTION ARM/SGA/DAJ/D2P relative à la mise en œuvre du règlement européen sur la protection des données personnelles au ministère de la défense.(mis à jour de son erratum) — `CIRC-43911`
+- Note d'information du 19 juillet 2018 relative à la répartition du fonds national de péréquation de la cotisation sur la valeur ajoutée des entreprises (CVAE) perçue par les départements pour l'exercice 2018 — `CIRC-43815`
+- Note du 19 juillet 2018 relative à l’organisation des élections professionnelles du 6 décembre 2018 au sein des ministères de la transition écologique et solidaire et de la cohésion des territoires — `CIRC-43917`
+- Lancement des trophées de la bioéconomie — `CIRC-43847`
+- Réglementation relative aux mesures de protection contre l’introduction dans l’Union européenne d’organismes nuisibles aux végétaux ou aux produits végétaux — `CIRC-43820`
+- Instruction interministérielle relative à la mise en œuvre du VI de l'article 29 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 — `CIRC-43825`
+- Note d'information du 23 juillet 2018 relative à la répartition de la dotation pour les titres sécurisés (DTS) 2018 — `CIRC-43851`
+- Taux de base applicable entre le 1er août 2018 et le 31 janvier 2019 aux prêts bonifiés à l'agriculture — `CIRC-43846`
+- ectificatif de l'instruction technique DGPE/SDFCB/2018-369 du 15 juin 2018 relative à la mise en place d'une mesure nationale d'aide à l'amélioration des peuplements forestiers (transformation) — `CIRC-43844`
+- Bourses nationales de collège — `CIRC-43926`
+- Certifications en allemand, anglais et espagnol — `CIRC-43930`
+- Emplois et procédure d'affectation dans les établissements d'enseignement supérieur - année 2019 — `CIRC-43841`
+- INSTRUCTION N° 0-20373-2018/ARM/DPMM/PMS relative à l'indemnité spéciale de sécurité aérienne — `CIRC-44312`
+- INSTRUCTION N° 90/ARM/DPMM/PM2 relative à l'emploi et à la gestion des marins des équipages de la flotte et des marins des ports — `CIRC-43981`
+- INSTRUCTION N° 91/ARM/DPMM/PM2 relative à l'emploi outre-mer et à l'étranger des marins des équipages de la flotte et des marins des ports — `CIRC-43982`
+- INSTRUCTION N° DGOS/R4/2018/189 du 24 juillet 2018 relative au calendrier de l’appel à projet national pour l’identification de dispositifs de prise en charge du psychotraumatisme et au jury national — `CIRC-43827`
+- Modalités de mise en oeuvre de la fongibilité asymétrique — `CIRC-43828`
+- Note d'information relative à la dotation globale d'équipement (DGE) des départements pour l'exercice 2018 et au bilan de l'exercice 2017 — `CIRC-43852`
+- Sections internationales polonaises — `CIRC-43932`
+- Aides animales pour la campagne 2018 — `CIRC-43872`
+- INSTRUCTION N° 98/ARM/EMM/ORT relative aux conditions d'embarquement à bord des aéronefs de la marine — `CIRC-43983`
+- CIRCULAIRE N° 515227/ARM/DCSSA/RH/PF2R relative au renouvellement de chaire à l’école du Val-de-Grâce en 2018 — `CIRC-43939`
+- Note du 26 juillet 2018 relative à la procédure à suivre pour requérir une garde statique lors de l’hospitalisation d’une personne détenue — `CIRC-44422`
+- CIRCULAIRE N° 4660/ARM/DRH-AA/SDGR/BGC relative à la mise en œuvre du bilan professionnel de carrière au profit du personnel sous-officier et militaire du rang engagé pour l'année 2018 — `CIRC-43991`
+- Contributions indirectes - Contributions sur les boissons et préparations liquides pour boissons sucrées et édulcorées — `CIRC-43845`
+- INSTRUCTION N° 570/ARM/DGA/DO/UM\_ESIO relative aux missions et à l'organisation de l'unité de management espace et systèmes d’information opérationnels de la direction des opérations — `CIRC-43936`
+- INSTRUCTION N°DGS/SP/2018/163 du 27 juillet2018 relative à la prophylaxie des infections invasives à méningocoque — `CIRC-43909`
+- Note du 27 juillet 2018 relative à l’application de l’avantage spécifique d’ancienneté (ASA) mis en place par le décret n° 95-313 du 21 mars 1995 modifié pour les personnels affectés. dans les quartiers urbains particulièrement difficiles — `CIRC-43975`
+- Projet de loi de finances pour 2019 : Elaboration des projets annuels de performances — `CIRC-43855`
+- Préparation du projet de loi de finances pour 2019 : annexes générales jaunes — `CIRC-43856`
+- Mise en oeuvre du décret n° 2018-542 du 29 juin 2018 relatif au régime de la fabrication, du commerce, de l’acquisition et de la détention des armes — `CIRC-43857`
+- Note technique du 30 juillet 2018 relative à la mise en œuvre du plan d’actions pour les services d’eau potable et d’assainissement en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Martin — `CIRC-43904`
+- EQUIDES - Procédure de demande de dérogation pour le maintien d'un équidé dans la chaîne alimentaire — `CIRC-43906`
+- INSTRUCTION N° 246/ARM/DRH-AA/SDEPRH-HP/BPECA relative aux primes de qualification attribuées aux officiers de l'armée de l'air — `CIRC-43894`
+- Note de gestion du 31 juillet 2018 relative à la mise en œuvre du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) concernant certains agents affectés aux MTES/MCT — `CIRC-43919`
+- Note de gestion du 31 juillet 2018 relative à l’harmonisation de l’allocation complémentaire de fonctions (ACF) des ingénieurs des mines affectés dans les services du MTES et du MCT au titre des années 2018 et 2019 — `CIRC-43918`
+- Brevet de technicien métiers de la musique — `CIRC-43929`
+- Circulaire du 1er août 2018 modifiant la circulaire du 11 mai 2018 relative à la mise en œuvre des dispositions de l’article L3512-14 du code de la santé publique — `CIRC-43860`
+- Circulaire du 1er août 2018 relative à la campagne 2018/2019 de recrutement d’apprentis au sein de la fonction publique de l’Etat — `CIRC-43870`
+- Dispositions transversales relatives aux régime d'aides liées à la surface dans le cadre de la politique agricole commune à compter de la campagne 2018. Néanmoins, la fiche 5 : « Réductions et sanctions » est valide à partir de la campagne 2017 — `CIRC-43886`
+- Instruction relative à l'évolution de la doctrine nationale pour l'élaboration des PPI autour des installations nucléaires de base (INB - INBS) — `CIRC-43874`
+- NOTE D'INFORMATION N° DGOS/PF4/2018/191 du 1 août 2018 relative à l’utilisation de la convention unique pour la recherche à finalité commerciale impliquant la personne humaine — `CIRC-43863`
+- Note d'information relative au recensement des contraventions dressées en 2017 par les services de police en vue de la répartition 2018 du produit des amendes relatives à la circulation routière — `CIRC-43879`
+- Note du 1er août 2018 relative à la prise en charge éducative des mineurs radicalisés ou en danger de radicalisation violente — `CIRC-44067`
+- Sections Abibac — `CIRC-43928`
+- INSTRUCTION N° DGOS/PF2/DGS/VVS1/PP3/2018/195 du 2 août 2018 relative à l’actualisation du traitement des endoscopes souples thermosensibles à canaux de type duodénoscope au sein des structures de soins — `CIRC-43880`
+- NOTE D'INFORMATION N° DGOS/PF2/DGS/PP2/2018/196 du 2 août 2018 visant à informer les établissements de santé de la publication d’un guide méthodologique relatif au déploiement du dispositif sérialisation : Lutte contre la falsification des médicaments dans les Etablissements de Santé — `CIRC-43877`
+- Note technique du 2 août 2018 relative à la dématérialisation de la commande publique — `CIRC-44003`
+- Circulaire du 3 août 2018 relative aux modalités de transmission d’informations et de renseignements pénitentiaires entre l’administration pénitentiaire, le service du renseignement pénitentiaire et l’autorité judiciaire — `CIRC-43945`
+- Note technique du 3 août 2018 fixant les modalités de gestion des aides sociales de l’enseignement supérieur maritime court dans les lycées professionnels maritimes sous tutelle du ministère de la transition écologique et solidaire au titre de l’année universitaire 2018-2019 — `CIRC-43915`
+- Circulaire du 6 août 2018 présentant les dispositions du décret n°2018-441 du 4 juin 2018 portant diverses dispositions relatives à l’aide juridique — `CIRC-43944`
+- Circulaire du 7 août 2018 relative à la déontologie et la discipline des conseillers prud’hommes — `CIRC-43946`
+- Instruction relative à l'enquête sur les conditions d'application de l'ordonnance du 19 avril 1997 s'agissant des activités foraines et circassiennes — `CIRC-43995`
+- INSTRUCTION N° 503910/ARM/SGA/DCSID/STG/SDPRH relative aux commissions participatives locales du service d'infrastructure de la défense — `CIRC-43935`
+- Instruction technique relative au paiement jeunes agriculteurs, au paiement redistributif et aux règles d'activation des Droits à Paiement de Base à compter de la campagne 2018 — `CIRC-43898`
+- Nombre de places offertes à l’examen professionnel pour l’avancement au grade de technicien de formation et de recherche de classe exceptionnelle (session 2018) — `CIRC-43899`
+- Nombre de places offertes à l’examen professionnel pour l’avancement au grade de technicien de formation et de recherche de classe supérieure (session 2018) — `CIRC-43897`
+- résultats de l'enquête statistique annuelle MAA/IRSTEA sur les récoltes et flux de graines forestières pour la campagne 2016-2017 — `CIRC-43900`
+- Instruction du gouvernement 14 août 2018 relative à la mise à jour des plans d’actions opérationnels territorialisés de la directive cadre sur l’eau — `CIRC-43922`
+- Modification relative à la gestion et à la mise en œuvre du programme pour l'accompagnement et la transmission en agriculture (AITA) — `CIRC-43901`
+- Note de gestion du 14 août 2018 relative à la gestion au titre de 2018 du régime indemnitaire des agents du ministère de l’agriculture et de l’agroalimentaire (MAA) affectés dans les services du MTES et du MCT (hors RIFSEEP) — `CIRC-43920`
+- Nombre de places offertes aux examens professionnels pour l’avancement aux grades de secrétaire administratif de classe supérieure et de secrétaire administratif de classe exceptionnelle relevant du ministre chargé de l’agriculture — `CIRC-43921`
+- Note technique du 17 août 2018 - Documents stratégiques de façade maritime — `CIRC-43970`
+- Convention de délégation de gestion relative au financement du projet GaudDI (gestion de l'archivage et du stockage unifiés du dossier individuel agent) via le fonds de transformation ministériel du secrétariat général des ministères économiques et financiers — `CIRC-43961`
+- INSTRUCTION INTERMINISTERIELLE N° DGS/EA1/DGCL/DGALN/DGITM/DGAL/2018/201 du 20 août 2018 relative à l’élaboration d’un plan d’actions local de prévention et de lutte contre l’ambroisie à feuille d’armoise, l’ambroisie trifide, et l’ambroisie à épis lisses, pris par l’arrêté préfectoral prévu à l’article R. 1338-4 du code de santé publique — `CIRC-43951`
+- Note technique portant sur la réalisation de la 7ème campagne de surveillance « nitrates » 2018-2019 au titre de la directive 91/676/CEE dite « nitrates » — `CIRC-44001`
+- Vie lycéenne — `CIRC-43927`
+- INSTRUCTION N° 23268/ARM/SGA/DRH-MD/FM/1 relative aux permissions des militaires en opération extérieure ou en renfort temporaire à l'étranger — `CIRC-43976`
+- Régime juridique applicable à l’ouverture, au fonctionnement et au contrôle des établissements d’enseignement scolaire privés hors contrat — `CIRC-43925`
+- INSTRUCTION N° 361495/DEF/SGA/DRH-MD relative à la gouvernance du système d'information en ressources humaines Alliance — `CIRC-43977`
+- INSTRUCTION N° DGCS/SD2C/SDFE/2018/202 du 23 août 2018 relative à la réforme des établissements d'information, de consultation ou de conseil familial — `CIRC-43923`
+- NOTE D’INFORMATION N° DS/C2/2018/35 du 28 août 2018 fixant la liste des établissements prise en application de l'article R. 212-8 du code du sport — `CIRC-43994`
+- Affectation des personnels de direction en Nouvelle-Calédonie, en Polynésie française, à Wallis et Futuna, à Saint-Pierre et Miquelon et à Mayotte - rentrée 2019 — `CIRC-43950`
+- CIRCULAIRE N° 503797/ARM/RH-AT/SDR/BC/RSD relative à l'organisation des concours sur épreuves d'admission à l'école militaire interarmes en 2019 — `CIRC-44163`
+- Instruction du Gouvernement relative aux élections des représentants du personnel dans la fonction publique — `CIRC-43924`
+- NOTE INTERMINISTERIELLE du 27 août 2018 relative au reclassement des établissements classés en catégorie C à la suite des diagnostics des sols dans les lieux accueillant les enfants et les adolescents — `CIRC-44026`
+- Prix 2018-2019 Non au harcèlement — `CIRC-43954`
+- CIRCULAIRE N° 1341/ARM/DRH-AA/SDEF/BAF/DESC relative aux épreuves de la sélection de niveau 1 des militaires du rang engagés - session 2019 — `CIRC-44309`
+- CIRCULAIRE N° 516414/ARM/DCSSA/RH/GRM/MITHA relative à l'attribution de la prime de haute technicité aux sous-officiers du service de santé des armées au titre de l’année 2018 — `CIRC-43987`
+- Circulaire du 28 août 2018 : Droits et taxes applicables aux produits énergétiques à compter du 1er septembre 2018 — `CIRC-43947`
+- INSTRUCTION N° 652/ARM/CEMAA/CAB relative aux représentants de catégories et commissions participatives locales de l’armée de l’air — `CIRC-44265`
+- Instruction relative à l'application de la loi n° 2018-702 du 3 août 2018 relative à la mise en œuvre du transfert des compétences "eau" et "assainissement" aux communautés de communes — `CIRC-43937`
+- NSTRUCTION N° 516413/ARM/DCSSA/RH/GRM/MITHA relative à l'attribution de la prime de haute technicité aux sous-officiers du service de santé des armées — `CIRC-43988`
+- INSTRUCTION N° 508395/ARM/RH-AT/PRH/OFF relative aux changements de corps des militaires de l'armée de terre — `CIRC-44311`
+- INSTRUCTION N° DREES/DMSI/2018/208 du 29 août 2018 relative à l’apurement du stock des autorisations de soins et d’équipements matériels lourds triangulaires dans les référentiels FINESS et ARHGOS — `CIRC-44048`
+- Organisation des élections professionnelles du 29 novembre au 6 décembre 2018 au comité technique ministériel de l’éducation nationale, aux comités techniques académiques, au comité technique d’administration centrale, aux comités techniques spéciaux et de proximité, aux commissions administratives paritaires, aux commissions consultatives spéciales académiques et aux commissions consultatives paritaires du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation, ainsi qu’au comité consultatif ministériel des maîtres de l’enseignement privé sous contrat et aux commissions consultatives mixtes académiques, départementales ou interdépartementales des maîtres des établissements d’enseignement privés sous contrat — `CIRC-43933`
+- Aides de minimis, aux éleveurs de petits ruminants de Guyane engagés dans un protocole de prévention et de suivi des pertes liées à la prédation — `CIRC-43958`
+- Circulaire relative à la taxe d'embarquement sur les passagers dans les collectivités territoriales de Guadeloupe, de Guyane, de Martinique, de Mayotte et de la Réunion — `CIRC-43956`
+- INSTRUCTION N° 0-21566-2018/ARM/DPMM/FORM relative à l'organisation de la formation initiale des officiers de marine à l'école navale — `CIRC-44263`
+- INSTRUCTION N° DGOS/R1/SG/2018/204 du 30 août 2018 relative à l’évaluation par les agences régionales de santé du financement dû au service de santé des armées au titre des actions mentionnées à l’article L. 1435-8 du code de la santé publique et à la mise en œuvre de ce financement — `CIRC-43948`
+- Instruction technique relative aux transferts de Droits à Paiement de Base (DPB) au titre de la campagne 2018 — `CIRC-43968`
+- Délégations de gestion portant sur les documents « amendes » issus de l'application de recouvrement des « amendes » AMD données par les comptables publics au responsable de l'établissement de services informatiques de Meyzieu — `CIRC-43949`
+- CIRCULAIRE N° 1779/ARM/DCSEA/SDRH/GDC/PM/GEST relative aux conditions d'attribution pour l’année 2019 de la prime réversible des compétences à fidéliser en faveur de certains militaires non officiers à solde mensuelle du service des essences des armées — `CIRC-43989`
+- Circulaire du 3 septembre 2018 relative à la loi n°2018-701 du 3 août 2018 renforçant la lutte contre les rodéos motorisés — `CIRC-44009`
+- Circulaire du 3 septembre 2018 relative à la présentation de la loi n°2018-703 du 3 août 2018 renforçant la lutte contre les violences sexuelles et sexistes — `CIRC-44010`
+- INSTRUCTION MINISTÉRIELLE N° 5871/ARM/CAB relative au Plan ACTION PME du ministère des armées en appui des petites et moyennes entreprises et des entreprises de taille intermédiaire — `CIRC-43990`
+- Instruction n° 2018-106 du 3 septembre 2018 relative à la préparation de l'habilitation à dispenser la formation théorique des animateurs et directeurs d'accueils collectifs de mineurs — `CIRC-43952`
+- Note de service relative aux tableaux d'avancement à l'échelon spécial du grade de personnel de direction hors classe au titre de l'année 2019 et à la hors classe du corps des personnels de direction au titre de l'année 2019 — `CIRC-43957`
+- Note du 3 septembre 2018 relative à la procédure de soumission des projets de marchés publics à l’avis conforme du responsable ministériel des achats des MTES/MCT — `CIRC-44036`
+- Examen professionnel pour l’accès au corps des ingénieurs de l’agriculture et de l’environnement au titre de l’année 2018 — `CIRC-43959`
+- INSTRUCTION N° DGOS/SR3/DGS/DGCS/2018/209 du 4 septembre 2018 relative à l’édition 2019 du label et concours «droits des usagers de la santé» — `CIRC-44005`
+- Note technique du 4 septembre 2018 relative aux rapports intermédiaires des programmes de mesure et au rapportage européen de 2018 — `CIRC-44002`
+- Lycées d'enseignement général et technologique — `CIRC-43953`
+- Note du 5 septembre 2018 relative à la situation des mineurs non accompagnés faisant l'objet de poursuites pénales — `CIRC-44012`
+- Circulaire du 6 septembre 2018 diffusant la décision de délégation de signature du directeur interrégional des douanes et droits indirects à Metz, en date du 7 juin 2018, accordée aux agents du Service national douanier de la fiscalité routière en matière de décisions administratives individuelles — `CIRC-43955`
+- note de service n° 2018-102 du 6 septembre 2018 rentrée scolaire 2019-2020 relative aux recrutements et aux détachements — `CIRC-43971`
+- CIRCULAIRE n° 399/ARM/DPMM/FORM relative aux programmes des connaissances sondées par les tests de niveau de formation supérieure — `CIRC-44530`
+- Mise en oeuvre de la conditionnalité 2018 — `CIRC-43967`
+- INSTRUCTION N° DSS/1B/DGOS/R2/2018/213 du 10 septembre 2018 relative à la mise en œuvre des contrats incitatifs orthophonistes définis dans l’avenant n°16 à la convention nationale des orthophonistes visant à améliorer la répartition de ces professionnels sur le territoire — `CIRC-43965`
+- Accueil de 15 000 collégiens de classe de troisième scolarisés dans les établissements des réseaux d'éducation prioritaire renforcés (REP +)en séquence d' observation dans le secteur privé- objectifs pour l'année scolaire 2018-2019 — `CIRC-44050`
+- CIRCULAIRE N° 56010/ARM/GEND/DPMGN/SDC/BRCE relative à l'admission et à la formation des sous-officiers et officiers mariniers des forces armées intégrant le corps des sous-officiers de gendarmerie en tant que gradés — `CIRC-44125`
+- Instruction relative à la loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie - dispositions immédiatement applicables — `CIRC-43960`
+- Accès à la hors-classe des maîtres contractuels ou agréés à titre définitif des établissements d'enseignement privés sous contrat relevant des échelles de rémunération des professeurs agrégés, professeurs certifiés, professeurs de lycée professionnel et des professeurs d'EPS et à la liste d'aptitudes chaires supérieures  année 2018 — `CIRC-44077`
+- INSTRUCTION N° 101000/ARM/SGA/DRH-MD relative aux droits financiers du personnel militaire et de ses ayants cause — `CIRC-44123`
+- L'éducation à la sexualité — `CIRC-43964`
+- Mobilité 2019 des personnels de direction — `CIRC-43966`
+- Organisation des Rencontres de la sécurité du 10 au 13 octobre 2018 — `CIRC-43962`
+- Poursuite de la modernisation des procédures de consultation préalable et réduction du nombre des commissions consultatives — `CIRC-43963`
+- CIRCULAIRE N° 8106/ARM/SGA/DRHMD relative à l’aide au parent exerçant un droit de visite et d’hébergement au profit de son ou ses enfants à la suite de la séparation du couple — `CIRC-44124`
+- Droits et taxes applicables aux produits énergétiques à compter du 15 septembre 2018 — `CIRC-43973`
+- Exonération des droits d'accise sur les arômes — `CIRC-43974`
+- Note d’information N° DGOS/PF2/DSS/1C/2018/216 du 18 septembre 2018 relative à la mise en place d’un financement dérogatoire à titre exceptionnel et temporaire pour la spécialité pharmaceutique QARZIBA® (dinutuximab beta) dans le traitement du neuroblastome de haut risque — `CIRC-43980`
+- CIRCULAIRE N° 1603/ARM/EMM/ASC relative aux rubans légendés règlementaires — `CIRC-44264`
+- NOTE D’INFORMATION INTERMINISTERIELLE N° DGOS/DIR/DGRI/2018/218 du 19 septembre 2018 relative aux filières de santé, aux centres de référence et aux plateformes d’expertise et outre-mer dédiés aux maladies rares — `CIRC-44024`
+- CIRCULAIRE N° 1395/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement interne d’agent sécurité cabine (ASC) au titre du plan 2019 — `CIRC-44166`
+- Circulaire du 20 septembre 2018 relative à l’élaboration la 1ère liste des assesseurs des tribunaux pour enfants de la cour d’appel de Saint-Denis-de-la-Réunion (à l’exception du tribunal pour enfants de Mamoudzou) — `CIRC-44066`
+- INSTRUCTION N° DGCS/2A/5A/5C/2018/219 du 20 septembre 2018 relative aux orientations de l'exercice 2018 pour la campagne budgétaire des services mandataires judiciaires à la protection des majeurs et des services délégués aux prestations familiales — `CIRC-44016`
+- CIRCULAIRE N° 0-24236-2018/ARM/DPMM/2/PIL/NOTAV relative aux conditions et modalités pour le passage des épreuves de sélection professionnelle en 2019. CIRCULAIRE N° 0-24236-2018/ARM/DPMM/2/PIL/NOTAV relative aux conditions et modalités pour le passage des épreuves de sélection professionnelle en 2019. CIRCULAIRE N° 0-24236-2018/ARM/DPMM/2/PIL/NOTAV relative aux conditions et modalités pour le passage des épreuves de sélection professionnelle en 2019 — `CIRC-44153`
+- Circulaire du 21 septembre 2018 relative au supplément indemnitaire accordé à certains personnels de l’administration pénitentiaire pour la période allant du 15 au 29 janvier 2018 — `CIRC-44008`
+- Circulaire du 21 septembre 2018 relative aux missions et à l’organisation du réseau du service social du ministère de la justice — `CIRC-44065`
+- Note de gestion du 21 septembre 2018 relative aux modalités de mise en oeuvre de la prime de service et de rendement (PSR) et de l’indemnité spécifique de service (ISS) pour certains agents des MTES/MCT à compter de l’année 2017 — `CIRC-44006`
+- Note technique du 21 septembre 2018 relative à l’arrêt et publication des cartes de bruit et plans de prévention du bruit dans l’environnement pour l’échéance 3 — `CIRC-44106`
+- CIRCULAIRE N° 1893/ARM/DCSEA/SD-RH/GDC/PM/RFR relative au concours des sous-officiers du service des essences des armées en 2019 — `CIRC-44187`
+- Circulaire relative au remboursement de la taxe intérieure de consommation sur les produits énergétiques et de la taxe spéciale de consommation par voie de certificat modèle 272 — `CIRC-43996`
+- Examen professionnel d’accès au corps des secrétaires administratifs relevant du ministre chargé de l’agriculture — `CIRC-44013`
+- Fixation du nombre de places offertes aux examens professionnels pour l’avancement aux grades de technicien principal et de chef technicien du ministère chargé de l’agriculture ouverts au titre de l'année 2018 — `CIRC-44011`
+- Interdiction de l'utilisation du téléphone portable à l'école et au collège — `CIRC-44000`
+- Concours et examen professionnel pour le recrutement de techniciens supérieurs (dans le grade de technicien et dans le grade de technicien principal) — `CIRC-44014`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er octobre 2018 — `CIRC-44007`
+- Aide de minimis agricole pour les éleveurs de Mayotte — `CIRC-44060`
+- CIRCULAIRE N° 1417/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement de mécaniciens d'équipage, au titre de l'année 2019 - plan 2020 — `CIRC-44270`
+- CIRCULAIRE N° 1917/ARM/DCSEA/SD-RH/GDC/PM/RFR relative à l’enseignement militaire supérieur du 2e degré, brevet de qualification militaire supérieure 2019 — `CIRC-44191`
+- INSTRUCTION N° 7471/ARM/CAB/SDBC/DDH fixant les modalités d’application du décret n° 2014-389 du 29 mars 2014 relatif à la médaille de la défense nationale — `CIRC-44244`
+- INSTRUCTION relative à la conduite à tenir autour d’un ou plusieurs cas de rougeole — `CIRC-44038`
+- INSTRUCTION relative à la mise en place d’une déclaration obligatoire de la rubéole — `CIRC-44039`
+- NOTE D'INFORMATION INTERMINISTERIELLE N° DGOS/RH1/ DGESIP/2018/225 du 28 septembre 2018 relative à l’inscription des étudiants infirmiers dans les universités liées par convention à des instituts de formation en soins infirmiers — `CIRC-44027`
+- Note de service relative à l'accès à la hors-classe et à l'échelon spécial du corps des inspecteurs d'académie-inspecteurs pédagogiques régionaux au titre de l'année 2019 — `CIRC-44058`
+- Remboursement d'une fraction de la taxe intérieure de consommation sur les carburants utilisés par les exploitants de taxis - Taux de remboursement pour l'année 2018 — `CIRC-44021`
+- Remboursement d’une fraction de la taxe intérieure de consommation sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs - Taux de remboursement pour le second semestre 2018 — `CIRC-44022`
+- Remboursement d’une fraction de la taxe intérieure de consommation sur le gazole utilisé par les transporteurs routiers de marchandises - Taux de remboursement pour le second semestre 2018 — `CIRC-44023`
+- INSTRUCTION N° 250/ARM/EMAA/MGAA portant organisation et fonctionnement de l’état-major de l’armée de l’air — `CIRC-44160`
+- INSTRUCTION N° DGCS/SD1B/2018/228 du 01/10/2018 relative aux programmes de contrôles des structures habilitées au titre de l’aide alimentaire — `CIRC-44055`
+- La présente note technique vise à redéfinir les types de route pour l’aménagement du réseau routier national et pour chacun le domaine d’emploi, les référentiels techniques de conceptions qui s’y rattachent et les performances ou impacts attendus — `CIRC-44109`
+- NOTE D’INFORMATION N DGS/PP3/2018/217 du 18 septembre 2018 relative à la transparence des avantages accordés par les entreprises produisant ou commercialisant des médicaments vétérinaires — `CIRC-44030`
+- Note technique du 1er octobre 2018 relative à la révision des règles de conception géométrique de routes et aménagements routiers, concernant la visibilité et les rayons en angle saillant du profil en long — `CIRC-44045`
+- Programme limitatif de l'enseignement de langue et littérature italiennes dans les sections internationales pour les sessions 2019 et 2020 — `CIRC-44020`
+- Circulaire du 02 octobre 2018 relative à la généralisation auprès de l’ensemble des agents publics des formations aux gestes de premiers secours — `CIRC-44028`
+- Circulaire relative à la doctrine nationale d’emploi des moyens de secours et de soins face à une action terroriste mettant en oeuvre des matières chimiques — `CIRC-44286`
+- INSTRUCTION N° DGT/ASN/2018/229 du 2 octobre 2018 relative à la prévention des risques d’exposition aux rayonnements ionisants (Chapitre Ier du titre V du livre IV de la quatrième partie du code du travail) — `CIRC-44047`
+- Note technique du 3 octobre 2018 relative à l’aide à la création et à la modernisation d’installations terminales embranchées(ITE — `CIRC-44040`
+- Opérations préalables à la bascule 2018-2019 et préparation des arrêtés de report sur 2019 — `CIRC-44018`
+- INSTRUCTION N° DGOS/PF5/2018/227 du 04 octobre 2018 relative à la définition et au suivi des ressources et des charges des systèmes d’information hospitaliers (données de l’année 2017) — `CIRC-44037`
+- CIRCULAIRE N° 844/ARM/EMAA/SCAc/BAA/DSH/IS relative à la commission de l'habillement et de la tenue du personnel militaire de l'armée de l'air — `CIRC-44184`
+- INSTRUCTION N° DREES/BPS/BCL/2018/234 du 05 octobre 2018 relative à l’enquête sur les établissements de formation préparant aux diplômes de la santé et du travail social — `CIRC-44545`
+- CIRCULAIRE N° 1966/ARM/DCSEA/SD-RH/GDC/PM/RFR relative aux épreuves de sélection professionnelle des sous-officiers du service des essences des armées au titre de l’année 2019 — `CIRC-44194`
+- CIRCULAIRE N° 1967/ARM/DCSEA/SD-RH/GDC/PM/RFR relative à l’organisation de la formation supérieure des militaires du rang engagés volontaires du service des essences des armées – année 2019 — `CIRC-44193`
+- Note technique du 8 octobre 2018 relative à la gestion des opérations de recherche et de sauvetage dans et aux abords immédiats d’un champ éolien en mer — `CIRC-44051`
+- CIRCULAIRE N° 503956/ARM/RH-AT/CONCOURS/RDT relative aux concours d'admission aux écoles de formation spécialisées en application de l'article 6. du décret n° 2008-940 du 12 septembre 2008 modifié, portant statut particulier du corps des officiers des armes de l'armée de terre (recrutement 2020) et relative aux concours sur épreuves prévus à l'article 4. du décret n° 2008-945 du 12 septembre 2008 modifié, pour le recrutement dans le corps des officiers du corps technique et administratif de l'armée de terre parmi les sous-officiers (recrutement 2020) — `CIRC-44152`
+- Contributions indirectes - Droit spécifique sur les bières - Bénéfice du taux réduit pour les bières produites dans l'Union européenne par des petites brasseries indépendantes — `CIRC-44029`
+- Taxe Intérieure sur la Consommation Finale d’Électricité (TICFE) — `CIRC-44044`
+- Note du 10 octobre 2018 relative à l’organisation des élections professionnelles à la commission administrative paritaire des ingénieurs des ponts, des eaux et des forêts du 6 décembre 2018 — `CIRC-44041`
+- INSTRUCTION N° DGOS/DGCS/ RH3/4B/2018/231 du 12 octobre 2018 relative au dispositif de remontée des résultats aux élections professionnelles des comités techniques des établissements publics de santé, des établissements publics sociaux et médico-sociaux et des groupements de coopération sanitaires de moyens de droit public, au comité consultatif national, aux commissions administratives paritaires départementales — `CIRC-44049`
+- Instruction du Gouvernement du 12 octobre 2018 relative aux dispositions particulières à la montagne du code de l’urbanisme — `CIRC-44053`
+- Instruction du Gouvernement du 12 octobre 2018 relative aux dispositions particulières à la montagne du code de l’urbanisme — `CIRC-44414`
+- INSTRUCTION N° 2022/ARM/DCSEA/SDRH/RES relative au travail d'avancement du personnel militaire de la réserve opérationnelle du service des essences des armées — `CIRC-44261`
+- INSTRUCTION N° 800/ARM/DRH-AA/SDGR/BGA/DGA/DGAF/GF relative à l’attribution du diplôme et de la prime de qualification supérieure aux sous-officiers de l'armée de l'air — `CIRC-44498`
+- Mises à disposition auprès de la Polynésie française des personnels enseignants, d'éducation et des psychologues de l'éducation nationale - rentrée 2019 — `CIRC-44064`
+- NSTRUCTION N° 0-20335-2018/ARM/DPMM/SRM/OFF relative au recrutement au choix au grade d’enseigne de vaisseau de première classe dans le corps des officiers spécialisés de la marine — `CIRC-44467`
+- Note de service relative à l'accès à la hors-classe et à l'échelon spécial de la hors-classe du corps des inspecteurs de l'éducation nationale - année 2019 — `CIRC-44059`
+- Oeuvres et thèmes de référence pour les épreuves de l'enseignement artistique pour l'année scolaire 2018-2019 et la session 2019 du baccalauréat. Modification — `CIRC-44054`
+- INSTRUCTION N° 18006/ARM/SGA/DAJ/DAPM/BGM/SRH relative au service hors métropole des personnels du service de la justice militaire — `CIRC-44390`
+- Taxe générale sur les activités polluantes (TGAP) Prélèvement sur les carburants — `CIRC-44043`
+- CIRCULAIRE N° 0-25285-2018/ARM/DPMM/SRM/OFF relative au recrutement d'élèves destinés à suivre le cycle de formation militaire et universitaire de l'école navale allemande, rentrée scolaire 2019 — `CIRC-44154`
+- Note d'information du 17 octobre 2018 relative au fonds de péréquation des ressources perçues par des régions et la collectivité de Corse en 2018 — `CIRC-44169`
+- Note de gestion du 17 octobre 2018 relative aux modalités de mise en œuvre de la prime de service et de rendement (PSR) pour certains agents des MTES/MCTRCT à compter de l’année 2017 — `CIRC-44112`
+- Dates limites de fin de gestion applicables à l'exercice 2018 — `CIRC-44046`
+- INSTRUCTION INTERMINISTERIELLE N° DGS/VSS/VSS2/DGSCGC/DGT/DGOS/DGCS/SGMAS/2018/236 du 18 octobre 2018 relative à la prévention et la gestion des impacts sanitaires et sociaux liés aux vagues de froid 2018-2019 — `CIRC-44119`
+- Renouvellement des représentants étudiants au sein des conseils d'administration des centres régionaux des œuvres universitaires et scolaires (CROUS) — `CIRC-44057`
+- Instruction relative à la mise en oeuvre du prélèvement à la source par les organismes publics nationaux — `CIRC-44056`
+- INSTRUCTION N° DGEFP/SDPAE/MIP/2018/239 du 22 octobre 2018 relative au versement de la part modulée de l’aide au poste pour les structures de l’insertion par l’activité économique en 2018 et 2019 — `CIRC-44089`
+- Régime de cessation anticipée d'activité au titre de l'amiante — `CIRC-44114`
+- Concours EXTERNE de recrutement dans le corps des conseillers principaux d'éducation (CPE) (session 2019) — `CIRC-44063`
+- Concours internes et externes de recrutement dans le corps des professeurs certifiés de l’enseignement agricole (PCEA) et d'accès à la deuxième catégorie des emplois de professeur des établissements d'enseignement agricole privés (session 2019) — `CIRC-44062`
+- Concours internes et externes de recrutement dans le corps des professeurs de lycée professionnel agricole (PLPA) et d'accès à la quatrième catégorie des emplois de professeur des établissements d'enseignement agricole privés (session 2019) — `CIRC-44061`
+- INSTRUCTION N° 494/ARM/CAB relative à l’organisation, aux missions et aux modalités d’exercice des missions de la « cellule Thémis » — `CIRC-44180`
+- INSTRUCTION INTERMINISTERIELLE N° DGOS/R2/DSJ/FIP4/DGEF/Asile-D1/ DGOM/BDPAI/2018/237 du 26 octobre 2018 relative aux modalités de prise en charge financière par l’Office français de protection des réfugiés et des apatrides (Ofpra) de l’examen médical prévu aux articles L. 723-5 et L. 752-3 du code de l’entrée et du séjour des étrangers et du droit d’asile (CESEDA) pour les personnes mineures susceptibles de bénéficier ou qui bénéficient d’une protection au regard des risques de mutilation sexuelle qu’elles encourent — `CIRC-44095`
+- Concours général des lycées Organisation - session 2019 — `CIRC-44079`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de l'École nationale des Finances publiques (ENFIP) entre le Service d'Appui aux Ressources Humaines (SARH) et l'École nationale des Finances publiques (ENFIP) — `CIRC-44074`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la direction des grandes entreprises (DGE) entre le Service d'Appui aux Ressources Humaines (SARH) et la direction des grandes entreprises (DGE) — `CIRC-44070`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la direction des vérifications nationales et internationales (DVNI) entre le Service d'Appui aux Ressources Humaines (SARH) et la direction des vérifications nationales et internationales (DVNI) — `CIRC-44073`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la direction nationale d'interventions domaniales (DNID) entre le Service d'Appui aux Ressources Humaines (SARH) et la direction nationale d'interventions domaniales (DNID) — `CIRC-44071`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la direction nationale des vérifications de situations fiscales (DNVSF) entre le Service d'Appui aux Ressources Humaines (SARH) et la direction nationale des vérifications de situations fiscales (DNVSF) — `CIRC-44072`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents du service de la documentation nationale du cadastre (SDNC) entre le Service d'Appui aux Ressources Humaines (SARH) et le service de la documentation nationale du cadastre (SDNC) — `CIRC-44075`
+- INSTRUCTION N° DGOS/SR2/2018/242 du 29 octobre 2018 relative à l’appel à projet de coopération hospitalière internationale pour l’année 2019 — `CIRC-44069`
+- Note technique du 29 octobre 2018 relative à l’organisation des missions de référent départemental pour l’appui technique à la préparation et à la gestion de crises d’inondation sur le territoire national — `CIRC-44107`
+- Dispositif national d’Aide à l'Investissement Immatériel pour les entreprises agroalimentaires (DiNAII) : aide à l'animation des pôles de compétitivité (DiNAII - PdC) — `CIRC-44086`
+- INSTRUCTION N° 23511/ARM/DRH-AA/SDEF/BAF/DESC relative aux sélections du personnel militaire du rang engagé de l'armée de l'air — `CIRC-44185`
+- CIRCULAIRE N° DGOS/R1/2018/245 du 31 octobre 2018 relative à la campagne tarifaire et budgétaire 2018 des établissements de santé — `CIRC-44088`
+- Circulaire du 31 octobre 2018 relative à la mise en œuvre de l’expérimentation « guichet unique – instruction et programmation partagée – référent unique » prévue à l’article 31 de la loi n° 2018-727 du 10 août 2018 pour un Etat au service d’une société de confiance (ESSOC) — `CIRC-44108`
+- Conditions d'éligibilité des demandeurs aux régimes de paiements directs et certaines aides du second pilier de la politique agricole commune — `CIRC-44085`
+- Instruction relative aux impacts de la mise en place du prélèvement à la source (PAS) en comptabilité de l’Etat — `CIRC-44103`
+- Taxe générale sur les activités polluantes — `CIRC-44080`
+- CIRCULAIRE N° 504034/ARM/RH-AT/SDR/BC/RDT relative aux concours d’admission à l’école spéciale militaire de Saint-Cyr en 2019 — `CIRC-44126`
+- Circulaire du 5 novembre 2018 présentant les dispositions de droit pénal immédiatement applicables de la loi n°2018-778 du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie — `CIRC-44135`
+- Circulaire de la DAP 08‑001108/RH2 du 6 novembre 2008 relative à la protection statutaire des agents des services pénitentiaires — `CIRC-44274`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction spécialisée de contrôle fiscal Est (DIRCOFI EST) entre la Direction départementale des Finances publiques de la Moselle (DDFIP de la Moselle) et la Direction spécialisée de contrôle fiscal Est (DIRCOFI EST) — `CIRC-44116`
+- INSTRUCTION N° 1800/ARM/DRH-AA/SDEPRH-HP/BPECA portant codification des repères et indices de spécialité, sous-spécialité et spécialisation — `CIRC-44341`
+- INSTRUCTION relative au contenu des contrats opérationnels de la capacité de renfort pour les interventions à bord des navires — `CIRC-44505`
+- Instruction relative au contenu des contrats opérationnels de la capacité nationale de renfort pour les interventions à bord des navires — `CIRC-44344`
+- Circulaire du 7 novembre 2018 modifiant la circulaire du 20 septembre 2010 relative à la certification de l’origine des vins et spiritueux français exportés au Brésil — `CIRC-44081`
+- Circulaire rectificative du 7 novembre 2018 concernant la circulaire du 20 septembre 2018 relative à l'élaboration la 1ère liste des assesseurs des tribunaux pour enfants de la cour d'appel de Saint-Denis-de-la-Réunion (à l'exception du tribunal pour enfants de Mamoudzou) — `CIRC-44129`
+- Mobilité des personnels d'éducation et des psychologues de l'éducation nationale : règles et procédures du mouvement national à gestion déconcentrée - Rentrée 2019 — `CIRC-44083`
+- Mobilité des personnels du second degré : affectation des personnels enseignants, d'éducation et des psychologues de l'éducation nationale à Saint-Pierre-et-Miquelon, et des seuls personnels d'éducation à Mayotte - Rentrée 2019 — `CIRC-44084`
+- Mobilité des personnels enseignants du premier degré - Rentrée scolaire 2019 — `CIRC-44118`
+- Mobilité des personnels enseignants du second degré : règles et procédures du mouvement national à gestion déconcentrée - Rentrée 2019 — `CIRC-44082`
+- Note technique du 7 novembre 2018 relative au classement et au renouvellement de classement des parcs naturels régionaux et à la mise en œuvre de leurs chartes — `CIRC-44111`
+- Circulaire du 8 novembre 2018 relative à la doctrine d'utilisation de l'informatique en nuage par l'Etat — `CIRC-44120`
+- Note technique du 08 novembre 2018 relative au déploiement, à l’utilisation et au contrôle de cartes de paiement (carte d’achat et carte affaires) au sein des ministères de la transition écologique et solidaire, et de la cohésion des territoires et des relations avec les collectivités territoriales — `CIRC-44155`
+- Note technique du 8 novembre 2018 relative aux modalités d’organisation des mises à disposition du public afin de recueillir ses observations de fin 2018 au titre de la directive cadre sur l’eau et de la directive inondation — `CIRC-44197`
+- INSTRUCTION N° 0-19642-2018/ARM/DPMM/SRM/OFF relative au recrutement, à la sélection et à la gestion des volontaires aspirants de la marine nationale gérés par la direction du personnel militaire de la marine — `CIRC-44301`
+- NSTRUCTION N° 57344/ARM/DGA relative au cadre d'emploi des contrôleurs aériens d'essais et de réception — `CIRC-44497`
+- Circulaire du 12 novembre 2018 relative aux fournisseurs du réseau de vente au détail des tabacs manufacturés — `CIRC-44130`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction de contrôle fiscal d'Ile-de-France (DORCOFI IDF) entre le Service d'Appui aux Ressources Humaines (SARH) et la Direction de contrôle fiscal d'Ile-de-France (DORCOFI IDF) — `CIRC-44092`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction impôts service (DIS) entre le Service d'Appui aux Ressources Humaines (SARH) et la Direction impôts service (DIS) — `CIRC-44093`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction nationale d'enquêtes fiscales (DNEF) entre le Service d'Appui aux Ressources Humaines (SARH) et la Direction nationale d'enquêtes fiscales (DNEF) — `CIRC-44094`
+- NOTE D'INFORMATION N° DSS/SD1A/DGOS/R2/2018/259 du 13 novembre 2018 relative à la mise en œuvre de la réforme du financement des transports pour patients (article 80 de la loi de financement de la sécurité sociale pour 2017) — `CIRC-44117`
+- NOTE D'INFORMATION N° DSS/SD1A/DGOS/R2/2018/259 du 13 novembre 2018 relative à la mise en œuvre de la réforme du financement des transports pour patients (article 80 de la loi de financement de la sécurité sociale pour 2017) — `CIRC-44140`
+- CIRCULAIRE N° 4719/ARM/RH-AT/PRH/SOFF relative à l'attribution de la prime de haute technicité aux sous-officiers de l'armée de terre au titre de l'année 2019 — `CIRC-44164`
+- Convention de délégation de gestion pour la paye des agents de la Direction de contrôle fiscal Sud-Est Outre-mer et du centre de services des Ressources Humaines (CSRH) de Montpellier — `CIRC-44141`
+- INSTRUCTION N° 10.1/ARM/CEMM relative au fonctionnement du conseil permanent de la sécurité de la plongée humaine dans la marine — `CIRC-44336`
+- INSTRUCTION N° DGCS/5B/2018/251 du 14 novembre 2018 relative au régime de caducité applicable aux établissements et services sociaux et médico-sociaux — `CIRC-44122`
+- Brevet d'initiation aéronautique et certificat d'aptitude à l'enseignement aéronautique — `CIRC-44145`
+- Circulaire du 16 novembre 2018 relative à la mise en oeuvre de la forfaitisation des délits prévus aux articles L. 221-2 et L. 324-2 du code de la route — `CIRC-44136`
+- Circulaire du 16 novembre 2018 relative à la simplification de la procédure pénale à droit constant — `CIRC-44134`
+- Circulaire relative au régime d'exemption de la TICPE pour le double usage et les procédés de fabrication de produits minéraux non métalliques — `CIRC-44096`
+- Circulaire relative au régime fiscal des déchets et résidus d'hydrocarbures — `CIRC-44097`
+- INSTRUCTION n° 0-7021-2018/ARM/DPMM/SRM/OFF relative au recrutement de militaires commissionnés — `CIRC-44514`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction des impôts des non-résidents (DINR) entre le Service d'Appui aux Ressources Humaines (SARH) et la Direction des impôts des non-résidents (DINR) — `CIRC-44100`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction spécialisée des Finances publiques pour l'assistance publique-hôpitaux de Paris (DSAP-HP) entre le Service d'Appui aux Ressources Humaines (SARH) et la Direction spécialisée des Finances publiques pour l'assistance publique-hôpitaux de Paris (DSAP-HP) — `CIRC-44102`
+- Convention de délégation de gestion pour la paye des agents de la Direction de contrôle fiscal Sud-Pyrénées et du centre de services des Ressources Humaines (CSRH) de Montpellier — `CIRC-44157`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction de contrôle fiscal Sud-Ouest (DIRCOFI SUD-OUEST) entre la Direction régionale des Finances publiques de Nouvelle-Aquitaine et du département de la Gironde et la Direction de contrôle fiscal Sud-Ouest (DIRCOFI SUD-OUEST) — `CIRC-44115`
+- INSTRUCTION N° 23053/ARM/DGA/D relative à l'enseignement militaire supérieur à la direction générale de l'armement — `CIRC-44150`
+- REGIME FISCAL DES PRODUITS ENERGETIQUES DESTINES A LA NAVIGATION MARITIME et DESTINES A LA CONSTRUCTION, AU DEVELOPPEMENT, A LA MISE AU POINT, AUX ESSAIS ET A L’ENTRETIEN DES NAVIRES ET DE LEURS MOTEURS — `CIRC-44099`
+- circulaire relative au régime fiscal du gaz naturel à usage carburant — `CIRC-44098`
+- Carrière des personnels des bibliothèques, ingénieurs, administratifs, techniques, sociaux et de santé (BIATSS) - 2019 — `CIRC-44104`
+- Examen professionnel pour l'avancement au grade d'attaché principal d'administration de l’État relevant du ministère de l'agriculture et de l'alimentation (MAA), session 2019 — `CIRC-44105`
+- INSTRUCTION N° 4811/ARM/DCSCA portant norme de régularité de l'exécution de la solde — `CIRC-44233`
+- Instruction relative à la tenue des listes électorales et des listes électorales complémentaires — `CIRC-44101`
+- Visite en France des membres du Comité européen pour la prévention de la torture et des peines ou traitements inhumains ou dégradants du 23 au 30 novembre 2018 — `CIRC-44121`
+- CIRCULAIRE N° SG/2018/256 du 22 novembre 2018 relative à la mise en place des plateformes d’orientation et de coordination dans le cadre du parcours de bilan et d’intervention précoce pour les enfants avec des troubles du neurodéveloppement — `CIRC-44137`
+- Circulaire du 22 novembre 2018 relative au régime indemnitaire de l'ensemble des personnels des services déconcentrés de l'administration pénitentiaire, de l'Ecole nationale d'administration pénitentiaire et du service de l'emploi pénitentiaire — `CIRC-44132`
+- Circulaire du 22 novembre 2018 relative au socle commun de formation des personnels de surveillance en matière de sécurité — `CIRC-44131`
+- Circulaire du 22 novembre 2018 relative au traitement judiciaire des infractions commises en lien avec le mouvement de contestation dit « des gilets jaunes » — `CIRC-44133`
+- INSTRUCTION N° DS/DSB2/2018/283 du 22 novembre 2018 relative à la protection des pratiquants au sein des établissements d’activités physiques ou sportives — `CIRC-44260`
+- CIRCULAIRE N° 1579/ARM/DRH-AA/SDEF/BAF/DESC relative aux épreuves de sélection professionnelle pour l’accès au grade de major au titre de l’année 2019 — `CIRC-44272`
+- CIRCULAIRE N° 1582/ARM/DRH-AA/SDEF/BAF/DESC portant sur le contrôle de connaissances de la formation militaire de base des militaires du rang et sous-officiers de la réserve opérationnelle pour l’année 2019 — `CIRC-44586`
+- INSTRUCTION N° 23512/ARM/DRH-AA/SDEF/BAF/DESC relative à la sélection numéro 2 du personnel sous-officier de l'armée de l'air — `CIRC-44161`
+- INSTRUCTION N°1972/ARM/EMM/ASC relative au système d'acquisition des indemnités de vivres par les groupements de rationnaires — `CIRC-44159`
+- Instruction comptable commune — `CIRC-44174`
+- CIRCULAIRE N° 555044/ARM/RH-AT/PRH/OFF relative aux places offertes au diplôme technique de l’enseignement militaire supérieur du 1er degré en 2019 — `CIRC-44214`
+- Circulaire du 26 novembre 2018 relative à la taxe affectée pour le développement des industries de la fonderie (CTIF) — `CIRC-44350`
+- INSTRUCTION N° DGS/VSS1/DGOS/PF2/2018/258 du 26 novembre 2018 relative aux modalités de reconnaissance des centres de référence et d’identification des centres de compétence pour la prise en charge des maladies vectorielles à tiques (MVT) — `CIRC-44176`
+- INSTRUCTION N° DGS/VSS1/DGOS/PF2/2018/258 du 26 novembre 2018 relative aux modalités de reconnaissance des centres de référence et d’identification des centres de compétence pour la prise en charge des maladies vectorielles à tiques (MVT) — `CIRC-44249`
+- Instruction relative à la mise en oeuvre du Plan mercredi — `CIRC-44128`
+- CIRCULAIRE N° 1595/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement de radio de bord calibration au titre de l’année 2019 – plan 2020 — `CIRC-44308`
+- INSTRUCTION INTERMINISTERIELLE N° SG/DGOS/DGS/DGESCO/DGESIP/2018/260 du 27 novembre 2018 relative au suivi du service sanitaire des étudiants en santé (SSES) — `CIRC-44139`
+- INSTRUCTION N° DSS/1A/DGOS/R2/2018/285 du 27 novembre 2018 relative à la mise en œuvre de la réforme du financement des transports pour patients (article 80 de la loi de financement de la sécurité sociale pour 2017) — `CIRC-44243`
+- Instruction relative à la prévention et à la lutte contre les violences faites aux femmes — `CIRC-44146`
+- Convention de délégation de gestion administrative et de pré-liquidation de la paye des agents de la Direction régionale des Finances publiques d'Ile-de-France et de Paris (DRFIP PARIS) entre le Service d'Appui aux Ressources Humaines (SARH) et la Direction régionale des Finances publiques d'Ile-de-France et de Paris (DRFIP PARIS) — `CIRC-44127`
+- organisation et volumes horaires des enseignements de la classe de seconde générale et technologique assurés dans les lycées d'enseignement général et technologique agricole à compter de la rentrée scolaire 2019-2020 — `CIRC-44138`
+- CIRCULAIRE N° 4930/ARM/DCSCA/SD\_REJ/BREG relative à la mise en place de procuration pour le personnel militaire en mission — `CIRC-44517`
+- CIRCULAIRE N° 504504/ARM/RH-AT/SDR/BC/RSD relative à l'organisation des concours d'admission aux écoles de formation des officiers du corps technique et administratif de l'armée de terre et des officiers logisticiens des essences en 2019 (recrutement semi-direct) — `CIRC-44165`
+- INSTRUCTION N°DREES/BES/2018/264 du 30 novembre 2018 relative au contenu et au calendrier de la statistique annuelle des établissements de santé (SAE) — `CIRC-44229`
+- CIRCULAIRE N° 2007/ARM/EMM/ASC relative à l’allocation en effets spéciaux du personnel marin pompier à terre des équipes d’intervention terrestre et du personnel en formation « sécurité-incendie » — `CIRC-44338`
+- Circulaire du 3 décembre 2018 — `CIRC-44569`
+- Circulaire du 3 décembre 2018 relative à la mise en œuvre des articles 37 et 38-1 de l’ordonnance n°58-1270 du 22 décembre 1958 portant loi organique relative au statut de la magistrature, dans leur rédaction résultant de la loi organique n°2016-1090 du 8 août 2016 — `CIRC-44144`
+- Circulaire du 3/12/18 - Note d’information relative à la répartition de la dotation spéciale instituteurs (DSI) pour 2018 — `CIRC-44481`
+- Détachement de fonctionnaires de catégorie A dans les corps des personnels enseignants des premier et second degrés, des personnels d'éducation et des psychologues de l'éducation nationale relevant du ministère chargé de l'éducation nationale — `CIRC-44147`
+- INSTRUCTION N° 120/ARM/EMA/PERF/BPSO relative aux transports aériens par moyens militaires réalisés au profit de personnes privées ou de services publics ne relevant pas du ministère et à l’embarquement dans des aéronefs militaires — `CIRC-44392`
+- Circulaire du 4 décembre 2018 relative aux garanties du dédouanement — `CIRC-44251`
+- Circulaire du 4 décembre 2018 relative à l’obligation de transmission d’une déclaration de situation patrimoniale dans la fonction publique de l’Etat — `CIRC-44143`
+- Circulaire du 4 décembre 2018 relative à l’obligation de transmission d’une déclaration d’intérêts dans la fonction publique de l’Etat — `CIRC-44142`
+- Instruction du Gouvernement du 4 décembre 2018 sur les actions nationales 2019 de l’inspection des installations classées — `CIRC-44156`
+- Circulaire relative à la gestion pour l’année 2018 et au dispositif de gestion transitoire de la contribution de vie étudiante et de campus (CVEC) — `CIRC-44289`
+- Concours Général Agricole (hors concours des animaux) session 2019 — `CIRC-44148`
+- CIRCULAIRE N° 538 ARM/CAB/CAJ relative aux modalités de participation au prix armées-jeunesse 2019 organisé par la commission armées-jeunesse — `CIRC-44186`
+- CIRCULAIRE N° 0-30905-2018/ARM/DPMM/SRM/OFF relative au recrutement annuel des préparations militaires supérieures « état-major » en 2019 — `CIRC-44307`
+- CIRCULAIRE N° 0-32159-2018/ARM/DPMM/SRM/OFF relative aux concours externes d'admission en première année à l'école navale en 2019 — `CIRC-44375`
+- CIRCULAIRE N° 521342/ARM/SSA/DGRH/CHANC/NP relative à l’attribution de récompenses pour travaux scientifiques ou techniques du service de santé des armées – année 2018 — `CIRC-44584`
+- CIRCULAIRE N° 527729/ARM/DRH-AT/DRHF/BLDAF/SLM relative à l'admission dans les classes du deuxième cycle de l'enseignement secondaire des lycées de la défense relevant de l'armée de terre pour l'année scolaire 2019-2020 — `CIRC-44345`
+- CIRCULAIRE N° 527741/ARM/DRH-AT/DRHF/BLDAF/SLM relative à l'admission à titre exceptionnel des élèves étrangers dans les lycées de la défense relevant de l'armée de terre pour l'année scolaire 2019-2020 — `CIRC-44305`
+- CIRCULAIRE N° 527753/ARM/DRH-AT/DRHF/BLDAF/SLM relative à l'admission dans les classes du premier cycle de l'enseignement secondaire au lycée militaire d'Autun pour l'année scolaire 2019-2020 — `CIRC-44304`
+- CIRCULAIRE N° 527758/ARM/DRH-AT/DRHF/BLDAF/SLM relative à l'admission en classes préparatoires à l'enseignement supérieur et en classes préparatoires aux grandes écoles dans les lycées de la défense relevant de l'armée de terre pour l’année scolaire 2019-2020 — `CIRC-44306`
+- INSTRUCTION N° DGCS/SD3A/SD3C/CNSA/2018/275 du 07 décembre 2018 relative à la répartition de la contribution de la caisse nationale de solidarité pour l’autonomie aux agences régionales de santé pour le financement de l’expérimentation PAERPA (actions de formation d’intervenants de SAAD) et l’accompagnement des aidants conformément à la mesure 50 du plan maladies neuro-dégénératives (PMND) 2014-2019 — `CIRC-44200`
+- produits énergétiques contaminés ou mélangés accidentellement ayant acquitté la fiscalité — `CIRC-44149`
+- Organisation et volumes horaires des enseignements du baccalauréat général assurés dans les lycées d'enseignement général et technologique agricole à compter de la rentrée scolaire 2019-2020 — `CIRC-44170`
+- CIRCULAIRE N° 5047/ARM/DCSCA/BGC/RF portant appel des candidatures pour le concours 2019 d’admission à l’enseignement militaire supérieur du deuxième degré des commissaires des armées ; organisation et préparation du concours — `CIRC-44162`
+- Calendrier 2019 de l'orientation et de l'affectation des élèves du diplôme national du brevet, des baccalauréats, des certificats d'aptitude professionnelle, des brevets d'études professionnelles et des brevets de technicien — `CIRC-44158`
+- INSTRUCTION N° 7400/ARM/DCSCA/SDM/BLOG fixant les modalités de cession et de transfert de gestion des biens mobiliers relevant du service du commissariat des armées — `CIRC-44246`
+- INSTRUCTION N° 7600/ARM/DCSCA/SDM/BLOG relative à la procédure d'élimination des biens ressortissant du périmètre de responsabilité du service du commissariat des armées — `CIRC-44325`
+- Journée franco-allemande du 22 janvier 2019 — `CIRC-44188`
+- CIRCULAIRE N° 2370/ARM/DCSEA/SD-RH/GDC/PM/RFR relative à l’enseignement militaire supérieur du premier degré au service des essences des armées pour l’attribution du diplôme par examen des dossiers sur titres ou par équivalences en 2019 — `CIRC-44211`
+- CIRCULAIRE N° 2371/ARM/DCSEA/SD-RH/GDC/PM/RFR relative à l’enseignement militaire supérieur du premier degré au service des essences des armées pour l’attribution du diplôme sur épreuves - cycle 2019-2020 — `CIRC-44267`
+- Note commune du 11 décembre 2018 de la direction du budget et du ministère de la justice relative à la convention de délégation de gestion dans le cadre du Fonds pour la transformation de l'action publique — `CIRC-44381`
+- NOTE D’INFORMATION DGOS/DSS/PF2/1C/2018/274 du 12 décembre 2018 relative à l’évolution des modalités de prise en charge en sus des prestations d’hospitalisation, à titre dérogatoire et transitoire, d’une spécialité dans un contexte de tensions d’approvisionnement de la spécialité équivalente — `CIRC-44281`
+- NOTE D’INFORMATION N° DGOS/DSS/PF2/1C/2018/274 du 12 décembre 2018 relative à l’évolution des modalités de prise en charge en sus des prestations d’hospitalisation, à titre dérogatoire et transitoire, d’une spécialité dans un contexte de tensions d’approvisionnement de la spécialité équivalente — `CIRC-44168`
+- Concours interne pour le recrutement d’élèves ingénieurs de l’agriculture et de l’environnement au titre de l’année 2019 — `CIRC-44167`
+- NOTE D'INFORMATION N° DGOS/PF5/2018/276 du 13 décembre 2018 relative aux modalités et à l’organisation du prélèvement à la source de l'impôt sur le revenu (PAS) dans les établissements publics de santé (EPS) et les établissements publics sociaux et médico-sociaux autonomes (EPSMS) — `CIRC-44171`
+- NOTE D'INFORMATION N° DGOS/PF5/2018/276 du 13 décembre 2018 relative aux modalités et à l’organisation du prélèvement à la source de l'impôt sur le revenu (PAS) dans les établissements publics de santé (EPS) et les établissements publics sociaux et médico-sociaux autonomes (EPSMS) — `CIRC-44235`
+- Note technique du 13 décembre 2018 relative à l’exécution de la mission confiée aux centres régionaux opérationnels de surveillance et de sauvetage de métropole et d’outre-mer dans le domaine de la recherche et du sauvetage des personnes en détresse en mer — `CIRC-44297`
+- CIRCULAIRE N° 2411/ARM/DCSEA/SD-RH/GDC/PM/RFR relative au recrutement dans le corps des ingénieurs militaires des essences au grade d’ingénieur en chef de deuxième classe en 2019 — `CIRC-44268`
+- Note technique du 14 décembre 2018 relative à la mise en oeuvre des articles L5141-1 à L5141-7 du Code des Transports relatifs aux mesures concernant, dans les eaux territoriales et les eaux intérieures, les navires et engins flottants abandonnés — `CIRC-44399`
+- Renforcement du dispositif d'accompagnement des investissements des entreprises étrangères et d'accueil des talents étrangers en France. Mise en œuvre de la charte des Investissements Directs Etrangers — `CIRC-44177`
+- Affectation des personnels dans les établissements d'enseignement français en principauté d'Andorre - Année scolaire 2019-2020 — `CIRC-44192`
+- Instruction interministérielle n° DSS/SD2B/2018/279 du 17 décembre 2018 relative à la revalorisation au 1er janvier 2019 des plafonds de ressources d’attribution de certaines prestations familiales servies en métropole, en Guadeloupe, en Guyane, en Martinique, à la Réunion, à Saint-Barthélemy, à Saint-Martin et à Mayotte — `CIRC-44173`
+- Organisation du diplôme national du brevet et calendrier dans les centres d'examens ouverts à l'étranger - Session 2019 — `CIRC-44190`
+- Circulaire du 18 décembre 2018 relative aux tarifs des droits sur les alcools, boissons alcooliques et boissons non alcooliques applicables à compter du 1er janvier 2019 — `CIRC-44175`
+- Circulaire du 18 décembre 2018 relative à la délégation de signature des comptables des douanes en matière de recouvrement des créances régies par le code général des impôts et le livre des procédures fiscales, en application de l’article 410 de l’annexe II au code général des impôts — `CIRC-44252`
+- Circulaire du 2 janvier 2019 relative à la Déclaration d’Échanges de Biens entre États membres de l'Union européenne — `CIRC-44172`
+- INSTRUCTION N° 2952/ARM/SGA/DRH-MD relative aux centres territoriaux d'action sociale et aux centres d’action sociale d’outre-mer — `CIRC-44355`
+- Recommandations relatives à l’organisation de la formation continue dans le domaine des premiers secours au titre de l’année 2019 — `CIRC-44201`
+- CIRCULAIRE N° 521780/ARM/SSA/PRH/PMS relative à l’enseignement militaire supérieur ouvert aux militaires infirmiers et techniciens des hôpitaux des armées, cycle 2019-2020 — `CIRC-44213`
+- CIRCULAIRE N° 521781/ARM/SSA/PRH/PMS relative à l’ouverture au titre de l’année 2019 d’un concours de sélection militaire pour l’accès au cursus de formation au diplôme de cadre de santé, cycle 2020-2021 — `CIRC-44212`
+- ERASMUS+ / Appel à propositions relatif au programme de l’Union européenne pour l’éducation, la formation, la jeunesse et le sport – Erasmus+ (2014/2020) Année scolaire et universitaire 2019/2020 — `CIRC-44189`
+- Lancement de la gestion budgétaire 2019 et mise en place de la réserve de précaution — `CIRC-44179`
+- Note du 19 décembre 2018 relative à la communication de décisions judiciaires civiles et pénales aux tiers à l'instance — `CIRC-44220`
+- Communication des taux de contributions employeurs au CAS Pensions pour 2019 — `CIRC-44178`
+- CIRCULAIRE N° 0-34520-2018/ARM/DPMM/1/E relative aux conditions de maintien du classement dans le personnel navigant — `CIRC-44340`
+- CIRCULAIRE N° 0-35093-2018/ARM/DPMM/FORM relative à l’admission à titre exceptionnel des élèves étrangers au Lycée naval de Brest pour l’année scolaire 2019-2020 — `CIRC-44347`
+- Circulaire du 21 décembre 2018 de présentation des dispositions d’application immédiate de la loi n°2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique (ELAN) — `CIRC-44240`
+- Circulaire du 21 décembre 2018 relative à l'aide à la transformation des débits de tabac — `CIRC-44195`
+- Circulaire du 21 décembre 2018 relative à la procédure d'homologation des prix de vente au détail des tabacs manufacturés — `CIRC-44199`
+- Saisie administrative à tiers détenteur – Application aux organismes publics nationaux — `CIRC-44215`
+- Concours interne à caractère professionnel pour le recrutement dans le corps des ingénieurs des ponts, des eaux et des forêts (IPEF) – Session 2019 — `CIRC-44217`
+- Accès au corps des professeurs agrégés par voie de liste d'aptitude — `CIRC-44224`
+- Accès aux corps des professeurs certifiés et des professeurs d'éducation physique et sportive par voie de liste d'aptitude — `CIRC-44225`
+- Avancement de grade des chargés d'enseignement d'EPS et des professeurs d'enseignement général de collège — `CIRC-44227`
+- Convention de délégation de gestion relative à l'expérimentation d'une mutualisation des opérations entre le centre de prestations financières du secrétariat général et le service facturier du service de contrôle budgétaire et comptable ministériel des ministères économiques et financiers (opérations de la direction générale des entreprises) — `CIRC-44208`
+- Convention de délégation de gestion relative à l'expérimentation d'une mutualisation des opérations entre le centre de prestations financières du secrétariat général et le service facturier du service de contrôle budgétaire et comptable ministériel des ministères économiques et financiers (opérations du commissariat des communications électroniques de défense) — `CIRC-44209`
+- Convention de délégation de gestion relative à l'expérimentation d'une mutualisation des opérations entre le centre de prestations financières du secrétariat général et le service facturier du service de contrôle budgétaire et comptable ministériel des ministères économiques et financiers (opérations du service de l'environnement professionnel) — `CIRC-44207`
+- INSTRUCTION N° 101000/ARM/CAB relative à la politique de lutte informatique et défensive du ministère des armées — `CIRC-44356`
+- Intégration des adjoints d'enseignement et des chargés d'enseignement d'EPS dans certains corps enseignants du 2d degré — `CIRC-44226`
+- Circulaire du 26 décembre 2018 relative à la communication de données par les transporteurs aériens et les exploitants d’aérodromes — `CIRC-44429`
+- Circulaire du 26/12/2018 relative au barème commun applicable au bénéfice des agents des directions départementales interministérielles pour certaines prestations pour séjours d’enfants — `CIRC-44204`
+- Circulaire du 26/12/2018 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-44203`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/3A/2018/282 du 26 décembre 2018 relative à la revalorisation de l’allocation veuvage, des anciennes allocations du minimum vieillesse et du minimum de pension d’invalidité au 1er janvier 2019 — `CIRC-44216`
+- Note d'information relative au transfert du recouvrement des cotisations dues au Centre national de la fonction publique territoriale à l'Agence centrale des organismes de sécurité sociale — `CIRC-44205`
+- Reports de crédits de 2018 sur 2019 — `CIRC-44202`
+- CIRCULAIRE N° 230494/DEF/SGA/DRH-MD/SRRH/SDFM/FM2 relative à l'attribution de la carte de circulation donnant droit au tarif militaire sur les lignes exploitées par la société nationale des chemins de fer français — `CIRC-44296`
+- Circulaire du 27 décembre 2018 relative à l'octroi de mer — `CIRC-44206`
+- Circulaire relative à l’expérimentation d’une limitation de la durée cumulée des contrôles effectués par les administrations sur les petites et moyennes entreprises dans les régions Auvergne-Rhône-Alpes et Hauts-de-France — `CIRC-44210`
+- Note de service du 17 décembre 2018 relative à la mise en oeuvre d'aides aux pêcheurs professionnels en eau douce dans le cadre de la convention cadre du 8 décembre 2016 pour le développement durable de la pêche professionnelle en eau douce — `CIRC-44218`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er janvier 2019 — `CIRC-44219`
+- Modalités d'admission directe en deuxième ou troisième année des études médicales, odontologiques, pharmaceutiques ou de sage-femme — `CIRC-44228`
+- Application de la loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie - dispositions entrant en vigueur le 1er janvier 2019 — `CIRC-44237`
+- Information du 31 décembre 2018 relative au parc d'hébergement des demandeurs d'asile et des bénéficiaires de la protection internationale — `CIRC-44276`
+
+## 2019
+
+- Architecture de la marque France — `CIRC-44223`
+- Instruction relative à la consultation par les agents de police judiciaire adjoints et les gardes champêtres des informations issues des applications dénommées Système d’immatriculation des véhicules (SIV) et Système national des permis de conduire (SNPC) — `CIRC-44437`
+- accompagnement des collectifs d'agriculteurs en transition agro-écologique : groupements d'intérêt économique et environnemental et groupes Ecophyto 30 000 du plan Ecophyto — `CIRC-44285`
+- CIRCULAIRE N° 1/ARM/DRH-AA/SDEF/BAF/DESC relative aux épreuves de la sélection numéro 2 - session 2019 — `CIRC-44540`
+- CIRCULAIRE N° 6/ARM/DRH-AA/SDEF/BAF/DESC concernant le recrutement de sous-officiers qualifiés sauveteurs plongeurs héliportés, au titre de l’année 2019 - plan 2020 — `CIRC-44359`
+- Instruction interministérielle N°DSS/5B/5D/2019/2 du 4 janvier 2019 relative à l’exonération des primes exceptionnelles prévue par l’article 1er de la loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales — `CIRC-44239`
+- INSTRUCTION N° DGOS/R1/DSS/DGCS/DSR/2019/28 du 06 février 2019 relative à l’appel à projets auprès des ARS pour la modernisation des structures sanitaires et médico-sociales destinées à la prise en charge des accidentés de la route — `CIRC-44388`
+- Circulaire du 7 janvier 2019 portant exemption de la taxe spéciale sur certains véhicules routiers (TSVR) de certains véhicules — `CIRC-44250`
+- Circulaire du 7 janvier 2019 relative aux modalités de promotion applicables à tous les personnels titulaires des catégories A, B et C, gérés par le ministère de la transition écologique et le ministère de la cohésion des territoires et des relations avec les collectivités territoriales au titre de 2020 — `CIRC-44314`
+- INSTRUCTION N° 1294/ARM/SGA/DRH-MD/FM relative au rôle, à la composition et au fonctionnement de la commission ministérielle consultative relative au dispositif d’aide de solidarité destiné aux enfants des ex-membres des forces supplétives et assimilés ayant servi l’armée française pendant la guerre d’Algérie — `CIRC-44298`
+- INSTRUCTION N° 2019-01/ONACVG relative au dispositif d’aide de solidarité à destination des enfants d’ex-membres des formations supplétives et assimilés ayant servi l’armée française pendant la guerre d’Algérie — `CIRC-44258`
+- INSTRUCTION N° 402/ARM/EMAT/PS/BORG/ relative aux missions et à l'organisation du commandement du renseignement — `CIRC-44394`
+- Instruction technique cadrant les éléments complémentaires attendus dans les contenus de formation relatifs au transport de longue durée d'animaux vivants en vue de l'obtention du certificat de compétence pour les conducteurs et les convoyeurs d'animaux vivants — `CIRC-44257`
+- CIRCULAIRE N° DGOS/R1/2018/3 du 08 janvier 2019 relative à la deuxième délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2018 — `CIRC-44241`
+- CIRCULAIRE N° DGOS/R1/2019/4 du 08 janvier 2019 relative à la campagne tarifaire et budgétaire 2018 des établissements de santé — `CIRC-44242`
+- Information du 9 janvier 2019 relative à la réorganisation de l'appui aux demandes de laissez-passer consulaires (LPC) et aux modalités de centralisation des demandes — `CIRC-44247`
+- Modalités de financement de la gestion des effluents d’élevage dans le cadre du Plan de Compétitivité et d'Adaptation des Exploitations — `CIRC-44256`
+- Note d’information du 9 janvier 2019 relative aux montants maximaux bruts mensuels des indemnités de fonction des titulaires de mandats locaux applicable à partir du 1er janvier 2019 — `CIRC-44473`
+- Circulaire du 10 janvier 2019 relative à l’évaluation professionnelle des agents de la direction de la protection judiciaire de la jeunesse — `CIRC-44385`
+- Circulaire du 11 janvier 2019 présentant les dispositions relatives à l’aide juridique du décret n°2018-928 du 29 octobre 2018 relatif au contentieux de la sécurité sociale et de l'aide sociale et du décret n° 2018-1280 du 27 décembre 2018 portant diverses dispositions relatives à l’aide juridique — `CIRC-44255`
+- CIRCULAIRE N° 26/ARM/DRH-AA/SDEF/BAF/DESC relative au recrutement d’élèves par concours sur épreuves pour l’admission à l’école d’enseignement technique de l’armée de l’air 722 de Saintes – concours 2019 — `CIRC-44499`
+- Centres éducatifs fermés — `CIRC-44271`
+- Note de service relative au détachement et à l'intégration dans le corps des personnels de direction pour l'année 2019 — `CIRC-44294`
+- Conditions d’inscription sur la liste d’aptitude aux emplois d’agent de direction des organismes de mutualité sociale agricole pour l'année 2020 — `CIRC-44284`
+- INSTRUCTION N° 19001111/ARM/SGA/DAF - N° 19000590/ARM/SGA/DRH-MD relative au contrôle interne de la chaîne « ressources humaines - gestion administrative - solde » du ministère des armées — `CIRC-44357`
+- INSTRUCTION N° 9937/ARM/DCSEA/SD-RH/GDC/PM/RFR portant organisation de l'enseignement militaire supérieur du deuxième degré au service des essences des armées — `CIRC-44300`
+- CIRCULAIRE N° 500434/ARM/SSA/DGRH/B3P relative à l’ouverture, au titre de l’année 2019, d’un concours de sélection militaire en vue d’une admission en école de formation des infirmiers anesthésistes, cycle 2020-2022 — `CIRC-44574`
+- INSTRUCTION N° DGOS/PF2/2019/9 du 16 janvier 2019 relative au cahier des charges et à l’appel à candidature des centres labellisés de nutrition parentérale à domicile — `CIRC-44313`
+- INSTRUCTION N° DGOS/PF4/2019/11 du 16 janvier 2019 relative aux programmes de recherche sur les soins et l’offre de soins pour l’année 2019 — `CIRC-44319`
+- INSTRUCTION N° DGOS/R4/2019/10 du 16 janvier 2019 relative au développement des soins de réhabilitation psychosociale sur les territoires — `CIRC-44293`
+- NOTE-CIRCULAIRE N° 501050/ARM/RH-AT/RESERVE/CHANC relative à l'établissement des travaux d'avancement aux différents grades d'officiers de la réserve opérationnelle de l'armée de terre pour l'année 2019 — `CIRC-44547`
+- CIRCULAIRE N° 0-1484-2019/ARM/DPMM/FORM relative à l’admission dans un parcours marine nationale/maistrance – défense, d’étudiants en brevet de technicien supérieur dans le cadre d’un partenariat entre un lycée civil de Brest et le Lycée naval de Brest pour l’année scolaire 2019-2020 — `CIRC-44376`
+- Circulaire du 17 janvier 2019 concernant le montant des plafonds de ressources, des correctifs pour charges familiales et des tranches de ressources pour l’admission à l’aide juridictionnelle à compter du 18 janvier 2019 — `CIRC-44332`
+- Instruction relative aux orientations pour l’année 2019 de la politique d’accueil et d’intégration des étrangers en France — `CIRC-44275`
+- Instruction relative à l’organisation de la campagne complémentaire d’information et de distribution préventive de comprimés d’iode stable dans un rayon de 10 à 20 km autour des CNPE exploités par EDF — `CIRC-44287`
+- Maîtrise des retraits d'engagement d'années antérieures — Mise en œuvre du processus dans Chorus — `CIRC-44283`
+- Note de service relative à l'inscription sur la liste d'aptitude pour l'accès au grade de personnel de direction de classe normale au titre de l'année 2019 — `CIRC-44259`
+- Note technique du 17 janvier 2019 relative aux moyens alternatifs de défense extérieure contre l’incendie des bâtiments d’élevage relevant de la législation des installations classées pour la protection de l’environnement — `CIRC-44354`
+- CIRCULAIRE N° 122/ARM/DCSEA/SD-RH/GDC/PM/GEST relative à l’admission au choix au stage de formation des sous-officiers du service des essences des armées en 2019 — `CIRC-44302`
+- CIRCULAIRE N° 94/ARM/DCSEA/SD-RH/GDC/PM/RFR relative à l’enseignement militaire supérieur de deuxième degré - admission au cycle de formation 2019-2021 du brevet technique pour les officiers logisticiens des essences et admission au cycle de formation 2018-2020 du brevet technique pour les élèves ingénieurs militaires des essences — `CIRC-44343`
+- Convention de délégation de gestion relative à la partie forfaitaire du marché mixte relatif à la concession de droit d'usage et de maintenance des logiciels SAS (DGDDI) — `CIRC-44277`
+- Convention de délégation de gestion relative à la partie forfaitaire du marché mixte relatif à la concession de droit d'usage et de maintenance des logiciels SAS (INSEE) — `CIRC-44278`
+- Convention de délégation de gestion relative à la partie forfaitaire du marché mixte relatif à la concession de droit d'usage et de maintenance des logiciels SAS (SG) — `CIRC-44279`
+- Convention de délégation de gestion relative à la partie forfaitaire du marché mixte relatif à la concession de droit d'usage et de maintenance des logiciels SAS (SRE) — `CIRC-44280`
+- Développement du chant choral à l'école — `CIRC-44322`
+- Dispositif d'aide exceptionnelle au redémarrage de l’activité pour les entreprises du secteur du tourisme de Saint-Martin et Saint-Barthélemy — `CIRC-44317`
+- Note de gestion du 21 janvier 2019 relative au don de jours de repos à un parent d’un enfant gravement malade élargi aux bénéfices des proches aidants de personnes en perte d’autonomie ou présentant un handicap — `CIRC-44406`
+- Circulaire du 22 janvier 2019 relative à la fiscalité applicable aux tabacs manufacturés — `CIRC-44290`
+- Gestion des pensions de retraite — `CIRC-44461`
+- Gestion des pensions de retraite — `CIRC-44759`
+- Mise en œuvre de la mobilisation nationale pour les habitants des quartiers — `CIRC-44291`
+- Circulaire du 23 février 2019 - Note d’information relative à la transmission à la DGCL des budgets primitifs des régions, des départements, de la « Ville de Paris », de la Collectivité de Corse, de la Métropole de Lyon et des Collectivités territoriales uniques de Martinique et Guyane - exercice 2019 — `CIRC-44466`
+- Circulaire du 23 janvier 2019 relative aux modalités d’évaluation et de notation des fonctionnaires des corps propres à l’administration pénitentiaire au titre de l’année 2018 — `CIRC-44333`
+- Concours externes supplémentaires de personnels enseignants du premier degré de l'enseignement public au titre des académies de Créteil et de Versailles - session 2019 — `CIRC-44409`
+- Instruction du 23 janvier 2019 - Note d’information relative à la transmission à la DGCL des budgets primitifs des grandes communes, des métropoles, des communautés urbaines, des grandes communautés d’agglomération et des établissements publics territoriaux (EPT) - exercice 2019 — `CIRC-44474`
+- Instruction du 23 janvier 2019 - Note d’information relative à la transmission à la DGCL des états de notification 1253 et 1259 - exercice 2019 — `CIRC-44470`
+- NOTE D’INFORMATION N° DGOS/PF2/2019/16 du 23 janvier 2019 relative à l’enquête achat et consommation des médicaments à l’hôpital menée par l’ATIH — `CIRC-44315`
+- Organisation du baccalauréat général et technologique dans les centres ouverts à l'étranger - Session 2019 — `CIRC-44292`
+- Préparation des rapports annuels de performances de l'exercice 2018 — `CIRC-44288`
+- Circulaire du 24 janvier 2019 relative à la taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés — `CIRC-44316`
+- Instruction du 25 février 2019 - Note d’information relative au recensement des régies pour le remboursement de l’indemnité de responsabilité due aux régisseurs d’État au sein des polices municipales — `CIRC-44476`
+- Modalités de mise en œuvre du volet action-collective du Dispositif National d’Aide à l'investissement immatériel pour les entreprises agroalimentaires — `CIRC-44377`
+- INSTRUCTION N° 596/ARM/CAB/CM31 relative à la politique d'achat du ministère des armées — `CIRC-44360`
+- Note du 28 janvier 2019 relative à la présentation des dispositions du décret n°2018-931 du 29 octobre 2018 modifiant le décret n°78-381 du 20 mars 1978 relatif aux conciliateurs de justice — `CIRC-44382`
+- Calendrier de la session 2019 des baccalauréats général et technologique dans les académies de la Guadeloupe, de la Guyane, de la Martinique, de La Réunion et de Mayotte — `CIRC-44330`
+- Circulaire du 29 janvier 2019 relative à l’obligation pour le responsable légal de désigner le conducteur d’un véhicule détenu par une personne morale à la suite de la commission d’une infraction — `CIRC-44383`
+- Lancement de la procédure budgétaire 2020 — réunions techniques — `CIRC-44318`
+- Mise en œuvre de la carte de collectionneur d'armes à feu de la catégorie C — `CIRC-44321`
+- Diplôme de compétence en langue — `CIRC-44329`
+- Mouvement des inspecteurs d'académie- inspecteurs pédagogiques régionaux (IA-IPR) année scolaire 2019-2020 — `CIRC-44366`
+- Procédure de validation des acquis de l'expérience — `CIRC-44353`
+- mouvement des inspecteurs de l'éducation nationale année scolaire 2019-2020 — `CIRC-44367`
+- Épreuves de physique-chimie et de sciences de la vie et de la Terre : évaluation des compétences expérimentales - pour la session 2019 du baccalauréat série S — `CIRC-44387`
+- Circulaire n° DGEFP/SDPAE/MIP/METH/MPP/2019/17 du 31 janvier 2019 relative au Fonds d'inclusion dans l'emploi en faveur des personnes les plus éloignées du marché du travail (parcours emploi compétences, insertion par l'activité économique, entreprises adaptées, groupements d'employeurs pour l'insertion et la qualification — `CIRC-44413`
+- INSTRUCTION 501246/ARM/RH-AT/BPEMS/CS relative à l’attribution de l’indemnité pour services en campagne au sein de l’armée de terre — `CIRC-44500`
+- Instruction du 31 janvier 2019 du gouvernement relative à la communication autour de l’accélération de la couverture numérique des territoires — `CIRC-44411`
+- liste d'aptitude d'accès au corps des inspecteurs de l'éducation nationale au titre de l'année 2019 — `CIRC-44364`
+- CIRCULAIRE N°500891/ARM/SSA/DGRH/CHANC/RES relative à la notation en 2019 des militaires de la réserve opérationnelle du service de santé des armées — `CIRC-44680`
+- Actualisation de l'outil2BPSS d'aide à la budgétisation des dépenses de personnel — `CIRC-44351`
+- Circulaire du 4 février 2019 relative à l’accompagnement par l’Etat des projets d’aménagement des territoires — `CIRC-44430`
+- INSTRUCTION N° 5300/ARM/GEND/DPMGN/SDC/BFORM relative à l'enseignement militaire supérieur scientifique et technique de la gendarmerie — `CIRC-44393`
+- INSTRUCTION N° DGCS/SD1/2019/24 du 04 février 2019 relative à la mise en œuvre territoriale de la stratégie de prévention et de lutte contre la pauvreté dans son volet « Contractualisation entre l’Etat et les départements d’appui à la lutte contre la pauvreté et d’accès à l’emploi » — `CIRC-44421`
+- Application des règles européennes de concurrence relatives aux aides publiques aux activités économiques — `CIRC-44368`
+- Circulaire du 05/02/19 - Note d’information relative aux compensations financières des transferts de compétences inscrites dans la loi de finances initiale pour 2019 — `CIRC-44662`
+- Circulaire d’application des décrets n° 2018-935 et n° 2018-936 du 30 octobre 2018 — `CIRC-44378`
+- Conditions d'octroi des aides à l'installation. Valeur SMIC net annuel — `CIRC-44380`
+- Modalités du déploiement du livret scolaire unique (LSU) dans les établissements de l'enseignement agricole — `CIRC-44379`
+- Note d'information n° 887 relative aux dispositifs de retraite en faveur des fonctionnaires handicapés — `CIRC-44398`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/5B/2019/29 du 6 février 2019 relative à l'exonération de primes exceptionnelles prévue par la loi n° 2018-1213 du 24 décembre 2018 portant mesures d'urgence économiques et sociales modifiant l'instruction interministérielle n° DSS/5B/5D/2019/2 du 4 janvier 2019 — `CIRC-44362`
+- INSTRUCTION N° 0-3056-2019/ARM/DPMM/1 relative à l’attribution du brevet de qualification militaire supérieure dans la marine — `CIRC-44511`
+- Instruction du Gouvernement du 6 février 2019 relative aux thèmes prioritaires d’actions en matière de prévention des risques naturels et hydrauliques pour 2019 à 2021 — `CIRC-44389`
+- NOTE D'INFORMATION N° DGOS/PF4/2019/31 du 07 février 2019 relative à la dématérialisation des demandes d’autorisation temporaire d’utilisation nominative — `CIRC-44397`
+- Certification et contrôle des matériels forestiers de reproduction. Réglementation et nouveau manuel de procédures — `CIRC-44410`
+- Circulaire du 8 février 2019 relative au renforcement et à la coordination de la lutte contre l’habitat indigne — `CIRC-44384`
+- Instruction du Gouvernement du 8 février 2019 relative au déploiement des dispositifs adultes-relais et FONJEP dans le cadre de la mobilisation nationale pour les habitants des quartiers — `CIRC-44403`
+- Obligations légales de débroussaillement — `CIRC-44405`
+- Création du dispositif des classes Pierre de Coubertin-Alice Milliat — `CIRC-44412`
+- INSTRUCTION N° 501972/ARM/DCSSA/AF/CIS relative au contrôle interne fonctionnel des processus support du service de santé des armées — `CIRC-44644`
+- CIRCULAIRE N° DSS/1A/DGOS/R2/2019/35 du 12 février 2019 relative à la mise en œuvre de la réforme du financement des transports pour patients (article 80 de la loi de financement de la sécurité sociale pour 2017) — `CIRC-44400`
+- Convention de délégation de gestion relative à l'expérimentation d'une mutualisation des opérations entre le centre de prestations financières du secrétariat général et le service facturier du service de contrôle budgétaire et comptable ministériel des ministères économiques et financiers (opérations de la direction générale des entreprises) et son avenant n° 1 — `CIRC-44407`
+- INSTRUCTION N° DGOS/PF5/2019/32 du 12 février 2019 relative au lancement opérationnel du programme HOP’EN — `CIRC-44396`
+- Circulaire du 14 février 2019 relative à l'intervention des forces de sécurité intérieure au sein des établissements pénitentiaires dans des circonstances exceptionnelles — `CIRC-44423`
+- Circulaire du 14/02/19 - Note d’information relative à la mise en œuvre de l’article L1511-1 du code général des collectivités territoriales (CGCT) : rapport annuel sur les dépenses consacrées aux aides d'État en 2018 par les collectivités territoriales et leurs groupements — `CIRC-44663`
+- Circulaire du 15 février 2019 - Note d’information relative aux informations fiscales utiles à la préparation des budgets primitifs locaux pour 2019 — `CIRC-44555`
+- Circulaire relative à la mise en œuvre du contrôle interne budgétaire dans les ministères pour 2019 — `CIRC-44402`
+- INSTRUCTION N° 100/ARM/CAB relative aux opérations d'investissement du ministère des armées — `CIRC-44516`
+- INSTRUCTION N° 1618/ARM/CAB sur le déroulement des opérations d'armement — `CIRC-44542`
+- INSTRUCTION N° 708/ARM/RH-AT/PRH/LEG relative à la formation du personnel de la réserve opérationnelle de l'armée de terre — `CIRC-44577`
+- INSTRUCTION n° 0-2512-2019/ARM/DPMM/1 relative aux entretiens de carrière du personnel officier de la marine — `CIRC-44513`
+- NOTE D'INFORMATION N° DGCS/SPA/DGS/EA4/2019/38 du 15 février 2019 relative à la prévention du risque de brûlure par eau chaude sanitaire et du risque de légionellose dans les établissements d'hébergement pour personnes âgées ou pour personnes handicapées — `CIRC-44427`
+- Organisation des conférences immobilières 2019 — `CIRC-44401`
+- CIRCULAIRE N° 161/ARM/DRH-AA/SDEF/BAF/DESC relative à l’accès à la spécialisation de conducteur de travaux de l’infrastructure de l’air par la formation – session 2019 – plan 2021 — `CIRC-44719`
+- Instruction du Gouvernement du 18 février 2019 relative à l’actualisation de la liste indicative des sites majeurs restant à classer au titre des articles L. 341-1 et suivants du code de l'environnement — `CIRC-44417`
+- NOTE D’INFORMATION INTERMINISTERIELLE N° DGOS/PF2/PF4/DSS/1C/ DGS/PP2/ /2019/39 du 18 février 2019 relative à l’arrêt de la prise en charge de certains médicaments au titre d’une autorisation temporaire d’utilisation — `CIRC-44415`
+- Circulaire du 19 février 2019 relative à l’expérimentation d’une limitation de la durée cumulée des contrôles effectués par les administrations sur les petites et moyennes entreprises dans les régions Auvergne-Rhône-Alpes et Hauts-de-France — `CIRC-44408`
+- Instruction du Gouvernement relative au déploiement de l'éthylotest antidémarrage en tant qu'alternative à la suspension administrative du permis de conduire — `CIRC-44639`
+- Instruction du Gouvernement relative au déploiement de l'éthylotest antidémarrage en tant qu'alternative à la suspension administrative du permis de conduire. La présente instruction expose le nouveau cadre juridique et les modalités de mise en œuvre de ce dispositif prévu au nouvel article R. 224-6 du code de la route — `CIRC-44641`
+- Note technique du 21 février 2019 relative au décret n°2018-1217 du 24 décembre 2018 pris en application des articles 56 et 57 de la loi n°2018-727 du 10 août 2018 pour un État au service d’une société de confiance — `CIRC-44420`
+- Obligations des redevables de la taxe spéciale sur certains véhicules routiers (TSVR) — `CIRC-44416`
+- Sécurité routière au sein de l'Etat et de ses établissements publics - Nomination au sein de chaque département ministériel d'un haut fonctionnaire à la sécurité routière — `CIRC-44424`
+- Circulaire du 22 février 2019 relative à l’appel à projets du fonds en faveur de l’égalité professionnelle dans la fonction publique de l’État — `CIRC-44425`
+- Note technique du 22 février 2019 relative à la prise en compte des effets sur la santé de la pollution de l’air dans les études d’impact des infrastructures routières — `CIRC-44436`
+- CIRCULAIRE N° 3831/ARM/DGA/DRH/SDGS/OAC relative à la notation 2019 des officiers des corps de l’armement — `CIRC-44709`
+- Contributions indirectes - Régime fiscal des bières contenant des colorants — `CIRC-44419`
+- INSTRUCTION INTERMINISTERIELLE relative aux recommandations de prise en charge des accidents d'exposition au sang et aux liquides biologiques (AES) survenant dans un environnement professionnel et des accidents d'exposition sexuelle — `CIRC-44696`
+- Instruction interministérielle N°DGCS/SD3B/DGOS/DGS/CNSA/2019/44 du 25 février 2019 relative à la mise en œuvre de la stratégie nationale pour l'autisme au sein des troubles du neuro-développement 2018-2022 — `CIRC-44453`
+- Note de gestion du 25 février 2019 relative à l’attribution de l’indemnité de sujétions horaires (ISH) à certains agents de l’État affectés dans les ports décentralisés — `CIRC-44442`
+- Note technique du 25 février 2019 relative aux modalités d’organisation de l’appui des établissements publics aux services déconcentrés de l’Etat dans le cadre des instructions en police administrative de l’eau et de la nature — `CIRC-44418`
+- Taux de base applicable entre le 1er février 2019 et le 31 juillet 2019 aux prêts bonifiés à l'agriculture — `CIRC-44471`
+- Instruction relative au dispositif de surveillance des cas groupés de gastro-entérites aiguës médicalisées en lien avec une origine hydrique plausible — `CIRC-44552`
+- Recomposition de l’organe délibérant des établissements publics de coopération intercommunale à fiscalité propre l’année précédant celle du renouvellement général des conseils municipaux — `CIRC-44433`
+- Saisie administrative à tiers détenteur – Application aux organismes publics nationaux — `CIRC-44434`
+- Convention de délégation de gestion relative au financement des loyers, charges et autres taxes par le Secrétariat général – Service de l'environnement professionnel via le programme 156 — `CIRC-44435`
+- Instruction relative à l'application de la loi pour une immigration maîtrisée, un droit d'asile effectif et une intégration réussie - dispositions relatives au séjour et à l'intégration entrant en vigueur le 1er mars 2019 — `CIRC-44431`
+- NOTE D'INFORMATION N° DGS/VSS1/2019/50 du 28 février 2019 relative à la surveillance du moustique Aedes albopictus en France métropolitaine en 2019 dans les départements classés au niveau albopictus 0, réalisée dans le cadre de la mise en oeuvre de l’instruction N° DGS/RI1/2015/125 du 16 avril 2015 et à la prévention et à la préparation de la réponse au risque de dissémination d’arboviroses par les moustiques vecteurs dans les départements classés au titre des 1° et 2° de l’article 1er de la loi n° 64-1246 du 16 décembre 1964 — `CIRC-44478`
+- REGIME FISCAL DES PRODUITS ENERGETIQUES DESTINES A LA NAVIGATION MARITIME et DESTINES A LA CONSTRUCTION, AU DEVELOPPEMENT, A LA MISE AU POINT, AUX ESSAIS ET A L’ENTRETIEN DES NAVIRES ET DE LEURS MOTEURS — `CIRC-44426`
+- Accélération du relogement des bénéficiaires de la protection internationale — `CIRC-44438`
+- Application d’un intérêt de retard en cas de paiement tardif de certaines créances recouvrées par les comptables de la direction générale des douanes et droits indirects — `CIRC-44439`
+- INSTRUCTION N° 61/DRH-AA/DIR relative à l’homologation des blessures de guerre dans l’armée de l’air — `CIRC-44571`
+- INSTRUCTION N° 642/ARM/RH-AT/LEG relative à l'organisation des périodes militaires d'initiation ou de perfectionnement à la défense nationale dans l'armée de terre — `CIRC-44502`
+- Circulaire du 6 mars 2019 Remboursement d’une fraction de la taxe intérieure de consommation sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs : Taux de remboursement pour le premier semestre 2019 — `CIRC-44440`
+- NOTE D'INFORMATION N° DGS/PP2/DGOS/1C/DSS/PF2/2019/22 du 6 mars 2019 relative à la possibilité pour les établissements de santé, à titre transitoire et dérogatoire, à compter du 27 janvier 2019, de se fournir, acheter, utiliser et prendre en charge les produits sous le régime de produits thérapeutiques annexes (PTA) dans certaines conditions — `CIRC-44457`
+- Remboursement d’une fraction de la taxe intérieure de consommation sur le gazole utilisé par les transporteurs routiers de marchandises: Taux de remboursement pour le premier semestre 2019 — `CIRC-44441`
+- Circulaire du 7 mars 2019 relative au plan d’action national mis en place en soutien aux commerçants et aux collectivités territoriales impactés par les manifestations de « gilets jaunes » — `CIRC-44452`
+- Circulaire relative à la réforme de la procédure de poursuite pénale de la fraude fiscale et au renforcement de la coopération entre l'administration fiscale et la Justice en matière de lutte contre la fraude fiscale — `CIRC-44444`
+- Circulaire du 11 mars 2019 - Dotations et fonds de soutien à l’investissement en faveur des territoires en 2019 — `CIRC-44658`
+- NOTE D'INFORMATION N° DGOS/maladies rares/2019/51 du 11 mars 2019 relative à l'appel à projets 2019 pour la production de protocoles nationaux de diagnostics et de soins (PNDS) pour les maladies rares — `CIRC-44451`
+- Prise en charge des victimes d'actes de terrorisme — `CIRC-44445`
+- CIRCULAIRE N° 502655/ARM/SSA/DGRH/CH relative à l’admission à l’état de militaire de carrière des militaires infirmiers et techniciens des hôpitaux des armées soumis aux lois et règlements applicables aux sous-officiers servant en vertu d’un contrat pour l’année 2019 — `CIRC-44635`
+- Note du 12 mars 2019 relative aux compétences des collectivités territoriales en matière d’exploitation des aérodromes et d’organisation des services de transport aérien public — `CIRC-44752`
+- CIRCULAIRE N° 526/ARM/DCSEA/SDRH/GDC/PM/GEST relative à l’application au service des essences des armées des dispositions des articles R4133-1 à R4133-9 du code de la défense (partie réglementaire) pris pour l’application de l’article L4133-1 du code de la défense (partie législative) relatif aux changements d’armée ou de corps, au titre de l’année 2019 — `CIRC-44518`
+- INSTRUCTION N° 503464/ARM/DCSSA/DPS/PS relative au système de management intégré du Service de santé des armées — `CIRC-44650`
+- INSTRUCTION N° 538/ARM/EMM/DRES relative à la fonction de « correspondant réserve » au profit du personnel de la réserve opérationnelle de la Marine nationale — `CIRC-44503`
+- INSTRUCTION N° DS/DSC1/2019/56 du 13 mars 2019 relative aux modalités d’expertise et d’organisation des mesures de compensation applicables aux demandes de libre établissement ou de prestations de services des ressortissants de l’Union européenne pour l'activité du canyonisme — `CIRC-44490`
+- Nomenclature commentée des recettes du CAS Pensions - Année 2019 — `CIRC-44446`
+- INSTRUCTION N° DGOS/R1/2019/55 du 14 mars 2019 relative aux coefficients applicables aux tarifs des établissements de santé mentionnés au d) de l’article L. 162-22-6 du code de la sécurité sociale — `CIRC-44448`
+- INSTRUCTION N°DSS/2C/2019/54 du 14 mars 2019 relative à la mise en œuvre du dispositif de retraite anticipée pour incapacité permanente — `CIRC-44449`
+- Note d'information relative aux modalités de mise en œuvre de l'usage de caméras individuelles par les agents de police municipale et des traitements de données à caractère personnel provenant de ces caméras individuelles — `CIRC-44454`
+- Circulaire du 15 mars 2019 relative à la campagne budgétaire 2019 des établissements et services concourant à la mission de protection judiciaire de la jeunesse — `CIRC-44485`
+- Epreuve d'évaluation des compétences expérimentales du baccalauréat, série STL - Session 2019 — `CIRC-44458`
+- INSTRUCTION 554/ARM/EMM/DRES relative à la commission consultative de la réserve opérationnelle de la marine — `CIRC-44531`
+- Accès au grade de la hors-classe des professeurs agrégés — `CIRC-44455`
+- Accès au grade de la hors-classe des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive, des psychologues de l'éducation nationale et des conseillers principaux d'éducation — `CIRC-44456`
+- CIRCULAIRE N° 28/ARM/DRH-AA/SDEF/EPA749/CDT/BE portant sur l’admission dans les classes de l’enseignement secondaire de l’école des pupilles de l’air pour l’année scolaire 2019-2020 — `CIRC-44716`
+- Certification d'aptitude professionnelle et baccalauréat professionnel — `CIRC-44459`
+- Note technique du 18 mars 2019 portant sur les objectifs 2019 en termes de contrôle de la sécurité des navires — `CIRC-44570`
+- INSTRUCTION N° 0-5929-2019/ARM/DPMM/FORM relative aux écoles de conduite de la marine et brevet militaire de conduite — `CIRC-44506`
+- CIRCULAIRE N° 0-3991-2019/ARM/DPMM/1/E relative au classement du personnel officier sous-marinier — `CIRC-44504`
+- Circulaire du 20 mars 2019 relative à la présentation des dispositions destinées à lutter a priori contre les reconnaissances frauduleuses de paternité et de maternité — `CIRC-44480`
+- INSTRUCTION N° 0-8422-2019/ARM/DPMM/CPM relative à l'homologation des blessures de guerre du personnel de la marine nationale — `CIRC-44512`
+- INSTRUCTION N° DSS/SD1/1B/DGOS/CNAM/2019/60 du 20 mars 2019 relative à la mise en œuvre du contrat de praticien territorial médical de remplacement et à l’extension de la couverture sociale du contrat de praticien territorial de médecine ambulatoire — `CIRC-44678`
+- Régime fiscal des produits énergétiques destinés à la navigation aérienne — `CIRC-44489`
+- Stratégie « Bienvenue en France ». – articulation des procédures de préinscription des étudiants internationaux et d’attribution des bourses et exonérations de droits d’inscription par les ambassades et les établissements — `CIRC-44618`
+- CIRCULAIRE N° 503171/ARM/SSA/DGRH/B3P/ relative à l'attribution de la prime de haute technicité aux sous-officiers du service de santé des armées au titre de l’année 2019 — `CIRC-44738`
+- Circulaire relative à la programmation et au suivi des actions financées par la contribution vie étudiante et de campus — `CIRC-44464`
+- Circulaire relative à la programmation et au suivi des actions financées par la contribution vie étudiante et de campus — `CIRC-44494`
+- INSTRUCTION N° 503170/ARM/SSA/DGRH/B3P relative à l'attribution de la prime de haute technicité aux sous-officiers du service de santé des armées — `CIRC-44646`
+- Note technique du 21 mars 2019 relative au recours à la réserve opérationnelle de la Marine Nationale pour des emplois dans les centres régionaux opérationnels de surveillance et de sauvetage (CROSS) en mer — `CIRC-44479`
+- Convention de délégation de gestion relative au financement de projets de la direction générale des Finances publiques via le fonds de transformation ministériel du secrétariat général des ministères économiques et financiers (FTM) — `CIRC-44463`
+- INSTRUCTION N° 14758/ARM/DGA/SMQ/D relative aux missions et à l'organisation du service des systèmes numériques de l’armement — `CIRC-44643`
+- Note d'information du 22 mars 2019 relative à la généralisation du dispositif d'anti-démarrage par éthylotest électronique sur proposition des commissions médicales en charge du contrôle médical de l'aptitude à la conduite — `CIRC-44608`
+- Règles d'utilisation des flux de gestion des dépenses de l'État dans Chorus — `CIRC-44462`
+- CIRCULAIRE N° 1209/ARM/DCSCA/BGC/RF relative à l'organisation et au déroulement du concours sur titres pour le recrutement dans le corps des commissaires des armées, aux grades de commissaire principal et de commissaire en chef de deuxième classe servant sous contrat en 2019 — `CIRC-44576`
+- Circulaire du 25 mars 2019 concernant la présentation des dispositions relative à la justice pénale des mineurs de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice — `CIRC-44606`
+- Circulaire du 25 mars 2019 de présentation des entrées en vigueur des dispositions civiles de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice — `CIRC-44482`
+- Circulaire du 25 mars 2019 relative aux modalités de vote des personnes détenues pour l'élection des représentants au Parlement européen du 26 mai 2019 — `CIRC-44484`
+- Circulaire du 25 mars 2019 relative à la première présentation des dispositions de procédure pénale de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice — `CIRC-44483`
+- Circulaire du 25 mars 2019 relative à la première présentation des dispositions relatives aux peines de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice — `CIRC-44601`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/SD2B/2019/65 du 25 mars 2019 relative à la revalorisation au 1er avril 2019 des prestations familiales servies en métropole — `CIRC-44472`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/SD2B/2019/66 du 25 mars 2019 relative à la revalorisation au 1er avril 2019 des prestations familiales servies en Guadeloupe, en Guyane, en Martinique, à la Réunion, à Saint-Barthélemy, à Saint-Martin et à Mayotte — `CIRC-44475`
+- INSTRUCTION N° 503181/ARM/EMAT/PS/BAJ relative aux missions et à l'organisation du commandement terre pour le territoire national — `CIRC-44522`
+- INSTRUCTION N° 503184 relative aux missions et à l’organisation du quartier général du corps de réaction rapide – France — `CIRC-44508`
+- INSTRUCTION N° DSS/SD2A/2019/61 du 21 mars 2019 fixant les montants de l’abattement mentionné à l’article L. 861-2 du code de la sécurité sociale à compter des allocations versées au titre du mois d’avril 2019 — `CIRC-44468`
+- Application des articles 197 à 199 du Code des Douanes de l’Union dans le cadre du dépôt temporaire des marchandises — `CIRC-44465`
+- Circulaire du 26 mars 2019 relative à la dotation politique de la ville (DPV) pour 2019 — `CIRC-44559`
+- Concours particulier créé au sein de la dotation générale de décentralisation (DGD) pour les bibliothèques municipales et intercommunales et les bibliothèques départementales — `CIRC-44496`
+- INSTRUCTION INTERMINISTERIELLE N° DGOS/PF2/DSS/1C/2019/67 du 26 mars 2019 relative à l’incitation à la prescription hospitalière de médicaments biologiques similaires, lorsqu’ils sont délivrés en ville — `CIRC-44469`
+- INSTRUCTION N° 4519/ARM/RH-AT/PRH/SOFF relative aux modalités d’admission dans le corps des sous-officiers de carrière de l’armée de terre — `CIRC-44630`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er avril 2019 — `CIRC-44487`
+- NOTE D'INFORMATION N° DGOS/PF2/2019/69 du 27 mars 2019 relative à la traçabilité des dispositifs médicaux implantables dans les établissements de santé et aux outils d’autoévaluation et d’accompagnement disponibles — `CIRC-44477`
+- CONVENTION DE DELEGATION DE GESTION ADMINISTRATIVE ET DE PRE-LIQUIDATION DE LA PAYE DES AGENTS AFFECTES DANS LES SERVICES ET DIRECTIONS DE L’ADMINISTRATION CENTRALE DE LA DGFIP ET DES AGENTS ASSIMILES, ENTRE LE SERVICE D'APPUI AUX RESSOURCES HUMAINES (SARH) ET LES SERVICES DE L’ADMINISTRATION CENTRALE DE LA DIRECTION GENERALE DES FINANCES PUBLIQUES — `CIRC-44488`
+- Instruction relative à l'exécution des marchés publics écrits et non écrits par carte d'achat dans le cadre des services de l’État — `CIRC-44573`
+- Programme national d'oeuvres pour l'enseignement de français pour l'année scolaire 2019-2020 — `CIRC-44495`
+- CIRCULAIRE N° 35/ARM/DRHAA/SDEF/EPA749/CDT/BE portant sur l'admission dans les classes préparatoires à l'enseignement supérieur et aux grandes écoles de l'École des pupilles de l'air pour l’année scolaire 2019-2020 — `CIRC-44636`
+- CIRCULAIRE N°501790/ARM/SGA/DCSID/STG/SDPRH/BGPM/SGCI relative à l'organisation et au déroulement du concours sur titres ouverts en 2019 pour le recrutement dans le corps des ingénieurs militaires d'infrastructure de la défense au titre de l'article 5. du décret n° 2010-1239 du 20 octobre modifié portant statut particulier du corps des ingénieurs militaires d'infrastructure de la défense — `CIRC-44532`
+- CIRCULAIRE N°501801/ARM/SGA/DCSID/STG/SDPRH/BGPM/SGCI relative à l'organisation et déroulement du concours sur titres ouvert en 2019 pour le recrutement dans le corps des ingénieurs militaires d'infrastructure de la défense au grade d'ingénieur principal au titre des articles 6.1 et 6.2 du décret n° 2010-1239 du 20 octobre 2010 modifié portant statut particulier du corps des ingénieurs militaires d'infrastructure de la défense — `CIRC-44507`
+- CIRCULAIRE N°501802/ARM/SGA/DCSID/STG/SDPRH/BGPM/SGCI relative à l'organisation et déroulement du concours sur titres ouvert en 2019 pour le recrutement dans le corps des ingénieurs militaires d'infrastructure de la défense au grade d'ingénieur principal au titre de l'article 8.2 a) du décret n° 2010-1239 du 20 octobre modifié portant statut particulier du corps des ingénieurs militaires d'infrastructure de la défense — `CIRC-44533`
+- Circulaire du 2 avril 2019 relative aux obligations de transmission de déclaration d’intérêts et de déclaration de situation patrimoniale liées à l’occupation de certains emplois et fonctions au sein du ministère de la justice — `CIRC-44598`
+- Convention de délégation de gestion relative au financement du projet DIADEM via le fonds de transformation ministériel du secrétariat général des ministères économiques et financiers — `CIRC-44534`
+- Circulaire du 4 avril 2019 relative à la lutte contre les discriminations, les propos et les comportements haineux — `CIRC-44602`
+- CIRCULAIRE N° 7165/ARM/DGA/DRH/D relative au concours sur titres pour le recrutement au grade d'ingénieur dans le corps militaire des ingénieurs de l'armement — `CIRC-44628`
+- NOTE D'INFORMATION N° DGOS/PF3/R3/2019/91 du 5 avril 2019 relative aux modalités d'approbation par les agences régionales de santé des conventions constitutives des groupements de coopération — `CIRC-44572`
+- Note MENH1903530N relative au détachement et à l'intégration dans le corps des IA-IPR et des IEN au titre de l'année 2019-2020 — `CIRC-44536`
+- Programme de 2019 des opérations statistiques et de contrôle de gestion des directions d'administration centrale — `CIRC-44562`
+- Circulaire du 8 avril 2019 relative à la présentation des dispositions immédiatement applicables de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice relatives aux alternatives aux poursuites, aux poursuites et au jugement — `CIRC-44603`
+- Circulaire du 8 avril 2019 relative à la présentation des dispositions immédiatement applicables de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice relatives à l’enquête et à l’instruction — `CIRC-44604`
+- Concours général des lycées — `CIRC-44563`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er mai 2019 — `CIRC-44561`
+- Mise en oeuvre de la procédure de réallocation du Grand plan d'investissement(GPI) — `CIRC-44556`
+- CIRCULAIRE N° 682/ARM/DCSEA/SDRH/GDC/PM/CHANC relative aux conditions d'attribution du diplôme de qualification supérieure à des sous-officiers du service des essences des armées et à des sous-officiers de la spécialité « soutien pétrolier » du service des essences des armées au titre de l'année 2019 — `CIRC-44710`
+- CIRCULAIRE N° 683/ARM/DCSEA/SDRH/GDC/PM/CHANC relative aux modalités d'admission des sous-officiers du service des essences des armées servant sous contrat dans le corps des sous-officiers de carrière du service des essences des armées et des sous-officiers de la spécialité « soutien pétrolier » du service des essences des armées servant sous contrat dans le corps des sous-officiers de carrière de la spécialité « soutien pétrolier » du service des essences des armées pour l'année 2019 — `CIRC-44633`
+- Sécurité routière, désignation d'interlocuteurs départementaux pour le développement de clubs locaux "entreprises et sécurité routière" — `CIRC-44549`
+- Circulaire du 3 mai 2019 relative au régime fiscal du gaz naturel à usage carburant — `CIRC-44623`
+- Note de service MENH1905304N relative aux Opérations de mutation des inspecteurs de l'éducation nationale sur les postes à profil pour l'année scolaire 2019-2020 n°2019-020 — `CIRC-44539`
+- RÉGIME D’EXONÉRATION DE LA TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES POUR UN USAGE AUTRE QUE CARBURANT OU COMBUSTIBLE — `CIRC-44553`
+- Activités de services à la personne : déclaration et agrément des organismes de services à la personne — `CIRC-44550`
+- INSTRUCTION relative à la généralisation du dispositif de préfiguration d’éthylotest antidémarrage (EAD) prévue par l’arrêté du 30 octobre 2016 relatif aux modalités de prescription et de mise en oeuvre du dispositif d'antidémarrage par éthylotest électronique sur proposition des commissions médicales primaires en charge du contrôle médical de l'aptitude à la conduite — `CIRC-44558`
+- Mise en œuvre de la suspension temporaire des études dite période de césure dans les établissements publics — `CIRC-44560`
+- Modalités d'affectation et d'organisation de l'année de stage des lauréats des concours de recrutement des maîtres des établissements d'enseignement privés des premier et second degrés sous contrat — `CIRC-44565`
+- Note de service relative à la titularisation au 1er septembre 2019 des personnels de direction recrutés au 1er septembre 2018 — `CIRC-44535`
+- CIRCULAIRE N° 4971/ARM/DRH-AA/SDGR/BGA/DGA relative à l'admission à l'état de sous-officier de carrière de l'armée de l'air au titre de l'année 2019 — `CIRC-44632`
+- Circulaire du 12 avril 2019 de présentation des dispositions relatives à l'acquisition de la nationalité française par naissance et résidence en France des enfants nés à Mayotte de parents étrangers — `CIRC-44600`
+- Circulaire du 12 avril 2019 relative à l'expérimentation du télétravail au sein des services parisiens de l’Administration centrale du ministère de la justice (hors délégations interrégionales) — `CIRC-44599`
+- Circulaire du 12 avril 2019 relative à la présentation des dispositions de droit pénal et de procédure pénale de la loi n°2019-290 du 10 avril 2019 visant à renforcer et garantir le maintien de l'ordre public lors des manifestations — `CIRC-44652`
+- Note de gestion du 12 avril 2019 relative à la mise en oeuvre du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel (RIFSEEP) concernant le corps des chargés d’études documentaires (CED) affectés aux MTES/MCTRCT — `CIRC-44597`
+- Présentation de la loi visant à renforcer et garanti le maintien de l'ordre public lors des manifestations — `CIRC-44548`
+- Accès à l'échelon spécial du grade de classe exceptionnelle des professeurs certifies, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive, des psychologues de l'éducation nationale et des conseillers principaux d'éducation - année 2019 — `CIRC-44579`
+- Affectation à Wallis-et-Futuna des personnels enseignants du second degré, d'éducation et psychologues de l'éducation nationale - rentrée scolaire de février 2020 — `CIRC-44589`
+- Gestion des biens culturels mobiliers d'intérêt public appartenant à l'Etat dans les administrations — `CIRC-44551`
+- NOTE D'INFORMATION INTERMINISTERIELLE N° DGOS/PF2/DSS/1C/2019/90 du 15 avril 2019 relative à la prise en charge de la spécialité pharmaceutique SPINRAZA® (nusinersen) dans « le traitement de l’amyotrophie spinale 5q » — `CIRC-44554`
+- NOTE D'INFORMATION N° DGOS/PF1/2019/86 du 15 avril 2019 relative à l'organisation des revues de projets d'investissement 2019 bénéficiant d'un accompagnement financier de l'échelon national — `CIRC-44557`
+- CIRCULAIRE N° 0-10619-2019/ARM/DPMM/PRH relative aux mesures transitoires concernant certaines normes médicales d'aptitude — `CIRC-44578`
+- CIRCULAIRE N° 2019-195/ARM/SGA/DCSID/STG/SDPRH/BGPM/SCHANC relative aux circuits de notation pour le cycle 2018 - 2019 et au fusionnement pour le tableau d'avancement 2020 des officiers du corps des ingénieurs militaires d'infrastructure de la défense d'active et de la réserve opérationnelle, et des aspirants — `CIRC-44654`
+- Formation continue des enseignants — `CIRC-44564`
+- INSTRUCTION N° 504158/ARM/EMAT/PS/BAJ relative aux missions et à l’organisation des écoles de Saint-Cyr Coëtquidan — `CIRC-44675`
+- Note technique du 17 avril 2019 pour la mise en oeuvre de la campagne de labellisation ÉcoQuartier 2019 — `CIRC-44593`
+- Epreuves anticipées obligatoires et épreuves orale de contrôle de français des baccalauréats général et technologique - Session 2021 — `CIRC-44615`
+- Epreuves communes de contrôle continu d'histoire géographie des baccalauréats général et technologique pour la session 2021 — `CIRC-44609`
+- Epreuves communes de contrôle continu de langues vivantes A et B des baccalauréats général et technologique - Session 2021 — `CIRC-44610`
+- Epreuves communes de contrôle continu de mathématiques du baccalauréat technologique - Session 2021 — `CIRC-44612`
+- Epreuves communes de contrôle continu des enseignements de spécialité suivis uniquement pendant la classe de première de la voie générale du baccalauréat général - Session 2021 — `CIRC-44613`
+- Epreuves communes de contrôle continu des enseignements de spécialité suivis uniquement pendant la classe de première de la voie technologique du baccalauréat technologique - Session 2021 — `CIRC-44614`
+- Epreuves communes de contrôle continu pour l'enseignement scientifique du baccalauréat général - Session 2021 — `CIRC-44611`
+- INSTRUCTION N° DGCS/SD2B/2019/93 du 18 avril 2019 relative aux orientations stratégiques et principes de gestion 2019 des points accueil écoute jeunes (PAEJ) — `CIRC-44595`
+- INSTRUCTION N° DGCS/SD2B/2019/93 du 18 avril 2019 relative aux orientations stratégiques et principes de gestion 2019 des points accueil écoute jeunes (PAEJ) — `CIRC-44677`
+- Information relative aux missions et au fonctionnement des centres provisoires d'hébergement — `CIRC-44596`
+- Instruction interministérielle relative au transport de certaines marchandises dangereuses intéressant le ministère de l'intérieur, prise en application de l'article 1er de l'arrêté du 29 mai 2009 modifié relatif au transport de marchandises dangereuses par voies terrestres (dit "arrêté TMD") — `CIRC-44566`
+- Mise à disposition de la Nouvelle-Calédonie des personnels enseignants du second degré, d'éducation et psychologues de l'éducation nationale - rentrée scolaire de février 2020 — `CIRC-44587`
+- Préparation des volets « performance » des projets annuels de performance (PAP) du PLF 2020 et élaboration des documents de politique transversale — `CIRC-44625`
+- CIRCULAIRE N° DS/DIR/2019/108 du 19 avril 2019 relative à l’intégration du sport dans les contrats de ville — `CIRC-44771`
+- Circulaire du 19 avril 2019 relative à la simplification et renforcement de l'attractivité des fonctions de conciliateur de justice — `CIRC-44651`
+- Oeuvres et thèmes de référence pour les épreuves de l'enseignement artistique pour l'année scolaire 2019-2020 et la session 2020 des baccalauréats général et technologique — `CIRC-44616`
+- Preuve du statut douanier des produits de la pêche maritime débarqués dans les ports français et conditions d’exonération des droits à l’importation — `CIRC-44568`
+- Programme complémentaire national pour l'enseignement optionnel de la musique en classe de première des baccalauréats général et technologique - Année scolaire 2019-2020 — `CIRC-44617`
+- Circulaire relative à la mise en œuvre du « centre d’assistance » prévu par la Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles — `CIRC-44622`
+- Accès à la classe exceptionnelle des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive, des conseillers principaux d'éducation et des psychologues de l'éducation nationale - année 2019 — `CIRC-44582`
+- Accès à la classe exceptionnelle du corps des professeurs agrégés - année 2019 — `CIRC-44581`
+- Circulaire du 23 avril 2019 relative à la protection fonctionnelle des agents de la direction de la protection judiciaire de la jeunesse — `CIRC-44607`
+- Circulaire du 23 avril relative à l'aide à la transformation des débits de tabacs — `CIRC-44575`
+- CIRCULAIRE N° 747/ARM/DCSEA/SD-RH/GDC/PM/GEST relative à la gestion de la mobilité du personnel militaire du service des essences des armées pour 2020 — `CIRC-44736`
+- Circulaire du 24 avril 2019 de présentation des dispositions des règlements (UE) n°2016/1103 et n°2016/1104 du Conseil du 24 juin 2016 mettant en oeuvre une coopération renforcée dans le domaine de la compétence, de la loi applicable, la reconnaissance et l'exécution des décisions, en matière de régimes matrimoniaux et d'effets patrimoniaux des partenariats enregistrés — `CIRC-44741`
+- INSTRUCTION N° DGCS/2A/5A/5C/2019/95 du 24 avril 2019 relative aux orientations de l'exercice 2019 pour la campagne budgétaire des services mandataires judiciaires à la protection des majeurs et des services délégués aux prestations familiales — `CIRC-44626`
+- Affectation en qualité de fonctionnaire stagiaire des lauréats des concours et des examens professionnalisés du second degré - rentrée 2019 — `CIRC-44620`
+- Baccalauréats général et technologique. Classe terminale des séries générales et de la série technologique Techniques de la musique et de la danse. Programme de langues et cultures de l'§Antiquité pour l'année scolaire 2019-2020 — `CIRC-44629`
+- Circulaire du 25 avril 2019 relative à l’ouverture du casier judiciaire national pour les élections européennes du 26 mai 2019 et aux modalités de délivrance du bulletin n°2 électoral — `CIRC-44605`
+- Doctrine d'emploi des référents sûreté — `CIRC-44583`
+- Déploiement de l'application iCatNat relative à la dématérialisation de la procédure de reconnaissance de l'état de catastrophe naturelle - Ouverture du service de dépôt en ligne des demandes de reconnaissance au profit des communes — `CIRC-44594`
+- INSTRUCTION N° 3696/ARM/EMA/PERF/REG portant organisation du centre d'analyse en lutte informatique défensive — `CIRC-44684`
+- INSTRUCTION N° 3697/ARM/EMA/PERF/REG portant organisation du centre d’audits de la sécurité des systèmes d’information — `CIRC-44685`
+- INSTRUCTION N°DGCS/5C/DSS/1A/CNSA/DESMS/2019/100 du 25 avril 2019 relative aux orientations de l’exercice 2019 pour la campagne budgétaire des établissements et services médico-sociaux accueillant des personnes en situation de handicap et des personnes âgées — `CIRC-44634`
+- Préparation des stationnements des grands groupes de gens du voyage — `CIRC-44585`
+- RÉGIME D’EXONÉRATION DE LA TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES UTILISES POUR LA PRODUCTION D’ÉLECTRICITÉ — `CIRC-44580`
+- CIRCULAIRE N° 760/ARM/DCSEA/SDRH/BGC/PM/CHANC relative au recrutement au choix au grade de lieutenant au titre de l'année 2020 dans le corps des officiers logisticiens des essences parmi les personnels sous-officiers — `CIRC-44681`
+- Circulaire du 26 avril 2019 relative à l’élaboration de la deuxième liste des assesseurs des tribunaux pour enfants du territoire hexagonal et de la première liste des assesseurs des tribunaux pour enfants des départements et collectivités d’Outre-mer — `CIRC-44653`
+- INSTRUCTION N° DGS/PP/2019/103 du 30 avril 2019 relative à la mise en oeuvre de la procédure de sanctions financières prononcées par les agences régionales de santé en application des articles L. 5472-1 et L. 5472-2 du code de la santé publique — `CIRC-44660`
+- Instruction interministérielle relative à la coopération navale volontaire — `CIRC-44621`
+- Note d'information du 29 avril 2019 relative aux permis de conduire délivrés par le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord — `CIRC-44693`
+- Le dispositif de participation citoyenne — `CIRC-44631`
+- Mise en place d'une mesure nationale d'aide à l'amélioration des peuplements forestiers (transformation) pour l'année 2019 — `CIRC-44667`
+- Note technique du 30 avril 2019 relative à la mise en oeuvre du plan d’action pour une politique apaisée de restauration de la continuité écologique des cours d’eau — `CIRC-44619`
+- Choeurs régionaux d'enseignants — `CIRC-44669`
+- Plan d’actions pour la filière numérique et des systèmes d’information et de communication — `CIRC-44638`
+- Commémorations des 10 et 23 mai 2019 — `CIRC-44642`
+- INSTRUCTION N° DGOS/SR1/2019/106 du 3 mai 2019 relative aux enquêtes réalisées par la DGOS auprès des ARS au cours de l’année 2019 — `CIRC-44627`
+- Conséquences à tirer sur le droit au séjour et l'accès à la nationalité française de propos ou d'actes à caractère raciste ou antisémite tenus ou commis par un étranger — `CIRC-44645`
+- INSTRUCTION N° DREES/2019/107 du 06 mai 2019 relative aux enquêtes réalisées par la DREES auprès des ARS pour l’année 2019 — `CIRC-44699`
+- CIRCULAIRE N° DGOS/R1/2019/110 du 07 mai 2019 relative à la première délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2019 — `CIRC-44656`
+- CIRCULAIRE N° DGOS/R1/2019/111 du 07 mai 2019 relative à la campagne tarifaire et budgétaire 2019 des établissements de santé — `CIRC-44657`
+- CIRCULAIRE N° DGOS/R1/2019/111 du 07 mai 2019 relative à la campagne tarifaire et budgétaire 2019 des établissements de santé — `CIRC-44729`
+- INSTRUCTION N° 13883/ARM/SGA/DPMA et N° 1680/ARM/DCSCA/SD\_DIEJ/BREG portant charte d'archivage du service du commissariat des armées — `CIRC-44730`
+- INSTRUCTION N° DSS/4B/2019/114 du 07 mai 2019 relative la procédure d'agrément des accords locaux et plans d'actions du régime général — `CIRC-44676`
+- Instruction du Gouvernement du 7 mai 2019 relative au projet de territoire pour la gestion de l’eau — `CIRC-44640`
+- Circulaire du 9 mai 2019 relative à l’amélioration du traitement des violences conjugales et à la protection des victimes — `CIRC-44706`
+- INSTRUCTION N° DGCS/5A/1A/5C/2019/112 du 09 mai 2019 relative à la campagne budgétaire du secteur "Accueil, hébergement et insertion" pour 2019 — `CIRC-44671`
+- Instruction relative aux modalités d'exercice du droit de vote par procuration — `CIRC-44637`
+- Avancement à la hors classe des maîtres contractuels ou agréés à titre définitif des établissements d'enseignement privés sous contrat relevant des échelles de rémunération des professeurs agrégés, certifiés, professeurs de lycée professionnel et des professeurs d'éducation physique et sportive - année 2019 — `CIRC-44720`
+- Avancement à la hors classe des maîtres contractuels ou agréés à titre définitif des établissements d'enseignement privés sous contrat relevant des échelles de rémunération des professeurs des écoles - année 2019 — `CIRC-44722`
+- Conférences de budgétisation de l'année 2019 — `CIRC-44655`
+- INSTRUCTION N° DGCS/SD1B/2019/109 du 10 mai 2019 relative à la généralisation de l'expérimentation des Points conseil budget — `CIRC-44682`
+- INSTRUCTION N° DGOS/R1/2019/113 du 10 mai 2019 relative à la mise en œuvre de la campagne tarifaire régionale 2019 des établissements de santé financés sous OQN — `CIRC-44672`
+- Note technique du 10 mai 2019 relative à la mise en oeuvre du plan d’actions pour les services d’eau potable et d’assainissement en Guadeloupe, Guyane, Martinique, Réunion, Mayotte et Saint-Martin — `CIRC-44659`
+- Procédure de reconnaissance de l'état de catastrophe naturelle - Révision des critères permettant de caractériser l'intensité des épisodes de sécheresse-réhydratation des sols à l'origine de mouvements de terrain différentiels — `CIRC-44648`
+- CIRCULAIRE N° 834/ARM/DCSEA/SDRH/GDC/PM/CHANC relative aux modalités de notation des réservistes opérationnels du service des essences des armées pour le cycle 2018-2019 — `CIRC-44686`
+- Campagne de candidatures à l'Institut Universitaire de France (IUF) – promotion 2020 — `CIRC-44751`
+- Aides spécifiques à certains bacheliers — `CIRC-44670`
+- Déploiement de l'application Tango — `CIRC-44668`
+- INSTRUCTION N° DGEFP/METH/2019/119 du 14 mai 2019 relative au Fonds d’inclusion dans l’emploi - notification complémentaire-crédits régionaux 2019 au titre du fonds d’accompagnement à la transformation des entreprises adaptées — `CIRC-44769`
+- CIRCULAIRE N° 503806/ARM/RH-AT/SDR/BC/RDT relative aux concours des chefs de musique de 2e classe dans les armées en 2020, épreuves d’admissibilité et d’admission, modalités d’inscription, modalités et procédures d’intégration, programmes — `CIRC-44750`
+- CIRCULAIRE N° 503806/ARM/RH-AT/SDR/BC/RDT relative aux concours des chefs de musique de 2e classe dans les armées en 2020, épreuves d’admissibilité et d’admission, modalités d’inscription, modalités et procédures d’intégration, programmes — `CIRC-44791`
+- CIRCULAIRE N° SG/2019/117 du 15 mai 2019 relative aux modalités de mise en oeuvre du fonds d’intervention régional en 2019 — `CIRC-44674`
+- Circulaire DHOS/O4 no 2006-293 du 3 juillet 2006 relative à l’activité de soins de chirurgie cardiaque — `CIRC-44664`
+- Circulaire DHOS/O4 no 2007/390 du 29 octobre 2007 relative aux activités de soins de neurochirurgie — `CIRC-44666`
+- Contributions indirectes - Taux réduits pour les bières produites par des petites brasseries indépendantes — `CIRC-44665`
+- Instruction relative au fonds d’aide aux groupements d’employeurs associatifs et aux pôles territoriaux de coopération associatifs — `CIRC-44718`
+- Attendus de fin d'année et repères annuels de progression — `CIRC-44695`
+- Circulaire DGS/SD 2B/DHOS/O4 no 2005-576 du 23 décembre 2005 relative à l’autorisation et au fonctionnement des installations de chirurgie esthétique — `CIRC-44673`
+- Circulaire relative à la mobilisation nationale pour l'emploi et la transition écologique et numérique — `CIRC-44679`
+- Note technique du 16 mai 2019 relative à la répartition de la dotation de solidarité urbaine et de cohésion sociale (DSU) pour l’exercice 2019 — `CIRC-44732`
+- Note technique du 20 mai 2019 relative à la dotation de compensation des EPCI pour l’exercice 2019 — `CIRC-44731`
+- Circulaire du 22 mai 2019 portant publication de la décision de délégation de signature du directeur interrégional des douanes et droits indirects à Metz en date du 6 mai 2019 accordée aux agents du Service national douanier de la fiscalité routière — `CIRC-44691`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/5B/DGOM/2019/123 du 22 mai 2019 relative à l’exonération de cotisations et contributions patronales dans les départements d’outre-mer, à Saint-Barthélemy et à Saint-Martin — `CIRC-44690`
+- REGIME FISCAL DES PRODUITS ENERGETIQUES DESTINES A LA NAVIGATION AERIENNE — `CIRC-44692`
+- Sections binationales Bachibac — `CIRC-44688`
+- Sections internationales arabes. Programme limitatif de l'enseignement de langue et littérature arabes - Sessions 2020, 2021 et 2022 — `CIRC-44689`
+- Sections internationales japonaises. Programme limitatif de l'enseignement de langues et littérature - Session 2020 — `CIRC-44687`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/5C/DSS/1A/DGS/SP2/SP3/2019/126 du 24/05/2019 relative à la campagne budgétaire pour l'année 2019 des établissements et services médico-sociaux accueillant des personnes confrontées à des difficultés spécifiques : appartements de coordination thérapeutique (ACT), lits halte soins santé (LHSS), centres d'accueil et d'accompagnement à la réduction des risques pour les usagers de drogues (CAARUD), centres de soins, d'accompagnement et de prévention en addictologie (CSAPA), lits d'accueil médicalisé (LAM), et « Un chez soi d’abord » — `CIRC-44753`
+- INSTRUCTION N° 15559/ARM/SGA/DRH-MD/SDPEP relative à la définition, à la mise en œuvre et au pilotage des politiques d'attribution de la prime de lien au service au sein du ministère des armées — `CIRC-44748`
+- Circulaire du 27 mai 2019 relative à la présentation des dispositions de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice et du décret n°2019-507 du 24 mai 2019 relatives à la procédure pénale applicables aux mineurs — `CIRC-44745`
+- Circulaire du 27 mai 2019 relative à la présentation des dispositions de procédure pénale de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice relatives au jugement applicables au 1er juin 2019 — `CIRC-44744`
+- Circulaire du 27 mai 2019 relative à la présentation des dispositions de procédure pénale de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice relatives à l’enquête et à l’instruction applicables au 1er juin 2019 — `CIRC-44743`
+- Circulaire du 27 mai 2019 relative à la présentation des dispositions relatives à la libération sous contrainte de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice et du décret n°2019-508 du 24 mai 2019 — `CIRC-44746`
+- Circulaire du 28 mai 2019 relative à l’instruction des candidatures des juges des tribunaux de commerce aux fonctions de membre du Conseil national des tribunaux de commerce — `CIRC-44740`
+- L'école maternelle, école du langage — `CIRC-44700`
+- Les langues vivantes étrangères à l'école maternelle — `CIRC-44698`
+- Programme limitatif de l'enseignement de langue et littérature dans les sections internationales espagnoles - Session 2020 et 2021 — `CIRC-44701`
+- Programme limitatif pour l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales en classe de première des baccalauréat général et technologique pour les années scolaires 2019-2020 et 2020-2021. Italien — `CIRC-44705`
+- Programme limitatif pour l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales en classe de première des baccalauréats général et technologique pour les années scolaire 2019-2020 et 2020-2021. Espagnol — `CIRC-44704`
+- Programme limitatif pour l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales en classe de première des baccalauréats général et technologique pour les années scolaires 2019-2020 et 2020-2021 - Allemand — `CIRC-44703`
+- Programme limitatif pour l'enseignement de spécialité de langues, littératures t cultures étrangères et régionales en classe de première des baccalauréats général et technologique pour les années scolaires 2019-2020 et 2020-2021 - Anglais — `CIRC-44702`
+- Un apprentissage fondamental à l'école maternelle : découvrir les nombres et leurs utilisations — `CIRC-44697`
+- INSTRUCTION N° DSS/SD2A/SD3C/SD5B/SD5D/2019/116 du 29 mai 2019 relative aux contrats d'assurance maladie complémentaire bénéficiant d’aides fiscales et sociales — `CIRC-44711`
+- Note d'information du 29 mai 2019 relative à la modification de l'arrêté du 12 janvier 2012 fixant les conditions de reconnaissance et d'échange des permis de conduire délivrés par les États n'appartenant ni à l'Union européenne, ni à l'Espace économique européen — `CIRC-44728`
+- Note du 29 mai 2019 relative à l’avis conforme délivré par l’Agence française pour la biodiversité ou, sur délégation, le conseil de gestion sur les autorisations d’activités susceptibles d’altérer de façon notable le milieu marin d’un parc naturel marin — `CIRC-44717`
+- Circulaire du 3 juin 2019 - Note d’information relative à la dotation globale de fonctionnement (DGF) des départements de métropole, des départements d’outre-mer et des collectivités d’outre-mer pour l’exercice 2019 — `CIRC-44734`
+- Circulaire du 3 juin 2019 relative à la présentation des dispositions relatives à l’incompétence des juridictions pénales pour connaître de l’indemnisation des victimes d’actes de terrorisme issues de la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice — `CIRC-44747`
+- INSTRUCTION N° DSS/SD1C/DGS/PP3/2019/130 du 04 juin 2019 relative à la prise en charge des aides auditives dans le cadre de la réforme "100% santé" — `CIRC-44739`
+- Circulaire de rentrée 2019. Ecole inclusive — `CIRC-44727`
+- Circulaire du 5 juin 2019 relative à la transformation des administrations centrales et aux nouvelles méthodes de travail — `CIRC-44726`
+- Note technique du 6 juin 2019 relative à la révision des zones sensibles en application de la directive 91/271/CEE du 21 mai 1991 relative au traitement des eaux urbaines résiduaires (DERU) et à la mise en oeuvre des dispositions de l’article 5.4 de cette directive — `CIRC-44733`
+- NOTE D’INFORMATION N° DGS/SP3/2019/166 du 7 juin 2019 relative au renforcement du partenariat entre les Consultations jeunes consommateurs et les établissements scolaires — `CIRC-44811`
+- Circulaire n° 6092-SG du 12 juin 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l'Etat — `CIRC-44756`
+- Taxe incitative relative à l'incorporation de biocarburants (TIRIB) — `CIRC-44749`
+- CIRCULAIRE N° DGCS/SD3B/2019/138 du 14 juin 2019 relative à la création d’équipes mobiles d’appui médico-social pour la scolarisation des enfants en situation de handicap — `CIRC-44755`
+- Délégations de gestion portant sur les documents « amendes » issus de l'application de recouvrement des « amendes » AMD données par les comptables publics au responsable de l'établissement de services informatiques de Meyzieu — `CIRC-44754`
+- Modalités de mise en œuvre du don de jours de repos et de permissions au ministère de l'intérieur — `CIRC-44757`
+- Modalités d'attribution des bourses d'enseignement supérieur sur critères sociaux, des aides au mérite et des aides à la mobilité internationale pour l'année 2019-2020 — `CIRC-44778`
+- Note technique du 19 juin 2019 relative à la déclinaison régionale du plan Ecophyto II+ — `CIRC-44764`
+- Appel de texte des articles budgétaires et fiscaux pour la préparation du projet de loi de finances pour 2020 (PLF 2020) — `CIRC-44762`
+- Cadre d'évolution des nomenclatures des dépenses budgétaires pour 2020 — `CIRC-44763`
+- Circulaire du 20 juin 2019 relative à la mise en œuvre des allocations pour la diversité dans la fonction publique pour la campagne 2019 - 2020 — `CIRC-44761`
+- Concours national 2019-2020 "Les jeunes et la Sécurité sociale" — `CIRC-44772`
+- Calendrier 2019 du diplôme national du brevet, des baccalauréats, des certificats d'aptitude professionnelle, des brevets d'études professionnelles et des brevets de technicien : notification — `CIRC-44773`
+- Instruction du 24 juin 2019 relative aux aéronefs ultra légers motorisés — `CIRC-44800`
+- NOTE D'INFORMATION N° DGS/PP2/DGOS/PF2/2019/144 du 25 juin 2019 relative à l’actualisation de la hiérarchisation des indications des immunoglobulines humaines polyvalentes — `CIRC-44786`
+- Aménagement des modalités d'instructio n des demandes communales de reconnaissance de l'état de catastrophe naturelle en matière d'inondation par remontée de nappe phréatique et de mouvement de terrain — `CIRC-44770`
+- Droits et taxes applicables aux produits énergétiques à compter du 1er juillet 2019 — `CIRC-44774`
+- Taxe générale sur les activités polluantes — `CIRC-44775`
+- INSTRUCTION INTERMINISTERIELLE DSS/5B/DGTrésor/2019/150 du 28 juin 2019 relative à la dispense temporaire d’affiliation à l’assurance vieillesse obligatoire pour les salariés impatriés — `CIRC-44785`
+- Circulaire du 1er juillet 2019 relative à la présentation du parquet national antiterroriste créé par la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice — `CIRC-44821`
+- circulaire n° 6094-SG du 1er juillet 2019 relative à la création de France Services — `CIRC-44828`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/5B/2019/152 du 02 juillet 2019 relative à l’exploitation commerciale de l’image, du nom et de la voix des sportifs et entraîneurs professionnels — `CIRC-44792`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/SD1A/DGEF/2019/143 du 4 juillet 2019 relative à la coopération entre les services intégrés d’accueil et d’orientation (SIAO) et l’Office français de l’immigration et de l’intégration (OFII) pour la prise en charge des demandeurs d’asile et des bénéficiaires d’une protection internationale — `CIRC-44794`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/SD3A /SD3B/DHUP /PH1/CNSA/DC/2019 /154 du 04 juillet 2019 relative aux modalités de mise en œuvre du forfait pour l'habitat inclusif prévu par le décret n° 2019-629 du 24 juin 2019 — `CIRC-44860`
+- INSTRUCTION N° DJEPVA/SD1A/2019/121 du 4 juillet 2019 relative au déploiement de « la Boussole des jeunes » — `CIRC-44809`
+- Instruction relative aux demandes de visas de long séjour pour études dans le cadre de la directive UE 2016/801 — `CIRC-44817`
+- INSTRUCTION N° DGS/SP3/DSS/MCGRM/CNAM/2019/156 du 5 juillet 2019 relative au dispositif de soutien par le fonds de lutte contre les addictions liées aux substances psychoactives aux actions régionales contribuant à la lutte contre les addictions — `CIRC-44810`
+- Circulaire n° 6097-SG du 8 juillet 2019 relative à la campagne 2019-2020 de recrutement d'apprentis au sien de la fonction publique de l'Etat — `CIRC-44829`
+- CIRCULAIRE N° DGCS/SD3B/2019/172 du 15 juillet 2019 complémentaire à l’instruction n° DGCS/SD3B/2015/98 du 25 mars 2015 relative à la labellisation des centres d’éducation de chiens guides d’aveugles ou d’assistance, à la création d’un certificat national et à l’amélioration de la prise en compte de l’animal pour faciliter l’insertion sociale des personnes handicapées accompagnées d’un chien guide d’aveugle ou d’assistance — `CIRC-44841`
+- Brevet de technicien métiers de la musique — `CIRC-44848`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/SD3B/DGOS/DSS/DIA/2019/179 du 19 juillet 2019 relative à la mise en œuvre des plateformes de coordination et d’orientation dans le cadre des parcours de bilan et intervention précoce des enfants de moins de 7 ans présentant des troubles du neuro-développement — `CIRC-44837`
+- Circulaire modifiant la circulaire n° CPAE1727822C du 19 octobre 2017 relative à l'application des dispositions de l'ordonnance n° 2017-562 du 19 avril 2017 aux professions foraines et circassiennes — `CIRC-44826`
+- Circulaire n° 6100-SG du 23 juillet 2019 relative à l'exemplarité des membres du Gouvernement — `CIRC-44832`
+- Circulaire relative à l’entrée en vigueur de l’interdiction portant sur certains produits phytopharmaceutiques pour des raisons de protection de la santé et de l’environnement, en application de la modification de l’article L 253-8 du code rural et de la pêche maritime — `CIRC-44815`
+- Enseignement au collège. Définition d'un cadre national de la classe de troisième dite "prépa-métiers" — `CIRC-44845`
+- Instruction du Gouvernement du 29 juillet 2019 relative à l’engagement de l’État en faveur d’une gestion économe de l’espace — `CIRC-44820`
+- Instruction du 30 juillet 2019 relative aux équipes territoriales de la réussite républicaine — `CIRC-44835`
+- Aide exceptionnelle aux entreprises commerciales, artisanales et de services sinistrées à la suite des travaux de rénovation de la cathédrale Notre-Dame de Paris — `CIRC-44822`
+- CIRCULAIRE N° SG/POLE SANTE-ARS/DGCS/DGOS/ 2019/182 du 31 juillet 2019 relative à la mobilisation des Agences Régionales de Santé (ARS) en faveur du plan de lutte contre les violences scolaires — `CIRC-44842`
+- Circulaire n° 6102-SG du 31 juillet 2019 relative à la campagne 2019-2020 de l'opération 30 000 stages pour les élèves de troisième des quartiers prioritaires — `CIRC-44830`
+- Circulaire n° 6104-SG du 2 août 2019 relative à la constitution de secrétariats généraux communs aux préfectures et aux directions départementales interministérielles — `CIRC-44834`
+- Circulaire relative à la mobilisation nationale pour l'emploi et la transition écologique — `CIRC-44833`
+- Note technique relative aux autorisations d’urbanisme et prérequis au classement des terrains de camping et des parcs résidentiels de loisirs (PRL) — `CIRC-44844`
+- Amélioration de la coordination du suivi des étrangers incarcérés faisant l'objet d'une mesure d'éloignement — `CIRC-44868`
+- Instruction relative au dispositif d'engagement différencié de sapeurs-pompiers volontaires au sein des services d'incendie et de secours — `CIRC-44843`
+- Mesures en faveur des femmes au sein des services d'incendie et de secours — `CIRC-44849`
+- Transition écologique — `CIRC-44846`
+- Modalités d'attribution des bourses d'enseignement supérieur sur critères sociaux, des aides au mérite et des aides à la mobilité internationale pour l'année 2019-2020 : additif — `CIRC-44861`
+- Plan de lutte contre les violences scolaires — `CIRC-44882`
+- INSTRUCTION INTERMINISTERIELLE N° DGS/EA3/DS/B1/2019/204 du 13 septembre 2019 relative à la procédure d’évaluation des dossiers de candidature déposés dans le cadre de l’appel à projets « Maisons sport-santé » — `CIRC-44865`
+- Aide exceptionnelle aux entreprises commerciales, artisanales et de services ayant subi d’importantes pertes à la suite de l’organisation du sommet du G7 à Biarritz (64) — `CIRC-44862`
+- INSTRUCTION N° DGCS/SD1B/2019/196 du 25 septembre 2019 relative à la mise en œuvre des conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi — `CIRC-44863`
+- Instruction n° DGEFP/SDPAE/METH/2019/217 du 2 octobre 2019 complétant l'instruction n° DGEFP/METH/2019/42 du 21 février 2019 relative au nouveau cadre de référence des entreprises adaptées issu de la loi n° 2018-771 du 5 septembre 2018 : agrément, conventionnement, accompagnement, financement, expérimentations — `CIRC-44873`
+- Circulaire du 11 octobre 2019 relative à la lutte contre les violences scolaires — `CIRC-44874`
+- Circulaire n° 6120/SG du 14 octobre 2019 relative à l’organisation et à la coordination de la communication gouvernementale — `CIRC-44867`
+- Instruction du Gouvernement du 16 octobre 2019 relative aux contrats de transition écologique — `CIRC-44869`
+- INSTRUCTION N° DGT/CT1/2019/226 du 21 octobre 2019 relative à la mise en oeuvre de l'expérimentation de la réalisation de la visite d'information et de prévention des apprentis par un médecin exerçant en secteur ambulatoire — `CIRC-44871`
+- Circulaire du 31 octobre 2019 sur la faculté de suspension, par arrêté préfectoral, de la procédure devant les commissions départementales d’aménagement commercial — `CIRC-44880`
+- Circulaire du 5 novembre 2019 relative à la prestation d’action sociale interministérielle « CESU – garde d’enfant 0/6 ans » — `CIRC-44875`
+- Circulaire du 6 novembre 2019 relative au traitement judiciaire des infractions commises à l'encontre des personnes investies d'un mandat électif et au renforcement des échanges d'informations entre les élus locaux et les procureurs de la République — `CIRC-44888`
+- CIRCULAIRE n° DGOS/R1/2019/233 du 07 novembre 2019 relative à la campagne tarifaire et budgétaire 2019 des établissements de santé — `CIRC-44876`
+- CIRCULAIRE n°DGOS/R2/2019/235 du 07 novembre 2019 relative à l’anticipation des tensions liées aux hospitalisations non-programmées et au déploiement du besoin journalier minimal en lits dans tous les établissements et groupements hospitaliers de territoire — `CIRC-44886`
+- circulaire n° 6126/SG du 19 novembre 2019 relative à l’application à l’Île-de-France de la circulaire du 12 juin 2019 relative à l’organisation territoriale de l’Etat — `CIRC-44884`
+- circulaire n° 6130/SG du 20 novembre 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l'État en Corse — `CIRC-44885`
+- Circulaire du 26 novembre 2019 relative à la médaille nationale de reconnaissance aux victimes du terrorisme — `CIRC-44887`
+- Mise en place des pactes capacitaires impliquant les collectivités locales et les services d'incendie et de secours — `CIRC-44932`
+- INSTRUCTION N° DGS/VSS1/2019/258 du 12 décembre 2019 relative à la prévention des arboviroses — `CIRC-44904`
+- Circulaire du 17 décembre 2019 relative à la compétence nationale concurrente du tribunal de grande instance et de la cour d’assises de Paris dans la lutte contre la criminalité organisée de très grande complexité, et à l’articulation du rôle des différents acteurs judiciaires en matière de lutte contre la criminalité organisée — `CIRC-44898`
+- Circulaire du 2 janvier 2020 relative à la Déclaration d’Échanges de Biens entre États membres de l’Union européenne — `CIRC-44893`
+- Instructions aux membres du Gouvernement à l'approche des élections municipales — `CIRC-44894`
+- Circulaire du 24 décembre 2019 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-44897`
+- Information du 27 décembre 2019 relative à la gestion du parc d'hébergement des demandeurs d'asile et des bénéficiaires de la protection internationale — `CIRC-44902`
+- Circulaire du 30 décembre 2019 relative au barème commun applicable au bénéfice des agents des directions départementales interministérielles pour certaines prestations pour séjours d’enfants — `CIRC-44899`
+- Coopération opérationnelle entre les forces de sécurité de l'Etat et les entreprises de surveillance et de gardiennage — `CIRC-44928`
+
+## 2020
+
+- INSTRUCTION N° DSS/SD1C/2019/265 du 20 décembre 2019 relative à la prise en charge des aides auditives dans le cadre de la réforme « 100% santé » — `CIRC-44905`
+- CIRCULAIRE N° DGOS/R1/2020/4 du 07 janvier 2020 relative à la deuxième délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2019 — `CIRC-44916`
+- CIRCULAIRE n° DGOS/R1/2020/3 du 07 janvier 2020 relative à la campagne tarifaire et budgétaire 2019 des établissements de santé — `CIRC-44914`
+- Circulaire du 10 janvier 2020 relative à la procédure de traitement des situations de surendettement des particuliers — `CIRC-44924`
+- Circulaire du 10 janvier 2020 relative à la protection de la laïcité et à la lutte contre la radicalisation et le communautarisme — `CIRC-44926`
+- Circulaire du 14 janvier 2020 - Dotations et fonds de soutien à l’investissement en faveur des territoires en 2020 — `CIRC-44919`
+- Instruction relative à la mise en œuvre des dispositions de la loi d'orientation des mobilités relatives aux vitesses maximales autorisées sur les routes hors agglomération — `CIRC-44908`
+- Circulaire du 16 janvier 2020 relative au montant des plafonds de ressources, des correctifs pour charges familiales et des tranches de ressources pour l'admission à l'aide juridictionnelle à compter du 17 janvier 2020 — `CIRC-44925`
+- Déroulement des opérations électorales lors des élections au suffrage universel direct — `CIRC-44912`
+- Circulaire du 22 janvier 2020 relative au mécanisme d’alerte concernant les professions réglementées — `CIRC-44927`
+- Instruction du Gouvernement du 27 janvier 2020 relative à la mise en oeuvre du plan d’action pour améliorer la sécurisation des passages à niveau — `CIRC-44923`
+- Circulaire du 28 janvier 2020 relative à la présentation des dispositions de droit civil et de droit pénal immédiatement applicables de la loi n°2019-1480 du 28 décembre 2019 visant à agir contre les violences au sein de la famille et instructions de politique pénale issues des travaux du Grenelle contre les violences conjugales — `CIRC-44922`
+- Actualisation du guide méthodologique d'élaboration du schéma départemental d'analyse et de couverture des risques (SDACR) — `CIRC-44934`
+- Circulaire relative à l'attribution des nuances politiques aux candidats aux élections municipales et communautaires des 15 et 22 mars 2020 — `CIRC-44929`
+- Renforcement de la protection des riverains susceptibles d'être exposés aux produits phytopharmaceutiques — `CIRC-44930`
+- Instruction du Gouvernement du 5 février 2020 relative à la protection des ressources en eau des captages prioritaires utilisés pour la production d’eau destinée à la consommation humaine — `CIRC-44931`
+- INSTRUCTION N° DGCS/SD1B/DIPLP/DGEFP/SD PAE/2020/28 du 12 février 2020 relative à la poursuite de la mise en œuvre territoriale de la stratégie nationale de prévention et de lutte contre la pauvreté notamment dans son volet « contractualisation d’appui à la lutte contre la pauvreté et d’accès à l’emploi » — `CIRC-44942`
+- Circulaire du 17 février 2020 de politique pénale en matière de lutte contre le terrorisme — `CIRC-44937`
+- Circulaire relative à la nouvelle stratégie de marque de |’Etat — `CIRC-44935`
+- CIRCULAIRE n° DGCS/SD2B/DGS/SP1/2020/34 du 20 février 2020 relative à la contractualisation préfet/ARS/département pour la prévention et la protection de l’enfance — `CIRC-44980`
+- CIRCULAIRE relative à la mise en œuvre de l’article 42 de la loi n°2019-1461 du 27 décembre 2019 relative à l’engagement dans la vie locale et à la proximité de l’action publique, traitant de la présentation aux maires de leurs attributions exercées au nom de l’Etat et comme officiers de police judiciaire et de l’état civil — `CIRC-44938`
+- Engagements de l’État pour des services publics écoresponsables — `CIRC-44936`
+- CIRCULAIRE n° DGEFP/MIP/METH/MPP/2020/32 du 28 février 2020 relative au Fonds d’inclusion dans l’emploi en faveur des personnes les plus éloignées du marché du travail (parcours emploi compétences, insertion par l’activité économique, entreprises adaptées, groupements d’employeurs pour l’insertion et la qualification) — `CIRC-44957`
+- Circulaire cadre pour la déclinaison territoriale des politiques de prévention de la délinquance et de prévention de la radicalisation pour les années 2020 à 2022 — `CIRC-44944`
+- Présentation des dispositions relatives aux peines et entrant en vigueur le 24 mars 2020 de la loi n°2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice, et des décrets n° 2020-81, 2020-128, 2020-187 des 3 et 18 février et 3 mars 2020 — `CIRC-44955`
+- Organisation des élections municipales des 15 et 22 mars 2020 en situation d'épidémie de coronavirus COVID-19 — `CIRC-44943`
+- Gestion des pensions de retraite — `CIRC-44965`
+- Circulaire du 14 mars 2020 relative à l'adaptation de l'activité pénale et civile des juridictions aux mesures de prévention et de lutte contre la pandémie COVID-19 — `CIRC-44946`
+- Décisions prises pour lutter contre la diffusion du Covid-19 en matière de contrôle aux frontières — `CIRC-44947`
+- Circulaire du 25 mars 2020 de présentation des dispositions applicables pendant l'état d'urgence sanitaire et relative au traitement des infractions commises pendant l'épidémie de Covid-19. NOR : JUSD2008353C — `CIRC-44951`
+- Circulaire du 26 mars 2020 de présentation de l'ordonnance n° 2020-304 du 25 mars 2020 portant adaptation des règles applicables aux juridictions de l'ordre judiciaire statuant en matière non pénale et aux contrats de syndic de copropriété. NOR : JUSC2008609C — `CIRC-44953`
+- Circulaire du 26 mars 2020 de présentation des dispositions de l'ordonnance n°2020-303 du 25 mars 2020 portant adaptation de règles de procédure pénale sur le fondement de la loi n°2020-290 du 23 mars 2020 d'urgence pour faire face à l'épidémie de covid-19. NOR : JUSD2008571C — `CIRC-44950`
+- Circulaire du 26 mars 2020 de présentation des dispositions du titre I de l'ordonnance n° 2020-306 du 25 mars 2020 relative à la prorogation des délais échus pendant la période d'urgence sanitaire et à l'adaptation des procédures pendant cette même période. NOR : JUSC2008608C — `CIRC-44952`
+- Présentation des dispositions relatives à l’affectation des détenus et à l’exécution des peines privatives de libertés de l’ordonnance n°2020-303 du 25 mars 2020 portant adaptation de règles de procédure pénale sur le fondement de la loi du 23 mars 2020 d’urgence pour faire face à l’épidémie de covid-19 — `CIRC-44954`
+- Circulaire du 30 mars 2020 de présentation des articles 1er, 2, 3 et 5 de l'ordonnance n° 2020-341 du 27 mars 2020 portant adaptation des règles relatives aux difficultés des entreprises et des exploitations agricoles à l'urgence sanitaire et modifiant certaines dispositions de procédure pénale. NOR : JUSC2008794C — `CIRC-44956`
+- Prolongation des mesures prises pour lutter contre la diffusion du covid-19 en matiére de controle aux frontiéres - métropole et collectivités d’outre-mer — `CIRC-44959`
+- Circulaire de présentation des dispositions du titre I de l’ordonnance n°2020-427 du 15 avril 2020 portant diverses dispositions en matière de délais pour faire face à l’épidémie de covid-19 — `CIRC-44960`
+- Instruction n° DGCS/5C/2020/54 du 17 avril 2020 relative à l'assouplissement des dispositions réglementaires, notamment budgétaires et comptables, applicables aux établissements et services sociaux et médico-sociaux issu de l'ordonnance n° 2020-313 du 25 mars 2020 relative aux adaptations des règles d'organisation et de fonctionnement des établissements sociaux et médico-sociaux, prise en application de la loi n° 2020-290 du 23 mars 2020 d'urgence pour faire face à l'épidémie de covid-19 — `CIRC-44961`
+- CIRCULAIRE n° DGOS/R1/2020/60 du 20 avril 2020 relative à la campagne tarifaire et budgétaire 2020 des établissements de santé — `CIRC-44962`
+- Modalités d'attribution des aides spécifiques : additif — `CIRC-44963`
+- CIRCULAIRE N° SG/2020/65 du 21 avril 2020 relative aux modalités de mise en œuvre du fonds d’intervention régional en 2020 — `CIRC-44964`
+- INSTRUCTION n° DGCS/SD2B/2020/64 du 24 avril 2020 relative aux orientations stratégiques et principes de gestion 2020 des points accueil écoute jeunes (PAEJ) — `CIRC-44988`
+- Instruction du Premier ministre du 04 mai 2020 relative à la mise en œuvre de la capacité nationale de renfort pour les interventions à bord des navires — `CIRC-44966`
+- Circulaire du 5 mai 2020 relative au Coronavirus COVID-19 concernant les conditions et modalités de la reprise progressive d’activité au sein des juridictions judiciaires à compter du 11 mai 2020 — `CIRC-44967`
+- Commémorations nationales 2020 de la mémoire de l’esclavage — `CIRC-44975`
+- Instruction relative à la mise en oeuvre territoriale du déconfinement à compter du 11 mai — `CIRC-44974`
+- Mesures d’adaptation des règles de procédure et d’exécution des subventions publiques au sens de l’article 9-1 de la loi n° 2000-321 du 12 avril 2000, attribuées aux associations, pendant la crise sanitaire — `CIRC-44976`
+- Circulaire du 11 mai 2020 relative à la mise en œuvre des dispositions régissant le droit d’accès à l’information relative à l’environnement — `CIRC-44969`
+- Circulaire relative aux modalités d'attribution d'une aide spécifique d'urgence aux étudiants en situation de précarité à la suite de l'épidémie de Covid-19 — `CIRC-44979`
+- INSTRUCTION n DS/DS2/2020/69 du 11 mai 2020 à relative à la reprise progressive et adaptée aux risques liés à l’épidémie de Covid-19 de la pratique des activités physiques et sportives — `CIRC-44970`
+- Prolongation et adaptation des mesures prises pour lutter contre la diffusion du covid-19 en matière de contrôle aux frontières - métropole et collectivités d'outre-mer — `CIRC-44968`
+- Circulaire du 13 mai 2020 relative à la présentation des dispositions relatives à la détention provisoire de la loi n°2020-546 du 11 mai 2020 prorogeant l’état d’urgence sanitaire et complétant ses dispositions — `CIRC-44971`
+- Avancement à la hors-classe des maîtres contractuels ou agréés à titre définitif des établissements d'enseignement privés sous contrat relevant des échelles de rémunération des professeurs agrégés, des professeurs certifiés, professeurs de lycée professionnel et des professeurs d'éducation physique et sportive et accès à la liste d'aptitude des chaires supérieures - année 2020 — `CIRC-44992`
+- Circulaire du 14 mai 2020 relative à la présentation des nouvelles mesures de police applicables dans le cadre de la prorogation de l’état d’urgence sanitaire et des infractions réprimant leur violation — `CIRC-44972`
+- accès à la classe exceptionnelle des maîtres exerçant dans les établissements d'enseignement privés sous contrat appartenant aux échelles de rémunération des professeurs agrégés, des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d'éducation physique et sportive et des professeurs des écoles - année 2020 — `CIRC-44991`
+- INSTRUCTION n° DGS/SP3/DSS/CNAM/DPPS/2020/89 du 3 juin 2020 relative au dispositif de soutien par le fonds de lutte contre les addictions liées aux substances psychoactives aux actions régionales contribuant à la lutte contre les addictions pour 2020 — `CIRC-44985`
+- Instruction du 15 mai 2020 modalités d’intervention de l’Agence nationale de la cohésion des territoires — `CIRC-44981`
+- Contrôle aux frontières - situation des travailleurs saisonniers et des travailleurs en détachement — `CIRC-44977`
+- Circulaire du 22 mai 2020 de présentation des dispositions du décret n°2020-61° du 22 mai 2020 pris pour l’application de l’article L. 3131-17 du code de la santé publique relatives au juge des libertés et de la détention — `CIRC-44982`
+- Circulaire n°6173-SG du 29 mai 2020 relative aux instructions aux membres du Gouvernement à l'approche des élections municipales — `CIRC-44983`
+- INSTRUCTION N° DS/DS2B/2020/84 du 29 mai 2020 relative à la procédure d’agrément des centres de formation des clubs professionnels — `CIRC-44984`
+- Circulaire du 2 juin 2020 de politique pénale en matière de lutte contre la corruption internationale — `CIRC-44989`
+- Circulaire du 5 juin 2020 relative à la mise en œuvre des allocations pour la diversité dans la fonction publique pour la campagne 2020-2021 — `CIRC-45004`
+- INSTRUCTION n° DS/DS2/2020/93 du 8 juin 2020 relative à la reprise progressive et adaptée aux risques liés à l’épidémie de Covid-19 de la pratique des activités physiques et sportives — `CIRC-44986`
+- prise en charge des surcoûts liés à l'épidémie de covid19 dans le cadre de la reprise des chantiers de bâtiment et de travaux publics exécutés au titre de marchés publics de l'Etat soumis au chapitre Ier du Titre Ier du livre I de la première partie du code de la commande publique — `CIRC-44993`
+- Adaptation des mesures prises pour lutter contre la diffusion de la covid -19 en matière de contrôle aux frontières - métropole et collectivités d’outre-mer — `CIRC-44994`
+- INSTRUCTION n° DGCS/SD1B/2020/99 du 18 juin 2020 relative à à la poursuite du déploiement du label Point conseil budget — `CIRC-45017`
+- Organisation du second tour des élections municipales du 28 juin 2020 en situation d'épidémie de coronavirus COVID-19 — `CIRC-45000`
+- Addendum à l'instruction INTA2006575J du 9 mars 2020 précisant les nouvelles dispositions relatives aux procurations électorales — `CIRC-45001`
+- INSTRUCTION N° DS/DS2/2020/100 du 23 juin 2020 relative à la reprise progressive et adaptée aux risques liés à l’épidémie de Covid-19 de la pratique des activités physiques et sportives (Phase 3) — `CIRC-45006`
+- Instruction du Gouvernement du 23 juin 2020 relative aux conditions de réalisation du bilan triennal et de la procédure de constat de carence au titre de la période 2017-2019 — `CIRC-45007`
+- Instruction relative à la consolidation de l'évaluation de l'expérimentation des Manurhin — `CIRC-45005`
+- Circulaire du 29 juin 2020 relative à la présentation des dispositions des articles 42, 59 et 72 de la loi n°2019-1461 du 27 décembre 2019 relative à l'engagement dans la vie locale et à la proximité de l'action publique — `CIRC-45008`
+- Instruction relative à l'ouverture progressive et différenciée des frontières extérieures — `CIRC-45013`
+- Circulaire du 2 juillet 2020 relative à la prestation d’action sociale interministérielle « CESU – garde d’enfant 0/6 ans » — `CIRC-45014`
+- Procédure d'expertise des opérations immobilières — `CIRC-45047`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/SD1C/2020/125 du 22 juillet 2020 relative à la prise en charge des aides auditives dans le cadre de la réforme « 100% santé » — `CIRC-45027`
+- Circulaire du 24 juillet 2020 relative à la procédure d’homologation des prix de vente au détail des tabacs manufacturés — `CIRC-45022`
+- Baccalauréat général Programme limitatif pour l'enseignement de spécialité de langues, littératures et cultures étrangères et régionales - espagnol en classe terminale pour les années scolaires 2020-2021 et 2021-2022 — `CIRC-45039`
+- obligation de mise en oeuvre d'un examen de proportionnalité dans l'évaluation des projets de normes relatifs à l'accès ou l'exercice d'une profession réglementée — `CIRC-45023`
+- Instruction du 30 juillet 2020 relative à la part exceptionnelle de la dotation de soutien à l’investissement local (DSIL) et à l’accompagnement de la relance dans les territoires — `CIRC-45025`
+- Instruction relative aux modalités de la reprise de l'éloignement des étrangers déboutés de l'asile suite à la fin de l'état d'urgence sanitaire — `CIRC-45060`
+- Circulaire relative à la dévolution au préfet d’un droit de dérogation aux normes réglementaires — `CIRC-45029`
+- Circulaire du 7 août 2020 dérogatoire à la circulaire du 28 mai 2015 relative à la prestation interministérielle "chèque-vacances" au bénéfice des agents de l'Etat — `CIRC-45032`
+- Instruction du Gouvernement relative au relèvement de la vitesse maximale autorisée à 90 km/h - loi n°2019-1428 du 24 décembre 2019 d'orientation des mobilités — `CIRC-45036`
+- Dépenses des collectivités territoriales, de leurs établissements publics et des établissements public de santé pouvant être payées sans ordonnancement, sans ordonnancement préalable ou avant service fait — `CIRC-45031`
+- INSTRUCTION N° DGEFP/SDPAE/MIP-METH/2020/140 du 14 août 2020 relative à la mobilisation des fonds de développement de l'inclusion et du fonds d'accompagnement à la transformation des entreprises adaptées en soutien aux entreprises sociales inclusives — `CIRC-45048`
+- Plan de prévention et de lutte contre les agressions visant les sapeurs-pompiers — `CIRC-45061`
+- INSTRUCTION N° DGCS/SD1A/2020/123 du 21 août 2020 relative aux orientations pour le secteur « Accueil, hébergement et insertion » pour 2020 et 2021 — `CIRC-45045`
+- Circulaire sur le rôle des préfets en matière d'aménagement commercial dans le cadre de la lutte contre l' artificialisation — `CIRC-45033`
+- Note sur l'accès au logement des bénéficiaires de la protection internationale — `CIRC-45034`
+- CIRCULAIRE N° DGOS/R1/2020/137 du 4 août 2020 relative à la première délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2020 — `CIRC-45035`
+- Communication gouvernementale en période préélectorale — `CIRC-45042`
+- Revalorisation de l'indemnité de feu des sapeurs-pompiers professionnels — `CIRC-45041`
+- Circulaire relative à la prise en compte dans la fonction publique de l’État de l'évolution de l'épidémie de covid-19 — `CIRC-45044`
+- Circulaire relative à l'attribution des nuances politiques pour les candidats aux élections sénatoriales du 27 septembre 2020 — `CIRC-45046`
+- Circulaire relative au traitement judiciaire des infractions commises à l'encontre des personnes investies d'un mandat électif et au renforcement du suivi judiciaire des affaires pénales les concernant — `CIRC-45059`
+- Mobilisation des jeunes hauts fonctionnaires sur nos territoires en faveur de la relance — `CIRC-45049`
+- Circulaire interministérielle relative au cahier des charges d'unité d'enseignement pour les élèves polyhandicapés — `CIRC-45054`
+- Circulaire relative à la mise en œuvre des obligations et engagements du Gouvernement en matière d’accessibilité aux personnes en situation de handicap des sites internet,extranet, intranet et applications mobiles publics — `CIRC-45071`
+- Schéma national du maintien de l'ordre — `CIRC-45055`
+- Instruction relative à l'examen anticipé des demandes de titres de séjour des mineurs étrangers confiés au service départemental de l'aide sociale à l'enfance — `CIRC-45056`
+- Circulaire du 23 septembre 2020 relative à la politique pénale en matière de lutte contre les violences conjugales — `CIRC-45058`
+- CIRCULAIRE N° DGEFP/MIP/MPP/2020/163 du 28 septembre 2020 relative à la mise en oeuvre des mesures du plan #1jeune1solution concernant les parcours emploi compétences, complétant la circulaire N° DGEFP/MIP/METH/MPP/2020/32 du 28 février 2020 relative au Fonds d’inclusion dans l’emploi en faveur des personnes les plus éloignées du marché du travail (parcours emploi compétences, insertion par l’activité économique, entreprises adaptées, groupements d’employeurs pour l’insertion et la qualification) — `CIRC-45068`
+- Instruction relative à la relance et l'accompagnement de la mise en place des pactes capacitaires — `CIRC-45057`
+- Circulaire de politique pénale générale — `CIRC-45062`
+- Circulaire du 7 octobre 2020 relative au renforcement du télétravail dans la fonction publique de l’Etat dans le cadre de la crise sanitaire — `CIRC-45063`
+- CIRCULAIRE INTERMINISTERIELLE N° DGCS/SD4/DGT/DGEFP/2020/179 du 09 octobre 2020 relative à la mise en place d'une campagne de recrutement d'urgence sur les métiers du grand âge — `CIRC-45073`
+- INSTRUCTION N° DGCS/SD1B/DIPLP/2020/181 du 20 octobre 2020 modificative relative aux avenants 2020 aux conventions départementales d’appui à la lutte contre la pauvreté et à l’accès à l’emploi — `CIRC-45083`
+- INSTRUCTION N° DGS/CORRUS/PP2/DGOS/PF2/2020/174 du 21 octobre 2020 relative à l’approvisionnement des établissements de santé en doses de la spécialité pharmaceutique VEKLURY® (remdesivir) détenues par l’Agence nationale de santé publique (SpF) — `CIRC-45079`
+- Circulaire relative à la mise en oeuvre territorialisée du plan de relance — `CIRC-45069`
+- Circulaire du 29 octobre 2020 relative à la continuité du service public dans les administrations et les établissements publics de l'Etat dans le contexte de dégradation de la situation sanitaire — `CIRC-45072`
+- CIRCULAIRE N° DGOS/R1/2020/190 du 02 novembre 2020 relative à la campagne tarifaire et budgétaire 2020 des établissements de santé — `CIRC-45075`
+- Circulaire du 2 novembre 2020 visant à renforcer la protection des agents publics face aux attaques dont ils font l’objet dans le cadre de leurs fonctions — `CIRC-45074`
+- Circulaire du 3 novembre 2020 relative à l’organisation de la formation dans les établissements assurant la formation professionnelle des agents publics au regard de la situation sanitaire — `CIRC-45076`
+- Note technique du 5 novembre 2020 relative au cadrage de la réalisation et de la mise à jour des inventaires faune-flore dans le cadre des projets soumis à autorisation environnementale — `CIRC-45135`
+- Instruction du Gouvernement du 13 novembre 2020 relative à l’extension territoriale du programme interministériel et partenarial des « cités éducatives » — `CIRC-45078`
+- circulaire du Premier ministre n° 6225-SG du 13 novembre 2020 relative à la nouvelle gestion des mobilités pour l’État — `CIRC-45080`
+- Circulaire du Premier ministre n° 6227-SG du 17 novembre 2020 relative à la mobilisation interministérielle pour un État plus inclusif — `CIRC-45096`
+- Instruction du 18 novembre 2020 relative au soutien à la rénovation énergétique des bâtiments des collectivités territoriales — `CIRC-45087`
+- Information relative au traitement des demandes de titre de séjour des ressortissants britanniques et des autres ressortissants étrangers membres de leur famille bénéficiaire de l'accord sur le retrait du Royaume-Uni de l'Union européenne conclu le 17 octobre 2019 — `CIRC-45085`
+- Élaboration des contrats territoriaux de relance et de transition écologique — `CIRC-45084`
+- Circulaire du 24 novembre 2020 relative à la lutte contre la haine en ligne — `CIRC-45086`
+- INSTRUCTION INTERMINISTERIELLE N° DGCS/SD5C/DGCL/DGFIP/2020/176 du 26 novembre 2020 relative à la mise à jour du plan comptable M22 applicable aux établissements et services sociaux et médico-sociaux (ESSMS) publics au 1er janvier 2020 et à l’impact de la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé (OTSS) sur le cadre budgétaire d’état des prévisions de recettes et de dépenses (EPRD) M22 — `CIRC-45088`
+- instruction DGS/SP2/2020/224 du 8 décembre 2020 relative à la mise en place de la réforme des centres de lutte anti tuberculeuse (CLAT) — `CIRC-45119`
+- Instruction du 11 décembre 2020 relative à la dotation régionale d’investissement — `CIRC-45110`
+- CIRCULAIRE INTERMINISTERIELLE N° CABINET/2020/228 du 14 décembre 2020 relative au déploiement des tests antigéniques par les collectivités territoriales — `CIRC-45092`
+- CIRCULAIRE INTERMINISTERIELLE N° CABINET/2020/229 du 14 décembre 2020 relative au déploiement des tests antigéniques au sein des entreprises publiques et privées — `CIRC-45093`
+- Circulaire relative à la mise en œuvre de la justice de proximité — `CIRC-45107`
+- INSTRUCTION INTERMINISTERIELLE N° CABINET/2020/234 du 15 décembre 2020 relative à la planification de l’étape 1 du déploiement territorial de la vaccination contre la Covid-19 — `CIRC-45106`
+- Instruction du gouvernement du 15 décembre 2020 relative aux actions nationales de l’inspection des installations classées pour l’année 2021 — `CIRC-45094`
+- CIRCULAIRE N° DGOS/R1/2020/232 du 17 décembre 2020 relative à la troisième campagne tarifaire et budgétaire 2020 des établissements de santé — `CIRC-45112`
+- CIRCULAIRE N° DGOS/R1/2020/233 du 17 décembre 2020 relative à la deuxième délégation des crédits du fonds de modernisation des établissements de santé publics et privés au titre de l'année 2020 — `CIRC-45113`
+- Circulaire du 18 décembre 2020 relative à la reconnaissance des pathologies liées à une infection au SARS-CoV2 dans la fonction publique de l’Etat — `CIRC-45095`
+- Instruction du Gouvernement du 18 décembre 2020 relative à la collecte et au traitement des eaux urbaines résiduaires — `CIRC-45098`
+- Aménagement des modalités d'instruction des demandes communales de reconnaissance de l'état de catastrophe naturelle déposées au titre des phénomènes liés à l'action de la mer et des séismes — `CIRC-45128`
+- Ouverture du module dédié à la gestion des expertises réalisées par les organismes de l'État dans l'application iCatNat — `CIRC-45105`
+- Circulaire du 22 décembre 2020 relative au chèque-vacances au bénéfice des agents de l’État — `CIRC-45104`
+- Circulaire du 22 décembre 2020 relative à l’aide à l’installation des personnels de l’État (AIP) — `CIRC-45103`
+- Circulaire n° 6238-SG du 23 décembre 2020 relative à la mise en œuvre opérationnelle de la stratégie nationale de prévention de la délinquance 2020-2024 — `CIRC-45099`
+- Circulaire de présentation des dispositions en matière d'intermédiation financière des pensions alimentaires issues de la loi n°2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 et du décret n° 2020-1201 du 30 septembre 2020 relatif à l'intermédiation financière des pensions alimentaires prévue à l'article L. 582-1 du code de la sécurité sociale — `CIRC-45123`
+- Circulaire du 24 décembre 2020 relative au barème commun applicable au bénéfice des agents des directions départementales interministérielles pour certaines prestations pour séjours d’enfants — `CIRC-45102`
+- Circulaire du 24 décembre 2020 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-45101`
+- Instruction 6239-SG du 29 décembre 2020 relative aux mesures frontalières mises en oeuvre dans le cadre de l'état d'urgence sanitaire — `CIRC-45111`
+- Circulaire du 30 décembre 2020 relative à l’organisation, au fonctionnement et au contrôle des fonds de pérennité — `CIRC-45114`
+
+## 2021
+
+- INSTRUCTON N° DGEFP/METH/2021/11 du 7 janvier 2021 pour accompagner les entreprises et les groupes dans l’élaboration d’un accord en faveur de l’emploi des travailleurs handicapés en application de l’article L. 5212-8 du code du travail, ainsi que pour agréer, suivre et évaluer cet accord notamment en vue de son renouvellement — `CIRC-45120`
+- Instruction du 8 janvier 2021 relative à la mise en œuvre territorialisée des mesures du plan de relance portées par le ministère de la transition écologique — `CIRC-45118`
+- INSTRUCTION N° DGEFP/SDPFC/MDFF/2021/13 du 11 janvier 2021 relative au déploiement du dispositif « Transitions collectives » prévu par France relance — `CIRC-45160`
+- CIRCULAIRE INTERMINISTERIELLE N° DGCS/DIRECTION/2021/16 du 14 janvier 2021 relative au nouveau dispositif d’accompagnement à l’isolement par les cellules territoriales d’appui à l’isolement — `CIRC-45115`
+- Information relative à la gestion du parc d'hébergement des demandeurs d'asile et des réfugiés — `CIRC-45116`
+- Mise en œuvre du volet « inclusion numérique » du plan de relance — `CIRC-45126`
+- Circulaire du 22 janvier 2021 relative à la réforme de la procédure administrative d’évacuation forcée en cas de « squat » — `CIRC-45125`
+- Instruction du Gouvernement du 22 janvier 2021 relative à la création du bureau d’enquêtes et d’analyses sur les risques industriels (BEA-RI) — `CIRC-45121`
+- CIRCULAIRE INTERMINISTERIELLE N° DGCS/CELLULE GESTION DE CRISE/2021/26 du 25 janvier 2021 relative au déploiement de la phase 1.2 de la campagne vaccinale contre la Covid-19 dans le secteur social et médico-social (hors établissements d'hébergement pour personnes âgées dépendantes - EHPAD) — `CIRC-45127`
+- Instruction n°6245/SG relative aux mesures frontalières mises en œuvre dans le cadre de l'état d'urgence sanitaire — `CIRC-45122`
+- Généralisation du programme « Jeunes en librairie » — `CIRC-45132`
+- Instruction relative au plan de disponibilité du parc automobile des forces de sécurité — `CIRC-45124`
+- Instruction du 2 février 2021 relative à la composition et règles d’emploi des dotations et fonds de soutien à l’investissement en faveur des territoires en 2021 — `CIRC-45134`
+- Mise en œuvre de l’expérimentation des contrats d’accompagnement des communes d’outre-mer en difficulté financière (COROM) — `CIRC-45131`
+- Addendum à l'instruction INTA1830120J relative à la tenue des listes électorales complémentaires du 21 novembre 2018 — `CIRC-45129`
+- Circulaire relative à la création d'un bureau de vote centralisant les votes des électeurs bénéficiant de conditions d'attache communale dérogatoire et de vote par correspondance des personnes détenues en application de l'article 112 de la loi du 27 décembre 2019 — `CIRC-45130`
+- Circulaire du 5 février 2021 relative au renforcement du télétravail dans la fonction publique de l’État — `CIRC-45133`
+- CIRCULAIRE N° SG/Pôle Santé ARS/2021/54 du 12 février 2021 relative aux modalités de mise en oeuvre du Fonds d’intervention régional (FIR) en 2021 — `CIRC-45150`
+- INSTRUCTION INTERMINISTERIELLE N° DGEFP/MAAQ/DGESCO/DGER/DGAFP/2021/41 du 12 février 2021 relative à l’accompagnement des jeunes sortant de centre de formation d’apprenti sans avoir pu conclure un contrat d’apprentissage, à l’issue du dispositif prévu à l’article 75 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 — `CIRC-45142`
+- Accélération de l'accès au logement des bénéficiaires de la protection internationale — `CIRC-45138`
+- Instruction relative à la mise en place des contrôles sanitaires pour l'accès au territoire — `CIRC-45139`
+- Circulaire n°6248-SG du 22 février 2021 relative aux mesures frontalières mises en œuvre dans le cadre de l’état d’urgence sanitaire — `CIRC-45140`
+- Instruction relative aux orientations de la politique d'accueil des réfugiés réinstallés pour l'année 2021 — `CIRC-45143`
+- Instruction du 1er mars 2021 relative la préparation de la fin de la période hivernale et fixant les objectifs annuels pour le Logement d’abord — `CIRC-45144`
+- CIRCULAIRE N° DGOS/RH3/2021/6 du 2 mars 2021 relative aux mesures destinées à inciter à l’auto-isolement des agents publics hospitaliers dans le cadre de la Covid-19 — `CIRC-45146`
+- Circulaire du 10 mars 2021 relative à la relance de l'investissement dans le système de santé dans le cadre du Ségur de la santé et de France Relance — `CIRC-45145`
+- INSTRUCTION N°DIPLP/DGCS/SD1B/DGEFP/SDPAE/DPE/2021/23 du 19 mars 2021 modificative relative aux avenants aux conventions départementales d’appui à la lutte contre la pauvreté et d’accès à l’emploi pour 2021 — `CIRC-45147`
+- INSTRUCTION N° DGEFP/MADEC/2021/70 du 23 mars 2021 relative à la prestation « conseil en ressources humaines » pour les très petites entreprises (TPE) et les petites et moyennes entreprises (PME) — `CIRC-45149`
+- Instruction du ministre de l'intérieur et du ministre des outre-mer relative à la suppléance et à l'intérim des fonctions préfectorales - absences et congés des préfets et sous-préfets — `CIRC-45148`
+- INSTRUCTION INTERMINISTERIELLE N° DSS/SD1C/2019/265 du 20 décembre 2019 relative à la prise en charge des aides auditives dans le cadre de la réforme « 100% santé » — `CIRC-45151`
+- CIRCULAIRE N DGCS/SD2B/DGS/SP1/2021/25 du 1er avril 2021 relative à la contractualisation préfet/ARS/département en prévention et protection de l'enfance pour l'exercice 2021 — `CIRC-45161`
+- circulaire relative à la procédure de traitement du surendettement des particuliers — `CIRC-45155`
+- circulaire relative à la procédure de traitement du surendettement des particuliers — `CIRC-45165`
+- Instruction relative au vote par procuration — `CIRC-45154`
+- Instruction relative à l’attribution des nuances politiques pour les candidats, binômes et listes de candidats aux élections départementales, régionales, des assemblées de Corse, de Guyane et de Martinique des 20 et 27 juin 2021 — `CIRC-45157`
+- Circulaire n° 6258-SG du 16 avril 2021 - mise en œuvre des contrats de sécurité intégrée — `CIRC-45196`
+- Circulaire du 20 avril 2021 relative au Fonds « Quartiers solidaires Jeunes » — `CIRC-45158`
+- CIRCULAIRE N° DGOS/R1/2021/87 du 21 avril 2021 relative à la première campagne tarifaire et budgétaire 2021 des établissements de santé — `CIRC-45159`
+- Circulaire relative au traitement des infractions commises en lien avec des groupements violents lors des manifestations — `CIRC-45181`
+- Instruction relative à la prise en compte globale des contraintes spécifiques liées au travail de nuit des agents de la police nationale — `CIRC-45163`
+- INSTRUCTION N DGCS/DIPLP/DGEFP/DGITM/2021/83 du 23 avril 2021 relative à la mise en œuvre des mesures mobilités solidaires de la stratégie nationale de prévention et de lutte contre la pauvreté et à ses modalités de gouvernance régionale — `CIRC-45170`
+- Circulaire n°6264/SG du 27 avril 2021 relative à la politique publique de la donnée, des algorithmes et des codes sources — `CIRC-45162`
+- Organisation matérielle et déroulement des élections départementales, régionales et des élections aux assemblées de Corse, de Guyane et de Martinique des 20 et 27 juin 2021 — `CIRC-45166`
+- INSTRUCTION INTERMINISTERIELLE N° CABINET/2021/92 du 3 mai 2021 portant sur le déploiement des autotests auprès des publics précaires — `CIRC-45167`
+- Mise en œuvre d'un "Fonds d'urgence" en vue de soutenir les exploitations agricoles les plus fragiles touchées par les épisodes de gel — `CIRC-45164`
+- Circulaire relative à la stratégie nationale d'exploration et d'exploitation des ressources minérales dans les grands fonds marins — `CIRC-45199`
+- Circulaire interministérielle concernant les activités de déminage, prise pour l'application de l'article 1er de l'arrêté du 29 mai 2009 modifié relatif aux transports de marchandises dangereuses par voies terrestres — `CIRC-45177`
+- Instruction du Gouvernement du 10 mai 2021 portant mise en œuvre du cahier des charges de l’appel à projets relatif aux programmes d’actions de prévention des inondations (« PAPI 3 2021 ») — `CIRC-45168`
+- Circulaire visant à consolider le rôle de la justice en matière environnementale — `CIRC-45184`
+- Elections du 14 octobre 2021 dans les chambres de métiers et de l'artisanat (décret n° 99-433 du 27 mai 1999 modifié relatif à la composition des établissements du réseau des chambres de métiers et de l’artisanat et de leurs chambres de niveau départemental et à l’élection de leurs membres) — `CIRC-45215`
+- Instruction du Gouvernement du 12 mai 2021 relative à la mise en oeuvre des expérimentations engagées sur le fondement du quatrième alinéa de l’article 72 de la Constitution — `CIRC-45179`
+- Instruction du Gouvernement du 12 mai 2021 relative à l’extension territoriale du programme « Cité de l’emploi » — `CIRC-45171`
+- Instruction relative à l'utilisation des machines à voter à l'occasion des élections départementales et régionales des 20 et 27 juin 2021 — `CIRC-45169`
+- Lutte contre les infractions commises à raison de l'orientation sexuelle — `CIRC-45185`
+- Instruction n° 6268-SG du 19 mai 2021 relative aux mesures frontalières mises en oeuvre dans le cadre de l'état d'urgence sanitaire — `CIRC-45172`
+- Aides aux agriculteurs suite aux épisodes de gel du mois d’avril — `CIRC-45176`
+- Campagne 2021-2022 de recrutement d'apprentis au sein de la fonction publique de l'État — `CIRC-45174`
+- circulaire relative à la mobilisation des départements ministériels en faveur de l’accueil de stagiaires au sein de la fonction publique de l’Etat — `CIRC-45173`
+- CIRCULAIRE N° DGCS/SD3B/2021/109 du 26 mai 2021 relative au cahier des charges des équipes mobiles d’appui médico-social à la scolarisation des enfants en situation de handicap — `CIRC-45198`
+- Circulaire du 26 mai 2021 relative au télétravail dans la fonction publique de l’Etat — `CIRC-45175`
+- Instruction du Gouvernement du 26 mai 2021 relative à la planification territoriale et l'instruction des projets éoliens — `CIRC-45178`
+- Circulaire relative aux atteintes contre les forces de sécurité intérieure — `CIRC-45182`
+- NOTE D’INFORMATION N° DGEFP/SDPAE/MAJE/2021/118 du 28 mai 2021 modifiant l’instruction n° DGEFP/SDPAE/2018/124 du 17 mai 2018 relative à la mise en œuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et de la Garantie jeunes — `CIRC-45188`
+- Circulaire du 2 juin 2021 relative à l’organisation de la formation en présentiel dans les établissements assurant la formation professionnelle des agents publics au regard de l’évolution de la situation sanitaire — `CIRC-45186`
+- Entrée en fonction opérationnelle du parquet européen — `CIRC-45201`
+- Circulaire relative à la mise en œuvre de comités de concertation départementaux portant sur l'accès aux réseaux de communication électroniques fixes et mobiles — `CIRC-45194`
+- INSTRUCTION INTERMINISTERIELLE N° SG/2021/117 du 7 juin 2021 relative au plan de lutte contre l'épidémie de la COVID-19 au cours de la période estivale — `CIRC-45203`
+- Mise en œuvre d’une aide sous forme d'avance remboursable suite aux dommages aux récoltes de fruits à noyaux liés au gel survenu du 4 au 14 avril 2021 — `CIRC-45187`
+- Instruction du Gouvernement relative à la mise en œuvre des évolution du dispositif de vigilance météorologique et de vigilance crues — `CIRC-45225`
+- Circulaire n° 6276/SG du 16 juin 2021 - Plan interministériel de prévention et de lutte contre les violences liées aux bandes et groupes informels — `CIRC-45193`
+- Amélioration de la lutte contre les rodéos urbains par la prise en charge par les collectivités locales du gardiennage des véhicules utilisés — `CIRC-45200`
+- INSTRUCTION N° DGEFP/SDPAE/MIP/2021/130 du 18 juin 2021 relative au versement de la part modulée de l’aide au poste 2020 pour les structures d’insertion par l’activité économique (SIAE) — `CIRC-45204`
+- Préparation des élections des membres des chambres de commerce et d'industrie (scrutin du 27 octobre au 9 novembre 2021) – publication des listes électorales, commission des élections et dépôts de candidatures — `CIRC-45216`
+- Circulaire n° 6280-SG du 24 juin 2021 relative à l’égalité des chances dans les quartiers de reconquête républicaine — `CIRC-45206`
+- Circulaire présentant les dispositions du code de la justice pénale des mineurs — `CIRC-45197`
+- Aides en faveur des agriculteurs confrontés aux effets des épisodes de gel survenus du 4 au 14 avril 2021 - 2ème volet : mesures de compensation des pertes de production - fiches par dispositif — `CIRC-45202`
+- CIRCULAIRE INTERMINISTERIELLE N° DGS/SP3/MIPROF/2021/146 du 2 juillet 2021 relative à la mise en place de référents sur les violences faites aux femmes dans les centres de soins, d’accompagnement et de prévention en addictologie (CSAPA) et centres d’accompagnement à la réduction des risques et des dommages (CAARUD) — `CIRC-45224`
+- CIRCULAIRE N° DGCS/SD3B/2021/147 du 5 juillet 2021 relative au respect de l’intimité, des droits sexuels et reproductifs des personnes accompagnées dans les établissements et services médico sociaux relevant du champ du handicap et de la lutte contre les violences — `CIRC-45220`
+- Circulaire n° 6282-SG du 5 juillet 2021 relative à la doctrine d’utilisation de l’informatique en nuage par l’État — `CIRC-45205`
+- Circulaire N°DGS/SP4/DGOS/2021/122 du 7 juillet 2021 relative à la mise en place du numéro national de prévention du suicide dans le cadre de la stratégie nationale de prévention du suicide — `CIRC-45209`
+- Instruction interministérielle relative à la mise en œuvre opérationnelle de la stratégie nationale de sécurisation des ports maritimes contre le trafic de drogue — `CIRC-45207`
+- Circulaire n°6287-SG du 15 juillet 2021 relative au fonds « Avenir Montagnes » — `CIRC-45211`
+- Circulaire N°DGOS/R1/2021/142 du 30 juin 2021 relative à la première délégation des crédits du fonds pour la modernisation et l’investissement en santé au titre de l'année 2021 — `CIRC-45221`
+- Circulaire du 26 juillet 2021 relative au chèque-vacances au bénéfice des agents de l’Etat pour 2021 — `CIRC-45212`
+- Circulaire du 26 juillet 2021 relative à l’aide à l’installation des personnels de l’État (AIP) — `CIRC-45213`
+- Circulaire du 26 juillet 2021 relative à l’aide à l’installation des personnels de l’État (AIP) — `CIRC-45251`
+- Circulaire relative à la lutte contre les atteintes portées aux travailleurs humanitaires à l’étranger et à la spécificité des missions des organisations exerçant des activités humanitaires — `CIRC-45218`
+- INSTRUCTION n° DGCS/SD1B/2021/169 du 27 juillet 2021 relative à la poursuite du déploiement des Points conseil budget — `CIRC-45223`
+- Instruction du 27 juillet 2021 relative à la gestion des situations de crise liées à la sécheresse hydrologique — `CIRC-45217`
+- Instruction du Gouvernement du 30 juillet 2021 relative à l’élaboration de la carte des aides à finalité régionale pour la période 2022-2027 — `CIRC-45229`
+- Modalités de mise en oeuvre du plan d'action sur l'accompagnement des entreprises en sortie de crise — `CIRC-45227`
+- Elections du 14 octobre 2021 dans les chambres de métiers et de l'artisanat (décret n° 99-433 du 27 mai 1999 modifié relatif à la composition des établissements du réseau des chambres de métiers et de l’artisanat et de leurs chambres de niveau départemental et à l’élection de leurs membres) – Circulaire rectificative — `CIRC-45226`
+- CIRCULAIRE N° DGOS/CABINET/2021/182 du 6 août 2021 relative à la mise en oeuvre du pilier 3 du Ségur de la santé, des recommandations et bonnes pratiques sur la gouvernance et la simplification hospitalière à la suite de la mission menée par le Pr Olivier CLARIS — `CIRC-45228`
+- Circulaire n° 6300-SG du 30 août 2021 relative à la mise en œuvre et au suivi du plan national de relance et de résilience — `CIRC-45237`
+- CIRCULAIRE INTERMINISTERIELLE N° DGCS/SD3A/DHUP/DGCL/2021/191 du 6 septembre 2021 relative au plan interministériel de développement de l'habitat inclusif — `CIRC-45238`
+- INSTRUCTION INTERMINISTERIELLE N° DGEFP/MAAQ/DGESCO/DGESIP/DGER/DGAFP/2021/199 du 17 septembre 2021 relative à l’accompagnement des jeunes souhaitant s’orienter vers l’apprentissage à la rentrée 2021 — `CIRC-45233`
+- CIRCULAIRE INTERMINISTERIELLE N° DIA/DGCS/SD3B/DGOS/R4/DGESCO/2021/201 du 23 septembre 2021 relative au déploiement des plateformes de coordination et d’orientation et l’extension du forfait d’intervention précoce de 7 à 12 ans — `CIRC-45234`
+- CIRCULAIRE N° DGCS/SD5C/CNSA/2021/210 du 24 septembre 2021 relative à la mobilisation des crédits d'investissement du Ségur de la santé et de France Relance en appui du virage domiciliaire de l'offre d'accompagnement des personnes âgées dans la société du grand âge — `CIRC-45235`
+- Circulaire n° 6306-SG du 11 octobre 2021 relative au renforcement de la transparence des actions d’influence étrangère conduites auprès des agents publics de l’État — `CIRC-45236`
+- CIRCULAIRE N° DGOS/R1/2021/213 du 20 octobre 2021 relative à la deuxième campagne tarifaire et budgétaire 2021 des établissements de santé — `CIRC-45241`
+- Instruction n° 6310-SG du 8 novembre 2021 relative aux mesures frontalières mises en œuvre dans le cadre de la sortie de l'état d'urgence sanitaire — `CIRC-45240`
+- Circulaire du 23 novembre 2021 relative au barème commun applicable pour certaines prestations pour séjours d’enfants au bénéfice des agents dont la gestion relève des secrétariats généraux communs départementaux — `CIRC-45242`
+- Déploiement des dispositifs d’accueil et d’accompagnement des victimes de violences conjugales, intrafamiliales et/ou sexuelles au sein des établissements de santé — `CIRC-45245`
+- Renouvellement des conseils et conseils d’administration des organismes du régime général de la Sécurité sociale, de la Caisse de sécurité sociale de Mayotte et du Conseil de la protection sociale des travailleurs indépendants, ainsi qu’à l’installation de ces instances — `CIRC-45248`
+- Politique nationale et orientations ministérielles relatives aux exercices territoriaux de gestion de crises - période 2022-2024 — `CIRC-45246`
+- Médiation et accompagnement des professions foraines et circassiennes — `CIRC-45257`
+- CIRCULAIRE INTERMINISTERIELLE N° DGCS/SD4B/DGOS/DGEFP/2021/245 du 12 décembre 2021 relative à la mise en place d'une campagne de recrutement d'urgence sur les métiers du soin et de l’accompagnement, dans les secteurs sanitaire, du grand âge et du handicap — `CIRC-45263`
+- Circulaire n° 6317-SG du 13 décembre 2021 relative à la campagne 2021-2022 pour des stages de qualité proposés aux élèves de troisième des réseaux d’éducation prioritaire (REP et REP+) — `CIRC-45247`
+- Schéma national du maintien de l'ordre - version décembre 2021 — `CIRC-45250`
+- CIRCULAIRE N° DGOS/R1/2021/257 du 17 décembre 2021 relative à la troisième campagne tarifaire et budgétaire 2021 des établissements de santé — `CIRC-45266`
+- CIRCULAIRE N° DGOS/R1/2021/258 du 17 décembre 2021 relative à la deuxième délégation des crédits fonds pour la modernisation et l’investissement en santé au titre de l'année 2021 — `CIRC-45265`
+- Actions nationales 2022 de l’inspection des installations classées — `CIRC-45258`
+- Instruction relative à la délivrance des titres pour les victimes de violences conjugales et familiales — `CIRC-45252`
+- INSTRUCTION relative à la prise en charge des aides auditives dans le cadre de la réforme "100% santé" — `CIRC-45255`
+- Circulaire du 29 décembre 2021 relative au télétravail dans la fonction publique de l’État et au respect des règles sanitaires renforcées dans le cadre du travail sur site — `CIRC-45256`
+- CIRCULAIRE N° DGCS/SD3B/SD5A/DGEFP/METH/2021/237 du 31 décembre 2021 relative au fonctionnement et au déploiement des dispositifs emploi accompagné en mode plateforme — `CIRC-45294`
+- Circulaire du 31 décembre 2021 relative au barème commun applicable pour certaines prestations pour séjours d’enfants au bénéfice des agents dont la gestion relève des secrétariats généraux communs départementaux — `CIRC-45260`
+- Circulaire du 31 décembre 2021 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-45259`
+- Instruction relative à l'envoi des formulaires de présentation d'un candidat à l'élection présidentielle — `CIRC-45262`
+
+## 2022
+
+- Circulaire relative à la présentation d'un candidat à l'élection du Président de la République par les conseillers à l'Assemblée des Français de l'étranger et les présidents de conseil consulaire — `CIRC-45286`
+- Circulaire relative à la mise en œuvre des contrats territoriaux de relance et de transition écologique — `CIRC-45267`
+- Circulaire n° 6323-SG du 7 janvier 2022 relative à la mise en œuvre opérationnelle de la loi « Climat et Résilience » en matière de lutte contre l’artificialisation des sols — `CIRC-45290`
+- Instruction du 7 janvier 2022 relative à la composition et aux règles d’emploi des dotations et fonds de soutien à l’investissement en faveur des territoires en 2022 — `CIRC-45271`
+- Renforcement de la lutte contre la délinquance et l'immigration clandestine à Mayotte — `CIRC-45269`
+- Circulaire n° 6328-SG du 14 janvier 2022 relative à la mobilisation des cellules de lutte contre l’islamisme radical et le repli communautaire (CLIR) pour lutter contre le séparatisme islamiste et les atteintes aux principes républicains — `CIRC-45275`
+- INSTRUCTION N° DGCS/SD1B/DIPLP/DGEFP/2022/19 du 19 janvier 2022 relative aux conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi départementales, métropolitaines et régionales pour l’année 2022 — `CIRC-45291`
+- INSTRUCTION N° DGCS/SD1B/DIPLP/DGEFP/2022/19 du 19 janvier 2022 relative aux conventions d’appui à la lutte contre la pauvreté et d’accès à l’emploi départementales, métropolitaines et régionales pour l’année 2022 — `CIRC-45296`
+- Priorités pour 2022 de la politique d'intégration des étrangers primo-arrivants, dont les réfugiés — `CIRC-45277`
+- Instruction relative à la création d’un bureau de vote centralisant les votes des électeurs bénéficiant de conditions d’attache communale dérogatoire et vote par correspondance des personnes détenues dans les îles Wallis et Futuna, en Polynésie française et en Nouvelle-Calédonie — `CIRC-45276`
+- INSTRUCTION N° DGEFP/MADEC/2022/43 du 28 janvier 2022 relative aux engagements de développement de l’emploi et des compétences (EDEC) — `CIRC-45289`
+- mise en œuvre d’un dispositif d’urgence en vue de soutenir les exploitations agricoles d’élevage porcin les plus fragiles touchées par un effet ciseaux important mettant en péril leur pérennité — `CIRC-45280`
+- INSTRUCTION N° DGEFP/2022/35 du 7 février 2022 relative au déploiement du dispositif «Transitions collectives » prévu par France relance — `CIRC-45279`
+- CIRCULAIRE N° SGMCAS/CNSA/2022/21 du 9 février 2022 relative au lancement et à la mise en œuvre du plan triennal antichute des personnes âgées — `CIRC-45293`
+- INSTRUCTION N° DGCS/SD1C/SGMAA/BOPSA/2022/38 du 15 février 2022 relative à l’aide à la vie familiale et sociale des anciens migrants dans leur pays d’origine — `CIRC-45297`
+- CIRCULAIRE N° SGMCAS/Pôle Santé-ARS/2022/44 du 16 février 2022 relative aux modalités de mise en oeuvre du Fonds d’intervention régional (FIR) en 2022 — `CIRC-45300`
+- Instruction relative au vote par procuration lorsque le mandant ou le mandataire est électeur d'une commune de Nouvelle-Calédonie — `CIRC-45301`
+- INSTRUCTION N° DGCS/SD2B/DGS/SP1/2022/61 du 18 février 2022 relative à la contractualisation préfet/ARS/département en prévention et protection de l'enfance pour l'exercice 2022 — `CIRC-45303`
+- CIRCULAIRE N° DGEFP/MAJE/2022/45 du 21 février 2022 relative à la mise en œuvre du contrat d’engagement jeune — `CIRC-45292`
+- Circulaire du 23 février 2022 relative aux actions de sensibilisation et de formation au secourisme en santé mentale dans la fonction publique — `CIRC-45298`
+- Circulaire du 25 février 2022 relative à la mise en œuvre du décret n° 2021-1713 du 20 décembre 2021 portant création d’une aide exceptionnelle en soutien au secteur de la petite pêche aux Antilles, dans le cadre de la pollution des eaux marines par la chlordécone — `CIRC-45295`
+- Circulaire MC/SG/MPDOC/2022-004 du 1er mars 2022 relative aux modalités d'attribution des aides déconcentrées au spectacle vivant — `CIRC-45299`
+- Instruction relative à la mise en œuvre de la décision du Conseil de l'Union européenne du 5 mars 2022, prise en application de l'article 5 de la directive 2001/55/CE du Conseil du 20 juillet 2001 — `CIRC-45302`
+- INSTRUCTION INTERMINISTÉRIELLE N° DSS/SD4B/2022/70 du 17 mars 2022 relative au renouvellement des conseils et conseils d’administration des organismes du régime général de la Sécurité sociale, de la Caisse de sécurité sociale de Mayotte et du Conseil de la protection sociale des travailleurs indépendants, ainsi qu’à l’installation de ces instances — `CIRC-45316`
+- INSTRUCTION N° DGEFP/MFNE/2022/72 du 18 mars 2022 modifiant l’instruction N° DGEFP/2022/35 du 7 février 2022 relative au déploiement du dispositif «Transitions collectives » prévu par France relance — `CIRC-45306`
+- Accès à l’hébergement et au logement des personnes déplacées d’Ukraine bénéficiaires de la protection temporaire — `CIRC-45315`
+- Instruction relative à l'utilisation des machines à voter à l'occasion de l'élection du Président de la République des 10 et 24 avril 2022 et des élections législatives des 12 et 19 juin 2022 — `CIRC-45311`
+- Addendum sanitaire à l'instruction INTA2207817C relative à l'organisation matérielle et au déroulement de l'élection du Président de la République — `CIRC-45314`
+- Organisation matérielle et déroulement de l'élection du Président de la République — `CIRC-45313`
+- Circulaire du 29 mars 2022 relative à l'organisation de l'élection du Président de la République dans les ambassades et les postes consulaires — `CIRC-45318`
+- Instruction du Gouvernement du 31 mars 2022 relative aux missions des services intégrés d’accueil et d’orientation (SIAO) pour la mise en oeuvre du Service public de la rue au logement — `CIRC-45305`
+- INSTRUCTION N° DGEFP/SDPAE/MIP/2022/83 du 5 avril 2022 relative à la mise en œuvre opérationnelle du contrôle a posteriori des recrutements en auto-prescription prévu par les articles R. 5132-1-12 à R. 5132-1-17 du code du travail — `CIRC-45319`
+- INSTRUCTION INTERMINISTERIELLE relative à la procédure d'évaluation des dossiers de candidature déposés dans le cadre du quatrième appel à projets "Maisons Sport-Santé" MSS — `CIRC-45327`
+- Instruction ministérielle relative à l'indemnisation des services d'ordre — `CIRC-45320`
+- CIRCULAIRE INTERMINISTERIELLE N° DGOS/PF1/DSS/2022/105 du 12 avril 2022 relative au fonctionnement du conseil scientifique de l’investissement en santé — `CIRC-45328`
+- Circulaire n° 6343-SG du 13 avril 2022 relative à l’ajustement des conditions de chauffage des bâtiments de l’État, de ses opérateurs et accompagnement des projets en cours permettant des réductions de consommation de gaz — `CIRC-45321`
+- INSTRUCTION N° DGCS/SDFE/DGEF/DIMM/2022/7 2022 du 13 avril 2022 relative à l’ouverture des droits dans le cadre du parcours de sortie de la prostitution et d’insertion sociale et professionnelle — `CIRC-45322`
+- CIRCULAIRE N° DGOS/R1/2022/107 du 15 avril 2022 relative à la première délégation des crédits fonds pour la modernisation et l’investissement en santé au titre de l'année 2022 — `CIRC-45334`
+- CIRCULAIRE N° DGOS/R1/2022/110 du 15 avril 2022 relative à la première campagne tarifaire et budgétaire 2022 des établissements de santé — `CIRC-45332`
+- Circulaire relative à la mise en œuvre d’un « Fonds d’urgence » en vue de soutenir les exploitations agricoles les plus fragiles économiquement et touchées par l’épisode de gel de début avril 2022 — `CIRC-45323`
+- Circulaire n° 6344-SG du 20 avril 2022 relative à la mise en œuvre territoriale du plan de résilience économique et sociale — `CIRC-45329`
+- Circulaire n° 6345-SG du 20 avril 2022 relative à la déclinaison territoriale de Destination France — `CIRC-45324`
+- Circulaire n° 6346-SG du 20 avril 2022 relative aux lignes directrices de gestion interministérielle — `CIRC-45325`
+- CIRCULAIRE INTERMINISTERIELLE N° DGEFP/MAJE/DIPLP/DIHAL/2022/117 du 22 avril 2022 relative à la mise en oeuvre du contrat d’engagement pour les jeunes en rupture — `CIRC-45326`
+- Attribution des nuances aux candidats aux élections législatives de 2022 — `CIRC-45330`
+- Gestion du parc de places d'hébergement en dispositif de préparation au retour (DPAR) — `CIRC-45333`
+- CIRCULAIRE N° DGCS/SD3/2022/139 du 11 mai 2022 relative à la mise en œuvre des mesures du plan de transformation des établissements et services d’aide par le travail (ESAT) — `CIRC-45335`
+- Attribution des nuances aux candidats aux élections législatives de 2022 — `CIRC-45336`
+- CIRCULAIRE N° DGCS/SD3/2022/146 du 13 mai 2022 relative au cahier des charges de l’appel à projets des agences régionales de santé (ARS) dans le cadre du fonds d’accompagnement de la transformation des établissements et services d’aide par le travail (FATESAT) — `CIRC-45337`
+- Instruction relative à l'organisation matérielle et au déroulement des élections législatives — `CIRC-45339`
+- Organisation de l'élection annuelle 2022 des juges des tribunaux de commerce en application de l'article L. 723-11 du code de commerce - Guide pratique pour l'organisation des élections des juges des tribunaux de commerce pour l'année 2022 — `CIRC-45341`
+- CIRCULAIRE N° DGCS/SD2C/2022/163 du 3 juin 2022 relative à la mise en oeuvre des comités et des schémas départementaux des services aux familles — `CIRC-45356`
+- Addendum à la circulaire INTA2214249C du 13 mai 2022 relative à l'attribution des nuances aux candidats aux élections législatives de 2022 — `CIRC-45342`
+- Mise en œuvre d'un dispositif d'indemnisation exceptionnel des exploitations agricoles et des exploitations piscicoles d'élevage dans les départements d'Outre-Mer touchées par la hausse de leurs charges d’alimentation animale engendrée par les conséquences du conflit Russo-Ukrainien — `CIRC-45345`
+- Mise en œuvre d'un dispositif d’indemnisation exceptionnel des exploitations agricoles et des exploitations piscicoles d'élevage de Corse touchées par la hausse de leurs charges d'alimentation animale engendrée par les conséquences du conflit Russo-Ukrainien — `CIRC-45344`
+- Préparation des stationnements des grands groupes de gens du voyage pour l'année 2022 — `CIRC-45343`
+- Instruction interministérielle n° 230/SGDSN/PSE/PSN/NP du 28 juin 2022 relative à l'organisation et à la coordination de la sûreté maritime et portuaire — `CIRC-45351`
+- CIRCULAIRE INTERMINISTERIELLE N° DGCS/SD4B/DGOS/DGEFP/2022/180 du 30 juin 2022 relative à la mise en place d’une mobilisation nationale visant à garantir la continuité de service et le bon fonctionnement des établissements et services médicosociaux pendant la période estivale 2022 — `CIRC-45350`
+- INSTRUCTION N° DGOS/DGCS/DSS/2022/182 du 10 juillet 2022 relative à la mise en oeuvre opérationnelle des mesures de la mission flash pour les soins urgents et non programmés pour l’été 2022 — `CIRC-45348`
+- Instruction relative à la mobilisation des services de l’État et anticipation d'un épisode de canicule — `CIRC-45349`
+- circulaire fixant les modalités d’organisation de l’année de stage des lauréats des concours de recrutement des personnels enseignants et d’éducation de l’enseignement public à compter de l’année scolaire 2022-2023 — `CIRC-45354`
+- Circulaire du 18 juillet 2022 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-45352`
+- Circulaire du 18 juillet 2022 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-45353`
+- Instruction relative à la lutte contre la pollution du milieu marin — `CIRC-45367`
+- CIRCULAIRE N° DGCS/SD2C/2022/163 du 21 juillet 2022 relative à la mise en oeuvre des comités et des schémas départementaux des services aux familles — `CIRC-45357`
+- Circulaire du 21 juillet 2022 relative aux modalités d'affectation et d'organisation de l'année de stage des Lauréats des concours de recrutement des maîtres des établissements d'enseignement privés des premier et second degrés sous contrat — `CIRC-45364`
+- Circulaire n° 6363-SG du 25 juillet 2022 relative à la sobriété énergétique et à l'exemplarité des administrations de l’État — `CIRC-45355`
+- Extension aux exploitations touchées par les épisodes de grêle de la fin du mois de mai et du mois de juin, du périmètre du "Fonds d'urgence" mis en place pour soutenir les exploitations agricoles les plus fragiles économiquement et touchées par les épisodes de gel en avril 2022 — `CIRC-45362`
+- Circulaire n° 6369-SG du 5 août 2022 relative à la mise en œuvre et suivi des mesures du plan national de relance et de résilience — `CIRC-45359`
+- Aides en faveur des agriculteurs confrontés aux effets des épisodes de gel survenus du 1er au 5 avril 2022 — `CIRC-45361`
+- Information sur la constitution, le traitement et la conservation des archives des plateformes d'accès à la nationalité française — `CIRC-45363`
+- INSTRUCTION N° DGEFP/MADEC/2022/208 du 15 septembre 2022 relative à la prestation « conseil en ressources humaines » pour les très petites entreprises (TPE) et les petites et moyennes entreprises (PME) — `CIRC-45368`
+- Instruction du Gouvernement du 16 septembre 2022 relative à l’organisation de la répartition et du délestage de la consommation de gaz naturel et de l’électricité dans la perspective du passage de l’hiver 2022-2023 et à l’accélération du développement des projets d’énergie renouvelable — `CIRC-45369`
+- Politiques prioritaires du Gouvernement — `CIRC-45366`
+- INSTRUCTION INTERMINISTERIELLE N° DGEFP/MAAQ/DGESCO/DGESIP/DGER/DGAFP/2022/213 du 26 septembre 2022 relative à l’accompagnement des jeunes souhaitant s’orienter vers l’apprentissage à la rentrée 2022 — `CIRC-45370`
+- Circulaire relative à l'exécution des contrats de la commande publique dans le contexte actuel de hausse des prix de certaines matières premières et abrogeant la circulaire n° 6338/SG du 30 mars 2022 — `CIRC-45371`
+- Campagne 2022-2023 pour des stages de qualité proposés aux élèves de troisième des réseaux d'éducation prioritaire (REP et REP+) — `CIRC-45373`
+- Circulaire n° 6375/SG relative à la mise en œuvre de la politique interministérielle pour l’inclusion des personnes handicapées — `CIRC-45372`
+- INSTRUCTION N° SGMCAS/2022/234 du 18 octobre 2022 relative à l'animation du Conseil national de la refondation en santé (CNR Santé) dans les territoires — `CIRC-45374`
+- CIRCULAIRE INTERMINISTERIELLE N° DSS/SD3A/SD5B/2022/206 du 19 octobre 2022 relative à l'extension et à l'adaptation de la procédure de régularisation de cotisations prescrites d'assurance vieillesse aux artistes-auteurs — `CIRC-45375`
+- Débouchés offerts à partir de la Banque d’épreuves littéraires des écoles normales supérieures (session 2023) — `CIRC-45377`
+- CIRCULAIRE DU 28/10/2022 RELATIVE A LA REFACTION DES INDEMNISATIONS VERSEES AUX PROPRIETAIRE DE VOLAILLES ET AUTRES OISEAUX CAPTIFS EN CAS DE MANQUEMENT AUX REGLES SANITAIRES — `CIRC-45378`
+- Circulaire N° DGOS/R1/2022/238 du 31 octobre 2022 relative à la deuxième campagne tarifaire et budgétaire 2022 des établissements de santé — `CIRC-45379`
+- Circulaire du 10 novembre 2022 relative au plan de sobriété énergétique de l’Etat — `CIRC-45381`
+- INSTRUCTION N° DGOS/R2/RH2S/DGCS/DSS/2022/254 du 17 novembre 2022 relative aux mesures de soutien pour le système de santé durant l'automne et l'hiver 2022-2023 — `CIRC-45382`
+- Circulaire n° 6379/SG du 22 novembre 2022 relative au mécanisme de restitution des biens mal acquis — `CIRC-45384`
+- Circulaire interministérielle relative à l'annonce du décès et au traitement respectueux du défunt et de ses proches — `CIRC-45383`
+- Accélération de la production des énergies renouvelables : instruction des demandes d’autorisation et suivi des travaux d’implantation de panneaux solaires — `CIRC-45395`
+- Actions nationales 2023 de l’inspection des installations classées — `CIRC-45390`
+- Circulaire du 14 décembre 2022 relative au déploiement du fonds d'accélération de la transition écologique dans les territoires (fonds vert) — `CIRC-45397`
+- CIRCULAIRE N° DGOS/R1/2022/277 du 23 décembre 2022 relative à la troisième campagne tarifaire et budgétaire 2022 des établissements de santé — `CIRC-45386`
+- CIRCULAIRE N° DGOS/R1/2022/278 du 23 décembre 2022 relative à la deuxième délégation des crédits du fonds pour la modernisation et l'investissement en santé au titre de l'année 2022 — `CIRC-45385`
+- Circulaire du 27 décembre 2022 relative à l’obligation de publicité des emplois vacants sur un espace numérique commun aux trois fonctions publiques — `CIRC-45387`
+- Instruction relative au déploiement du réseau des référents laïcité dans le réseau de l'administration territoriale de l'Etat — `CIRC-45393`
+- Circulaire n° 6387/SG du 27 décembre 2022 relative à l’application des loi — `CIRC-45388`
+- Circulaire n° 6388-SG du 28 décembre 2022 relative à la réalisation de mesures de la contamination interne des personnes en situations d’urgence radiologique et d’exposition durable, à l’exploitation et à la diffusion de leurs résultats — `CIRC-45389`
+- Circulaire du 30 décembre 2022 relative au barème commun applicable pour certaines prestations pour séjours d’enfants au bénéfice des agents dont la gestion relève des secrétariats généraux communs départementaux — `CIRC-45391`
+- Circulaire du 30 décembre 2022 relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-45392`
+
+## 2023
+
+- Instruction relative à la mise en place de l'instance départementale chargée de la prévention de l'évitement scolaire — `CIRC-45394`
+- Circulaire n° 6390-SG du 13 janvier 2023 relative au suivi des propositions de différenciation et d'adaptation par les collectivités territoriales — `CIRC-45396`
+- Circulaire du 17 janvier 2023 relative à la procédure de traitement des situations de surendettement des particuliers — `CIRC-45400`
+- Instruction du 17 janvier 2023 portant additif à l’instruction du Gouvernement du 07 mai 2019 relative au projet de territoire pour la gestion de l’eau — `CIRC-45398`
+- Directive générale interministérielle n°320/SGDSN/PSE/PSN du 23 janvier 2023 relative à la planification de défense et de sécurité nationale — `CIRC-45441`
+- Mise en œuvre des pactes capacitaires 2023 — `CIRC-45403`
+- Circulaire relative aux modalités de mise en œuvre du régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel pour le corps des administrateurs de l’Etat — `CIRC-45404`
+- circulaire n°6391-SG relative au pilotage et encadrement du recours aux prestations intellectuelles informatique — `CIRC-45407`
+- Composition et règles d'emploi des dotations et fonds de soutien à l'investissement en faveur des territoires en 2023 — `CIRC-45410`
+- Répartition de la dotation politique de la ville pour 2023 — `CIRC-45411`
+- Instruction relative aux orientations des politiques soutenues par le fonds interministériel de prévention de la délinquance pour 2023 — `CIRC-45408`
+- Circulaire n° 6394-SG du 10 mars 2023 relative au renforcement du recrutement d’apprentis dans la fonction publique pour les années 2023-2026 — `CIRC-45415`
+- INSTRUCTION N° SGMCAS/CNR/2023/35 du 17 mars 2023 relative à la pérennisation du Conseil national de la refondation en santé (CNR Santé) dans les territoires — `CIRC-45417`
+- Mise en oeuvre d'un fonds d'urgence pour accompagner les exploitations en agriculture biologique en difficulté — `CIRC-45422`
+- Instruction du Gouvernement du 28 mars 2023 relative aux conditions de réalisation du bilan triennal et de la procédure de constat de carence au titre de la période 2020-2022 — `CIRC-45436`
+- Avancement au grade de la hors-classe des maîtres contractuels ou agréés à titre définitif des établissements d'enseignement privés sous contrat relevant des échelles de rémunération des professeurs agrégés, des professeurs certifiés, des professeurs de lycée professionnel, des professeurs d’éducation physique et sportive et des professeurs des écoles. Accès à la liste d’aptitude des chaires supérieures — `CIRC-45430`
+- Instruction relative à la désignation des délégués des conseils municipaux et de leurs suppléants et établissement du tableau des électeurs sénatoriaux — `CIRC-45421`
+- Circulaire n° 6398/SG relative à l'obligation de mise en œuvre d'un examen de proportionnalité dans l'évaluation des projets de normes relatifs à l'accès ou l'exercice d'une profession réglementée — `CIRC-45429`
+- Modalités de mise en œuvre du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel à certains emplois supérieurs de la fonction publique de l’État — `CIRC-45431`
+- Sécurisation du relais de la flamme olympique — `CIRC-45437`
+- Prévention des feux de forêts d'espaces naturels et agricoles — `CIRC-45435`
+- Instruction du 16 mai 2023 relative à la gestion de la sécheresse — `CIRC-45444`
+- Instruction interministérielle relative au déploiement et à l’utilisation de la carte affaires et de la carte d’achat — `CIRC-45439`
+- Action Cœur de Ville - mise en œuvre de la prolongation du programme — `CIRC-45442`
+- Petites villes de demain - renforcer l'impact du programme dans tous les territoires en 2023 — `CIRC-45443`
+- Actualisation de la doctrine d'utilisation de l'informatique en nuage par l'État (« cloud au centre») — `CIRC-45446`
+- Circulaire du 20 juin 2023 relative à la prise en compte de la diversité des familles et au respect de l’identité des personnes transgenres dans la fonction publique de l’Etat — `CIRC-45452`
+- Instruction du gouvernement du 23 juin 2023 relative au plan de gestion des vagues de chaleur — `CIRC-45454`
+- Circulaire relative au traitement judiciaire des violences urbaines — `CIRC-45455`
+- Instruction relative à la prévention et lutte contre les menaces et violences faites aux élus — `CIRC-45458`
+- Circulaire relative à l'accélération des procédures pour faciliter les opérations de réparation ou de reconstruction suite aux dégradations intervenues dans certaines zones urbaines — `CIRC-45457`
+- Instruction relative à l’accompagnement des commerçants, artisans et chefs d’entreprises affectés par les émeutes urbaines — `CIRC-45462`
+- Accompagnement des collectivités pour la réparation des dégâts et dommages contre les biens des collectivités résultant des violences urbaines survenues depuis le 27 juin 2023 — `CIRC-45459`
+- Circulaire relative à l’expérimentation du mécénat de compétences dans la fonction publique de l’Etat et la fonction publique territoriale — `CIRC-45464`
+- Circulaire relative à l’application des lignes directrices de gestion interministérielle aux avancements de grades dans le corps des administrateurs de l’Etat — `CIRC-45465`
+- Organisation des élections sénatoriales du dimanche 24 septembre 2023 — `CIRC-45466`
+- Circulaire relative à la mise en œuvre des critères liés aux centres des intérêts matériels et moraux (CIMM) pour la prise en compte des congés bonifiés dans les trois fonctions publiques et pour la mobilité des fonctionnaires de l’État dans les territoires d’outre-mer — `CIRC-45468`
+- Circulaire du 11 août 2023 relative à l’aide à l’installation des personnels de l’État (AIP) — `CIRC-45469`
+- Instruction interministérielle relative à la mise en œuvre du programme « Villages d’Avenir » — `CIRC-45471`
+- Instruction relative à l'attribution des nuances aux candidats des élections sénatoriales de 2023 — `CIRC-45472`
+- Instruction relative à la dématérialisation et à la simplification des demandes de DETR et de DSIL pour l'exercice 2024 — `CIRC-45473`
+- Circulaire du 31 août 2023 relative à l’élaboration des contrats de ville 2024-2030 dans les départements métropolitains — `CIRC-45476`
+- Circulaire relative à la gestion de la retraite progressive des fonctionnaires de l’État et des magistrats et à l’organisation des relations entre le Service des retraites de l’État et les employeurs partenaires — `CIRC-45475`
+- Instruction du Gouvernement du 16 septembre 2023 relative à la coordination en matière de politique de l’eau et de la nature et de lutte contre les atteintes environnementales — `CIRC-45479`
+- Instruction relative aux modalités de renouvellement des conseils économiques, sociaux et environnementaux régionaux (CESER) au 1er janvier 2024 — `CIRC-45477`
+- circulaire relative à l’organisation gouvernementale pour la gestion des crises majeures — `CIRC-45480`
+- Circulaire du 20 novembre 2023 relative à la mise en œuvre des mesures de la CNH relatives aux ERP privés : fonds territorial d’accessibilité et « Ambassadeurs de l’accessibilité » — `CIRC-45488`
+- Circulaire du 15/11/2023 relative aux modalités de calcul de la surface de vente en matière d'aménagement commercial — `CIRC-45485`
+- Circulaire du 21 novembre 2023 relative aux Territoires engagés pour le Logement — `CIRC-45489`
+- Circulaire n° 6425-SG du 21 novembre 2023 relative à l’engagement pour la transformation écologique de l’État — `CIRC-45511`
+- Mise en œuvre du fonds "violences urbaines" — `CIRC-45490`
+- Circulaire n° 6429-SG du 22 novembre 2023 relative à l'accompagnement des agents publics mobilisés pendant les jeux Olympiques et Paralympiques de Paris 2024 — `CIRC-45491`
+- Circulaire relative à la prise en charge des enfants vivant avec leur mère en détention — `CIRC-45492`
+- Instruction concernant la mise en oeuvre du décret n°2022-1486 du 28 novembre 2022 relatif à l’encadrement de l’utilisation des produits phytopharmaceutiques dans les sites Natura 2000 — `CIRC-45493`
+- Mise en oeuvre d'un fonds d'urgence en vue de soutenir les exploitations du Tarn et Garonne victimes des intempéries de mai et juin 2023 — `CIRC-45497`
+- Circulaire relative relative à la prise en charge des victimes d'actes de terrorisme — `CIRC-45502`
+- Instruction du 14 décembre 2023 relative à la mise en oeuvre du décret n° 2021-795 du 23 juin 2021 et du décret n° 2022-1078 du 29 juillet 2022 relatifs à la gestion quantitative de la ressource en eau — `CIRC-45498`
+- Circulaire du 18 décembre 2023 relative à la mixité sociale dans les quartiers prioritaires de la politique de la ville — `CIRC-45503`
+- Circulaire du 28 décembre 2023 relative à la gestion 2024 du fonds d'accélération de la transition écologique dans les territoires — `CIRC-45504`
+
+## 2024
+
+- Instruction du Gouvernement du 2 janvier 2024 relative à la stratégie des contrôles en matière de police de l’eau et de la nature (SNCPEN.) — `CIRC-45507`
+- Application du Code de la commande publique et du décret n° 2002-677 du 29 avril 2002 modifié relatif à l'obligation de décoration des constructions publiques — `CIRC-45506`
+- Circulaire n° 6434/SG du 3 janvier 2024 relative à la politique salariale interministérielle des métiers de la filière numérique — `CIRC-45514`
+- Circulaire relative au barème commun applicable pour certaines prestations pour séjours d’enfants au bénéfice des agents dont la gestion relève des secrétariats généraux communs départementaux — `CIRC-45510`
+- Circulaire relative aux prestations interministérielles d’action sociale à réglementation commune — `CIRC-45509`
+- Circulaire du 31 janvier 2024 relative à la mise en œuvre de la réforme vers le « zéro artificialisation nette des sols » — `CIRC-45513`
+- Instruction relative à l'admission au séjour des ressortissants étrangers justifiant d’une expérience professionnelle salariée dans des métiers en tension — `CIRC-45520`
+- Instruction relative à l'expulsion et l'éloignement des étrangers délinquants — `CIRC-45518`
+- Instruction relative à la fin du placement en rétention des étrangers mineurs — `CIRC-45519`
+- Instruction relative à la lutte contre les filières d’exploitation des étrangers en situation irrégulière — `CIRC-45517`
+- Mise en oeuvre d'un fonds d'urgence en vue de soutenir les exploitations viticoles en difficulté — `CIRC-45515`
+- Mise en oeuvre d'un fonds d'urgence en vue de soutenir les exploitations d'élevage impactées par la maladie hémorragique épizootique (MHE)- Circulaire modificative — `CIRC-45522`
+- Instruction relative aux règles d'emploi des dotations de soutien à l'investissement des collectivités territoriales en 2024 — `CIRC-45523`
+- Circulaire du 08 mars 2024 relative au programme « Territoires engagés pour le logement » — `CIRC-45527`
+- Mise en oeuvre d'un fonds d'urgence en vue de soutenir les exploitations viticoles en difficulté — `CIRC-45526`
+- Instruction relative aux orientations stratégiques, pour l'année 2024, des politiques soutenues par le Fonds interministériel de prévention de la délinquance (FIPD) — `CIRC-45540`
+- Circulaire du 14 mars 2024 relative au déploiement du Fonds d’accélération de la transition écologique dans les territoires – P113 (Paysage, eau, biodiversité) (« Fonds vert ») — `CIRC-45528`
+- Instruction relative à la mise en conformité du régime de la vidéoprotection avec le droit européen relatif à la protection des données — `CIRC-45530`
+- Circulaire relative à la mise en oeuvre du droit de l'union européenne — `CIRC-45533`
+- Circulaire relative à la mise en œuvre du droit de l’Union européenne — `CIRC-45532`
+- Priorités pour 2024 de la politique d’intégration des étrangers primo-arrivants, dont les personnes réfugiées — `CIRC-45543`
+- Circulaire du 04 avril 2024 relative au déploiement du fonds vert (fonds d’accélération de la transition écologique dans les territoires dans le contexte du plan national d’économies — `CIRC-45538`
+- Instruction relative à l'organisation de l'élection des représentants au Parlement européen du 9 juin 2024 — `CIRC-45535`
+- Renforcement des dépistages d'alcoolémie et de stupéfiants afin de lutter plus efficacement contre le phénomène de polyconsommation — `CIRC-45544`
+- Instruction relative au vote par procuration — `CIRC-45536`
+- Instruction relative au vote par procuration lorsque le mandant ou le mandataire est électeur d'une commune de Nouvelle-Calédonie — `CIRC-45537`
+- Mise en œuvre des dispositions de l’article 42 de la loi n° 2021-646 du 25 mai 2021 pour une sécurité globale préservant les libertés portant sur l’habilitation du personnel des collectivités territoriales et de leurs groupements procédant au visionnage des images de vidéoprotection — `CIRC-45545`
+- Circulaire n° 6443-SG du 29 avril 2024 relative à la codification des textes législatifs et réglementaires — `CIRC-45546`
+- Instruction interministérielle relative à la procédure de reconnaissance de l'état de catastrophe naturelle — `CIRC-45549`
+- Instruction relative à l'organisation matérielle et déroulement de l'élection des représentants au Parlement européen du 9 juin 2024 — `CIRC-45547`
+- Circulaire du 2 mai 2024 relative à la réforme de la procédure administrative d’évacuation forcée en cas de « squat » — `CIRC-45550`
+- Circulaire relative à la mise en œuvre d’un « fonds d’urgence » en vue de soutenir les exploitations viticoles impactées par les conséquences de l’agression de la Russie contre l’Ukraine — `CIRC-45556`
+- Instruction relative à la programmation pluriannuelle des dotations de soutien à l'investissement des collectivités locales (DETR, DSIL, DSID) — `CIRC-45558`
+- Occupation des locaux judiciaires par les greffiers des tribunaux de commerce — `CIRC-45572`
+- Occupation des locaux judiciaires par les greffiers des tribunaux de commerce — `CIRC-45578`
+- Instruction relative à l'attribution des nuances aux candidats aux élections législatives de 2024 — `CIRC-45565`
+- Organisation des élections législatives des 30 juin et 7 juillet 2024 — `CIRC-45560`
+- Instruction relative à la mise en œuvre de France ruralités — `CIRC-45569`
+- Organisation matérielle et déroulement des élections législatives des 30 juin et 7 juillet 2024 — `CIRC-45561`
+- Circulaire du 26 juin 2024 relative à la procédure de signalement des alertes émises par les agents publics et aux garanties et protections qui leur sont accordées dans la fonction publique dans le cadre des articles 6 à 15 de la loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique modifiée par la loi n° 2022-401 du 21 mars 2022 visant à améliorer la protection des lanceurs d’alerte — `CIRC-45566`
+- Instruction interministérielle du 1er juillet 2024 relative à la mise en œuvre des mesures du Plan d’action pour une gestion résiliente et concertée de l’eau — `CIRC-45570`
+- Circulaire du 3 juillet 2024 relative à l'application du décret n° 2012-601 du 30 avril 2012 modifié relatif aux modalités de nominations équilibrées dans l'encadrement supérieur de la fonction publique — `CIRC-45574`
+- Circulaire n° 6456-SG du 10 juillet 2024 relative à la coordination de l’action du Gouvernement dans les outre-mer — `CIRC-45575`
+- Renforcement du pilotage de la politique migratoire — `CIRC-45581`
+- Simplification de l'action publique et accompagnement des projets locaux — `CIRC-45579`
+- Circulaire relative à la mise en place du contrôle unique dans les exploitations agricoles — `CIRC-45580`
+- Modalités de contrôle des installations agricoles — `CIRC-45593`
+
+## 2025
+
+- Circulaire Services à la personne — `CIRC-45582`
+- Orientations générales relatives à l’admission exceptionnelle au séjour prévue aux articles L.435-1 et suivants du code de l’entrée et du séjour des étrangers et du droit d’asile — `CIRC-45584`
+- Circulaire du 29 janvier 2025relative aux obligations de transmission de déclaration d’intérêts et de déclaration de situation patrimoniale liées à l’occupation de certains emplois au sein du ministère de la justice — `CIRC-45586`
+- Obligations de notification à la Commission européenne de projets de texte et textes législatifs et réglementaires relatifs aux produits et aux services — `CIRC-45585`
+- Dispositifs d’aide d’urgence aux populations sinistrées de Mayotte suite au passage du cyclone CHIDO du 13 au 15 décembre 2024 — `CIRC-45587`
+- Instruction relative aux règles d’emploi en 2025 des dotations de soutien à l’investissement des collectivités territoriales et du fonds d’accélération de la transition écologique dans les territoires (Fonds vert) — `CIRC-45588`
+- Mise en œuvre d'un « fonds d'urgence » en vue de soutenir les exploitations en difficulté suite aux inondations en Bretagne — `CIRC-45589`
+- Circulaire relative à l’élaboration des contrats de ville 2025-2030 dans les collectivités régies par l’article 73 de la Constitution, à Saint-Martin et à la Polynésie française — `CIRC-45591`
+- Circulaire du 21 mars 2025 relative au développement des réseaux publics de transport et de distribution de l’électricité — `CIRC-45592`
+- Circulaire relative à la valorisation touristique du patrimoine français — `CIRC-45595`
+- Territorialisation de la planification écologique : mise en œuvre des COP régionales 2025 — `CIRC-45597`
+- Circulaire n° 6476/SG du 8 avril 2025 relative à l’initiative citoyenne comme mode d’intégration aux deux ordres distinctifs nationaux (Légion d’honneur et ordre national du Mérite) — `CIRC-45596`
+- Circulaire relative au traitement judiciaire des atteintes commises à l'encontre de l'administration pénitentiaire et de ses agents — `CIRC-45599`
+- Circulaire relative à la mise en œuvre d'un « fonds d'urgence » de 10 M€ en vue de soutenir les exploitations viticoles des jeunes installés et les pépiniéristes viticoles — `CIRC-45608`
+- Circulaire visant à accompagner les agents publics mis en cause dans le cadre du régime de responsabilité financière des gestionnaires publics — `CIRC-45598`
+- Circulaire du Premier ministre relative à la gestion budgétaire — `CIRC-45600`
+- Circulaire relative aux orientations en matière de gestion de la masse salariale et des mesures catégorielles — `CIRC-45601`
+- Circulaire relative à l'efficience et à la performance des établissements de santé — `CIRC-45602`
+- Faciliter l'accès des professions foraines et circassiennes au domaine public — `CIRC-45612`
+- Circulaire relative à l'action interministérielle pour améliorer l'accès aux droits des personnes en situation de handicap — `CIRC-45603`
+- Instruction interministérielle relative à la mise en œuvre du dispositif de protection du potentiel scientifique et technique de la nation — `CIRC-45606`
+- Priorités pour 2025 de la politique d’intégration des étrangers primo-arrivants, dont les personnes réfugiées — `CIRC-45605`
+- Circulaire relative aux conditions d’attributions de la médaille des mines — `CIRC-45607`
+- Orientations relatives à l’acquisition de la nationalité française par décision de l’autorité publique — `CIRC-45604`
+- Instruction relative à la gestion des vagues de chaleur en 2025 — `CIRC-45610`
+- Circulaire interministérielle relative au plan d’action de l’accessibilité des établissements recevant du public — `CIRC-45609`
+- Instruction du Gouvernement relative à la collecte et au traitement des eaux résiduaires urbaines — `CIRC-45613`
+- Instruction relative à la préparation des stationnements des grands groupes de gens du voyage pour l’année 2025 — `CIRC-45616`
+- Renforcement de la réponse pénale s'agissant des faits de port et détention d'armes commis par les mineurs — `CIRC-45614`
+- Instructions à l’intention des préfets pour le pilotage et l’animation des services et missions visant à lutter contre la vie chère dans les outre-mer — `CIRC-45617`
+- Circulaire relative au chèque-vacances au bénéfice des agents de l’Etat — `CIRC-45615`
+- Instruction relative à l’accélération de l’accès au logement des personnes sans domicile et à l’amplification de leur accompagnement à la santé et à l’emploi — `CIRC-45619`
+- Circulaire n° 6498/SG du 25 juillet 2025 relative au dispositif France Simplification — `CIRC-45625`
+- Renforcement de la sécurité des communications électroniques par messagerie instantanée au sein de la sphère publique et des cabinets ministériels — `CIRC-45618`
+- Circulaire n° 6500/SG du 25 août 2025 relative à la mobilisation et préparation d’un Plan national en faveur du logement étudiant — `CIRC-45620`
+- Circulaire n° 6502/SG relative à l’évaluation préalable des textes normatifs et à la maîtrise du flux réglementaire — `CIRC-45621`
+- Circulaire relative à la convergence et la mutualisation des données géolocalisées et cartographiques ainsi que la production de services numériques associés — `CIRC-45627`
+- Réforme de l’action territoriale de l’Etat et relance de la déconcentration — `CIRC-45624`
+- Circulaire relative aux conditions d’attribution de la médaille des mines, de l’industrie et de l’énergie — `CIRC-45629`
+- Circulaire relative à la politique de communication de l’Etat — `CIRC-45628`
+- Nouvel acte de décentralisation ou de déconcentration — `CIRC-45630`
+- Circulaire relative au renforcement des contrôles aux parloirs et à la responsabilisation des visiteurs — `CIRC-45631`
+- Circulaire relative à l’organisation territoriale du parcours d’hébergement et de relogement des femmes victimes de violences — `CIRC-45635`
+- Circulaire relative au renforcement du rôle et des missions des hauts fonctionnaires à l’égalité entre les femmes et les hommes — `CIRC-45632`
+- Instruction relative à la suspension des élections municipales partielles à partir du 15 décembre 2025 en vue du renouvellement général des conseils municipaux et communautaires (ou métropolitains) des 15 et 22 mars 2026 — `CIRC-45633`
+- Instruction n° 6514/SG du 15 décembre 2025 relative à la refonte de la stratégie et des moyens de la fonction communication de l’État — `CIRC-45634`
+- Circulaire interministérielle relative à l’exercice des missions de conseil juridique et de contrôle de légalité des actes des collectivités territoriales et de leurs groupements — `CIRC-45638`
+- Circulaire relative aux modalités de renforcement du dialogue entre les architectes des Bâtiments de France et les collectivités territoriales — `CIRC-45640`
+- Affichage électoral dans le cadre des élections municipales et communautaires de 2026 — `CIRC-45639`
+- Circulaire interministérielle relative à la mise en œuvre du décret de services votés à compter du 1er janvier 2026 : mise en place d'une régulation budgétaire renforcée — `CIRC-45637`
+- Circulaire relative à la gestion budgétaire de l’Etat et des organismes publics et opérateurs financés par l’Etat pendant la période des services votés en 2026 — `CIRC-45636`
+
+## 2026
+
+- Organisation matérielle et déroulement des élections municipales et communautaires des 15 et 22 mars 2026 — `CIRC-45643`
+- Circulaire relative à l’utilisation des machines à voter à l’occasion des élections municipales et communautaires des 15 et 22 mars 2026 — `CIRC-45644`
+- Circulaire relative à l’attribution des nuances aux candidats aux élections municipales, communautaires, métropolitaines de Lyon et d’arrondissements des 15 et 22 mars 2026 — `CIRC-45645`
+- Circulaire relative à l’organisation matérielle et au déroulement des élections des conseillers d’arrondissement de Paris, Lyon et Marseille, des conseillers de Paris, des conseillers municipaux de Lyon, Marseille et des communes de la métropole de Lyon et des conseillers métropolitains de Lyon — `CIRC-45646`
+- Circulaire relative à la commande publique numérique — `CIRC-45649`
+- Instruction relative au vote par procuration — `CIRC-45648`
+- Instruction relative au vote par procuration lorsque le mandant ou le mandataire est électeur d’une commune de Nouvelle-Calédonie — `CIRC-45647`
+- Note technique relative à la territorialisation de la stratégie Ecophyto 2030 — `CIRC-45654`
+- Circulaire relative à l'application de la réglementation européenne relative aux aides de minimis — `CIRC-45650`
+- Circulaire relative à l’élection des exécutifs locaux des conseils municipaux et communautaires et au fonctionnement des organes délibérants — `CIRC-45652`
+- Addendum à la circulaire INTP2600020C du 12 janvier 2026 relative à l’organisation matérielle et déroulement des élections municipales et communautaires des 15 et 22 mars 2026, applicable aux communes de moins de 1 000 habitants — `CIRC-45651`
+- Circulaire relative à l’appréciation des projets de renouvellement des parcs éoliens terrestres — `CIRC-45653`
+- Circulaire relative à l’appréciation des projets de renouvellement des parcs éoliens terrestres — `CIRC-45659`
+- Circulaire relative aux nouvelles mesures d’incitation fiscale en faveur du développement des activités économiques dans les quartiers prioritaires de la politique de la ville — `CIRC-45658`
+- Exemplarité de l’État dans l'atteinte des objectifs EGAlim en restauration collective — `CIRC-45655`
+- Circulaire relative aux règles d’emploi en 2026 des dotations de soutien à l’investissement des collectivités territoriales, du fonds national d’aménagement et de développement du territoire (FNADT) et du fonds d’accélération de la transition écologique dans les territoires (Fonds vert) — `CIRC-45656`
+- Note technique du 3 avril 2026 relative aux autorisations d’urbanisme et prérequis au classement des terrains de camping et des parcs résidentiels de loisirs (PRL) — `CIRC-45660`
+- Instruction relative aux priorités pour 2026 de la politique d’intégration des étrangers primo-arrivants, dont les personnes réfugiées — `CIRC-45657`
+- Circulaire relative à l'exécution des contrats de la commande publique dans le contexte actuel de hausse des prix de certaines matières premières et abrogeant la circulaire n° 6374/SG du 29 septembre 2022 — `CIRC-45661`
+- Instruction du Gouvernement du 30 avril 2026 relative aux conditions de réalisation du bilan triennal du dispositif de l’article 55 de la loi SRU et de la procédure de constat de carence au titre de la période 2023-2025 — `CIRC-45663`
+- Circulaire relative à la désignation des délégués des conseils municipaux et de leurs suppléants et établissement du tableau des électeurs sénatoriaux — `CIRC-45666`
+- Circulaire relative à la prestation d’action sociale interministérielle « CESU – garde d’enfant 0/6 ans » — `CIRC-45665`
+- Instruction relative aux 100 territoires d’électrification — `CIRC-45662`
+- Instruction relative à la préparation des stationnements des grands groupes de gens du voyage pour l’année 2026 — `CIRC-45664`
+- Circulaire relative à la stabilisation de la situation administrative des personnes bénéficiaires de l’hébergement d’urgence pour faciliter leur accès au logement et à la promotion de l’aide au retour volontaire pour celles qui n’ont pas vocation à se maintenir sur le territoire — `CIRC-45667`
+- Mobiliser l’administration territoriale de l’Etat en faveur de la sauvegarde du patrimoine cultuel : identification des projets de restauration, dispositifs financiers, renforcement des démarches d’inventaire et sécurité/sûreté des sites cultuels — `CIRC-45674`
+- Mise en œuvre du plan électrification - Exemplarité de l'Etat et de ses établissements publics dans la transition vers un parc automobile 100% électrique — `CIRC-45669`
+- Circulaire relative à la mise en œuvre du Pacte européen sur la migration et l’asile — `CIRC-45668`
+- Circulaire relative aux mesures de prévention de la consommation de stupéfiants au sein de l’Etat — `CIRC-45670`
+- Instruction relative à la stratégie pluriannuelle de transformation, de renforcement du pilotage et d’amélioration de l’accompagnement au sein du parc d’hébergement — `CIRC-45677`
+- Circulaire relative à l’utilisation de la plateforme de participation citoyenne souveraine Agora — `CIRC-45671`
+- Circulaire du 25 juin 2026 relative à la territorialisation de la planification écologique — `CIRC-45672`
+- Circulaire relative à l’application de la doctrine ORSEC disposition spécifique chaleurs extrêmes (ORSEC DS CHALEX) — `CIRC-45673`
+- Circulaire relative au pilotage et l’animation des services et missions visant à mettre en œuvre la directive bruit 2002/49/C — `CIRC-45679`
+- Circulaire relative à l’application des lignes directrices de gestion interministérielle aux avancements de grades dans les corps interministériels d’ingénieurs de l’Etat ayant vocation à exercer des fonctions d’encadrement supérieur — `CIRC-45676`
+- Circulaire relative à l’application des lignes directrices de gestion interministérielle aux avancements de grades dans le corps des administrateurs de l’Etat — `CIRC-45680`
+- Organisation des élections sénatoriales du dimanche 27 septembre 2026 — `CIRC-45675`
+- Circulaire relative à la modernisation de la politique des sites — `CIRC-45678`
+- Circulaire relative à l’exécution des contrats de la commande publique dans le contexte des incendies de forêt survenus à l'été 2026 — `CIRC-45681`
+- Mise en œuvre du plan ORSEC disposition spécifique Sauvetage aéroterrestre (SATER) — `CIRC-45682`
+- Circulaire relative à la lutte contre les atteintes à la probité au sein des administrations et des établissements publics de l’Etat — `CIRC-45683`
+- Attribution des nuances aux candidats aux élections sénatoriales du 27 septembre 2026 — `CIRC-45684`
+- Mise en œuvre de la réforme de la fonction communication de l'Etat, du Gouvernement et de ses relais dans les territoires — `CIRC-45685`
+- Circulaire relative à la procédure de délivrance d’un agrément pour intenter une action de groupe au niveau national ou dans un autre Etat membre de l’Union européenne (agrément dit « transfrontière ») — `CIRC-45686`
+- Instructions relatives à la formation des agents publics à la lutte contre les violences sexistes et sexuelles (VSS) — `CIRC-45687`
+- Instruction relative à l’accès à l’emploi et au logement des personnes hébergées ou en logement accompagné — `CIRC-45689`
+- Circulaire relative aux règles applicables aux agents publics civils en période électorale ou titulaires d’un mandat électif — `CIRC-45688`

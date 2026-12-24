@@ -1,0 +1,3075 @@
+# Circulaires — 1973 à 1986
+
+## 1973
+
+- INSTRUCTION N° 17000/MA/SPA/6 relative à la constitution et à l'instruction des dossiers de pension des fonctionnaires civils du ministère des armées et de leurs ayants cause, tributaires du code des pensions civiles et militaires de retraite annexé à la loi n° 64-1339 du 26 décembre 1964 — `CIRC-11062`
+- INSTRUCTION N° 23500/DCMAT/EA/1 , sur la tenue de la comptabilité manuelle des matériels « en approvisionnement » et « en attente » dans les établissements et unités du service du matériel de l'armée de terre — `CIRC-18020`
+- PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE. - RELEVEMENT DU MONTANT DES PENSIONS AU 1ER JUIN 1973 — `CIRC-24026`
+- RELEVEMENT, A COMPTER DU 1ER JANVIER 1973, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22494`
+- RELEVEMENT, A COMPTER DU 1ER JUIN 1973, DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-24647`
+- CIRCULAIRE N° 48210/MA/DPC/CRG relative à la simplification de formalités administratives — `CIRC-14154`
+- INSTRUCTION N° 38575/DMA/DPAG relative au régime des élèves étrangers admis à l'école polytechnique — `CIRC-10981`
+- CIRCULAIRE N° 29/MA/EMAT/BEP relative aux permissionnaires dont le corps d'affectation fait l'objet d'une consigne sanitaire — `CIRC-6240`
+- Circulaire n° 73-130 du 4 juillet 1973 relative aux cessions gratuites de terrain — `CIRC-27434`
+- CIRCULAIRE N° 11506/MA/DSF/CG/1 relative aux pièces justificatives de l'ordonnancement des salaires — `CIRC-8597`
+- CIRCULAIRE N° 33000/MA/GEND/EMP/SERV relative à l'utilisation pour les besoins du service de véhicules automobiles personnels par les militaires de la gendarmerie en cas d'événements graves — `CIRC-9405`
+- INSTRUCTION N° 649/SHOM/EM relative à la découverte en mer ou sur les côtes d'appareils du service hydrographique et océanographique de la marine — `CIRC-21193`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24292`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1973. - 2EME SERIE — `CIRC-23263`
+- INSTRUCTION N° 521/EMM/OPS/EMPL relative aux missions de présence et séjours en France d'unités de la marine hors des ports de guerre — `CIRC-21276`
+- PERMIS DE CHASSE. - RELEVEMENT DE LA PART ATTRIBUEE A L'OFFICE NATIONAL DE LA CHASSE — `CIRC-25084`
+- REVERSEMENT DES ARRERAGES DE PENSIONS INSCRITES AU GRAND LIVRE DE LA DETTE PUBLIQUE ET DE LEURS ACCESSOIRES, INDUMENT VIRES AU CREDIT D'UN COMPTE DE CHEQUES POSTAUX, APRES LE DECES DU TITULAIRE — `CIRC-23692`
+- CIRCULAIRE NA?A 58/MA/DPMM/REG/O relative ? la liste des titres admis en dispense du baccalaur??at de l'enseignement du second degr?? en vue de l'inscription dans les universit??s — `CIRC-4127`
+- MUTUALITE SOCIALE AGRICOLE. - GESTION FINANCIERE DES CAISSES DE MUTUALITE SOCIALE AGRICOLE — `CIRC-22404`
+- RECOUVREMENT DE L'IMPOT DIRECT. - MESURES CONCERNANT LE PRIVILEGE DU TRESOR. - PUBLICITE DU PRIVILEGE DU TRESOR. - EFFET CONSERVATOIRE. - ACOMPTES PROVISIONNELS. - PAIEMENT DIRECT DES PENSIONS ALIMENTAIRES — `CIRC-24632`
+- COMITE DE SAISINE DE LA COUR DE DISCIPLINE BUDGETAIRE ET FINANCIERE — `CIRC-24444`
+- SERVICE FINANCIER DES TITRES EMIS PAR LA BANQUE EUROPEENNE D'INVESTISSEMENT (B.E.I.) — `CIRC-24322`
+- Circulaire du 30 juillet 1973 relative à la construction dans les zones de bruit des aérodromes — `CIRC-27222`
+- CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES. - I. MODIFICATION DES MONTANTS DE CERTAINES PRESTATIONS ET PAIEMENT DE RAPPELS D'ARRERAGES. II. RENOUVELLEMENT DES CARTES D'EMARGEMENT — `CIRC-23590`
+- INSTRUCTION N° 73-111-B/6 du ministère de l'économie et des finances concernant les mesures de simplification applicables aux régies de recettes de l'Etat et des établissements publics nationaux (utilisation des caisses enregistreuses) — `CIRC-13688`
+- MESURE DE SIMPLIFICATION. - REGIES DE RECETTES DE L'ETAT DES ETABLISSEMENTS PUBLICS NATIONAUX. - UTILISATION DES CAISSES ENREGISTREUSES — `CIRC-24584`
+- CONTROLE DES AGENTS NON TITULAIRES DE L'EQUIPEMENT REMUNERES SUR CREDITS DE TRAVAUX — `CIRC-24923`
+- PAIEMENT DES DEPENSES PUBLIQUES A L'ETRANGER. - DISPOSITIONS APPLICABLES AUX REGLEMENTS A DESTINATION DE MADAGASCAR ET DE LA MAURITANIE — `CIRC-22173`
+- CIRCULAIRE N° F/1/28 du budget et N° FP/1130relative à l'indemnité compensatrice allouée aux élèves des instituts régionaux d'administration — `CIRC-21488`
+- INSTRUCTION relative aux commissions départementales d'évaluation des réquisitions — `CIRC-20397`
+- CENTRALISATION, PAR LE SERVICE DES DOMAINES, DES ACHATS DE VEHICULES ET ENGINS AUTOMOBILES NECESSAIRES AUX SERVICES CIVILS DE L'ETAT, ET RETABLISSEMENT DU PRODUIT DES VENTES AU COMPTE SPECIAL 904-06 "OPERATIONS COMMERCIALES DES DOMAINES" — `CIRC-25174`
+- PARTICIPATION DES COMPTABLES PUBLICS AUX EMISSIONS DE VALEURS MOBILIERES — `CIRC-22929`
+- INSTRUCTION NA?A 45300/SE/CM/2 relative aux clubs sportifs et artistiques de la d??fense nationale — `CIRC-4093`
+- POLITIQUE AGRICOLE, DE LA COMMUNAUTE ECONOMIQUE EUROPEENNE. - MONTANTS COMPENSATOIRES "ADHESION". DISPOSITIONS COMPTABLES — `CIRC-23278`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-23537`
+- RELEVEMENT, A COMPTER DU 1ER MAI 1973, DES PENSIONS A LA CHARGE DE L'ETABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE — `CIRC-23708`
+- Bourses nationales d'études aux élèves étrangers résidant en France et fréquentant des établissements d'enseignement du second degré — `CIRC-339`
+- CIRCULAIRE N° 3287/MA/DSF/O/CG/1 relative à la déclaration au service des contributions directes du montant des honoraires, vacations et autres rémunérations versées à des tiers ne faisant pas partie du personnel salarié du ministère des armées — `CIRC-16225`
+- INSTRUCTION PROVISOIRE N° 15300/MA/DCSSA/1/RA/1 relative à la gestion automatisée des officiers et aspirants de réserve du service de santé des armées, rayés des cadres — `CIRC-16794`
+- INSTRUCTION N° 38/EMAA/INFRA/TRX relative à la tenue d'un livret de chaufferie destiné au contrôle du fonctionnement des installations de chauffage collectif des bases aériennes — `CIRC-20254`
+- APPLICATION DE LA CONVENTION D'ASSISTANCE ADMINISTRATIVE PASSEE ENTRE LA FRANCE ET LA FINLANDE LE 11 SEPTEMBRE 1970 — `CIRC-21950`
+- CIRCULAIRE N° 1061/CAB du ministre chargé des réformes administratives, concernant la simplification de formalités administratives — `CIRC-16090`
+- CIRCULAIRE N° 43200/MA/GEND/MT/DIV relative à la gestion des masques respiratoires et des cartouches filtrantes — `CIRC-17307`
+- ASSURANCE MALADIE ET ASSURANCE MATERNITE DES TRAVAILLEURS NON SALARIES DES PROFESSIONS NON AGRICOLES. ORGANISMES CONVENTIONNES. - CONTROLE PAR LES COMITES DEPARTEMENTAUX D'EXAMEN DES COMPTES DES ORGANISMES DE SECURITE SOCIALE — `CIRC-22162`
+- CIRCULAIRE N° 7320/A/DCCA/1/2/P relative à la vérification et à la transmission des dossiers de pension et des dossiers connexes concernant les personnels civils  fonctionnaires et ouvriers  administrés par des organismes de l'armée de l'air et par la délégation ministérielle pour l'armement — `CIRC-18133`
+- PENSIONS MILITAIRES ET DES VICTIMES DE GUERRE. - RELEVEMENTS DU MONTANT DES PENSIONS AU 1ER JUILLET ET 1ER AOUT 1973 — `CIRC-24897`
+- RELEVEMENT, A COMPTER DES 1ER JUILLET ET 1ER AOUT 1973, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23291`
+- RELEVEMENT, A COMPTER DES 1ER JUILLET ET 1ER AOUT 1973, DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-24834`
+- APPLICATION DE L'ARTICLE 178 DU CODE DE L'ADMINISTRATION COMMUNALE. - MESURE DE SIMPLIFICATION — `CIRC-23382`
+- LOTERIE NATIONALE 1973. - COMMISSION DE PLACEMENT — `CIRC-23952`
+- PAIEMENT DE DROITS DE MUTATION A TITRE GRATUIT PAR REMISE D'OEUVRES D'ART, DE LIVRES, D'OBJETS DE COLLECTION OU DE DOCUMENTS DE HAUTE VALEUR ARTISTIQUE OU HISTORIQUE — `CIRC-24394`
+- CIRCULAIRE NA?A 42332/DMA/DPAG/SPM/B/1 donnant la liste des ouvrages utiles ? consulter en vue de l'examen professionnel pour le recrutement au choix dans le corps des ing??nieurs de l'armement — `CIRC-5507`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1133N° F/2/33 concernant les dispositions statutaires communes applicables à divers corps de fonctionnaires de la catégorie B — `CIRC-21725`
+- CIRCULAIRE N° 48735/MA/DPC/CRG relative aux dispositions applicables, en matière de retenues pour pension, aux personnels titulaires visés par les articles 11, 12 et 14 du décret n° 71-342 29/04/1971 (BOC/SC, p. 631), relatif à la situation des fonctionnaires affectés au traitement de l'information — `CIRC-13890`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1973. - 3EME SERIE — `CIRC-24368`
+- TAXES PARAFISCALES INSTITUEES AU PROFIT DU FONDS NATIONAL DE DEVELOPPEMENT AGRICOLE. - DISPOSITIONS COMPTABLES — `CIRC-25263`
+- CIRCULAIRE N° FP/1136 du secrétaire d'État auprès du Premier ministre, relative au droit des étrangers à exercer une fonction publique en qualité de contractuel ou d'auxiliaire — `CIRC-19122`
+- Droit des étrangers à exercer une fonction publique en qualité de contractuel ou d'auxiliaire — `CIRC-2288`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DE CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS. - NOUVEAU FORMAT DES TITRES DE PAIEMENT. - ENVOI DES PIECES JUSTIFICATIVES — `CIRC-23096`
+- RELEVEMENT, A COMPTER DU 1ER OCTOBRE 1973, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24674`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24935`
+- PENSIONS CIVILES ET MILITAIRES DE RETRAITE. - RELEVEMENT, A COMPTER DU 1ER OCTOBRE 1973, DU MONTANT DES PENSIONS. REVISION INDICIAIRE, AU 1ER JANVIER 1974, DES PENSIONS DE RETRAITE DES SOUS-OFFICIERS ET DES PENSIONS ALLOUEES AUX PERSONNELS DES CATEGORIES C ET D — `CIRC-23653`
+- CIRCULAIRE N° 15310/MA/DSF/CG relative à la réforme de la nomenclature du budget de l'Etat. Exécution des dépenses dans le cadre de la nouvelle nomenclature — `CIRC-19938`
+- CIRCULAIRE N° 815M/CMa 1 .  Traitement de table des « bâtiments de flottilles de régions maritimes et des défenses littorales » envoyés en mission hors de leur base — `CIRC-15234`
+- CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES. - MODIFICATION DES MONTANTS DE CERTAINES PRESTATIONS ET PAIEMENT DE RAPPELS D'ARRERAGES — `CIRC-22298`
+- MARCHES PUBLICS. - REPERCUSSION, DANS LE REGLEMENT DES MARCHES PUBLICS, DES AMENAGEMENTS APPORTES A CERTAINS TAUX DE LA TAXE SUR LA VALEUR AJOUTEE — `CIRC-24627`
+- INSTRUCTION PROVISOIRE RELATIVE AUX REGIES DE RECETTES DES PREFECTURES ET DES SOUS-PREFECTURES. - TAXE SUR LES PERMIS DE CONDUIRE. - INCIDENCE DE L'ENTREE EN VIGUEUR DE LA LOI NO 72-619 DU 5 JUILLET 1972 PORTANT CREATION ET ORGANISATION DES REGIONS — `CIRC-23956`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - THEMES DE VERIFICATION — `CIRC-23965`
+- TABLEAU GENERAL DES PROPRIETES DE L'ETAT — `CIRC-23969`
+- CIRCULAIRE N° 3-21533/CN/R. Bouilleurs électriques ACB - Amélioration de la qualité de l'eau produite — `CIRC-10490`
+- RELEVEMENT, A COMPTER DU 1ER OCTOBRE 1973, DES PENSIONS A LA CHARGE DE L'ETABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE — `CIRC-24218`
+- NOTE-CIRCULAIRE N° 477/EMM/OPS/TRANS.  Installations d'équipements de transmissions filaires dans les immeubles de la marine — `CIRC-21339`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1973. - 4EME SERIE — `CIRC-23660`
+- REPARTITION PAR LE FONDS D'ACTION LOCALE DES RECETTES SUPPLEMENTAIRES PROCUREES PAR LE RELEVEMENT DU TARIF DES AMENDES DE POLICE RELATIVES A LA CIRCULATION ROUTIERE — `CIRC-22425`
+- SIMPLIFICATION DE FORMALITES ADMINISTRATIVES. - APPLICATION DU DECRET NO 72-214 DU 22 MARS 1972 MODIFIANT ET COMPLETANT LE DECRET NO 53-914 DU 26 SEPTEMBRE 1953 — `CIRC-22367`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES - COMMISSIONS EXTERIEURES - COMMISSIONS EXTERIEURES EMISES PAR LE TRESORIER PRINCIPAL DES AMENDES DE PARIS, 2E DIVISION, POUR LE RECOUVREMENT DES AMENDES PENALES FIXES — `CIRC-24745`
+- NOUVELLES MODALITES DE TENUE DE LA COMPTABILITE AUXILAIRE DES DEPENSES DE L'ETAT DANS LES POSTES COMPTABLES NON DOTES DE MOYENS MECANISES. - MESURES DE SIMPLIFICATION — `CIRC-23449`
+- SERVICE DES COLLECTIVITES ET DES ETABLISSEMENTS PUBLICS LOCAUX. - 1973. - 5EME SERIE — `CIRC-23489`
+- INSTRUCTION INTERMINISTÉRIELLE N° 2775/M/SC/AERO/INFRA N° 7462/DBA/5 pour l'application de l'arrêté du 30 novembre 1973 relative à l'entretien immobilier des bases et établissements de l'aéronautique navale par les services des bases aériennes de la direction des bases aériennes du ministère des transports — `CIRC-13959`
+- CIRCULAIRE N° 246/EMM/MAT/ST Tableaux dallocations réglementaires en matériel « RADIAC » des unités à terre de la marine — `CIRC-19050`
+- MARCHES PUBLICS DE TRAVAUX. - VARIATIONS DE PRIX — `CIRC-24878`
+- CONFLIT ENTRE LE PRIVILEGE DU TRESOR ET LE PRIVILEGE DU CREANCIER NANTI SUR FONDS DE COMMERCE — `CIRC-22728`
+- REMUNERATION DES PERSONNELS CIVIL ET MILITAIRE DE L'ETAT A COMPTER DU 1ER OCTOBRE 1973. - APPLICATION DE L'ARTICLE 9 DU DECRET NO 73-966 DU 16 OCTOBRE 1973 — `CIRC-23689`
+- CAPES, section « chinois ». Utilisation du dictionnaire aux épreuves écrites — `CIRC-340`
+- STATISTIQUES DE COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX POUR L'EXERCICE 1970 — `CIRC-24859`
+- CIRCULAIRE N° 266/EMM/PL/RA . Bonifications pour services sous-marins ou subaquatiques commandés — `CIRC-16598`
+- Circulaire n° 73-213 du 12 décembre 1973 relative à l'application du décret n° 73-912 du 21 septembre 1973 portant règlement général de police de la navigation intérieure — `CIRC-26655`
+- INSTRUCTION N° 7306/MA/11/INT/R relative au logement en chambres conventionnées des cadres des armées — `CIRC-8725`
+- CIRCULAIRE N° 1281/MA/EMAT/EP/L relative au temps de commandement et au temps de troupe des officiers d'active des armes dans les écoles militaires — `CIRC-10586`
+- NOTE-CIRCULAIRE N° 342/EMM/LOG/INFRA relative à la correspondance adressée au département concernant l'infrastructure et la domanialité — `CIRC-18188`
+- CIRCULAIRE N° S/3-49 du ministère de l'économie et des finances relative aux modalités de calcul des cotisations de sécurité sociale dues au titre des personnels de l'Etat en service dans les territoires d'outre-mer et dans les pays étrangers autres que l'Allemagne, la Tunisie, le Maroc et l'Algérie — `CIRC-14412`
+- INSTRUCTION NA?A 110592/B/1/R/1 du minist?sre de l'??conomie et des finances relative au remboursement de cessions entre minist?sres : entretien immobilier des bases de l'arm??e de l'air et de l'a??ronautique navale par les services des bases a??riennes (DBA) du minist?sre des transports — `CIRC-5637`
+- CIRCULAIRE NA?A 49200/MA/DPC/CRG relative aux conditions d'attribution de la prime de technicit?? des op??rateurs sur machines comptables — `CIRC-4376`
+- MESURES DE SIMPLIFICATION. - NOTIFICATION ET RECENSEMENT DES MARCHES CONCLUS AU NOM DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX. - PROCEDURE APPLICABLE AU 1ER JANVIER 1974 — `CIRC-22010`
+- CIRCULAIRE N° 1568/MA/SPA/12 relative au reversement du pécule en vue de la prise en compte de services militaires dans une pension de fonctionnaires ou d'ouvrier d'État — `CIRC-21766`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24131`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1973. - 6EME SERIE — `CIRC-22153`
+
+## 1974
+
+- LOI DE FINANCES POUR 1974 — `CIRC-23511`
+- Circulaire du 18/01/1974 n° 74.017.0.400.0 sur l'application des prescriptions CEE au contrôle des compteurs de liquides autres que l'eau et de leurs dispositifs complémentaires — `CIRC-1421`
+- AIDES ACCORDEES AU TITRE DU FONDS NATIONAL DE L'EMPLOI. - PRIME DE MOBILITE DES JEUNES — `CIRC-23330`
+- STATISTIQUES DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX POUR L'EXERCICE 1970. - TOME II. - ETABLISSEMENTS HOSPITALIERS. - ORGANISMES D'H.L.M — `CIRC-23085`
+- CIRCULAIRE N° 337/MA/INFRA/DOM/5 relative à l'occupation précaire du domaine militaire — `CIRC-9311`
+- RECOUVREMENT DES SOMMES INDUMENT RESTITUEES AU TITRE DES IMPOTS DIRECTS — `CIRC-22344`
+- BONS DU TRESOR SUR FORMULES. - EMISSION DES BONS A 5 ANS A COMPTER DU 1 ER JANVIER 1974 — `CIRC-23781`
+- REGLES APPLICABLES A LA CREATION, AU FONCTIONNEMENT ET AU CONTROLE DES SOCIETES D'ECONOMIE MIXTE LOCALES. - MODIFICATIONS A LA CIRCULAIRE DU MINISTRE DE L'INTERIEUR DU 17 AOUT 1964 — `CIRC-23071`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER DECEMBRE 1973 ET 1ER JANVIER 1974 — `CIRC-22865`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DES 1ER DECEMBRE 1973 ET 1ER JANVIER 1974 — `CIRC-22161`
+- AUGMENTATION, A COMPTER DES 1ER DECEMBRE 1973 ET 1ER JANVIER 1974, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22062`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES A COMPTER DU 1ER OCTOBRE 1973 — `CIRC-22891`
+- PENSIONS ET RENTES VIAGERES ALLOUEES PAR LES CAISSES LOCALES DE RETRAITE DE TUNISIE, D'ALGERIE ET DU MAROC (REVALORISATION A COMPTER DU 1ER JANVIER 1974) — `CIRC-23871`
+- CIRCULAIRE N° 10572/MA/DSF/CG relative à l'exécution des dépenses dans le cadres de la nouvelle nomenclature. Etablissement des documents à utiliser — `CIRC-10711`
+- MESURES DE SIMPLIFICATION DU SERVICE. - PROCEDURE DE REMPLACEMENT PAR UN CERTIFICAT ADMINISTRATIF DES PIECES DE DEPENSE PERDUES OU DETRUITES APRES PAIEMENT — `CIRC-24862`
+- CIRCULAIRE NA?A 130/M/CMa/1 relative au catalogue du mat??riel du commissariat — `CIRC-4957`
+- BONS DU TRESOR : SITUATION STATISTIQUE "S. 101" DES BONS EMIS ET REMBOURSES. - MESURE DE SIMPLIFICATION DU SERVICE — `CIRC-24058`
+- CIRCULAIRE INTERMINIST??RIELLE relative aux zones ? caract?sre pittoresque — `CIRC-3640`
+- CIRCULAIRE du ministre de l'aménagement du territoire, de l'équipement, du logement et du tourisme relative au régime applicable aux zones à caractère pittoresque — `CIRC-20649`
+- CONTROLE DES AGENTS NON TITULAIRES DE L'EQUIPEMENT REMUNERES SUR CREDITS DE TRAVAUX — `CIRC-24312`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1974. - 1ERE SERIE — `CIRC-25406`
+- CIRCULAIRE N° 49436/MA/DPC/CRG concernant les personnels civils affectés dans un territoire d'outre-mer, envoyés en mission — `CIRC-15038`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24403`
+- Circulaire n° 121/CCM du 19 février 1974 relative à la révision et à l'actualisation des rémunérations d'ingénierie faisant l'objet de commandes publiques — `CIRC-28054`
+- Circulaire n° 121/CCM du 19 février 1974 relative à la révision et à l'actualisation des rémunérations d'ingénierie faisant l'objet de commandes publiques — `CIRC-29558`
+- Circulaire n° 74-30 du 25 février 1974 relative à l'instruction des demandes de permis de construire visées par la loi n° 73-1193 du 27 décembre 1973 d'orientation du commerce et de l'artisanat — `CIRC-27264`
+- COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. PRESENTATION MATERIELLE DES COMPTES DE GESTION ET DES PIECES JUSTIFICATIVES. - MODALITES D'ENVOI DES LIASSES, COMPTES ET INVENTAIRES A LA COUR DES COMPTES — `CIRC-23391`
+- OPERATIONS DE BOURSE EFFECTUEES PAR LES COMPTABLES DES POSTES ET TELECOMMUNICATIONS — `CIRC-24642`
+- SIMPLIFICATION DU SERVICE. - SAISIE-ARRET DES REMUNERATIONS — `CIRC-24884`
+- CIRCULAIRE N° 74-010/MA/JM/G relative à la suspension de l'exécution des jugements — `CIRC-17299`
+- AUGMENTATION, A COMPTER DU 1ER FEVRIER 1974, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22068`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER FEVRIER 1974 — `CIRC-23836`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DE VICTIMES DE GUERRE A COMPTER DU 1ER FEVRIER 1974 — `CIRC-23727`
+- CIRCULAIRE N° 1303/MA/CGA/CC/RM sur les correspondances entre les directions et services du ministère des armées et le ministère de l'économie et des finances en matière de marchés — `CIRC-21575`
+- INCIDENCE DES HAUSSES DE PRIX SUR LES MARCHES PUBLICS — `CIRC-25179`
+- RELEVEMENT, A COMPTER DU 1ER JANVIER 1974, DES PENSIONS A LA CHARGE DE L'ETABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE — `CIRC-24931`
+- CIRCULAIRE N° 6750/MA/SPA/7 relative à la mise en service de certains imprimés nouveaux devant entrer dans la constitution des dossiers de pension des ouvriers réglementés du ministère des armées et de leurs ayants cause — `CIRC-18588`
+- INSTRUCTION N° 11010/MA/DAAJC/AA/4 relative à l'attribution au titre de l'aide au logement, de la majoration de l'indemnité pour charges militaires et des complément et supplément forfaitaires de cette indemnité — `CIRC-16410`
+- MARCHES PUBLICS. - EXERCICE DU PRIVILEGE DU CREANCIER NANTI EN CAS DE REGLEMENT JUDICIAIRE OU DE LIQUIDATION DES BIENS — `CIRC-23099`
+- CIRCULAIRE DGS/597/MS 1 du 20 mars 1974 relative au secret médical en matière de toxicomanie — `CIRC-16711`
+- MESURES DE SIMPLIFICATION DU SERVICE. - PAIEMENT DES BOURSES AUX ELEVES DES ETABLISSEMENTS D'ENSEIGNEMENT AGRICOLE PRIVES RECONNUS — `CIRC-23671`
+- Circulaire du 25 mars 1974 relative à la création de bases littorales de loisirs et de nature — `CIRC-27444`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24694`
+- INSTRUCTION relative aux obligations fiscales et parafiscales des soumissionnaires de marchés publics — `CIRC-10318`
+- RECENSEMENT DES MARCHES DES COLLECTIVITES LOCALES ET DE LEURS ETABLISSEMENTS PUBLICS — `CIRC-22986`
+- BONS DU TRESOR A CINQ ANS SUR FORMULES EMIS A COMPTER DU 1 ER JANVIER 1974. - OPTION DECLARATION. - OBLIGATIONS FISCALES DES COMPTABLES — `CIRC-23760`
+- BONS DU TRESOR SUR FORMULES. - EMISSION DES BONS A CINQ ANS DANS LES TERRITOIRES D'OUTRE-MER — `CIRC-25311`
+- REFORME DES MARCHES PUBLICS D'INGENIERIE ET D'ARCHITECTURE — `CIRC-22753`
+- INSTRUCTION INTERMINISTÉRIELLE N° 11087/MA/DAAJC/AA/4 relative à l'alimentation de certains cadres de l'armée de terre — `CIRC-43658`
+- INSTRUCTION INTERMINISTÉRIELLE N° 11087/MA/DAAJC/AA/4 relative à l'alimentation de certains cadres de l'armée de terre — `CIRC-8592`
+- NOUVELLE PRESENTATION DES FORMULES DE BONS DU TRESOR. SOUSCRIPTION SUR QUITTANCES DE BONS DU TRESOR A CINQ ANS — `CIRC-23170`
+- CIRCULAIRE N° 11453/MA/DSF/CG relative à l'application de la nouvelle nomenclature budgétaire. Retour et exploitation de l'information — `CIRC-13975`
+- CIRCULAIRE du ministère de l'économie et des finances relative aux marchés publics et clauses de change — `CIRC-8224`
+- CIRCULAIRE N° 154/M/CMa/2 relative à l'alimentation dans la marine — `CIRC-18206`
+- INSTRUCTION N° 1046/MA/EMAT/EP/L relative à la définition, la constatation et l'homologation des services aériens exécutés par le personnel de l'armée de terre et ouvrant droit à des bonifications au sens des articles L. 12 et R. 20 du code des pensions civiles et militaires de retraite — `CIRC-10959`
+- ACHATS ET VENTES DE RENTES SUR L'ETAT ET VALEURS ASSIMILES EFFECTUES PAR DES PARTICULIERS — `CIRC-25395`
+- INSTRUCTION N° 1616/EMAA/3/INS/2 relative aux certificats militaires de langues étrangères — `CIRC-11111`
+- REFORME DE CERTAINES PROFESSIONS JUDICIAIRES ET JURIDIQUES. - INDEMNISATION DES AVOCATS, AVOUES ET AGREES PRES LES COURS ET TRIBUNAUX — `CIRC-25286`
+- COMPTABILISATION PAR LES COMPTABLES SUPERIEURS DU TRESOR DES OPERATIONS SUR BONS DU TRESOR ET DES OPERATIONS SUR EMPRUNTS D'ETAT ET EMPRUNTS GERES — `CIRC-21862`
+- Obligations de service des personnels de l'éducation spéciale et de l'adaptation — `CIRC-1299`
+- Circulaire n° 74-58 du 22 avril 1974 relative à la création de voies piétonnières en bordure de mer, des voies et des plans d'eau, à l'occasion de travaux de défense contre la mer et contre les eaux intérieures — `CIRC-27603`
+- OUVERTURE DE COMPTES COURANTS POSTAUX AUX NOMS DES COMPTABLES NON CENTRALISATEURS DES DEPARTEMENTS DE LA GUYANE ET DE LA REUNION — `CIRC-22106`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1974. - 2EME SERIE — `CIRC-23490`
+- CIRCULAIRE N° 11316 relative au placement des militaires de carrière dans les positions prévues par la loi n o 72-662 du 13 juillet 1972 portant statut général des militaires — `CIRC-18340`
+- CIRCULAIRE N° 22/SS relative à l'application du décret n° 74-354 du 26 avril 1974 (A)complétant les tableaux de maladies professionnelles — `CIRC-14934`
+- Circulaire du 06/05/74 relative à l'application de la taxe unique et de la redevance annuelle sur certains établissements industriels — `CIRC-28568`
+- CIRCULAIRE INTERMINISTÉRIELLE /AF/UP/1 N° 154/30251/MA/DAAJC/MD relative à la participation des autorités militaires à l'élaboration des documents d'urbanisme — `CIRC-18089`
+- CIRCULAIRE du Premier ministre relative au tableau g??n??ral des propri??t??s de l'Etat (constitution et mise ? jour du fichier magn??tique-diffusion de la documentation) — `CIRC-3581`
+- CIRCULAIRE du ministre d'Etat, ministre de l'économie et des finances relative au tableau général des propriétés de l'Etat (constitution et mise à jour du fichier magnétique  diffusion de la documentation) — `CIRC-19609`
+- SERVICE DU PORTEFEUILLE. - MESURES DE SIMPLIFICATION DU SERVICE. - RELIURES POUR LE CLASSEMENT DES NOTIFICATIONS RELATIVES AU SERVICE FINANCIER DES EMPRUNTS — `CIRC-22254`
+- AUGMENTATION, A COMPTER DU 1ER AVRIL 1974, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24022`
+- PAIEMENT DES DEPENSES PUBLIQUES A L'ETRANGER. - INDEMNITES POUR PERTES DE BIENS SUBIES PAR LES DEPORTES ET INTERNES RESISTANTS OU POLITIQUES RESIDANT A L'ETRANGER — `CIRC-21915`
+- RELEVEMENT, A COMPTER DU 1ER JANVIER 1974, DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-25182`
+- INSTRUCTION N° 11366/MA/DAAJC/AA/1 relative à l'application des dispositions du décret N° 73-1225 du24 décembre 1973 fixant les conditions d'attribution du pécule prévu à l'article 71 du statut général des militaires — `CIRC-19456`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1974 — `CIRC-22917`
+- CIRCULAIRE N° 174/M/CMa/3 relative à la tenue des gendarmes maritimes motocyclistes. Confection des culottes de cheval et des bottes — `CIRC-15528`
+- PRESENTATION MATERIELLE ET MODALITES D'ENVOI A LA COUR DES COMPTES DES COMPTES FINANCIERS DES ETABLISSEMENTS PUBLICS NATIONAUX — `CIRC-23011`
+- SIMPLIFICATION DE SERVICE. - LIAISONS INTERNES. - INSTITUTION D'UNE LIAISON COMPTABLE DIRECTE ENTRE L'AGENT COMPTABLE CENTRAL DU TRESOR ET LES RECEVEURS PARTICULIERS DES FINANCES — `CIRC-23893`
+- CIRCULAIRE TE/25/74 du ministère du travail relative à la pratique de vaccination en milieu de travail — `CIRC-17135`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES ET ATTRIBUTION D'UNE PRIME UNIFORME — `CIRC-25052`
+- CIRCULAIRE N° 1130/EMAA/1/MOB relative au suivi des cadres de réserve issus du contingent et placés en volant régional — `CIRC-8049`
+- Circulaire n° 74-86 du 16 mai 1974 relative au permis de construire concernant les bâtiments des exploitations agricoles — `CIRC-27601`
+- INSTRUCTION NA?A 30273/MA/DAAJC/MD relative ? la cr??ation d'un fichier et d'un r??pertoire des servitudes imposant des limitations au droit de propri??t?? du fait des installations militaires — `CIRC-5111`
+- Procédure d'agrément des appellations de fonctions nouvelles — `CIRC-27034`
+- Recueil des textes concernant les entreprises publiques et organismes publics de toute nature soumis au contrôle économique et financier de l'État — `CIRC-22836`
+- PARTICIPATION DES COMPTABLES PUBLICS AUX EMISSIONS DE VALEURS MOBILIERES — `CIRC-24112`
+- CIRCULAIRE n°20153/MA/3/2/INT relative au régime fiscal des mess — `CIRC-26067`
+- EXECUTION DES OPERATIONS DE L'ETAT ET DES COLLECTIVITES PUBLIQUES A L'ETRANGER. - PROBLEMES POSES PAR LES VARIATIONS FREQUENTES DES TAUX DE CHANCELLERIE — `CIRC-23311`
+- Exercice de la tutelle sur les stations de pilotage — `CIRC-26710`
+- NOTIFICATION PERIODIQUE DES TEXTES REGLEMENTAIRES ET DE LEURS INSTRUCTIONS D'APPLICATION RELATIFS A LA REMUNERATION ET AUX INDEMNITES ALLOUEES AUX DIVERSES CATEGORIES DE PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22480`
+- CIRCULAIRE N° 1573MA/19/INT fixant les modalités d'application du 4e modificatif n o 6513/DTAI/MS/M du 3 mai 1974 (BOC, p. 1444) à la décision n° 1216EMA/3/1 du 12 février 1962 relative à l'hébergement des détachements militaires étrangers par les formations françaises de l'armée de terre — `CIRC-15243`
+- PAIEMENT DES PENSIONS CONCEDEES AU TITRE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE OU DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE. SIMPLIFICATION DE SERVICE — `CIRC-24406`
+- MODE DE COMPTABILISATION, DANS LES ETABLISSEMENTS PUBLICS NATIONAUX A CARACTERE SCIENTIFIQUE ET CULTUREL, DES PRODUITS SUR CONVENTIONS DE RECHERCHE ET DES AUTRES PRODUITS AFFECTES — `CIRC-25231`
+- REGISTRES A SOUCHES DES COMPTABLES SUBORDONNES AU TRESOR. - MODALITES D'APPROVISIONNEMENT ET D'UTILISATION. - COMMUNICATION SYSTEMATIQUE AU COMPTABLE SUPERIEUR DES FORMULAIRES EPUISES. - MODIFICATIONS APPORTEES A CERTAINS REGISTRES. - MESURE DE SIMPLIFICATION DU SERVICE — `CIRC-24684`
+- SIMPLIFICATION DE SERVICE. - TRANSFERT A L'ETABLISSEMENT DES INVALIDES DE LA MARINE DU PAIEMENT DES PENSIONS DE CET ETABLISSEMENT ACTUELLEMENT ASSIGNEES SUR LA CAISSE DE COMPTABLES METROPOLITAINS DU TRESOR — `CIRC-23167`
+- MARCHES PUBLICS DE TRAVAUX. - VARIATION DE PRIX — `CIRC-23916`
+- OBLIGATIONS FISCALES ET PARAFISCALES DES SOUMISSIONNAIRES DE MARCHES PUBLICS — `CIRC-22651`
+- RETARDS DE PAIEMENT DANS LES MARCHES PUBLICS. - AMELIORATION DU REGLEMENT DES PRESTATIONS FOURNIES PAR LES TITULAIRES DE MARCHES PUBLICS — `CIRC-22028`
+- CIRCULAIRE N° 12835 du ministère de l'économie et des finances, relative aux avances du Trésor consenties aux fonctionnaires de l'Etat pour l'acquisition de moyens de transport nécessaires à l'exécution de leur service — `CIRC-20258`
+- CIRCULAIRE du ministre de l'économie et des finances relative à l'incidence des hausses de prix de certaines matières premières et de l'énergie sur les marchés publics de fournitures et de services — `CIRC-21408`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1974. - 3EME SERIE — `CIRC-24903`
+- CIRCULAIRE N° 230/EMM/MAT/ST relative aux allocations en matériel de dosimétrie individuelle — `CIRC-21650`
+- Circulaire n° 74-101 du 18 juin 1974 relative à la création d'index nationaux pour la révision des prix des marchés de bâtiment — `CIRC-28059`
+- Circulaire n° 74-101 du 18 juin 1974 relative à la création d'index nationaux pour la révision des prix des marchés de bâtiment — `CIRC-29560`
+- CONTROLE DES AGENTS NON TITULAIRES DE L'EQUIPEMENT REMUNERES SUR CREDITS DE TRAVAUX — `CIRC-23813`
+- application de l'article 12 de la loi de finances rectificative pour 1973 (n°73-1128 du 21 décembre 1973) — `CIRC-3331`
+- INSTRUCTION N° 589/DEF/EMA/ORG/LOG/EP/1 relative à l'organisation et au fonctionnement de la préparation militaire parachutiste — `CIRC-6480`
+- REMBOURSEMENT DES BONS DU TRESOR A TROIS OU CINQ ANS (BAREMES C ET D) — `CIRC-25435`
+- BONS DU TRESOR SUR FORMULES A CINQ ANS. - EMISSIONS DU 1 ER JUILLET AU 31 DECEMBRE 1974 — `CIRC-21922`
+- AVANCES DU TRESOR AUX FONCTIONNAIRES DE L'ETAT POUR L'ACQUISITION DE MOYENS DE TRANSPORT NECESSAIRES A L'EXECUTION DE LEUR SERVICE — `CIRC-25005`
+- INSTRUCTION N° 1178/DEF/DSF/0 sur le régime fiscal des programmes en coopération internationale — `CIRC-20592`
+- INSTRUCTION N° 50187/DEF/DPC/CRG concernant les nouvelles dispositions législatives et réglementaires régissant la situation du personnel civil de coopération culturelle, scientifique et technique auprès d'Etats étrangers — `CIRC-16699`
+- TRANSFERTS POUR LE COMPTE DES CORRESPONDANTS DU TRESOR — `CIRC-22328`
+- NOTIFICATION DES TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLIC LOCAUX — `CIRC-23840`
+- Circulaire du 08/07/74 relative au classement des centrales d'enrobage — `CIRC-28525`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER AVRIL ET 1ER JUIN 1974 — `CIRC-24877`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DU 1ER JUIN 1974 — `CIRC-25106`
+- AUGMENTATION, A COMPTER DU 1ER JUIN 1974, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23926`
+- MUTUALITE SOCIALE AGRICOLE — `CIRC-23844`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN DANS LES AGGLOMERATIONS DE PLUS DE 300 000 HABITANTS ET DANS LA REGION PARISIENNE — `CIRC-24676`
+- circulaire palmipèdes gras — `CIRC-9147`
+- CIRCULAIRE N° 290/EMM/PL/ORG relative aux visites médicales systématiques du personnel non officier — `CIRC-6229`
+- INSTRUCTION N° 29/DEF/DPC/PRA/HS relative aux délégués régionaux à l'hygiène et à la sécurité du travail — `CIRC-12825`
+- MARCHES PUBLICS. - VARIATIONS DE PRIX — `CIRC-22005`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25205`
+- CIRCULAIRE NA?A 27205/DEF/C/34 relative ? la garde des a??ronefs relevant du minist?sre de la d??fense contraints d'atterrir en dehors d'un a??rodrome ou tomb??s par suite d'accident a??rien — `CIRC-5168`
+- CIRCULAIRE NA?A 1465/DEF/DSF/O relative aux conditions d'imposition en France des r??mun??rations vers??es aux personnels militaires et aux agents contractuels relevant du minist?sre de la d??fense en service ? l'??tranger — `CIRC-4842`
+- INSTRUCTION N° 74-116-B/1 relative au paiement des commandes publiques dans le cadre d'un contrat d'affacturage (dit de « factoring ») — `CIRC-8257`
+- PAIEMENT DES COMMANDES PUBLIQUES DANS LE CADRE D'UN CONTRAT D'AFFACTURAGE (DIT DE "FACTORING") — `CIRC-24894`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER JUIN, 1ER JUILLET, 1ER SEPTEMBRE ET 1ER NOVEMBRE 1974 — `CIRC-22397`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DES 1ER JUILLET, 1ER SEPTEMBRE ET 1ER NOVEMBRE 1974 — `CIRC-22509`
+- CIRCULAIRE N° 38-74/DEF/ASA/SDA/EDO/1 relative au secours exceptionnel d'urgence aux familles de militaires appelés décédés au cours du service national — `CIRC-16786`
+- AUGMENTATION, A COMPTER DES 1ER JUILLET, 1ER SEPTEMBRE ET 1ER NOVEMBRE 1974, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23067`
+- CIRCULAIRE N° S/3/39 du ministère de l'économie et des finances relative au versement destiné aux transports en commun — `CIRC-12598`
+- LOTERIE NATIONALE 1974. - COMMISSION DE PLACEMENT — `CIRC-22097`
+- versement destiné aux transports en commun — `CIRC-3328`
+- MISE A JOUR DE LA NOMENCLATURE GENERALE DES COMPTES DE L'ETAT — `CIRC-22048`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS PAR LES RECEVEURS PARTICULIERS DES FINANCES — `CIRC-23303`
+- Lettre circulaire DSS/PF n° 44 SS du 30 aout 1974 relative à l'allocation de rentrée scolaire — `CIRC-15742`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1974. - 4EME SERIE — `CIRC-25130`
+- CIRCULAIRE N° 1721/DEF/DCSSA/2/ENS relative à la qualification ordinale des médecins des armées (titres hospitaliers du 2 e degré) — `CIRC-18157`
+- CIRCULAIRE N° 74-28/DEF/DPC/4 relative à l'attribution d'une indemnité de chaussures et de petit équipement à certains personnels des services extérieurs — `CIRC-19187`
+- Circulaire n° 74-146 du 3 septembre 1974 relative aux conditions d'application de l'exonération de la taxe locale d'équipement instituée par l'article 18 de la loi de finances rectificative pour 1973 en faveur des reconstructions de bâtiments sinistrés — `CIRC-27480`
+- GESTION DES DENIERS PUPILLAIRES — `CIRC-22351`
+- mesures transitoires à mettre en oeuvre pour l'application du décret n°72-154 du 24 février 1972 relatif aux congés en cas de maladie, de maternité et d'accidents dont peuvent bénéficier certains personnels ouvriers de l'Etat mensualisés — `CIRC-3327`
+- NOTIFICATION DES TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22227`
+- REPRISE DES PIECES DE MONNAIES DETERIOREES — `CIRC-23302`
+- Les accidents de service et du travail des personnels des établissements scolaires préélémentaires et des premier et second degrés — `CIRC-341`
+- CIRCULAIRE N° 3964/EMAA/3/OP relative au déclenchement et à l'exploitation des missions photographiques aériennes en temps de paix — `CIRC-11303`
+- PAIEMENT DES PENSIONS CONCEDEES A TITRE PROVISOIRE AUX AYANTS CAUSE DE PERSONNES DISPARUES — `CIRC-24825`
+- INSTRUCTION N° 860/DEF/CMa/1 relative à l'administration et à la comptabilité des munitions existant dans les unités de la marine — `CIRC-16756`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1974. - 5EME SERIE — `CIRC-23897`
+- Accidents de service et du travail des personnels des établissements scolaires préélémentaires et des premier et second degrés — `CIRC-343`
+- BAREME COMPLEMENTAIRE SERVANT AU CALCUL DES PENSIONS DE RETRAITE DES BENEFICIAIRES DU DECRET NO 74-181 DU 26 FEVRIER 1974 — `CIRC-22348`
+- FINANCEMENT DES CONTRATS D'AMENAGEMENT DES VILLES MOYENNES — `CIRC-23069`
+- SUBVENTIONS DE L'ETAT POUR TRAVAUX DE DECORATION DES BATIMENTS SCOLAIRES AU TITRE DU 1% — `CIRC-23629`
+- PARTICIPATION POUR CONSTRUCTION EN SURDENSITE PREVUE A L'ARTICLE L. 332-1 DU CODE DE L'URBANISME. - DISPOSITIONS COMPTABLES — `CIRC-25157`
+- MESURE DE SIMPLIFICATION. - PAIEMENT DES REMUNERATIONS DANS LE CAS DE MUTATIONS. - PERSONNELS MUTES EN COURS DE MOIS — `CIRC-22585`
+- CIRCULAIRE N° 2238/DEF/EMAA/1/ADM relative aux congés de maternité des personnels militaires féminins de l'armée de l'air — `CIRC-9306`
+- INSTRUCTION N° 35175/DEF/C/34 concernant les évacuations sanitaires par aéronef militaire des agents de l'Etat français à l'étranger — `CIRC-14612`
+- MAJORATION INDICIAIRE DE CERTAINES PENSIONS DE VEUVES ATTRIBUEES AU TITRE DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-23669`
+- CIRCULAIRE N° 1794/DEF/EMAA/BOMIS/OM relative aux opérations d'accueil et d'administration des personnels militaires de réserve convoqués en période — `CIRC-18712`
+- INSTRUCTION N° 4600/EMAA/3/INS/1 relative au cérémonial militaire — `CIRC-7716`
+- RECOUVREMENT DES CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE — `CIRC-25171`
+- APPLICATION DE L'INSTRUCTION M11 AUX ETABLISSEMENTS HOSPITALIERS DE MOINS DE 100 LITS — `CIRC-23553`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES, A COMPTER DES 1ER JUILLET ET 1ER SEPTEMBRE 1974, ET ATTRIBUTION D'UNE INDEMNITE EXCEPTIONNELLE — `CIRC-25410`
+- CIRCULAIRE NA?A 74-584 du ministre d'Etat, ministre de l'int??rieur relative aux ??conomies d'??nergie en mati?sre d'??clairage — `CIRC-4230`
+- CIRCULAIRE NA?A 15607/DEF/DSF/CC/1 relative au versement de transport au titre des personnels militaires de carri?sre — `CIRC-4338`
+- RECOUVREMENT DES TAXES FONCIERES ASSISES MECANOGRAPHIQUEMENT — `CIRC-24795`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à l'indemnisation des titulaires de marchés publics en cas d'accroissement imprévisible de leurs charges économiques (application de la théorie de l'imprévision) — `CIRC-15087`
+- SUPPRESSION DE L'AGENCE COMPTABLE DE LA DETTE PUBLIQUE — `CIRC-23816`
+- CIRCULAIRE INTERMINISTÉRIELLE AC N° 44 relative au régime des redevances aéronautiques applicable aux usagers civils éventuels des aérodromes normalement réservés à l'usage des administrations de l'Etat et dont le ministère de la défense est affectataire — `CIRC-21684`
+- CIRCULAIRE NA?A FP/1171 du secr??tariat d'Etat aupr?ss du Premier ministre (fonction publique) relative aux d??rogations aux r?sgles des mutations accord??es aux fonctionnaires parents d'enfants handicap??s — `CIRC-3937`
+- Dérogations aux règles des mutations accordées aux fonctionnaires parents d'enfants handicapés — `CIRC-2289`
+- CIRCULAIRE N° FP/1172 du secrétaire d'État auprès du Premier ministre (fonction publique) relative aux mentions particulières de l'état civil dans les correspondances administratives adressés aux femmes — `CIRC-6785`
+- ATTRIBUTION DU TAUX EXCEPTIONNEL DE PENSION AUX ORPHELINS DE GUERRE — `CIRC-24600`
+- Circulaire du 04/12/1974 n°74.1.05.352.2.0 sur la vérification primitive des compteurs de volume de gaz à soufflets Magnol G4 S 6/20 et G6 S 10/32 — `CIRC-1422`
+- ALIENATION PAR LE DOMAINE DE VEHICULES MIS EN FOURRIERE. - LOI NO 70-1301 DU 31 DECEMBRE 1970. - DECRETS NOS 72-822 ET 72-823 DU 6 SEPTEMBRE 1972 — `CIRC-24118`
+- Circulaire n° 74-200 du 5 décembre 1974 relative à la détermination des services extérieurs compétents en matière de réglementation de la navigation de plaisance et des sports nautiques sur les voies d'eau intérieures — `CIRC-26674`
+- Circulaire n° 74-201 du 5 décembre 1974 relative au plan des zones exposées aux avalanches — `CIRC-27432`
+- RETARDS DE PAIEMENT DANS LES MARCHES PUBLICS. - AMELIORATION DU REGLEMENT DES PRESTATIONS FOURNIES PAR LES TITULAIRES DE MARCHES PUBLICS — `CIRC-25152`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN DANS LA REGION PARISIENNE ET DANS LES AGGLOMERATIONS DE PLUS DE 300 000 HABITANTS — `CIRC-25296`
+- ATTRIBUTION ET GESTION DES AVANTAGES FAMILIAUX RATTACHES AUX PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-23160`
+- REMBOURSEMENT DES FRAIS DE CHANGEMENT DE RESIDENCE — `CIRC-22996`
+- CIRCULAIRE NA?A 4859/DEF/CGA/CC/RM relative aux conditions d'allocation d'indemnit??s d'impr??vision aux titulaires de march??s — `CIRC-4205`
+- COMPTABILITE DE L'ETAT — `CIRC-24800`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER DECEMBRE 1974 — `CIRC-23059`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DU 1ER DECEMBRE 1974 — `CIRC-25398`
+- AUGMENTATION, A COMPTER DU 1ER DECEMBRE 1974, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23054`
+- NOMENCLATURE BUDGETAIRE ET COMPTABLE DES COMMUNES ET ETABLISSEMENTS PUBLICS LOCAUX APPLIQUANT L'INSTRUCTION M12 — `CIRC-23109`
+- FRAIS D'ASSIETTE ET DE PERCEPTION DES TAXES RECOUVREES AU PROFIT DES COLLECTIVITES LOCALES PAR LES RECEVEURS DES IMPOTS — `CIRC-22604`
+- ASSIGNATION DES DEPENSES DU BUDGET GENERAL DE L'ETAT — `CIRC-24323`
+- INSTRUCTION N° 74-178/B relative à l'assignation des dépenses du budget général de l'Etat (changements d'assignation résultant des modifications des structures administratives, transferts de documents entraînés par ces changements) — `CIRC-14301`
+
+## 1975
+
+- CIRCULAIRE N° 1/DEF/CMa/1 relative à la gestion du matériel en service à bord des SNLE — `CIRC-20408`
+- CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE. - REVERSEMENTS DE FONDS SUR DEPENSES DES MINISTERES A ANNULER. -EMISSION DE TITRES DE RECETTES — `CIRC-24772`
+- INSTRUCTION NA?A 37/DEF/EMAA/3/INS/2 relative ? l'inscription dans les facult??s de droit des officiers candidats ? la capacit?? en droit — `CIRC-5036`
+- Modalités d'application du décret no 74-388 du 8 mai 1974 fixant les conditions de nomination et d'avancement dans certains emplois de directeur d'établissement spécialisé — `CIRC-3247`
+- BONS DU TRESOR SUR FORMULES A CINQ ANS. - EMISSIONS A COMPTER DU 1 ER JANVIER 1975 — `CIRC-25489`
+- INSTRUCTION N° 150/DEF/EMAA/3/INS/I relative aux sanctions disciplinaires applicables aux élèves des écoles et centres d'instruction relevant du commandement des écoles de l'armée de l'air (CEAA) — `CIRC-11975`
+- COMPTABILITE DE L'ETAT — `CIRC-24148`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES — `CIRC-22006`
+- Circulaire du 15/01/1975 n°75.1.01.352.0.0 sur la vérification primitive des compteurs de volume de gaz à soufflets G16,G25, G40, G65, G100 et G160 — `CIRC-1424`
+- BONS DU TRESOR SUR FORMULES. - EMISSIONS DES BONS A TROIS ANS A COMPTER DU 1 ER JANVIER 1975 — `CIRC-24414`
+- CIRCULAIRE N° 250/DEF/DCSSA/4/GF sur les dispositions à adopter concernant le double des clés des coffres détenus par les organismes du service de santé — `CIRC-14987`
+- COMPTABILISATION DES INSTRUMENTS REPRESENTATIFS DU PRODUIT DES QUETES — `CIRC-25424`
+- MARCHES PUBLICS DE TRAVAUX. - VARIATIONS DE PRIX — `CIRC-24227`
+- Apprentissage. CFA géré par un établissement public d'enseignement — `CIRC-344`
+- PARTICIPATION DES COMPTABLES PUBLICS AUX EMISSIONS OBLIGATAIRES — `CIRC-25103`
+- MARCHES PUBLICS. - THEORIE DE L'IMPREVISION — `CIRC-24252`
+- PAIEMENT D'UNE AVANCE AU TITRE DES PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-25133`
+- Application de l'arrêté du 17 avril 1974 sur les fromages préemballés à appellation d'origine — `CIRC-1860`
+- PAIEMENT DES PENSIONS INSCRITES AU GRAND LIVRE DE LA DETTE PUBLIQUE PAR VIREMENT A UN COMPTE OUVERT DANS UNE CAISSE D'EPARGNE — `CIRC-23072`
+- POLITIQUE AGRICOLE DE LA COMMUNAUTE ECONOMIQUE EUROPEENNE — `CIRC-24711`
+- PAIEMENT DE SECOURS AUX APPELES DEFAVORISES — `CIRC-23544`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22647`
+- PROROGATION DE LA DUREE DE VALIDITE DES CARTES DU COMBATTANT — `CIRC-24226`
+- CIRCULAIRE N° 6/B-7 du ministère de l'économie et des finances relative au versement destiné aux transports en commun — `CIRC-14408`
+- BONS DU TRESOR : SITUATION STATISTIQUE "S. 101" DES BONS EMIS ET REMBOURSES — `CIRC-22293`
+- FONDS FORESTIER NATIONAL — `CIRC-23620`
+- Circulaire n° 75-36 du 18 février 1975 relative aux zones d'aménagement concerté (Information des administrations centrales) — `CIRC-27378`
+- ACCIDENTS DE SERVICE. - HONORAIRES DES MEDECINS EXPERTS — `CIRC-23239`
+- INSTRUCTION N° 2908/DEF/DMA/DTCA sur la procédure applicable en matière d'évolution technique du matériel aéronautique — `CIRC-14170`
+- INSTRUCTION N° 600/DEF/DCSSA/2/SA sur l'aptitude médicale à l'emploi de contrôleur de la sécurité aérienne de l'aviation légère de l'armée de terre — `CIRC-13488`
+- CESSIONS - OPPOSITIONS (APPLICATION DE LA LOI NO 73-5 DU 2 JANVIER 1973 ET DU DECRET NO 73-216 DU 1ER JANVIER 1973 RELATIFS AU PAIEMENT DIRECT DE LA PENSION ALIMENTAIRE) — `CIRC-24528`
+- Organisation du service dans les stations où il n'aura pas été nommé de chef de pilotage — `CIRC-26871`
+- DISPENSE DE REMBOURSEMENT ENTRE ORGANISMES PAYEURS DES PRESTATIONS FAMILIALES — `CIRC-22809`
+- INSTRUCTION NA?A 7003/DEF/SGA relative ? la composition, aux attributions et au fonctionnement de la commission consultative du comptoir de l'??conomat de l'arm??e de la R??union — `CIRC-3418`
+- COMPTABILITE DE L'ETAT — `CIRC-22583`
+- Circulaire n° 75-49 du 28 février 1975 relative à la sécurité des bateaux à passagers non munis d'un système de propulsion mécanique, circulant ou stationnant sur les eaux intérieures — `CIRC-26791`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES — `CIRC-23957`
+- Circulaire du 3 mars 1975 relative aux parcs de stationnement couverts — `CIRC-27346`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER DECEMBRE 1974 ET 1ER JANVIER 1975 — `CIRC-21951`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DU 1ER JANVIER 1975 — `CIRC-23809`
+- AUGMENTATION, A COMPTER DU 1ER JANVIER 1975, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23255`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/11N° FP/1178 concernant le recrutement et la rémunération des assistants et assistantes de service social des administrations de l'Etat recrutés sur contrat — `CIRC-10502`
+- conditions d'application de la loi n°74-643 du 16 juillet 1974 portant amnistie. Effets de la loi dans le domaine des pensions de l'Etat — `CIRC-3215`
+- conditions d'application de la loi n°74-643 du 16 juillet 1974 portant amnistie. Effets de la loi dans le domaine des pensions de l'Etat — `CIRC-3222`
+- Coordination des responsabilités à l'égard des centres de documentation et d'information (CDI) — `CIRC-345`
+- Bardage des rôtis de viande de boucherie, de volailles, lapins et gibiers d'élevage — `CIRC-1861`
+- INSTRUCTION N° 1145/DEF/EMAA/3/INS/2 relative à la sélection et à la formation du personnel éducateur des écoles d'enseignement technique de l'armée de l'air — `CIRC-14502`
+- Fonctionnement des écoles de plein air avec demi-internat — `CIRC-346`
+- INSTRUCTION N° 234/EMM/OPS/EMPL relative à la tenue du journal de navigation — `CIRC-12544`
+- EMPRUNTS "VILLES DE FRANCE" (EMPRUNTS UNIFIES DES COLLECTIVITES LOCALES) EMIS PAR L'INTERMEDIAIRE DE LA CAISSE D'AIDE A L'EQUIPEMENT DES COLLECTIVITES LOCALES — `CIRC-23468`
+- SIMPLIFICATION DE SERVICE. - TRANSFERT A L'ETABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE DU PAIEMENT DES PENSIONS DE CET ETABLISSEMENT ACTUELLEMENT ASSIGNEES SUR LA CAISSE DES COMPTABLES METROPOLITAINS DU TRESOR — `CIRC-24472`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN DANS LA REGION PARISIENNE ET DANS LES AGGLOMERATIONS DE PLUS DE 100 000 HABITANTS — `CIRC-23892`
+- PARTICIPATION DES COMPTABLES PUBLICS AUX EMISSIONS DE VALEURS MOBILIERES — `CIRC-22456`
+- CIRCULAIRE N° 616 A relative à l'application de la loi n o 74-1105 du 26 décembre 1974 en ce qui concerne le droit des internés résistants, des internés politiques et des patriotes résistants à l'occupation des départements du Haut-Rhin, du Bas-Rhin et de la Moselle incarcérés en camps spéciaux dont les infirmités résultent de maladie au bénéfice des dispositions des articles l. 17  L. 37 à L. 40 du code — `CIRC-8826`
+- CIRCULAIRE N° 616 A relative à l'application de la loi n o 74-1105 du 26 décembre 1974 en ce qui concerne le droit des internés résistants, des internés politiques et des patriotes résistants à l'occupation des départements du Haut-Rhin, du Bas-Rhin et de la Moselle incarcérés en camps spéciaux dont les infirmités résultent de maladie au bénéfice des dispositions des articles l. 17 — L. 37 à L. 40 du code — `CIRC-43607`
+- NOTE-CIRCULAIRE NA?A 51777/DEF/DPC/CRG/2 relative aux abattements de zone applicables aux ouvriers de la d??fense — `CIRC-3633`
+- INSTRUCTION N° 13109/CC relative à la coordination des recours aux sociétés de service ou de conseil en organisation et en informatique, et à la création d'un groupe de coordination — `CIRC-19196`
+- SERVICES DES AMENDES ET CONDAMNATIONS PECUNIAIRES - DEMARCHES EN VUE DU PAIEMENT SPONTANE — `CIRC-24704`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22496`
+- Circulaire n° 75-55 du 11 avril 1975 relative à la participation des chambres de commerce et d'industrie et des chambres de métiers à l'élaboration des documents d'urbanisme et des plans d'aménagement des Z.A.C. et à la saisine des commissions départementales d'urbanisme commercial des projets d'implantations commerciales prévues dans les Z.A.C — `CIRC-27388`
+- MAJORATION INDICIAIRE DE CERTAINES PENSIONS DE VEUVES ATTRIBUEES AU TITRE DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-23194`
+- Circulaire n° 75-57 du 18 avril 1975 relative à la mise à jour des plans d'occupation des sols — `CIRC-27612`
+- Circulaire n° 75-59 du 21 avril 1975 fixant les modalités d'application de l'arrêté du 20 mai 1966 relatif à la mesure du bruit émis par les bâtiments de navigation intérieure — `CIRC-26612`
+- Circulaire n° 75-63 du 21 avril 1975 relative à l'insertion des ouvrages maritimes et fluviaux dans leur environnement, et à l'aménagement des abords et accès de ces ouvrages — `CIRC-27439`
+- MODALITES D'ENCAISSEMENT DE CERTAINS DROITS DE CHANCELLERIE AUX POSTES FRONTIERES — `CIRC-23814`
+- AUGMENTATION A COMPTER DU 1ER AVRIL 1975 DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22383`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER JANVIER ET 1ER AVRIL 1975 — `CIRC-23894`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DU 1ER AVRIL 1975 — `CIRC-22899`
+- NOTE-CIRCULAIRE N° 1478/DEF/DPMM/2/A relative à la préimmatriculation de certains candidats à l'engagement dans la marine — `CIRC-14155`
+- Circulaire du 24 avril 1975 relative aux zones naturelles d'équilibre de la région parisienne — `CIRC-27476`
+- Circulaire n° 67/75 DPAG/1/0 du 24 avril 1975 relative à la création d'une commission consultative ouvrière — `CIRC-28100`
+- Conditions de nomination et de rémunération dans certains emplois de directeur d'établissement spécialisé en application des décrets nos 74-388 et 74-500 des 8 et 17 mai 1974 — `CIRC-3249`
+- PENSIONS CONCEDEES EN GARANTIE DES PENSIONS ET RENTES VIAGERES ALLOUEES PAR LES CAISSES LOCALES DE RETRAITE DE TUNISIE, DU MAROC ET DE L'ALGERIE — `CIRC-22460`
+- application de l'article 18 de la loi de finances rectificative n°74-1114 du 27 décembre 1974 complétant l'article L18 du code des pensions civiles et militaires de retraite — `CIRC-3230`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES. - DOUANES. - EFFETS IMPAYES — `CIRC-23811`
+- RELEVEMENT, A COMPTER DU 1ER JANVIER 1975, DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-24173`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN DANS LES COMMUNES DE PLUS DE 100 000 HABITANTS — `CIRC-24220`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/A/29 et N° FP/1191relative à l'indemnité compensatrice des fonctionnaires appartenant à un corps classé en catégorie B et ayant accédé à un corps de catégorie A — `CIRC-8486`
+- INSTRUCTION N° 613/DEF/EMAA/4/AG relative à l'application d'une procédure de facturation des prestations de service et des matériels cédés aux pays étrangers ressortissants de l'organisation du traité de l'Atlantique Nord — `CIRC-14537`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1975. - 1ERE SERIE — `CIRC-24268`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24766`
+- CHAMBRES D'AGRICULTURE. - OPERATIONS DE PLACEMENT HORS BUDGET DES FONDS MOMENTANEMENT DISPONIBLES — `CIRC-22069`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/A/31 N° FP/1192 relative à la situation de certains fonctionnaires de catégorie B nommés au choix dans des corps de catégorie A — `CIRC-14180`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2-A/33 et N° FP/1194relative aux rappels et majorations d'ancienneté pour services militaires aux officiers et militaires non officiers retraités reprenant un emploi de fonctionnaire titulaire ou d'agent contractuel — `CIRC-19692`
+- Circulaire n° 75-85 du 20 mai 1975 relative aux architectes-consultants — `CIRC-27542`
+- Identification des marins — `CIRC-26727`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22685`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES. - AMENDES DE POLICE EN MATIERE DE CIRCULATION ROUTIERE — `CIRC-24502`
+- LOI DE FINANCES RECTIFICATIVE POUR 1975. - ABATTEMENT SUR LE MONTANT DES REVENUS IMPOSABLES PROVENANT DE VALEURS MOBILIERES A REVENU FIXE NON INDEXEES — `CIRC-22635`
+- CIRCULAIRE N° 1510 DU 11 JUIN 1975 relative à la validation de diplômes étrangers d'infirmierière pour J'exerclce en France de cette profession et à la validation de titres,permettant d'exercer en qualité d'Infirmier/ère auxiliaire — `CIRC-3358`
+- INSTRUCTION N° 2577/DEF/INFRA/DIR N° 2416/DTCA/D relative à l'exécution des travaux immobiliers sur le compte de commerce de la direction technique des constructions aéronautiques — `CIRC-9631`
+- ORGANISATION DES SERVICES DU TRESOR FRANCAIS A MADAGASCAR — `CIRC-24139`
+- PARTAGE DES PENSIONS DE VEUVES CONCEDEES AU TITRE DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE ET ATTRIBUTION DU SUPPLEMENT FAMILIAL — `CIRC-23556`
+- SIMPLIFICATION DE SERVICE. - DESTRUCTION DES CARNETS DE QUITTANCES DES PENSIONS PAYEES PAR VIREMENT — `CIRC-25001`
+- CIRCULAIRE N° 211553/DEF/DPC/4 relative à l'accélération de la procédure de liquidation des pensions des fonctionnaires — `CIRC-14363`
+- Application au personnel relevant du ministère de l'Education de la circulaire FP no 1171 du 26 novembre 1974 concernant les dérogations aux règles des mutations accordées aux fonctionnaires parents d'enfants handicapés — `CIRC-347`
+- CIRCULAIRE N° 8372/DEF/DIR/TRANS/I/4 relative aux programmes de stages et à la nature des épreuves d'examen sanctionnant l'enseignement dispensé dans les écoles de l'arme des transmissions aux personnels civils admis à suivre les cours du C.T. 2 dans les spécialités de la branche 03 — `CIRC-19042`
+- DELIVRANCE DES PERMIS DE CHASSER ET DES LICENCES DE CHASSE — `CIRC-22442`
+- EXECUTION DES OPERATIONS RECIPROQUES ENTRE LE TRESOR FRANCAIS ET LE TRESOR CONGOLAIS — `CIRC-23628`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1975. - 2EME SERIE — `CIRC-22508`
+- MODALITES DE PAIEMENT DE LA RETRAITE DU COMBATTANT CALCULEE PAR APPLICATION DE L'INDICE DE PENSION 9 — `CIRC-23145`
+- INSTRUCTION N° 1100/DEF/EMA/ORG/LOG/OG sur la composition et le fonctionnement du comité de lecture — `CIRC-13414`
+- PRELEVEMENT CONJONCTUREL (LOI NO 74-1169 DU 30 DECEMBRE 1974) — `CIRC-22972`
+- DELIVRANCE DES PERMIS DE CHASSER. - VISA ET VALIDATION — `CIRC-24577`
+- INSTRUCTION N° 1152/DEF/EMA/ORG/LOG/EP/1 relative à l'organisation et au fonctionnement de la préparation militaire — `CIRC-18648`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN DANS LES COMMUNES DE PLUS DE 100 000 HABITANTS — `CIRC-25427`
+- INSTRUCTION N° 75-87/B du ministère de l'économie et des finances, relative à l'intervention de la caisse nationale des marchés dans le financement des commandes publiques — `CIRC-9347`
+- INTERVENTION DE LA CAISSE NATIONALE DES MARCHES DANS LE FINANCEMENT DES COMMANDES PUBLIQUES. - REGLEMENTS EFFECTUES A CET ETABLISSEMENT — `CIRC-22094`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-23834`
+- Autorisations d'absence avant concours — `CIRC-348`
+- BONS DU TRESOR SUR FORMULES A CINQ ANS. - EMISSIONS A COMPTER DU 1 ER JUILLET 1975 — `CIRC-23554`
+- BONS DU TRESOR SUR FORMULES A TROIS ANS. - EMISSIONS A COMPTER DU 1 ER JUILLET 1975 — `CIRC-23962`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-23488`
+- INSTRUCTION N° 11896/SG du Premier ministre sur le rôle et les missions des représentants ministériels auprès de la commission de coordination de la documentation administrative — `CIRC-8208`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUILLET 1975 — `CIRC-22875`
+- Circulaire du 16/07/75 relative à l'utilisation du phosphure d'aluminium en agriculture — `CIRC-28791`
+- AUGMENTATION, A COMPTER DU 1ER JUILLET 1975, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24855`
+- SERVICE DU PORTEFEUILLE. - MESURES DE SIMPLIFICATION DU SERVICE — `CIRC-24453`
+- CIRCULAIRE N° 163/EMM/MAT/ST relative à l'hydro-éjecteur de 20 m3/h. Allocations des unités de la marine — `CIRC-6481`
+- INSTRUCTION N° 1277/DEF/EMA/ORG-LOG/L/2 concernant l'élaboration d'articles (GIA) devant servir à l'établissement de la nomenclature interarmées — `CIRC-6297`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE, A COMPTER DU 1ER JUILLET 1975 — `CIRC-22768`
+- NOTE-CIRCULAIRE NA? 170/EMM/MAT/AR relative ? la consigne dA?emploi des grenades ? main — `CIRC-3398`
+- CIRCULAIRE N° 6888/DEF/DCCA/1/2 relative à l'attribution de l'indemnité spéciale de sécurité aérienne — `CIRC-12520`
+- TAXE PARAFISCALE INSTITUEE AU PROFIT D'UN FONDS DE REVALORISATION DE RENTES ALLOUEES EN REPARATION DU PREJUDICE CAUSE PAR UN VEHICULE TERRESTRE A MOTEUR — `CIRC-25020`
+- TRANSFERT A LA TRESORERIE GENERALE POUR L'ETRANGER DES ATTRIBUTIONS DE LA PAIERIE AUPRES DE L'AMBASSADE DE FRANCE AU CAMBODGE — `CIRC-23587`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25458`
+- INSTRUCTION INTERMINISTÉRIELLE N° 1690/DN/DSF/1/B d'application de l'instruction interministérielle n° 1687/DEF/DSF/1/Bdu 6 août 1975 relative à l'administration du personne servant hors budget du ministère de la défense — `CIRC-16343`
+- Instruction relative à l'administration du personnel servant hors budget du ministère de la défense — `CIRC-25882`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2-A/56N° FP/1210 concernant l'application de la circulaire F-1/31 FP/1162 du 29 juillet 1974 relative à l'octroi des congés de longue durée aux fonctionnaires — `CIRC-9009`
+- CIRCULAIRE N° 2690/DEF/DPMM/2/A relative à l'information des familles — `CIRC-15557`
+- Circulaire n° 75-122 du 11 août 1975 relative aux nouveaux index de prix de travaux publics — `CIRC-29556`
+- Circulaire n° 75-123 du 18 août 1975 relative à l'exercice de la navigation de plaisance et des activités sportives et touristiques sur les eaux intérieures — `CIRC-26630`
+- Relative à l'exercice de la navigation de plaisance sur les eaux intérieures — `CIRC-26628`
+- CHOMAGE PARTIEL — `CIRC-25173`
+- MESURE DE SIMPLIFICATION CONCERNANT LE VISA ET LA VALIDATION DES PERMIS DE CHASSER — `CIRC-22286`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES — `CIRC-23783`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES — `CIRC-24253`
+- CIRCULAIRE N° 1076/DEF/SPA/12 relative au reversement du pécule institué en faveur des officiers de réserve servant en situation d'activité, par l'article 26 de la loi du 30 juin 1952 (BO/G, p. 2641 ; BO/A, p. 1331 ; BO/M 1952-2, p. 17) et par l'article 84 de la loi du 13 juillet 1972 (BOC/SC, p. 784), en cas de reprise d'activité en qualité d'officier ou de sous-officier — `CIRC-12766`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1975. - 4EME SERIE — `CIRC-24677`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24123`
+- Protection sociale stagiaires formation professionnelle — `CIRC-5716`
+- REMUNERATION DES AUXILIAIRES — `CIRC-21961`
+- INSTRUCTION N° 8250/DEF/DCCA/2/5 relative à la location de matériels d'ameublement au profit des officiers et sous-officiers chefs de famille en service outre-mer — `CIRC-14206`
+- CIRCULAIRE N° B/6/B/65 du ministère de l'économie et des finances relative au versement destiné aux transports en commun — `CIRC-9429`
+- RECOUVREMENT DE LA TAXE D'HABITATION ET DES TAXES FONCIERES — `CIRC-22205`
+- versement destiné aux transports en commun — `CIRC-3323`
+- PENSIONS CIVILES ET MILITAIRES DE RETRAITE. - ATTRIBUTION D'UNE AIDE EXCEPTIONNELLE AUX BENEFICIAIRES DE L'ALLOCATION SUPPLEMENTAIRE DU FONDS NATIONAL DE SOLIDARITE — `CIRC-25441`
+- INSTRUCTION N° 1135/DEF/EMAA/BOMIS/OM EMAA/1/ADM relative au classement, à la conservation et au recueil des archives de l'armée de l'air — `CIRC-21490`
+- REGIME DES TITRES NOMINATIFS — `CIRC-24708`
+- Circulaire DPPN/SEI du 26/09/75 relative aux stations de transit de résidus urbains — `CIRC-28554`
+- BONS DU TRESOR SUR FORMULES A CINQ ANS. - EMISSIONS A COMPTER DU 8 SEPTEMBRE 1975 — `CIRC-24203`
+- BONS DU TRESOR SUR FORMULES A TROIS ANS. - EMISSIONS A COMPTER DU 8 SEPTEMBRE 1975 — `CIRC-25494`
+- Bardage des rôtis de dindonneaux, des volailles, lapins, gibiers de chasse et d’élevage — `CIRC-1332`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1975. - 5EME SERIE — `CIRC-23065`
+- INSTRUCTION N° 1200/EMAA/BOMIS N° 400/DPMAA/BEG relative à l'utilisation des bulletins individuels de renseignements établis pour les personnels de réserve — `CIRC-11128`
+- REVISION DES PENSIONS CONCEDEES EN GARANTIE DES PENSIONS ET RENTES VIAGERES ALLOUEES PAR LES CAISSES LOCALES DE RETRAITE D'ALGERIE, DU MAROC ET DE TUNISIE — `CIRC-22070`
+- CIRCULAIRE N° 860/DEF/CMa/1 relative à la suppression du rôle des condamnés et déserteurs — `CIRC-13668`
+- INSTRUCTION BUDGETAIRE ET COMPTABLE APPLICABLE AUX COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS LOCAUX QUI ONT OPTE POUR L'ASSUJETTISSEMENT A LA TAXE SUR LA VALEUR AJOUTEE AU TITRE DES OPERATIONS RELATIVES A CERTAINS DE LEURS SERVICES — `CIRC-23976`
+- REVALORISATION DES ALLOCATIONS ATTRIBUEES EN APPLICATION DE L'ARTICLE 8, PARAGRAPHE IV, DE LA LOI NO 65-1154 DU 30 DECEMBRE 1965 AU PROFIT DES BENEFICIAIRES REINTEGRES DANS LA NATIONALITE FRANCAISE — `CIRC-22649`
+- ADOPTION DE LA PERIODICITE MENSUELLE POUR L'ENVOI DES RELEVES PRESENTANT LA SITUATION DE TRESORERIE DES COMMUNES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22127`
+- Circulaire n° 4688/DPPN/SEI/RG/DT du 16/10/75 relative aux établissements classés : gros stockages d'ammoniac — `CIRC-28308`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER OCTOBRE 1975 — `CIRC-23746`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DU 1ER OCTOBRE 1975 — `CIRC-24774`
+- AUGMENTATION, A COMPTER DU 1ER OCTOBRE 1975, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24311`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-25472`
+- CIRCULAIRE N° 3360/DEF/DPMM/2/A relative aux militaires accidentés en dehors du service — `CIRC-21586`
+- CIRCULAIRE N° 15521/DTAI/ECO/3 relative au remboursement des frais d'entretien des élèves des collèges militaires qui n'ont pas contracté l'engagement fixé par la loi — `CIRC-8666`
+- CESSIONS CONSENTIES AU PROFIT DE LA SOCIETE CENTRALE DE RECOUVREMENT PAR DES AGENTS DE L'ETAT BENEFICIANT DE L'ATTRIBUTION DE PRETS AUX JEUNES MENAGES DE FONCTIONNAIRES ET AGENTS DE L'ETAT — `CIRC-25370`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-23478`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23409`
+- INSTRUCTION N° 1907/DEF/EMA/ORG/LOG/EP/2 relative aux conditions d'accomplissement des obligations du service national actif par les élèves exclus des écoles de formation d'officiers du recrutement direct — `CIRC-19996`
+- CESSIONS. - OPPOSITIONS. - MODIFICATION DE LA LOI NO 73-5 DU 2 JANVIER 1973 RELATIVE AU PAIEMENT DIRECT DE LA PENSION ALIMENTAIRE — `CIRC-23240`
+- CIRCULAIRE NA?A 10085/DEF/DCCA/1/2/P relative ? l'acc??l??ration de la liquidation et de la concession des pensions militaires de retraite — `CIRC-4458`
+- CIRCULAIRE N° 12580/DEF/DAAJC/FM/1 relative aux modalités de délivrance des passeports aux militaires désirant effectuer un déplacement à l'étranger, à titre privé — `CIRC-7469`
+- APPLICATION DES ARTICLES R. 97 ET R. 98 DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE POUR LE REGLEMENT DES PENSIONS GARANTIES CONCEDEES AU TITRE DU DECRET NO 65-164 DU 1ER MARS 1965 — `CIRC-24686`
+- Circulaire n° 75-65 du 27 novembre 1975 relative au comité technique permanent des barrages — `CIRC-27538`
+- Instruction interministérielle pour l'application en France du système de sécurité de l'Organisation du traité de l'Atlantique nord — `CIRC-31869`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES. - DOUANES. EXCEDENTS DE VERSEMENTS SUR EFFETS BANCAIRES, POSTAUX ET OBLIGATIONS CAUTIONNEES — `CIRC-22880`
+- FRAIS DE POURSUITES EN MATIERE DE CONTRIBUTIONS DIRECTES, DE TAXES ET PRODUITS ASSIMILES, D'AMENDES ET CONDAMNATIONS PECUNIAIRES. - PAIEMENT DES FRAIS JUDICIAIRES ET DES HONORAIRES DE PLAIDOIRIE DES AVOCATS ET AVOUES DU TRESOR — `CIRC-22352`
+- Circulaire du 04/12/75 relative à l'extension de la réglementation des dépôts d'hydrocarbures de 1re et de 2e classe (arrêté du 9 novembre 1972) aux dépôts ne relevant pas du régime des autorisations spéciales d'importation de produits pétroliers — `CIRC-28769`
+- FRAIS D'ASSIETTE ET DE PERCEPTION AFFERENTS AUX TAXES PARAFISCALES RECOUVREES PAR LES SERVICES DE LA DIRECTION GENERALE DES IMPOTS. - DISPOSITIONS COMPTABLES — `CIRC-22189`
+- TRANSFERTS POUR LE COMPTE DES CORRESPONDANTS DU TRESOR — `CIRC-22991`
+- SIMPLIFICATION DE SERVICE. - PAIEMENT DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22507`
+- CIRCULAIRE NA?A 219981/DEF/DPC/4 relative aux interruptions du r??gime de travail ? mi-temps li??es ? la p??riode des vacances d'??t?? — `CIRC-5316`
+- EXTENSIONS A DE NOUVELLES CATEGORIES DE PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET PRESTATIONS ASSIMILEES DE LA PROCEDURE DE CONCESSION ELECTRONIQUE — `CIRC-22322`
+- Paiement des personnels auxiliaires d'enseignement et de surveillance durant les grandes vacances — `CIRC-2639`
+- INSTRUCTION N° 5748/DEF/EMAT/SOU/TRT/1 sur l'organisation et l'exécution des transports militaires par voie ferrée en temps de paix — `CIRC-20294`
+- CIRCULAIRE N° CCFL-82 relative aux modalités du contrôle financier des dépenses de l'Etat concernant les frais d'installation et d'abonnement téléphonique — `CIRC-11047`
+- INSTRUCTION N° 75-164/B/M/P du ministère de l'économie et des finances concernant la modification des modalités de transfert des cotisations dans le régime de l'IRCANTEC — `CIRC-20675`
+- INSTRUCTION N° 75-164/B/M/P du ministère de l'économie et des finances concernant la modification des modalités de transfert des cotisations dans le régime de l'IRCANTEC — `CIRC-43570`
+- REGIMES DE RETRAITE COMPLEMENTAIRE DES ASSURANCES SOCIALES DES AGENTS NON TITULAIRES DE L'ETAT, DES COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS — `CIRC-24267`
+- COMPTABILITE DE L'ETAT — `CIRC-23233`
+- RECETTES PERCUES PAR LES REGISSEURS DES PREFECTURES — `CIRC-24799`
+- Relative à l'utilisation des dispiositifs de sécurité et au port du gilet de sauvetage sur les bateaux circulant en eauxintérieures — `CIRC-26748`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1975. - 6EME SERIE — `CIRC-24353`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22890`
+- CREATION DE LA TRESORERIE GENERALE DE LA HAUTE-CORSE — `CIRC-25469`
+- CIRCULAIRE N° 265/EMM/PL/EG relative aux musées navals des ports — `CIRC-17585`
+- Circulaire du 31/12/1975 n°75.1.02.100.0.0 relative aux unités de mesure — `CIRC-1426`
+
+## 1976
+
+- Réglementation comptable des établissements publics nationaux d'enseignement et de formation professionnelle agricoles - Tome 2 — `CIRC-23749`
+- BONS DU TRESOR SUR FORMULES. - CLOTURE DES EMISSIONS EXISTANTES. - EMISSIONS A COMPTER DU 1ER JANVIER 1976 DE BONS A 1 AN ET A 2 ANS, DE BONS A INTERET PROGRESSIF — `CIRC-24489`
+- IMPUTATION COMPTABLE DES DEPENSES DE TRAITEMENT MISES EN PAIEMENT PAR LES DEPARTEMENTS INFORMATIQUES DU TRESOR — `CIRC-23752`
+- RECOUVREMENT PUBLIC DES PENSIONS ALIMENTAIRES — `CIRC-22195`
+- INSTRUCTION N° 30000/DEF/DPC/CRG/1 relative à l'amélioration du régime des indemnités pour travaux supplémentaires des personnels de l'ordre administratif des services extérieurs — `CIRC-16650`
+- CIRCULAIRE N° FP/1228 du secrétaire d'Etat auprès du Premier ministre (fonction publique relative au recul de limites d'âge pour l'accès à la fonction publique — `CIRC-16997`
+- COMPTABILITE DES GRANDES COMMUNES — `CIRC-22087`
+- SIMPLIFICATION DE SERVICE. - RACHAT DES PENSIONS DES VEUVES DE GUERRE REMARIEES AVANT L'ENTREE EN VIGUEUR DE LA LOI DU 9 SEPTEMBRE 1941 — `CIRC-24326`
+- CIRCULAIRE N° B/2-A-6/P 9 du ministère de l'économie et des finances relative aux conditions d'application des articles L. 44 et L. 45 du code des pensions civiles et militaires de retraite (BOEM 363-0\*) modifiés par la loi n o 75-617 du 11 juillet 1975 (n.i. BO ; JO du 12 juillet 1975, p. 7171) — `CIRC-16048`
+- conditions d'application des articles L44 et L45 du code des pensions civiles et militaires de retraite modifiés par la loi n°75-617 du 11 juillet 1975 — `CIRC-3225`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2A-10 et N° FP/1229relative au droit à congé annuel des stagiaires et fonctionnaires ayant pris leurs fonctions après le 1 er janvier — `CIRC-14177`
+- BONS DU TRESOR. - SITUATION STATISTIQUE S 101 DES BONS EMIS ET REMBOURSES — `CIRC-23450`
+- CIRCULAIRE N° 1/SS relative à l'application du décret n° 76-34 du 5 janvier 1976 (A)révisant et complétant les tableaux de maladies professionnelles — `CIRC-13513`
+- BONS DU TRESOR A INTERET PROGRESSIF. - EMIS AU PAIR. EMISSIONS A COMPTER DU 5 FEVRIER 1976 — `CIRC-22337`
+- PAIEMENT D'UNE AVANCE AU TITRE DES PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-22370`
+- OPERATIONS COMMERCIALES DES DOMAINES — `CIRC-22588`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22779`
+- SIMPLIFICATIONS DE SERVICE. - DOCUMENTS UTILISES POUR LE PAIEMENT DES PENSIONS INSCRITES AU GRAND LIVRE DE LA DETTE PUBLIQUE — `CIRC-21886`
+- Attributions des agents comptables — `CIRC-21697`
+- INCIDENCES DE LA LOI 72-10 DU 3 JANVIER 1972 RELATIVE A LA PREVENTION ET A LA REPRESSION DES INFRACTIONS EN MATIERE DE CHEQUES, SUR LA PRESENTATION A L'ENCAISSEMENT DES EFFETS POSTAUX OU BANCAIRES ET LA REGULARISATION DES INCIDENTS DE PAIEMENT — `CIRC-24857`
+- COMPENSATION LEGALE. - APPLICATION AUX CREANCES FISCALES DONT LE RECOUVREMENT INCOMBE AUX COMPTABLES DES IMPOTS — `CIRC-25098`
+- REMUNERATIONS ACCESSOIRES DES FONCTIONNAIRES DES CORPS TECHNIQUES DE L'ETAT INTERVENANT POUR LE COMPTE DES COLLECTIVITES LOCALES. - EQUIPEMENT — `CIRC-23546`
+- ENVOI, A LA DIRECTION, DES PIECES JUSTIFICATIVES DES PAIEMENTS D'ARRERAGES DE RENTES ET VALEURS DU TRESOR — `CIRC-22600`
+- INSTRUCTION IV 23 fixant les consignes relatives à l'utilisation des matériels de sécurité et de sauvetage (approuvée par DM n° 741/DEF/EMAA/3/SV du 18 février 1976) — `CIRC-19596`
+- ACCELERATION DU PREMIER REGLEMENT EFFECTUE AU TITRE D'UN MARCHE DE L'ETAT — `CIRC-23663`
+- RAPPORTS ENTRE L'ETAT ET LES ETABLISSEMENTS D'ENSEIGNEMENT PRIVE. - CHARGES SOCIALES. - COTISATIONS DE SECURITE SOCIALE ET AU REGIME COMPLEMENTAIRE DE RETRAITES AFFERENTES AUX REMUNERATIONS DES MAITRES NON LAICS AGREES — `CIRC-25330`
+- Circulaire n° 76-106 du 23 février 1976 relative à la durée de validité des enquêtes d'utilité publique conduites à la demande des collectivités locales — `CIRC-27586`
+- INSTRUCTION PROVISOIRE N° 440/DIRCAM - 10171/DNA sur la coordination en espace supérieur dans le cas de la mise en oeuvre d'un détachement civil de coordination — `CIRC-9375`
+- CIRCULAIRE N° 30347/DEF/DPC/CRG/2 relative à l'application du décret n° 76-108 du 28 janvier 1976 (A)prorogeant diverses dispositions relatives au régime des pensions des ouvriers de l'Etat — `CIRC-17901`
+- Déclassement des sections délaissées des routes nationales rappel de la Circulaire 73-189 du 31 octobre 1973 relative à la remise en ordre du réseau routier national notamment dans les agglomérations — `CIRC-26877`
+- Circulaire du 26/02/1976 n° 76.1.01.358.0.0 relative au retrait des manomètres différentiels non approuvés des postes de comptage de gaz — `CIRC-1473`
+- COMPTABILITE DES ETABLISSEMENTS D'EDUCATION SURVEILLEE — `CIRC-24538`
+- REFORME DES PROCEDURES EN MATIERE DE SUSPENSION, ANNULATION ET RECTIFICATION D'IMMATRICULE DES PENSIONS INSCRITES AU GRANDE LIVRE DE LA DETTE PUBLIQUE — `CIRC-23615`
+- REVISION DES PENSIONS CONCEDEES EN GARANTIE DES PENSIONS ET RENTES VIAGERES ALLOUEES PAR LES CAISSES LOCALES DE RETRAITE D'ALGERIE, DU MAROC ET DE TUNISIE — `CIRC-24045`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JANVIER 1976 — `CIRC-24405`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE A COMPTER DU 1ER JANVIER 1976 — `CIRC-22257`
+- AUGMENTATION, A COMPTER DU 1ER JANVIER 1976, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-21955`
+- Gestion des personnels contractuels \[…\] — `CIRC-350`
+- SUPPRESSION DU BUDGET ANNEXE DES POUDRES — `CIRC-24044`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1ERE SERIE 1976 — `CIRC-23208`
+- CIRCULAIRE N° 339/DEF/EMAT/EP/L-1188/DEF/EMAT/SOU relative aux mesures de prévention des accidents de travail — `CIRC-18905`
+- COMPTABILITE GENERALE DE L'ETAT. - MISE A JOUR DE L'INSTRUCTION NO 69-124 P-R DU 5 NOVEMBRE 1969 (TOMES I ET II, FASCICULE NO 5) — `CIRC-23945`
+- FONDS D'ASSURANCE FORMATION — `CIRC-22834`
+- INSTRUCTION N° 560/EMA/ORG/LOG/OG relative aux conditions de délivrance des permis de conduire militaires — `CIRC-21175`
+- UTILISATION DE NOUVEAUX MODELES DE QUITTANCES PREETABLIES POUR LE PAIEMENT DES PENSIONS — `CIRC-23331`
+- INSTRUCTION N° 1269/DEF/EMAA/3/OP définissant l'examen de connaissances aériennes générales — `CIRC-13542`
+- SERVICE DU PORTEFEUILLE. - PAIEMENT DES ARRERAGES DE VALEURS MOBILIERES — `CIRC-23899`
+- APPLICATION DE LA LOI DE FINANCES POUR 1976. - STATISTIQUE CONCERNANT LE RECOUVREMENT DES IMPOSITIONS ETABLIES A LA SUITE D'UN CONTROLE FISCAL — `CIRC-22136`
+- JUSTIFICATION ET COMPTABILISATION DES PERTES ET BENEFICES DE CHANGE — `CIRC-22143`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1976. - 1ERE SERIE — `CIRC-24968`
+- CONTROLE A PRIORI DES MARCHES PASSES AU NOM DE L'ETAT. - PARTICIPATION DES TRESORIERS-PAYEURS GENERAUX A LA PROCEDURE DE SELECTION — `CIRC-23365`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS. - NOUVEAUX TITRES DE PAIEMENT — `CIRC-23917`
+- Chantiers à proximité des passages à niveau — `CIRC-26771`
+- Circulaire du 25/03/1976 n° 76.01.350.0.0 relative à l'enregistrement des masses ou des volumes de gaz mesurés par des voludéprimomètres à diaphragme comportant un calculateur — `CIRC-1428`
+- Circulaire du 25/03/1976 n°76.1.02.350.0.0 sur l'utilisation des capteurs de masse volumique pour la correction des volumes de gaz — `CIRC-1478`
+- PARTICIPATION DES COMPTABLES PUBLICS AUX EMISSIONS DE VALEURS MOBILIERES — `CIRC-24913`
+- INSTRUCTION NA?A 750/DEF/EMAT/CAB NA?A 800/DEF/DCSSA/CAB relative aux liaisons entre chefs de corps et m??decins-chefs de corps de troupe — `CIRC-5779`
+- INSTRUCTION N° 14550/DEF/C/4 relative à la conduite de l'éducation routière dans les armées — `CIRC-20134`
+- CIRCULAIRE N° 499/DEF/DPC/CRG/2 concernant la date de radiation des contrôles des fonctionnaires et ouvriers de l'Etat admis à la retraite par limite d'âge — `CIRC-7714`
+- CIRCULAIRE N° B-6/B-48 du ministère de l'économie et des finances relative au versement destiné aux transports en commun — `CIRC-17039`
+- CIRCULAIRE N° FP/1234 du secrétaire d'État auprès du Premier ministre (fonction publique) relative à la notation des fonctionnaires détachés hors du territoire français pour l'accomplissement d'une mission de coopération culturelle, scientifique ou technique auprès d'un État étranger au titre de la loi n° 72-659 du 13 juillet 1972 — `CIRC-18742`
+- COTISATIONS DE SECURITE SOCIALE VERSEES A L'U.R.S.S.A.F — `CIRC-23403`
+- INSTRUCTION N° 10723/DEF/DAAJ/FM/2 relative à la solde des élèves exclus des écoles militaires — `CIRC-18078`
+- SIMPLIFICATION DU SERVICE. - FRAIS DE CHANGEMENT DE RESIDENCE ENGAGES PAR LES PERSONNELS CIVILS DE L'ETAT — `CIRC-22375`
+- directive relative à la domanialité des terrains acquis dans le cadre de la construction des autoroutes — `CIRC-26850`
+- CIRCULAIRE N° 98/EMM/MAT/ST portant utilisation à bord des bâtiments des produits de décalaminage pour brûleurs à retour — `CIRC-8699`
+- INSTRUCTION GÉNÉRALE N° 367/SHOM/EG relative aux documents du ressort du service hydrographique et océanographique de la marine (SHOM) — `CIRC-8007`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS. - 1976. - 2EME SERIE — `CIRC-21890`
+- INSTRUCTION INTERMINISTÉRIELLE relative aux règles et procédures de détresse d'urgence et d'assistance en vol — `CIRC-12076`
+- INSTRUCTION N° 720/DEF/EMAA/1/ORG relative au comité directeur des études et recherches psychologiques de l'armée de l'air — `CIRC-17593`
+- Instruction du 15 avril 1976 modifiée relative aux règles et procédures de détresse, d’urgence et d’assistance en vol — `CIRC-27985`
+- ATTRIBUTION ET GESTION DES AVANTAGES FAMILIAUX RATTACHES AUX PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-25307`
+- MODALITES D'UTILISATION DES DOCUMENTS TRANSMIS AVEC LA BALANCE GENERALE DES COMPTES DES COMMUNES APPLIQUANT L'INSTRUCTION M11 EN VUE D'UNE ANALYSE FINANCIERE — `CIRC-24434`
+- PAIEMENT DE LA MAJORATION POUR ENFANTS ATTRIBUEE AU TITRE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-24421`
+- CIRCULAIRE N° 688/925/P/DEF/DAAJC/CX/3 relative au dépistage systématique des accidents ou incidents causés par des tiers et entraînant des dommages corporels à des agents civils ou militaires — `CIRC-14641`
+- CIRCULAIRE du ministère de l'économie et des finances relative à la rémunération des missions d'ingénierie et d'architecture — `CIRC-5405`
+- MARCHES PUBLICS. - PRIX — `CIRC-23296`
+- AUGMENTATIONS, A COMPTER DES 1ER JANVIER ET 1ER AVRIL 1976, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24570`
+- CIRCULAIRE N° 6310196/CN/R. Épreuves et visites des appareils à pression de vapeur. Procès-verbaux d'essais — `CIRC-19164`
+- RECOUVREMENT DE L'IMPOT DIRECT. - REFONTE ET MISE A JOUR DU FICHIER DE JURISPRUDENCE DETENU PAR LES POSTES COMPTABLES — `CIRC-23790`
+- PAIEMENT DIRECT DE LA PENSION ALIMENTAIRE — `CIRC-22645`
+- Impôt sur les spectacles. Classement de spectacles imposables — `CIRC-16444`
+- Impôt sur les spectacles. Classement de spectacles imposables — `CIRC-18431`
+- CIRCULAIRE N° 20400/DEF/C/K relative aux relations entre l'armée active et les associations de retraités et d'anciens militaires — `CIRC-21714`
+- Accidents du travail : ristournes — `CIRC-6433`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER JANVIER ET 1ER AVRIL 1976 — `CIRC-25278`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22562`
+- CIRCULAIRE N° 175/EMM/PL/ORG relative à la visite médicale systématique du personnel non officier servant au-delà de la durée légale. Mise en service d'un certificat médical d'aptitude — `CIRC-15170`
+- CONSEQUENCES DE L'ACCES DES COMORES A L'INDEPENDANCE — `CIRC-24308`
+- CIRCULAIRE B-6/B-63 relative au versement destiné aux transports en commun — `CIRC-6590`
+- INSTRUCTION N° 3928/DEF/ASA/SDA/AG/2 fixant les conditions d'attribution de la subvention aux organismes d'alimentation — `CIRC-10597`
+- REGIME DES TITRES NOMINATIFS — `CIRC-24464`
+- RELEVEMENT A COMPTER DU 1ER JANVIER 1976 DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-22360`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-24723`
+- Emploi des instituteurs chargés du remplacement des maîtres indisponibles — `CIRC-3251`
+- INSTRUCTION N° 76-975 (SECRÉTARIAT D'ÉTAT DES ANCIENS COMBATTANTS ET VICTIMES DE GUERRE) d'application du décret n o 75-725 portant suppression des forclusions opposables à l'accueil des demandes de certains titres prévus par le code des pensions militaires d'invalidité et des victimes de la guerre — `CIRC-16974`
+- CIRCULAIRE N° B/2/AN° 66/P/10 du ministère de l'économie et des finances relative aux conditions d'application de l'article 73 de la loi de finances n° 75-1278 du 30 décembre 1975 (JO du 31 décembre 1975, p. 13564) — `CIRC-12410`
+- conditions d'application de l'article 73 de la loi de finances n°75-1278 du 30 décembre 1975 — `CIRC-3276`
+- OBLITERATION ET PERFORATION DE COUPONS, TITRES, BONS DU TRESOR OU AUTRES VALEURS — `CIRC-25405`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 3EME SERIE — `CIRC-21879`
+- INSTRUCTION N° 24587/DEF/C/24 relative à l'attribution de la carte d'identité militaire aux sous-officiers et officiers mariniers de réserve — `CIRC-19158`
+- INSTRUCTION N° 396/EMM/OPS/EMPL relative à la rédaction, à la diffusion et à la tenue à jour du registre de préparation au combat — `CIRC-4533`
+- SERVICE DU PORTEFEUILLE. - REGIME DES RETENUES POUR COUPONS MANQUANTS SUR VALEURS MOBILIERES. - EMPRUNTS D'ETAT ET EMPRUNTS GERES — `CIRC-23487`
+- NOTE-CIRCULAIRE N° 203/CSM/RG relative aux dossiers de la compétence de la commission spécialisée des marchés d'informatique pouvant faire l'objet d'une procédure allégée — `CIRC-11735`
+- VERSEMENT DU SUPPLEMENT FAMILIAL DE TRAITEMENT EN CAS DE DIVORCE OU DE SEPARATION DE CORPS — `CIRC-22722`
+- INSTRUCTION N° 367/EMM/CAB relative à l'officier chargé des archives dans certains états-major. Journal historique d'état-major — `CIRC-20805`
+- Circulaire du 10 juin 1976 relative à l'assainissement des agglomérations et à la protection sanitaire des milieux récepteurs — `CIRC-27540`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1976. - 2EME SERIE — `CIRC-25232`
+- SUBVENTIONS ACCORDEES PAR L'ETAT AU TITRE DES TRAVAUX D'EQUIPEMENT SANITAIRE ET SOCIAL — `CIRC-22908`
+- COMPTABILITE DE L'ETAT — `CIRC-24527`
+- MARCHES PUBLICS — `CIRC-25446`
+- NOTE-CIRCULAIRE NA? 208/CSM/RG relative aux dossiers de la comp??tence de la commission sp??cialis??e des march??s de b??timent pouvant faire l'objet d'une proc??dure all??g??e — `CIRC-5958`
+- NOTE-CIRCULAIRE N° 207/CSM/RG relative aux dossiers de la compétence de la commission spécialisée des marchés de génie civil pouvant faire l'objet d'une procédure allégée — `CIRC-18733`
+- NOTE-CIRCULAIRE N° 209/CSM/RG relative aux dossier de la compétence de la commission spécialisée des marchés d'aéronautique et d'engins spatiaux pouvant faire l'objet d'une procédure allégée — `CIRC-20725`
+- exécution des arrêts du Conseil d'Etat en matière de logement et de rémunération des magistrats et fonctionnaires civils de l'Etat en service dans les territoires d'outre-mer — `CIRC-3298`
+- CIRCULAIRE N° 106/EMM/LOG/TAR relative à l'accord franco-allemand sur les règlements des frais occasionnés par les escales — `CIRC-13778`
+- SUPPRESSION DE L'AGENCE COMPTABLE DU SERVICE DE LA LIQUIDATION DE L'O.R.T.F. A COMPTER DU 1ER JUILLET 1976 — `CIRC-22586`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 76-78N° 30-385/DEF/DAAJC/MD relative à la situation des immeubles militaires dans les documents d'urbanisme — `CIRC-13433`
+- VISA ET VALIDATION DES PERMIS DE CHASSER — `CIRC-23972`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 3EME SERIE — `CIRC-24953`
+- INSTRUCTION N° 1300/DEF/EMAT/INS/IC relative à l'utilisation du nouveau livret d'instruction — `CIRC-21728`
+- INSTRUCTION N° 13800/DEF/SCR/1 sur les règles de composition et d'utilisation du livret matricule des sous-officiers et hommes du rang — `CIRC-6549`
+- INSTRUCTION N° 900/DEF/EMAT/EP/E réglementant les pièces matricules constituant la documentation individuelle des sous-officiers, des engagés et des hommes du rang — `CIRC-5136`
+- Circulaire n° 76-84 du 1er juillet 1976 relative à l'application du plafond légal de densité: dispositions de droit commun — `CIRC-27609`
+- Circulaire n° 76-85 du 2 juillet 1976 relative à l'application du plafond légal de densité dans les zones d'aménagement — `CIRC-27120`
+- CIRCULAIRE N° 1165/DEF/EMA/ORG/LOG/L/3 relative aux dépenses afférentes à l'utilisation des bâtiments de la marine nationale ou de navires entièrement affrétés par les armées pour le transport de marchandises et matériels — `CIRC-14323`
+- MARCHES PUBLICS DE FUEL-OILS LOURDS. - MISE EN LIBERTE DES PRIX — `CIRC-24526`
+- INSTRUCTION N° 32335/DEF/C/7 relative à l'application de la loi n° 74-643 du 16 juillet 1974 portant amnistie — `CIRC-16160`
+- CIRCULAIRE N° 9200/DEF/DCCA/2/5 relative aux tableaux de volant « habillement » des bases aériennes — `CIRC-16043`
+- Circulaire DGS/AP/1B/nA?935 du 12 juillet 1976 concernant les aspects sanitaires des problèmes liés à une période prolongée de sécheresse — `CIRC-4389`
+- CIRCULAIRE N° 1034/630/P/DEF/DAAJC/CX/3 N° 2128/DEF/DCSSA/4/HA relative aux renseignements à fournir par le service de santé des armées pour le dépistage d'accidents ou incidents survenant à des agents (civils ou militaires) du département de la défense — `CIRC-13689`
+- FONDS NATIONAL DE GARANTIE CONTRE LES CALAMITES AGRICOLES — `CIRC-23216`
+- FRAIS D'ASSIETTE ET DE PERCEPTION DE LA CONTRIBUTION ALIMENTANT LE FONDS DE REVALORISATION DES RENTES ALLOUEES AUX VICTIMES D'ACCIDENTS D'AUTOMOBILES — `CIRC-24690`
+- AUGMENTATION A COMPTER DU 1ER JUILLET 1976 DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23021`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUILLET 1976 — `CIRC-22493`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE AVEC EFFET DU 1ER JUILLET 1976 — `CIRC-25023`
+- Archives des directions départementales de l'action sanitaire et sociale : visa d'élimination pour les "certificats de santé" — `CIRC-105`
+- CIRCULAIRE N° 2/A/89 du ministère de l'économie et des finances, et FP/1248 du secrétariat d'État auprès du Premier ministre (fonction publique), relative à la date de titularisation des agents qui se trouvent en congé pour couches et allaitement au cours d'un stage — `CIRC-8881`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A 76-7 relative ? la situation, au regard de la nationalit??, des personnes originaires des Iles des Comores ? la suite de l'autod??termination des ??les — `CIRC-3766`
+- CIRCULAIRE NA?A 34500/DEF/GEND/MT/EQUIP relative ? la gestion et au maintien en condition des appareils sp??ciaux de police de la route — `CIRC-4628`
+- REVENUS DE VALEURS MOBILIERES PAYES HORS DE LA FRANCE METROPOLITAINE ET DES DEPARTEMENTS D'OUTRE-MER — `CIRC-25230`
+- APPLICATION DE L'ART 73 DE LA LOI NO 75-1278 DU 30.12.1975 AUX FONCTIONNAIRES DE NATIONALITE FRANCAISE ET A LEURS AYANTS CAUSE RELEVANT DES REGIMES DE LA CAISSE GENERALE DE RETRAITE D'ALGERIE (C.G.R.A.), DE LA CAISSE MAROCAINE DES RETRAITES (C.M.R.), DE LA SOCIETE DE PREVOYANCE DES FONCTIONNAIRES ET EMPLOYES TUNISIENS (SPFET), DE L'EX-CAISSE DE RETRAITE DE LA FRANCE D'OUTRE-MER (CRFOM) — `CIRC-23529`
+- INSTRUCTION INTERMINISTÉRIELLE relative à l'organisation et à la coordination des secours en cas d'accident d'aéronef survenant sur un aérodrome ou à son voisinage — `CIRC-8919`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 4EME SERIE — `CIRC-24276`
+- PAIEMENT A VUE DES CHEQUES TIRES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER DE FRANCE — `CIRC-23661`
+- ATTRIBUTIONS DE SUBVENTIONS D'EQUIPEMENT EN MATERIEL ET MOBILIER AUX ETABLISSEMENTS PUBLICS A CARACTERE SCIENTIFIQUE ET CULTUREL INDEPENDANTS — `CIRC-24029`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25078`
+- Circulaire n° 76-99 du 4 août 1976 relative aux opérations de jaugeage des bateaux de navigation intérieure — `CIRC-26796`
+- DESIGNATION DES COMMISSAIRES AUX COMPTES DANS LES SOCIETES D'ECONOMIE MIXTE CONSTITUEES AVEC LA PARTICIPATION DES COLLECTIVITES LOCALES — `CIRC-23081`
+- RECOUVREMENT DE L'IMPOT DIRECT. - LIAISON ENTRE LES SERVICES DE L'ASSIETTE ET DU RECOUVREMENT — `CIRC-23112`
+- CIRCULAIRE N° 36500/DEF/GEND/MT/EQUIP relative aux matériels de protection contre les malfaiteurs — `CIRC-15722`
+- INSTRUCTION PARTICULIÈRE N° 37388/DEF/SGA relative à l'établissement et à la transmission du document statistique (participation des armées à des tâches non spécifiques) — `CIRC-19908`
+- MARCHES PUBLICS DE FUELS LOURDS — `CIRC-22104`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2-A/100 et N° FP/1252relative à l'application des dispositions transitoires de la loi n° 75-1280 du 30 décembre 1975 relative à la limite d'âge des fonctionnaires de l'Etat — `CIRC-20092`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23846`
+- PRELEVEMENTS POUR FRAIS D'ASSIETTE ET DE PERCEPTION SUR LE PRODUIT DES TAXES FISCALES SUR LES PRODUITS FORESTIERS — `CIRC-24515`
+- Assurance maladie et accidents des non salariés agricoles. Assouplissement des conditions d'ouverture du droit à pension d'invalidité — `CIRC-20049`
+- INSTRUCTION N° 1484/DEF/DPC/9/CAB relative aux ouvrages et aide-mémoire utilisables au cours de la première épreuve écrite à options de l'examen professionnel prévu pour l'accès au grade de technicien chef de travaux principal des corps de techniciens d'études et de fabrications relevant des états-majors — `CIRC-7166`
+- CIRCULAIRE N° 31505/DEF/DPC/CRG/3 relative à la circulaire n° 24818/MA/SCR/PC du 2 mai 1960 BO/G, p. 2247 prise pour l'application de la loi n° 59-1479 du 28 décembre 1959 BO/G, 1960, p. 30 ouvrant à certains fonctionnaires de l'ordre technique une option en faveur d'une pension au titre de la loi du 2 août 1949 — `CIRC-15881`
+- Sorties et voyages collectifs d'élèves — `CIRC-353`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/A/107 et N° FP/1258 relative à l'application du décret n° 67-744 du 25 août 1967 modifié instituant une indemnité exceptionnelle pour les fonctionnaires et agents de l'Etat victimes d'un accident aérien ou maritime dans l'exécution d'une mission — `CIRC-19382`
+- Emplois du temps d'éducation physique et sportive des établissements d'enseignement du second degré — `CIRC-354`
+- CIRCULAIRE relative au développement du budget de gestion du service : charges de la section principale « autres activités » — `CIRC-26185`
+- Circulaire relative au développement du budget de gestion du service : charges de la section principale « autres activités » — `CIRC-25883`
+- INSTRUCTION relative à l'application du code du domaine de l'Etat en matière de cessions et de concessions de droits de propriété industrielle appartenant à l'Etat (ministère de la défense) — `CIRC-26186`
+- COMPTABILITE DE L'ETAT. - COMPTE DE COMMERCE "CONSTRUCTION DE CASERNEMENTS" — `CIRC-22335`
+- CIRCULAIRE relative à la prise à bail des logements des chefs de corps — `CIRC-26187`
+- CIRCULAIRE relative aux conseils de base de l'armée de l'air — `CIRC-26188`
+- LIMITE D'AGE DES FONCTIONNAIRES DE L'ETAT — `CIRC-25290`
+- ALLOCATION PARENT ISOLE - MODALITES D'ATTRIBUTION — `CIRC-2220`
+- Allocation de parent isolé modalités d'attribution — `CIRC-2224`
+- Information des chefs d'établissement sur les problèmes médicaux concernant les élèves — `CIRC-355`
+- Attribution des médailles de l'enseignement technique — `CIRC-356`
+- COMPTABILISATION DES FONDS ET VALEURS RETENUS PAR LE SERVICE DES DOUANES POUR SURETE DE PENALITES DOUANIERES — `CIRC-22165`
+- Circulaire SS N° 37 DU 6 octobre 1976 fixant les modalités de calcul du montant de I 'allocation aux adultes handicapés pour les bénéficiaires d'un avantage d'invalidité ou de vieillesse — `CIRC-1161`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 5EME SERIE — `CIRC-24066`
+- CIRCULAIRE relative à la réforme du régime de la sous-traitance dans les marchés publics — `CIRC-26192`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - THEMES DE VERIFICATION — `CIRC-24583`
+- Circulaire n° 76-135 du 14 octobre 1976 relative à la délivrance des attestations de navigabilité aux bateaux de navigation intérieure effectuant des transports dans les pays de la Communauté — `CIRC-26866`
+- CIRCULAIRE INTERMINISTÉRIELLE relative aux marchés publics des travaux — `CIRC-26194`
+- AUGMENTATION A COMPTER DU 1ER OCTOBRE 1976 DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22327`
+- AUGMENTATION AVEC EFFET DU 1ER OCTOBRE 1976 DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET DU TAUX DE LA COTISATION DE SECURITE SOCIALE APPLICABLE A CES PENSIONS — `CIRC-24445`
+- AUGMENTATION AVEC EFFET DU 1ER OCTOBRE 1976, DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE ET DU TAUX DE LA COTISATION DE SECURITE SOCIALE — `CIRC-25341`
+- INSTRUCTION N° 385680/DEF/DMA/DPAG sur les cours préparatoires au concours de recrutement des ingénieurs des études et techniques d'armement (CP/IETA) — `CIRC-14083`
+- INSTRUCTION N° 48122/DEF/SGA relative à la composition, aux attributions et au fonctionnement de la commission consultative du comptoir de l'économat de l'armée en métropole — `CIRC-7624`
+- MARCHES PUBLICS DE L'ETAT. - AVANCE FORFAITAIRE — `CIRC-24325`
+- PAIEMENT A VUE DES CHEQUES TIRES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER DE FRANCE — `CIRC-24851`
+- RECOUVREMENT DE L'IMPOT DIRECT. - REFONTE ET MISE A JOUR DU FICHIER DE JURISPRUDENCE DETENU PAR LES POSTES COMPTABLES — `CIRC-23139`
+- CIRCULAIRE N° 1987 relative au reclassement de militaires dans les emplois civils et notamment dans des emplois relevant du ministère de la défense — `CIRC-7021`
+- REMUNERATIONS ACCESSOIRES DES FONCTIONNAIRES DES CORPS TECHNIQUES DE L'ETAT INTERVENANT POUR LE COMPTE DES COLLECTIVITES LOCALES GENIE RURAL. - EAUX ET FORETS — `CIRC-22957`
+- CIRCULAIRE N° B/6-B/123 du ministère de l'économie et des finances relative au versement destiné aux transports en commun — `CIRC-17274`
+- POLITIQUE AGRICOLE DE LA COMMUNAUTE ECONOMIQUE EUROPEENNE. - MONTANTS COMPENSATOIRES MONETAIRES SUR LES PRODUITS AGRICOLES IMPORTES. - DISPOSITIONS COMPTABLES — `CIRC-22625`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22916`
+- CIRCULAIRE N° 43/SS du ministère du travail relative au taux de la cotisation d'assurance vieillesse à retenir pour l'application des dispositions de coordination entre le régime général et les régimes spéciaux de retraite — `CIRC-43542`
+- CIRCULAIRE N° 43/SS du ministère du travail relative au taux de la cotisation d'assurance vieillesse à retenir pour l'application des dispositions de coordination entre le régime général et les régimes spéciaux de retraite — `CIRC-6798`
+- NOMENCLATURE COMPTABLE ET COMPTABILITE PATRIMONIALE DES UNIVERSITES ET AUTRES ETABLISSEMENTS PUBLICS A CARACTERE SCIENTIFIQUE ET CULTUREL — `CIRC-24974`
+- TRANSFERT DES DROITS ET OBLIGATIONS DES ANCIENS ETABLISSEMENTS D'ENSEIGNEMENT SUPERIEUR AINSI QUE DES BIENS LEUR APPARTENANT EN PROPRE — `CIRC-24801`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 4EME SERIE — `CIRC-25523`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A 2/A/132 NA?A FP/1267 relative au cong?? d'adoption des agents non titulaires de l'Etat — `CIRC-5052`
+- FRAIS D'INSTALLATION ET D'ABONNEMENT TELEPHONIQUE — `CIRC-23670`
+- Garanties des élèves de l'enseignement technique contre les accidents du travail — `CIRC-13812`
+- Circulaire relative à l'application de l'article R 96 du code des pensions de retraite en cas d'admission à la retraite par limite d'âge et d'admission à la retraite sur demande pour compter du premier jour d'un mois — `CIRC-2374`
+- MODALITES DE CALCUL DE CERTAINES PENSIONS ASSORTIES DE LA MAJORATION PREVUE PAR L'ARTICLE L. 18 DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-25055`
+- NOTE-CIRCULAIRE N° 825/EMM/OPS/EMPL relative à la pollution de la mer par les hydrocarbures. Constatation et répression des infractions — `CIRC-13372`
+- INSTRUCTION N° 2403-3/DEF/DCCA/3/10 sur l'administration des matériels sur les bases aériennes et dans les unités de l'armée de l'air (dispositions particulières aux matériels du commissariat) — `CIRC-20594`
+- INSTRUCTION N° 425/DPMAA/BEG/CARDIAC relative à l'immatriculation des militaires de l'armée de l'air à la sécurité sociale militaire — `CIRC-7890`
+- Circulaire n° 45 SS du 29 novembre 1976 relative aux bénéficiaires de l'allocation aux adultes handicapés à l'étranger — `CIRC-1170`
+- INSTRUCTION NA?A 1219/DEF/EMA/EMPL/4 relative ? la surveillance des baignades militaires en piscine — `CIRC-3424`
+- REMISES GRACIEUSES RELATIVES AUX INDEMNITES POUR RUPTURE D'ENGAGEMENT DUES PAR D'ANCIENS AGENTS DES SERVICES EXTERIEURS DU TRESOR — `CIRC-23007`
+- Instruction M32 sur la coomptabilité des offices publics d'aménagement et de construction — `CIRC-23211`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23117`
+- BUDGETS PRIMITIFS DEPARTEMENTAUX ET COMMUNAUX DE 1977. - SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 6EME SERIE — `CIRC-25418`
+- ORGANISATION COMPTABLE PROVISOIRE DE L'ILE DE MAYOTTE — `CIRC-23057`
+- CIRCULAIRE NA?A B/6/B/137 du minist?sre de l'??conomie et des finances relative ? l'institution du versement de transport dans les communes de Cannes et du Cannet et dans la r??gion de Valenciennes ? compter du 1er janvier 1977 — `CIRC-4481`
+- COMPTABILITE GENERALE DE L'ETAT — `CIRC-24357`
+- INSTRUCTION N° 12384/DEF/DAAJC/AA/2 relative à la couverture des dommages subis ou causés par les personnels participant aux séances de préparation militaire — `CIRC-6994`
+- COMPTABILITE DE L'ETAT — `CIRC-23932`
+- INTERET LEGAL. - APPLICATION DES DISPOSITIONS DE LA LOI NO 75-619 DU 11 JUILLET 1975 — `CIRC-23447`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-22144`
+- COMPTABILISATION DES DEPENSES DE L'ETAT AU NIVEAU DU PARAGRAPHE. - MODALITES DE CORRECTION DES CODIFICATIONS ERRONNEES — `CIRC-24476`
+- EMPRUNTS P.T.T. - VENTE EN BOURSE DE TITRES NON ENCORE LIVRES — `CIRC-25471`
+- INSTRUCTION N° 56900/DEF/CC/DECO relative aux médailles d'honneur du travail des personnels civils relevant du ministère de la défense — `CIRC-12098`
+- Circulaire n° 76-164 du 22 décembre 1976 relative à l'application de la circulaire n° 76-135 du 14 octobre 1976 relative à la délivrance des attestations de navigabilité aux bateaux de navigation intérieure effectuant des transports dans les pays de la Co — `CIRC-26729`
+- Délivrance d'une attestation professionnelle annuelle aux personnels enseignants et d'éducation — `CIRC-1382`
+- MARCHES PUBLICS D'INGENIERIE ET D'ARCHITECTURE — `CIRC-25213`
+- PRELEVEMENT POUR FRAIS D'ASSIETTE ET DE PERCEPTION SUR LE PRODUIT DE LA TAXE ALIMENTANT LE FONDS NATIONAL D'AIDE AU SPORT DE HAUT NIVEAU — `CIRC-24419`
+- CIRCULAIRE DU PREMIER MINISTRE relative Ã l'harmonisation et Ã la simplification desformulaires administratifs — `CIRC-25955`
+- INSTRUCTION N° 61000/DEF/GEND/P/ETD relative aux modalités d'attribution de la prime de qualification aux sous-officiers de gendarmerie — `CIRC-8521`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1976. - 5EME SERIE — `CIRC-24170`
+- SOCIETES DE COURSES DE CHEVAUX ET DE LEVRIERS — `CIRC-24500`
+
+## 1977
+
+- Centres de formation d'apprentis à recrutement national — `CIRC-357`
+- Correction des épreuves du baccalauréat — `CIRC-1078`
+- MARCHES PUBLICS. - INCIDENCE DE LA BAISSE DU TAUX NORMAL DE LA TAXE A LA VALEUR AJOUTEE — `CIRC-23084`
+- INSTRUCTION N° 380125/DMA/DPAG relative à la constitution initiale du corps technique et administratif de l'armement — `CIRC-6300`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-22400`
+- CIRCULAIRE N° 47/SS relative à l'application du décret n° 76-1095 du 25 novembre 1976 (A)modifiant le décret n° 57-1176 du 17 octobre 1957 modifié fixant les modalités spéciales d'application à la silicose, à l'asbestose et à la sidérose professionnelles du livre IV du code de la sécurité sociale — `CIRC-17010`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JANVIER 1977 — `CIRC-24415`
+- AUGMENTATION, A COMPTER DU 1ER JANVIER 1977, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24349`
+- INSTRUCTION NA?A 937/DEF/DCSSA/1/PE/2 relative aux conditions d'attribution de la prime de qualification — `CIRC-4415`
+- INSTRUCTION N° 927/DEF/DCSSA/1/PE/2 relative aux conditions d'attribution du diplôme de qualification supérieure — `CIRC-12996`
+- Circulaire n° 77-12 du 20 janvier 1977 d'information sur la loi n° 76-1285 du 31 décembre 1976 portant réforme de l'urbanisme — `CIRC-27136`
+- Circulaire n° 77-14 du 21 janvier 1977 relative aux incidences de la loi n° 77-2 du 3 janvier 1977 sur l'architecture en matière d'instruction des demandes de permis de construire — `CIRC-27435`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1977. - 1ERE SERIE — `CIRC-25462`
+- Note relative aux dispositions nouvelles concernant la taxe locale d’équipement entrées en vigueur au cours de l’année 1976 — `CIRC-27309`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22873`
+- CONTROLE DE LA SITUATION MATRIMONIALE DES VEUVES TITULAIRES DE PENSIONS DE REVERSION, RENTES ET ALLOCATIONS PAYEES POUR LE COMPTE DU TRESOR MAROCAIN — `CIRC-25451`
+- CIRCULAIRE N° 50243/DMA/DPAI/AI/2 relative à l'application aux établissements de la délégation ministérielle pour l'armement de l'instruction n° 1500/DEF/EMAT/SOU/TRT/4/CCF du 31 mars 1976 sur les embranchements de voies ferrées des établissements militaires — `CIRC-19509`
+- GESTION FINANCIERE DES CAISSES DE MUTUALITE SOCIALE AGRICOLE — `CIRC-23506`
+- INSTRUCTION N° 50239/DMA/DPAG/AI/2 relative à l'affectation de défense — `CIRC-9133`
+- MODALITES PARTICULIERES DE DEDUCTION DE LA TAXE SUR LA VALEUR AJOUTEE POUR LES BIENS D'EQUIPEMENT APPARTENANT AUX COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX, UTILISES PAR DES CONCESSIONNAIRES OU DES FERMIERS. (DECRET NO 68-876 DU 7 OCTOBRE 1968, ART. 216 BIS ET SUIVANTS, DE L'ANNEXE II AU CODE GENERAL DES IMPOTS) — `CIRC-25266`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1977. - 2EME SERIE — `CIRC-22079`
+- CIRCULAIRE N° B/6-B/33 du ministère de l'économie et des finances relative à l'institution du versement de transport dans l'agglomération valentinoise, augmentation du taux de ce versement à Tours et rattachement de la commune de Bourbourg à la communauté urbaine de Dunkerque — `CIRC-11352`
+- Instruction du 15/02/1977 n°77.1.01.589.0.0 sur les méthodes et matériels d'essai pour la vérification primitive des compteurs d'eau neufs ou réparés, effectués à l'eau froide — `CIRC-1488`
+- CIRCULAIRE N° 27/EMM/LOG/EF relative à la situation hebdomadaire des bâtiments indisponibles — `CIRC-19283`
+- SUPPRESSION DES PAIERIES DE FRANCE A VIEN-TIANE ET HO-CHIMINH-VILLE — `CIRC-25423`
+- COMPTABILITE DES ADMINISTRATIONS FINANCIERES — `CIRC-22166`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS. - PAIEMENT D'UNE AVANCE A L'ECHEANCE DU 1ER MARS 1977 — `CIRC-24295`
+- PAIEMENT A VUE DES CHEQUES TIRES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER DE FRANCE — `CIRC-22616`
+- Affectation des instituteurs réintégrés après détachement pour exercer auprès d'Etats étrangers — `CIRC-359`
+- ABATTEMENT SUR LE MONTANT DES REVENUS IMPOSABLES CORRESPONDANT A DES DIVIDENDES D'ACTIONS EMISES EN FRANCE — `CIRC-25275`
+- EMPRUNTS P.T.T — `CIRC-24140`
+- CIRCULAIRE N° L/C 183/M du ministère de l'économie et des finances relative aux conventions passées par l'Etat avec des organismes sans but lucratif et avec les établissements publics nationaux dotés d'un agent comptable — `CIRC-14860`
+- PARTICIPATION DES COMPTABLES AUX OPERATIONS D'EPARGNE-LOGEMENT — `CIRC-23088`
+- ETABLISSEMENTS D'HOSPITALISATION PUBLICS — `CIRC-23527`
+- Garanties des ??l?sves de l'enseignement technique contre les accidents du travail — `CIRC-4318`
+- Régime d'affiliation des personnels des centres hippiques — `CIRC-12526`
+- ALLOCATIONS VIAGERES D'INVALIDITE ATTRIBUEES A DES FRANCAIS AYANT ETE DETENUS EN ALGERIE — `CIRC-24329`
+- CIRCULAIRE N° 1026/SG du Premier ministre relative aux nouvelles mesures d'économies d'énergie. Actions à entreprendre dans les administrations, services et établissements publics — `CIRC-7468`
+- CONVENTIONS PASSEES PAR L'ETAT AVEC DES ORGANISMES SANS BUT LUCRATIF ET AVEC DES ETABLISSEMENTS PUBLICS NATIONAUX DOTES D'UN AGENT COMPTABLE — `CIRC-24804`
+- INSTRUCTION N° 77-35/B/1/MO du ministre de l'économie et des finances, relative à la réforme du régime de la sous-traitance dans les marchés publics — `CIRC-14288`
+- MARCHES PUBLICS D'INGENIERIE ET D'ARCHITECTURE — `CIRC-22086`
+- REFORME DU REGIME DE LA SOUS-TRAITANCE DANS LES MARCHES PUBLICS — `CIRC-24392`
+- CIRCULAIRE N° B/6-B/48 du ministère de l'économie et des finances relative à l'institution du versement de transport dans les agglomérations de Poitiers et de Caen et augmentation du taux du versement dans l'agglomération angevine — `CIRC-16726`
+- CIRCULAIRE du Premier ministre concernant la loi du 31 décembre 1975 — `CIRC-20785`
+- DECONCENTRATION DES DECISIONS DE L'ETAT EN MATIERE D'INVESTISSEMENTS PUBLICS. - SITUATION DES AUTORISATIONS DE PROGRAMME DECONCENTREES — `CIRC-22993`
+- Circulaire n° 77-46 du 16 mars 1977 relative à la sauvegarde des espaces ruraux et naturels — `CIRC-27583`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1977. - 1ERE SERIE — `CIRC-22795`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-24418`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-22065`
+- CIRCULAIRE NA?A 953/DEF/EMAA/3/INS/DC relative ? la cession des documents d'instruction ??dit??s par les ??coles de l'arm??e de l'air relevant du commandement des ??coles de l'arm??e de l'air — `CIRC-4875`
+- CIRCULAIRE N° 1028/SG du Premier ministre relative à l'application de la loi n° 75-534 du 30 juin 1975 ( BOC , p. 4815) d'orientation en faveur des personnes handicapées — `CIRC-9529`
+- Circulaire relative à l'Assemblée générale annuelle du « Trèfle » — `CIRC-27052`
+- CIRCULAIRE INTERMINISTÉRIELLE N° C/3/CD/1099N° FP/1284 relative au financement des actions de formation des agents de l'État — `CIRC-8195`
+- INSTRUCTION N° 77/EMM/MAT/ST relative au choix et à l'utilisation des graisses réglementaires — `CIRC-16620`
+- REMISES GRACIEUSES ACCORDEES AUX DEBITEURS ENVERS LE TRESOR — `CIRC-25030`
+- CIRCULAIRE N° 2711/DEF/DCCA/2/4/C relative à la réalisation d'effets d'habillement à l'échelon régional — `CIRC-14605`
+- CONDAMNATIONS PECUNIAIRES ET FRAIS DE JUSTICE — `CIRC-24330`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1977 — `CIRC-23355`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER AVRIL 1977 — `CIRC-25199`
+- AUGMENTATION, A COMPTER DU 1ER AVRIL 1977, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-25250`
+- SERVICE FINANCIER DES EMPRUNTS EMIS PAR DES COLLECTIVITES TERRITORIALES (EMPRUNTS GROUPES, EMPRUNTS DE DEPARTEMENTS, EMPRUNTS DE COMMUNES) — `CIRC-22784`
+- RELEVEMENT, A COMPTER DU 1ER JANVIER 1977, DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-24223`
+- INSTRUCTION N° 156/CSM/RG relative aux délais de présentation des dossiers devant les commissions spécialisées des marchés — `CIRC-18540`
+- BONS DU TRESOR SUR FORMULES. - SUSPENSION DES EMISSIONS DES BONS A 1 AN. - MODIFICATION DES TAUX D'INTERETS DES BONS A 2 ANS ET DES BONS A INTERET PROGRESSIF — `CIRC-24003`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-25074`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23659`
+- CERTIFICATS DE DEGREVEMENT — `CIRC-22971`
+- REGLEMENT D'ALLOCATIONS DE CARACTERE VIAGER A LA CHARGE DE L'ETAT PAYEES APRES ORDONNANCEMENT — `CIRC-22431`
+- Prévention des mauvais traitements à l'égard des élèves — `CIRC-1487`
+- Circulaire du 18/05/77 relative au service d'élimination des déchets des ménages. Application du titre IV de la loi n° 75-633 du 15 juillet 1975 — `CIRC-28406`
+- SERVICE FINANCIER DES EMPRUNTS : EMPRUNTS CREDIT FONCIER DE FRANCE; EMPRUNTS CREDIT NATIONAL — `CIRC-22974`
+- Circulaire n° 77-79 du 23 mai 1977 relative aux conséquences de la loi 77-2 du 3 janvier 1977 sur l'architecture en matière d'instruction des demandes de permis de construire — `CIRC-27579`
+- INSTRUCTION N° 77005/DEF/JM/EO pour l'application des décrets n° 72-559 et n°72-560 du 26 juin 1972 (A)portant statut des magistrats et officiers défenseurs assimilés spéciaux du service de la justice militaire — `CIRC-6641`
+- Garanties des élèves de l'enseignement technique contre les accidents du travail — `CIRC-6050`
+- COMPTABILISATION PAR LES COMPTABLES SUPERIEURS DU TRESOR, DES OPERATIONS SUR BONS DU TRESOR ET DES OPERATIONS SUR EMPRUNTS D'ETAT ET EMPRUNTS GERES — `CIRC-22285`
+- CIRCULAIRE N° 96/EMM/PL/MTA relative à la mise en service du guide pour la rédaction des documents d'état-major — `CIRC-15773`
+- CIRCULAIRE N° 57/DBA et N° 2955/DBA/DOM du secrétariat d'Etat auprès du ministre de l'équipement et de l'aménagement du territoire (transports) relative à la délivrance des autorisations d'occupation temporaire sur les aérodromes affectés à titre principal à la défense — `CIRC-12283`
+- ALLOCATION COMPLEMENTAIRE INSTITUEE EN FAVEUR DES PENSIONNEES TITULAIRES A LA FOIS D'UNE PENSION DE VEUVE DE VICTIME DE GUERRE ET D'UNE PENSION D'ASCENDANTE — `CIRC-25527`
+- PAIEMENT PAR VIREMENT DES PENSIONS INSCRITES AU GRAND LIVRE DE LA DETTE PUBLIQUE ET DES EMOLUMENTS ASSIMILES — `CIRC-23142`
+- VISA ET VALIDATION DES PERMIS DE CHASSER — `CIRC-23596`
+- FONDS PARTICULIERS. - PAIEMENT SANS VISA PREALABLE DE CHEQUES A DES GUICHETS AUTRES QUE CELUI DU COMPTABLE TIRE — `CIRC-23234`
+- Scolarité des élèves admis en CPPN-CPA (adaptation des circulaires no 72-109 du 10 mars 1972 et no 72-270 du 5 juillet 1972) — `CIRC-1288`
+- APPLICATION DE L'ARTICLE 11 DE LA LOI DE FINANCES RECTIFICATIVE POUR 1976 — `CIRC-25111`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUIN 1977 — `CIRC-24210`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JUIN 1977 — `CIRC-22149`
+- AUGMENTATION, A COMPTER DU 1ER JUIN 1977, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23417`
+- MAJORATION DE 10% POUR PAIEMENT TARDIF DES REDEVANCES DUES AUX AGENCES FINANCIERES DE BASSIN AU TITRE DE LA DETERIORATION DE LA QUALITE DE L'EAU — `CIRC-24988`
+- CIRCULAIRE N° 4100/DPMAA/4/APF relative au recrutement dans le personnel non navigant des veuves de militaires de l'armée de l'air — `CIRC-17305`
+- CIRCULAIRE N° 560 relative à la diffusion de l'information dans les établissements industriels du ministère de la défense — `CIRC-14453`
+- OPERATIONS EFFECTUEES POUR LE COMPTE DU CREDIT FONCIER DE FRANCE. - MAJORATION DU MONTANT DES RETRAITS A VUE OPERES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER — `CIRC-23258`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1977. - 3EME SERIE — `CIRC-23872`
+- INSTRUCTION N° 33/DEF/DPC/HS relative aux procédures à mettre en uvre en cas d'accidents graves du travail, ou de service, survenus à des personnels civils de la défense — `CIRC-6853`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à la participation des petites et moyennes entreprises aux marchés publics — `CIRC-19670`
+- CIRCULAIRE N° 801155/DEF/DPC/PRA relative à la prévention de l'éthylisme dans les établissements de la défense — `CIRC-8586`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUILLET 1977 — `CIRC-22488`
+- INSTRUCTION N° 215/EMM/PL/ORG relative à l'utilisation des locaux d'arrêts des ports militaires — `CIRC-19431`
+- Procès-verbaux de gendarmerie — `CIRC-855`
+- INSTRUCTION PARTICULIERE NA?A 1800/77/DEF/DCMAA/ED/G relative ? l'organisation et au fonctionnement g??n??ral des ateliers du service du mat??riel de l'arm??e de l'air (SMAA) — `CIRC-5215`
+- circulaire n° 77-96 du 29 juin 1977 relative à la police dans les parties des gares de chemin de fer d'intérêt général et de leurs dépendances accessibles au public — `CIRC-27047`
+- PARTICIPATION DES COMPTABLES DU TRESOR AU REGLEMENT D'AIDES EN FAVEUR DE TRAVAILLEURS IMMIGRES AU CHOMAGE — `CIRC-24460`
+- Circulaire du 01/07/1977 n° 77.0.01.610.0.0 sur la vérification CEE des poids de 20 g de type international — `CIRC-1485`
+- Instruction M31 sur la comptabilit矤es offices publics d'habitations �oyer mod賩 - Tome 1 — `CIRC-26565`
+- Instruction M31 sur la comptabilit矤es offices publics d'habitations �oyer mod賩 - Tome 2 — `CIRC-26555`
+- INSTRUCTION N° 1202/DEF/DPMM/1/PRA relative à l'attribution du diplôme militaire supérieur dans la marine — `CIRC-10634`
+- TRANSFERTS POUR LE COMPTE DES CORRESPONDANTS DU TRESOR — `CIRC-22688`
+- Délivrance d'une attestation professionnelle annuelle aux personnels de direction et de documentation exerçant dans les établissements d'enseignement — `CIRC-1384`
+- INSTRUCTION NA?A 7-110392/CN/IND relative aux r?sgles de comp??tence applicables aux ??quipements de production et de distribution d'??nergie ??lectrique dans les installations ? terre de la marine — `CIRC-4723`
+- AMENAGEMENT DES PROCEDURES D'ATTRIBUTION ET DE PAIEMENT : - DES PENSIONS D'ORPHELINS CONCEDEES AU TITRE DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE OU DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE; - DES PRESTATIONS FAMILIALES ET AVANTAGES FAMILIAUX SIMILAIRES SERVIS ACCESSOIREMENT AUX PENSIONS CIVILES ET MILITAIRES DE RETRAITES — `CIRC-23204`
+- Fonctionnement des classes préparatoires au baccalauréat de technicien Musique, options Instruments et Danse (F 11) — `CIRC-360`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24395`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A 77-12 concernant la loi nA? 77-625 du 20 juin 1977 relative ? l'ind??pendance du Territoire fran??ais des Afars et des Issas — `CIRC-5758`
+- CIRCULAIRE N° FP/1296 du secrétaire d'État auprès du Premier ministre (fonction publique) relative aux autorisations d'absence pouvant être accordées aux fonctionnaires occupant des fonctions municipales — `CIRC-17349`
+- CIRCULAIRE N° 13/A/2 du ministère de l'économie et des finances, relative à l'allocation temporaire d'invalidité (application du décret n° 77-588 du 9 juin 1977, BOC, p. 4179) — `CIRC-12954`
+- Circulaire relative à l'allocation temporaire d’invalidité. Application du décret n° 77-588 du 9 juin 1977 — `CIRC-2627`
+- Circulaire du 28/07/77 relative aux installations classées (dépôts de chlore) — `CIRC-28519`
+- CIRCULAIRE N° 36950/DEF/GEND/MAT/EQUIP relative à l'entretien et à la vérification périodique des appareils destinés à mesurer la teneur en oxyde de carbone des gaz d'échappement des moteurs — `CIRC-19682`
+- Circulaire n° 77-114 du 1er août 1977 relative aux terrains classés comme espaces boisés à conserver, à protéger ou à créer par un plan d'occupation des sols, une zone d'environnement protégé ou un périmètre sensible — `CIRC-27608`
+- Circulaire relative aux subventions aux clubs sportifs et de loisirs — `CIRC-27053`
+- INSTRUCTION TECHNIQUE RT N° 2 du ministère du travail relative à la surveillance médicale des travailleurs postés — `CIRC-18867`
+- COMPTABILISATION DU PRODUIT DES CESSIONS ET CHANGEMENTS D'AFFECTATION D'IMMEUBLES NECESSAIRES AUX FORCES ARMEES — `CIRC-21926`
+- PAIEMENT DES ARRERAGES DES EMPRUNTS DE L'EX-O.R.T.F — `CIRC-24763`
+- SERVICE DU PORTEFEUILLE. - REMBOURSEMENTS DES TITRES D'EMPRUNTS — `CIRC-24171`
+- ABATTOIRS PUBLICS. - REFORME DE LA TAXE D'USAGE — `CIRC-22522`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/A/105 et N° FP/1298relative à la déduction des indemnités journalières opérée sur les rémunérations des agents non titulaires — `CIRC-10309`
+- LOTERIE NATIONALE. - RACHATS DE BILLETS ET REPRESENTATIONS DE DIXIEMES DE BILLETS — `CIRC-22139`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22340`
+- EMISSION DE BONS D'EPARGNE DES POSTES ET TELECOMMUNICATIONS — `CIRC-22591`
+- INSTRUCTION N° 39100/DEF/GEND/MAT/AUTO sur la gestion technique et la comptabilité des carburants et ingrédients et de leurs moyens de stockage et de distribution dans les formations de gendarmerie — `CIRC-10085`
+- INSTRUCTION NA?A 5700/DEF/DCCA/1/3 relative au fonctionnement du service des d??placements dans l'arm??e de l'air — `CIRC-4933`
+- CONTROLE A PRIORI DES MARCHES PASSES AU NOM DE L'ETAT. - PARTICIPATION DES TRESORIERS-PAYEURS GENERAUX A LA PROCEDURE DE SELECTION — `CIRC-23828`
+- INSTRUCTION NA?A 36756/DEF/CM relative ? la d??livrance d'une carte d'identit?? militaire aux officiers, sous-officiers et officiers mariniers de r??serve, honoraires — `CIRC-5352`
+- SUBVENTIONS D'EQUIPEMENT A LA RECHERCHE UNIVERSITAIRE — `CIRC-25400`
+- UTILISATION DU RESEAU TELEX POUR LA TRANSMISSION DES INFORMATIONS ET DES MOUVEMENTS DE FONDS CONCERNANT LA SUBDIVISION TERRITORIALE DU COMPTE UNIQUE DE DISPONIBILITES COURANTES DE L'AGENCE CENTRALE DES ORGANISMES DE SECURITE SOCIALE (A.C.O.S.S.) — `CIRC-23315`
+- CIRCULAIRE N° 2245/DEF/EMAT/EMPLOI relative à la conservation de certains ouvrages des bibliothèques des cercles et des garnisons de l'armée de terre — `CIRC-20517`
+- Modifications concernant les formalités et la procédure en matière de réparation des accidents du travail des salariés agricoles — `CIRC-11737`
+- RECOUVREMENT DES IMPOTS DIRECTS — `CIRC-21873`
+- Circulaire relative à la création de clubs sportifs et de loisirs — `CIRC-27652`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-23888`
+- CIRCULAIRE N° 22/DEF/INT/AG/S relative à l'affiliation rétroactive à l'IRCANTEC des militaires de carrière ayant quitté l'armée sans droit à pension de retraite, immédiate ou différée, ou à une solde de réforme — `CIRC-17179`
+- CIRCULAIRE N° 22/DEF/INT/AG/S relative à l'affiliation rétroactive à l'IRCANTEC des militaires de carrière ayant quitté l'armée sans droit à pension de retraite, immédiate ou différée, ou à une solde de réforme — `CIRC-43569`
+- INSTRUCTION N° 3106/AG/2/IGSAM relative aux formalités d'inscription au concours pour le recrutement d'élèves officiers du corps technique et administratif des affaires maritimes parmi les officiers mariniers et les fonctionnaires de catégorie B et agents recrutés sur contrat exerçant des fonctions de niveau équivalent relevant du ministre chargé de la marine marchande — `CIRC-8553`
+- INSTRUCTION N° 3107/AG/2/IGSAM relative aux formalités d'inscription au concours pour le recrutement d'officiers de 2e classe du corps technique et administratif des affaires maritimes parmi les capitaines de 1re classe de la navigation maritime, les titulaires du diplôme d'études supérieures de la marine marchande, les capitaines de 2e classe de la navigation maritime et les officiers radio-électroniciens de 1re classe — `CIRC-20395`
+- INSTRUCTION N° 3108/AG/2/IGSAM relative aux formalités d'inscription au concours pour le recrutement d'élèves administrateurs des affaires maritimes parmi les officiers mariniers et les personnels civils titulaires de catégorie B de l'administration centrale ou des services extérieurs de la marine marchande — `CIRC-6855`
+- INSTRUCTION N° 3109/AG/2/IGSAM relative aux formalités d'inscription au concours pour le recrutement d'élèves administrateurs des affaires maritimes parmi les titulaires de l'un des diplômes exigés des candidats aux concours externes de l'école nationale d'administration — `CIRC-5303`
+- INSTRUCTION N° 3110/AG/2/IGSAM relative aux concours pour le recrutement d'administrateurs de 1re classe des affaires maritimes — `CIRC-8163`
+- CIRCULAIRE N° 388/CSM/RG relative aux modalités et conditions de présentation des dossiers devant les commissions spécialisées des marchés — `CIRC-16730`
+- NOTIFICATION DES ARTICLES 19 A 23 DE LA LOI NO 77-574 DU 7 JUIN 1977 MODIFIANT LES ARTICLES L. 41, L. 43, L. 53, L. 55 ET L. 89 DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-22901`
+- NOUVEAU REGIME DE L'ALLOCATION TEMPORAIRE D'INVALIDITE INSTITUEE PAR L'ARTICLE 23 BIS DE L'ORDONNANCE NO 59-244 DU 4 FEVRIER 1959 — `CIRC-25206`
+- CIRCULAIRE N° 318/DEF/CMa/2 notifiant l'arrêté du 26 août 1977 (BOC, p. 3253) modifiant l'arrêté du 4 décembre 1946 sur l'alimentation dans la marine — `CIRC-21648`
+- ABATTOIRS PUBLICS. - TAXE DE PROTECTION SANITAIRE ET D'ORGANISATION DES MARCHES DES VIANDES — `CIRC-22714`
+- CIRCULAIRE N° 43300/DEF/GEND/MAT/EQUIP/AUTO relative à la gestion des lots d'armement et des lots d'équipements des embarcations de la gendarmerie — `CIRC-21802`
+- CIRCULAIRE du garde des sceaux, ministre de la justice, relative au vocabulaire judiciaire — `CIRC-11292`
+- CONDAMNATIONS PECUNIAIRES ET FRAIS DE JUSTICE - REMISES GRACIEUSES — `CIRC-23455`
+- MAJORATION, A COMPTER DU 1ER JANVIER 1977, DU POURCENTAGE DE CALCUL DE CERTAINES ALLOCATIONS VIAGERES ANNUELLES — `CIRC-24216`
+- AUGMENTATION A COMPTER DU 1ER SEPTEMBRE 1977 DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22594`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER SEPTEMBRE 1977 — `CIRC-22163`
+- INSTRUCTION N° 21435/DEF/DAAJC/FM/2 pour l'application des articles R. 110 à R. 122 du code du service national accordant des allocations aux militaires et à leur famille ne bénéficiant d'aucune protection sociale — `CIRC-14381`
+- INSTRUCTION N° 21435/DEF/DAAJC/FM/2 pour l'application des articles R. 110 à R. 122 du code du service national accordant des allocations aux militaires et à leur famille ne bénéficiant d'aucune protection sociale — `CIRC-43521`
+- RETARDS DE PAIEMENT DANS LES MARCHES PASSES PAR L'ETAT ET PAR LES ETABLISSEMENTS PUBLICS NATIONAUX DOTES D'UN AGENT COMPTABLE — `CIRC-23967`
+- CIRCULAIRE N° 1116/DEF/CMa/5 relative aux conditions médicales d'aptitude requises pour l'admission dans le corps technique et administratif de la marine — `CIRC-21157`
+- INSTRUCTION NA?A 21440/DEF/DAAJC/FM/1 pour l'application des dispositions du d??cret n o 77-907 du 27 juillet 1977 relatif au cong?? sp??cial des officiers — `CIRC-5473`
+- Étiquetage des denrées renfermant des protéine végétales — `CIRC-1320`
+- Étiquetage des denrées renfermant des protéines végétales — `CIRC-1325`
+- INSTRUCTION N° 154/EMM/LOG/EF relative à la mise en état de conservation, entretien et réarmement des bâtiments placés en « réserve spéciale » — `CIRC-9533`
+- Circulaire n° 77-146 du 10 octobre 1977 complétant et actualisant la circulaire n° 75-57 du 18 avril 1975 relative à la mise à jour des plans d'occupation des sols — `CIRC-27481`
+- NOTE-CIRCULAIRE N° 558/EMM/CAB relative aux honneurs militaires rendus à l'occasion de la visite des ambassadeurs étrangers — `CIRC-13586`
+- CIRCULAIRE NA?A 276/EMM/PL/EG relative ? l'??nergie ??lectrique. Transfert de comp??tence financi?sre de la direction centrale du commissariat de la marine ? la direction technique des constructions navales — `CIRC-5444`
+- CIRCULAIRE N° 7-310519/CN/R. Moteurs diesel COUACH-RC 80 D et DF 4 L. Règles d'entretien — `CIRC-6034`
+- Circulaire du 12/10/77 prise pour application de l'article 2 de la loi du 10/07/76 relative à la protection de la nature — `CIRC-28162`
+- relative à la circulation des poids lourds (contournement ,des agglomérations) — `CIRC-26692`
+- circulaire n° 77-151 du 18 octobre 1977 relative aux modalités d'application du décret n° 77-785 du 13 juillet 1977 modifiant la loi du 15 septembre 1942 concernant la perception des surtaxes locales temporaires — `CIRC-27044`
+- CIRCULAIRE du Premier ministre relative à la qualité architecturale des constructions publiques — `CIRC-11632`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1977. - 2EME SERIE — `CIRC-22261`
+- INSTRUCTION INTERARMÉES N° 1493/DEF/EMA/TEI/1 relative aux attributions organisation et fonctionnement du bureau militaire national des fréquences — `CIRC-18904`
+- MISE A JOUR DES NOMENCLATURES M11, M12, M51 — `CIRC-25256`
+- PAIEMENT DES PENSIONS CONCEDEES EN GARANTIE DES PENSIONS DE LA CAISSE GENERALE DE RETRAITE DE L'ALGERIE — `CIRC-23742`
+- TAXE PARAFISCALE SUR L'HORLOGERIE — `CIRC-22283`
+- CIRCULAIRE N° 611/DPMAA/BEG concernant la diffusion d'une nouvelle édition de l'instruction relative à l'utilisation des bulletins individuels de renseignements établis pour les personnels en activité — `CIRC-6745`
+- INSTRUCTION N° 980/DPMAA/BEG relative à l'utilisation des bulletins individuels de renseignements établis pour les personnels en activité — `CIRC-18952`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24286`
+- Modalités du contrôle des préemballages de produits à teneur en eau variable — `CIRC-2071`
+- CIRCULAIRE N° 291/A/1 du ministre délégué à l'économie et aux finances, concernant l'application des mesures de simplification administrative destinées à accélérer la liquidation et la concession des pensions civiles et militaires de retraite — `CIRC-6928`
+- Circulaire n° 77-160 du 4 novembre 1977 relative à l'application des textes réglementaires portant réforme des lotissements et divisions de propriété — `CIRC-27454`
+- Circulaire n° 77-155 du 7 novembre 1977 relative au mobilier urbain (conditions d'utilisation comme support publicitaire) — `CIRC-27300`
+- CONCESSION ET PAIEMENT DE CERTAINES PENSIONS MILITAIRES D'INVALIDITE ET DE VICTIMES DE GUERRE — `CIRC-24718`
+- EMPRUNTS. COMPTE RENDU STATISTIQUE EN FIN D'EMISSION — `CIRC-24691`
+- Instructions concernant les organes et le fonctionnement de l'orientation — `CIRC-362`
+- REGIME COMPLEMENTAIRE DE RETRAITES DES MAITRES DES ETABLISSEMENTS D'ENSEIGNEMENT PRIVES, REMBOURSEMENT DES COTISATIONS VERSEES PREMATUREMENT — `CIRC-23982`
+- CIRCULAIRE N° 7-310568/CN/R. Moteurs diesel Alsthom-Dieselaire. Règles d'entretien — `CIRC-13219`
+- ETABLISSEMENTS PUBLICS REGIONAUX, FONDS DE GARANTIE INSTITUE PAR LE DECRET NO 77-849 DU 27 JUILLET 1977 — `CIRC-22199`
+- INSTRUCTION N° 8000/DEF/DCCA/1/1 relative à la liquidation des transports par aéronefs de l'armée de l'air, effectués au profit de ministères autres que le ministère de la défense, de services publics, de personnes ou d'organismes privés — `CIRC-17156`
+- INSTRUCTION N° 32879 relative à l'application du décret du 12 juillet 1977 complétant le décret n° 69-1046 du 14 novembre 1969, modifiant et complétant la liste des travaux et emplois comportant des risques particuliers d'insalubrité, annexée au décret n° 67-711 du 18 août 1967, fixant les conditions d'application du régime des pensions des ouvriers des établissements industriels de l'Etat — `CIRC-16349`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES. - MODIFICATION DE LA REGLEMENTATION RELATIVE AU PRONONCE ET AU RECOUVREMENT DES AMENDES ET DES FRAIS DE JUSTICE. APPLICATION DE LA LOI NO 75-624 DU 11 JUILLET 1975 — `CIRC-22197`
+- CIRCULAIRE N° FP/1309 du secrétaire d'Etat auprès du Premier ministre (fonction publique) concernant l'accès des veuves aux emplois publics — `CIRC-6816`
+- MARCHE DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX. - RENSEIGNEMENTS STATISTIQUES SUR LES OPERATIONS DE REGLEMENT — `CIRC-22201`
+- CIRCULAIRE du ministre délégué à l'économie et aux finances relative à l'approvisionnement des services publics en fuel-oil domestique — `CIRC-20338`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX - THEMES DE VERIFICATION — `CIRC-23634`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES - RECOUVREMENT DES AMENDES PENALES FIXEES — `CIRC-22408`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1977. - 4EME SERIE — `CIRC-22021`
+- ETABLISSEMENTS D'HOSPITALISATION, DE SOINS ET DE CURE. ETABLISSEMENTS ET SERVICES SOCIAUX ET MEDICO-SOCIAUX — `CIRC-22764`
+- Taxe d'apprentissage — `CIRC-363`
+- INSTRUCTION N° 2763/DG relative aux modalités de constitution des dossiers d'infraction et d'application des décisions de sanctions aux navigants de l'aéronautique civile — `CIRC-7620`
+- Inscription en cours d'année des enfants de demandeurs d'emploi acceptant de se déplacer pour occuper un nouvel emploi — `CIRC-365`
+- INSTRUCTION du Premier ministre relative aux affectations individuelles de défense des officiers de réserve âgés de plus de 35 ans — `CIRC-7151`
+- NOTE-CIRCULAIRE N° 10822/DEF/ASA/ITAS/1/Z relative à l'aide aux engagés réformés définitifs pour une affection imputable au service — `CIRC-19747`
+- ATTRIBUTION DE SUBVENTIONS POUR ACQUISITION DE MATERIEL ET MOBILIER AUX ETABLISSEMENTS D'ENSEIGNEMENT SUPERIEUR — `CIRC-24955`
+- TAXE DE PROTECTION SANITAIRE ET D'ORGANISATION DES MARCHES DE VIANDE — `CIRC-24398`
+- INSTRUCTION NA?A 54614/DEF/C/K relative aux contrats d'engagement souscrits par des mineurs — `CIRC-5465`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à l'application de l'arrêté du 20 juin 1975 concernant l'équipement et l'exploitation des installations thermiques en vue de réduire la pollution atmosphérique et d'économiser l'énergie — `CIRC-15093`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER DECEMBRE 1977 — `CIRC-24698`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER DECEMBRE 1977 — `CIRC-24856`
+- AUGMENTATION, A COMPTER DU 1ER DECEMBRE 1977, DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-22194`
+- MARCHES PUBLICS. - RETARDS DE PAIEMENT DANS LES MARCHES DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX. MISE EN PLACE D'UN DISPOSITIF DESTINE A ASSURER DANS TOUS LES CAS LE PAIEMENT EFFECTIF DES INTERETS MORATOIRES — `CIRC-22128`
+- CIRCULAIRE 280/DH/4 DU 22 DECEMBRE 1977 relative a l-octroi aux agents relevant du livre IX du code de la sante publique, de confession autre que catholique, d-autorisations d-absence a l-occasion des principales fetes propres a leur confession — `CIRC-21473`
+- CIRCULAIRE N° B/6-B/147 du ministère de l'économie et des finances relative au versement destiné aux transports en commun — `CIRC-14661`
+- COMPTABILITE DE L'ETAT — `CIRC-22423`
+- Circulaire du 22 décembre 1977 relative à la réforme des lotissements Conditions de cession des lots et d'édification des constructions — `CIRC-27306`
+- ClRCULAIRE N° 280/DH/4 DU 22 Decembre 1977relative t I'octrol aux agents relevant du livre IX du code de Ie sante publlque, de confession autre que cathollque, d'autorisatlons d'absencfoccaslon des prlncipales fetes propres a leur confession — `CIRC-2457`
+- INSTRUCTION NÂ°Â 55854/DEF/CAB/C/9 relative Ã l'accomplissement du service militaire actif par les engagÃ©s, dont le contrat a Ã©tÃ© rÃ©siliÃ© alors qu'ils Ã©taient mineurs — `CIRC-20949`
+- Application de la loi du 27 avril 1977 portant dérogation, en ce qui concerne les marins embarqués sur des navires immatriculés et armés à la petite pêche et à la pêche côtière dans un quartier des départements d'outre-mer ou de Polynésie française, à diverses dispositions du Code des pensions de retraite des marins et du décret-loi du 17 juin 1938 — `CIRC-27021`
+- CHOMAGE PARTIEL — `CIRC-23704`
+- Circulaire n° 77-190 du 29 décembre 1977 relative à la révision et à la modification des plans d'occupation des sols — `CIRC-27490`
+
+## 1978
+
+- FRAIS D'ASSIETTE ET DE PERCEPTION AFFERENTS AUX REDEVANCES SUR L'EDITION DES OUVRAGES DE LIBRAIRIE ET SUR L'EMPLOI DE LA REPROGRAPHIE RECOUVREES PAR LES SERVICES DE LA DIRECTION GENERALE DES DOUANES ET DROITS INDIRECTS ET DE LA DIRECTION GENERALE DES IMPOTS — `CIRC-22229`
+- INSTRUCTION N° 1/DEF/EMAT/EP/L-2/DEF/EMAT/BOMA/O relative à l'oragnisation et à la gestion de la documentation dans l'armée de terre — `CIRC-13345`
+- ORGANISATION DES SERVICES DU TRESOR FRANCAIS A DJIBOUTI — `CIRC-22568`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 1ERE SERIE — `CIRC-23467`
+- REMISE DE COUPONS AUX FINS DE VERIFICATION AVANT PAIEMENT — `CIRC-24499`
+- relative aux relations commerciales entre entreprises — `CIRC-2085`
+- Circulaire du 12/01/78 relative à l'application des dispositions du décret du 12 octobre 1977 (études d'impact) aux ouvrages et aménagements relevant de la direction des ports maritimes et des voies navigables — `CIRC-28477`
+- Circulaire n° 78-14 du 17 janvier 1978 relative aux emplacements réservés par les plans d'occupation des sols — `CIRC-27330`
+- Circulaire n° 78-15 du 17 janvier 1978 relative aux plans de sauvegarde et de mise en valeur des secteurs sauvegardés — `CIRC-27389`
+- CIRCULAIRE N° 57/DEF/CMa/1 relative à la gestion centralisée du matériel en service dans les unités de la marine — `CIRC-19236`
+- INSTRUCTION N° 56/DEF/CMa/1 relative à la gestion centralisée du matériel en service dans les unités de la marine (à jour de son 1er modificatif du 28 janvier 1981 ) — `CIRC-8115`
+- REGLEMENT DES TAXES TELEPHONIQUES ET TELEGRAPHIQUES IMPAYEES A LA CLOTURE DE LA GESTION — `CIRC-24014`
+- Circulaire n° 78-16 du 23/01/78 relative à la méthodologie applicable pour l'établissement des dossiers d'études d'impact en matière de projets routiers — `CIRC-28555`
+- OPERATIONS SUR TITRES S.N.C.F. - DELIVRANCE DE COUPONS DE VOYAGE KILOMETRIQUES SUR BONS A LOTS KILOMETRES — `CIRC-24468`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24407`
+- CAPITAL - DECES. - MAJORATION POUR ENFANT — `CIRC-25116`
+- REGIMES DE RETRAITE COMPLEMENTAIRES DES ASSURANCES SOCIALES DES AGENTS NON TITULAIRES DE L'ETAT, DES COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS — `CIRC-21928`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-25204`
+- Circulaire du 27/01/78 relative à l'articulation du règlement sanitaire départemental et de la réglementation des installations classées — `CIRC-28517`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 1ERE SERIE — `CIRC-23684`
+- FONDS D'EQUIPEMENT DES COLLECTIVITES LOCALES — `CIRC-23361`
+- LIQUIDATION DES PENSIONS MILITAIRES DE RETRAITE ALLOUEES AUX SOLDATS, CAPORAUX, CAPORAUX-CHEFS ET MILITAIRES DE RANG CORRESPONDANT — `CIRC-22926`
+- CIRCULAIRE du ministre délégué à l'économie et aux finances relative à l'examen de certains projets de marchés et de marchés par la section des prix de la commission centrale des marchés — `CIRC-7824`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-22681`
+- APPLICATION DES DISPOSITIONS DE L'ARTICLE 11 DE LA LOI DE FINANCES RECTIFICATIVES POUR 1976 : REGULARISATION DES REMUNERATIONS PERCUES EN 1977 — `CIRC-22387`
+- CIRCULAIRE NA?A FP/1314 du secr??taire d'Etat aupr?ss du Premier ministre (fonction publique) concernant le recrutement des travailleurs handicap??s — `CIRC-4766`
+- AUGMENTATION A COMPTER DU 1ER FEVRIER 1978 DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-23776`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER FEVRIER 1978 — `CIRC-24596`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER FEVRIER 1978 — `CIRC-22942`
+- AIDES ACCORDEES AU TITRE DU FONDS NATIONAL DE L'EMPLOI. - PRIME DE MOBILITE DES JEUNES — `CIRC-23548`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 2EME SERIE — `CIRC-22887`
+- INSTRUCTION PROVISOIRE N° 10311/DGA/D sur la gestion administrative des ingénieurs des études et techniques d'armement (IETA) en cours de formation initiale — `CIRC-20490`
+- CIRCULAIRE N° 3045 du ministre de l'environnement et du cadre de vie relative à la mise en uvre des dispositions du décret n° 77-1298 du 25 novembre 1977 pris pour l'application de la loi n° 76-629 du 10 juillet 1976 relative à la protection de la nature et concernant les réserves naturelles — `CIRC-17113`
+- CIRCULAIRE NA?A 10708/DEF/DSF/CC/1 relative au paiement des d??penses obligatoires de charges sociales sans d??l??gation pr??alable de cr??dits — `CIRC-5753`
+- COMPTABILITE DE L'ETAT — `CIRC-22708`
+- TAXE SPECIALE DUE PAR LES DISTRIBUTEURS DE FILMS PORNOGRAPHIQUES OU D'INCITATION A LA VIOLENCE — `CIRC-24129`
+- UTILISATION DU RESEAU TELEX POUR LA TRANSMISSION DES INFORMATIONS ET DES MOUVEMENTS DE FONDS CONCERNANT LA SUBDIVISION TERRITORIALE DU COMPTE UNIQUE DE DISPONIBILITES COURANTES DE LA CAISSE NATIONALE D'ASSURANCE MALADIE ET MATERNITE DES TRAVAILLEURS NON SALARIES DES PROFESSIONS NON AGRICOLES (C.A.N.A.M.) — `CIRC-22305`
+- DELIVRANCE DES TITRES ET FICHES DE PAIEMENT DES RETRAITES DU COMBATTANT — `CIRC-24926`
+- MAJORATION INDICIAIRE DE CERTAINES PENSIONS DE VEUVES ATTRIBUEES AU TITRE DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-24777`
+- APPLICATION DES DISPOSITIONS DE L'ARTICLE 11 DE LA LOI DE FINANCES RECTIFICATIVE POUR 1976 : REGULARISATION DES REMUNERATIONS PERCUES EN 1977 — `CIRC-24994`
+- Circulaire n° 78-40 du 2 mars 1978 relative à l'adaptation et à l'actualisation des instructions relatives aux P.O.S — `CIRC-27535`
+- INSTRUCTION NA?A 1547/DEF/DCE/DIR sur les documents d'ordre g??n??ral ? tenir par les ??tablissements du service des essences des arm??es — `CIRC-5284`
+- INSTRUCTION NA?A 1600/DEF/DCE/2/T/01/00 relative ? la lutte contre la pollution par les hydrocarbures, dans les d??p?Zts militaires d'hydrocarbures liquides — `CIRC-5197`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITE DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 2EME SERIE — `CIRC-23172`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-23646`
+- CIRCULAIRE N° 410/OR/MCD du ministère de l'éducation concernant le financement des actions de formation des agents de l'État organisées par les établissements publics d'enseignement secondaire — `CIRC-14351`
+- COTES IRRECOUVRABLES. - PETITS RELIQUATS — `CIRC-24567`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 4EME SERIE — `CIRC-22862`
+- AMENAGEMENT DES PROCEDURES DE CONCESSION ET DE MISE EN PAIEMENT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-24722`
+- FRAIS D'ASSIETTE ET DE PERCEPTION AFFERENTS AUX RECOUVREMENTS OPERES PAR L'ADMINISTRATION DES DOUANES ET DROITS INDIRECTS AU TITRE DES TAXES PARAFISCALES ET DE DIVERS PRODUITS. - DISPOSITIONS COMPTABLES — `CIRC-22829`
+- L'action culturelle et les spectacles en milieu scolaire — `CIRC-366`
+- PARTICIPATIONS DES COMPTABLES PUBLICS AUX EMISSIONS DE VALEURS MOBILIERES — `CIRC-22031`
+- Circulaire n° 78-53 du 10 mars 1978 relative aux effets des plans d'occupation des sols — `CIRC-27186`
+- INSTRUCTION INTERMINISTÉRIELLE N° 570/BC/TL modifiant l'instruction interministérielle n° 163/BC/TL du 30 décembre 1966 concernant la validation du temps passé dans le service allemand du travail par les Alsaciens et les Mosellans, préalablement à leur incorporation de force dans l'armée allemande — `CIRC-20739`
+- CIRCULAIRE N° 20370/DEF/DCCA/2/4 relative à l'ameublement des logements de représentation — `CIRC-15828`
+- INSTRUCTION GÉNÉRALE /DEF/DCCA/3/10 N° 30200 portant organisation du service de restauration et d'hôtellerie dans l'armée de l'air — `CIRC-10369`
+- Situation des personnels appelés à enseigner dans deux ou plusieurs établissements — `CIRC-25555`
+- Circulaire n° 78-64 du 15 mars 1978 relative aux périmètres sensibles — `CIRC-27493`
+- ALLOCATION COMPLEMENTAIRE INSTITUEE EN FAVEUR DES PENSIONNEES TITULAIRES A LA FOIS D'UNE PENSION DE VEUVE DE VICTIME DE GUERRE ET D'UNE PENSION D'ASCENDANTE — `CIRC-24456`
+- CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE - RECOUVREMENT DE CREANCES PROPRES AU BUDGET ANNEXE DES POSTES ET TELECOMMUNICATIONS — `CIRC-24233`
+- RESPONSABILITE DES RECEVEURS DES ADMINISTRATIONS FINANCIERES. - RESTES A RECOUVRER — `CIRC-25346`
+- Circulaire n° 5030 du 21/03/78 relative à l'application aux porcheries des réglementations concernant l'urbanisme et la protection de l'environnement — `CIRC-28620`
+- Recrutement d'agents contractuels rémunérés sur le budget des lycées et des collèges pour l'exécution des conventions de formation continue et des conventions portant création de centres de formation d'apprentis et recrutés pour assurer des fonctions administratives, techniques ou de service — `CIRC-368`
+- CIRCULAIRE (Premier ministre) relative à la circulation dans les eaux territoriales françaises des navires transportant des hydrocarbures — `CIRC-19726`
+- CONSEILS DE PRUD'HOMMES — `CIRC-24978`
+- Cirulaire du 24 mars 1978 relative à la circulation des navires transportant des hydrocarbures dans les eaux territoriales — `CIRC-26857`
+- Versement aux Archives départementales des fichiers électoraux manuels — `CIRC-106`
+- Circulaire n° 78-63 du 30 mars 1978 relative à la réglementation de la publicité visible des voies ouvertes à la circulation publique — `CIRC-27094`
+- INSTRUCTION N° 10528/DEF/DAJ/AA/1 relative aux logements de représentation ne pouvant être concédés qu'à de hautes autorités militaires — `CIRC-21508`
+- INSTRUCTION N° 14530/DEF/CC relative aux économies d'énergie — `CIRC-6712`
+- EXTENSION DU PAIEMENT PAR QUITTANCES PREETABLIES A CERTAINS ACCESSOIRES DE PENSIONS ET EMOLUMENTS ASSIMILES — `CIRC-23873`
+- VISA ET VALIDATION DES PERMIS DE CHASSER — `CIRC-25058`
+- NOTE-CIRCULAIRE N° 30997/DEF/DPC/RGB/1 relative, pour les départements d'outre-mer, au nouveau régime de prise en charge des frais de voyage de congés bonifiés des fonctionnaires — `CIRC-11760`
+- CIRCULAIRE NA?A 31007/DEF/DPC/RGB/3 portant application du d??cret n o 78-401 du 17 mars 1978 modifiant le d??cret n o 70-688 du 30 juillet 1970 et relatif au droit ? pension ? jouissance imm??diate de certains ouvriers licenci??s des ??tablissements industriels de l'Etat — `CIRC-5640`
+- RETENUES A LA SOURCE SUR LES PENSIONS PAYEES A DES PERSONNES DOMICILIEES HORS DE LA METROPOLE ET DES DEPARTEMENTS D'OUTRE-MER — `CIRC-22811`
+- INSTRUCTION N° 1232/DEF/EMAT/INS/MI sur le commandement, le régime administratif, le fonctionnement et l'entretien des camps — `CIRC-13127`
+- CIRCULAIRE N° 20542/DEF/DAJ/FM/2 relative à l'application aux personnels militaires de l'article 80 de la loi de finances pour 1977 et du décret n° 77-892 du 4 août 1977 instituant un livret d'épargne au profit des travailleurs manuels — `CIRC-20729`
+- CIRCULAIRE N° 1827/DEF/EMAT/SOU/SER relative au schéma directeur 1975-1985 du service de l'intendance (A)et à la réorganisation des cercles militaires et des mess — `CIRC-20486`
+- CIRCULAIRE NA?A B/6-B/59 du ministre du budget relative au versement destin?? aux transports en commun — `CIRC-3724`
+- COMMISSION DEPARTEMENTALE DES CHEFS DES SERVICES FINANCIERS ET DES REPRESENTANTS DES ORGANISMES DE SECURITE SOCIALE POUR L'EXAMEN DE LA SITUATION DES DEBITEURS RETARDATAIRES — `CIRC-22935`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25368`
+- RELEVEMENT A COMPTER DU 1ER JANVIER 1978 DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-25088`
+- CIRCULAIRE N° 31229/DEF/DPC/RGB/2 relative au classement des agents non fonctionnaires du ministère de la défense dans les groupes prévus pour l'attribution des indemnités de déplacement — `CIRC-15027`
+- OPERATIONS EFFECTUEES POUR LE COMPTE DU CREDIT FONCIER DE FRANCE. - MAJORATION DU MONTANT DES RETRAITS A VUE OPERES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER — `CIRC-24972`
+- DROITS DE CHANCELLERIE AFFERENTS A LA DELIVRANCE DES PASSEPORTS DJIBOUTIENS — `CIRC-22698`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23229`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2A/67 et N° 1321/FP relative à l'indemnité compensatrice des fonctionnaires appartenant à un corps classé en catégorie A et ayant accédé à un autre corps de catégorie A — `CIRC-12980`
+- CIRCULAIRE N° 648/DEF/EMAT/EP/E relative à la délivrance des cartes d'identité militaires — `CIRC-10465`
+- GARANTIE DE RESSOURCES DES TRAVAILLEURS HANDICAPES — `CIRC-22587`
+- INSTRUCTION NA?A 2158/AG/2/IGSAM relative aux formalit??s d'inscription au concours pour l'admission ? l'??cole des officiers du corps technique et administratif des affaires maritimes parmi les titulaires du dipl?Zme de fin de premier cycle de l'enseignement sup??rieur — `CIRC-4591`
+- Circulaire du 5 juin 1978 relative à la répression des infractions en matière de secteurs sauvegardés d'abords de monuments historiques et de sites protégés, — `CIRC-27175`
+- Circulaire du 06/06/1978 n° 78.1.01.408.0.0 sur les plans-types d'installation sur camion d'ensembles de mesurage de liquides cryogéniques CRYO 1 et CRYO 2 — `CIRC-1492`
+- Circulaire n 78-188 et 33 AS du 8 juin 1978 relative à la prise en charge par le ministère de l’éducation des personnels enseignants des classes, établissements ou services spécialisés pour enfants et adolescents handicapés — `CIRC-6253`
+- Circulaire n 78-189 et 34 AS du 8 juin 1978 relative à la mise à disposition des établissements spécialisés pour enfants handicapés de maîtres de l’enseignement public — `CIRC-15808`
+- Contrat simple passé avec l'Etat par les établissements spécialisés pour enfants handicapés — `CIRC-370`
+- Mise à la disposition des établissements spécialisés pour enfants handicapés de maîtres de l'enseignement public — `CIRC-369`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUIN 1978 — `CIRC-24744`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JUIN 1978 — `CIRC-23632`
+- CIRCULAIRE N° 807/DEF/CMa/5 relative aux conditions médicales d'aptitude requises pour l'admission dans le corps des commissaires de la marine — `CIRC-14971`
+- CONTRAINTES EXTERIEURES — `CIRC-25492`
+- ETABLISSEMENT DE LA BALANCE DEFINITIVE DES COMPTES DANS LES COMMUNES APPLIQUANT L'INSTRUCTION M12 — `CIRC-24917`
+- CIRCULAIRE N° B/2/A/80 et FP N° 1324du ministre du budget et du secrétaire d'État auprès du Premier ministre chargé de la fonction publique relative aux procédures budgétaires et aux mesures nouvelles à inscrire dans les budgets ministériels concernant les services sociaux des administrations de l'État — `CIRC-16993`
+- SERVICE FINANCIER DES EMPRUNTS DE LA S.N.C.F. - NOUVELLES PROCEDURES APPLICABLES A COMPTER DU 1ER JUILLET 1978 — `CIRC-25197`
+- CIRCULAIRE NA?A 1122/CCM du minist?sre de l'??conomie relative aux conditions d'application du cahier des clauses comptables des soci??t??s d'ing??nierie, des bureaux d'??tudes, des ing??nieurs-conseils et des soci??t??s de conseils approuv?? par l'arr??t?? du 14 d??cembre 1977 — `CIRC-3499`
+- INSTRUCTION N° 1878/DEF/DCSSA/4 relative aux règles d'amortissement des matériels d'équipement et de l'infrastructure dans les organismes du service de santé — `CIRC-6305`
+- CIRCULAIRE N° 31400/DEF/GEND/MAT/EQUIP relative à l'utilisation et à la mise en place de tubes à sable dans les formations de gendarmerie — `CIRC-10250`
+- INSTRUCTION N° 4535/DEF/DCE/5/PM/581 relative à l'attribution de la prime de qualification aux sous-officiers du service des essences des armées — `CIRC-16389`
+- CIRCULAIRE N° B/6-B/88 du ministère du budget relative au versement destiné aux transports en commun — `CIRC-18845`
+- circulaire encore en vigueur pour les porcins et les caprins — `CIRC-19557`
+- CIRCULAIRE N° 209686/DEF/DPC/GAP/2 relative à la définition du niveau hiérarchique maximum pour l'octroi des primes de l'informatique — `CIRC-15970`
+- INSTRUCTION N° 2179/DEF/EMAT/EMPL portant habilitation des personnels du train affectés dans les unités de circulation routière pour assurer l'acheminement des véhicules militaires — `CIRC-10403`
+- CAISSE NATIONALE DE CREDIT AGRICOLE. - PAIEMENT DIRECT DES INTERETS SUR CERTIFICATS NOMINATIFS D'OBLIGATIONS C.N.C.A — `CIRC-24313`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES. - FRAIS DE JUSTICE — `CIRC-22796`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 3EME SERIE — `CIRC-22037`
+- COMPTABILITE DES VALEURS INACTIVES — `CIRC-22209`
+- Identification symbolique du conditionneur ou du vendeur de bulbes, oignons et tubercules à fleurs — `CIRC-1926`
+- CIRCULAIRE NA?A 863 relative aux salaires des ouvriers de la d??fense : abattement d?\> ? l'??ge — `CIRC-3989`
+- TITRES D'INDEMNISATION DES FRANCAIS RAPATRIES D'OUTRE-MER DEPOSSEDES DE LEURS BIENS — `CIRC-22415`
+- INSTRUCTION N° 2382/DEF/EMAT/INS/FG/66 relative à la prévention des accidents de la circulation — `CIRC-21850`
+- SUBVENTION DE L'ETAT AU TITRE DES FRAIS DE FONCTIONNEMENT DES SERVICES REGIONAUX DE LA FORMATION PROFESSIONNELLE — `CIRC-23964`
+- INSTRUCTION N° 650/SHOM/EM relative aux informations concernant les obstructions sous-marines. Enlèvement d'installations sous-marines après usage — `CIRC-10708`
+- AUGMENTATION A COMPTER DU 1ER JUIN 1978 DU MONTANT DE LA RETRAITE DU COMBATTANT — `CIRC-24204`
+- Circulaire du 17/07/78 relative aux installations classées (application de l'article 26 de la loi du 19/07/76) — `CIRC-28824`
+- Circulaire du 19/07/78 relative à la mise en oeuvre de la procédure de consignation prévue à l'article 23 de la loi n° 76-663 du 19/07/76 — `CIRC-28807`
+- Application de la circulaire no 76-182 bis du 13 mai 1976 relative à l'emploi des instituteurs chargés du remplacement des maîtres indisponibles — `CIRC-3254`
+- INSTRUCTION N° 12950/DEF/DCCA/REMUNERATIONS/2 N° 27/DEF/INT/AG/S N° 640/DEF/CMa/1 pour l'application aux personnels militaires des trois armées des règles de coordination, entre le régime général et les régimes spéciaux de sécurité sociale, en ce qui concerne les prestations en espèces de l'assurance maladie, maternité, invalidité, décès et de l'allocation supplémentaire du fonds national de solidarité — `CIRC-9647`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUIN 1978 (DECRET NO 78-764 DU 19 JUILLET 1978) — `CIRC-24254`
+- AUGMENTATION DES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22512`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JUIN 1978 (DECRET NO 78-764 DU 19 JUILLET 1978) — `CIRC-23426`
+- FRAIS D'ASSIETTE ET DE PERCEPTION AFFERENTS AUX PRODUITS RECOUVRES PAR LES COMPTABLES DE LA DIRECTION GENERALE DES IMPOTS — `CIRC-23395`
+- INSTALLATIONS CLASSEES POUR LA PROTECTION DE L'ENVIRONNEMENT ET ETABLISSEMENTS DETENANT DES ANIMAUX — `CIRC-23621`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-22471`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-22413`
+- REGLEMENT DU PRIX DES VOYAGES EFFECTUES PAR LES AGENTS DE L'ETAT SUR LES LIGNES DES COMPAGNIES AIR FRANCE, AIR INTER ET U.T.A — `CIRC-22278`
+- CIRCULAIRE N° 13130/DEF/DCAA/REMUNERATIONS/2 pour l'application aux personnels militaires de l'armée de l'air de l'instruction inter-armées relative aux règles de coordination entre le régime général et les régimes spéciaux de sécurité sociale — `CIRC-19709`
+- Réglementation relative aux travaux et aux fabrications industrielles dans les établissements d'enseignement technologique, à la vente d'objets fabriqués et à la rémunération de services — `CIRC-371`
+- Circulaire du 9 août 1978 relative au règlement sanitaire départemental type — `CIRC-27427`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES - RECOUVREMENT DES AMENDES PENALES FIXES — `CIRC-22357`
+- BONS DU TRESOR SUR FORMULES. - PRELEVEMENT FISCAL LIBERATOIRE DE 40 %. - A COMPTER DU 16 JUILLET 1978 — `CIRC-23157`
+- Application du décret n° 78-399 du 20 mars 1978 relatif, pour les départements d'outre-mer, à la prise en charge des frais de voyage de congés bonifiés accordés aux magistrats et fonctionnaires civils de l'Etat — `CIRC-2291`
+- Application du décret n°78-399 du 20 mars 1978 relatif, pour les départements d'outre-mer, à la prise en charge des frais de voyage de congés bonifiés accordés aux magistrats et fonctionnaires civils de l'Etat — `CIRC-3253`
+- CIRCULAIRE INTERMINISTÉRIELLE concernant l'application du décret n o 78-399 du 20 mars 1978 relatif, pour les départements d'outre-mer, à la prise en charge des frais de voyage de congés bonifiés accordés aux magistrats et fonctionnaires civils de l'Etat — `CIRC-15287`
+- INSTRUCTION N° 41030/DEF/GEND/P/ETD/PO relative à la situation des aspirants de gendarmerie pendant leur séjour à l'école de formation des officiers de gendarmerie — `CIRC-7372`
+- relative aux stations-service sur route express — `CIRC-26884`
+- INSTRUCTION N° 32131/DEF/DPC/RGB/O relative à la formation des élèves agents cartographes — `CIRC-9121`
+- ENSEIGNEMENT AGRICOLE. - ASSURANCES — `CIRC-24654`
+- INSTRUCTION N° 78-10/DEF/DPC/GAP/2 relative à la gestion des instructeurs des écoles de formation technique et des collèges militaires — `CIRC-11640`
+- CIRCULAIRE N° 2000/DEF/EMAA/BAT N° 30600/DEF/DCCA/ORG/ADM/GEN/1 relative aux élèves et stagiaires étrangers admis dans les écoles et bases de l'armée de l'air (mise à jour de son 1er modificatif n° 1663/DEF/EMAA/BAT du 27 octobre 1978) — `CIRC-17005`
+- INSTRUCTION N° 39285/DEF/CAB relative à la définition des dépenses afférentes aux stages organisés au bénéfice d'élèves et de stagiaires militaires étrangers dans les écoles et formations militaires françaises — `CIRC-19103`
+- CERTIFICATS PETROLIERS (COMPAGNIE FRANCAISE DES PETROLES) — `CIRC-22978`
+- RAPPORTS ENTRE L'ETAT ET LES ETABLISSEMENTS D'ENSEIGNEMENT PRIVES — `CIRC-23247`
+- APPLICATION DE LA CONVENTION FISCALE ENTRE LA FRANCE ET LE BENIN — `CIRC-25303`
+- APPLICATION DE LA CONVENTION FISCALE ENTRE LA FRANCE ET LE MALI — `CIRC-24756`
+- APPLICATION DE LA CONVENTION FISCALE ENTRE LA FRANCE ET LE SENEGAL — `CIRC-22893`
+- APPLICATION DE LA CONVENTION FISCALE ENTRE LA FRANCE ET LE TOGO — `CIRC-25195`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/A/115 N° FP/1334 relative au paiement aux agents non titulaires de l'État de la rémunération d'activité jusqu'à la fin du mois civil au cours duquel est atteinte la limite d'âge de 65 ans — `CIRC-19741`
+- INSTRUCTION N° 3092/DEF/EMAT/INS/FG/66 relative à l'enseignement du secourisme dans l'armée de terre — `CIRC-11355`
+- CIRCULAIRE NA?A 291/DEF/CMa/2 relative ? l'organisation des mess d'officiers en service ? terre — `CIRC-4835`
+- CIRCULAIRE N° 193/DEF/CMa/3 N° 46150/DEF/GEND/MAT/EQUIP relative à la cession de bottes en caoutchouc pour motocyclistes au profit des personnels de la gendarmerie maritime — `CIRC-9920`
+- INSTRUCTION N° 35/DEF/DPC/FAS/3 sur l'organisation de la formation « manutentions manuelles » des personnels civils des établissements et formations de la défense — `CIRC-13215`
+- INSTRUCTION N° 46250/DEF/GEND/BS/STR/EMP sur l'organisation et les missions de la garde républicaine — `CIRC-11693`
+- CIRCULAIRE N° B/6-B/117 de la direction du budget relative au versement destiné aux transports en commun — `CIRC-21218`
+- NOTE-CIRCULAIRE N° 120/EMM/MAT/FC portant mise en service d'une calculatrice de navigation TI 59 — `CIRC-18649`
+- BONS DU TRESOR SUR FORMULES A INTERET PROGRESSIF. EMISSION A COMPTER DU 15 SEPTEMBRE 1978. - NOUVEAUX TAUX APPLICABLES — `CIRC-23812`
+- Enseignement de leur langue nationale aux élèves turcs scolarisés dans l'enseignement élémentaire — `CIRC-372`
+- Lettre DSS du 22 septembre 1978 relative à l'allocation de rentrée scolaire : ouverture du droit à l'ARS : critère d'âge — `CIRC-17204`
+- CIRCULAIRE N° 5224/DEF/EMAT/SOU/TRT/2 relative aux procédures à suivre en ce qui concerne les transports militaires par route avec franchissement de frontière — `CIRC-16384`
+- APPLICATION DE LA LOI NO 77-1468 DU 30 DECEMBRE 1977 INSTAURANT LA GRATUITE DES ACTES DE JUSTICE DEVANT LES JURIDICTIONS CIVILES ET ADMINISTRATIVES — `CIRC-25071`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER SEPTEMBRE, 1ER OCTOBRE ET 1ER NOVEMBRE 1978 — `CIRC-25050`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DES 1ER SEPTEMBRE, 1ER OCTOBRE ET 1ER NOVEMBRE 1978 — `CIRC-25381`
+- AUGMENTATION DU MONTANT DE LA RETRAITE DU COMBATTANT A COMPTER DES 1ER SEPTEMBRE, 1ER OCTOBRE ET 1ER NOVEMBRE 1978 — `CIRC-22541`
+- ETABLISSEMENTS PUBLICS REGIONAUX. - DOCUMENTS STATISTIQUES — `CIRC-24630`
+- INSTRUCTION N° 44034 concernant la publicité des vacances prévisibles d'emplois d'agents sur contrat — `CIRC-21202`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-24775`
+- INSTRUCTION N° 50720/DEF/SGA/SCOMI pour l'application de l'arrêté du 7 septembre 1978 fixant les attributions et portant organisation des commissions d'informatique — `CIRC-14743`
+- MAINTIEN DU TRAITEMENT EN FAVEUR DES AGENTS NON TITULAIRES DE L'ETAT — `CIRC-24176`
+- PAIEMENT DES ARRERAGES DE VALEURS MOBILIERES. - ETABLISSEMENTS DES BORDEREAUX LIQUIDATIFS D'INTERETS — `CIRC-24615`
+- CONTRAT EMPLOI - FORMATION — `CIRC-23259`
+- Circulaire n° 78-130 du 20 octobre 1978 relative au développement des transports collectifs urbains — `CIRC-27274`
+- Circulaire n° 78-144 relative à la servitude de passage des piétons sur le littoral — `CIRC-27420`
+- CONSEILS DE PRUD'HOMMES — `CIRC-23374`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES SONT SUBORDONNES L'ATTRIBUTION ET LE PAIEMENT : DES PENSIONS DE VEUVES, D'ORPHELINS ET D'ASCENDANTS DE MILITAIRES OU DE VICTIMES CIVILES DE LA GUERRE; DES SECOURS DE COMPAGNE INSTITUES PAR LA LOI NO 55-1476 DU 12 NOVEMBRE 1955 — `CIRC-25485`
+- Circulaire DPP/SEI n° 3772 du 27/10/78 relative aux conséquences de l'intervention d'un décret modifiant la nomenclature — `CIRC-28171`
+- INSTRUCTION N° 383887/DEF/DGA/DPAG relative à la composition de la commission chargée d'effectuer le travail de présentation au ministre chargé des armées des officiers et sous-officiers de réserve des corps militaires de l'armement proposés pour l'avancement — `CIRC-13160`
+- Circulaire du 30 octobre 1978 relative aux aménagements destinés à favoriser les déplacements en deux-roues — `CIRC-27536`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24257`
+- INSTRUCTION N° 1241/DEF/EMAA/1/ORG portant organisation de la section air de liaison et de coordination auprès de la météorologie — `CIRC-15433`
+- Echanges de classes à vocation pédagogique dans les lycées d'enseignement professionnel — `CIRC-373`
+- NOTIFICATION DE DIVERSES DISPOSITIONS LEGISLATIVES PORTANT MODIFICATION DES ARTICLES L. 42, L. 44, L. 45, L. 50 ET L. 88 DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-23180`
+- CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE. - REVERSEMENTS DE FONDS SUR DEPENSES DES MINISTERES A ANNULER — `CIRC-24207`
+- GARANTIE DE RESSOURCES AUX TRAVAILLEURS HANDICAPES — `CIRC-22482`
+- PLACEMENT DES ACTIONS DE LA S.I.C.A.V. BOURSE-INVESTISSEMENTS — `CIRC-22179`
+- CIRCULAIRE N° 4257/DPMAA/1/PI N° 2/A relative à la constatation du droit à l'indemnité pour services aériens (taux n o 1) aux parachutistes de l'armée de l'air — `CIRC-14713`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - THEMES DE VERIFICATION — `CIRC-22535`
+- Circulaire du 15 novembre 1978 relative à la lutte contre le bruit au voisinage des infrastructures de transports terrestres — `CIRC-27219`
+- MARCHES PUBLICS. - RETARDS DE PAIEMENT DANS LES MARCHES DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX A CARACTERE ADMINISTRATIF SOUMIS AU CONTROLE FINANCIER — `CIRC-23156`
+- ETABLISSEMENTS D'HOSPITALISATION, DE SOINS ET DE CURE. ETABLISSEMENTS ET SERVICES SOCIAUX ET MEDICO-SOCIAUX — `CIRC-23847`
+- INSTRUCTION NA?A 24200/DEF/SPA/6 relative ? la constitution et ? l'instruction des dossiers concernant l'attribution aux fonctionnaires civils du minist?sre des arm??es, de l'allocation temporaire d'invalidit?? institu??e par l'article 23 bis de l'ordonnance n o 59-244 du 4 f??vrier 1959 portant statut g??n??ral des fonctionnaires — `CIRC-5298`
+- INSTRUCTION N° 12360/DEF/DGA/DTCA sur la procédure applicable en matière d'évolution technique des aéronefs d'entraînement et de liaison affectés au centre d'essais en vol (C.E.V.) — `CIRC-11314`
+- INSTRUCTION relative aux affectations individuelles de défense des officiers de réserve âgés de plus de 35 ans — `CIRC-15919`
+- COMPTABILISATION DES EFFETS POSTAUX ET BANCAIRES AFFERENTS AUX IMPOTS DIRECTS MAJORABLES EN DECEMBRE — `CIRC-24675`
+- CIRCULAIRE N° 8-310618/CN/R. Moteurs diesel MGO et AGO. Jeux à la coupe des segments — `CIRC-10801`
+- REGLEMENTS A OPERER EN EXECUTION DES TITRES D'INDEMNISATION PRIORITAIRES DES FRANCAIS RAPATRIES D'OUTRE-MER — `CIRC-24332`
+- Circulaire n° 78-541 du 8 décembre 1978 relative à la protection contre le bruit aux abords des voies nouvelles des collectivités locales — `CIRC-27125`
+- COMPTABILISATION PAR LES COMPTABLES CENTRALISATEURS DU TRESOR DES OPERATIONS SUR BONS DU TRESOR ET DES OPERATIONS SUR EMPRUNTS D'ETAT ET EMPRUNTS GERES — `CIRC-24501`
+- CIRCULAIRE N° B/2-B/153 du ministère du budget, direction du budget, relative aux missions temporaires à Bruxelles et à Genève — `CIRC-15366`
+- CIRCULAIRE relative au cérémonial de la remise des médailles d'honneur aux personnels civils relevant du ministère de la défense — `CIRC-15746`
+- COMPTABILITE DE L'ETAT — `CIRC-23532`
+- CIRCULAIRE NA?A 218951/DEF/DPC/GAP/2 relative au reclassement des techniciens d'exécution et des agents de maitrise spécialisés en qualité d'ouvrier ou d'agent sur contrat — `CIRC-4471`
+- REGLEMENT DES DEPENSES RESULTANT DE LA PRISE EN CHARGE PAR L'ETAT DES FRAIS DE TRANSPORT DES APPELES RESIDANT A L'ETRANGER — `CIRC-25228`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 4EME SERIE — `CIRC-24673`
+- CIRCULAIRE INTERMINISTÉRIELLE relative au cahier des clauses administratives générales applicables aux marchés publics de prestations intellectuelles — `CIRC-21621`
+- Circulaire du 26/12/78 relative à l'application des Directives du Conseil des Communautés Européennes relative à la qualité des eaux — `CIRC-28184`
+- INSTRUCTION MINISTÉRIELLE pour l'application du cahier des clauses administratives générales applicables aux marchés publics de prestations intellectuelles — `CIRC-20523`
+- DETAXATION DES REVENUS INVESTIS EN ACTIONS — `CIRC-24019`
+- Circulaire n° 78-161 du 28 décembre 1978 relative à l'élaboration et à l'instruction des plans d'occupation des sols — `CIRC-27095`
+- INSTRUCTION NA?A 413/CSM/RG relative ? l'archivage des dossiers aux commissions sp??cialis??es — `CIRC-4873`
+- INSTRUCTION N° 412/CSM/RG relative aux délais de présentation des dossiers devant les commissions spécialisées des marchés et délais d'examen — `CIRC-12871`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1978. - 5EME SERIE — `CIRC-22717`
+- TAXES PARAFISCALES PERCUES POUR LE COMPTE DE L'AGENCE POUR LES ECONOMIES D'ENERGIE — `CIRC-23875`
+- CIRCULAIRE N° B/6-B/156 du ministère du budget relative au versement destiné aux transports en commun — `CIRC-17401`
+- Circulaire n° 78-163 du 29 décembre 1978 relative à la participation pour non-réalisation des aires de stationnement — `CIRC-27170`
+- Circulaire n° 78-165 du 29 décembre 1978 relative au permis de démolir — `CIRC-27131`
+- INSTRUCTION 2409/903 /DEF/DCCA/ORG/ADM/GEN/2 relative aux particularit??s de l'administration de la gendarmerie de l'air — `CIRC-3796`
+
+## 1979
+
+- REMISES GRACIEUSES RELATIVES AUX INDEMNITES POUR RUPTURE D'ENGAGEMENT DUES PAR D'ANCIENS AGENTS DES SERVICES EXTERIEURS DU TRESOR — `CIRC-25267`
+- Circulaire AC n° 65 du 3 janvier 1979 relative à l'exemption du permis de construire pour les installations civiles situées sur les aérodromes et certains ouvrages techniques de l'aviation civile hors aérodrome — `CIRC-27168`
+- Circulaire du 3 janvier 1979 relative aux installations classées pour la protection de l'environnement — `CIRC-27103`
+- FORMATION PROFESSIONNELLE — `CIRC-24046`
+- CIRCULAIRE N° 30084/DEF/DPC/RGB/3 concernant l'admission à la retraite anticipée des ouvriers anciens combattants — `CIRC-18567`
+- INSTRUCTION N° 8500/DEF/EMAA/1/ADM relative à la gestion et à l'administration des personnels militaires de l'armée de l'air (appelés, engagés, de carrière, de réserve) — `CIRC-12319`
+- REMPLACEMENT DES TITRES DE PAIEMENT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET DES PENSIONS DE VICTIMES DE GUERRE, EGARES, VOLES, DETRUITS OU DETERIORES — `CIRC-22489`
+- CIRCULAIRE N° 10126/DEF/DSF/CC/1 relative aux titres de perception, aux déclarations de recettes et aux rétablissements de crédits — `CIRC-9191`
+- CIRCULAIRE N° 10236/DEF/DCCA/REM/2 relative aux mesures de simplification administrative concernant l'accélération de la liquidation et de la concession des pensions militaires de retraite — `CIRC-18657`
+- FRAIS D'ASSIETTE ET DE PERCEPTION AFFERENTS AUX TAXES PARAFISCALES RECOUVREES AU PROFIT DU FONDS D'ORGANISATION DE LA NOUVELLE PROFESSION D'AVOCAT ET DU FONDS NATIONAL DE DEVELOPPEMENT AGRICOLE — `CIRC-22684`
+- INSTRUCTION du ministre de l'économie pour l'application du décret n° 79-98 du 12 janvier 1979 relatif à la mise en concurrence dans le cadre de la communauté économique européenne de certains marchés publics de travaux et de fournitures — `CIRC-17855`
+- ATTRIBUTION ET REVISION DE LA MAJORATION DE PENSION PREVUE EN FAVEUR DES RETRAITES CIVILS ET MILITAIRES OU DE LEURS AYANTS CAUSE QUI ONT ELEVE AU MOINS TROIS ENFANTS — `CIRC-21932`
+- SOCIETES DE COURSES DE CHEVAUX. - PARI MUTUEL. - PRELEVEMENT SUPPLEMENTAIRE PROGRESSIF SUR LES MISES GAGNANTES — `CIRC-24549`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 1ERE SERIE — `CIRC-24197`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-24076`
+- GARANTIE DE RESSOURCES AUX TRAVAILLEURS HANDICAPES. PROCEDURE DE VERSEMENT ET CALCUL DU COMPLEMENT DE REMUNERATION — `CIRC-23101`
+- BONS DU TRESOR SUR FORMULES. - COUPURES DE 500 FRANCS. - ARRET DE L'EMISSION A COMPTER DU 1ER FEVRIER 1979 — `CIRC-23341`
+- CIRCULAIRE N° 30281 concernant la production et la vérification des états de travaux ou emplois insalubres des personnels ouvriers de la défense — `CIRC-21801`
+- Situation des maîtres auxiliaires assurant un service dans plusieurs établissements — `CIRC-25556`
+- EMPRUNTS "VILLE DE FRANCE" EMIS PAR L'INTERMEDIAIRE DE LA CAISSE D'AIDE A L'EQUIPEMENT DES COLLECTIVITES LOCALES — `CIRC-24408`
+- PRETS D'HONNEUR — `CIRC-24293`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25482`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITE DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-23551`
+- COMPTABILITE GENERALE DE L'ETAT. - ARRETES MENSUELS. SITUATION STATISTIQUE S 101 DES BONS DU TRESOR — `CIRC-24889`
+- ATTRIBUTION DU SUPPLEMENT EXCEPTIONNEL ET CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE LA JOUISSANCE DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-23807`
+- SERVICE FINANCIER DES EMPRUNTS DES P.T.T — `CIRC-22965`
+- CIRCULAIRE N° B/6-B/28 du ministère du budget relative au versement destiné aux transports en commun — `CIRC-12023`
+- MESURES DE SIMPLIFICATION. - RECENSEMENT DES MARCHES CONCLUS AU NOM DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX — `CIRC-25233`
+- PAIEMENT DU SUPPLEMENT FAMILIAL ATTRIBUE AU TITRE DES PENSIONS DE VEUVES OU D'ORPHELINS DE GUERRE — `CIRC-22289`
+- INSTRUCTION N° 1350/DEF/DCE/2/T/70/71 relative à l'application au service des essences des armées des directives sur les économies d'énergie et de matières premières non énergétiques — `CIRC-9492`
+- CIRCULAIRE N° 312/DEF/DCSSA/2/ENS relative à l'équivalence des certificats d'études spéciales de médecine — `CIRC-8329`
+- Circulaire du 02/03/1979 n° 79.1.01.380.0.0 relative à l'organisation de la vérification primitive des compteurs d'eau après réparation — `CIRC-1504`
+- INSTRUCTION N° 1708/DEF/DCE/5/PM relative aux modalités de recrutement des ingénieurs des essences au grade d'ingénieur principal — `CIRC-21418`
+- INSTRUCTION N° 1710/DEF/DCE/5/PM/5241 relative à l'organisation et au déroulement des concours d'admission au stage de formation des sous-officiers du service des essences des armées — `CIRC-20581`
+- NOTE-CIRCULAIRE N° 65/EMM/PL/EG relative au nettoyage des locaux des unités à terre et services militaires en France métropolitaine (à jour de son erratum du 15 mars 1979) — `CIRC-14094`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES. - OPPOSITION ADMINISTRATIVE — `CIRC-23788`
+- PAIEMENT AU MOYEN DE QUITTANCES PREETABLIES DES PENSIONS INSCRITES AU GRAND LIVRE DE LA DETTE PUBLIQUE ET DES EMOLUMENTS ASSIMILES — `CIRC-22870`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 2EME SERIE — `CIRC-23364`
+- CIRCULAIRE N° 20329/DEF/DAJ/FM/2 concernant les jeunes gens victimes d'une affection ou d'un accident survenu au cours de leur service militaire actif : prise en charge des soins médicaux et attribution d'allocations pendant la période s'écoulant entre la radiation des contrôles et la présentation devant la commission de réforme des pensions militaires d'invalidité — `CIRC-18629`
+- CIRCULAIRE N° 20329/DEF/DAJ/FM/2 concernant les jeunes gens victimes d'une affection ou d'un accident survenu au cours de leur service militaire actif : prise en charge des soins médicaux et attribution d'allocations pendant la période s'écoulant entre la radiation des contrôles et la présentation devant la commission de réforme des pensions militaires d'invalidité — `CIRC-43522`
+- CIRCULAIRE DU MINISTRE DE L'??CONOMIE portant d??finition des termes A\< ??quipements en mat??riel d'informatique A\> pour l'application du d??cret n o 79-98 du 12 janvier 1979 relatif ? la mise en concurrence de certains march??s publics de travaux et de fournitures dans le cadre de la communaut?? ??conomique europ??enne — `CIRC-4916`
+- CONVENTION CONCLUE AVEC LA "SOCIETE DE LA LOTERIE NATIONALE ET DU LOTO NATIONAL". - MODALITES DE LA PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS DE LA LOTERIE NATIONALE — `CIRC-24238`
+- LECTURE OPTIQUE DES BONS DU TRESOR, BONS D'EPARGNE DES P.T.T. ET TITRE D'EMPRUNTS D'ETAT ET DES P.T.T — `CIRC-23729`
+- PRETS A COURT TERME D'AIDE AU LOGEMENT — `CIRC-21993`
+- ORGANISATION DES SERVICES DU TRESOR FRANCAIS EN GUINEE — `CIRC-25223`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 1ERE SERIE — `CIRC-25140`
+- ATTRIBUTION ET RECUPERATION DES AVANCES SUR PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-24371`
+- CONSIGNATIONS DOUANIERES — `CIRC-23699`
+- CONTRAT EMPLOI-FORMATION — `CIRC-24290`
+- INSTRUCTION N° 50450/DGA/DPAI du délégué général pour l'armement pour la mise en application du guide sur la négociation des prix et des marges dans les marchés, diffusé par la lettre circulaire du Premier ministre du10 octobre 1969 — `CIRC-7968`
+- PAIEMENT DES PENSIONS ALLOUEES AUX MINEURS ET AUX INCAPABLES MAJEURS — `CIRC-24910`
+- INSTRUCTION N° 29/DEF/DPMM/EG relative au livret d'épargne pour travailleur manuel — `CIRC-21817`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER JANVIER ET 1ER MARS 1979 — `CIRC-24084`
+- AUGMENTATION DU MONTANT DE LA RETRAITE DU COMBATTANT A COMPTER DES 1ER JANVIER ET 1ER MARS 1979 — `CIRC-24335`
+- Conditions d'application des articles L.411-0 ? L.413-1 du code forestier et du d??cret 78-808 du 1er ao?\>t 1978 relatifs aux for??ts de protection — `CIRC-5221`
+- RATTACHEMENT AUX CAISSES D'ALLOCATIONS FAMILIALES DES AGENTS DES COLLECTIVITES LOCALES — `CIRC-22540`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-22380`
+- INSTRUCTION NA?A 21000/DEF/DCCA/APPRO/2 relative au contr?Zle de la gestion dans le domaine de l'habillement — `CIRC-5757`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE AVEC EFFET DES 1ER JANVIER ET 1ER MARS 1979 — `CIRC-25282`
+- Circulaire du 02/04/1979 relative à l'utilisation et à la vérification des compteurs d'alcool — `CIRC-1496`
+- INSTRUCTION N° 10/DEF/INT/AG/S pour l'application aux ayants cause des personnels militaires de l'armée de terre des textes relatifs au fonds de prévoyance militaire — `CIRC-11099`
+- INSTRUCTION N° 11/DEF/INT/AG/S relative à la constitution des dossiers de demandes d'allocation et de secours du fonds de prévoyance de l'aéronautique présentées par les personnels militaires de l'armée de terre et leurs ayants cause — `CIRC-16570`
+- INSTRUCTION N° 79007/DEF/JM/PERS relative à l'avancement des officiers de réserve et au recrutement des officiers greffiers de 2e classe de réserve du service de la justice militaire — `CIRC-20549`
+- INSTRUCTION N° 57/EMM/PL/MTA relative aux dossiers de présentation des commandements, forces et unités — `CIRC-8670`
+- INSTRUCTION N° 20496/DEF/DAJ/FM/1 relative à l'admission en deuxième section des officiers généraux ou assimilés — `CIRC-18381`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/E/48 N° FP/1349 relative aux modalités de paiement des indemnités de déplacement — `CIRC-11365`
+- CIRCULAIRE N° 10574/DEF/DAJ/AA/2 relative au secret des délibérations du conseil d'Etat, à l'usage des commissaires du gouvernement — `CIRC-14256`
+- REGLEMENTS A OPERER EN EXECUTION DES TITRES D'INDEMNISATION PRIORITAIRES DES FRANCAIS RAPATRIES D'OUTRE-MER — `CIRC-22019`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 2EME SERIE — `CIRC-24661`
+- VISA ET VALIDATION DES PERMIS DE CHASSER — `CIRC-23712`
+- APPLICATION DES DISPOSITIONS DE L'ARTICLE 14 DE LA LOI NO 77-1457 DU 29 DECEMBRE 1977. - REGULARISATION DES REMUNERATIONS AFFERENTES A L'ANNEE 1978 — `CIRC-25514`
+- INSTRUCTION INTERMINISTÉRIELLE N° 1571/PG/2 relative aux bonifications pour services aériens commandés accomplis par les officiers des corps militaires gérés par la marine marchande — `CIRC-7984`
+- INSTRUCTION INTERMINISTÉRIELLE organisant les principes et les modalités d'exécution des opérations de répartition par catégories de priorité des stations radio-électriques autres que militaires et de radiodiffusion et jugées non essentielles à la conduite et au soutien de la défense ainsi qu'à la vie même de la nation — `CIRC-21310`
+- INSTRUCTION NA?A 10934/DGA/DAI - NA? 765/EMA/OL/2 relative ? la cr??ation et au fonctionnement du bureau de coordination de la nomenclature pour l'exportation (BCNE) dans les pays ne b??n??ficiant pas d'accord de codification — `CIRC-3720`
+- AMENAGEMENT DE LA PROCEDURE DE MISE EN PAIEMENT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-21965`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24079`
+- INSTRUCTION N° 92/EMM/MAT/EP réglementant les restrictions de manuvre de certains sectionnements du groupement énergie-propulsion à bord des bâtiments de surface — `CIRC-20025`
+- CIRCULAIRE N° 661/DEF/DPMM/1/RA relative à l'ouverture des dossiers individuels d'officiers — `CIRC-10269`
+- INSTRUCTION N° 209/EMM/OPS/TRANS précisant les responsabilités du service technique des transmissions de la marine en matière de téléinformatique — `CIRC-8534`
+- INSTRUCTION N° 3621/DEF/DCE/DIR relative au règlement intérieur commun aux établissements du service des essences des armées — `CIRC-13039`
+- Agrément des agents de direction et des agents comptables — `CIRC-16521`
+- RELEVEMENT A COMPTER DU 1ER JANVIER 1979 DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-25265`
+- INSTRUCTION NA?A 1500/DEF/EMAT/EMPL/AA NA?A 464/DEF/EMAT/MO/ORG portant attributions du commandant de l'aviation l??g?sre de l'arm??e de terre (ALAT) de corps d'arm??e — `CIRC-5138`
+- INSTRUCTION NA?A 207/DEF/DPMM/FORM fixant les missions et l'organisation g??n??rale de l'??cole de manA?vre et de navigation — `CIRC-4652`
+- SERVICE DU PORTEFEUILLE. - NOTIFICATIONS RELATIVES AU SERVICE FINANCIER DES EMPRUNTS — `CIRC-24161`
+- CIRCULAIRE N° 81/EMM/PL/RA relative à la carte administrative de conjoint du personnel militaire de la marine — `CIRC-17174`
+- Circulaire du 18/05/1979 n° 79.1.01.323.0.0 sur le contrôle métrologique des bouteilles récipients-mesures — `CIRC-1500`
+- Admission dans les établissements d'enseignement d'élèves porteurs de handicap temporaire ou durable — `CIRC-376`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 3EME SERIE — `CIRC-25200`
+- PRELEVEMENT DES FRAIS D'OBSEQUES SUR LES ARRERAGES DES PENSIONS ALLOUEES AU TITRE DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE OU DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AINSI QUE SUR LES ARRERAGES DES RETRAITES DU COMBATTANT — `CIRC-24829`
+- BILLETS DE BANQUE PRIVES DE COURS LEGAL EN APPLICATION DE L'ORDONNANCE DU 30 MAI 1945 ET DE LA LOI DU 30 JANVIER 1948 — `CIRC-23262`
+- AVANCES DU TRESOR AUX FONCTIONNAIRES DE L'ETAT POUR L'ACQUISITION DE MOYENS DE TRANSPORT NECESSAIRES A L'EXECUTION DE LEUR SERVICE — `CIRC-24861`
+- CIRCULAIRE N° 402/DEF/CMa 4 relative aux remorques de port et de mer — `CIRC-17539`
+- Circulaire du 1er juin 1979 relative à la communication aux maires des résultats de l'instruction des permis de construire — `CIRC-27269`
+- MODALITES DE PAIEMENT DES INDEMNITES DE DEPLACEMENT — `CIRC-22003`
+- INSTRUCTION N° 17900/DEF/DCMAT/SDT/MBT/AEB/0 relative à l'échange et à la réparation des rechanges pour matériels auto-chars et engins du génie — `CIRC-17606`
+- INSTRUCTION N° 24693/DEF/C/K fixant le cérémonial de remise de décorations autres que les ordres nationaux et la médaille militaire, à l'occasion d'une prise d'armes — `CIRC-6033`
+- Application du décret n°79-433 du 1er juin 1979 relatif aux pouvoirs des ambassadeurs et à l 'organisation des services de l'Etat à l'étranger — `CIRC-25690`
+- PAIEMENT A VUE DES CHEQUES TIRES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER DE FRANCE — `CIRC-24749`
+- Délivrance d'un certificat de scolarité aux élèves quittant le système éducatif avant l'acquisition d'un diplôme — `CIRC-378`
+- INSTRUCTION N° 214/EMM/MAT/ST relative à la sécurité d'emploi des machines « tondeuses-débroussailleuses » guidées à la main, dans les unités à terre de la marine et dans les services de la direction technique des constructions navales — `CIRC-12686`
+- AUGMENTATION DES PENSIONS CIVILES ET MILITAIRES A COMPTER DU 1ER JUIN 1979 — `CIRC-25035`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JUIN 1979 — `CIRC-23051`
+- AUGMENTATION DU MONTANT DE LA RETRAITE DU COMBATTANT A COMPTER DU 1ER JUIN 1979 — `CIRC-23030`
+- SERVICE DU PORTEFEUILLE. - SERVICE DES EMPRUNTS EMIS PAR LA CAISSE NATIONALE DE CREDIT AGRICOLE — `CIRC-25436`
+- CIRCULAIRE N° 302/EMM/OPS/EMPL relative au matériel météorologique des bâtiments — `CIRC-13118`
+- NOTE-CIRCULAIRE N° 11171/DGA/DPAI relative à la terminologie en matière de commandes différées — `CIRC-15192`
+- NOTE-CIRCULAIRE N° 303/EMM/OPS/EMPL relative à la documentation météorologique particulière attribuée à certains bâtiments — `CIRC-14423`
+- INSTRUCTION N° 1032/DEF/EMA/ORG/LOG - N° 184/CETPB/DEF/50/11 sur les conventions relatives à l'exécution de travaux au profit des armées par des entreprises civiles en période de tension, en temps de crise ou de guerre — `CIRC-19446`
+- CERTIFICATS PETROLIERS (COMPAGNIE FRANCAISE DES PETROLES) — `CIRC-23588`
+- INSTRUCTION N° 2036/DEF/EMAT/EMPL relative au cérémonial particulier aux fanions des corps de chasseurs — `CIRC-11992`
+- INSTRUCTION N° 1030/DEF/DPC/CAB relative à l'affectation de défense des personnels civils dans les établissements de la délégation générale pour l'armement, des états-majors, de la gendarmerie et des essences, dans les établissements publics et les sociétés nationales sous tutelle, et à la réquisition des personnes — `CIRC-15851`
+- Mesures de simplification administrative concernant les modalités de délivrance de dispenses à l'obligation scolaire (apprentissage) — `CIRC-3074`
+- construction, à l'exploitation et à la police des téléskis — `CIRC-26777`
+- COMPTABILITE DES ETABLISSEMENTS D'EDUCATION SURVEILLEE. - GESTION DES VALEURS IMMOBILISEES — `CIRC-25261`
+- Concessions de logement dans les établissements publics scolaires. Travail à mi-temps — `CIRC-379`
+- EMISSIONS OBLIGATAIRES. - PRELEVEMENT D'OFFICE PAR L'AGENT COMPTABLE CENTRAL DU TRESOR DU MONTANT DES SOUSCRIPTIONS DECLARE PLACE DANS CHAQUE DEPARTEMENT — `CIRC-22740`
+- Statut social des Jockeys — `CIRC-19105`
+- DROIT D'INSCRIPTION AUX CONCOURS D'ENTREE AUX ECOLES NATIONALES SUPERIEURES D'INGENIEURS ET ASSIMILEES — `CIRC-23453`
+- PAIES EFFECTUEES "A FACON" POUR LE COMPTE DE COLLECTIVITES LOCALES ET D'ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-25189`
+- SOCIETE D'AMENAGEMENT FONCIER ET D'ETABLISSEMENT RURAL (S.A.F.E.R.) — `CIRC-24172`
+- MODE DE COMPTABILISATION DES PRETS ACCORDES AUX JEUNES MENAGES, AGENTS DES ETABLISSEMENTS PUBLICS NATIONAUX A CARACTERE ADMINISTRATIF OU A CARACTERE INDUSTRIEL ET COMMERCIAL — `CIRC-25297`
+- RECOUVREMENT DES CONTRAINTES EXTERIEURES ETRANGERES — `CIRC-24915`
+- CIRCULAIRE NA?A 346/EMM/OPS/EMPL relative aux indemnit??s allou??es au personnel guetteurs s??maphoristes pour travaux effectu??s au profit de la m??t??orologie nationale — `CIRC-3557`
+- COMPTABILITE DE L'ETAT — `CIRC-23202`
+- EMPRUNTS "VILLE DE FRANCE" EMIS PAR L'INTERMEDIAIRE DE LA CAISSE D'AIDE A L'EQUIPEMENT DES COLLECTIVITES LOCALES — `CIRC-22905`
+- FORMATION PROFESSIONNELLE — `CIRC-22741`
+- PRESTATIONS D'INGENIERIE ET D'ARCHITECTURE — `CIRC-23745`
+- interprétation à donner aux dispositions de l'article R 511-2 du code des ports maritimes — `CIRC-26681`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 3EME SERIE — `CIRC-23798`
+- ACTIONS DE LA SICAV. - BOURSE. - INVESTISSEMENTS — `CIRC-23394`
+- INSTRUCTION N° 82/DEF/INT/AG/DT/T/CR relative à l'exécution des transports ordinaires de matériels par voie ferrée en régime intérieur (continent et Corse) et international (dispositions administratives propres à l'armée de terre) — `CIRC-10448`
+- Notation administrative des professeurs de chaires supérieures — `CIRC-380`
+- TRANSFERTS POUR LE COMPTE DES CORRESPONDANTS DU TRESOR — `CIRC-24466`
+- CIRCULAIRE N° B/6/B/89 du ministère du budget relative au versement destiné aux transports en commun — `CIRC-7245`
+- INSTRUCTION N° 359/DEF/DPMM/FORM portant mission et règlement de l'école navale — `CIRC-19436`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23605`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DES 1ER JUILLET, 1ER SEPTEMBRE ET 1ER NOVEMBRE 1979 — `CIRC-22559`
+- CIRCULAIRE N° 625/DEF/CMa/1 relative à la constitution des dossiers de demande d'allocation sur le fonds de prévoyance de l'aéronautique en cas de décès ou d'invalidité résultant de l'exécution d'un service aérien — `CIRC-16919`
+- CIRCULAIRE N° 626/DEF/CMa/1 relative à la constitution des dossiers de demande d'allocation du fonds de prévoyance militaire ou du fonds de prévoyance de l'aéronautique en cas de décès ou d'infirmité imputable au service ayant une autre cause de l'exécution d'un service aérien — `CIRC-19348`
+- INSTRUCTION N° 624/DEF/CMa/1 relative au versement du capital-décès aux ayants droit du personnel militaire de la marine (éditée à jour de son 1er modificatif) — `CIRC-15154`
+- INSTRUCTION PROVISOIRE N° 4338/DEF/DCG/T/EG N° 566/DEF/DCSSA/3/OHI relative à la protection contre les risques d'incendie et de panique dans les immeubles recevant du public du service de santé des armées et dont le génie est service constructeur — `CIRC-7864`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DES 1ER JUILLET, 1ER SEPTEMBRE ET 1ER NOVEMBRE 1979 — `CIRC-23317`
+- AUGMENTATION DU MONTANT DE LA RETRAITE DU COMBATTANT A COMPTER DES 1ER JUILLET, 1ER SEPTEMBRE ET 1ER NOVEMBRE 1979 — `CIRC-23560`
+- CIRCULAIRE N° 2619/DEF/DCSSA/2/RT/2 relative à l'inscription des officiers du service de santé sur les listes d'experts dressées près les cours et les tribunaux — `CIRC-6376`
+- INSTRUCTION N° 233/EMM/LOG/TAR relative à l'organisation et au fonctionnement des centres d'automobiles — `CIRC-7715`
+- ATTRIBUTION DU SUPPLEMENT EXCEPTIONNEL AUX VEUVES DE DEPORTES DE LA RESISTANCE OU DE DEPORTES POLITIQUES MORTS EN DEPORTATION — `CIRC-23226`
+- REGLEMENTS A OPERER SUR DES TITRES D'INDEMNISATION PRIORITAIRES DES FRANCAIS RAPATRIES D'OUTRE-MER EMIS AU PROFIT D'ATTRIBUTAIRES DECEDES — `CIRC-22487`
+- CONTRAT EMPLOI FORMATION — `CIRC-25274`
+- NOUVELLES FORMULES DE BONS DU TRESOR ET DE BONS D'EPARGNE DES P.T.T — `CIRC-25371`
+- SERVICE DU PORTEFEUILLE. - SERVICE FINANCIER DES EMPRUNTS GERES PAR LA CAISSE NATIONALE DE CREDIT AGRICOLE — `CIRC-25295`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23719`
+- INSTRUCTION N° 79-118/B/P/3 du ministère du budget relative aux nouvelles modalités d'émission et de paiement des chèques sur le Trésor — `CIRC-18786`
+- AIDES ACCORDEES AU TITRE DU FONDS NATIONAL DE L'EMPLOI. MOBILITE GEOGRAPHIQUE — `CIRC-21974`
+- PRIME D'EMBAUCHE D'UN PREMIER SALARIE DANS UNE ENTREPRISE ARTISANALE — `CIRC-25299`
+- PRIME D'INCITATION A L'EMBAUCHE DES TRAVAILLEURS AGES DE PLUS DE 45 ANS EN CHOMAGE DE LONGUE DUREE — `CIRC-23915`
+- CIRCULAIRE N° 12698/DEF/DCCA/REM/2 relative à l'accélération du paiement des pensions de l'État — `CIRC-19324`
+- STAGE PRATIQUE EN ENTREPRISE — `CIRC-24455`
+- ENCADREMENT DE LA DISTRIBUTION DU FUEL-OIL DOMESTIQUE. CONSEQUENCES POUR L'APPROVISIONNEMENT DES SERVICES PUBLICS — `CIRC-23343`
+- EXTENSION A LA CAISSE DES DEPOTS ET CONSIGNATIONS ET A L'AGENCE COMPTABLE CENTRALE DU TRESOR DES INFORMATIONS TRANSMISES PAR TELEX CONCERNANT LA SUBDIVISION TERRITORIALE DU COMPTE UNIQUE DE DISPONIBILITES COURANTES DE L'AGENCE CENTRALE DES ORGANISMES DE SECURITE SOCIALE (A.C.O.S.S.) — `CIRC-24758`
+- MODIFICATION DES REGLES D'ATTRIBUTION DE LA MAJORATION POUR ASSISTANCE D'UNE TIERCE PERSONNE DONT SONT ASSORTIES CERTAINES PENSIONS CONCEDEES AU TITRE DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-23437`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES. - INDEMNISATIONS DES VICTIMES DE DOMMAGES CORPORELS RESULTANT D'UNE INFRACTION — `CIRC-24081`
+- TAXE PARAFISCALE SUR CERTAINS LUBRIFIANTS AU PROFIT DE L'AGENCE NATIONALE POUR LA RECUPERATION ET L'ELIMINATION DES DECHETS — `CIRC-25193`
+- SIGNATURE DES COMPTES DE GESTION — `CIRC-24396`
+- Situation au regard de l'AMEXA des personnes titulaires d'une pension d'invalidité AAEXA — `CIRC-8724`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-25392`
+- PENSIONS CIVILES ET MILITAIRES DE RETRAITE. - ATTRIBUTION D'UNE AIDE EXCEPTIONNELLE AUX BENEFICIAIRES DE L'ALLOCATION SUPPLEMENTAIRE DU FONDS NATIONAL DE SOLIDARITE AINSI QU'AUX BENEFICIAIRES DE L'ALLOCATION VIAGERE AUX RAPATRIES AGES — `CIRC-24816`
+- AFFECTATION DES REGLEMENTS ATTACHES AUX TITRES D'INDEMNISATION DES FRANCAIS RAPATRIES D'OUTRE-MER DEPOSSEDES DE LEURS BIENS — `CIRC-22574`
+- Heures supplémentaires d'enseignement — `CIRC-382`
+- Exercice de fonctions de documentation et d'information par certains personnels enseignants du ministère de l'Education — `CIRC-3257`
+- INSTRUCTION NA?A 11418/DEF/DAJ/AA/2 sur l'organisation et le fonctionnement des activit??s cultuelles et culturelles de l'??glise Saint-Louis-des-Invalides — `CIRC-3729`
+- NUMEROTATION PAR LES SERVICES EMETTEURS DES TITRES DE PAIEMENT : - D'AVANCES SUR PENSIONS CIVILES ET MILITAIRES DE RETRAITE; - D'ALLOCATIONS PROVISOIRES D'ATTENTE; - D'INDEMNITES DE SOINS AUX PENSIONNES A 100 % POUR TUBERCULOSE; - DE RETRAITES DU COMBATTANT — `CIRC-25042`
+- ACCELERATION DU REGLEMENT DES SOMMES DUES AUX TITULAIRES DE MARCHES DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX DOTES D'UN AGENT COMPTABLE — `CIRC-22066`
+- Organisation de la semaine dans les collèges et neutralité religieuse — `CIRC-383`
+- MARCHES DE L'ETAT — `CIRC-23189`
+- CIRCULAIRE N° 15432/DEF/DCSSA/1/PO relative à la procédure de recueil des desiderata des officiers du service de santé des armées — `CIRC-11901`
+- Étiquetage des aliments composés pour ruminants — `CIRC-1930`
+- CIRCULAIRE N° FP/1367 du secrétaire d'Etat auprès du Premier ministre concernant l'accès de certaines catégories de femmes aux emplois publics — `CIRC-10544`
+- Circulaire n° 79-99 du 16 octobre 1979 relative à l'occupation du domaine public routier national. Réglementation — `CIRC-27598`
+- relative à l’occupation du domaine public routier national. Réglementation — `CIRC-26751`
+- ECHANGE DE CERTIFICATS PETROLIERS. - RECOUPONNEMENT DES CERTIFICATS PETROLIERS (C.F.P.) — `CIRC-24623`
+- PAIEMENT DES INTERETS DE RETARD — `CIRC-23925`
+- CIRCULAIRE N° 45735/DEF/DIR/DECO relative à la réception des militaires dans les ordres nationaux — `CIRC-10237`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 4EME SERIE — `CIRC-23328`
+- CHOMAGE PARTIEL — `CIRC-24470`
+- FONDS DE CONCOURS ET RECETTES ASSIMILEES — `CIRC-22237`
+- INSTRUCTION PROVISOIRE N° 6003/DEF/DCG/T/EG N° 51650/DEF/GEND/AI/LOG/AI relative à la protection contre les risques d'incendie et de panique dans les immeubles domaniaux de la gendarmerie recevant du public — `CIRC-13690`
+- AIDE PUBLIQUE AUX TRAVAILLEURS PRIVES D'EMPLOI — `CIRC-22517`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A B/2/A/118 et NA?A SS/41relative aux cong??s de maternit?? et d'adoption des ouvri?sres mensualis??es et au cong?? postnatal des ouvri?sres et ouvriers mensualis??s — `CIRC-4747`
+- CONSEILS DE PRUD'HOMMES — `CIRC-24838`
+- CIRCULAIRE N° B/6/B/119 relative au versement destiné aux transports en commun — `CIRC-15848`
+- ABATTEMENT SUR LES REVENUS IMPOSABLES PROVENANT DE CERTAINES VALEURS MOBILIERES A REVENU FIXE ET APPLICATION DU PRELEVEMENT LIBERATOIRE DE 25 % — `CIRC-24605`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23100`
+- NOTE-CIRCULAIRE N° 794/DEF/CMa/4 relative à la recette par les ports des matériels ressortissant de la gestion B — `CIRC-11148`
+- NOTE-CIRCULAIRE N° 795/DEF/CMa/4 relative aux matériels de gestion B — `CIRC-10683`
+- INSTRUCTION N° 34300/DEF/DCMAT/RPA/2 fixant la procédure d'approvisionnement en pièces de rechange des armées étrangères — `CIRC-18255`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-24646`
+- CIRCULAIRE du ministère de l'économie relative au régime de liberté des prix pour les prestations de nettoyage des locaux (conséquences sur les marchés publics concernant ces prestations) — `CIRC-19395`
+- INDICES DE CALCUL DES PENSIONS DE VEUVES OU D'ORPHELINS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-22949`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-22439`
+- COMPTABILITE AUXILIAIRE DES DEPENSES DE L'ETAT. CORRECTIONS DES BORDEREAUX SOMMAIRES DES DEPENSES — `CIRC-23105`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1979. - 4EME SERIE — `CIRC-24879`
+- COMPTABILISATION DES CREANCES DE L'ETAT RELATIVES AUX PRETS ET AVANCES — `CIRC-25269`
+- INSTRUCTION NA?A 86/DEF/INT/AG/DT/T/CR relative ? l'ex??cution des transports de personnels et de mat??riels par voie maritime (dispositions administratives propres ? l'arm??e de terre) — `CIRC-5937`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1979. - 5EME SERIE — `CIRC-25142`
+- CIRCULAIRE N° B/CCFL/122 du ministère du budget relative à l'établissement des listes de dépenses de fonctionnement déconcentrées — `CIRC-11984`
+- EMISSIONS OBLIGATAIRES. - REGLEMENT DU PRODUIT NET DES SOUSCRIPTIONS — `CIRC-22015`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX - - THEMES DE VERIFICATION — `CIRC-23662`
+- INSTRUCTION NA?A 11805/DEF/DAJ/AA/1 relative aux prestations accessoires dues par les titulaires de logements de repr??sentation conc??d??s ? de hautes autorit??s militaires ??num??r??es ? l'arr??t?? du 11 mai 1965 (A) — `CIRC-5701`
+- RECOUVREMENT DES IMPOTS DIRECTS. - RECLAMATIONS — `CIRC-24830`
+- INSTRUCTION N° 3723/DEF/EMAT/EMPL N° 1137/DEF/EMAT/MO/ORG portant attributions du général commandant et directeur des transmissions de corps d'armée et de région militaire — `CIRC-20127`
+- COMPTABILITE DE L'ETAT — `CIRC-23199`
+- VERSEMENT DE LA MAJORATION DE TRAITEMENT ACCORDEE AUX FONCTIONNAIRES EN SERVICE DANS LES D.O.M — `CIRC-25120`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER DECEMBRE 1979 — `CIRC-25456`
+- AUGMENTATION DU MONTANT DE LA RETRAITE DU COMBATTANT A COMPTER DU 1ER DECEMBRE 1979 — `CIRC-23519`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE, A COMPTER DU 1ER DECEMBRE 1979 — `CIRC-22695`
+- CIRCULAIRE N° 217457/DEF/DPC/GAP/3 relative à la carrière des inspecteurs des services et inspecteurs d'études des transmissions des armées — `CIRC-8779`
+- CIRCULAIRE N° 32909/DEF/SGA relative aux facilités d'horaires accordées aux femmes enceintes — `CIRC-10633`
+- NEGOCIATION DE TITRES D'EMPRUNTS D'ETAT ET P.T.T. A ORDRE — `CIRC-23301`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-25000`
+- PAIEMENT DES PENSIONS PAR VIREMENT SUR DES LIVRETS DE LA CAISSE NATIONALE D'EPARGNE — `CIRC-24036`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 6EME SERIE — `CIRC-22584`
+- Circulaire n° 4681 DPP/SEI du 28/12/79 relative à l'information du public (installations classées pour la protection de l'environnement) — `CIRC-28412`
+- MARCHES DE L'ETAT ET DE SES ETABLISSEMENTS PUBLICS AUTRES QUE CEUX AYANT LE CARACTERE INDUSTRIEL ET COMMERCIAL — `CIRC-21870`
+- VALIDITE DES CARTES DU COMBATTANT — `CIRC-22262`
+- INSTRUCTION NA?A 2047/DEF/DPC/GAP/2 relative aux positions d'absence des personnels civils ext??rieurs du minist?sre de la d??fense — `CIRC-4945`
+- ORGANISATION DE LA TRESORERIE GENERALE DE L'ASSISTANCE PUBLIQUE — `CIRC-24175`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1979. - 5EME SERIE — `CIRC-24710`
+
+## 1980
+
+- PAIEMENT, PAR VIREMENT A DES COMPTES JOINTS, DES PENSIONS INSCRITES AU GRAND LIVRE DE LA DETTE PUBLIQUE ET DES EMOLUMENTS ASSIMILES — `CIRC-21975`
+- Circulaire relative au rattachement des agents des collectivités locales aux caisses d'allocations familiales — `CIRC-2633`
+- APPLICATION DE LA CONVENTION FISCALE ENTRE LA FRANCE ET LE CAMEROUN — `CIRC-22234`
+- CIRCULAIRE N° 30012 relative à certains aspects particuliers des conditions de travail du personnel féminin — `CIRC-14542`
+- INSTRUCTION N° 48/DEF/EMAT/EMPL portant attributions du général commandant le train de corps d'armée et de région militaire — `CIRC-8764`
+- COTISATIONS DE SECURITE SOCIALE DUES AU TITRE DES PERSONNELS TITULAIRES DE L'ETAT — `CIRC-25110`
+- INSTRUCTION NA?A 80-5/B/1/R relative aux cotisations de s??curit?? sociale dues au titre des personnels titulaires de l'Etat — `CIRC-5116`
+- INSTRUCTION N° 80-5/B/1/R relative aux cotisations de sécurité sociale dues au titre des personnels titulaires de l'Etat — `CIRC-43541`
+- entreprises publiques : rémunération des dirigeants. Détachement des fonctionnaires — `CIRC-3312`
+- FRAIS D'ASSIETTE ET DE PERCEPTION AFFERENTS AUX RECOUVREMENTS OPERES PAR L'ADMINISTRATION DES DOUANES ET DROITS INDIRECTS AU TITRE DES TAXES PARAFISCALES ET DE DIVERS PRODUITS — `CIRC-25352`
+- OPERATIONS D'INVESTISSEMENT DE L'ETAT. - REMBOURSEMENT DE FONDS DE CONCOURS VERSES A TORT PAR UN TIERS OU UNE COLLECTIVITE LOCALE — `CIRC-24070`
+- INSTRUCTION NA?A 717/DEF/DCSSA/1/PO relative ? l'emploi d'officiers servant sous contrat dans le service de sant?? des arm??es — `CIRC-4416`
+- CIRCULAIRE N° 7/DEF/INT/AG/CT relative au remboursement des prestations accessoires. Logements de représentation et assimilés gérés par l'armée de terre — `CIRC-9435`
+- INSTRUCTION N° 20071/DEF/DAJ/FM/2 et N° 748/DEF/ASA/SDA/EDO relative à la protection particulière accordée aux enfants de certains militaires tués ou blessés accidentellement en temps de paix — `CIRC-13515`
+- PAIEMENT DIRECT DE LA PENSION ALIMENTAIRE — `CIRC-23668`
+- Instruction technique du 22/01/80 pour la mise en décharge des déchets industriels — `CIRC-28617`
+- SOCIETES DE COURSES DE CHEVAUX. PRELEVEMENTS SUR LES ENJEUX AU PARI-MUTUEL — `CIRC-22554`
+- CIRCULAIRE N° 57/DEF/EMAA/BOMIS/OM relative à la normalisation des feuilles de composition pour les examens et concours de l'armée de l'air — `CIRC-19108`
+- CIRCULAIRE NA?A 71/DEF/CMa 4 relative au mat??riel de bureau des unit??s ? la mer — `CIRC-4860`
+- COTISATIONS ACCIDENTS DU TRAVAIL — `CIRC-25501`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22570`
+- CONTROLE DES EMPLOIS — `CIRC-22366`
+- NOTE-CIRCULAIRE N° 30388/DEF/DPC/RGB/1 relative aux modalités de classement des secrétaires administratifs des services extérieurs du ministère de la défense — `CIRC-12141`
+- Circulaire n° 80-17 du 1er février 1980 concernant l'application, dans le domaine de l'urbanisme, de la loi n° 79-587 du 11 juillet 1979 relative à la motivation des actes administratifs et à l'amélioration des relations entre l'administration et le public — `CIRC-27145`
+- NOTE-CIRCULAIRE N° 27/EMM/MAT/ST relative au gonflage des ballons pour sondages aérologiques ou pour tirs — `CIRC-13887`
+- NORMALISATION DE LA PRESENTATION DES MESSAGES TELEX CONCERNANT LES OPERATIONS DE LA SUBDIVISION TERRITORIALE DU COMPTE ACOSS — `CIRC-23420`
+- CIRCULAIRE N° 30425/DEF/SGA relative aux facilités d'horaire en faveur des personnels handicapés — `CIRC-15168`
+- INSTRUCTION N° 56/CSM/RG relative à la compétence de la commission des marchés d'informatique : matériels à base d'informatique et destinés à l'amélioration du travail de bureau — `CIRC-16763`
+- CIRCULAIRE N° 10200/DEF/DAJ/AA/1 relative aux logements de représentation — `CIRC-10122`
+- CIRCULAIRE N° 74/DPMAA/BEG/CARDIAC relative aux modalités d'établissement de certains bulletins individuels de renseignements — `CIRC-7514`
+- BONS DU TRESOR SUR FORMULES ET BONS D'EPARGNE P.T.T. - PRELEVEMENT FISCAL LIBERATOIRE AUX TAUX DE 38% ET 42% A COMPTER DE LA DATE D'ENTREE EN VIGUEUR DE LA LOI DE FINANCES POUR 1980 (LE 23 JANVIER 1980). - RESTRICTION PUBLICITAIRE — `CIRC-24905`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE — `CIRC-24548`
+- Circulaire n° 80-22 du 08/02/80 relative à la réglementation de la récupération des huiles usagées — `CIRC-28297`
+- INSTRUCTION INTERARMÉES N° 30092/DEF/DAJ/MDE/41 relative à la police des eaux sur le domaine militaire — `CIRC-13663`
+- INSTRUCTION NA? 27/EMM/MAT/EP relative ? la conduite, entretien courant et conservation des chaudi?sres — `CIRC-5920`
+- PENSIONS CIVILES ET MILITAIRES DE RETRAITE. ATTRIBUTION D'UNE AIDE EXCEPTIONNELLE AUX BENEFICIAIRES DE L'ALLOCATION SUPPLEMENTAIRE DU FONDS NATIONAL DE SOLIDARITE, AINSI QU'AUX BENEFICIAIRES DE L'ALLOCATION VIAGERE AUX RAPATRIES AGES — `CIRC-23842`
+- Circulaire n° 10 du 11 février 1980 relative à l'information du public et à la sécurité des bénéficiaires d'autorisations d'urbanisme — `CIRC-27433`
+- Circulaire n° 80-64 du 11 février 1980 portant application aux communes de la loi relative à la motivation des actes administratifs — `CIRC-27205`
+- DROITS DE MUTATION PAR DECES EXIGIBLES SUR LES TITRES D'INDEMNISATION DES FRANCAIS RAPATRIES D'OUTRE-MER — `CIRC-23938`
+- OPERATIONS IMMOBILIERES. - TABLEAU GENERAL DES PROPRIETES DE L'ETAT — `CIRC-22537`
+- AUGMENTATION DU MONTANT DE LA RETRAITE DU COMBATTANT A COMPTER DU 1ER JANVIER 1980 — `CIRC-24178`
+- CIRCULAIRE N° 169/DEF/CMa/1 relative au régime fiscal applicable aux rémunérations versées au personnel des réserves — `CIRC-9954`
+- PENSIONS DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-24486`
+- RECOUVREMENT DE L'IMPOT DIRECT. - COOPERATION ENTRE LES SERVICES DE L'ASSIETTE ET LES SERVICES DE RECOUVREMENT — `CIRC-23457`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1980. - 1ERE SERIE — `CIRC-22567`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JANVIER 1980 — `CIRC-22876`
+- CIRCULAIRE A.C. N° 69/SBA/6 relative aux conditions techniques d'établissement des hélistations — `CIRC-11113`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JANVIER 1980 — `CIRC-22683`
+- CIRCULAIRE N° B/6/B/31 relative au versement destiné aux transports en commun — `CIRC-14733`
+- Modifications du Code des pensions de retraite des marins — `CIRC-27024`
+- CIRCULAIRE N° 7759/DEF portant création expérimentale de commissions pour l'information sur les conditions et l'organisation du travail (C.I.C.O.T.) — `CIRC-8339`
+- REGULARISATION DES CHEQUES IMPAYES EN MATIERE DE DROITS AU COMPTANT — `CIRC-24107`
+- INSTRUCTION N° 77/DEF/DPMM/FORM relative à l'organisation de la formation à l'école de manuvre et de navigation — `CIRC-19248`
+- CIRCULAIRE N° 35/EMM/MAT/EP relative aux corvettes type « Georges Leygues ». Limites d'emploi des turbines à gaz en service courant — `CIRC-6691`
+- CIRCULAIRE N° 67/EMM/MAT/ST relative à lemploi des tuyaux semi-rigides — `CIRC-11149`
+- INTERVENTION DE LA CAISSE NATIONALE DES MARCHES DE L'ETAT, DES COLLECTIVITES LOCALES ET DES ETABLISSEMENTS PUBLICS DANS LE FINANCEMENT DES COMMANDES PUBLIQUES — `CIRC-22156`
+- Organisation de l'activité des centres d'information et d'orientation (CIO) — `CIRC-752`
+- INSTRUCTION NA?A 80-46/B1/R relative aux cotisation de s??curit?? sociale dues au titre des personnels titulaires de l'Etat : rappels de r??mun??ration. Modalit??s pratiques d'enregistrement des donn??es annexes — `CIRC-4753`
+- INSTRUCTION N° 881/DEF/DCSSA/2/AS - N° 900/DPMAA/4/INST sur l'aptitude médicale aux emplois de spécialistes « contrôle et surveillance des activités aériennes » — `CIRC-18795`
+- Circulaire DO/SFR/C 80 n° 80-48 du 02/03/80 relative à l'étiquetage et à la publicité des produits phytosanitaires (application du décret du 3 juillet 1979) — `CIRC-28271`
+- AMELIORATION DE L'ACTION SOCIALE DANS LES ADMINISTRATIONS. ALLOCATION POUR LA GARDE DES JEUNES ENFANTS — `CIRC-24695`
+- ATTRIBUTION ET PAIEMENT DES PENSIONS CONCEDEES EN APPLICATION DU DECRET NO 78.1025 DU 11 OCTOBRE 1978 AU PROFIT DES FONCTIONNAIRES ET MAGISTRATS, ANCIENS DEPORTES OU INTERNES — `CIRC-24284`
+- RETENUES SUR PENSIONS POUR CREANCES ALIMENTAIRES. REGLES COMPTABLES — `CIRC-25460`
+- CIRCULAIRE N° 30747/DEF/SGA relative aux absences involontaires entraînées par des cas fortuits ou de force majeure — `CIRC-20872`
+- DROITS DE MUTATION REGLES PAR LA REMISE DE TITRES D'EMPRUNT D'ETAT. RESTITUTION DES EXCEDENTS DE VERSEMENT — `CIRC-23977`
+- CIRCULAIRE NA? 46/EMM/MAT/EP relative aux corvettes type A\< Georges Leygues A\>. Fiches techniques d'avarie pour installations ? turbines ? gaz Olympus — `CIRC-3657`
+- LE MARCHE DE LOCATION EN CREDIT-BAIL — `CIRC-22718`
+- SUPPLEMENT FAMILIAL DE TRAITEMENT — `CIRC-23178`
+- CIRCULAIRE N° 65/EMM/LOG/TAR notifiant le Stanag 1062 (édition n o 5) relatif aux procédures concernant l'aide accordée et les approvisionnements fournis aux marines de l'OTAN en visite — `CIRC-16783`
+- INSTRUCTION INTERMINISTÉRIELLE N° 80-99 concernant l'acquisition et la détention d'armes et de munitions par les personnels militaires n'appartenant pas à l'armée active — `CIRC-14134`
+- INSTRUCTION GÉNÉRALE N° 10403/DEF/DAJ/AA/2 relative à l'application de l'article 418-1 du code pénal pour les besoins du ministère de la défense — `CIRC-8100`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER MARS 1980 — `CIRC-24589`
+- AUGMENTATION DES RETRAITES DU COMBATTANT A COMPTER DES 1ER JANVIER ET 1ER MARS 1980 — `CIRC-24651`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER MARS 1980 — `CIRC-24181`
+- INSTRUCTION N° 50/EMM/PL/MTA relative à la documentation à fournir aux bâtiments prenant armement ou réarmement — `CIRC-16720`
+- REGLEMENT DES INDEMNITES D'ABATTAGE ET DE DESINFECTION POUR LA PROPHYLAXIE DE LA TUBERCULOSE ET DE LA BRUCELLOSE BOVINES — `CIRC-24280`
+- COMPTE SPECIAL DU TRESOR "OPERATIONS DE RECONSTRUCTION EFFECTUEES POUR LE COMPTE DE LA C.A.R.E.C." — `CIRC-24866`
+- CIRCULAIRE N° 56/EMM/MAT/EP relative aux corvettes type « Georges Leygues ». Comptabilité des heures de fonctionnement des générateurs de gaz Olympus — `CIRC-11621`
+- CIRCULAIRE N° 30873/DEF/DPC/RGB/1 relative à la durée de séjour des fonctionnaires affectés dans les départements d'outre-mer — `CIRC-11982`
+- PAIEMENT A VUE DES CHEQUES TIRES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER — `CIRC-22503`
+- SOCIETES DE COURSES DE CHEVAUX. PRELEVEMENT SUR LES ENJEUX AU PARI-MUTUEL — `CIRC-24355`
+- CONCESSION ET PAIEMENT DES PENSIONS ALLOUEES AU TITRE DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE OU DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AUX ORPHELINS DE NATIONALITE ETRANGERE — `CIRC-23463`
+- CONTROLE DE LA DISPONIBILITE DES CREDITS — `CIRC-22939`
+- ENVOI DE CORRESPONDANCES ET DE PIECES JUSTIFICATIVES A CERTAINS SERVICES DU BUREAU C1 INSTALLES AU 71, BOULEVARD PEREIRE — `CIRC-25529`
+- FRAIS DE CHANGEMENT DE RESIDENCE — `CIRC-23733`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1980. - 2EME SERIE — `CIRC-23910`
+- GARANTIE DE RESSOURCES AUX TRAVAILLEURS HANDICAPES — `CIRC-21878`
+- INSTRUCTION N° 1181/DEF/EMAT/INS/IS relative à la progression professionnelle des sous-officiers contrôleurs de la sécurité aérienne en service dans l'aviation légère de l'armée de terre — `CIRC-7423`
+- CONSEILS DE PRUD'HOMMES — `CIRC-23429`
+- RECOUVREMENT DES CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE — `CIRC-22909`
+- REGLEMENT DEFINITIF DES MARCHES DE L'ETAT — `CIRC-23446`
+- INSTRUCTION N° 80-77/A/M du ministre du budget relative aux frais d'encaissement des chèques tirés sur une banque étrangère. Imputation comptable des frais d'encaissement de chèques tirés sur une banque étrangère pour le règlement des droits au comptant et des droits constatés de l'Etat, des collectivités locales et des établissements publics locaux — `CIRC-9944`
+- Circulaire n°80-51 du 15 avril 1980 relative à la responsabilité des délégués régionaux à l'architecture et à l'environnement en matière de protection de sites, abords et paysages — `CIRC-27097`
+- FONDS NATIONAL D'AIDE AU LOGEMENT — `CIRC-24610`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1980 — `CIRC-24876`
+- MARCHES PUBLICS DE TRAVAUX. THEORIE DE L'IMPREVISION — `CIRC-24333`
+- PARTICIPATION DES COMPTABLES DES DEPARTEMENTS D'OUTRE-MER AUX OPERATIONS D'EPARGNE LOGEMENT — `CIRC-23175`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER AVRIL 1980 — `CIRC-24446`
+- SERVICE FINANCIER DES EMPRUNTS. - EMPRUNTS DONT LA CENTRALISATION EST ASSUREE PAR LA PAIERIE GENERALE DU TRESOR — `CIRC-22350`
+- INSTRUCTION N° 3793/DEF/DCE/2/EQP/T/70/22 sur le dégazage, le nettoyage des capacités d'hydrocarbures liquides et l'exécution de travaux dans les zones dangereuses — `CIRC-6947`
+- PROGRAMME COMPLEMENTAIRE D'ELECTRIFICATION RURALE 1980. PAIEMENT DES PARTICIPATIONS DU FONDS D'AMORTISSEMENT DES CHARGES D'ELECTRIFICATION — `CIRC-24689`
+- CIRCULAIRE N° 10 du ministre du travail relative à l'application de l'arrêté du 11 juillet 1977 fixant la liste des travaux nécessitant une surveillance médicale spéciale — `CIRC-21581`
+- ATTRIBUTION ET REVISION DE LA MAJORATION DE PENSION PREVUE EN FAVEUR DES RETRAITES CIVILS ET MILITAIRES OU DE LEURS AYANTS CAUSE QUI ONT ELEVE AU MOINS TROIS ENFANTS — `CIRC-24927`
+- AUGMENTATION DES RETRAITES DU COMBATTANT A COMPTER DU 1ER AVRIL 1980 — `CIRC-24986`
+- INSTRUCTION NA?A 1642/DEF/EMAT/INS/FG/66 , relative au d??sobusage des champs de tir — `CIRC-5798`
+- BONS DU TRESOR SUR FORMULES A INTERET PROGRESSIF ET BONS D'EPARGNE P.T.T — `CIRC-23227`
+- INSTRUCTIONS CONCERNANT L'EXECUTION DES DEPENSES DE L'ETAT — `CIRC-24281`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22756`
+- PAIEMENT DE LA PRESTATION "CAPITAL-DECES" AUX AYANTS DROIT DE FONCTIONNAIRES DE L'ETAT — `CIRC-23507`
+- Circulaire du 7 mai 1980 relative à l'application du décret n° 80-331 du 7 mai 1980 portant règlement général des industries extractives — `CIRC-28679`
+- CIRCULAIRE N° 112/EMM/LOG/TAR relative au Stanag n o 1200 : manuel sur les dispositions relatives aux approvisionnements dans les marines de l'OTAN ALP-1 (C) \[mer\] — `CIRC-21546`
+- Circulaire n° 80-65 du 9 mai 1980 relative à la sécurité des bateaux à passagers non soumis à la réglementation maritime circulant et stationnant sur les eaux intérieures — `CIRC-26742`
+- IMPOSITION FORFAITAIRE ANNUELLE SUR LES PYLONES SUPPORTANT DES LIGNES ELECTRIQUES A TRES HAUTE TENSION — `CIRC-23345`
+- Circulaire n° 80-66 du 20 mai 1980 relative à la déconcentration du contentieux de l'urbanisme — `CIRC-27210`
+- RELEVEMENT A COMPTER DU 1ER JANVIER 1980 DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITE DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-25470`
+- RAPATRIEMENT DES FONCTIONNAIRES ADMIS A LA RETRAITE DANS UN D.O.M. OU VICE-VERSA — `CIRC-23295`
+- CIRCULAIRE N° 493/DEF/CMa 4 relative à l'approvisionnement à l'étranger du matériel de la compétence des approvisionnements de la flotte — `CIRC-6880`
+- circulaire encore en vigueur pour les caprins — `CIRC-11407`
+- RECOUVREMENT DES CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE — `CIRC-22117`
+- SERVICE FINANCIER. - CAISSE NATIONALE DE L'ENERGIE (EMPRUNTS EMIS OU GERES). - INTERVENTION DE LA TRESORERIE GENERALE DU MAINE-ET-LOIRE — `CIRC-25181`
+- Circulaire n° 80-79 du 12 juin 1980 relative à l'amélioration de la qualité des lotissements et à l'intervention des "hommes de l'art" — `CIRC-27067`
+- INSTRUCTION N° 20739/DEF/DAJ/FM/2  N° 19106/DEF/DCSN/R relative à la validation des services militaires accomplis dans les armées alliées au cours de la guerre 1939-1945 par les étrangers, antérieurement à l'acquisition de la nationalité française — `CIRC-18362`
+- CIRCULAIRE N° 945/DEF/SGA relative à l'accueil et à l'insertion professionnelle des jeunes — `CIRC-17773`
+- Circulaire n° 80-78 du 19 juin 1980 relative à l'occupation du domaine public routier national (réglementation) — `CIRC-27117`
+- relative à l’occupation du domaine public routier national (réglementation) — `CIRC-26808`
+- INSTRUCTION relative aux mesures provisoires d'interdiction de survol prises par les préfets les préfets maritimes ou les délégués du gouvernement — `CIRC-19514`
+- DOTATION GLOBALE DE FONCTIONNEMENT — `CIRC-24760`
+- Circulaire relative aux personnelset matériels à mettre à la disposition des centres de vacances patronnés par le service social de la direction de la gendarmerie et de la justice militaire — `CIRC-27654`
+- Circulaire du 26/06/1980 n° 80.1.01.329.0.0 relative aux cuves de refroidisseurs de lait en vrac — `CIRC-1509`
+- Circulaire du 26/06/80 relative à la collecte, I'élimination et la valorisation des déchets industriels — `CIRC-28230`
+- CONDITIONS D'ATTRIBUTION DE L'ALLOCATION POUR PERTE D'EMPLOI — `CIRC-22610`
+- CONSEILS DE PRUD'HOMMES — `CIRC-24041`
+- INSTRUCTION GÉNÉRALE N° 235/DEF/DAJ/CX relative au contentieux — `CIRC-9641`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1980. - 1ERE SERIE — `CIRC-24969`
+- OBLIGATIONS DES CONJOINTS EN MATIERE D'IMPOTS DIRECTS ET RECLAMATIONS DES TIERS SOLIDAIRES EN MATIERE D'IMPOTS DIRECTS — `CIRC-22484`
+- COMPTABILITE SPECIALE DES INVESTISSEMENTS DE L'ETAT — `CIRC-22672`
+- AUGMENTATION DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AVEC EFFET DU 1ER JUILLET 1980 — `CIRC-23947`
+- Circulaire du 10 juillet 1980 relative aux modalités de financement d'aires de stationnement pour les gens du voyage — `CIRC-27537`
+- Circulaire du 11 juillet 1980 relative au financement des travaux de suppression d'insalubrité — `CIRC-9870`
+- Circulaire n° 80-263 du 11 juillet 1980 relative aux cimetières militaires et monuments commémoratifs (protection de leurs abords par le biais de la réglementation de l'urbanisme) — `CIRC-27142`
+- INSTRUCTION N° 1168/DEF/EMA/OL/2 relative au rôle et aux prérogatives du commandant militaire de l'école militaire — `CIRC-11555`
+- MODIFICATION DE LA NOMENCLATURE BUDGETAIRE ET COMPTABLE DES ETABLISSEMENTS PUBLICS NATIONAUX POUR ASSURER LE SUIVI DES CONSOMMATIONS D'ENERGIE — `CIRC-23617`
+- AUGMENTATION DES RETRAITES DU COMBATTANT A COMPTER DU 1ER JUILLET 1980 — `CIRC-22804`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUILLET 1980 — `CIRC-24093`
+- Circulaire du 18/07/80 relative à la modification de la nomenclature des installations classées — `CIRC-28492`
+- INSTRUCTION N° 23300/DEF/DCMAT/SDT/MBT/AEB/O relative à la réparation sur le plan régional des matériels auto-chars et des engins du génie — `CIRC-18319`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/A/108 et N° FP/1384relative à la protection sociale des agents non titulaires de l'Etat — `CIRC-15050`
+- CIRCULAIRE NA?A 485/DPMAA/BEG/CARDIAC relative ? l'exercice du droit d'acc?ss aux fichiers informatiques mis en A?uvre par le centre automatis?? de recueil et de diffusion des informations administratives centralis??es 03.117 — `CIRC-5261`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES. PENALITES PRONONCEES POUR INFRACTIONS EN MATIERE DE CONTRIBUTIONS INDIRECTES — `CIRC-24893`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 3EME SERIE — `CIRC-24807`
+- Vente de navires armés au commerce de plus de 200 tonneaux de jauge brute — `CIRC-27032`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24728`
+- FRAIS DE DEPLACEMENT — `CIRC-24458`
+- ACCORD EN FIN DE GESTION, ENTRE LES OPERATIONS DES ORDONNATEURS ET CELLES DES COMPTABLES — `CIRC-24902`
+- MODIFICATIONS DE LA BALANCE D'ENTREE DES COMPTES DES COMMUNES ET DES COMMUNAUTES URBAINES APPLIQUANT L'INSTRUCTION M12 — `CIRC-24504`
+- CIRCULAIRE N° 1243/DEF/DPC/GAP/0 relative à la carrière des ingénieurs techniciens d'études et de fabrications (ITEF) — `CIRC-18084`
+- CIRCULAIRE N° CD/2419/L/C/218 du ministre du budget relative à l'intervention de la caisse nationale des marchés de l'État, des collectivités locales et des établissements publics dans le financement des commandes publiques — `CIRC-14273`
+- Circulaire n° 02992 du 4 août 1980 relative à la récupération de l'argent contenu dans les films utilisés en radiologie médicale — `CIRC-18308`
+- RECOUVREMENT DE L'IMPOT DIRECT. - REMUNERATIONS ET DISTRIBUTIONS OCCULTES — `CIRC-25327`
+- MARCHES PUBLICS DE FUEL-OIL DOMESTIQUE — `CIRC-23350`
+- RECOUVREMENT DES REMUNERATIONS INDUMENT PERCUES — `CIRC-21891`
+- CIRCULAIRE INTERMINISTÉRIELLE N° P/23 et N° FP/1387relative à l'application de la procédure de suspension du droit à pension prévue à l'article L. 59 du code des pensions civiles et militaires de retraite — `CIRC-7543`
+- SERVICE DU PORTEFEUILLE. - SERVICE FINANCIER DES EMPRUNTS GERES PAR LA CAISSE NATIONALE DE CREDIT AGRICOLE (C.N.C.A) — `CIRC-23430`
+- CIRCULAIRE N° 20843/DNA/2/A relative à la réalisation du balisage des obstacles à la navigation aérienne — `CIRC-10506`
+- Circulaire 20843 DNA du 18 août 1980 relative à la réalisation du balisage des obstacles à la navigation aérienne — `CIRC-27859`
+- CIRCULAIRE N° 4143/DEF/CMa/1 relative à la protection sociale des militaires en service ou en mission à l'étranger — `CIRC-14398`
+- CIRCULAIRE N° 4143/DEF/CMa/1 relative à la protection sociale des militaires en service ou en mission à l'étranger — `CIRC-43524`
+- CIRCULAIRE N° 4143/DEF/CMa/1 relative à la protection sociale des militaires en service ou en mission à l'étranger — `CIRC-43544`
+- BONS DU TRESOR ET BONS D'EPARGNE P.T.T. - TALONS DE DOMICILIATION — `CIRC-25317`
+- PRIMES DE DEVELOPPEMENT REGIONAL — `CIRC-22274`
+- REVISION DES PENSIONS DE REVERSION PARTAGEES ENTRE PLUSIEURS AYANTS CAUSE — `CIRC-25520`
+- CIRCULAIRE N° 210760/DEF/DPC/GAP/3 relative à l'indemnité forfaitaire pour travaux supplémentaires allouée à certains fonctionnaires de l'ordre administratif des services extérieurs du ministère de la défense (délégation générale pour l'armement non comprise) — `CIRC-9032`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 21058/DEF/FM/2 (défense), 127 (budget), N° 1038/BC/TL (anciens combattants) et N° FP/1390 (Premier ministre) relative à l'incidence sur la carrière et la retraite, de la levée des forclusions prévues par le décret n° 75-725 du 6 août 1975 (BOC, p. 4143) — `CIRC-16558`
+- CIRCULAIRE N° FP/1391 du secrétaire d'État auprès du Premier ministre, relative à l'avancement accéléré des fonctionnaires détachés — `CIRC-21428`
+- INSTRUCTION du directeur général des impôts relative à l'imposition des rémunérations allouées aux salariés inventeurs. Commentaire de l'article premier de la loi n° 78-742 du 13 juillet 1978 (A)relative aux brevets d'invention — `CIRC-11896`
+- Circulaire n° 80-122 du 2 septembre 1980 relative aux modalités pratiques du droit d'accès aux informations nominatives prévues par la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés — `CIRC-27261`
+- CIRCULAIRE N° B/2B/131 du ministre du budget concernant l'application du coefficient de majoration aux rémunérations des fonctionnaires et magistrats en service dans les territoires d'outre-mer — `CIRC-19739`
+- CIRCULAIRE NA? 266/EMM/MAT/ST portant agr??ment du v??tement compensable A\< Viking A\> pour plongeurs-d??mineurs — `CIRC-3412`
+- NOTE-CIRCULAIRE N° 0-2-0201/SCM relative aux dispositions particulières applicables aux marchés industriels de la direction technique des constructions navales — `CIRC-7565`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 4EME SERIE — `CIRC-22192`
+- INSTRUCTION NA?A 5348/DEF/ASA/SDA/EDO relative ? la situation juridique des ??tablissements sociaux des d??partements et territoires d'outre-mer du minist?sre de la d??fense rattach??s ? l'IGeSA — `CIRC-3699`
+- INSTRUCTION N° 5348/DEF/ASA/SDA/EDO relative à la situation juridique des établissements sociaux des départements et territoires d'outre-mer du ministère de la défense rattachés à l'IGeSA — `CIRC-43514`
+- Circulaire n° 80-127 du 15 septembre 1980 relative aux responsabilités des délégués régionaux à l'architecture et à l'environnement en matière de protection de la nature et de l'environnement — `CIRC-27126`
+- CIRCULAIRE N° 37978/DEF/SGA relative à la restructuration des tâches dans les établissements du ministère de la défense — `CIRC-11624`
+- Instruction du 16 septembre 1980 prise en application de l'arrêté du 27 novembre 1975 relatif aux parachutes de sauvetage utilisés à bord des aéronefs — `CIRC-28122`
+- MESURES D'AIDE A CERTAINES CATEGORIES D'AGRICULTEURS EN DIFFICULTE — `CIRC-22990`
+- NOTE-CIRCULAIRE N° 329/EMM/PL/EG relative à la fourniture d'eau distillée ou épurée aux bâtiments dans les ports militaires de la métropole. Transfert de compétence financière de la direction centrale du commissariat de la marine à la direction technique des constructions navales — `CIRC-5849`
+- NOTE-CIRCULAIRE N° 155/EMM/PL/MTA relative à l'harmonisation et à la simplification des formulaires administratifs utilisés par la marine dans ses relations avec le public — `CIRC-19448`
+- circulaire du ministre de l'économie relative au prix d'appel — `CIRC-1339`
+- relative au prix d'appel — `CIRC-1978`
+- RECOUVREMENT DES COTISATIONS SOCIALES AGRICOLES — `CIRC-24198`
+- Situation des marins accédant à la propriété de navires de pêche par l'intermédiaire des coopératives maritimes: — `CIRC-27037`
+- CIRCULAIRE N° 39508/DEF/SGA visant à encourager la mobilité fonctionnelle des fonctionnaires et des agents civils du ministère de la défense — `CIRC-10630`
+- INSTRUCTION relative au réemploi de mécanismes d'armes de guerre à répétition manuelle pour la fabrication d'armes de chasse — `CIRC-8771`
+- Le livret d'apprentissage, document de liaison entre l'entreprise et le CFA — `CIRC-754`
+- JUSTIFICATION DES ACHATS ET DES COMMANDES DE FAIBLE MONTANT — `CIRC-23986`
+- INSTRUCTION N° 145/EMM/OPS/ACT relative aux opérations de transfert par hélicoptères de l'aéronautique navale sur des navires civils — `CIRC-21019`
+- CIRCULAIRE N° 32381/DEF/DPC/RGB/1 relative à l'indication des voies de recours contentieux en cas de rejet de recours administratif — `CIRC-10955`
+- CIRCULAIRE N° 3876/DEF/DCSSA/2/TEC/2 sur la mise à jour des vaccinations avant départs outre-mer — `CIRC-20335`
+- CIRCULAIRE prise pour l'application du cahier des clauses administratives g??n??rales applicables aux march??s publics industriels — `CIRC-4016`
+- CIRCULAIRE relative à l'approbation du cahier des clauses administratives générales applicables aux marchés publics industriels — `CIRC-17637`
+- AUGMENTATION AU 1ER OCTOBRE 1980 : - DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE. - DES RETRAITES DU COMBATTANT — `CIRC-22032`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER OCTOBRE 1980. ATTRIBUTION D'UNE MAJORATION EXCEPTIONNELLE DE 150 F AUX BENEFICIAIRES DE L'ALLOCATION SUPPLEMENTAIRE DU FONDS NATIONAL DE SOLIDARITE — `CIRC-21990`
+- CIRCULAIRE N° 1459/SG du Premier ministre relative à l'insertion des Français musulmans dans la communauté nationale — `CIRC-16209`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 2EME SERIE — `CIRC-22670`
+- ALLOCATION POUR PERTE D'EMPLOI — `CIRC-22778`
+- CIRCULAIRE NA?A 416/DEF/CMa/2 relative ? la d??livrance par les unit??s d'une collation aux donneurs de sang — `CIRC-3802`
+- CIRCULAIRE N° 1708/DEF/SGA sur le travail en horaires décalés (travail posté) — `CIRC-7379`
+- CIRCULAIRE N° 157/EMM/MAT/EP relative à la conduite et l'entretien des installations hydrauliques des bâtiments de surface — `CIRC-9127`
+- CIRCULAIRE N° FP/1394 du secrétariat d'État auprès du Premier ministre relative aux positions des fonctionnaires — `CIRC-17325`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25516`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 5EME SERIE — `CIRC-24849`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à la définition de la notion de résidence habituelle — `CIRC-12656`
+- Définition de la notion de résidence habituelle — `CIRC-2292`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. THEMES DE VERIFICATIONS — `CIRC-24984`
+- CIRCULAIRE N° 4519/DEF/CMa/1 relative au précompte des cotisations de sécurité sociale sur la solde de réserve des officiers généraux de la deuxième section — `CIRC-43543`
+- CIRCULAIRE N° 1818/DEF/SGA portant création d'une cellule d'études et de documentation sur les conditions de travail (CEDOCT) — `CIRC-15650`
+- PAIEMENT DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24729`
+- INSTRUCTION N° 31177/DEF/DAJ/MDE/HAB relative à l'acquisition de logements en substitution d'une opération de construction programmée — `CIRC-12942`
+- COTISATIONS DE SECURITE SOCIALE. REMISE DES MAJORATIONS DE RETARD — `CIRC-23705`
+- NOTE-CIRCULAIRE NÂ°Â 4129/DEF/DPMM/2/A relative Ã la mise en rÃ©forme dÃ©finitive des militaires engagÃ©s — `CIRC-26110`
+- INSTRUCTION INTERMINISTÉRIELLE N° 28000/DEF/GEND/OE/EMP/SERV N° 4390/PG/2 N° 508/EMM/PL/ORG sur l'organisation et le service des brigades et postes de gendarmerie maritime détachés dans les services des affaires maritimes — `CIRC-8924`
+- CIRCULAIRE N° 2217/DEF/DCSSA/2/ENS N° 3674/DEF/EMAT/INS/ERO/21 relative à la subordination des écoles nationales et du centre d'instruction du service de santé relevant de l'état-major de l'armée de terre et de la direction centrale du service de santé des armées — `CIRC-17863`
+- CIRCULAIRE N° 7018/DEF/PMAT/EG/B relative à l'effacement des punitions dans les dossiers des personnels — `CIRC-19539`
+- CIRCULAIRE N° 937/DEF/CMa 4 relative aux modalités de gestion de certains matériels de la compétence des approvisionnements de la flotte — `CIRC-17233`
+- HARMONISATION DES RESEAUX COMPTABLES CIVIL ET MILITAIRE EN ALLEMAGNE — `CIRC-21946`
+- MAJORATION A COMPTER DU 1ER JUILLET 1980 DU POURCENTAGE DE CALCUL DE CERTAINES ALLOCATIONS VIAGERES ANNUELLES — `CIRC-23570`
+- MISE A JOUR DES INSTRUCTIONS M31 ET M32 SUR LA COMPTABILITE DES OFFICES PUBLICS D'HABITATIONS A LOYER MODERE ET DES OFFICES PUBLICS D'AMENAGEMENT ET DE CONSTRUCTION — `CIRC-25012`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 6EME SERIE — `CIRC-23186`
+- REMBOURSEMENT DE FRAIS DE DEPLACEMENT — `CIRC-24844`
+- CIRCULAIRE N° 1895/DEF/DPC/CAB précisant l'application des dispositions relatives à l'obtention du certificat technique n o 2 (formation professionnelle des contrôleurs et perfectionnement des agents) — `CIRC-16388`
+- CIRCULAIRE N° 32910 relative aux facilités accordées aux ouvriers candidats au titre de « Meilleur ouvrier de France » et aux lauréats de ce concours — `CIRC-14879`
+- ETABLISSEMENTS PUBLICS NATIONAUX A CARACTERE ADMINISTRATIF. - TAXE SUR LA VALEUR AJOUTEE — `CIRC-24865`
+- TRANSFORMATIONS ET OPERATIONS DE GESTION SUSCEPTIBLES D'AFFECTER LES TITRES D'INDEMNISATION DES FRANCAIS RAPATRIES D'OUTRE-MER — `CIRC-22364`
+- circulaire porcins — `CIRC-9892`
+- INSTRUCTION INTERARMÉES N° 31386/DEF/DAJ/MDE/41 sur la participation du ministère de la défense à la politique de protection de la nature — `CIRC-18557`
+- INSTRUCTION N° 4699/DEF/DCSSA/2/TEC/1 relative à la surveillance médicale des personnels exposés au rayonnement laser — `CIRC-11004`
+- COMPTABILITE DE L'ETAT — `CIRC-24386`
+- RETENUES A LA SOURCE SUR LES TRAITEMENTS PAYES A DES PERSONNES DOMICILIEES OU ETABLIES HORS DE FRANCE — `CIRC-23778`
+- CIRCULAIRE N° 287/EMM/LOG/TAR relative aux économies de matières premières. Utilisation des pneumatiques rechapés — `CIRC-19847`
+- INSTRUCTION N° 80-010/DEF/JM/EO relative à l'admission dans la réserve des officiers de carrière retraités ou démissionnaires du service de la justice militaire — `CIRC-9800`
+- EXECUTION DES OPERATIONS FINANCIERES PUBLIQUES EN REPUBLIQUE DU VANUATU — `CIRC-23320`
+- REMUNERATIONS ACCESSOIRES DES FONCTIONNAIRES DES CORPS TECHNIQUES DE L'ETAT INTERVENANT POUR LE COMPTE DES COLLECTIVITES LOCALES, DE LEURS GROUPEMENTS ET DE DIVERS ORGANISMES — `CIRC-25425`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 7EME SERIE — `CIRC-22623`
+- COMPTABILITE DE L'ETAT. - MISE A JOUR DE L'INSTRUCTION NO 69-124 P-R DU 5 NOVEMBRE 1969 — `CIRC-22287`
+- COMPTABILITE DES OPERATIONS D'INVESTISSEMENT DE L'ETAT — `CIRC-22171`
+- CONTROLE DES EMPLOIS — `CIRC-22525`
+- MARCHES PUBLICS. INTERVENTION DE LA CAISSE NATIONALE DES MARCHES DE L'ETAT, DES COLLECTIVITES LOCALES ET DES ETABLISSEMENTS PUBLICS — `CIRC-22609`
+- CIRCULAIRE N° 8823/DEF/EMA/RE/13 relative à la réglementation concernant le séjour en France des stagiaires militaires étrangers — `CIRC-4632`
+- PRETS A LONG TERME D'AIDE AU LOGEMENT A.L.P.A.F — `CIRC-24193`
+- CIRCULAIRE N° 21400/DEF/DCCA/MAT/2 relative à l'habillement des officiers d'active de l'armée de l'air — `CIRC-18168`
+- INSTRUCTION TECHNIQUE N° 230/DEF/DCSSA/ETG relative au secret professionnel médical des médecins des armées — `CIRC-16259`
+- CIRCULAIRE N° 33209/DEF/DPC/RGB relative aux facilités d'horaire en faveur des femmes enceintes travaillant à mi-temps — `CIRC-17276`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1980. - 8EME SERIE — `CIRC-25135`
+
+## 1981
+
+- CIRCULAIRE N° 30022/DEF/DPC/RGB/2 relative à l'avancement des agents sur contrat régis par le décret n° 49-1378 du 3 octobre 1949 modifié (BOC, p. 3146) — `CIRC-16594`
+- INSTRUCTION DU PREMIER MINISTRE relative aux principes d'organisation régionale de l'action de l'Etat en mer — `CIRC-18296`
+- Circulaire n° 81-02 du 12 janvier 1981 relative à l'instruction des demandes de permis de construire visées par la loi n° 73-1193 du 27 décembre 1973 d'orientation du commerce et de l'artisanat — `CIRC-27545`
+- NOTE-CIRCULAIRE N° 21/DEF/CMa/4 relative aux ventilations systématiques des articles de matériel du ressort des approvisionnements de la flotte en excédent dans les stocks — `CIRC-15099`
+- MARCHES PUBLICS. - PRIX — `CIRC-24113`
+- PAIEMENT DIRECT DE LA PENSION ALIMENTAIRE — `CIRC-22386`
+- CIRCULAIRE N° 20060/DEF/DAJ/FM/1 relative à l'application de l'article 775-1 du code de procédure pénale à la perte du grade résultant des articles 369 et 370 du code de justice militaire — `CIRC-11380`
+- Circulaire relative à l'allocation postnatale — `CIRC-2636`
+- Circulaire n° 81-03 du 19 janvier 1981 relative à la déconcentration du contentieux relevant de la direction de l'urbanisme et des paysages — `CIRC-27275`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 1ERE SERIE — `CIRC-25403`
+- INSTRUCTION N° 102/DEF/DCSSA/ETG fixant les conditions d'application aux hôpitaux des armées et aux militaires hospitalisés en milieu civil, des dispositions légales et réglementaires relatives aux prélèvements de tissus et d'organes sur donneur vivant ou après décès — `CIRC-16064`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JANVIER 1981 — `CIRC-25119`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-23856`
+- Application du décret n o 79-791 du 13 septembre 1979 (N1) \[bonifications pour enfants\] — `CIRC-27013`
+- CIRCULAIRE N° 213/DEF/DCSSA/2/TEC/1 relative à la prévention des accidents transfusionnels dans les armées — `CIRC-8359`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-23508`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25464`
+- AUGMENTATION AU 1ER JANVIER 1981 : - DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE, - DES RETRAITES DU COMBATTANT — `CIRC-23261`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à l'adaptation des cahiers des clauses administratives générales (CCAG) aux dispositions intervenues en matière de délais de mandatement — `CIRC-21116`
+- LETTRE-CIRCULAIRE N° 370/DCSSA/4/HA relative à la prise en charge des frais de soins-production des extraits du registre des constatations — `CIRC-8374`
+- COMPTABILITE DES ETABLISSEMENTS PENITENTIAIRES — `CIRC-24828`
+- CIRCULAIRE N° 404/DEF/EMAA/3/INS relative aux officiers (ou sous-officiers) de liaison-instruction et aux stages à l'étranger — `CIRC-6427`
+- INSTRUCTION NÂ°Â 2404/DEF/DCCA/AG/3 relative Ã l'organisation et au fonctionnement du service de restauration et d'hÃ´tellerie des bases aÃ©riennes — `CIRC-26162`
+- COMPTABILITE DE L'ETAT — `CIRC-22652`
+- MESURES DE SIMPLIFICATION. - RECENSEMENT DES MARCHES CONCLUS AU NOM DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX — `CIRC-21987`
+- CONTROLE DES EMPLOIS — `CIRC-25211`
+- INSTRUCTION N° 10310/DEF/DGA/DPAG relative au recrutement d'ingénieurs de l'armement et d'ingénieurs des études et techniques d'armement de réserve parmi les spécialistes ayant satisfait aux obligations légales du service militaire actif — `CIRC-11158`
+- COMPTABILITE DE L'ETAT — `CIRC-23624`
+- INDEMNITE EXCEPTIONNELLE AU TITRE DU MAINTIEN DU REVENU DES EXPLOITANTS AGRICOLES (ASSISE SUR LE CHIFFRE D'AFFAIRES 1980) — `CIRC-21959`
+- Circulaire relative à l'application aux agents de l'Etat et aux personnels de coopération technique, scientifique et culturelle de diverses modifications intervenues en matière de sécurité sociale — `CIRC-2637`
+- RECETTES PERCUES PAR LES REGISSEURS DE PREFECTURE — `CIRC-25481`
+- RESTITUTIONS DE DROITS, TAXES OU PRODUITS INDUMENT PERCUS PAR L'ADMINISTRATION DES DOUANES — `CIRC-24345`
+- BONS DU TRESOR ET BONS D'EPARGNE P.T.T. - RENVOI DES FORMULES FAUTEES — `CIRC-21934`
+- CIRCULAIRE N° 263/DEF/DPMM/1/RA relative à l'admission des officiers de la marine dans la gendarmerie nationale — `CIRC-10532`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/A37N° FP/1403 relative au paiement de la rémunération d'activité jusqu'à la fin du mois civil au cours duquel un agent non titulaire de l'État est décédé — `CIRC-13591`
+- INSTRUCTION N° 873/DEF/DPMAA/4/INST relative à la formation des personnels chargés des carburants, ingrédients et produits spéciaux — `CIRC-12601`
+- INFRACTIONS A LA LEGISLATION RELATIVE A LA PUBLICITE, AUX ENSEIGNES ET PRE - ENSEIGNES — `CIRC-23848`
+- CERTIFICATS DE DEGREVEMENT — `CIRC-22034`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/A/53 relative aux congés de maternité et d'adoption des ouvrières de l'Etat et des établissements publics de l'Etat lors de l'arrivée au foyer d'un troisième enfant — `CIRC-16450`
+- CIRCULAIRE N° 25/EMM/MAT/EP relative aux corvettes type « Georges Leygues ». Turbines à gaz Olympus. Exploitation des bulletins de service — `CIRC-13223`
+- COOPERATION ENTRE LA DIRECTION GENERALE DE LA CONCURRENCE ET DE LA CONSOMMATION ET LA DIRECTION DE LA COMPTABILITE PUBLIQUE — `CIRC-21998`
+- EXERCICE DU CONTROLE FINANCIER LOCAL — `CIRC-25364`
+- INSTRUCTION INTERMINISTÉRIELLE N° 61/DN/MM - N° 69/EMM/OPS/PLANS sur les relations entre la marine nationale et la marine marchande pour la mise en uvre de la défense maritime du territoire — `CIRC-16618`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 2EME SERIE — `CIRC-24271`
+- CIRCULAIRE N° 355/DEF/DPC/RGB/2 relative aux mutations des ingénieurs techniciens d'études et de fabrications du ministère de la défense — `CIRC-14809`
+- INSTRUCTION N° 1300/DPMAA/3/CTGT/MDR relative au personnel du contingent incorporé dans l'armée de l'air — `CIRC-17114`
+- INSTRUCTION N° 4000/DEF/DCSSA/1/RA/2 relative au recrutement, à l'exercice des fonctions et à l'administration des ministres du culte attachés aux forces armées. Dispositions spécifiques aux aumôniers civils — `CIRC-16886`
+- TAXES PARAFISCALES DU SECTEUR TEXTILE ET DU SECTEUR DE L'HABILLEMENT — `CIRC-23353`
+- CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE. - RECOUVREMENT DE CREANCES PROPRES AU BUDGET ANNEXE DES POSTES ET TELECOMMUNICATIONS — `CIRC-22761`
+- Circulaire du 13 mars 1981 relative au camping, au stationnement des caravanes et à l'habitat léger de loisirs — `CIRC-27448`
+- INSTRUCTION N° 3021/DEF/DCSN/R relative à l'exploitation des déclarations de changement de résidence et aux procédures de transfert et de réintégration — `CIRC-7126`
+- SECURITE SOCIALE. - COTISATIONS DUES AU TITRE DES PERSONNELS TITULAIRES DE L'ETAT. - INSTITUTION DE L'ASSURANCE VEUVAGE. - TAUX DES COTISATIONS AU 1ER FEVRIER 1981 — `CIRC-23584`
+- INSTRUCTION N° 111/EMM/MAT/ST relative à la protection individuelle en ambiance NBC : appareil normal de protection ANP 51 M 53 et ses équipements associés — `CIRC-18760`
+- MISE A JOUR DE L'INSTRUCTION R 6-3 DU 10 JANVIER 1966 SUR LA COMPTABILITE DES ETABLISSEMENTS D'EDUCATION SURVEILLEE — `CIRC-23600`
+- POLITIQUE AGRICOLE DE LA COMMUNAUTE ECONOMIQUE EUROPEENNE, MONTANT SUPPLEMENTAIRE DE SAUVEGARDE INSTITUE SUR LES CHAMPIGNONS DE COUCHE EN CONSERVES. - DISPOSITIONS COMPTABLES — `CIRC-21982`
+- CIRCULAIRE N° 252/DEF/CMa/4 N° 1/350086/CN/AS relative à l'approvisionnement et au ravitaillement du matériel d'emploi courant intéressant les besoins des directions locales des constructions navales et du commissariat — `CIRC-14216`
+- CIRCULAIRE N° 20440/DEF/DAJ/FM/2 relative à la réforme des conditions de reclassement à l'échelle de solde n o IV de certains sous-officiers retraités — `CIRC-13863`
+- MAINTIEN DE LA REMUNERATION EN FAVEUR DES AGENTS NON TITULAIRES DE L'ETAT — `CIRC-24961`
+- CIRCULAIRE INTERMINISTÉRIELLE N° P/24N° FP/1407 concernant l'application du décret n° 80-792 du 2 octobre 1980 (A)tendant à accélérer le règlement des droits à pension de retraite de l'Etat — `CIRC-10193`
+- FONDS NATIONAL POUR LE DEVELOPPEMENT DU SPORT — `CIRC-22757`
+- CIRCULAIRE N° 1280/DEF/DCSSA/2/TEC N° 699/DEF/DCSSA/3/ER relative à l'utilisation de l'oxyde d'éthylène pour la stérilisation — `CIRC-10011`
+- INSTRUCTION N° 10285/DEF/DAJ/AA/2 relative aux rémunérations pour services rendus par les formations musicales des armées — `CIRC-18581`
+- INSTRUCTION N° 30579/DEF/DAJ/MDE/HAB relative à la superficie des logements militaires construits à pleins crédits budgétaires — `CIRC-6008`
+- NOTE-CIRCULAIRE N° 186/EMM/OPS/TRANS relative à la nouvelle méthode de désignation des émissions radioélectriques — `CIRC-21123`
+- TAXES PARAFISCALES DU SECTEUR TEXTILE ET DU SECTEUR DE L'HABILLEMENT — `CIRC-22146`
+- Circulaire relative à l'antenne sociale « Gendarmerie » auprès de la caisse nationale de sécurité sociale militaire — `CIRC-27668`
+- MOTIVATION DES ACTES ADMINISTRATIFS — `CIRC-24936`
+- PAIEMENT DIRECT DE LA PENSION ALIMENTAIRE — `CIRC-21938`
+- INSTRUCTION N° 1400/DEF/DCSSA/2/TEC relative aux registres de la visite médicale, des cas ambulatoires, des malades à l'infirmerie, des hospitalisés — `CIRC-20376`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 1ERE SERIE — `CIRC-25478`
+- AUGMENTATION AU 1ER AVRIL 1981 : - DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE, - DES RETRAITES DU COMBATTANT — `CIRC-24119`
+- REVENU FAMILIAL INSTITUE PAR LA LOI NO 80-545 DU 17 JUILLET 1980 — `CIRC-23601`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1981 — `CIRC-24117`
+- Admission dans l'enseignement public des élèves de l'enseignement privé hors contrat — `CIRC-761`
+- DOTATION GLOBALE DE FONCTIONNEMENT — `CIRC-23197`
+- VERSEMENT D'INTERETS DE RETARD. - AGENTS ET PENSIONNES DE L'ETAT. - DECOMPTES ERRONES DE REMUNERATIONS OU DE PENSIONS — `CIRC-23623`
+- CIRCULAIRE N° 9400/DEF/GEND/LOG/ADM relative à l'administration des officiers élèves et élèves officiers pendant leur scolarité à l'école des officiers de la gendarmerie nationale — `CIRC-14375`
+- COMPTABILITE DE L'ETAT — `CIRC-23243`
+- CIRCULAIRE NA?A 1543/DEF/DCSSA/2/TEC/1 relative au rapport mensuel d'activit?? des infirmeries de la gendarmerie — `CIRC-5071`
+- INSTRUCTION N° 81-66/A/7/PR du ministre du budget relative aux créances de l'Etat étrangères à l'impôt et au domaine  émission de titres d'annulation  Annulation de titres émis par les ordonnateurs secondaires et pris en charge par l'agent comptable des créances contentieuses du Trésor après évocation par l'agent judiciaire du Trésor ou opposition du redevable — `CIRC-6128`
+- CIRCULAIRE INTERMINIST??RIELLE relative ? la proc??dure simplifi??e de l??galisation des actes et documents administratifs destin??s ? ??tre produits ? l'??tranger — `CIRC-4675`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22896`
+- CIRCULAIRE N° 3116/DEF/DPMAA/2 relative à la mise en service d'un livret professionnel destiné au personnel militaire non officier — `CIRC-12682`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 3EME SERIE — `CIRC-23004`
+- BONS DU TRESOR ET BONS D'EPARGNE DES P.T.T. DOMICILIES — `CIRC-24736`
+- RELEVEMENT A COMPTER DU 1ER JANVIER 1981 DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-22049`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à l'application de l' arrêté du 26 septembre 1980 fixant les règles de détermination des distances d'isolement relatives aux installations pyrotechniques — `CIRC-21824`
+- CIRCULAIRE N° B/2/A/74 du ministre du budget, relative à l'application des dispositions de l'article 2 de la loi n° 80-1056 du 23 décembre 1980 relative au travail à temps partiel dans la fonction publique — `CIRC-12356`
+- CIRCULAIRE NA?A B/2-B/81 du ministre du budget pr??cisant les modalit??s d'application du d??cret n A? 81-174 du 23 f??vrier 1981 relatif ? la prescription quadriennale — `CIRC-5582`
+- CIRCULAIRE fixant la liste des armes laser et de leurs constituants spécifiques — `CIRC-11230`
+- CIRCULAIRE fixant la liste des matériels relatifs aux engins nucléaires explosifs — `CIRC-6298`
+- Circulaire du 11 mai 1981 portant application de l'article 73 de la loi n° 80-502 du 4 juillet 1980 — `CIRC-27132`
+- INSTRUCTION N° 3923/DEF/DCE/5/PERS/MIL/5242 relative aux modalités d'accès à l'échelon exceptionnel du grade de major du service des essences des armées — `CIRC-18041`
+- Réglementation de l'exercice et des prix du remorquage dans les ports maritimes de commerce et de pêche — `CIRC-26801`
+- Instruction du 12 mai 1981 relative à la conception de l'assainissement en zone littorale et aux rejets en mer des effluents — `CIRC-18485`
+- Instruction du 12 mai 1981 relative à la conception et l'assainissement en zone littorale et aux rejets en mer des effluents — `CIRC-27313`
+- Prise en compte des chorales ou groupes instrumentaux dans le service des professeurs d'éducation musicale — `CIRC-3261`
+- Prévention des accidents dus aux buts de handball et aux buts réduits de football — `CIRC-764`
+- CREANCES ETRANGERES A L'IMPOT ET AU DOMAINE — `CIRC-23325`
+- CIRCULAIRE N° 1-310232/CN/R relative aux règles de déclassement des motopropulseurs montés sur des embarcations — `CIRC-15656`
+- CIRCULAIRE N° 220/DEF/INT/AG/D N° 988/DEF/CMa/1 N° 11861/DEF/DCCA/FIN/R/3 relative aux réductions tarifaires et facilités de circulation consenties par la société nationale des chemins de fer français aux militaires mutés — `CIRC-18724`
+- EMISSIONS OBLIGATAIRES. - MESURES DE SIMPLIFICATION. - TRANSFERT DU MONTANT DES SOUSCRIPTIONS RECUES PAR LES RECEVEURS PARTICULIERS DES FINANCES — `CIRC-23122`
+- INSTRUCTION N° 193/EMM/MAT/ST relative à la conduite et lentretien des postes de chargement des bouteilles dair comprimé pour plongeurs — `CIRC-8557`
+- MISE EN PLACE D'UN SERVICE DE GARDE ET DE GESTION DES TITRES POUR LES EPARGNANTS SOUSCRIVANT AUX GUICHETS DU TRESOR — `CIRC-25401`
+- INSTRUCTION N° 80002/DEF/INT/PBF/REG relative aux transports de personnels et de fret par voie aérienne commerciale (dispositions administratives propres à l'armée de terre) — `CIRC-18599`
+- INSTRUCTION N° 80003/DEF/INT/PBF/REG relative aux transports routiers effectués par voie commerciale, en temps de paix, en régime intérieur (continent et Corse) et international. (Dispositions propres à l'armée de terre.) — `CIRC-17942`
+- PAIEMENT A VUE DES CHEQUES TIRES PAR LES TITULAIRES DE COMPTES DE DEPOTS OUVERTS DANS LES ECRITURES DU CREDIT FONCIER DE FRANCE — `CIRC-25302`
+- RECOUVREMENT DES PRODUITS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24097`
+- COMMUNAUTE ECONOMIQUE EUROPEENNE. - DROITS ANTI - DUMPING OU COMPENSATEURS SUSCEPTIBLES DE REVENIR AUX COMMUNAUTES ET CONCERNANT DES PRODUITS AUTRES QUE DES PRODUITS C.E.C.A — `CIRC-21994`
+- MAINTIEN DE LA REMUNERATION EN FAVEUR DES AGENTS NON TITULAIRES DE L'ETAT — `CIRC-24808`
+- INSTRUCTION NA?A 1/CN/MUM (??dition 1981) fixant les attributions, l'organisation et le fonctionnement du contr?Zle des fabrications pyrotechniques — `CIRC-4975`
+- CIRCULAIRE N° 861/DEF/DPMM/1/E relative à la polyvalence des officiers brevetés « énergie » — `CIRC-8556`
+- Circulaire du 16/06/1981 n° 81.1.01.640.00 relative aux sous-ensembles électroniques de mesure et d'asservissement pour les doseuses pondérales — `CIRC-1513`
+- INSTRUCTION NÂ°Â 20850/DEF/DAJ/FM/1 relative aux rÃ¨gles d'accÃ¨s aux Ã©chelons spÃ©ciaux et aux Ã©chelons exceptionnels — `CIRC-16258`
+- Circulaire n° 2755 du 19/06/81 relative à l'établissement de servitudes au profit de l'Etat — `CIRC-28535`
+- ACCELERATION DU REGLEMENT DES SOMMES DUES AUX TITULAIRES DE COMMANDES PUBLIQUES — `CIRC-25511`
+- Application des dispositions de l'article L. 11-1° du Code des pensions de retraites des marins — `CIRC-27002`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 2EME SERIE — `CIRC-23276`
+- INSTRUCTION N° 20750/DEF/DCCA/MAT/TECH relative à la participation des équipes mobiles du commissariat (EMCA) à la formation professionnelle du personnel des bases aériennes — `CIRC-15111`
+- Instruction générale M91 - Tome 1 — `CIRC-25146`
+- REGLEMENT SANS MANDATEMENT PREALABLE DES TAXES ET REDEVANCES DE TELECOMMUNICATIONS DES COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-22114`
+- REINTEGRATION DES FONCTIONNAIRES APRES UN CONGE DE LONGUE DUREE OU DE LONGUE MALADIE — `CIRC-23398`
+- INSTRUCTION NA?A 536/DEF/EMAT/MO/ORG sur la comptabilit?? des travaux dans les ateliers et points d'impression de l'arm??e de terre — `CIRC-4604`
+- POLITIQUE AGRICOLE DE LA COMMUNAUTE ECONOMIQUE EUROPEENNE. - MONTANT CORRECTEUR SUR LES FRUITS ET LEGUMES IMPORTES DE GRECE. - DISPOSITIONS COMPTABLES — `CIRC-23048`
+- Etablissement, par les directeurs d'école ou les chefs d'établissement, de listes tenant lieu après authentification par les préfets d'autorisations collectives de sortie du territoire pour les mineurs qui effectuent en groupe des voyages scolaires à l'étranger — `CIRC-765`
+- Etablissement, par les directeurs d'école ou les chefs d'établissement, de listes tenant lieu après authentification par les préfets d'autorisations collectives de sortie du territoire pour les mineurs qui effectuent en groupe des voyages scolaires à l'étranger — `CIRC-767`
+- INSTRUCTION N° 1087/DEF/EMA/OL/2 relative au port des différentes tenues par les personnels militaires des trois armées, de la gendarmerie nationale, de la justice militaire, de la délégation générale pour l'armement et des services communs — `CIRC-17175`
+- Fixation à compter du 1er août 1981 le taux d'indemnité spéciale compensatrice affectant les traitements des fonctionnaires en service à Saint-Pierre et Miquelon — `CIRC-2293`
+- CIRCULAIRE N° 2514/DEF/DCSSA/2/TEC/1 relative à la mise en place de fiches individuelles de soins dentaires (FISD) — `CIRC-12807`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUILLET 1981 — `CIRC-24179`
+- RECOUVREMENT DES CREANCES DE L'ETAT, DES COLLECTIVITES LOCALES ET DES ETABLISSEMENTS PUBLICS NATIONAUX. - DELAIS DE PAIEMENT — `CIRC-23274`
+- CIRCULAIRE N° 2562/DEF/DCSSA/2/TECH relative à la mise en place des fiches de pharmacovigilance — `CIRC-6709`
+- MARCHES ET COMMANDES HORS MARCHE DE L'ETAT, DES COLLECTIVITES LOCALES ET DES ETABLISSEMENTS PUBLICS — `CIRC-23997`
+- ATTRIBUTION DES AVANCES PROVISOIRES SUR PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-25016`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22544`
+- NOTE-CIRCULAIRE N° 120/EMM/PL/MTA relative aux procédures de demande et aux modes de financement des matériels d'imprimerie, de reproduction et de bureautique — `CIRC-6326`
+- INSTITUTION D'UN MONTANT MINIMUM DE PENSION DE REVERSION AU PROFIT DE CERTAINS AYANTS CAUSE DE FONCTIONNAIRES ET MILITAIRES DECEDES — `CIRC-22248`
+- INSTRUCTION INTERARMÉES N° 10577/DEF/DAJ/AA2 relative à l'information des militaires ou de leur famille en cas d'accidents ou de maladies — `CIRC-8951`
+- Instruction du 29 juillet 1981 relative aux activités de parachutage — `CIRC-27996`
+- CIRCULAIRE N° 11650/DGA/DAI relative aux redevances d'études, d'outillages et de contrôle — `CIRC-21499`
+- FONDS SPECIAL D'INVESTISSEMENT ROUTIER VOIRIE LOCALE (MINISTERE DE L'INTERIEUR) — `CIRC-24685`
+- Maxima de service des personnels enseignants dispensant l'enseignement des arts appliqués dans les classes des lycées techniques préparant aux baccalauréats de technicien, aux brevets de technicien, aux brevets de technicien supérieur, au diplôme des écoles supérieures d'arts appliqués et de l'Ecole nationale supérieure des arts et techniques du théâtre — `CIRC-3362`
+- Circulaire du 04/08/1981 n° 81.1.02.640.0.0 sur la vérification des doseuses pondérales — `CIRC-1535`
+- Surveillance des piscines d\_hotels\_ de campings ou de residence en propriete ou copropriete — `CIRC-5097`
+- NOUVELLE AUGMENTATION AU 1ER JUILLET 1981 : - DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE, - DES RETRAITES DU COMBATTANT — `CIRC-22077`
+- INSTRUCTION N° 81122/A/7 relative aux fonds de concours et recettes assimilées. Application du décret n o 81-393 du 24 avril 1981 et de la circulaire n o CD/ 1610 du 11 mai 1981 relatifs au rattachement des crédits de fonds de concours — `CIRC-21812`
+- REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES ; COMPTE NO 904-11 — `CIRC-22816`
+- PAIEMENT DES INDEMNITES AUX DELEGUES SENATORIAUX — `CIRC-24340`
+- CIRCULAIRE N° FP/1422 du ministre délégué auprès du Premier ministre, chargé de la fonction publique et des réformes administratives, relative à l'application aux agents publics et anciens agents publics de la loi N° 81-736du 4 août 1981 portant amnistie — `CIRC-6065`
+- DEVELOPPEMENT DE L'OFFRE FONCIERE. - SUBVENTION DES ETUDES PREALABLES POUR LES QUARTIERS NOUVEAUX ET DES ETUDES PREOPERATIONNELLES — `CIRC-24796`
+- Aménagement des épreuves des concours pour les travailleurs handicapés — `CIRC-2296`
+- Aménagement des épreuves des concours pour les travailleurs handicapés — `CIRC-26303`
+- CIRCULAIRE N° FP/1423 du ministre délégué auprès du Premier ministre, chargé de la fonction publique et des réformes administratives, relative à l'accès des travailleurs handicapés aux emplois de l'Etat — `CIRC-5427`
+- CIRCULAIRE N° FP/1424 du ministre délégué auprès du Premier ministre chargé de la fonction publique et des réformes administratives, relative à l'aménagement des épreuves des concours pour les travailleurs handicapés — `CIRC-15916`
+- NOTE-CIRCULAIRE N° 14/EMM/LOG relative aux termes généraux se rapportant à la maintenance du matériel naval — `CIRC-19636`
+- CIRCULAIRE N° 1561/DEF/CMa/1 relative au transport de bagages ou de mobilier du personnel militaire de la marine muté outre-mer ou en revenant — `CIRC-11523`
+- Circulaire n° 81-79 du 25 août 1981 relative au regroupement des formalités de demande d'arrêté d'alignement et d'autorisation d'utilisation du sol — `CIRC-27421`
+- MISE EN JEU DE LA RESPONSABILITE DE L'ETAT POUR DES SINISTRES MATERIELS - CONVENTION CONCLUE ENTRE L'ETAT ET LES COMPAGNIES D'ASSURANCES — `CIRC-25467`
+- versement d'indemnités à des fonctionnaires détachés dans les entreprises publiques lors de leur réintégration dans l'administration — `CIRC-3308`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITE DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 4EME SERIE — `CIRC-22407`
+- Respect du caractère confidentiel du carnet de santé — `CIRC-768`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 3EME SERIE — `CIRC-23685`
+- CIRCULAIRE NA?A 2568/DEF/DCSSA/4/HA relative ? la pratique du syst?sme dit du A\< tiers payant A\> aupr?ss des infirmeries-h?Zpitaux de Dakar et de Djibouti — `CIRC-5270`
+- CIRCULAIRE du Premier ministre relative à l'entrée en fonctions du comité consultatif de règlement amiable des litiges nés à l'occasion des marchés publics — `CIRC-10838`
+- FONDS NATIONAL POUR LE DEVELOPPEMENT DU SPORT — `CIRC-22095`
+- INSTRUCTION du ministre de l'économie et des finances à l'entrée en fonctions du comité consultatif de règlement amiable des litiges nés à l'occasion des marchés publics — `CIRC-14260`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24091`
+- INSTRUCTION N° 2700/DEF/DCSSA/4/B relative à la tenue d'une comptabilité analytique d'exploitation dans les organismes du service de santé — `CIRC-15972`
+- PARTICIPATION DES COMPTABLES DU TRESOR AU REGLEMENT DE L'ALLOCATION-RETOUR PREVUE PAR L'ECHANGE DE LETTRES FRANCO-ALGERIEN DU 18 SEPTEMBRE 1980 — `CIRC-24157`
+- RECOUVREMENT DES IMPOTS DIRECTS. - RECLAMATIONS, CONSTITUTION DE GARANTIES, MESURE DE SIMPLIFICATION — `CIRC-22208`
+- CIRCULAIRE NA?A 229/DEF/CMa/3 relative ? la mise en service d'une nouvelle fiche d'habillement pour les quartiers-ma??tres et matelots engag??s — `CIRC-5173`
+- INSTRUCTION N° 323/DEF/CMa/2 relative au conditionnement des produits alimentaires liquides — `CIRC-10119`
+- FISCALITE DIRECTE LOCALE. - COMPENSATION FINANCIERE — `CIRC-25359`
+- CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE. - RECOUVREMENT DE CREANCES PROPRES AU BUDGET ANNEXE DES P.T.T — `CIRC-24493`
+- INSTRUCTION NA?A 16566/DEF relative ? l'application des r?sgles de mise en concurrence au sein de la communaut?? ??conomique europ??enne en ce qui concerne les march??s publics informatiques pass??s par le minist?sre de la d??fense — `CIRC-3849`
+- Application aux agents de l'Etat des dispositions de la loi n° 78-753 du 17 juillet 1978 modifiée, relative à la liberté d'accès aux documents administratifs — `CIRC-2297`
+- Application aux agents de l'Etat des dispositions de la loi n° 78-753 du 17 juillet 1978 modifiée, relative à la liberté d'accès aux documents administratifs — `CIRC-2301`
+- CIRCULAIRE N° FP/1430 concernant l'application aux agents de l'État de la loi n° 78-753 du 17 juillet 1978 modifiée, relative à la liberté d'accès aux documents administratifs — `CIRC-13016`
+- Circulaire FP n° 1430 du 5 octobre 1981 relative à l'application aux agents de l'Etat des dispositions de la loi n° 78-753 du 17 juillet 1978 modifiée relative à la liberté d'accès aux documents administratifs — `CIRC-27543`
+- MAJORATION EXCEPTIONNELLE DE L'IMPOT SUR LE REVENU DE 1980 — `CIRC-23244`
+- Collaboration entre les parents d'élèves et les enseignants — `CIRC-770`
+- AMELIORATION ET SIMPLIFICATION DES PROCEDURES DE RECOUVREMENT CONSECUTIVES AUX CHANGEMENTS D'ADRESSE — `CIRC-25210`
+- VERSEMENT DE RETENUES RETROACTIVES POUR PENSION RESTANT DUES PAR DES AGENTS ADMIS A LA RETRAITE. - MESURES DE SIMPLIFICATIONS ADMINISTRATIVES — `CIRC-24065`
+- INSTRUCTION N° 208/DEF/DCSSA/ETG relative aux commissions consultatives du cadre de vie et de l'information dans les écoles, établissements et organismes interarmées du service de santé des armées — `CIRC-12285`
+- MODALITES D'APPLICATION DU REGIME DE LA TAXE SUR LA VALEUR AJOUTEE AUX ETABLISSEMENTS PUBLICS A CARACTERE ADMINISTRATIF RELEVANT DU MINISTERE DE L'EDUCATION NATIONALE (ENSEIGNEMENT SUPERIEUR). DIFFUSION AUX TRESORIERS-PAYEURS GENERAUX DE LA CIRCULAIRE INTERMINISTERIELLE NO 824 DU 3 SEPTEMBRE 1981 RELATIVE A L'APPLICATION DE LA TAXE SUR LA VALEUR AJOUTEE — `CIRC-22510`
+- AUGMENTATION AU 1ER OCTOBRE 1981 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-23539`
+- CIRCULAIRE N° 321/EMM/MAT/ST relative aux ligatures pour manches à incendie — `CIRC-13970`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER OCTOBRE 1981 — `CIRC-24086`
+- CONTROLE FINANCIER DES SOCIETES DE COURSES HIPPIQUES N'ORGANISANT PAS LE PARI MUTUEL URBAIN — `CIRC-24302`
+- INSTRUCTION N° 41930 du ministre délégué chargé du budget relative à la consultation du comité du contentieux sur les projets de décisions opposant la prescription quadriennale à un créancier de l'Etat ou le relevant de la prescription encourue — `CIRC-7764`
+- NOTE-CIRCULAIRE N° 573/EMM/PL/ORG relative à la détention d'armes — `CIRC-9446`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24833`
+- ENVOI SOUS PLIS ORDINAIRES DE DOCUMENTS COMPTABLES. - ECHANGES ENTRE COMPTABLES. - RAPPEL DES DISPOSITIONS EN CAS DE PERTE DE DOCUMENTS — `CIRC-24854`
+- MODIFICATION DE LA PROCEDURE DE REVISION DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE — `CIRC-23378`
+- INSTRUCTION relative au sigle adopté par le centre d'enregistrement et de révision des formulaires administratifs (CERFA) — `CIRC-16898`
+- Gratuité des manuels scolaires : CPA annexées aux CFA — `CIRC-771`
+- CIRCULAIRE N° 17333/DEF/DCSSA/1/CH relative aux propositions pour l'attribution de la médaille d'honneur du service de santé des armées — `CIRC-18963`
+- INSTRUCTION BUDGETAIRE ET COMPTABLE APPLICABLE AUX OPERATIONS IMPOSABLES A LA TAXE SUR LA VALEUR AJOUTEE REALISEES PAR LES CHAMBRES D'AGRICULTURE ET LEURS ETABLISSEMENTS ET SERVICES D'UTILITE AGRICOLE — `CIRC-21941`
+- CIRCULAIRE N° 17440/DEF/DCSSA/1/PO relative à la mise en place d'un carnet de bulletins individuels de liaison pour officier d'active du service de santé des armées — `CIRC-9215`
+- INSTRUCTION N° 12418/DGA/D relative aux tenues des sous-officiers du service des essences, spécialité « poudres » — `CIRC-17203`
+- CIRCULAIRE N° 1-310484/CN/R notifiant l'instruction « flotte en service » n° 0003/CN/R relative aux règles d'entretien applicables aux moteurs diesel SEMT Pielstick type PA 4 en service sur les bâtiments de surface — `CIRC-16344`
+- INSTRUCTION GÉNÉRALE relative au règlement des indemnités de réquisitions de biens et de services dans le cadre de l'ordonnance du 6 janvier 1959 — `CIRC-6315`
+- CIRCULAIRE N° B/6/B/156 du ministre délégué chargé du budget relative au versement destiné aux transports en commun — `CIRC-7734`
+- FRAIS DE DEPLACEMENT. - RESERVATION OBLIGATOIRE PAR LE T.G.V — `CIRC-23222`
+- CIRCULAIRE NA? 1-310487/CN/R relative aux r?sgles d'entretien des moteurs diesel d'origine anglo-saxonne — `CIRC-3791`
+- Circulaire n° 81-100 du 18 novembre 1981 relative aux modifications apportées à l'assiette de la taxe locale d'équipement par le décret n° 81-620 du 20 mai 1981 — `CIRC-27237`
+- CIRCULAIRE N° 372/EMM/MAT/ST relative à la mise en service des filets de sécurité pour planchons de débarquement — `CIRC-21267`
+- SUPPRESSION DE LA PROCEDURE DES DEBITS D'OFFICE — `CIRC-22220`
+- INSTRUCTION N° 25081/DEF/DCSN/R relative au classement, à l'administration et à l'emploi des personnels assujettis aux obligations du service national ou dégagés de ces obligations — `CIRC-9693`
+- BONS DU TRESOR SUR FORMULES A INTERET PROGRESSIF ET BONS D'EPARGNE P.T.T — `CIRC-25043`
+- PRETS DU TRESOR POUR L'AMELIORATION DE L'HABITAT — `CIRC-24732`
+- Emplois de principal adjoint de collège et de directeur adjoint chargé de section d'éducation spécialisée de collège. Application du décret no 81-482 du 8 mai 1981 — `CIRC-772`
+- INSTRUCTION NA?A 27300/P/DEF/GEND/P/AFC relative ? l'admission dans la sp??cialit?? A\< emplois administratifs et d'??tat-major de la gendarmerie A\> — `CIRC-3951`
+- LIVRE DES PROCEDURES FISCALES. - RECOUVREMENT DE L'IMPOT DIRECT — `CIRC-24137`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1439N° B/2/A/163 relative aux conditions d'application des décrets du 7 avril 1981 relatifs à la formation professionnelle continue des agents et ouvriers de l'État — `CIRC-12018`
+- INSTRUCTION N° 651/DEF/EMA/PPB/2 relative à la formation des spécialistes en recherches opérationnelles des trois armées, assurée par l'école nationale supérieure des techniques avancées (option analyse de systèmes) — `CIRC-12071`
+- CIRCULAIRE N° 4714/DEF/DPMAA/OSAD/P/MIL relative à la mise en place des personnels officiers des trois corps, des majors et des sous-officiers du personnel navigant — `CIRC-8144`
+- INSTRUCTION NA?A 81-182/A/7/PR du ministre de l'??conomie et des finances relative aux cr??ances de l'Etat ??trang?sres ? l'imp?Zt et au domaine ayant fait l'objet d'une prise en charge par l'agent comptable des cr??ances contentieuses du Tr??sor. R??gularisation des ??missions vis-? -vis des ordonnateurs secondaires. Justification des op??rations au titre des droits constat??s — `CIRC-3938`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 5EME SERIE — `CIRC-22515`
+- GESTION COMMUNE DE LA TRESORERIE DES ORGANISMES DE SECURITE SOCIALE. - INFORMATIONS RELATIVES AUX SUBDIVISIONS TERRITORIALES DU COMPTE UNIQUE DE DISPONIBILITES COURANTES DE L'A.C.O.S.S. ET DES COMPTES SPECIAUX D'EXECUTION — `CIRC-22732`
+- INSTRUCTION N° 81188/A/7/PR relative à la nouvelle procédure des fonds de concours versés au profit du budget général de l'Etat ; suppression des déclarations de recettes et automatisation de la procédure — `CIRC-6450`
+- COMPTABILITE DE L'ETAT — `CIRC-24663`
+- COMPTABILITE DES ENGAGEMENTS DE DEPENSES DE FONCTIONNEMENT DE L'ETAT EFFECTUES AU PLAN LOCAL — `CIRC-23808`
+- INSTRUCTION N° 384586/DGA/DPAG relative aux attributions du directeur du centre d'archives de l'armement — `CIRC-7380`
+- NOTE-CIRCULAIRE N° 29765 relative aux modalités d'attribution des primes de rendement allouées aux ouvriers et aux techniciens à statut ouvrier du ministère de la défense — `CIRC-20391`
+- INSTRUCTION N° 39696/DEF/DCMAT/RPA/1 relative aux coûts horaires de main-d'oeuvre dans les établissements du matériel de l'armée de terre — `CIRC-7682`
+- CIRCULAIRE N° 21250/DEF/DCCA/MAT/2 relative à la gestion des effets d'habillement et des articles d'équipement du personnel navigant de l'armée de l'air — `CIRC-7527`
+- CIRCULAIRE N° FP/1441 du ministre délégué auprès du Premier ministre, chargé de la fonction publique et des réformes administratives, relative à l'amélioration des relations entre l'administration et les usagers : réorientation par l'administration du courrier mal orienté émanant des particuliers — `CIRC-6473`
+- CIRCULAIRE N° FP/1442 du ministre délégué auprès du Premier ministre chargé de la fonction publique et des réformes administratives, relative à l'amélioration des relations entre l'administration et les usagers : généralisation de l'usage de la photocopie dans les relations entre l'administration et les administrés — `CIRC-18941`
+- EXECUTION DES OPERATIONS FINANCIERES PUBLIQUES AU ZAIRE — `CIRC-24342`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. - 1981. - 4EME SERIE — `CIRC-23495`
+- DOTATION GLOBALE DE FONCTIONNEMENT — `CIRC-23698`
+
+## 1982
+
+- Réglementation financière et comptable des établissements publics nationaux à caractère scientifique et culturel — `CIRC-22030`
+- INSTRUCTION N° 10/DEF/EMA/OL/2 relative à l'acquisition, à la détention et au port d'armes par les militaires — `CIRC-16038`
+- Instruction n° 10/DEF/EMA/OL/2 relative à l'acquisition, à la détention et au port d'armes par les militaires — `CIRC-43393`
+- MISE EN PLACE DES CREDITS DESTINES A LA FORMATION INITIALE DES ELEVES INSTITUTEURS — `CIRC-22660`
+- CIRCULAIRE N° 002/EMM/MAT/ST relative aux vêtements spéciaux de protection NBC — `CIRC-21664`
+- MODIFICATION DES MODALITES DE REMBOURSEMENT DES FRAIS DE DEPLACEMENTS — `CIRC-24356`
+- UTILISATION DU RESEAU TELEX POUR LA TRANSMISSION DES INFORMATIONS RELATIVES AUX OPERATIONS DE LA CAISSE DES DEPOTS ET CONSIGNATIONS — `CIRC-25238`
+- RECOUVREMENT DES AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-22626`
+- DROITS ANTI-DUMPING OU COMPENSATEURS NE REVENANT PAS AUX COMMUNAUTES ET CONCERNANT LES PRODUITS C.E.C.A — `CIRC-24811`
+- Communication des copies d'examen et concours aux candidats qui en font la demande — `CIRC-774`
+- INSTRUCTION NÂ°Â 100/DEF/DCSSA/2/AS - NÂ°Â 100 /DEF/DCSN/R relative Ã la protection du secret mÃ©dical dans les organismes dÃ©pendant de la direction centrale du service national — `CIRC-25971`
+- CIRCULAIRE N° 19/EMM/LOG/TAR relative à l'économie de matières premières. Utilisation des pneumatiques rechapés sur les véhicules légers — `CIRC-18893`
+- CONTROLE DES EMPLOIS — `CIRC-23756`
+- SIMPLIFICATION DE SERVICE — `CIRC-24703`
+- AUGMENTATION AU 1ER JANVIER 1982 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-23716`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JANVIER 1982 — `CIRC-25079`
+- INSTRUCTION relative aux importations et exportations d'armes et de munitions dans les départements d'outre-mer — `CIRC-20325`
+- MARCHES DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX. ENQUETE SUR LES OPERATIONS DE REGLEMENT — `CIRC-22026`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-24868`
+- INSTRUCTION N° 24/DEF/CMa/3 relative au couchage du personnel à terre et à bord des bâtiments — `CIRC-19987`
+- CIRCULAIRE N° 46/EMM/MAT/ST relative à lemploi des friteuses et des sauteuses-friteuses à bord des bâtiments et dans les unités à terre — `CIRC-18968`
+- COMPTABILITE DES ENGAGEMENTS DE DEPENSES ET COMPTABILITE AUXILAIRE DE LA DEPENSE SUR TERMINAUX — `CIRC-23000`
+- INSTRUCTION N° 286/DEF/EMAT/INS/IS relative aux responsabilités des cadres lors de l'exécution des tirs en temps de paix — `CIRC-14751`
+- INSTRUCTION N° 5134/DEF/EMAT/SOU/INT relative au règlement de la commission de la tenue de l'armée de terre — `CIRC-6502`
+- ACHEMINEMENT PAR LE RESEAU TRANSPAC SUR L'AGENCE COMPTABLE CENTRALE DU TRESOR DES MESSAGES TELEX CONCERNANT LES OPERATIONS DE LA SUBDIVISION TERRITORIALE DU COMPTE ACOSS — `CIRC-23413`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE, DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-24409`
+- FRAIS DE DEPLACEMENT — `CIRC-23881`
+- INSTRUCTION N° 120/DEF/CMa/1 relative à la gestion du matériel en service à bord des sous-marins nucléaires d'attaque — `CIRC-16966`
+- INSTRUCTION N° 175/DEF/EMA/OL/2 - N° 237/DEF/DCSSA/ETG relative au secret professionnel médical dans les armées — `CIRC-15534`
+- INSTRUCTION N° 176/DEF/DPC/GAP/2 relative à la situation des agents sur contrat du ministère de la défense en fonctions dans les forces françaises d'Allemagne — `CIRC-20202`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1982 1ERE SERIE — `CIRC-23483`
+- AVANCES DU TRESOR AUX FONCTIONNAIRES DE L'ETAT POUR L'ACQUISITION DE MOYENS DE TRANSPORT NECESSAIRES A L'EXECUTION DE LEUR SERVICE — `CIRC-24064`
+- FORMATION PROFESSIONNELLE CONTINUE DES AGENTS DE L'ETAT — `CIRC-24817`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22224`
+- INSTRUCTION N° 80010/DEF/INT/PBF/REG relative aux transports de personnels par voie ferrée et par moyens complémentaires en régime intérieur (continent et Corse). Dispositions administratives propres à l'armée de terre — `CIRC-19965`
+- FISCALITE DIRECTE LOCALE - COMPENSATION FINANCIERE — `CIRC-24657`
+- Sauvegarde des archives des établissements d'enseignement agricole — `CIRC-107`
+- CIRCULAIRE N° 327/DEF/DPC/GAP/3 relative à l'avancement des fonctionnaires des services extérieurs de la défense — `CIRC-8109`
+- INSTRUCTION N° 76/DEF/INT/AG/D relative au décompte des droits à indemnités et à la saisie automatisée des dépenses de changement de résidence — `CIRC-21612`
+- SERVICE DES COLLECTIVITES. ETABLISSEMENTS PUBLICS LOCAUX. 1982. 2EME SERIE — `CIRC-24943`
+- Application du décret no 81-482 du 8 mai 1981 : emplois de directeur adjoint chargé de section d'éducation spécialisée de collège — `CIRC-776`
+- CIRCULAIRE N° 8227 relative aux affectations dans les organismes chargés de la gestion des personnels civils — `CIRC-14004`
+- INSTRUCTION relative à l'organisation et au fonctionnement de la sous-direction des bureaux du cabinet (SDBC) du ministre de la défense — `CIRC-11449`
+- APPLICATION DE LA CONVENTION FISCALE D'ASSISTANCE ADMINISTRATIVE ENTRE LA FRANCE ET LA NORVEGE — `CIRC-23150`
+- CIRCULAIRE N° 70031/DEF/INT/PBF/TR relative au régime douanier applicable aux importations et exportations effectuées par les services du ministère de la défense — `CIRC-15676`
+- INSTRUCTION relative au rôle des autorités militaires dans la procédure d'inscription sur les listes spéciales d'électeurs au conseil supérieur des Français à l'étranger, dans l'établissement de ces listes et dans la préparation du vote par correspondance — `CIRC-13768`
+- Utilisation d'une documentation relative au nouveau plan comptable dans les examens et concours — `CIRC-777`
+- CIRCULAIRE N° 778/DEF/DCSSA/2/TEC relative aux règles de l'emploi de la biologie dans la prévention de l'alcoolisme dans les armées — `CIRC-14467`
+- Circulaire n° 82-23 du 5 mars 1982 relative à la simplification des formalités d'inscription aux concours administratifs — `CIRC-27122`
+- FRAIS DE DEPLACEMENT. UTILISATION DU T.G.V — `CIRC-22403`
+- SUSPENSIONS DE PAIEMENT DES DEPENSES PAR LES COMPTABLES DU TRESOR A L'OCCASION DE L'EXERCICE DU CONTROLE PREVU PAR LE REGLEMENT GENERAL SUR LA COMPTABILITE PUBLIQUE — `CIRC-25129`
+- TAXES PARAFISCALES DU SECTEUR TEXTILE ET DU SECTEUR DE L'HABILLEMENT. TAXE SUR LES PRODUITS DES EXPLOITATIONS FORESTIERES — `CIRC-25463`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1451 et N° B-2/C-32relative au régime indemnitaire des fonctionnaires affectés au traitement automatisé de l'information (application du décret n o 80-948 du 28 novembre 1980) — `CIRC-8464`
+- INSTRUCTION N° 10254/DEF/DAJ/AA/2 relative à la signalisation des documents administratifs concernant le ministère de la défense — `CIRC-21687`
+- Allocation proportionnelle de veuve. Application de l'article L. 23 du Code des pensions de retraite des marins — `CIRC-27035`
+- CIRCULAIRE INTERMINISTÉRIELLE relative au versement des cotisations de sécurité sociale dues au régime général des travailleurs salariés au titre des agents civils payés sur le budget de l'Etat, les budgets annexes, les budgets des collectivités locales et des établissements publics nationaux et locaux — `CIRC-21741`
+- CIRCULAIRE N° FP/1452 du ministre délégué auprès du Premier ministre chargé de la fonction publique et des réformes administratives relative aux congés annuels des fonctionnaires et agents des administrations de l'État — `CIRC-17188`
+- Circulaire du 16 mars 1982 relative à la mise en place de la convention prévue à l'article 26 de la loi relative aux droits et libertés des communes, des départements et des régions — `CIRC-27417`
+- Congés annuels des fonctionnaires et agents des administrations de l'Etat — `CIRC-2300`
+- CIRCULAIRE N° 222/DEF/CMa/4 relative à l'utilisation des pneumatiques recreusés et rechapés sur les véhicules de la marine — `CIRC-10709`
+- Instruction interministérielle relative à la signalisation de direction (Transports/Intérieur) - Circulaire n° 82-31 du 22 mars 1982 — `CIRC-26985`
+- Point de départ des compléments de rente sur la Caisse générale de prévoyance et prescriptions applicables en cas de cumul de pensions sur la Caisse de retraites des marins et la Caisse générale de prévoyance — `CIRC-27020`
+- CIRCULAIRE N° 2-310109/CN/R relative aux bâtiments de surface en service. Manchons de coque — `CIRC-15915`
+- CIRCULAIRE FP/ N° 1454 du ministre délégué auprès du Premier ministre de la fonction publique et des réformes administratives, relative au stage de sélection des agents de l'État assujettis au service national — `CIRC-13805`
+- INSTRUCTION N° 10298/DEF/DAJ/AA/2 relative à la présentation des décrets concernant la situation individuelle des personnels civils et militaires — `CIRC-20713`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1982 - 3EME SERIE — `CIRC-23565`
+- Situation des instituteurs titulaires remplaçants — `CIRC-779`
+- CIRCULAIRE N° B/6/B/43 relative au versement destiné aux transports en commun — `CIRC-20991`
+- LUTTE CONTRE LES MALADIES DES ANIMAUX — `CIRC-22543`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS LOCAUX. 1982 - 1ERE SERIE — `CIRC-24401`
+- circulaire relative aux critères de reconnaissance des groupements de producteurs du secteur de l'horticulture florale et ornementale et des pépinières — `CIRC-10349`
+- Circulaire n°82-7 DH/8D du 8 avril 1982 relative à l'intervention de l'inspection du travail dans les établissements hospitaliers publics — `CIRC-2268`
+- MAINTIEN ET SURVEILLANCE DES DROITS DU TRESOR DANS LES PROCEDURES D'APUREMENT COLLECTIF — `CIRC-25086`
+- CIRCULAIRE N° 112/EMM/MAT/ST relative aux matières dangereuses autorisées à bord des bâtiments : principales règles de sécurité — `CIRC-21263`
+- AIDE EXCEPTIONNELLE AUX AGRICULTEURS DESTINEE A CONCOURIR AU RETABLISSEMENT DE CERTAINES EXPLOITATIONS AGRICOLES EN DIFFICULTE — `CIRC-24933`
+- CIRCULAIRE N° 11334/DEF/DSF/CC/1 relative à l'imputation des dépenses. Application de la règle de la spécialité budgétaire — `CIRC-8756`
+- APUREMENT DES COMPTES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. THEMES DE VERIFICATION — `CIRC-25333`
+- AUGMENTATION AU 1ER AVRIL 1982 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-25214`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1982 — `CIRC-24336`
+- CIRCULAIRE N° 2-310146/CN/R notifiant l'instruction « flotte en service » n° 0010/CN/R relative aux règles d'entretien applicables aux moteurs diesel Poyaud de tous types — `CIRC-21819`
+- BON DU TRESOR. AMENAGEMENT DES FORMULES — `CIRC-23324`
+- CAUTIONS REVENANT AU FONDS EUROPEEN D'ORIENTATION ET DE GARANTIE AGRICOLE (F.E.O.G.A.) DANS LE SECTEUR DES MATIERES GRASSES — `CIRC-22676`
+- MISE EN OEUVRE DES MECANISMES D'AIDE A LA REINSERTION PREVUS PAR L'ECHANGE DE LETTRES FRANCO-ALGERIEN DU 18 SEPTEMBRE 1980 — `CIRC-24564`
+- Circulaire du 26 avril 1982 relative à la modification du réglement sanitaire départemental type — `CIRC-8874`
+- FRAIS DE DEPLACEMENT — `CIRC-22495`
+- PROCEDURE D'ACQUISITION DE MATERIEL TECHNIQUE BUREAU PAR LA FORMULE DU CREDIT-BAIL — `CIRC-22869`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23201`
+- RECOUVREMENT DES PRODUITS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. TITRES DES RECETTES — `CIRC-24054`
+- INSTRUCTION N° 21000/DEF/C/27 relative à l'information des autorités locales en cas d'incident ou d'accident — `CIRC-12123`
+- REMEMBREMENT RURAL — `CIRC-22620`
+- CIRCULAIRE N° 381671/DGA/DPAG/SPC/1 relative aux mutations des techniciens d'études et de fabrications des constructions navales — `CIRC-17120`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22607`
+- RELEVEMENT A COMPTER DU 1ER JANVIER 1982 DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-23359`
+- Taxe locale d’équipement – Renseignements statistiques à faire parvenir à la direction de l’urbanisme et des paysages à compter du 1er juin 1982 — `CIRC-27202`
+- CIRCULAIRE N° 195/DEF/CMa/4 bis relative aux relevés sommaires des opérations effectuées dans les parcs à combustibles et lubrifiants de la marine — `CIRC-13825`
+- CIRCULAIRE N° 2-310168/CN/R notifiant l'instruction « flotte en service » n° 0008/CN/R relative aux règles d'entretien applicables aux moteurs diesel SEMT Pielstick type PC 1 — `CIRC-18798`
+- CREANCES DE L'ETAT ETRANGERES A L'IMPOT ET AU DOMAINE. RESPONSABILITE DE LA PUISSANCE PUBLIQUE — `CIRC-24626`
+- ASSIETTE DE LA REMUNERATION DES ARCHITECTES EN CHEF DES MONUMENTS HISTORIQUES — `CIRC-25412`
+- CIRCULAIRE N° 11000/DEF/GEND/OE/EMP/SERV relative à certaines dispositions du service intérieur de la gendarmerie (à jour de son 4e modificatif) — `CIRC-32765`
+- CIRCULAIRE N° 20558/DEF/DAJ/FM/2 relative à l'application des règles de cumul d'emplois et de rémunérations d'activité aux militaires placés en congé de fin de service — `CIRC-10230`
+- NOTE-CIRCULAIRE N° 84/EMM/AERO relative à la prise de passage à bord des aéronefs de la marine : formalités d'assurance des passagers ; formalités en cas de sinistre — `CIRC-7342`
+- PAIEMENT DE L'INDEMNITE DE SOINS AUX PENSIONNES A 100% POUR TUBERCULOSE — `CIRC-23944`
+- CIRCULAIRE N° B/2/A/62 du ministre chargé du budget, relative à la cessation anticipée d'activité des ouvriers des établissements industriels de l'Etat — `CIRC-9872`
+- INSTRUCTION N° 552/DEF/EMAA/1/ADM relative à la prime pour services en campagne — `CIRC-15966`
+- INSTITUTION D'UN MONTANT MINIMUM DE PENSION DE REVERSION AU PROFIT DE CERTAINS AYANTS CAUSE DE FONCTIONNAIRES ET MILITAIRES DECEDES — `CIRC-22424`
+- INSTRUCTION N° 8/DEF/INT/AG/S relative à l'organisation et au fonctionnement des centres territoriaux d'administration et de comptabilité (CTAC) de l'armée de terre — `CIRC-9614`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1463 et B/2-A/65 relative aux conditions d'application de la loi n° 81-879 du 25 septembre 1981 portant modification de la loi du 18 août 1936 (BO/G, p. 3203) ayant pour objet l'assimilation des enfants adultes handicapés bénéficiant de l'allocation aux adultes handicapés, aux autres enfants à charge pour le bénéfice des dispositions ouvrant droit au recul de la limite d'âge des fonctionnaires de l'État — `CIRC-19010`
+- CIRCULAIRE NA? 2-310188/CN/R relative aux b??timents de surface. Compteurs de combustible sur alimentation des chaudi?sres et des moteurs diesels — `CIRC-4265`
+- ACCORD SALARIAL POUR 1982 — `CIRC-22093`
+- Décisions intervenant en matière d'ouvertures de classes ou de sections pour des formations faisant suite au baccalauréat dans les établissements d'enseignement privés sous contrat — `CIRC-781`
+- INSTRUCTION N° 109/EMM/PL/MTA relative aux archives de la marine — `CIRC-13343`
+- INSTRUCTION N° 3182/DEF/PMAT/EG/B relative à la désignation pour un séjour réglementaire, aux congés divers et aux fins de service des personnels ultramarins dans leur pays d'origine — `CIRC-19056`
+- RECOUVREMENT PUBLIC DES PENSIONS ALIMENTAIRES ET DES AVANCES ACCORDEES AUX CREANCIERS DE PENSION ALIMENTAIRE PAR LES CAISSES D'ALLOCATIONS FAMILIALES OU LES CAISSES DE MUTUALITE SOCIALE AGRICOLE — `CIRC-21981`
+- FISCALITE DIRECTE LOCALE. FRAIS DE DEGREVEMENT ET DE NON-VALEUR — `CIRC-22307`
+- LETTRE-CIRCULAIRE N° 1681/DEF/DCSSA/4/HA relative à la couverture sociale des militaires en service ou en mission à l'étranger — `CIRC-8358`
+- RECOUVREMENT DE L'IMPOT DIRECT. LUTTE CONTRE LA FRAUDE FISCALE — `CIRC-23499`
+- COMPTABILITE DE L'ETAT — `CIRC-22878`
+- Circulaire relative à l'application des décrets n°82-331 et n°82-332 du 13 avril 1982 relatifs à la mise à disposition des services extérieurs de l'Etat — `CIRC-2558`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-22012`
+- NOTE-CIRCULAIRE N° 31589/DEF/DPC/RGB/3 relative à la cessation anticipée d'activité des ouvriers de l'Etat — `CIRC-20128`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX1982 - 4EME SERIE — `CIRC-24563`
+- TRAITEMENTS DE LA LEGION D'HONNEUR ET DE LA MEDAILLE MILITAIRE — `CIRC-25170`
+- PROCEDURE GRACIEUSE D'OCTROI DES INTERETS DE RETARD DES ARRERAGES DES PENSIONS DE L'ETAT DECOMPTES DE FACON ERRONEE — `CIRC-23104`
+- REMUNERATION DES PHTISIOLOGUES AGREES — `CIRC-25476`
+- Circulaire n° 82-52 du 7 juin 1982 relative à l'aération des logements — `CIRC-27298`
+- CIRCULAIRE N° 164/EMM/MAT/ST relative à lemploi du Halon 1301 à bord — `CIRC-11344`
+- CIRCULAIRE N° 786/DEF/CMa/1 relative aux cotisations au fonds de prévoyance militaire et au fonds de prévoyance de l'aéronautique du personnel en service détaché remplissant les conditions d'affiliation — `CIRC-18100`
+- Circulaire relative au concours apporté par les unités au fonctionnement des centres de vacances de jeunes organisés par la Maison de la gendarmerie — `CIRC-27669`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX - 1982 - 2EME SERIE — `CIRC-25244`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1468 et N° B/2-A/80relative au versement de la majoration pour tierce personne aux fonctionnaires en congé de maladie ou ayant réintégré leurs fonctions — `CIRC-20057`
+- INSTRUCTION N° 1150/DEF/DIRCAM/D/2/SV relative aux risques d'abordage, infractions, réclamations — `CIRC-11678`
+- BONS DU TRESOR SUR FORMULES ET BONS D'EPARGNE P.T.T. APPLICATION DE L'ARTICLE 10 DE LA LOI DE FINANCES POUR 1982. (TELEX NO 81-341 DU 29 DECEMBRE 1981 ET NO 8219 DU 30 MARS 1982) — `CIRC-24543`
+- NOTE-CIRCULAIRE N° 30940 relative à l'avancement des agents sur contrat exerçant une activité syndicale à temps complet — `CIRC-19864`
+- NOTE-CIRCULAIRE N° 1121/DEF/EMA/TEI/1 relative à la désignation des bandes de fréquences par lettres repères ou numéros — `CIRC-11734`
+- ETABLISSEMENTS PUBLICS NATIONAUX A CARACTERE ADMINISTRATIF. TAXE SUR LA VALEUR AJOUTEE — `CIRC-21918`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1982. 3EME SERIE — `CIRC-21898`
+- Circulaire relative à la mise en application, en France, des normes de base de la Communauté européenne de l'énergie atomique — `CIRC-2564`
+- CIRCULAIRE N° 840/DEF/DPC/GAP/2 relative aux modalités d'application du décret n° 81-937 du 12 octobre 1981 portant délégation des pouvoirs du ministre de la défense en matière d'administration et de gestion des personnels civils extérieurs — `CIRC-7842`
+- Instruction n° 137 SPG/RS du 25 juin 1982 relative aux congés annuels et aux paiements des jours fériés aux personnels ouvriers des établissements de la DGAC et de Météo-France — `CIRC-27906`
+- Rémunération des personnels relevant du ministère de l'Education nationale mis à la disposition des établissements de statut privé à but non lucratif du secteur social et médico-social pour y assumer des fonctions de direction — `CIRC-782`
+- INSTRUCTION NA?A 796/DEF/EMAT/EP/L portant organisation du commandement et direction des transmissions d'infrastructure de l'arm??e de terre — `CIRC-5291`
+- Note du 30/06/1982 relative au cahier des charges définissant les règles de construction et d'installation des balances proportionneuses utilisées lors des réceptions des betteraves dans les sucreries et distilleries — `CIRC-1542`
+- INSTRUCTION N° 2303/DEF/EMAT/EMPL/OEO portant attributions du commandant des transmissions de division blindée ou d'infanterie — `CIRC-18415`
+- INSTRUCTION N° 2304/DEF/EMAT/EMPL/OEO portant attributions du commandant des transmissions de division militaire territoriale — `CIRC-14577`
+- INSTRUCTION N° 1076/DEF/CMa/5 relative à la rédaction des cours de l'école du commissariat de la marine — `CIRC-19353`
+- SOCIETE DE COURSES DE CHEVAUX ET DE LEVRIERS — `CIRC-22050`
+- ACTIONS DE LA SICAV. LIVRET-BOURSE INVESTISSEMENTS — `CIRC-23943`
+- CIRCULAIRE N° 2-310239/CN/R relative aux bâtiments de surface à vapeur. Joints sur tuyautages de vapeur — `CIRC-11339`
+- CIRCULAIRE relative à l'application des dispositions de l'ordonnance n° 82-297 du 31 mars 1982 (BOC, p. 1524) portant modification des dispositions du code des pensions civiles et militaires de retraite et relative à la cessation d'activité des fonctionnaires et agents de l'État et des établissements publics de l'État à caractère administratif — `CIRC-6359`
+- Mise en service de l'imprimé "fiche effectif" — `CIRC-26753`
+- CIRCULAIRE N° 965/DEF/DPMM/1/RA relative aux modalités d'application au personnel officier de la marine de certaines dispositions du règlement de discipline générale en matière de punitions disciplinaires — `CIRC-10850`
+- MISE A JOUR DES CONSTANTES ADMINISTRATIVES ET TOPOGRAPHIQUES SE RAPPORTANT AUX POSTES COMPTABLES DU TRESOR CHARGES DU RECOUVREMENT DE L'IMPOT DIRECT ET AUX POSTES COMPTABLES CENTRALISATEURS DU TRESOR — `CIRC-25194`
+- INSTRUCTION N° 1712/DEF/DCSSA/2/ENS relative aux concours de maîtres de recherches du service de santé des armées — `CIRC-13173`
+- CIRCULAIRE N° 1105/DEF/SGA/DPC/GAP N° 382931/DGA/DPAG/SPC relative à l'application du décret n° 81-319 du 2 avril 1981 (BOC, p. 1829) modifiant le décret n° 76-316 du 7 avril 1976 (BOC, p. 915) relatif au statut commun des corps des techniciens d'études et de fabrications — `CIRC-16576`
+- Etablissement de conventions tripartites : Etat-département-association départemental de développement musical (ADDM) — `CIRC-737`
+- INSTRUCTION N° 37000/DEF/SD/CAB/K relative à l'application dans les armées de la loi n o 81-736 du 4 août 1981 portant amnistie — `CIRC-16549`
+- CIRCULAIRE N° 70178/DEF/INT/PBF/TR sur les conditions de mise à disposition des expéditeurs militaires par la société nationale des chemins de fer français, d'agrès destinés à l'arrimage sur wagon des véhicules et engins transportés par voie ferrée — `CIRC-13603`
+- INSTRUCTION N° 170/EMM/OPS/PLANS relative à la conduite nautique des bâtiments — `CIRC-6616`
+- CREANCES ETRANGERES A L'IMPOT ET AU DOMAINE. FRAIS DE COPIES — `CIRC-25047`
+- Autorisations d'absence pouvant être accordées au personnel de l'administration pour soigner un enfant malade ou pour en assurer momentanément la garde — `CIRC-2302`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1475N° B/2-A/98 relative aux autorisations d'absence pouvant être accordées au personnel de l'administration pour soigner un enfant malade ou pour en assurer momentanément la garde — `CIRC-12218`
+- INSTRUCTION N° 367/EMM/PL/ORG relative à l'organisation, au fonctionnement et aux attributions du conseil permanent de la sécurité aérienne de la marine — `CIRC-13176`
+- Circulaire du 22 juillet 1982 relative aux nouvelles conditions d'exercice du contrôle de légalité des actes administratifs des autorités communales, départementales et régionales — `CIRC-27157`
+- INSTRUCTION PARTICULIÈRE N° 8207/DEF/DGA/DTCA/D définissant l'organisation et le fonctionnement de l'école du personnel navigant d'essais et de réceptions (EPNER) — `CIRC-19128`
+- REGIES DE RECETTES DES COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS LOCAUX — `CIRC-24343`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES LOCALES ET ETABLISSEMENTS PUBLICS LOCAUX. 1982. 4EME SERIE — `CIRC-25056`
+- INSTRUCTION N° 1214/DEF/DPC/FAS/1 relative aux préparations aux concours internes, essais et examens professionnels du ministère de la défense — `CIRC-9962`
+- CIRCULAIRE N° 39034 relative au régime applicable aux fonctionnaires civils du ministère de la défense en matière de congés annuels et d'autorisations d'absence pour garde d'enfant — `CIRC-6515`
+- CIRCULAIRE N° 12863/DEF/DSF/CC/1 relative au recouvrement des frais de copies de documents administratifs délivrées par les administrations de l'Etat — `CIRC-6302`
+- Circulaire n° 82-66 du 29 juillet 1982 relative à la politique foncière et au développement urbain. Programmes d'action foncière — `CIRC-27068`
+- INSTRUCTION BUDGETAIRE ET COMPTABLE DES PORTS DE PLAISANCE DONT LES COLLECTIVITES LOCALES SONT CONCESSIONNAIRES — `CIRC-24028`
+- Réglementation comptable des établissements publics nationaux d'enseignement et de formation professionnelle agricoles - Tome 1 — `CIRC-25161`
+- APPLICATION DES DISPOSITIONS DE LA LOI NO 82-623 DU 22 JUILLET 1982 MODIFIANT ET COMPLETANT LA LOI NO 82-213 DU 2 MARS 1982 RELATIVE AUX DROITS ET LIBERTES DES COMMUNES, DES DEPARTEMENTS ET DES REGIONS ET PRECISANT LES NOUVELLES CONDITIONS D'EXERCICE DU CONTROLE ADMINISTRATIF SUR LES ACTES DES AUTORITES COMMUNALES DEPARTEMENTALES ET REGIONALES — `CIRC-22129`
+- INSTRUCTION N° 39900/DEF/SD/CAB/DECO/A relative à l'attribution des ordres nationaux ou de la médaille militaire aux personnels en service à la défense tués ou blessés dans l'accomplissement de leur devoir — `CIRC-9135`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23911`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 5EME SERIE — `CIRC-24995`
+- CIRCULAIRE NA?A 5020/DEF/INT/PBF/PRI relative ? l'emprunt de la voie maritime par des personnels militaires (et leurs familles) — `CIRC-5467`
+- CIRCULAIRE N° 32166/DEF/DPC/RGB/2 relative à l'indemnité compensatrice attribuée aux techniciens d'études et de fabrications nommés dans le corps des ingénieurs techniciens d'études et de fabrications du ministère de la défense — `CIRC-13632`
+- Circulaire n° 82-68 du 12 août 1982 relative aux modalités d'établissement et d'instruction des dossiers techniques concernant les opérations d'investissements routiers (complémentaire à la circulaire n° 81-23-3/5 du 25 mars 1981) — `CIRC-27453`
+- INSTRUCTION N° 41671/DEF/SGA relative à la cessation anticipée d'activité des personnels ouvriers de l'Etat — `CIRC-21436`
+- Assurance des salariés agricoles contre les accidents du travail et les maladies professionnelles - Représentation des parties devant la commission des rentes en cas de faute inexcusable — `CIRC-16777`
+- Entrée en vigueur et mise en application de la taxe départementale pour les conseils d’architecture, d’urbanisme et de l’environnement — `CIRC-27473`
+- Circulaire du 16/08/82 relative aux risques d'accident majeur de certaines activités industrielles : Directive du Conseil des Communautés européennes du 24 juin 1982 — `CIRC-28503`
+- Heures supplémentaires d'enseignement de l'éducation physique et sportive — `CIRC-783`
+- Recrutement de professeurs contractuels pour l'exécution des conventions de formation continue et des conventions portant création de centres de formation d'apprentis — `CIRC-856`
+- INSTRUCTION N° 44092 relative à la rémunération des agents de l'Etat admis comme élèves dans les écoles techniques normales (ETN) de la délégation générale pour l'armement — `CIRC-11644`
+- CIRCULAIRE N° 1482/DEF/DPC/RGB/3 relative à la délivrance d'une carte d'identité aux personnels civils de la défense retraités — `CIRC-17749`
+- CIRCULAIRE N° FP/1484 relative à la vérification de l'aptitude physique à un emploi de l'Etat — `CIRC-7948`
+- EMPRUNTS D'ETAT ET DES P.T.T. CENTRALISATION DES TITRES REMBOURSES — `CIRC-23616`
+- CIRCULAIRE N° B/6-B/119 relative au versement destiné aux transports en commun — `CIRC-12340`
+- SOMMES ENCAISSEES AU TITRE DES PRELEVEMENTS OPERES SUR LE PARI MUTUEL — `CIRC-23782`
+- Continuité école-collège — `CIRC-785`
+- CIRCULAIRE N° 3164/DEF/DCSSAD/2/EPID relative à l'immunisation du personnel recruté des centres de formation maritime (CFM) de Hourtin et de Brest avant départ outre-mer ou embarquement — `CIRC-20928`
+- INSTRUCTION N° 383916/DGA/DPAG/SPM/1 relative aux modalités d'accès à l'échelon exceptionnel du grade de major du service des essences des armées, spécialité poudres — `CIRC-11557`
+- FRAIS DE CHANGEMENT DE RESIDENCE DES PERSONNELS CIVILS DE L'ETAT MUTES DANS LES DEPARTEMENTS D'OUTRE-MER — `CIRC-25089`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-23031`
+- TRAVAIL A TEMPS PARTIEL. TRAVAUX SUPPLEMENTAIRES — `CIRC-23895`
+- Situation particulière des lycéennes enceintes — `CIRC-786`
+- Conditions de navigation (service du pont) exigées des candidats aux concours de pilotage. Services effectués dans un CROSS — `CIRC-26663`
+- APPLICATION DE L'ARTICLE 4 DU DECRET NO 80-854 DU 30 OCTOBRE 1980 RELATIF AUX TAXES PARAFISCALES — `CIRC-24187`
+- SERVICE DU PORTEFEUILLE. OPERATIONS DE GESTION SUR TITRES NOMINATIFS D'EMPRUNTS D'ETAT ET D'EMPRUNTS GERES PAR L'ETAT ET D'ENGAGEMENTS A CARACTERE DE DETTE — `CIRC-23406`
+- NOTE-CIRCULAIRE NA?A 186/EMM/AERO relative au retrait de la qualification des pilotes en formation ou stagiaires en ??cole — `CIRC-6181`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1982 4EME SERIE — `CIRC-23572`
+- INSTRUCTION INTERMINISTÉRIELLE relative à l'emploi de la force en mer à l'encontre des navires étrangers dans les opérations de police des pêches — `CIRC-5322`
+- REFERENCES DES ENGAGEMENTS DE DEPENSES SUR LES MANDATS DE PAIEMENT — `CIRC-25490`
+- CIRCULAIRE N° 1708/DEF/DPC/RGB/3 relative aux congés d'ancienneté des personnels civils — `CIRC-16132`
+- INSTRUCTION NA?A 53258 concernant l'application de la loi nA? 82-889 du 19 octobre 1982 (BOC, p. 4433) relative aux retenues pour absence de service fait par les personnels de l'??tat, des collectivit??s locales et des services publics — `CIRC-5145`
+- INSTRUCTION N° 2-82-2193/CN/P/1/MUT fixant les règles de mutations des techniciens d'études et de fabrications (TEF) à la direction technique des constructions navales — `CIRC-20158`
+- INSTRUCTION N° 2-82-2194/CN/P/1/MUT relative à l'application aux ingénieurs techniciens d'études et de fabrications (ITEF) de la branche constructions navales et aux ITEF des autres branches en fonction dans une direction ou service de la direction technique des constructions navales, de la circulaire n° 355/DEF/DPC/RGB/2 du 6 mars 1981 (BOC, p. 1807) relative aux mutations des ITEF du ministère de la défense — `CIRC-11571`
+- RECOUVREMENT DE L'IMPOT DIRECT. APUREMENT DES RESTES A RECOUVRER. SURSIS DE VERSEMENT — `CIRC-24701`
+- AIDE A LA MECANISATION AGRICOLE — `CIRC-22851`
+- Rôle et conditions d'exercice de la fonction des conseillers d'éducation et des conseillers principaux d'éducation — `CIRC-788`
+- BLOCAGE DES PRIX. REGLEMENT DES MARCHES ET COMMANDES PUBLIQUES — `CIRC-24929`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 6EME SERIE — `CIRC-23737`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1982. 5EME SERIE — `CIRC-23064`
+- Obligations de service des personnels enseignants mis à la disposition des établissements médicaux, médico-éducatifs et sociaux — `CIRC-1305`
+- TAXE PARAFISCALE DE STOCKAGE ET TAXE PARAFISCALE POUR LE FINANCEMENT DES ACTIONS DU SECTEUR CEREALIER — `CIRC-25319`
+- Circulaire du 8 novembre 1982 relative au développement de la micro-informatique dans les subdivisions territoriales — `CIRC-27395`
+- PRISE EN CHARGE, A COMPTER DU 1ER JANVIER 1983, PAR LES CAISSES D'ALLOCATIONS FAMILIALES METROPOLITAINES, DU VERSEMENT DES PRESTATIONS FAMILIALES SERVIES AUX PENSIONNES DE L'ETAT — `CIRC-23547`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à l'application du décret n° 81-972 du 21 octobre 1981 et des arrêtés du 3 mars 1982 concernant les produits explosifs — `CIRC-19731`
+- MARCHES ET COMMANDES HORS MARCHES DE L'ETAT, DES COLLECTIVITES LOCALES ET DES ETABLISSEMENTS PUBLICS — `CIRC-24643`
+- NSTRUCTION N° 1493/DEF/DPMM/1/RA relative à l'attribution du brevet technique dans la marine — `CIRC-4995`
+- ASSIETTE DE LA REMUNERATION DES ARCHITECTES EN CHEF ET DES VERIFICATEURS DES BATIMENTS CIVILS ET DES PALAIS NATIONAUX — `CIRC-24095`
+- CIRCULAIRE N° 1134/DEF/EMAT/BOMA/D N° 11467/DEF/DIV/LOG/EQUIP relative à la gestion et à la comptabilité des matériels informatiques dans l'armée de terre — `CIRC-10484`
+- NOTE-CIRCULAIRE N° 32999/DEF/DPC/RGB/3 relative au passage d'un régime de congé de maladie à un autre par suite de maladie nouvelle, pour un ouvrier — `CIRC-15612`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24347`
+- AUGMENTATION AU 1ER NOVEMBRE 1982 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-24588`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER NOVEMBRE 1982 — `CIRC-23465`
+- CIRCULAIRE N° FP/1487 du ministre délégué auprès du Premier ministre, chargé de la fonction publique et des réformes administratives, concernant l'application du décret n° 82-447 du 28 mai 1982 relatif à l'exercice du droit syndical dans la fonction publique — `CIRC-6980`
+- INSTRUCTION N° 7424/DEF/EMAT/DIV/LOG/SOU/TRT/E relative au permis de conduire militaire — `CIRC-19245`
+- BONS DU TRESOR. LIQUIDATION ET REPARTITION DES REMISES ET COMMISSIONS COMPTE DE DEPOT DE BONS SUR FORMULE — `CIRC-24096`
+- INSTRUCTION N° 4600/DEF/DIA/DIR relative aux modifications des équipements spéciaux des installations immobilières — `CIRC-10322`
+- INSTRUCTION N° 536/DEF/CMa/4 bis relative aux huiles, lubrifiants et produits divers utilisés par les bâtiments de la flotte : approvisionnement des parcs à combustibles de la marine, stockage et délivrance — `CIRC-13545`
+- AVANCES DU TRESOR AUX FONCTIONNAIRES DE L'ETAT POUR L'ACQUISITION DES MOYENS DE TRANSPORT NECESSAIRES A L'EXECUTION DE LEUR SERVICE — `CIRC-24580`
+- MODALITES DES TRANSFERTS EN FRANCS ET EN DEVISES A DESTINATION DE L'ETRANGER — `CIRC-21908`
+- CIRCULAIRE N° 31628/DEF/DCCA/AG/2 relative au régime administratif des scientifiques du contingent — `CIRC-8229`
+- CIRCULAIRE N° 7267/DEF/PMAT/EG/B relative à la notation des cadres, auditeurs, anciens cadres et anciens auditeurs de l'institut des hautes études de défense nationale (IHEDN) réservistes de l'armée de terre — `CIRC-15245`
+- CIRCULAIRE N° 767/DEF/CMa/4 relative à l'acquisition et à la mise en place des chiens d'accompagnement des unités de la marine — `CIRC-20781`
+- Circulaire du 08/12/82 relative à l'étude des dangers pour les installations pyrotechniques — `CIRC-28279`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1982. 6EME SERIE — `CIRC-21900`
+- CIRCULAIRE N° 4149/DEF/DPMM/2/A relative à l'organisation de la spécialité d'informaticien d'informatique spécifique branche sous-marin — `CIRC-13289`
+- Instruction n° 1500/DEF/CMa/1 relative aux coopératives de formation — `CIRC-27816`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1495 (fonction publique), N° B/2-A/153(budget) et N° B/C-3/4788(comptabilité publique) relative à la prise en charge partielle des prix des titres d'abonnements correspondant aux déplacements effectués par les personnels de l'Etat et des établissements publics de l'Etat à caractère administratif, à l'intérieur de la zone de compétence des transports parisiens, entre leur résidence habituelle et leur lieu de travail — `CIRC-12311`
+- ACTIONS DE LA SICAV BOURSE - INVESTISSEMENTS — `CIRC-22082`
+- Circulaire du 13 décembre 1982 relative à la sécurité des personnes en cas de travaux de réhabilitation ou d'amélioration des bâtiments d'habitation existants — `CIRC-27364`
+- INSTRUCTION N° 559/DEF/CMa/4 bis relative à l'approvisionnement de la marine et aux ravitaillements des unités, directions et organismes extérieurs en carburants aériens et terrestres, en produits associés et en combustibles domestiques — `CIRC-19887`
+- Accueil dans l'enseignement privé sous contrat d'élèves issus de l'enseignement public — `CIRC-790`
+- CERTIFICATION DU CARACTERE EXECUTOIRE DES ACTES DES AUTORITES LOCALES — `CIRC-24848`
+- RECOUVREMENT DES IMPOTS DIRECTS RECLAMATIONS - REALISATION DES GARANTIES - MESURE DE SIMPLIFICATION — `CIRC-24015`
+- AUGMENTATION AU 1ER DECEMBRE 1982 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-25445`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER DECEMBRE 1982 — `CIRC-22895`
+- INSTRUCTION N° 158/DEF/DPMM/EG relative à l'aptitude médicale au service dans le personnel navigant de l'aéronautique navale — `CIRC-4147`
+- Education et nutrition : premières recommandations pour la mise en œuvre d'actions éducatives concernant la restauration scolaire. Sensibilisation, information et formation des enseignants et des différents personnels concernés — `CIRC-792`
+- CIRCULAIRE N° 33483/DEF/DPC/RGB/1 relative à l'application de la loi d'amnistie — `CIRC-20314`
+- INSTRUCTION N° 13074/DEF/DGA/DPAG relative aux normes médicales d'aptitude applicables aux candidats à l'école polytechnique et à ses élèves, aux candidats à l'admission dans les corps militaires de l'armement, ainsi qu'au personnel de ces corps — `CIRC-7196`
+
+## 1983
+
+- SOCIETES DE COURSES DE CHEVAUX — `CIRC-24482`
+- FONDS COMMUN DE PLACEMENT "COMPTEPAR" — `CIRC-22548`
+- ABATTEMENT SUR LE MONTANT DES REVENUS IMPOSABLES PROVENANT DE VALEURS MOBILIERES A REVENU FIXE NON INDEXEES — `CIRC-25502`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 83-2/DSS/RS (affaires sociales), N° FP/1499(fonction publique) et N° B/6-B/3(budget) relative à la protection sociale des fonctionnaires et agents de l'Etat placés en disponibilité ou congé pour formation — `CIRC-20184`
+- CIRCULAIRE INTERMINISTÉRIELLE relative à l'application des dispositions de l'ordonnance n° 82-297 du 31 mars 1982 portant modification des dispositions du code des pensions civiles et militaires de retraite et relative à la cessation d'activité des fonctionnaires et agents de l'État des établissements publics de l'État à caractère administratif — `CIRC-18406`
+- Circulaire n° 83-05 du 12 janvier 1983 relative à l'application des nouvelles modalités d'assiette et de liquidation du plafond légal de densité (P.L.D.) aux permis de construire délivrés postérieurement à la publication de la loi de finances pour 1983 — `CIRC-27071`
+- TRAVAIL A TEMPS PARTIEL — `CIRC-23951`
+- PRESENTATION ET EXECUTION DES BUDGETS DU SECTEUR PUBLIC HOSPITALIER — `CIRC-23579`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24954`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JANVIER 1983 — `CIRC-23514`
+- REGULARISATION DES CHEQUES IMPAYES EN MATIERE DES DROITS AU COMPTANT — `CIRC-22060`
+- RECOUVREMENT PUBLIC DES PENSIONS ALIMENTAIRES ET DES AVANCES ACCORDEES AUX CREANCIERS DE PENSIONS ALIMENTAIRES PAR LES CAISSES D'ALLOCATIONS FAMILIALES OU LES CAISSES DE MUTUALITE SOCIALE AGRICOLE — `CIRC-24593`
+- REGIES DE RECETTES ET REGIES D'AVANCES DES ETABLISSEMENTS PUBLICS NATIONAUX — `CIRC-23245`
+- AUGMENTATION AU 1ER JANVIER 1983 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-22272`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1502 relative à l'égalité entre les femmes et les hommes et à la mixité dans la fonction publique — `CIRC-8138`
+- Egalité entre les femmes et les hommes et mixité dans la fonction publique — `CIRC-2323`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1ERE SERIE — `CIRC-23598`
+- CONTROLE DES EMPLOIS — `CIRC-23347`
+- RECENSEMENT DES MARCHES CONCLUS AU NOM DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX — `CIRC-22573`
+- BONS DU TRESOR SUR FORMULES ET BONS D'EPARGNE P.T.T — `CIRC-23649`
+- INSTRUCTION N° 91/DEF/EMAT/MO/MOB relative à l'utilisation de l'ordre de mobilisation individuel — `CIRC-4120`
+- CIRCULAIRE NA?A 332/695/P/DEF/DAJ/CX/3 concernant les directives aux services militaires r??gionaux charg??s du contentieux et des dommages pour l'application en m??tropole et dans les d??partements d'outre-mer de la loi nA? 82-621 du 21 juillet 1982 relative ? l'instruction et au jugement des infractions en mati?sre militaire et de s?\>ret?? de l'Etat et modifiant les codes de proc??dure p??nale et de justice militaire — `CIRC-5125`
+- INSTRUCTION N° 30281/DEF/DCCA/AG/2 relative à l'organisation, au fonctionnement et à la comptabilité des cercles de l'air — `CIRC-8226`
+- FRAIS DE DEPLACEMENT — `CIRC-23137`
+- MESURES DESTINEES A ASSURER AUX JEUNES DE 16 A 18 ANS UNE QUALIFICATION PROFESSIONNELLE ET A FACILITER LEUR INSERTION SOCIALE — `CIRC-24104`
+- CIRCULAIRE DU PREMIER MINISTRE N° 1751/SG relative à la mise en uvre de la contribution de solidarité des agents publics — `CIRC-15985`
+- versement des prestations familiales à la mère dans le cadre du régime applicable aux fonctionnaires des départements de la Martinique, de la Guadeloupe, de la Guyane et de la Réunion — `CIRC-3319`
+- INSTRUCTION N° 1400/DEF/DCE/2/T/0100 relative aux installations militaires d'hydrocarbures liquides — `CIRC-11322`
+- FONDS DE COMPENSATION POUR LA TAXE SUR LA VALEUR AJOUTEE — `CIRC-22449`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-24432`
+- FORMATION PROFESSIONNELLE DES AGENTS DE L'ETAT — `CIRC-24457`
+- RECOUVREMENT DE L'IMPOT DIRECT. CERTIFICATS DE DEGREVEMENT. SIMPLIFICATION DE SERVICE — `CIRC-24535`
+- OFFICE NATIONAL DES FORETS. VENTES DES COUPES ET DES PRODUITS DES COUPES DANS LES BOIS ET FORETS SOUMIS AU REGIME FORESTIER. ASSUJETTISSEMENT A LA TAXE SUR LA VALEUR AJOUTEE DE L'OFFICE NATIONAL DES FORETS ET DE CERTAINES COMMUNES DISPOSANT DE REVENUS FORESTIERS — `CIRC-24309`
+- CIRCULAIRE N° 5-83/DEF/ASA/SDA/EDO relative à la conservation des archives de l'action sociale des armées — `CIRC-8533`
+- INSTRUCTION N° 434/DEF/DCSSA/2/ENS relative à l'attribution d'indemnités d'enseignement allouées par le service de santé des armées — `CIRC-11539`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 1ERE SERIE — `CIRC-24592`
+- Cessation anticipée des cours dans les collèges, centres d'examens — `CIRC-793`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A FP/1507NA?A B/2-A/40 relative ? l'attribution de la prime sp??ciale d'installation — `CIRC-4126`
+- INSTRUCTION N° 3203/DEF/DCSSA/1/RA/1 relative au recrutement des officiers de réserve du corps technique et administratif du service de santé des armées parmi les sous-officiers de réserve — `CIRC-15423`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 2EME SERIE — `CIRC-24467`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. DEUXIEME SERIE — `CIRC-22637`
+- CIRCULAIRE N° FP/1510 du ministre délégué auprès du Premier ministre, chargé de la fonction publique et des réformes administratives, relative au développement de l'horaire variable dans les services de l'Etat — `CIRC-10758`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 3EME SERIE — `CIRC-23929`
+- CIRCULAIRE N° 12918/SD/CAB/DECO relative aux modalités d'abandon des traitements de la Légion d'honneur et de la médaille militaire au profit de la société d'entraide des membres de la Légion d'honneur et de la société nationale mutualiste des médaillés militaires — `CIRC-18695`
+- INSTRUCTION N° 298/DEF/EMAT/BOMA/E relative à la formation des informaticiens militaires du premier degré dans l'armée de terre — `CIRC-20684`
+- PAIEMENT DES PENSIONS D'AYANTS CAUSE CONCEDEES EN APPLICATION DE L'ARTICLE L. 37 BIS DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITES — `CIRC-22372`
+- Circulaire DRT n° 1983/05 du 15 mars 1983 relative à l'application des articles 1 à 5 de la loi du 4 août 1982 concernant les libertés des travailleurs dans l'entreprise — `CIRC-2470`
+- INFORMATIONS RELATIVES A LA CAISSE DES DEPOTS ET CONSIGNATIONS ET AUX SUBDIVISIONS TERRITORIALES DU COMPTE A.C.O.S.S. REDRESSEMENT DES ERREURS — `CIRC-22900`
+- INSTRUCTION N° 30505/DEF/DAJ/MDE relative aux concours apportés par les artistes de métier privés pour la réalisation des constructions immobilières édifiées par le ministère de la défense — `CIRC-19416`
+- MISE EN PLACE DES CREDITS DESTINES A LA FORMATION INITIALE DES ELEVES INSTITUTEURS — `CIRC-23118`
+- INSTRUCTION relative à la revue historique des armées — `CIRC-21059`
+- ACCEPTATION PAR LA BANQUE DE FRANCE DES CHEQUES DE VOYAGE — `CIRC-22490`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 3EME SERIE — `CIRC-25419`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 4EME SERIE — `CIRC-23107`
+- CIRCULAIRE N° 15457 relative à la consultation de textes non publiés — `CIRC-19468`
+- INSTRUCTION TECHNIQUE GÉNÉRALE n° 2000/DEF/EMAT/SH/D relative à la conservation, au versement et à la communication des archives — `CIRC-15022`
+- INSTRUCTION GÉNÉRALE N° 10277/DEF/DAJ/AA/2 relative aux transports militaires par voie ferrée — `CIRC-12172`
+- CONTRIBUTION EXCEPTIONNELLE DE SOLIDARITE — `CIRC-22058`
+- INSTRUCTION N° 83-63/B1-PR du ministre de l'économie et des finances relative à la mise en uvre de la contribution exceptionnelle de solidarité instituée en faveur des travailleurs privés d'emploi — `CIRC-13167`
+- CAISSE D'AIDE A L'EQUIPEMENT DES COLLECTIVITES LOCALES. (EMPRUNTS PERMANENTS DE LA C.A.E.C.L.) — `CIRC-24255`
+- INSTRUCTION N° 20410/DEF/DAJ/FM/1 relative à l'application des dispositions de l'article 5 de la loi du 30 octobre 1975 — `CIRC-18702`
+- CIRCULAIRE NA?A 295/DEF/EMAT/MO/ORG relative ? l'appellation des unit??s de l'aviation l??g?sre de l'arm??e de terre — `CIRC-4912`
+- Clubs Unesco — `CIRC-794`
+- Circulaire n° 83-94 du 8 avril 1983 commentant les dispositions applicables à Paris, Marseille, Lyon et aux communes fusionnées prévues par la loi n° 82-1169 du 31 décembre 1982 relative à l'organisation administrative de Paris, Marseille, Lyon et des établissements publics de coopération intercommunale — `CIRC-27390`
+- Mise en place de la politique départementale de l'Education surveillée — `CIRC-1739`
+- Application au personnel relevant du ministère de l'Education nationale des dispositions de la circulaire B-2 A/98 et FP no 1475 du 20 juillet 1982 relative aux autorisations d'absence pouvant être accordées au personnel de l'Administration pour soigner un enfant malade ou pour en assurer momentanément la garde — `CIRC-795`
+- CIRCULAIRE N° 3-310140/CN/R relative aux turbines à gaz en service sur les bâtiments de la marine nationale. Procédure d'information technique — `CIRC-16001`
+- INSTRUCTION N° 381612/DGA/DPAG relative aux enseignements de spécialisation dispensés par l'école nationale supérieure de l'aéronautique et de l'espace ou par l'école nationale supérieure de techniques avancées — `CIRC-20501`
+- NOTE-CIRCULAIRE N° 19067 relative à la prise en compte pour les ouvriers de l'État des services de sous-officiers de carrière ou de militaires non officiers engagés — `CIRC-12101`
+- AUGMENTATION AU 1ER AVRIL 1983 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-22823`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1983 — `CIRC-22867`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23436`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 7EME SERIE — `CIRC-25258`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 7EME SERIE — `CIRC-22752`
+- INSTRUCTION N° 198/DEF/CMa/4 bis relative aux cessions de combustibles, carburants et lubrifiants — `CIRC-6327`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 4EME SERIE — `CIRC-23327`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 5EME SERIE — `CIRC-22769`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 6EME SERIE — `CIRC-25082`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 6EME SERIE — `CIRC-21923`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 8EME SERIE — `CIRC-23566`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 5EME SERIE — `CIRC-23521`
+- INSTRUCTION INTERMINIST??RIELLE relative ? l'organisation op??rationnelle de l'aide m??dicale en mer — `CIRC-5512`
+- Instruction interministérielle du 29 avril 1983 relative à l’aide médicale en mer — `CIRC-26614`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23441`
+- FRAIS DE POURSUITES EN MATIERE DE CONTRIBUTIONS DIRECTES, DE TAXES, DE PRODUITS ASSIMILES, D'AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-24385`
+- Circulaire DRT du 6 mai 1983 concernant l'application de l'article L.434-8 de la loi n° 82-915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel — `CIRC-2482`
+- AIDE A LA MECANISATION AGRICOLE — `CIRC-23949`
+- CIRCULAIRE NA?A B-6/B-77 relative au versement destin?? aux transports en commun — `CIRC-4322`
+- Circulaire du 9 mai 1983 relative aux piscines et à la mise en conformité des installations existantes — `CIRC-20444`
+- Tutelle du pilotage maritime — `CIRC-26676`
+- Validité du baccalauréat européen sur le territoire de la République française — `CIRC-796`
+- INSTRUCTION N° 13100/DEF/GEND/LOG/MAT/3 relative au couchage et à l'ameublement de service dans la gendarmerie — `CIRC-11588`
+- CIRCULAIRE N° 31385/DEF/DPC/RGB/1 relative au régime de rémunération des personnels civils en service à l'étranger — `CIRC-10022`
+- CONTRIBUTION EXCEPTIONNELLE DE SOLIDARITE — `CIRC-22203`
+- TAXE PARAFISCALE PERCUE POUR LE COMPTE DE LA CAISSE NATIONALE DE L'ENERGIE — `CIRC-22502`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/A/80 (budget) et N° FP/1514(fonction publique) relative à l'application aux personnels ouvriers de l'État mensualisés, mais non affiliés au régime des pensions des ouvriers des établissements industriels de l'État, des dispositions de l'article 7 de l'ordonnance n° 82-297 du 31 mars 1982 (A)relative, notamment, à la cessation d'activité des fonctionnaires et des agents de l'État et des établissements publics de l'État à caractère administratif — `CIRC-20673`
+- CIRCULAIRE NA?A 2649/DEF/CGA/AMG/RM relative ? la proc??dure ? respecter en cas de d??p?Zt de bilan, de r?sglement judiciaire ou de liquidation des biens d'une entreprise titulaire de march??s pass??s par les services du minist?sre de la d??fense ou susceptible de se voir attribuer des march??s de ces services — `CIRC-4182`
+- CIRCULAIRE N° FP/1515 du secrétaire d'Etat auprès du Premier ministre chargé de la fonction publique et des réformes administratives, relative à l'accès des mères de trois enfants aux emplois publics — `CIRC-26154`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1983. 9EME SERIE — `CIRC-24678`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 8EME SERIE — `CIRC-24272`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 10EME SERIE — `CIRC-23713`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 9EME SERIE — `CIRC-24391`
+- EMISSIONS OBLIGATAIRES — `CIRC-22230`
+- INSTRUCTION relative aux engagements internationaux intéressant le département de la défense — `CIRC-7039`
+- CIRCULAIRE N° 182/DEF/EMAA/LEG fixant les conditions dans lesquelles les personnels des formations musicales de l'armée de l'air peuvent prêter leur concours à titre individuel — `CIRC-20205`
+- RECOUVREMENT DE L'IMPOT DIRECT. OBLIGATIONS DES CONJOINTS EN MATIERE D'IMPOT SUR LE REVENU — `CIRC-25137`
+- Conditions de navigation (temps de service total) exigées des candidats aux concours de pilotage. Services effectués dans un CROSS — `CIRC-26629`
+- RECOUVREMENT DE L'IMPOT DIRECT. IMPOT SUR LE REVENU DU AU TITRE DE 1982 — `CIRC-22464`
+- CIRCULAIRE NA?A 274/EMM/OPS/TRANS relative aux petites op??rations transmissions ? terre (POTRA) — `CIRC-4273`
+- Circulaire n° 00186 DNA du 3 juin 1983 relative au service d’alerte (PIA et PIO) — `CIRC-27959`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 11EME SERIE — `CIRC-24399`
+- Contrôle du respect des obligations vaccinales (Voir art. L 3111-1 à L 3112-5 du Code de la santé publique, RLR 505-0) — `CIRC-798`
+- INSTRUCTION relative au classement des douilles et des projectiles — `CIRC-3482`
+- ACTIONS DE LA SICAV BOURSE-INVESTISSEMENTS — `CIRC-24194`
+- INSTRUCTION N° 506/SHOM/EM relative à l'exécution de travaux hydrographiques sur les routes réglementées — `CIRC-17034`
+- INSTRUCTION N° 80001/DEF/INT/PBF/PRI relative à l'exécution en temps de paix des transports de matériels par voie navigable (dispositions administratives propres à l'armée de terre) — `CIRC-15624`
+- INSTRUCTION N° 1912/DEF/INT/AG/S N° 700/DEF/CMa :1 N° 12600/DEF/DCCA/FIN/R/1 relative au régime de solde du personnel placé dans les différentes positions prévues par le statut général des militaires — `CIRC-20556`
+- INSTRUCTION N° 3360/DEF/PMAT/EG/B relative aux règles d'utilisation du livret matricule des personnels non officiers sous contrat ou de carrière — `CIRC-7295`
+- Règlementation financière et comptable des secrétariats-greffes des juridictions civiles et pénales — `CIRC-8769`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23435`
+- OBLIGATIONS RENOUVELABLES DU TRESOR (O.R.T.) — `CIRC-21885`
+- REFORME DU REGIME DE LA SOUS-TRAITANCE DANS LES MARCHES PUBLICS — `CIRC-21963`
+- COTISATION PERCUE SUR LES BOISSONS ALCOOLIQUES ET LES TABACS — `CIRC-22455`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1983 11EME SERIE — `CIRC-22813`
+- INSTRUCTION N° 30720/DEF/C/28 relative à l'introduction et à l'utilisation à l'intérieur des enceintes et établissements militaires de postes émetteurs-récepteurs fonctionnant sur les canaux banalisés (C.B.) — `CIRC-14111`
+- CIRCULAIRE N° 146/EMM/MAT/ST relative aux mesures de protection contre les chutes — `CIRC-8843`
+- Photocopies d'actes d'état civil — `CIRC-745`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1983. 10EME SERIE — `CIRC-24230`
+- TAXE SUR LA VALEUR AJOUTEE. APPLICATION DU REGIME SIMPLIFIE AGRICOLE AUX COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX EXPLOITANT DIRECTEMENT LEURS DOMAINES AGRICOLES OU LEURS BOIS ET FORETS — `CIRC-23148`
+- COMPLEMENT DE TAXES PAR MODULATION DES TAUX DE LA TAXE DE STATISTIQUE ET DE LA TAXE SUR LES CEREALES — `CIRC-24250`
+- APUREMENT DES COMPTES DES CHAMBRES D'AGRICULTURE. THEMES DE VERIFICATION — `CIRC-22575`
+- Réglementation du lamanage dans les ports maritimes — `CIRC-26886`
+- CIRCULAIRE NA?A 18020/DEF/GEND/LOG/ADM relative ? la comptabilit?? automatis??e des mat??riels dans la gendarmerie — `CIRC-4804`
+- CIRCULAIRE N° 18010/DEF/GEND/LOG/ADM relative à la comptabilité non automatisée des matériels dans la gendarmerie — `CIRC-19409`
+- INSTRUCTION N° 18000/DEF/GEND/LOG/ADM relative à la gestion et à la comptabilité des matériels dans la gendarmerie — `CIRC-10133`
+- RECOUVREMENT DE L'IMPOT DIRECT. NOTIFICATION PERIODIQUE DE DECISIONS DE JURISPRUDENCE — `CIRC-23165`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 13EME SERIE — `CIRC-23390`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 12EME SERIE — `CIRC-22436`
+- FORMATION PROFESSIONNELLE — `CIRC-24134`
+- INSTRUCTION N° 11602/DGA/DPAG/SPM/1 relative à la constatation et à l'enregistrement des services sous-marins commandés — `CIRC-13585`
+- PENSIONS CONCEDEES AUX FONCTIONNAIRES ADMIS AU BENEFICE DE LA CESSATION ANTICIPEE OU DE LA CESSATION PROGRESSIVE D'ACTIVITE OU AYANT EFFECTUE DES SERVICES A TEMPS PARTIEL — `CIRC-21991`
+- Circulaire du 1er juillet 1983 prise pour application de l’arrêté du 1er juillet 1983 relatif au VFR de nuit hélicoptère — `CIRC-28074`
+- MISSIONS TEMPORAIRES A L'ETRANGER — `CIRC-24779`
+- TAXES PARAFISCALES SUR LES PRUNEAUX IMPORTES ET SUR LE SECTEUR DU CUIR PERCUES PAR L'ADMINISTRATION DES DOUANES ET DROITS INDIRECTS — `CIRC-22619`
+- CREANCES ETRANGERES A L'IMPOT ET AU DOMAINE — `CIRC-23889`
+- SOCIETES DE COURSES DE CHEVAUX — `CIRC-23116`
+- durée des congés annuels applicables aux chefs des services départementaux en fonction dans les départements d'outre-mer — `CIRC-3285`
+- CONTRIBUTION SUR LES REVENUS DES PERSONNES PHYSIQUES DESTINEE AU FINANCEMENT DES REGIMES DE SECURITE SOCIALE — `CIRC-25440`
+- FONDS NATIONAL DES ORGANISATIONS PROFESSIONNELLES DE L'ARTISANAT — `CIRC-22560`
+- AUGMENTATION AU 1ER JUILLET 1983 DES PENSIONS MILITAIRES D'INVALIDITE ET VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-22549`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JUILLET 1983 — `CIRC-25063`
+- INSTRUCTION N° 1300/DEF/EMAT/OL/6 relative au rôle et aux attributions du directeur du service de santé de région militaire coordonnateur des moyens santé de la zone de défense — `CIRC-16026`
+- Transports Exceptionnels — `CIRC-26725`
+- Circulaire du 22/07/83 relative aux installations d'élimination de déchets — `CIRC-28886`
+- INSTRUCTION N° 135061/DEF/PMAT/CAB/1 relative au recueil des informations concernant les risques graves énumérés dans la nomenclature des critères qui caractérisent les « titres de paix » — `CIRC-15374`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24212`
+- CIRCULAIRE N° B/6/B/98 relative au versement destiné aux transports en commun — `CIRC-14507`
+- Circulaire du 27 juillet 1983 portant mise en œuvre de l'article 74 de la loi du 7 janvier 1983 relative à la répartition des compétences entre les communes, les départements, les régions de l'Etat. Section Urbanisme — `CIRC-27407`
+- RAPATRIEMENT DES FONCTIONNAIRES ADMIS AU BENEFICE DE LA CESSATION ANTICIPEE D'ACTIVITE DANS UN D.O.M. OU VICE VERSA — `CIRC-24006`
+- ENCAISSEMENT DES RECETTES. DELIVRANCE DE DECLARATIONS DE RECETTES. SIMPLIFICATION DE SERVICE — `CIRC-22401`
+- Transfert de compétence en matière de formation professionnelle continue et d'apprentissage. (Application de la section IV du titre II de la loi no 83-8 du 7 janvier 1983, devenue art. L 214-12 à L 214-14 du Code de l'éducation) — `CIRC-25558`
+- Transfert de compétence en matière de formation professionnelle continue et d'apprentissage. (Application de la section IV du titre II de la loi no 83-8 du 7 janvier 1983, devenue art. L 214-12 à L 214-14 du Code de l'éducation) — `CIRC-800`
+- Circulaire DGS/PGE/1.B n° 914 du 02/08/83 relative au règlement sanitaire départemental type — `CIRC-28530`
+- TAXES PARAFISCALES SUR LES CONSERVES DE PETITS POIS, SUR LES CHAMPIGNONS DE COUCHE, ET SUR LES CONSERVES, CONCENTRES ET JUS DE TOMATES — `CIRC-22659`
+- INSTRUCTION N° 1633/DEF/INT/AG/CT relative à l'administration et à la comptabilité intérieures des corps de troupe. Régime du temps de guerre — `CIRC-7308`
+- PIECES JUSTIFICATIVES DES DEPENSES DANS LE SECTEUR PUBLIC LOCAL — `CIRC-23238`
+- TAXES SUR LES CERTIFICATS D'IMMATRICULATION PERCUES PAR LES REGISSEURS DES PREFECTURES — `CIRC-22669`
+- CIRCULAIRE N° 2880/DEF/DCSSA/2/TEC relative au contrôle de la bonne exécution des examens dans les laboratoires de biologie médicale et de biochimie des hôpitaux des armées — `CIRC-17663`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/1521 et N° B/A/108relative à l'intégration dans les corps de fonctionnaires des catégories C et D des agents non titulaires de l'Etat — `CIRC-13140`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24090`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 12EME SERIE — `CIRC-25459`
+- INSTRUCTION N° 197/EMM/OPS/PLANS relative à l'emploi des chiens militaires de la marine — `CIRC-7944`
+- GESTION COMMUNE DE LA TRESORERIE DES ORGANISMES DE SECURITE SOCIALE — `CIRC-23989`
+- INSTRUCTION N° 17317/DEF/DCSN/R fixant les modalités d'application de la convention franco-tunisienne du 18 mars 1982 relative aux obligations du service national en cas de double nationalité — `CIRC-16335`
+- INSTRUCTION N° 180/EMM/AERO relative aux trophées de la sécurité des vols de la marine — `CIRC-16464`
+- INSTRUCTION N° 31195/DEF/DCCA/AG/3 relative à l'attribution des prestations d'alimentation aux mess rang sur la base d'un forfait — `CIRC-10210`
+- LIBELLE DES CHEQUES SUR LE TRESOR EMIS EN REGLEMENT DES BOURSES SCOLAIRES — `CIRC-22640`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 - 15EME SERIE — `CIRC-24269`
+- SIMPLIFICATION DE SERVICE APPLICABLE AUX POSTES COMPTABLES NON DOTES DE MATERIELS MECANOGRAPHIQUES — `CIRC-22282`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23765`
+- CIRCULAIRE N° 31171/DEF/DCCA/AG/2 N° 2476/DEF/DCMAA/SDAF/PC relative aux cantines civiles de l'armée de l'air — `CIRC-16948`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1983. 14EME SERIE — `CIRC-23855`
+- CONTRIBUTION SUR LES REVENUS DES PERSONNES PHYSIQUES DESTINEE AU FINANCEMENT DES REGIMES DE SECURITE SOCIALE — `CIRC-22304`
+- Publication d'une instruction générale sur l'organisation économique et financière des établissements publics d'enseignement et de formation — `CIRC-801`
+- CIRCULAIRE N° 469/EMM/OPS/TRANS relative à la détention et à l'utilisation d'émetteurs-récepteurs de radiocommunication dans les enceintes et établissements militaires et à bord des bâtiments de la marine — `CIRC-18033`
+- INSTRUCTION N° 3074/DEF/EMAT/EMPL/OEO relative à la réforme des chiens militaires de l'armée de terre — `CIRC-6832`
+- CIRCULAIRE N° 3068/DEF/DPMAA/AD/P/MIL/2/MAJ/M/1 relative au séjour en République fédérale d'Allemagne (RFA) et à Berlin — `CIRC-18222`
+- OFFICE NATIONAL DES FORETS. VENTE DES COUPES ET DES PRODUITS DES COUPES DANS LES BOIS ET FORETS AU REGIME FORESTIER — `CIRC-23728`
+- REDEVANCES PERCUES A L'OCCASION DE LA DELIVRANCE DES COPIES DE PIECES DE PROCEDURES PENALES DANS LES SECRETARIATS - GREFFES DES COURS ET TRIBUNAUX — `CIRC-23309`
+- Conséquences du nouveau régime des congés annuels institué par la circulaire FP/n° 1452 du 16 mars 1982, sur la durée des congés bonifiés accordés aux magistrats et fonctionnaires civils de l'Etat — `CIRC-2325`
+- Conséquences du nouveau régime des congés annuels institué par la circulaire FP/n° 1452 du 16 mars 1982, sur la durée des congés bonifiés accordés aux magistrats et fonctionnaires civils de l'Etat — `CIRC-26278`
+- INSTRUCTION INTERMINISTÃRIELLE relative aux attributions du maire en matiÃ¨re d'exÃ©cution et de rÃ¨glement des rÃ©quisitions effectuÃ©es dans sa commune dans le cadre de l'ordonnance du 6 janvier 1959 — `CIRC-26170`
+- INSTRUCTION NA?A 393/DEF/CMa/4 bis relative aux produits de lutte contre les pollutions marines : approvisionnements, stockage et gestion — `CIRC-4531`
+- Protection juridique des fonctionnaires victimes de menaces et attaques, à l'occasion de leurs fonctions. Application des dispositions de l'article 11, alinéa 3, de la loi no 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires — `CIRC-802`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 - TREIZIEME SERIE : — `CIRC-22975`
+- INSTRUCTION NA?A 25200/DEF/GEND/LOG/ADM relative ? l'organisation et au fonctionnement des foyers dans la gendarmerie — `CIRC-4748`
+- INSTRUCTION N° 1515/DEF/EMA/OL/2 sur les filiations et l'héritage des traditions des unités — `CIRC-12310`
+- CONTRIBUTION SUR LES REVENUS DES PERSONNES PHYSIQUES DESTINEE AU FINANCEMENT DES REGIMES DE SECURITE SOCIALE — `CIRC-25407`
+- Circulaire DRT n° 1983/12 du 27 septembre 1983 relative à l'établissement de la liste des organismes appelés à dispenser la formation économique aux membres titulaires des comités d'entreprise (Art. L 434-10 du code du travail) — `CIRC-2473`
+- CIRCULAIRE NA?A 50641/DEF/SGA/SCOMI relative aux modalit??s de publication au Journal officiel et au Bulletin officiel des arm??es des questionnaires et formulaires administratifs — `CIRC-5360`
+- CIRCULAIRE N° 49765 relative à certaines opérations de commerce réalisées hors du territoire national portant sur des matériels de guerre, armes et munitions et des matériels assimilés — `CIRC-21319`
+- REGIES DE RECETTES ET REGIES D'AVANCES DES ETABLISSEMENTS PUBLICS NATIONAUX D'ENSEIGNEMENT — `CIRC-24574`
+- REGIES D'AVANCES ET DE RECETTES DES ETABLISSEMENTS PUBLICS NATIONAUX D'ENSEIGNEMENT ET DE FORMATION PROFESSIONNELLE AGRICOLES — `CIRC-22463`
+- SERVICE FINANCIER DES EMPRUNTS OBLIGATAIRES DES GROUPEMENTS DE SINISTRES ET ASSOCIATIONS SYNDICALES DE RECONSTRUCTION — `CIRC-23497`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 14EME SERIE — `CIRC-24424`
+- CIRCULAIRE N° B/6/B/136 du ministre de l'économie, des finances et du budget relative au versement destiné aux transports en commun — `CIRC-5924`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX - 1983 16EME SERIE — `CIRC-24871`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX - 1983 17EME SERIE — `CIRC-23647`
+- Dossiers administratifs des entreprises industrielles, artisanales et commerciales — `CIRC-746`
+- INSTRUCTION N° 2430/DEF/DCSSA/2/ENS relative à la formation des officiers d'active et de réserve du service de santé des armées à la réanimation de l'avant — `CIRC-17731`
+- INSTRUCTION N° 31/DEF/DPMM/SEC relative à la procédure à suivre pour adresser au département certaines pièces de correspondance destinées à la direction du personnel militaire de la marine — `CIRC-18269`
+- Conservation des listes communales de recensement des classes et des dossiers de recensement versés aux Archives départementales — `CIRC-108`
+- Pratique du tri chronologique dans les archives contemporaines — `CIRC-744`
+- Circulaire n° 83-71 du 21 octobre 1983 relative à l'application des dispositions du décret du 23 septembre 1983 concernant l'entrée en vigueur de la section II, relative à l'urbanisme, du titre II de la loi n° 83-8 du 7 janvier 1983 modifiée — `CIRC-27377`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES NIMES — `CIRC-24167`
+- Circulaire DRT n° 1983/13 du 25 octobre 1983 concernant l'application de la loi n° 82/915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel — `CIRC-2478`
+- Circulaire DRT n° 1983/15 du 25 octobre 1983 relative à la nouvelle législation de la négociation collective — `CIRC-2481`
+- CIRCULAIRE NA?A 3667/DEF/DCSSA/2/EPID relative ? la vaccination antiamarile dans la r??gion Antilles-Guyane — `CIRC-3470`
+- Instruction du 27/10/1983 n° 83.01.391.0.0 sur les conditions de vérification des compteurs d'énergie thermique non approuvés — `CIRC-1554`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 - 18EME SERIE — `CIRC-23293`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 15EME SERIE — `CIRC-22176`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23636`
+- Couverture des risques encourus par les fonctionnaires et agents de l'Etat à l'occasion d'activité syndicale — `CIRC-2328`
+- INSTRUCTION N° 930/DEF/DPMM/RES relative à la tenue du dossier individuel du personnel de réserve non officier de la marine nationale — `CIRC-17420`
+- INSTRUCTION N° 941/DEF/DPMM/RES relative aux sanctions statutaires prononcées à l'égard des réservistes non officiers de la marine nationale — `CIRC-10206`
+- CIRCULAIRE N° FP/1535 du secrétariat d'État auprès du Premier ministre chargé de la fonction publique et des réformes administratives relative à l'emploi des calculatrices électroniques durant les épreuves des examens et concours administratifs dans la fonction publique — `CIRC-6952`
+- Emploi des calculatrices électroniques durant les épreuves des examens et concours administratifs dans la fonction publique — `CIRC-2329`
+- Enseignement des règles générales de sécurité dans les écoles et les collèges — `CIRC-803`
+- AUGMENTATION AU 1ER NOVEMBRE 1983 DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-23352`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER NOVEMBRE 1983 — `CIRC-23681`
+- LE COMPTE D'EPARGNE EN ACTION (C.E.A.) — `CIRC-24790`
+- INSTRUCTION N° 1637/DEF/INT/AG/CT relative au traitement en procédure automatisée de la comptabilité et du suivi de gestion des foyers de l'armée de terre — `CIRC-9918`
+- INSTRUCTION NA?A 9500/DEF/DCE/DIR/200 sur la conservation et le versement des archives du service des essences des arm??es (SEA) — `CIRC-5789`
+- INSTRUCTION N° 171/EMM/LOG/EF relative aux bâtiments de soutien logistique et bâtiments ateliers, organisation et fonctionnement du service « soutien » — `CIRC-8385`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX - 1983 - 19EME SERIE — `CIRC-23114`
+- NOTE-CIRCULAIRE NA?A 33193/DEF/DPC/RGB/3 relative au cumul de l'indemnit?? pour cong??s non pris avec l'indemnit?? exceptionnelle d'attente de pension — `CIRC-5516`
+- INSTRUCTION N° 2024/DEF/CMa/5 concernant l'accès de jeunes femmes aux cycles d'instruction des élèves officiers de réserve du commissariat de la marine — `CIRC-6023`
+- INSTRUCTION N° 244/EMM/LOG/TAR relative au ravitaillement des forces maritimes en zones maritimes Antilles-Guyane (ZMAG) et océan Indien (ZMOI) — `CIRC-20402`
+- INSTRUCTION N° 1524/DEF/EMAT/EP/L fixant les conditions d'admission et le régime de la scolarité dans les lycées militaires de l'armée de terre — `CIRC-6212`
+- MODALITES DE PRISE EN CHARGE ET DE VENTE DES TIMBRES MOBILES DESTINES A LA PERCEPTION DE LA TAXE COMMUNALE SUR LES VEHICULES PUBLICITAIRES — `CIRC-24316`
+- INSTRUCTION PROVISOIRE N° 32190/DEF/GEND/LOG/BDG pour la mise en uvre du budget organique dans la gendarmerie — `CIRC-15406`
+- NOTE-CIRCULAIRE N° 62/DEF/CMa/6 relative au contentieux maritime — `CIRC-14510`
+- ACCORD SALARIAL DU 22 NOVEMBRE 1982 — `CIRC-23639`
+- APPROVISIONNEMENT ET DEGAGEMENT DE LA CAISSE ET DU COMPTE COURANT POSTAL DES RECEVEURS DES ADMINISTRATIONS FINANCIERES — `CIRC-23179`
+- Préparation du retour sur le territoire national des enfants de ressortissants français résidant à l'étranger — `CIRC-804`
+- CONTRIBUTION AU PROFIT DU FONDS DE COMPENSATION DES RISQUES DE L'ASSURANCE DE LA CONSTRUCTION — `CIRC-25192`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 20EME SERIE — `CIRC-24916`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 16EME SERIE — `CIRC-21917`
+- Education physique et sportive à l'école maternelle et élémentaire. Premières recommandations pour la mise en œuvre des nouvelles actions pédagogiques et éducatives concernant l'éducation physique et sportive à l'école. Sensibilisation, information et formation des enseignants et des personnels concernés — `CIRC-806`
+- Modalités de l'inspection des personnels enseignants — `CIRC-807`
+- SAISIE - ARRET ET CESSION DES REMUNERATIONS DU TRAVAIL — `CIRC-22453`
+- Inhalation volontaire et à répétition des colles et des solvants chez les enfants et les adolescents — `CIRC-808`
+- Instruction du 16/12/1983 n°83.1.02.430.0.0 l'étendue de la plage des débits d'un mesureur turbine utilisé pour le mesurage des liquides autres que l'eau — `CIRC-1628`
+- CIRCULAIRE N° B/2-A/158 et N° P/26du ministre de l'économie, des finances et du budget, relative à l'application du décret n° 82-1080 du 17 décembre 1982 (BOC, 1983, p. 1744) complétant les dispositions du décret n° 75-725 du 6 août 1975 (BOC, p. 4143 ) — `CIRC-17949`
+- COMPTABILITE DE L'ETAT — `CIRC-23022`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983. 21EME SERIE — `CIRC-22242`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1983 DIX-SEPTIEME SERIE — `CIRC-22457`
+- CIRCULAIRE du secr??taire d'Etat aupr?ss du Premier ministre, charg?? de l'environnement et de la qualit?? de la vie relative aux installations class??es (application de la directive communautaire A\< S??veso A\> — `CIRC-5676`
+- RECOUVREMENT DE L'IMPOT DIRECT. NOTIFICATION PERIODIQUE DE DECISIONS DE JURISPRUDENCE — `CIRC-24826`
+- Garde et gestion des valeurs mobilières appartenant à la clientèle des services extérieurs du Trésor — `CIRC-24213`
+
+## 1984
+
+- MODALITES DE REMBOURSEMENT DES FRAIS DE DEPLACEMENT. BONS DE TRANSPORT — `CIRC-22983`
+- REJET DE CHEQUES EN CHAMBRE DE COMPENSATION — `CIRC-22937`
+- Bourses nationales d'études du second degré. Bourses d'enseignement supérieur. Jeunes de seize à vingt-cinq ans en formation initiale et récurrente. Année scolaire 1983-1984 — `CIRC-810`
+- INSTRUCTION PARTICULIÈRE N° 869/DEF/C/8/SAACMA relative à l'organisation des commissions de prévention des accidents de circulation dans les armées — `CIRC-6663`
+- INSTRUCTION N° 1/EMM/MAT relative aux rapports périodiques à établir par les bâtiments en construction ou en armement pour essais — `CIRC-17353`
+- Circulaire n° 84-04 du 10 janvier 1984 relative à l'application des dispositions de l'article L. 121-9 du code de l'urbanisme et du décret n° 83-810 du 9 septembre 1983 relatives à la commission de conciliation — `CIRC-27332`
+- INSTRUCTION N° 131/DEF/EMAT/INS/IS codifiant les conditions de recrutement et de formation des cadres spécialistes destinés aux formations géographiques — `CIRC-8338`
+- INSTRUCTION N° 84-5-B/3 relative à la restitution des sommes indûment perçues à titre de retenue pour pension, mesures de déconcentration et de simplification administrative — `CIRC-11439`
+- RESTITUTION DE SOMMES INDUMENT PERCUES A TITRE DE RETENUE POUR PENSION. MESURES DE DECONCENTRATION ET DE SIMPLIFICATION ADMINISTRATIVE — `CIRC-24753`
+- Emploi par les élèves des écoles élémentaires et des établissements d'enseignement du second degré de leurs bicyclettes comme moyen de déplacement en groupe — `CIRC-811`
+- INSTRUCTION NA?A 1000/DEF/GEND/LOG/ADM relative aux conditions d'organisation des manifestations dans les formations de la gendarmerie nationale — `CIRC-4927`
+- INSTRUCTION INTERMINISTÉRIELLE relative à la participation des armées à des missions relevant d'autres départements ministériels — `CIRC-10730`
+- INSTRUCTION PROVISOIRE INTERARMÉES N° 30075/DEF/DFAJ/MDE/30 relative à la participation des armées à l'élaboration des documents d'urbanisme et à l'aménagement du territoire — `CIRC-12959`
+- Instruction relative à la participation des armées à des missions relevant d'autres départements ministériels — `CIRC-2005`
+- IMPOT SUR LE REVENU ET CONTRIBUTION SOCIALE — `CIRC-23667`
+- INSTRUCTION N° 84-001/DEF/APM/EO relative aux normes médicales d'aptitude des personnels de la justice militaire — `CIRC-21633`
+- RADIATION DE CERTAINES PENSIONS D'AYANTS CAUSE — `CIRC-23585`
+- Attribution d'une allocation spéciale en faveur de certains fonctionnaires et agents de l'Etat et des établissements publics à caractère administratif de l'Etat en service à l'intérieur de la zone de compétence de l'autorité organisatrice des transports parisiens qui, en raison de l'importance de leur handicap, ne peuvent utiliser les transports en commun entre leur résidence habituelle et leur lieu de travail — `CIRC-2331`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/2/A/9 et N° FP/1542relative à l'attribution d'une allocation spéciale en faveur de certains fonctionnaires et agents de l'Etat et des établissements publics à caractère administratif de l'Etat en service à l'intérieur de la zone de compétence de l'autorité organisatrice des transports parisiens qui, en raison de l'importance de leur handicap, ne peuvent utiliser les transports en commun entre leur résidence habituelle et leur lieu de travail — `CIRC-8983`
+- AUGMENTATION AU 1ER JANVIER 1984 DES PENSIONS MILITAIRES D'INVALIDITE ET DE VICTIMES DE GUERRE, ET DES RETRAITES DU COMBATTANT — `CIRC-23141`
+- Circulaire du 24/01/84 relative à la formation des prescriptions relatives aux rejets d'eaux résiduaires industrielles dans un ouvrage collectif — `CIRC-28316`
+- CIRCULAIRE portant sur la référence aux normes dans les marchés publics et dans la réglementation — `CIRC-15668`
+- COMPTABILITE DES POSTES CENTRALISATEURS. BALANCE MENSUELLE DES COMPTES — `CIRC-22150`
+- CONTROLE DES EMPLOIS — `CIRC-25473`
+- FORMATION PROFESSIONNELLE — `CIRC-24852`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-24021`
+- INSTRUCTION NA?A 30156/DEF/DFAJ/MDE/30 relative au r??gime des servitudes int??ressant la d??fense dans le cadre de la l??gislation concernant les documents d'urbanisme et l'am??nagement du territoire — `CIRC-4782`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24671`
+- FRAIS D'ASSIETTE ET DE PERCEPTION SUR LE PRODUIT DE LA COTISATION SUR LE TABAC, INSTITUEE AU PROFIT DE LA CAISSE NATIONALE D'ASSURANCE MALADIE — `CIRC-22409`
+- Indemnité de logement des instituteurs — `CIRC-812`
+- Circulaire DPP/SEI/CL/CBG n° 559 du 10/02/84 relative aux installations classées pour la protection de l'environnement. Instruction technique relative aux activités de fabrication de produits contenant de l'amiante tels que papiers, cartons, filtres, textiles, produits moulés isolants, feuilles et joints — `CIRC-28799`
+- Instruction générale sur les régies de recettes et les régies d'avances instituées auprès des missions diplomatiques, des postes consulaires et représentations permanentes de la France auprès d'organismes internationaux à l'étranger dans les pays relevant de la compétence du trésorier-payeur général pour l'étranger des payeurs généraux et des payeurs auprès des ambassades — `CIRC-7159`
+- Service des amendes et condamnations pécuniaires - Tome 1 — `CIRC-24652`
+- Circulaire du 13 février 1984 relative au titre véhicules sur piste du RGIE modifié par les décrets n°87-699 du 21 août 1987 et n°95-694 du 3 mai 1995 — `CIRC-28774`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER JANVIER 1984 — `CIRC-22798`
+- CIRCULAIRE N° B/2-E/19 du secrétaire d'Etat chargé du budget, relative aux voyages de service par avion — `CIRC-7994`
+- AUGMENTATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25048`
+- RELEVEMENT, A COMPTER DU 1ER JANVIER 1984, DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME MUTUELLE DE RETRAITES DES AGENTS DES CHEMINS DE FER SECONDAIRES D'INTERET GENERAL, DES CHEMINS DE FER D'INTERET LOCAL ET DES TRAMWAYS — `CIRC-24669`
+- AVANTAGES FAMILIAUX RATTACHES AUX PENSIONS DE L'ETAT DONT LES TITULAIRES RESIDENT A L'ETRANGER — `CIRC-24122`
+- LOTERIE NATIONALE — `CIRC-23961`
+- TAXES PARAFISCALES — `CIRC-22947`
+- RECOUVREMENT DE L'IMPOT DIRECT. POURSUITES INDIVIDUELLES. DROIT DE COMMUNICATION DES COMPTABLES DU TRESOR — `CIRC-22668`
+- CIRCULAIRE N° 3610/DEF/DCSSA/1/RA/1 relative au maintien dans les cadres de réserve du service de santé des armées, radiation et admission à l'honorariat — `CIRC-7709`
+- LA SUSPENSION DE PAIEMENT ET LA REQUISITION DE PAIEMENT DANS LE SECTEUR PUBLIC LOCAL — `CIRC-24125`
+- INSTRUCTION N° 6500/DEF/DCMAT/SDT/ASA/NBCI relative à la gestion et à la surveillance technique des composants de protection nucléaires, biologiques et chimiques (NBC) et des produits décontaminants — `CIRC-10165`
+- CIRCULAIRE N° 3901/DEF/DCSSA/1/PO relative à la mise en place de fiche individuelle officier du service de santé des armées — `CIRC-10082`
+- INSTRUCTION N° 306/DEF/DCG/OIE/2 relative à la formation des personnels sous contrat non officiers de la brigade de sapeurs-pompiers de Paris — `CIRC-21035`
+- LE COMPTE D'EPARGNE EN ACTIONS (C.E.A.) — `CIRC-22064`
+- Circulaire n° 84-18 du 13 mars 1984 relative à la programmation et à l'engagement des acquisitions foncières destinées aux opérations routières et aux mesures de déconcentration d'attributions du ministère des transports — `CIRC-27228`
+- PENSIONNES MAJEURS FAISANT L'OBJET D'UNE MESURE DE TUTELLE AUX PRESTATIONS SOCIALES — `CIRC-25293`
+- RECOUVREMENT DE L'IMPOT DIRECT. DELAI DE SOUSCRIPTION DES DECLARATIONS DE RESULTATS, EN CAS DE CESSION OU CESSATION D'ACTIVITE PROFESSIONNELLE — `CIRC-25320`
+- NOTE-CIRCULAIRE N° 108/EMM/PL/ORG relative au contrôle des casiers personnels des militaires du rang — `CIRC-15128`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984- 1ERE SERIE — `CIRC-25292`
+- DEPLACEMENTS PAR LA VOIE AERIENNE — `CIRC-22621`
+- ETABLISSEMENT DES FICHES DE PAIEMENT DES PENSIONS DE L'ETAT ET DES ALLOCATIONS TEMPORAIRES D'INVALIDITE — `CIRC-25357`
+- Circulaire n° 84-81 du 21 mars 1984 relative aux conventions de mise à disposition de la direction départementale de l'équipement en matière d'urbanisme — `CIRC-27487`
+- CERTIFICATS DE SITUATION FINANCIERE ANNUELS A PRODUIRE POUR LA CLOTURE DE L'EXERCICE — `CIRC-22521`
+- Circulaire n° 84-84 du 22 mars 1984 relative à la répartition du concours particulier créé au sein de la dotation générale de décentralisation au titre de l'établissement et de la mise en œuvre des documents d'urbanisme — `CIRC-27347`
+- INSTRUCTION NA?A 611 relative ? l'organisation et au fonctionnement de l'organisme d'??tudes et de coordination pour la recherche et le sauvetage en mer (SECMAR) — `CIRC-5184`
+- INSTRUCTION N° 1142/DEF/DCSSA/2/EPID relative à l'utilisation du certificat médical de sortie SA 3 (imprimé N° 620-5\*/3) — `CIRC-12210`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984- 2EME SERIE — `CIRC-24803`
+- Circulaire du 26 mars 1984 relative au contrôle de l'égalité des actes pris par les communes et les établissements publics de coopération intercommunale en matière d'urbanisme. (Circulaire du 22 juillet 1982 relative aux nouvelles conditions d'exercice — `CIRC-27419`
+- indemnisation des victimes de catastrophes naturelles — `CIRC-3260`
+- AUGMENTATION AU 1ER AVRIL 1984 DES PENSIONS MILITAIRES D'INVALIDITE ET DE VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-24666`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER AVRIL 1984 — `CIRC-25108`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984-1ERE SERIE — `CIRC-24350`
+- RECOUVREMENT DE L'IMPOT DIRECT. ABROGATION DE L'ARTICLE 209-A DU CODE GENERAL DES IMPOTS — `CIRC-24541`
+- INSTRUCTION N° 5449/DEF/DCSSA/1/CH relative à l'attribution du brevet de qualification militaire supérieure aux officiers du corps technique et administratif du service de santé des armées — `CIRC-20899`
+- CIRCULAIRE du secrétaire d'Etat auprès du Premier ministre, chargé de la fonction publique et des réformes administratives et du secrétaire d'Etat auprès du ministre de l'économie, des finances et du budget, chargé du budget, portant application de la loi n° 84-16 du 11 janvier 1984 (A)portant dispositions statutaires relatives à la fonction publique de l'Etat — `CIRC-19623`
+- NOTE-CIRCULAIRE N° 275/DEF/CMa/4 relative au contrôle et à lentretien des brassières et bouées de sauvetage incombant aux organismes de soutien. Documentation technique — `CIRC-14673`
+- Circulaire du 11 avril 1984 relative au commentaire technique des décrets n° 83-721 ET 83-722 du 2 août 1983 relatifs à l'éclairage des lieux de travail — `CIRC-29956`
+- CIRCULAIRE N° B/6/B/60 du ministre de l'économie, des finances et du budget relative au versement destiné aux transports en commun — `CIRC-17937`
+- RETENUES A LA SOURCE SUR LES PENSIONS PAYEES A DES PERSONNES DOMICILIEES EN ALGERIE — `CIRC-23431`
+- Circulaire du 19 avril 1984 relative à la refonte du plan "Electro-Secours" — `CIRC-26601`
+- COMPTABILITE DES POSTES CENTRALISATEURS. BALANCE TRIMESTRIELLE DES COMPTES — `CIRC-24553`
+- DROITS D'ENREGISTREMENT ET TAXE DE PUBLICITE FONCIERE — `CIRC-22892`
+- MISE A JOUR DES INSTRUCTIONS M31 ET M32 SUR LA COMPTABILITE DES OFFICES PUBLICS D'H.L.M. ET DES OFFICES PUBLICS D'AMENAGEMENT ET DE CONSTRUCTION — `CIRC-25124`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984-5EME SERIE — `CIRC-25239`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984- 2EME SERIE — `CIRC-21920`
+- INSTRUCTION N° 3136/DEF/DCG/T/EJTA/T/3 relative aux procédures de financement et d'exécution des travaux dans les immeubles de l'administration centrale — `CIRC-6157`
+- ORGANISATION DU SERVICE PUBLIC HOSPITALIER — `CIRC-24742`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984- 4EME SERIE — `CIRC-22378`
+- Modalités de l'inspection des personnels enseignants — `CIRC-815`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23942`
+- Circulaire du 11 mai 1984 relative à la présentation des règlements graphiques des plans d'occupation des sols et à la légende des différentes servitudes d'utilité publique figurant sur la liste annexée à l'article R. 126-1 du code de l'urbanisme — `CIRC-27155`
+- CIRCULAIRE N° 12308/DEF/DCSN/R fixant la durée du service actif accompli dans les armées de terre, de mer et de l'air par les personnels appartenant aux classes 1905 et suivantes — `CIRC-15003`
+- CIRCULAIRE N° 286/DEF/CMa/4 bis relative aux mesures d'économie d'énergie : suivi des consommations énergétiques et investissements des services relevant de la direction centrale du commissariat de la marine — `CIRC-9759`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-23550`
+- SOCIETES DE COURSES DE CHEVAUX ET DE LEVRIERS — `CIRC-24945`
+- INSTRUCTION TECHNIQUE N° 10098/DEF/DCCAT/AP/ER relative à l'agrément des unités de production, de transformation et d'entreposage des viandes et des produits à base de viande (IT-V-03-01) — `CIRC-8739`
+- CIRCULAIRE N° 13910/DEF/GEND/OE/INST relative à l'admission des militaires étrangers dans les écoles, centres d'instruction et formations de la gendarmerie nationale — `CIRC-20616`
+- Accidents survenus à des candidats libres lors des épreuves pratiques d'examens de l'enseignement technique — `CIRC-816`
+- CIRCULAIRE N° 800866/DEF/DPC/FAS/1 relative au recours à l'enseignement national par correspondance en matière de formation continue — `CIRC-20346`
+- INSTRUCTION PARTICULIÈRE N° 10506/DEF/DFAJ/AA/2 relative à l'application du décret n° 83-1025 du 28 novembre 1983 concernant les relations entre l'administration et les usagers — `CIRC-8943`
+- CONTROLE FISCAL. PROCEDURE DE REGLEMENT PARTICULIERE — `CIRC-23006`
+- PRIME ACCORD SALARIAL 1983 — `CIRC-24587`
+- AVANTAGES FAMILIAUX RATTACHES AUX PENSIONS DE L'ETAT DONT LES TITULAIRES RESIDENT A L'ETRANGER — `CIRC-22170`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984. 3EME SERIE — `CIRC-22396`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1984 - 3EME SERIE — `CIRC-25500`
+- AVANCES DE TRAITEMENT AUX FONCTIONNAIRES AFFECTES DE METROPOLE DANS UN DEPARTEMENT D'OUTRE-MER OU VICE-VERSA — `CIRC-25312`
+- CIRCULAIRE N°523/2 D du 1er juin 1984 relative à la prévention et au traitement de lalcoolisme et des maladies liées à la consommation excessive dalcool. Prophylaxie des alcooliques dangereux — `CIRC-8970`
+- INSTRUCTION PROVISOIRE N° 10108/DEF/DCCAT/AP/RA relative au système intégré fonctionnel, administratif et logistique (SIFAL), branche d'activité « vivres » — `CIRC-11696`
+- EXCEDENTS DE CAISSE DES RECEVEURS DES IMPOTS. MESURES DE DECONCENTRATION — `CIRC-23935`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-23690`
+- Circulaire n° 84-29 du 6 juin 1984 relative au transfert de compétences en matière de permis de construire — `CIRC-27286`
+- INSTRUCTION N° 14001/DEF/DCMAT/SDT/ASA/EQT relative à la gestion et au maintien en condition des armes de musée, historiques et de collection — `CIRC-21201`
+- Développement de l'activité culturelle dans la fonction publique — `CIRC-2333`
+- CIRCULAIRE N° 4-310221/CN/R relative aux moteurs diesel SACM type AGO 195. Coussinets de vilebrequin — `CIRC-13703`
+- INSTRUCTION N° 2071/DEF/EMAA/3/OP relative aux filiations et à l'héritage des traditions dans les unités de l'armée de l'air — `CIRC-13263`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES. ENCAISSEMENT DU MONTANT DES JOURS-AMENDE — `CIRC-22412`
+- Comptabilite de l'Etat. Compte 902-19 : Fonds national des haras et des activites hippiques — `CIRC-25909`
+- CIRCULAIRE NA?A 50449/DEF/SGA/SCOMI relative au catalogue d'information du minist?sre de la d??fense — `CIRC-5660`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 6EME SERIE — `CIRC-25247`
+- Centres de formation de musiciens intervenant à l'école élémentaire et préélémentaire — `CIRC-818`
+- INSTRUCTION N° 950/DEF/EMAT/EP/L relative au commandement de la légion étrangère — `CIRC-17264`
+- REGLEMENTATION DE LA DEPENSE PUBLIQUE — `CIRC-22634`
+- INSTRUCTION GÉNÉRALE N° 282/EMM/OPS/TRANS relative aux opérations de recette et essais des installations de transmissions et de détection électromagnétique à terre — `CIRC-9635`
+- INSTRUCTION N° 5600/DEF/DCEA/EQP/230/0 relative à la gestion des véhicules industriels du service des essences des armées — `CIRC-9662`
+- Circulaire DRT n° 1984/05 du 28 juin 1984 portant l'application des dispositions concernant les délégués du personnel dans la loi n° 82-915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel — `CIRC-2496`
+- Circulaire DRT n° 1984/06 du 28 juin 1984 portant l'application des dispositions concernant le comité de groupe dans la loi n° 82-915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel — `CIRC-2510`
+- CONTRIBUTIONS DE SOLIDARITE — `CIRC-22371`
+- INSTRUCTION N° 32133 relative à la tenue des registres d'embauchage des ouvriers du ministère de la défense — `CIRC-12402`
+- Possibilité de versement d'un revenu de remplacement aux victimes d'accidents du travail qui, après consolidation, sont dans l'attente d'un stage de réadaptation, de rééducation ou de formation professionnelle — `CIRC-27010`
+- LES INTERVENTIONS ECONOMIQUES DES REGIONS, DES DEPARTEMENTS ET DES COMMUNES — `CIRC-23618`
+- CIRCULAIRE N° 18450/DEF/GEND/OE/EMP/SERV relative à la constatation par la gendarmerie des dommages causés à la surface par des vols supersoniques ou des survols à basse altitude effectués par des aéronefs militaires — `CIRC-17985`
+- NANTISSEMENT DES TITRES D'INDEMNISATION DES FRANCAIS RAPATRIES D'OUTRE-MER DEPOSSEDES DE LEURS BIENS — `CIRC-24523`
+- CIRCULAIRE N° 178/DEF/CMa/2 relative à la comptabilité des denrées des unités rattachées — `CIRC-7414`
+- CIRCULAIRE N° 2207/DEF/DPMAA/AD/P/MIL relative aux états annuels de relève des officiers — `CIRC-8316`
+- Mise à niveau linguistique et scientifique des étudiants étrangers — `CIRC-820`
+- AGENCE FRANCAISE POUR LA MAITRISE DE L'ENERGIE. APPLICATION DES DISPOSITIONS DE L'ARTICLE PREMIER DU DECRET NO 84-498 DU 22 JUIN 1984 MODIFIANT LE DECRET NO 82-404 DU 13 MAI 1982 PORTANT CREATION DE L'AGENCE FRANCAISE POUR LA MAITRISE DE L'ENERGIE — `CIRC-25051`
+- INSTRUCTION INTERMINISTÉRIELLE N° 3206/AG/2 fixant les conditions d'attributions du brevet de qualification militaire supérieure aux officiers des corps militaires relevant du ministre chargé de la marine marchande — `CIRC-10061`
+- CIRCULAIRE N° 467/DEF/CMa/4 relative aux compétences respectives des travaux maritimes et des approvisionnements de la flotte pour l'équipement des organismes à terre assurant l'alimentation des personnels militaires de la marine — `CIRC-12719`
+- Circulaire n° 84-45 du 12 juillet 1984 relative à la mise en œuvre des dispositions du décret n° 83-1025 du 28 novembre 1983 concernant les relations entre l'administration et les usagers — `CIRC-27074`
+- INSTRUCTION PROVISOIRE N° 10749/DEF/DFAJ/AA/3 relative aux relations entre les autorités militaires et les autorités civiles de l'État ou les collectivités territoriales, en situation normale — `CIRC-7009`
+- Accès à la fonction publique des majeurs protégés — `CIRC-2334`
+- CIRCULAIRE INTERMINISTÉRIELLE N° B/6-A/88 et N° FP/1567relative aux modalités d'application du décret n° 83-976 du 10 novembre 1983 (BOC, p. 7044), portant application de l'article L. 351-16 du code du travail, et du décret n° 83-977 du 10 novembre 1983 (BOC, p. 7050), portant application dans les départements d'outre-mer de l'article L. 351-16 du code du travail — `CIRC-20550`
+- Circulaire du 16 juillet 1984 relative aux agglomérations nouvelles : documents d'urbanisme et autorisations d'occupation des sols — `CIRC-27416`
+- INSTRUCTION N° 3/DEF/DPC/EC relative à l'organisation et au fonctionnement, en temps de paix, du service de l'état civil dans les armées de terre, de mer, de l'air — `CIRC-6335`
+- Circulaire n° 179 du 17 juillet 1984 relative aux plans d'occupation des sols — `CIRC-27474`
+- INSTRUCTION INTERMINISTÉRIELLE relative aux principes d'organisation régionale de l'action de l'Etat en mer, dans les départements et territoires d'outre-mer — `CIRC-5921`
+- CONTRIBUTION SUR LES REVENUS DES PERSONNES PHYSIQUES DESTINEE A LA CAISSE NATIONALE DES ALLOCATIONS FAMILIALES — `CIRC-23866`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 4EME SERIE — `CIRC-23924`
+- Circulaire du 23/07/84 relative aux installations classées pour la protection de l'environnement. Rayonnements ionisants. Application de la directive Euratom 15 juillet 1980 — `CIRC-28878`
+- Education récurrente : phase d'extension — `CIRC-821`
+- RECOUVREMENT DE L'IMPOT DIRECT. NOTIFICATION PERIODIQUE DE DECISIONS DE JURISPRUDENCE — `CIRC-24773`
+- CIRCULAIRE N° 2502/DEF/DCSSA/2/TEC relative au contrôle de qualité des examens de laboratoire — `CIRC-15331`
+- NOTE-CIRCULAIRE N° 150/EMM/PL/MTA relative à l'informatisation des unités navigantes — `CIRC-13804`
+- REGLEMENTATION DE LA DEPENSE PUBLIQUE — `CIRC-22074`
+- Circulaire n° 84-52 du 6 août 1984 relative aux conséquences du transfert des compétences an matière d'urbanisme sur le contentieux administratif et pénal — `CIRC-27188`
+- Circulaire SIN n° 4509/84, du 09/08/84 relative aux procédures applicables aux équipements des installations nucléaires de base et aux installations classées pour la protection de l'environnement situées dans un périmètre d'installation nucléaire de base, et à l'avis du Conseil d'État du 4 octobre 1983 — `CIRC-28786`
+- Amélioration des conditions de fonctionnement du réseau des écoles en milieu rural d'habitat très dispersé et de montagne : possibilité d'une aide contractuelle favorisant la coopération avec les collectivités locales — `CIRC-822`
+- LES INTERVENTIONS ECONOMIQUES DES REGIONS, DES DEPARTEMENTS ET DES COMMUNES — `CIRC-23235`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 7EME SERIE — `CIRC-22193`
+- FONDS COMMUN DE LA REDEVANCE COMMUNALE DES MINES — `CIRC-23135`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 5EME SERIE — `CIRC-22985`
+- RECOUVREMENT DE L'IMPOT DIRECT. ABROGATION DE L'ARTICLE 209-A DU CODE GENERAL DES IMPOTS — `CIRC-24738`
+- SOCIETES DE COURSES DE CHEVAUX — `CIRC-22526`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22134`
+- Sensibilisation des élèves à la propriété industrielle — `CIRC-823`
+- Circulaire du 22 août 1984 relative au transfert de compétences en matière d'autorisations d'utilisation du sol : compensation des charges résultant des contrats destinés à garantir les communes contre les risques liés à la délivrance des autorisations — `CIRC-27215`
+- Circulaire du 22/08/1984 relative aux résidences de tourisme et à l'attestation de conformité des immeubles en construction — `CIRC-1584`
+- GARANTIE DU TITRE DES MATIERES D'OR, D'ARGENT ET DE PLATINE — `CIRC-24720`
+- Circulaire du 23 août 1984 relative aux mesures de sécurité dans les transports routiers de personnes et aux dispositions particulières aux transports d'enfants — `CIRC-26706`
+- CIRCULAIRE N° 2932/DEF/EMAA/3/OP relative à la symbolique dans l'armée de l'air — `CIRC-12351`
+- INSTRUCTION N° 10888/DEF/DFAJ/AA/2 relative à la visite des détenus par les représentants de l'autorité militaire — `CIRC-9068`
+- INSTRUCTION N??A???A 240/DEF/DCSSA/ETG fixant les attributions et portant organisation du comit??A? des exp??A?rimentations cliniques institu??A? dans les h??AZpitaux des arm??A?es — `CIRC-4008`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-25006`
+- Circulaire du 10 /08/84 relative au titre VIII du règlement sanitaire départemental type : prescriptions applicables aux activités d'élevage et autres activités agricoles — `CIRC-28293`
+- Les règles de sécurité dans les établissements scolaires et universitaires — `CIRC-824`
+- BONS DU TRESOR SUR FORMULES ET BONS D'EPARGNE P.T.T. EMIS A COMPTER DU 16 AOUT 1984 — `CIRC-23086`
+- CIRCULAIRE N° 561/DEF/CMa/4 relative à l'approvisionnement et à la délivrance des pneumatiques et chambres à air des véhicules de la marine — `CIRC-17314`
+- INSTRUCTION N° 10176/DEF/DCCAT/AP/RA relative à la surveillance des ateliers des maîtres ouvriers dans l'armée de terre — `CIRC-10874`
+- Inscription du diplôme d'études fondamentales en architecture sur la liste des titres ou diplômes requis pour se présenter à certains concours de catégorie A — `CIRC-2349`
+- AIDE JUDICIAIRE ET INDEMNISATION DES COMMISSIONS D'OFFICE — `CIRC-22735`
+- CIRCULAIRE N° 2059/DEF/DCSSA/2/ENS relative au remboursement de frais d'inscription engagés au titre de la formation continue des personnels militaires du service de santé des armées — `CIRC-13945`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 11 EME SERIE — `CIRC-23954`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 10EME SERIE — `CIRC-23077`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 8EME SERIE — `CIRC-23770`
+- OFFICE NATIONAL DES FORETS. VENTES DES COUPES ET DES PRODUITS DES COUPES DANS LES BOIS ET FORETS SOUMIS AU REGIME FORESTIER. TAXE SUR LA VALEUR AJOUTEE. VENTES AUX EXPORTATEURS EN FRANCHISE DE T.V.A. PRECISIONS EN CE QUI CONCERNE LES NOTIONS D'ASSUJETTI ET DE REDEVABLE. ENGAGEMENT DE CAUTIONNEMENT. NOUVELLES DISPOSITIONS DE L'ARTICLE 2037 DU CODE CIVIL — `CIRC-24724`
+- REMBOURSEMENTS DES TITRES D'EMPRUNTS D'ETAT ET DES P.T.T. DEMATERIALISABLES (COUPONS MANQUANTS, NON ECHUS) — `CIRC-23020`
+- CIRCULAIRE N° 14187/DEF/DCSSA/1/PO relative à la mise à jour des fiches individuelles officiers d'active du service de santé des armées (FIOA) — `CIRC-18194`
+- Circulaire du 24 septembre 1984 relative à la mise en œuvre de l'article 38 de la loi du 7 janvier 1983 — `CIRC-27351`
+- Circulaire n° 84-60 du 24 septembre 1984 relative à l'application, à partir du 1er octobre 1984, de la règle de constructibilité limitée instituée par l'article L. 112-2 du code de l'urbanisme — `CIRC-27256`
+- SERVICES DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 9EME SERIE — `CIRC-23608`
+- INSTRUCTION N° 49787 relative au régime de travail à temps partiel du personnel ouvrier de la défense — `CIRC-19849`
+- Action conjointe Education nationale/Culture dans le domaine de la lecture. Procédure expérimentale lancée dans les académies de Créteil, Grenoble, Lyon et Poitiers pour favoriser le développement de bibliothèques/centres documentaires (BCD) dans les écoles — `CIRC-825`
+- INSTRUCTION N° 8000/DEF/DCEA/DIR/000 relative aux conditions d'accès dans les établissements du service des essences des armées — `CIRC-19149`
+- INSTRUCTION NA?A 3100/DEF/DCSSA/2/AS relative ? la production et au traitement des informations concernant les op??rations m??dicales de s??lection dans les arm??es en m??tropole — `CIRC-5513`
+- CIRCULAIRE N° 51437/DEF/CAB/C/23/FSI relative aux procédures de présentation devant la commission de sécurité informatique du ministère de la défense des dossiers relatifs au traitement automatisé d'informations — `CIRC-21344`
+- REGLEMENT PAR CHEQUES-VACANCES DE PRESTATIONS FOURNIES PAR LES COLLECTIVITES LOCALES ET LEURS ETABLISSEMENTS PUBLICS — `CIRC-23937`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2-A/121 (économie, finances et budget), DE/40/84 (travail, emploi et formation professionnelle) et FP/4/1576 (fonction publique et simplifications administratives) relative à l'indemnisation du chômage des agents non fonctionnaires de l'Etat — `CIRC-10050`
+- CIRCULAIRE N° 15000/DEF/DCSSA/1/PO/1/CTG relative à l'affectation des officiers de réserve des corps des médecins, pharmaciens chimistes, vétérinaires biologistes et chirurgiens-dentistes à la sortie de l'école nationale des officiers de réserve (ENORSSA) de Libourne — `CIRC-18355`
+- Circulaire relative à l'arrêté du 26 avril 1984 fixant les modalités techniques de la déconcentration auprès du maire de l’établissement de l’assiette et de la liquidation des impositions dont le permis deconstruire constitue le fait générateur — `CIRC-27548`
+- CIRCULAIRE N° 15100/DEF/DCSSA/1/PO/1/CTG relative à la nomination au grade d'aspirant des élèves officiers de réserve des corps des médecins, pharmaciens chimistes, chirurgiens-dentistes, vétérinaires biologistes — `CIRC-6277`
+- Circulaire DPP/SD/SEI/YG/MM n° 1364 du 16/10/84 relative à la mise en décharge de déchets industriels — `CIRC-28248`
+- DISPOSITIONS COMPTABLES APPLICABLES DANS LE CAS DE PERTE OU DE VOL DE TITRES AU PORTEUR — `CIRC-22624`
+- INSTRUCTION N° 1649/DEF/CMa/1 relative à l'enregistrement des services et à la constitution des dossiers de pension de retraite, de solde de réserve et de solde de réforme — `CIRC-9178`
+- CIRCULAIRE N° 4243/DPP/SEI/JLL/AR du ministre de l'environnement relative au régime juridique des installations classées pour la protection de l'environnement appartenant à la gendarmerie nationale et aux pompiers militaires — `CIRC-7255`
+- CIRCULAIRE N° B/6-B/127 du ministre de l'économie, des finances et du budget, direction du budget, relative au versement destiné aux transports en commun — `CIRC-21217`
+- CIRCULAIRE N° 287/EMM/MAT/ST relative à létiquetage, marquage et emballage des produits chimiques dangereux à lusage industriel, vendus, distribués ou utilisés dans la marine — `CIRC-18483`
+- INSTRUCTION N° 70482/DEF/DCCAT/PBF/T relative à l'exécution des transports par voie ferrée des personnels et des matériels de l'armée française à destination ou en provenance des forces françaises en Allemagne, à l'intérieur de la République fédérale d'Allemagne et à destination ou en provenance du secteur français de Berlin — `CIRC-12881`
+- Circulaire n° 84-256 du 26 octobre 1984 relative au décret n° 83-1025 du 28 novembre 1983 concernant les relations entre l'administration et les usagers. Application aux communes, aux départements et aux régions — `CIRC-27183`
+- Circulaire n° 84-277 du 26 octobre 1984 relative à l'assurance des communes contre les risques liés à l'exercice des compétences transférées — `CIRC-27251`
+- CIRCULAIRE N° B/10/130 du ministre de l'économie, des finances et du budget relative aux procédures applicables pour le règlement des cessions — `CIRC-7064`
+- AUGMENTATION AU 1ER NOVEMBRE 1984 DES PENSIONS MILITAIRES D'INVALIDITE ET DE VICTIMES DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-25003`
+- AUGMENTATION DU MONTANT DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE A COMPTER DU 1ER NOVEMBRE 1984 — `CIRC-24068`
+- INSTRUCTION N° 2489/DEF/DCSSA/2/ENS relative à la formation des élèves officiers de réserve du service de santé des armées — `CIRC-19894`
+- RECOUVREMENT DE L'IMPOT DIRECT. CONTENTIEUX JUDICIAIRE. POURVOIS EN CASSATION — `CIRC-24067`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-23015`
+- RECENSEMENT DES MARCHES CONCLUS AU NOM DE L'ETAT ET DES ETABLISSEMENTS PUBLICS NATIONAUX — `CIRC-22792`
+- INSTRUCTION N° 13295/DGA/D portant création d'une commission d'attribution des bourses en faveur de certains élèves civils des écoles d'ingénieurs dépendant de la délégation générale pour l'armement — `CIRC-13521`
+- INTEGRATION EN COURS D'ANNEE DES OPERATIONS COMPTABLES NON CENTRALISATEURS DANS LA COMPTABILITE DES COMPTABLES CENTRALISATEURS — `CIRC-22742`
+- Tarification individualisée dans le régime accidents du travail des salariés agricoles — `CIRC-18229`
+- Tutelle du pilotage maritime — `CIRC-26755`
+- RECOUVREMENT DE L'IMPOT DIRECT. OBLIGATIONS DES CONJOINTS EN MATIERE D'IMPOT SUR LE REVENU — `CIRC-24307`
+- CIRCULAIRE N° 300/DEF/DCSSA/EPG relative à la responsabilité des médecins des armées et des hôpitaux des armées devant les tribunaux — `CIRC-8333`
+- MODALITES DE PRESENTATION DE CLASSEMENT ET DE PRODUCTION DES PIECES JUSTIFICATIVES DES DEPENSES DE L'ETAT — `CIRC-23504`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-22116`
+- LETTRE-CIRCULAIRE NA?A B/2-E/147 du ministre de l'??conomie, des finances et du budget, relative ? la prise en charge des frais de transports des ??poux de femmes fonctionnaires nomm??es dans un territoire d'outre-mer — `CIRC-4221`
+- prise en charge des frais de transports des époux de femmes fonctionnaires nommées dans un territoire d'outre-mer — `CIRC-3304`
+- Circulaire DRT n° 1984/12 du 30 novembre 1984 portant l'application des dispositions concernant le comité d'entreprise dans la loi n° 82-915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel — `CIRC-2483`
+- Circulaire DRT n° 1984/13 du 30 novembre 1984 portant l'application des dispostions concernant les syndicats professionnels dans la loi n° 82-915 du 28 octobre 1982 relative au développement des institutions représentatives du personnel — `CIRC-2505`
+- CESSIONS EFFECTUEES PAR LES SERVICES D'ETAT. PROCEDURES APPLICABLES EN MATIERE DE REGLEMENT — `CIRC-21996`
+- CIRCULAIRE 11266 /DEF/DFAJ/AA/2 relative au témoignage en justice des personnels de la défense — `CIRC-13307`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24215`
+- CIRCULAIRE N° 33700/DEF/GEND/LOG/ADM relative à l'administration des personnels militaires de la gendarmerie en situation « hors budget du ministère de la défense » — `CIRC-12514`
+- COMPTABILITE DE L'ETAT — `CIRC-24234`
+- INSTRUCTION N° 27519/DEF/DCSN/R fixant les modalités d'application de l'accord franco-algérien du 11 octobre 1983 relatif aux obligations du service national — `CIRC-17486`
+- AIDE MENAGERE ATTRIBUEE PAR LA C.N.R.A.C.L. A SES RESSORTISSANTS RETRAITES — `CIRC-22758`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 12 EME SERIE — `CIRC-22330`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1984 6EME SERIE — `CIRC-25073`
+- Modalités d’entrée en vigueur, en matière de taxe locale d’équipement, des dispositions de l’article 25 de la loi n° 83-636 du 13 juillet 1983 portant modification du statut des agglomérations nouvelles — `CIRC-27465`
+- Conseil académique consultatif de la formation continue — `CIRC-826`
+- COMMUNICATION PAR L'ADMINISTRATION DES POSTES ET TELECOMMUNICATIONS DES CHANGEMENTS D'ADRESSE DES CONTRIBUABLES — `CIRC-24379`
+- CIRCULAIRE N° 13749/DEF/DGA relative à l'organisation de la prévention des accidents de la circulation dans les établissements de la délégation générale pour l'armement — `CIRC-10712`
+- CONTROLE DES EMPLOIS — `CIRC-23108`
+- Formation initiale et continue des instituteurs. Conseils départementaux de formation — `CIRC-827`
+- Circulaire n° 84-87 du 26 décembre 1984 portant application de la directive d'aménagement national relative à la construction dans les zones de bruit des aérodromes approuvée par le décret n° 77-1066 du 22 septembre 1977 modifié par le décret n° 81-533 — `CIRC-27234`
+- INSTRUCTION TECHNIQUE N° 11340/DEF/DFAJ/AA relative aux archives informatiques — `CIRC-7246`
+- INSTRUCTION PARTICULIÈRE N° 4800/DEF/DIA/DIR relative à la maintenance des installations de conditionnement d'air et systèmes fixes de détection et de lutte contre l'incendie des bases radar du commandement air des forces de défense aérienne (CAFDA) et des grands postes de commandement (PC) — `CIRC-9786`
+
+## 1985
+
+- AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-24277`
+- INSTRUCTION N° 30/DEF/DCSSA/2/AS relative au contrôle de l'entraînement physique et sportif des personnels militaires du service de santé des armées — `CIRC-6651`
+- Circulaire n° 85-02 du 04/01/85 relative à l'élimination des dépôts sauvages de déchets par exécution d'office aux frais du responsable — `CIRC-28825`
+- Etat civil des réfugiés — `CIRC-1377`
+- RETENUES A LA SOURCE SUR LES PENSIONS PAYEES A DES PERSONNES DOMICILIEES A MADAGASCAR — `CIRC-22810`
+- CIRCULAIRE N° 1-85/DEF/ASA/IS/2 relative aux conditions générales d'admission dans les établissements familiaux de vacances : de l'action sociale des armées gérés par l'institution de gestion sociale des armées ; des organismes extérieurs où des places sont réservées au profit des ressortissants des armées ; dans les hôtels conventionnés — `CIRC-20624`
+- CIRCULAIRE N° 1-85/DEF/ASA/IS/2 relative aux conditions générales d'admission dans les établissements familiaux de vacances :— de l'action sociale des armées gérés par l'institution de gestion sociale des armées ;— des organismes extérieurs où des places sont réservées au profit des ressortissants des armées ;— dans les hôtels conventionnés — `CIRC-43515`
+- CIRCULAIRE N° 110/DEF/DCSSA/2/TEC relative au recueil et à l'exploitation des données de virologie médicale dans les armées — `CIRC-15214`
+- mise en oeuvre de la loi n°85-17 du 4 janvier 1985 relative aux mesures en faveur des jeunes familles et des familles nombreuses et de la loi n°84-1171 du 22 décembre 1984 relative à l'intervention des organismes débiteurs des prestations familiales pour le recouvrement des créances alimentaires impayées — `CIRC-3315`
+- Utilisation de lexemplaire de contrôle t n°5. rappel dinstruction — `CIRC-14153`
+- INSTRUCTION NA?A 185/DEF/EMAA/3/DPS relative ? la s??curit?? radiologique des installations et la protection radiologique des personnes dans l'arm??e de l'air — `CIRC-5986`
+- INSTRUCTION N° 208/DEF/CMa/5 relative à la mise à jour du fichier informatisé des officiers de réserve relevant de la direction centrale du commissariat de la marine — `CIRC-13136`
+- RECOUVREMENT DE L'IMPOT DIRECT. NOTIFICATION PERIODIQUE DE DECISIONS DE JURISPRUDENCE — `CIRC-24358`
+- BUDGET GLOBAL — `CIRC-24352`
+- Bourses nationales d'études du second degré. Formation initiale et récurrente. Programme « 60 000 jeunes ». Mesures nouvelles au 1er janvier 1985 — `CIRC-828`
+- INSTRUCTION NA?A 448/DEF/PMAT/EG/B relative ? la gestion, ? l'administration et ? la nomination au grade d'aspirant des ??l?sves officiers d'active de l'arm??e de terre — `CIRC-5143`
+- INSTRUCTION NA?A 4533 concernant les relations avec la presse lors d'op??rations militaires ou de maintien de l'ordre — `CIRC-6104`
+- INSTRUCTION N° 2000/DEF/DCMAT/RPA/1 relative à la gestion et au soutien des matériels ressortissant au matériel, dans les écoles du matériel (école supérieure et d'application du matériel de Bourges et école de spécialisation du matériel de l'armée de terre de Châteauroux) — `CIRC-16403`
+- MODIFICATION DE CERTAINS ELEMENTS DE CALCUL DES PENSIONS AU 1ER JANVIER 1985 — `CIRC-24288`
+- Modalités d'application de la note de service no 82-028 du 15 janvier 1982 relative à la communication des copies d'examen et de concours aux candidats qui en font la demande — `CIRC-829`
+- Constitution des CTP académiques et départementaux — `CIRC-831`
+- INSTRUCTION N° 1412/DEF/ASA/SDA/EDO et N° 123/DEF/DCSSA/EPG relative à l'organisation et au fonctionnement de l'action sociale dans les hôpitaux des armées — `CIRC-17751`
+- INSTRUCTION N° 1412/DEF/ASA/SDA/EDO et N° 123/DEF/DCSSA/EPG relative à l'organisation et au fonctionnement de l'action sociale dans les hôpitaux des armées — `CIRC-43494`
+- INSTRUCTION N° 2500/DEF/DCSN/R relative au mémoire des états des services — `CIRC-10957`
+- Mise en œuvre au sein des services de l'Education nationale des dispositions du décret no 82-447 du 28 mai 1982 modifié relatif à l'exercice du droit syndical dans la Fonction publique — `CIRC-830`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-25506`
+- CIRCULAIRE N° 516/DPMAA/4/PLANS relative au transfert des spécialistes 82.5x « saisie de données » vers certaines spécialités d'accueil — `CIRC-16664`
+- CIRCULAIRE N° FP/3/1089 du secrétaire d'Etat auprès du Premier ministre, chargé de la fonction publique et des simplifications administratives, relative aux conditions d'engagement de la procédure de licenciement pour insuffisance professionnelle — `CIRC-6361`
+- Lettre circulaire relative aux conditions d'engagement de la procédure de licenciement pour insuffisance professionnelle — `CIRC-26290`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1ERE SERIE — `CIRC-24606`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1ERE SERIE — `CIRC-24042`
+- CONTROLE DES EMPLOIS — `CIRC-23321`
+- Régime d'exonération de versement à la caisse de retraite des marins et à la caisse générale de prévoyance de la part employeur par les pilotes — `CIRC-26723`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1985 - 2EME SERIE — `CIRC-24146`
+- relative au régime d'exonération de versement à la Caisse de retraite des marins et à la Caisse générale de prévoyance de la part employeur par les pilotes — `CIRC-26996`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24362`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1985- 3EME SERIE — `CIRC-22338`
+- TAXE PARAFISCALE SUR LA PUBLICITE RADIODIFFUSEE ET TELEVISEE — `CIRC-22897`
+- INSTRUCTION N° 20275/DEF/DCCA/MAT/2 relative à l'équipement en effets d'habillement des militaires de l'armée de l'air appelés à séjourner outre-mer — `CIRC-12663`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1985 - 2EME SERIE — `CIRC-23998`
+- CIRCULAIRE N° 1651/DEF/DCCAT/AG/CT relative à l'utilisation des eaux grasses et des déchets de cuisine des organismes d'alimentation de l'armée de terre — `CIRC-10888`
+- CIRCULAIRE N° B/2/A/24 du ministre de l'économie, des finances et du budget, relative à la reconduction de la contribution de solidarité — `CIRC-20237`
+- Circulaire du 18 février 1985 relative aux pollutions accidentelles des eaux intérieures — `CIRC-27482`
+- INSTRUCTION PROVISOIRE N° 10179/DEF/DFAJ/AA/2 relative aux inventions non brevetables et travaux originaux du personnel de la défense — `CIRC-21813`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-24185`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-24752`
+- PAIEMENT DES AVANTAGES FAMILIAUX ET DES MAJORATIONS D'ENFANTS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE AUX NATIONAUX DE CERTAINS ETATS — `CIRC-22292`
+- RECOUVREMENT DES CREANCES DE L'ETAT DES COLLECTIVITES LOCALES ET DE LEURS ETABLISSEMENTS PUBLICS. EXCEDENTS DE VERSEMENT — `CIRC-21911`
+- SOCIETES DE COURSES DE CHEVAUX — `CIRC-24085`
+- Application du décret n° 85-257 du 19 février 1985 et modifiant la circulaire du 16 août 1978 concernant l'application du décret n° 78-399 du 20 mars 1978 relatif, pour les départements d'outre-mer, à la prise en charge des frais de voyage de congés bonifiés accordés aux magistrats et fonctionnaires civils de l'Etat — `CIRC-2368`
+- CIRCULAIRE N° 30623/DEF/DPC/RGB/CM relative à la titularisation des agents non titulaires dans les corps de fonctionnaires des catégories C et D — `CIRC-11882`
+- CIRCULAIRE N° 330/DEF/DCSSA/1/ENS relative à la préparation aux concours de recrutement d'assistants et de spécialistes du service de santé des armées — `CIRC-21495`
+- PENSIONS DES MILITAIRES DE LA GENDARMERIE — `CIRC-24034`
+- SUPPRESSION DE LA PAIERIE AUPRES DU CONSULAT GENERAL DE FRANCE A PONDICHERY ET DE L'AGENCE-PAIERIE AUPRES DE L'AMBASSADE DE FRANCE AU VANUATU A PORT-VILA — `CIRC-25273`
+- Lettre ministérielle du 4 mars 1985 : allocation de logement, rachat de soulte — `CIRC-20923`
+- TRANSFERTS POUR LE COMPTE DES CORRESPONDANTS DU TRESOR — `CIRC-21931`
+- AUGMENTATION AU 1ER FEVRIER 1985 DU MONTANT DES PENSIONS DE RETRAITE ET DE GUERRE, ET DES RETRAITES DU COMBATTANT — `CIRC-22252`
+- CIRCULAIRE N° 659/DEF/DPC et N° 380955/DGA/DPAG relative aux mutations des fonctionnaires du corps administratif supérieur des services extérieurs du ministère de la défense — `CIRC-6078`
+- INSTRUCTION N° 30516/DEF/DFAJ/DH fixant les conditions familiales normales de logement des personnels français des forces de présence à l'étranger relevant du ministère de la défense — `CIRC-15139`
+- Instruction des demandes de contrats et d'avenants prévus aux articles 4 et 5 de la loi no 59-1557 du 31 décembre 1959 sur les rapports entre l’État et les établissements d'enseignement privés — `CIRC-833`
+- Participation des collectivités territoriales aux dépenses de fonctionnement (matériel) des établissements d'enseignement privés sous contrat — `CIRC-834`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 4EME SERIE — `CIRC-25149`
+- Possibilité pour des agents non titulaires en fonction à la date de publication de la loi n° 83-481 du 11 juin 1983 de changer de ministère ; modalité juridique de l'opération et situation des agent concernés — `CIRC-2433`
+- CIRCULAIRE N° 13420/DEF/CAB/C/23/FSI relative au rapport annuel de sécurité informatique — `CIRC-13106`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1985 - 5EME SERIE — `CIRC-23163`
+- CIRCULAIRE DH/8D 85-89 DU 21 MARS 1985 relative aux modalites d-application du regime de travail a temps partiel des agents des etablissements d-hospitalisation publics et de certains etablissements a caractere social — `CIRC-17130`
+- Circulaire DPP/SEI/TD/AR n° 1542 du 21/03/85 relative à la prise en compte des risques liés aux transports d'explosifs dans l'enceinte d'installations pyrotechniques — `CIRC-28445`
+- Circulaire n° 1567 du 21/03/85 relative à l'entrave à l'exercice de la mission des Inspecteurs des Installations Classées - Défense par l'Etat des fonctionnaires contre les menaces dont ils sont l'objet — `CIRC-28837`
+- Circulaire n° DH/8D n° 85-89 du 21 mars 1985 relative aux modalltes d'application du regime de travail atemps partiel des agents des etablissements d'hospitalisation publics et de certains etablissementsa caractere social — `CIRC-2378`
+- INSTRUCTION N° 10834/DEF/DGA relative aux archives de la délégation générale pour l'armement — `CIRC-16775`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public. Utilisation des locaux scolaires par le maire. Application de l'article 25 de la loi n o 83-663 du 22 juillet 1983 (devenue art. L 212-15 du Code de l'éducation, RLR 190-2) — `CIRC-835`
+- CIRCULAIRE N° 65/DEF/CMa/2 relative au système forfaitaire d'acquisition des indemnités de vivres. Mise en service de nouveaux imprimés — `CIRC-9374`
+- APPLICATION DES CONVENTIONS D'ASSISTANCE ADMINISTRATIVE PASSEES ENTRE LA FRANCE D'UNE PART, L'ALLEMAGNE FEDERALE ET L'AUTRICHE D'AUTRE PART — `CIRC-24909`
+- CIRCULAIRE NA?A 1190/DEF/DPC relative aux mutations des fonctionnaires des services ext??rieurs du minist?sre de la d??fense sur le territoire m??tropolitain et dans les forces fran??aises en Allemagne — `CIRC-3634`
+- CIRCULAIRE PARTICULIERE N° 1204/85/DEF/DCMAA/SDAF relative au budget des dépenses d'informatique de la direction centrale du matériel de l'armée de l'air (DCMAA) — `CIRC-11459`
+- INSTRUCTION N° 717/DEF/EMAA/4/HST/PR relative à l'organisation du challenge de sécurité du travail et de prévention routière de l'armée de l'air — `CIRC-10746`
+- Prise en charge des frais de transport par la voie aérienne des magistrats et des fonctionnaires civils de l'Etat qui bénéficient d'un congé bonifié en application du décret n° 78-399 du 20 mars 1978 — `CIRC-2434`
+- INSTRUCTION provisoire NA?A 8400/DEF/DIA/DIR et NA? 2500/DEF/DCMAA/DIR relative ? l'exploitation et la maintenance des mat??riels sp??ciaux d'infrastructure — `CIRC-5237`
+- CIRCULAIRE N° 626/DEF/EMAA/1/ADM relative à la carte administrative de conjoint de personnel militaire de l'armée de l'air — `CIRC-8198`
+- INSTRUCTION PROVISOIRE N° 381347/DEF/DGA/DPAG/SEF/1 relative à l'admission sur titres à l'école nationale supérieure des ingénieurs des études et techniques d'armement (ENSIETA) d'élèves de nationalité étrangère — `CIRC-7932`
+- CIRCULAIRE N° 800560/DEF/DPC/FAS/1 relative au recours à l'enseignement national par correspondance en matière de formation continue — `CIRC-8512`
+- APPLICATION DE LA CONVENTION FISCALE ENTRE LA FRANCE ET MADAGASCAR — `CIRC-24282`
+- Admission dans la classe de mise à niveau des arts appliqués et dans les sections de techniciens supérieurs des arts appliqués — `CIRC-836`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1985 - 6EME SERIE — `CIRC-25095`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 3EME SERIE — `CIRC-23878`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985 - 4EME SERIE — `CIRC-23188`
+- CIRCULAIRE relative à l'application du décret n o 84-660 du 17 juillet 1984 relatif à la délivrance aux groupements d'intérêt économique d'une autorisation de fabrication ou de commerce de matériels de guerre — `CIRC-17700`
+- Circulaire n° 85-26 du 19 avril 1985 relative à la gestion de l'application du droit des sols dans le cadre de l'article 38 de la loi du 7 janvier 1983 (articles L. 111-1-2, L. 111-1-1 et L. 124-4 du code de l'urbanisme) — `CIRC-27342`
+- REVALORISATION DU MONTANT DE CERTAINES PENSIONS DE RETRAITE AU TITRE DE L'ANNEE 1983 — `CIRC-22938`
+- CIRCULAIRE N° 39/EMM/MAT/EP relative aux chasseurs de mines tripartites type Éridan : comptabilité des heures de fonctionnement des groupes turbogazalternateurs Astazou IV M — `CIRC-21485`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1985 - 7EME SERIE — `CIRC-24886`
+- Circulaire du 25 avril 1985 relative à la sécurité des installations de gaz combustible et concernant l' Arrêté du 25 avril 1985 relatif aux installations de ventilation mécanique contrôlée Gaz (VMC-Gaz) — `CIRC-27617`
+- Circulaire du 25/04/85 relative à la sécurité des installations de gaz combustible (arrêté du 25 avril 1985 relatif aux installations de ventilation mécanique contrôlée - gaz) — `CIRC-28373`
+- INSTRUCTION N° 201/DEF/CSFM relative à l'information des militaires de carrière et sous contrat sur l'activité du conseil supérieur de la fonction militaire et à la participation de ces militaires à la détermination de l'ordre du jour des sessions — `CIRC-9611`
+- ACCORD SALARIAL DU 22 NOVEMBRE 1982 — `CIRC-21912`
+- Protection de l'animal — `CIRC-838`
+- INSTRUCTION N° 1433/DEF/DCSSA/AST/AS relative à la détermination de l'aptitude médicale au séjour dans les territoires des terres australes et antarctiques françaises (TAAF) — `CIRC-17529`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-23092`
+- information sur un point particulier : régime de logement des agents contractuels mutés dans un TOM, à MAYOTTE, à SAINT-PIERRE et MIQUELON et logés dans un logement administratif — `CIRC-3296`
+- Circulaire n° 3 du 9 mai 1985 relative au commentaire technique des décrets n° 84-1093 et n° 84-1094 du 7 décembre 1984 concernant l'aération et l'assainissement des lieux de travail — `CIRC-1800`
+- INSTRUCTION N° 172/DEF/EMAA/LEG relative au mariage des militaires de l'armée de l'air — `CIRC-18443`
+- INSTRUCTION N° 20696/DEF/DFAJ/FM/1 relative aux obligations dans la réserve des militaires féminins — `CIRC-19155`
+- INSTRUCTION N° 20698/DEF/DFAJ/FM/3 relative aux conditions de remboursement des frais de transport des élèves des lycées militaires — `CIRC-9814`
+- INSTRUCTION NA?A 9500/DEF/DCSN/R relative ? l'ouverture, ? la composition et ? la tenue, ainsi qu'? la destination et la transmission du livret m??dical — `CIRC-4847`
+- INSTRUCTION N° 438/DEF/DCCAT/OP/OI relative à la gestion des véhicules techniques du commissariat de l'armée de terre — `CIRC-6251`
+- CIRCULAIRE du ministre du travail, de l'emploi et de la formation professionnelle relative à la prévention des cancers d'origine professionnelle — `CIRC-18972`
+- NOTE-CIRCULAIRE N° 1703/DEF/DPC N° 381871/DEF/DGA/DPAG relative aux mutations des fonctionnaires des établissements relevant des armées et services communs et des établissements relevant de la délégation générale pour l'armement — `CIRC-20097`
+- NOTE-CIRCULAIRE N° 1769/DEF/DPMM/2/A relative à la conversion des permis de conduire militaires en permis de conduire civils de la catégorie D (transport en commun) — `CIRC-19066`
+- CIRCULAIRE NÂ° 119/EMM/MAT/ST relative aux rÃ¨gles dÂentretien des matÃ©riels mobiles de sÃ©curitÃ© en alliage lÃ©ger — `CIRC-26019`
+- mesures en faveur des jeunes familles et des familles nombreuses. Allocation au jeune enfant — `CIRC-3321`
+- mesures en faveur des jeunes familles et des familles nombreuses. Complément familial — `CIRC-3320`
+- INSTRUCTION N° 1100/DEF/DCSSA/PERS/ENS relative à la formation et à l'emploi des personnels non officiers de l'armée de terre sous contrat ou de carrière, de la branche de spécialité de formation n o 12, préparateur en pharmacie, manipulateur d'électroradiologie et prothésiste dentaire — `CIRC-17288`
+- RECETTES PERCUES PAR LES REGISSEURS DES PREFECTURES — `CIRC-25044`
+- Circulaire du 25/04/85 relative à la sécurité des installations de gaz combustible (arrêté du 25 avril 1985 relatif aux installations de ventilation mécanique contrôlée - gaz) — `CIRC-28581`
+- ACTUALISATION DE L'INSTRUCTION M11 — `CIRC-22539`
+- Circulaire n° 85-42 du 31 mai 1985 relative à la protection et gestion des sites au titre de la loi du 2 mai 1930, conservation de la faune et de la flore. Rôle et fonctionnement des commissions départementales des sites, perspectives et paysages — `CIRC-27245`
+- INSTRUCTION N° 31005/DEF/DFAJ/DH relative aux fichiers informatisés des logements militaires — `CIRC-20273`
+- AVANCES DU TRESOR. SIMPLIFICATION DE SERVICE — `CIRC-24069`
+- DROIT DES ORPHELINS DE FONCTIONNAIRES OU DE MILITAIRES AU BENEFICE DE L'ALLOCATION SUPPLEMENTAIRE DU FONDS NATIONAL DE SOLIDARITE — `CIRC-24497`
+- INSTRUCTION N° 382130/DGA/DPAG/SPC/2 relative aux dispositions applicables au personnel navigant professionnel contractuel (PNPC) du ministère de la défense — `CIRC-20695`
+- INSTRUCTION PROVISOIRE N° 3994/DEF/DCG/T/EJTA concernant les modalités d'approbation ou de mise à jour des régimes des champs de tir des forces françaises en Allemagne (FFA) — `CIRC-16958`
+- INSTRUCTION N° 1736/DEF/DCSSA/AST/REC relative aux opérations de recherche clinique — `CIRC-18718`
+- Circulaire SITES SE 1 n°604 du 7 juin 1985 relative à la constitution des dossiers de protection de site au titre de la loi du 2 mai 1930 — `CIRC-27102`
+- INSTRUCTION INTERMINISTÉRIELLE N° 12800 sur le service et la comptabilité des payeurs aux armées. Dispositions générales — `CIRC-18546`
+- CIRCULAIRE N° 28162/DEF/CAB/SDBC/K relative aux redevances des droits d'auteurs dues à l'occasion de représentations théâtrales ou chorégraphiques organisées par les armées — `CIRC-12109`
+- CIRCULAIRE N° 28167/DEF/CAB/SDBC/K relative aux redevances des droits d'auteurs dues à l'occasion de diverses manifestations organisées par les armées — `CIRC-12320`
+- INSTRUCTION N° 111/EMM/PL/RA relative aux conditions dans lesquelles les musiciens des formations des musiques des équipages de la flotte peuvent être autorisés à prêter leur concours à titre individuel — `CIRC-11960`
+- INSTRUCTION N° 448/EMM/OPS/REN relative aux stagiaires militaires étrangers dans les unités de la marine — `CIRC-20939`
+- CIRCULAIRE N° 122/DEF/DCCAT/AG/S/1 N° 950/DEF/CMa/1 N° 12513/DEF/DCCA/FIN/R/1 relative aux changements de régime de solde liés aux mutations à destination ou en provenance des départements et territoires d'outre-mer (DOM-TOM) ou d'états étrangers — `CIRC-13373`
+- COMPTABILITE DE L'ETAT. COMPTE 902.20 "FONDS NATIONAL POUR LE DEVELOPPEMENT DE LA VIE ASSOCIATIVE" — `CIRC-24397`
+- PRETS DU TRESOR POUR L'AMELIORATION DE L'HABITAT — `CIRC-23762`
+- VERSEMENT DES RETENUES POUR PENSION DUES PAR LES AGENTS PLACES EN POSITION DE DETACHEMENT — `CIRC-23248`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-24363`
+- Mise en œuvre du transfert de compétences en matière d'enseignement. Application de l'article 13 de la loi no 83-663 du 22 juillet 1983 modifiée : planification scolaire (collèges, lycées, établissements d'éducation spéciale, écoles de formation maritime et aquacole et établissements d'enseignement agricole) — `CIRC-839`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-22731`
+- APPLICATION DES DISPOSITIONS DES ARTICLES L-46 DU CODE DES PENSIONS DE RETRAITE ET L-48 DU CODE DES PENSIONS MILITAIRES D'INVALIDITE RELATIVES AU CONCUBINAGE NOTOIRE — `CIRC-22534`
+- INSTRUCTION NA?A 685/DEF/EMAT/SH/D relative au patrimoine de tradition des unit??s de l'arm??e de terre — `CIRC-4386`
+- RECOUVREMENT DE L'IMPOT DIRECT. EDITION DE NOUVELLES FICHES DE JURISPRUDENCE — `CIRC-24346`
+- INSTRUCTION N° 1654/DEF/DCCAT/AG/CT relative à la gestion et à la comptabilité dans les corps de troupe des matériels relevant du commissariat de l'armée de terre et du budget de fonctionnement (régime des masses) — `CIRC-16441`
+- INSTRUCTION N° 9762/DEF/DCSSA/PERS/PO relative à la notation des aspirants et élèves officiers de réserve du service de santé des armées en fin de service militaire actif — `CIRC-19546`
+- INSTRUCTION N° 9763/DEF/DCSSA/PERS/PO relative à l'admission dans les réserves des officiers du service de santé des armées issus de l'armée d'active — `CIRC-15417`
+- Circulaire n° 85-158 du 26 juin 1985 relative à la coopération intercommunale dans le domaine de l'urbanisme — `CIRC-27331`
+- CIRCULAIRE N° 5-310295/CN/R relative aux corvettes type Georges Leygues. Durée de vie des générateurs de gaz Olympus et de leurs composants à durée de vie limitée — `CIRC-21386`
+- CIRCULAIRE N° 5-310296/CN/R relative aux corvettes type Georges Leygues. Mise à jour de la durée de vie des générateurs de gaz Olympus et de leurs composants à durée de vie limitée à la date du 27 juin 1985 — `CIRC-8179`
+- Circulaire du 27 juin 1985 relative à l'application des dispositions du code de l'urbanisme relatives aux projets d'intérêt général en matière de documents d'urbanisme (schémas directeurs et plans d'occupation des sols) — `CIRC-27595`
+- AUGMENTATION AU 1ER JUILLET 1985 DES MONTANTS DES PENSIONS DE RETRAITE ET DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-22466`
+- Application de la loi no 84-16 du 11 janvier 1984 et, notamment de son article 87 : versement d'une indemnité compensatrice — `CIRC-840`
+- Circulaire DGS/PGE/1D-n° 942 du 2 juillet 1985 relative au traitement thermique des eaux destinées à la consommation humaine - article 16-9 du Réglement sanitaire départemental type — `CIRC-14127`
+- Aménagement des épreuves des concours pour les handicapés — `CIRC-2435`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public (Répartition des charges de fonctionnement des collèges à recrutement interdépartemental \[application de l'article 24-I de la loi no 83-663 du 22 juillet 1983 modifiée, devenu art. L 213-8 du Code de l'éducation, RLR 190-2\]) — `CIRC-841`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public (Répartition des charges de fonctionnement des lycées, des établissements d'éducation spéciale, des écoles de formation maritime et aquacole et des établissements agricoles visés à l'article L 815-1 du Code rural \[application de l'article 24-II de la loi no 83-663 du 22 juillet 1983, \[devenu art. L 214-10 du Code de l'éducation, RLR 190-2\]) — `CIRC-842`
+- AVANCES DU TRESOR AUX FONCTIONNAIRES DE L'ETAT POUR L'ACQUISITION DE MOYENS DE TRANSPORT NECESSAIRES A L'EXECUTION DE LEUR SERVICE — `CIRC-23817`
+- INSTRUCTION INTERMINISTÉRIELLE N° 10752/AG/3 N° 10940/DEF/DCSSA/PERS/PO/3 relative aux conditions d'activité des médecins et pharmaciens chimistes du service de santé des armées mis à la disposition du secrétariat d'Etat auprès du ministre de la défense, chargé des anciens combattants et victimes de guerre — `CIRC-6533`
+- INSTRUCTION INTERMINISTÉRIELLE relative au plan ORSEC, « Risques technologiques de la chimie et des hydrocarbures » — `CIRC-14305`
+- Circulaire CDE n°39-85 relative au chômage partiel — `CIRC-561`
+- Circulaire DSS/PFLn°65 du 15 juillet 1985 relative à l'allocation de soutein familial — `CIRC-20150`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-22631`
+- circulaire CDE relative au chomage partiel — `CIRC-607`
+- ETABLISSEMENTS HOSPITALIERS — `CIRC-22317`
+- RECOUVREMENT DE L'IMPOT DIRECT. NOTIFICATION PERIODIQUE DE DECISIONS DE JURISPRUDENCE — `CIRC-22042`
+- PRODUIT DES VENTES D'OUVRAGES ET PUBLICATIONS DANS LES SECRETARIATS-GREFFES DES COURS ET TRIBUNAUX — `CIRC-23857`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A B/2/A/1011 et NA?A FP/1/1607relative ? la prise en charge partielle des prix des titres d'abonnements correspondant aux d??placements effectu??s par les personnels de l'Etat et des ??tablissements publics de l'Etat ? caract?sre administratif, ? l'int??rieur de la zone de comp??tence des transports parisiens entre leur r??sidence habituelle et leur lieu de travail — `CIRC-5395`
+- CIRCULAIRE N° 10673/DEF/DFAJ/AA/2 relative à la communication du dossier du personnel du ministère de la défense en application de l'article 65 de la loi du 22 avril 1905 — `CIRC-13992`
+- NOTE-CIRCULAIRE N° 173/DEF/EMM/LOG/INFRA relative à la normalisation des projets immobiliers pour les logements des officiers et des officiers mariniers — `CIRC-21277`
+- Prise en charge partielle des prix des titres d'abonnements correspondant aux déplacements effectués par les personnels de l'Etat et des établissements publics de l'Etat à caractère administratif, à l'intérieur de la zone de compétence des transports parisiens, entre leur résidence habituelle et leur lieu de travail — `CIRC-2436`
+- BONS DU TRESOR SUR FORMULES ET BONS D'EPARGNE P.T.T. EMIS A COMPTER DU 1ER JUILLET 1985 — `CIRC-22793`
+- Circulaire DGS/PGE/1D n° 1136 du 23 juillet 1985 relative à l'emploi de résines échangeuses d'anions pour le traitement des eaux destinées à la consommation humaine — `CIRC-8729`
+- REGLEMENT SANS MANDATEMENT PREALABLE DES REDEVANCES DE MACHINES A AFFRANCHIR LE COURRIER — `CIRC-24997`
+- CIRCULAIRE N° 20394/DEF/GEND/OE/INST relative à l'admission des militaires étrangers à l'école de formation des officiers de gendarmerie (EFOG) de l'école des officiers de la gendarmerie nationale (EOGN) à Melun — `CIRC-20959`
+- Note DRT du 26 juillet 1985, complémentaire à la circulaire du 6 mai 1983 concernant l'application de l'article L. 434-8 relatif à la subvention de fonctionnement — `CIRC-2515`
+- AIDE AUX PRODUCTEURS SPECIALISES DE VIANDE BOVINE — `CIRC-23269`
+- Circulaire n° 85-57 du 29 juillet 1985 relative à la prorogation de la directive nationale du littoral — `CIRC-27072`
+- Déclaration des accidents de service et du travail. Délivrance des feuillets de prise en charge. Procédure d'instruction des dossiers — `CIRC-843`
+- CIRCULAIRE N° 1136/DEF/CMa/1 relative aux changements de port d'affectation des bâtiments. Droit au changement de résidence — `CIRC-8381`
+- Circulaire n° 85-55 du 31 juillet 1985 relative aux conditions d'entrée en vigueur de la loi n° 85-729 du 18 juillet 1985 relative à la définition et à la mise en œuvre de principes d'aménagement — `CIRC-27328`
+- Circulaire n° 85-56 du 31 juillet 1985 relative à l'entrée en vigieur immédiate de certaines des dispositions du titre IV de la loi n° 85-729 du 18 juillet 1985 relative à la définition et à la mise en œuvre de principes d'aménagement — `CIRC-27127`
+- LECTURE OPTIQUE DECENTRALISEE — `CIRC-23348`
+- Information des candidats à des corps soumis à des conditions d'aptitude physique particulières d'accès — `CIRC-2437`
+- CIRCULAIRE N° 2806/DEF/EMAA/3/OP N° 1800/EMAA/4/AM relative aux attributions de la section d'instruction et d'étude du tir (SIET) 98/120 Cazaux — `CIRC-17589`
+- INSTRUCTION N° 216/EMM/MAT/ST relative à l'emploi des mazouts militaires — `CIRC-11756`
+- Mise en œuvre du transfert de compétence en matière d'enseignement. Application de l'article 26 de la loi no 83-663 du 22 juillet 1983 modifiée (devenu art. L 216-1 du Code de l'éducation, RLR 190-2) : activités éducatives, sportives et culturelles complémentaires organisées par les communes, départements ou régions, dans les établissements d'enseignement public pendant les heures d'ouverture — `CIRC-844`
+- RECOUVREMENT DE L'IMPOT DIRECT. CONTRAINTES EXTERIEURES — `CIRC-24461`
+- rappel des règles applicables aux fonctionnaires détachés en matière d'avantages liés à la retraite ou à la fin du détachement — `CIRC-3282`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985. CINQUIEME SERIE — `CIRC-23794`
+- RECOUVREMENT DE L'IMPOT DIRECT. MUTATIONS DES TAXES FONCIERES — `CIRC-24850`
+- INSTRUCTION N° 225/DEF/CMa/2 relative au ravitaillement en vivres des unités de la marine : dispositions particulières à l'organisation et au fonctionnement du service central d'approvisionnement des ordinaires et des marins et des services locaux d'approvisionnement des ordinaires — `CIRC-21777`
+- CIRCULAIRE N° 2436/DEF/DCSSA/AST relative au recensement et à l'exploitation des publications scientifiques ou techniques des personnels du service de santé des armées pouvant donner lieu à récompenses — `CIRC-15741`
+- Circulaire du 20/08/85 relative aux installations classées pour la protection de l'environnement — `CIRC-28626`
+- Dispositions en faveur des enseignants poursuivant une recherche universitaire — `CIRC-845`
+- INSTRUCTION NA?A 501/DEF/DCSSA/EPG relative aux cellules d'analyse de gestion des h?Zpitaux des arm??es — `CIRC-5241`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24572`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985. 8EME SERIE — `CIRC-23037`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-22215`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985. 9EME SERIE — `CIRC-24820`
+- CIRCULAIRE N° 23100/DEF/GEND/LOG/ADM relative aux redevances des droits d'auteurs dues à l'occasion des représentations et manifestations organisées par la gendarmerie — `CIRC-20705`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985. 6EME SERIE — `CIRC-24979`
+- INSTRUCTION N° 85/107/K/1 du ministre de l'économie, des finances et du budget relative à l'encaissement des chèques bancaires, modification de la durée de validité du chèque — `CIRC-10293`
+- CIRCULAIRE du ministre de l'environnement relative aux installations classées pour la protection de l'environnement (installations de transit, regroupement et prétraitement des déchets industriels) — `CIRC-16638`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public. Établissement public local d'enseignement : mise en place des conseils d'administration et des commissions permanentes des collèges, des lycées et des établissements d'éducation spéciale — `CIRC-846`
+- CONSTITUTION DES DOSSIERS DE CAPITAL DECES; JUSTIFICATION DES RESSOURCES DES ASCENDANTS OU DESCENDANTS D'UN FONCTIONNAIRE DECEDE — `CIRC-23966`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public. Appel de responsabilité exercé par la collectivité locale propriétaire ou le groupement compétent pour les établissements scolaires existant à la date du transfert de compétences et par la commune siège ou le groupement compétent pour les établissements scolaires réalisés postérieurement à la date du transfert de compétences — `CIRC-847`
+- CIRCULAIRE N° B/6/B/126 du ministre de l'économie, des finances et du budget relative au versement destiné aux transports en commun — `CIRC-16191`
+- INSTRUCTION N° 5628/DEF/PMAT/EG/B relative au recrutement dans l'armée de terre de certaines catégories de conjoints de militaires décédés — `CIRC-13844`
+- CIRCULAIRE N° 1270/DEF/EMAT/BOMA/O/4 relative à la carte administrative de conjoint de personnel militaire de l'armée de terre — `CIRC-11452`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 32901/DEF/DPC/RGB/3 relative à diverses modalités de mise en uvre du régime provisoire de cessation anticipée d'activité de certains ouvriers de l'État — `CIRC-18115`
+- INSTRUCTION GÉNÉRALE N° 600/DEF/DSF/2M relative au règlement des dépenses des bâtiments, des aéronefs et des détachements constitués de la marine nationale en campagne ou en mission hors métropole — `CIRC-14994`
+- Mise en œuvre du transfert de compétence en matière d'enseignement public. Conséquences en matière de coopération intercommunale du transfert de compétences des établissements d'enseignement du second degré — `CIRC-850`
+- Circulaire du 20/09/85 relative aux Installations classées pour la protection de l'environnement (Arrêté ministériel du 20 août 1985 relatif aux bruits aériens émis dans l'environnement par les installations classées pour la protection de l'environnement) — `CIRC-28783`
+- calcul de l'indemnité compensatrice — `CIRC-3300`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES. CONTRAVENTIONS A LA POLICE DE LA CIRCULATION ROUTIERE ET INFRACTIONS A LA REGLEMENTATION DES PARCS NATIONAUX — `CIRC-22055`
+- CIRCULAIRE du ministre de l'environnement relative aux installations classées pour la protection de l'environnement : installations utilisant ou mettant en uvre des polychlorobiphényles (PCB) — `CIRC-21601`
+- Circulaire du 30/09/85 relative aux installations classées pour la protection de l'environnement installations utilisant ou mettant en oeuvre des polychlorobiphényles (PCB) — `CIRC-28252`
+- RECOUVREMENT DE L'IMPOT DIRECT. DEGREVEMENT D'OFFICE PARTIEL DE LA TAXE D'HABITATION — `CIRC-25038`
+- LOTERIE NATIONALE. 1/10 EME DE LA MUTUELLE DU TRESOR — `CIRC-25488`
+- SERVICE DU PORTEFEUILLE. TRAITEMENT DES COUPONS DETACHES DES TITRES D'EMPRUNTS D'ETAT — `CIRC-24863`
+- Circulaire DPP/SEI/FA/CB n° 4974 du 02/10/85 relative aux installations classées pour la protection de l'environnement : Notification des décisions administratives — `CIRC-28865`
+- FICHE D'ECRITURE 0-101M — `CIRC-24921`
+- Attribution de l'allocation parentale d'éducation et de l'aide à la scolarité aux fonctionnaires et agents de l'Etat — `CIRC-3322`
+- Circulaire n° 85-236 du 4 octobre 1985 relative à l'accès du public aux documents communaux — `CIRC-27268`
+- Instruction du 7 octobre 1985 relative à la délivrance des autorisations additionnelles au brevet et à la licence de base de pilote avion — `CIRC-27966`
+- FRAIS DE POURSUITES EN MATIERE DE CONTRIBUTIONS DIRECTES, DE TAXES ET PRODUITS ASSIMILES, D'AMENDES ET CONDAMNATIONS PECUNIAIRES. PAIEMENT DES FRAIS JUDICIAIRES ET DES HONORAIRES DE PLAIDOIRIE DES AVOCATS ET AVOUES DU TRESOR — `CIRC-22374`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public. Conséquences du transfert de compétences pour les collèges, les lycées et les établissements d'éducation spéciale au plan des responsabilités juridiques et règles de substitution dans les contrats d'assurance en cours — `CIRC-851`
+- Archives photographiques des services de restauration des terrains en montagne — `CIRC-1015`
+- INSTRUCTION NA?A 32080/DEF/DCCA/AG/3 relative aux conditions d'organisation sur le plan administratif et comptable des manifestations sur les bases a??riennes — `CIRC-5551`
+- OFFICE NATIONAL DES FORETS. VENTES DES COUPES ET DES PRODUITS DES COUPES DANS LES BOIS ET FORETS SOUMIS AU REGIME FORESTIER. VENTES DE BOIS FACONNES. SUPPRESSION DE LA PROMESSE DE CAUTION. INTERETS ET PENALITES DE RETARD. MODIFICATION DU MECANISME DE CALCUL DU TAUX DES INTERETS ET PENALITES APPLICABLES EN CAS DE DELAI OU DE RETARD DE PAIEMENT ET DE RETARD DANS LA FOURNITURE DES BILLETS A ORDRE — `CIRC-25283`
+- AUGMENTATION AU 1ER NOVEMBRE 1985 DES MONTANTS DES PENSIONS DE RETRAITE ET DE GUERRE ET DES RETRAITES DU COMBATTANT — `CIRC-24938`
+- Circulaire n° 85-75 du 18 octobre 1985 relative à la suppression de la commission départementale d'urbanisme, de la conférence permanente du permis de construire et du comité d'aménagement de la région Ile-de-France — `CIRC-27217`
+- Circulaire n° 85-76 du 18 octobre 1985 relative au plan d'occupation des sols (entrée en vigueur au 1er octobre 1985 du décret n° 85-452 du 23 avril 1985 pris pour l'application de la loi n° 83-630 du 12 juillet 1983 relative à la démocratisation des en — `CIRC-27284`
+- AMENDES ET CONDAMNATIONS PECUNIAIRES — `CIRC-23882`
+- VERSEMENT AU PROFIT DES TRANSPORTS EN COMMUN — `CIRC-22997`
+- TRAVAUX D'UTILITE COLLECTIVE — `CIRC-22884`
+- LOTERIE NATIONALE. PAIEMENT DES LOTS AUX SOUSCRIPTEURS DE BILLETS ENTIERS — `CIRC-24200`
+- Circulaire du 28 octobre 1985 relative au titre combustibles liquides du RGIE — `CIRC-28281`
+- RECENSEMENT DES MARCHES PUBLICS DES COLLECTIVITES LOCALES ET DE LEURS ETABLISSEMENTS PUBLICS — `CIRC-22854`
+- Règles de consultation de l’assemblée commerciale — `CIRC-26896`
+- Circulaire DPP/SEI/JFD/CN n° 5518 du 05/11/85 relative aux installations classées pour la protection de l'environnement industrie de traitement de surface — `CIRC-28244`
+- INSTRUCTION NA?A 1942/DEF/EMA/OL/5 relative au dispositif de secours d'urgence des arm??es en cas de catastrophe — `CIRC-3541`
+- INSTRUCTION N° 6497/DEF/PMAT/EG/A relative à l'encadrement en officiers de la brigade de sapeurs-pompiers de Paris — `CIRC-14519`
+- CIRCULAIRE NÂ°Â 30000/DEF/GEND/LOG/ADM relative au rÃ©gime indemnitaire applicable aux militaires de la gendarmerie dÃ©placÃ©s sur rÃ©quisition de l'autoritÃ© civile ou sur ordre du ministre de la dÃ©fense ou du commandement militaire — `CIRC-15724`
+- Chantiers routiers à proximité des passages à niveau — `CIRC-26820`
+- ATTRIBUTIONS DES AGENTS COMPTABLES DES ORGANISMES DE SECURITE SOCIALE EN MATIERE DE LOIS DE DECAISSEMENT — `CIRC-24160`
+- CIRCULAIRE relative à l'application du décret 83-321 du 20 avril 1983 relatif aux pouvoirs des préfets en matière de défense de caractère non militaire — `CIRC-17634`
+- NOUVELLES FORMULES DE BONS DU TRESOR ET DE BONS D'EPARGNE P.T.T — `CIRC-24169`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public : modifications des heures d'entrée et de sortie des établissements d'enseignement par le maire (application de l'article 27 de la loi n o 83-663 du 22 juillet 1983 devenu art. L 521-3 du Code de l'éducation, RLR 190-5) — `CIRC-852`
+- CODIFICATION DES MINISTERES ET SERVICES. IDENTIFICATION DES ORDONNATEURS. GESTION 1986 — `CIRC-23503`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-24586`
+- APPLICATION DES CONVENTIONS D'ASSISTANCE ADMINISTRATIVE PASSEES ENTRE LA FRANCE ET DIFFERENTS PAYS — `CIRC-23294`
+- CIRCULAlRE 122 du 15 novembre 1985 relative aux delais de transmission des informations sejour en cas de demande de prise en charge Application de la regle du delai de 45 jours — `CIRC-15820`
+- EMPRUNTS OU SERIE D'UN EMPRUNT RADIES DES OPERATIONS DE LA SICOVAM SIX MOIS APRES LEUR AMORTISSEMENT — `CIRC-24341`
+- INSTRUCTION N° 3310/DEF/EMAT/SOU/SER/SA N° 30950/DEF/GEND/LOG relative à la participation de l'armée de terre à l'équipement et au soutien logistique des matériels de la gendarmerie — `CIRC-15850`
+- CIRCULAIRE N° B/CCFL/150 du secrétaire d'Etat chargé du budget et de la consommation relative à la date limite de présentation aux contrôleurs financiers centraux des délégations de crédits et des délégations d'autorisations de programme — `CIRC-10695`
+- Conservation des archives des services extérieurs des affaires maritimes — `CIRC-109`
+- Mise en œuvre du transfert de compétences en matière d'enseignement. Application de l'article 12 de la loi no 83-663 du 22 juillet 1983 modifiée ; compétences et fonctionnement des conseils de l'Education nationale institués dans les départements et dans les académies (sauf départements d'outre-mer) — `CIRC-853`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985. 10 EME SERIE — `CIRC-23823`
+- Location des navires de plaisance — `CIRC-2882`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX. 1985. SEPTIEME SERIE — `CIRC-22686`
+- CIRCULAIRE N° 339/DEF/CMa/2 relative au régime d'alimentation des enseignes de vaisseau de réserve volontaires service long — `CIRC-11221`
+- Circulaire du 27 novembre 1985 relative à l’application de l’article 411 du code rural résultant de la loi n° 84-512 du 29 juin 1984 relative à la pêche en eau douce et à la gestion des ressources piscicoles — `CIRC-27198`
+- Circulaire n° 85-88 du 27 novembre 1985 relative aux logements des jeunes ménages "maisons agrandissables" (application des mesures réglementaires prises dans le domaine de l'urbanisme — `CIRC-27600`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-24941`
+- CIRCULAIRE N° 39/DEF/DPC/FAS/3 relative au fonctionnement des comités d'hygiène, de sécurité et des conditions de travail — `CIRC-11199`
+- STAGIAIRES " TRAVAUX D'UTILITE COLLECTIVE " — `CIRC-22336`
+- INSTRUCTION N° 21200/DEF/DCCA/MAT/TECH relative à l'évaluation technique des matériels commissariat en service sur les bases aériennes — `CIRC-8811`
+- INSTRUCTION N° 3446/DEF/DCSSA/AST/TEC relative au rapport annuel sur le fonctionnement du service de santé des régions militaires, aériennes et maritimes — `CIRC-16959`
+- REVERSEMENT DE FONDS SUR DEPENSES DES MINISTERES A ANNULER DONNANT LIEU A RETABLISSEMENT DES CREDITS BUDGETAIRES. PROCEDURES APPLICABLES EN MATIERE DE REGLEMENT DES CESSIONS EFFECTUEES PAR LES SERVICES DE L'ETAT. DELAIS APPLICABLES AUX RETABLISSEMENTS DE CREDITS — `CIRC-23185`
+- COMPTABILITE DE L'ETAT — `CIRC-23221`
+- EXTRAIT DE LA CIRCULAIRE N° B/1/D/163 du ministre de l'économie, des finances et du budget relative au rattachement des fonds de concours encaissés sans émission préalable de titres de perception — `CIRC-7006`
+- INSTRUCTION N° 807/EMM/CAB sur la filiation et l'héritage des traditions des unités de la marine — `CIRC-13085`
+- CIRCULAIRE INTERMINIST??RIELLE NA?A FP/1/1615NA?A B/2/A/162 prise en application du d??cret nA? 85-1022 du 24 septembre 1985 relatif ? la dur??e hebdomadaire du travail dans la fonction publique de l'Etat — `CIRC-5586`
+- INSTRUCTION N° 3495/DEF/DCSSA/AST/AS relative à la détermination de l'aptitude et à la surveillance médicale des personnels navigants du groupement aérien du ministère de l'intérieur et de la décentralisation — `CIRC-19234`
+- Circulaire relative à la reprise d'une activite professionnelle reduite par les preretraites beneficiaires d'une convention ASFNE ou d'un contrat de solidarite — `CIRC-605`
+- CIRCULAIRE INTERMINISTÉRIELLE N° FP/5/10674 relative à la rémunération des agents de l'Etat en congé de formation professionnelle — `CIRC-14670`
+- COMPTABILITE DES COMPTABLES CENTRALISATEURS DU TRESOR. OPERATIONS DES POSTES NON CENTRALISATEURS — `CIRC-22551`
+- Assurance des navires — `CIRC-27016`
+- Circulaire relative à l'organisation et au fonctionnement du service social dans la gendarmerie — `CIRC-27655`
+- PLACEMENT DES ACTIONS DE LA SICAV "REVENUS TRIMESTRIELS-" — `CIRC-24544`
+- CIRCULAIRE N° 4641/DEF/DIA/SDPP/1 relative aux modalités d'affectation de certains matériels spéciaux d'infrastructure — `CIRC-20129`
+- Lettre circulaire DH/8D 2320 du 20 decembre 1985 relative a l-attribution d-une prime aux personnels de laboratoire — `CIRC-18923`
+- Lettre circulaire DH/8D N°2320 du 20 decembre 1985 relative a l'attrubution d'une prime aux personnels de laboratoire — `CIRC-2396`
+- TRANSFERT POUR LE COMPTE DES CORRESPONDANTS DU TRESOR — `CIRC-25442`
+- IMPOTS DIRECTS. REDEVANCE DE L'AUDIOVISUEL — `CIRC-24721`
+- Mise en œuvre du transfert de compétences en matière d'enseignement public. Etablissement public local d'enseignement (collèges, lycées, établissements d'éducation spéciale) : compétences, fonctionnement, régime juridique des actes, organisation financière et comptable — `CIRC-854`
+- INSTRUCTION N° 627/EMM/OPS/TRANS N° 2335/DGA/DEI N° 5000/222/DGA/DCN/D relative aux obligations, responsabilités, méthodes de travail des organismes chargés des réseaux et équipements d'infrastructure de transmissions et télécommunications, de systèmes de commandement et d'informatique à terre de la marine et des équipements de sécurité électronique et informatique associés — `CIRC-19754`
+
+## 1986
+
+- INSTRUCTION N° 4000/DEF/EMA/EMP/BTMAS relative à l'organisation, au fonctionnement et à l'administration en temps de paix de la base de transit interarmées (BTI) — `CIRC-12502`
+- INSTRUCTION GÉNÉRALE N° 10/EMM/OPS/TRANS relative aux opérations de recette et essais des installations de transmissions d'infrastructure et de systèmes informatiques à terre — `CIRC-8783`
+- Contrôle de la sortie du territoire géographique de la cee de marchandises bénéficiant de restitutions ou dont lexportation est subordonnée à la présentation dun certificat dexportation — `CIRC-13243`
+- CIRCULAIRE N°DHOS/2005/49 du 27 Janvier 2005 relative à la mise en oeuvre du régime additionnel de retraite en faveur des fonctionnaires des établissements mentionnés à l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière Date d'application: immédiate — `CIRC-2342`
+- Modification de l'article L 416-2 du Code de la Sécurité sociale relatif à l'application de la législation sur les accidents du travail aux élèves et étudiants des établissements d'enseignement — `CIRC-25719`
+- Participation des conseillers d'orientation au conseil d'administration, des établissements publics locaux — `CIRC-900`
+- SUPPRESSION DU BUDGET ANNEXE DES ESSENCES — `CIRC-24996`
+- PAIEMENT PAR VIREMENT DE COMPTE DES PENSIONS A LA CHARGE DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25094`
+- INSTRUCTION TECHNIQUE N° 40022-0/DEF/DCCAT/AP/M relative aux armoires de conservation et aux armoires frigorifiques non démontables (IT-M-50-02) — `CIRC-14091`
+- Lettre DRT n° 53 du 15 janvier 1986 relative au vote de l'employeur à propos de la subvention de fonctionnement du comité d'entreprise — `CIRC-2531`
+- FONDS COMMUN DE PLACEMENT. MISE EN PAIEMENT DES REVENUS — `CIRC-22984`
+- INSTRUCTION N° 144/DEF/EMAT/DIV/LOG/EQUIP/ARM N° 1530/DEF/DCMAT/SDT/ASA/MUN relative à l'utilisation et à la gestion des matériels acheminés en métropole après leur récupération au cours d'actions extérieures — `CIRC-15719`
+- CIRCULAIRE du Premier ministre relative au d??veloppement de la concertation avec les agents non titulaires de l'Etat. R?Zle des organismes paritaires ayant comp??tence pour conna??tre des situations individuelles des agents non titulaires de l'Etat et de ses ??tablissements publics ? caract?sre administratif ou ? caract?sre scientifique, culturel et professionnel — `CIRC-5669`
+- Développement de la concertation avec les agents non titulaires de l'Etat. Rôle des organismes paritaires ayant compétence pour connaître des situations individuelles des agents non titulaires de l'Etat et de ses établissements publics à caractère administration ou à caractère scientifique, culturel et professionnel — `CIRC-2442`
+- Instruction du 21 janvier 1986 relative à la formation des pilotes non professionnels d'avion au remorquage des planeurs — `CIRC-27864`
+- CONTROLE DES EMPLOIS — `CIRC-21875`
+- REFORME DU FINANCEMENT DE LA SECTORISATION PSYCHIATRIQUE — `CIRC-25382`
+- INSTRUCTION N° 1245/DEF/DCSSA/PERS/RA relative au recrutement des officiers de réserve des corps des médecins, pharmaciens chimistes, chirurgiens-dentistes et vétérinaires biologistes parmi les personnels ayant accompli le service actif du service national sous la forme du service de l'aide technique ou du service de la coopération — `CIRC-16772`
+- TABLEAU DE BORD DE GESTION DE LA TRESORERIE DES ETABLISSEMENTS D'HOSPITALISATION PUBLICS — `CIRC-23217`
+- CIRCULAIRE N° 0038SDS afférente à la constitution du dossier relatif à la demande d'attribution de la mention « Mort en déportation » — `CIRC-16496`
+- INSTRUCTION N° 182/DEF/EMAT/EP/L relative aux dispositions à appliquer aux militaires servant à titre étranger en matière d'état civil et aux procédures particulières de communication de documents et de renseignements concernant ces militaires — `CIRC-6871`
+- COMPTABILITE SPECIALE DES INVESTISSEMENTS LOCAUX — `CIRC-23356`
+- Circulaire n° 86-12 du 31 janvier 1986 relative au régime de la redevance pour création de locaux à usage de bureaux ou de locaux de recherche en région Ile-de-France. Articles L. 520-1 et suivants du code de l'urbanisme — `CIRC-27241`
+- AIDE A LA DISTRIBUTION DES PRODUITS LAITIERS AUX ELEVES DES ETABLISSEMENTS D'ENSEIGNEMENT PRIVES PLACES SOUS LE REGIME DU CONTRAT D'ASSOCIATION — `CIRC-22280`
+- MISE A JOUR DES NOMENCLATURES BUDGETAIRES ET COMPTABLES APPLICABLES AUX COMMUNES, AUX DEPARTEMENTS ET AUX REGIONS — `CIRC-25248`
+- CIRCULAIRE du garde des sceaux, ministre de la justice relative aux modes de délivrance des bulletins n o 2 du casier judiciaire — `CIRC-10013`
+- Instruction du 11/02/1986 n°86.1.01.510.0.3 sur l'installation d'ensembles de mesurage de liquides autres que l'eau sur camions-citernes — `CIRC-1632`
+- MODIFICATION DES MONTANTS DE CERTAINES PENSIONS DE LA CAISSE AUTONOME NATIONALE DE LA SECURITE SOCIALE DANS LES MINES — `CIRC-25076`
+- AIDE EXCEPTIONNELLE AUX PRODUCTEURS DE VIANDE BOVINE — `CIRC-22785`
+- CIRCULAIRE N° 21/EMM/MAT/EP relative aux bâtiments de surface. Épreuves en service des circuits fluides — `CIRC-19770`
+- PAIEMENT OBLIGATOIRE PAR VIREMENT DES PENSIONS DE L'ETAT ET CONTROLE D'EXISTENCE DES PENSIONNES — `CIRC-25064`
+- RECEPTION DES CHEQUES ET ORDRE DE VIREMENT PAR LES COMPTABLES PUBLICS — `CIRC-22319`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1986 1ERE SERIE — `CIRC-22682`
+- SOCIETES DE COURSES DE CHEVAUX — `CIRC-24975`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1986 1ERE SERIE — `CIRC-23332`
+- INSTRUCTION TECHNIQUE N° 10030/DEF/DCCAT/AP/RA relative aux produits alimentaires pré-emballés (IT-V-02-01) — `CIRC-13113`
+- Les études à l'école , au collège, au lycée : un élément important de la pédagogie de la réussite — `CIRC-25720`
+- Les études à l'école, au collège, au lycée : un élément important de la pédagogie de la réussite — `CIRC-902`
+- Utilisation d'une documentation relative au nouveau plan comptable dans les examens et concours — `CIRC-901`
+- CIRCULAIRE NA?A 5550/DEF/GEND/LOG/ADM relative ? l'utilisation des moyens de transports a??riens militaires dans certains cas particuliers — `CIRC-4391`
+- Lettre ministérielle du 26 février 1986 relative aux conditions d'utilisation par l'allocataire des sommes versées au titre des prestations familiales sur compte bancaire ou postal, objet d'un avis à tiers détenteur, d'un blocage d'une opposition ou d'une saisie arrêt — `CIRC-8363`
+- INSTRUCTION N° 9207 du secrétaire d'État auprès du ministre de la défense, relative aux attributions et au fonctionnement de l'institution de gestion sociale des armées (IGeSA) — `CIRC-14356`
+- Circulaire n° 86-79 du 3 mars 1986 relative à la création et l'agrandissement des cimetières — `CIRC-27229`
+- Circulaire relative à l'attribution de l'allocation parentale d'éducation aux fonctionnaires et agents de l'Etat — `CIRC-2543`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-24639`
+- MARCHES PUBLICS. PRIX DE REGLEMENT DES MARCHES ET COMMANDES HORS MARCHES — `CIRC-23552`
+- REVALORISATION DU MONTANT DES PENSIONS DE RETRAITE ET DE GUERRE ET DES RETRAITES DU COMBATTANT A COMPTER DU 1ER JANVIER 1985 ET MODIFICATION DE CERTAINS ELEMENTS DE CALCUL DES PENSIONS AU 1ER JANVIER 1986 — `CIRC-24417`
+- Circulaire DRT n° 1986/03 du 4 mars 1986 portant l'application de la loi du 3 janvier 1986 relative à l'expression des salariés — `CIRC-2521`
+- CIRCULAIRE NA?A 850/DEF/DIA/SDPP-DEF/DCMAA/DIR relative ? l'infrastructure des escadrons de ravitaillement technique (ERT) — `CIRC-4685`
+- Utilisation des véhicules personnels des enseignants et des membres de certaines associations pour transporter — `CIRC-903`
+- INSTRUCTION N° 5856/DEF/DCSN/R relative à la reconstitution des services des Français originaires des pays qui ont constitué l'union française, la communauté ou qui ont été placés sous le protectorat ou la tutelle de la France, pour lesquels aucune autre réglementation n'est applicable — `CIRC-18197`
+- Circulaire DPP/SD n° 11-86 du 11/03/86 relative au contrôle de la filière de récupération des huiles usagées — `CIRC-28396`
+- CIRCULAIRE NA?A 10173/DEF/DFAJ/AA/2 relative ? la r??tention par les services de police ou de gendarmerie des permis de conduire militaires pour conduite sous l'empire d'un ??tat alcoolique — `CIRC-4901`
+- Circulaire DPP/SEI n° 86-14 du 12/03/86 relative aux installations classées pour la protection de l'environnement : Décret de nomenclature n° 86-188 du 06/02/86 — `CIRC-28558`
+- Exercice des fonctions de secrétaire de mairie par les instituteurs. Application de l'article 25 du décret no 85-895 — `CIRC-904`
+- INSTRUCTION PROVISOIRE N° 10671/DEF/DGA/D relative à l'organisation de la recherche à l'école nationale supérieure de techniques avancées — `CIRC-8652`
+- CIRCULAIRE N° 3119/SG du Premier ministre relative au rôle des préfets responsables des zones de défense dans le domaine de la prévention des risques majeurs d'origine naturelle ou technologique — `CIRC-17964`
+- CIRCULAIRE N° L/C/292N° CD/1105 du secrétaire d'Etat auprès du ministre de l'économie, des finances et du budget, chargé du budget et de la consommation, relative au remboursement de la carte orange aux agents exerçant des fonctions itinérantes dans la région parisienne — `CIRC-11645`
+- CONTRIBUTIONS DE SOLIDARITE — `CIRC-22172`
+- Formation continue. Extension et agrément des centres permanents — `CIRC-905`
+- INSTRUCTION NÃ‚Â°Ã‚Â 10/EMM/PL/ELT relative aux objectifs, programmes et durÃƒÂ©es des stages d'enseignement militaire supÃƒÂ©rieur organisÃƒÂ©es par l'ÃƒÂ©cole supÃƒÂ©rieure de guerre navale — `CIRC-26109`
+- Missions des personnels exerçant dans les centres de documentation et d'information — `CIRC-906`
+- Baccalauréat professionnel. Financement à l'aide de la taxe d'apprentissage — `CIRC-907`
+- Circulaire du 14 mars 1986 relative à la liberté d'accès aux documents administratifs — `CIRC-27362`
+- INSTRUCTION provisoire N° 992/DEF/DIA/DIR relative à la réforme des matériels d'infrastructure — `CIRC-12227`
+- Manuels scolaires de collèges : fonction, choix, achats à la rentrée de septembre 1986 — `CIRC-908`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/B/37 FP/3/1621 concernant l'application des dispositions des articles L. 63 et L. 64 du code du service national aux volontaires pour un service long (VSL) et aux objecteurs de conscience — `CIRC-9376`
+- Circulaire n°20694 du 17 mars 1986 relative à la sécurité collective des installations de ventilations mécaniques contrôlées gaz — `CIRC-27086`
+- MARCHES PUBLICS. REFORME RELATIVE A L'ACCELERATION DES PAIEMENTS — `CIRC-21864`
+- Homologation et validité de plein droit — `CIRC-1303`
+- FORMATION PROFESSIONNELLE — `CIRC-24138`
+- Médecine de soins dans les établissements publics d'enseignement — `CIRC-909`
+- PLACEMENT DES ACTIONS DE LA SICAV "HORIZON" — `CIRC-24554`
+- INSTRUCTION N° 10/DEF/DPMM/OM relative à l'informatique répartie. Applications concernant la gestion du personnel. Protocole de maintenance des applications — `CIRC-15519`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1986 - 2EME SERIE — `CIRC-22628`
+- INSTRUCTION N° 607/DEF/EMA/OL/2 relative à l'action extérieure: inspection des forces, études et planification, commandement des opérations — `CIRC-17796`
+- INSTRUCTION N° 702/DEF/DCSSA/OL/ER relative à l'organisation, au fonctionnement et à la comptabilité des ateliers des établissements du service de santé des armées — `CIRC-11576`
+- INSTRUCTION N°60/EMM/AERO/AG relative aux règles d'inscription des noms sur les monuments à la mémoire du personnel navigant de l'aéronautique navale mort ou disparu en service aérien commandé — `CIRC-5864`
+- Règles d'exonération des contributions patronales dues aux caisses de l'ENIM en ce qui concerne les propriétaires et copropriétaires embarqués ainsi que des charges de l'article 79 du code du travail maritime — `CIRC-26762`
+- FONDS DE CONCOURS VERSES AU PROFIT DU BUDGET GENERAL DE L'ETAT — `CIRC-24688`
+- NOTE-CIRCULAIRE N° 61/EMM/MAT/FC relative aux brassières de sauvetage à bord des bâtiments et embarcations, nature et répartition — `CIRC-7398`
+- INSTRUCTION N° 20440/DEF/DCCA/MAT/TECH relative aux procédures d'étude et d'expérimentation des matériels réalisés par le service d'étude et d'approvisionnement du matériel du commissariat de l'air — `CIRC-5337`
+- BONS DU TRESOR SUR FORMULES ET BONS D'EPARGNE P.T.T. EMIS A COMPTER DU 1ER MARS 1986 — `CIRC-25180`
+- SUPPRESSION DE LA PAIERIE AUPRES DU CONSULAT GENERAL DE FRANCE A PONDICHERY ET DE L'AGENCE PAIERIE AUPRES DE L'AMBASSADE DE FRANCE AU VANUATU A PORT VILA — `CIRC-25522`
+- CONTROLE DES CONDITIONS DE RESSOURCES AUXQUELLES EST SUBORDONNEE L'ATTRIBUTION DE CERTAINES PENSIONS DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE GUERRE — `CIRC-25390`
+- REMUNERATION DES STAGIAIRES DE LA FORMATION PROFESSIONNELLE — `CIRC-24858`
+- INSTRUCTION N° 129/EMM/OPS/TRANS relative aux liaisons fixes de transmissions de données. Responsabilités techniques et financières — `CIRC-6372`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1986 - 3EME SERIE — `CIRC-23803`
+- TEXTES RELATIFS AUX REMUNERATIONS ET INDEMNITES DES PERSONNELS DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1986 - 2EME SERIE — `CIRC-23377`
+- Application du décret modifié du 19 mai 1969 relatif au régime du pilotage — `CIRC-26780`
+- Indemnisation des dommages corporels des victimes d'accidents de la circulation (loi no 85-677 du 5 juillet — `CIRC-910`
+- CIRCULAIRE INTERMINISTÉRIELLE N° 2/B/46 (économie, finances, privatisation), CDE/IO/26 (affaires sociales et emploi) et FP/4/1626 (fonction publique et plan) relative à l'indemnisation du chômage des agents non titulaires de l'Etat — `CIRC-6650`
+- CIRCULAIRE N° 1259/DEF/EMAT/DIV/LOG/SOU/TRT/P relative aux aides à la manutention — `CIRC-17625`
+- Lettre ministérielle DSS/PFL/88/461 du 9 mai 1986 relative aux ressources prises en compte pour l'appréciation du droit aux prestations familiales et sociales servies par les organismes débiteurs de prestations familiales — `CIRC-7825`
+- CIRCULAIRE N° B/2/B/60 relative aux modalités d'attribution de l'indemnité d'éloignement des départements d'outre-mer instituée par le décret n o 53-1266 du 22 décembre 1953 — `CIRC-14611`
+- APPLICATION DE L'ARTICLE L.212-2 DU CODE DES COMMUNES — `CIRC-23422`
+- INSTRUCTION N° 30757/DEF/DFAJ/DH relative à la gestion par la société nationale immobilière (SNI) des logements domaniaux affectés à la direction des armements terrestres et à l'établissement technique central de l'armement — `CIRC-13380`
+- PRELEVEMENT DES FRAIS D'OBSEQUES SUR LES ARRERAGES ALLOUES AU TITRE DU CODE DES PENSIONS CIVILES ET MILITAIRES DE RETRAITE OU DU CODE DES PENSIONS MILITAIRES D'INVALIDITE ET DES VICTIMES DE LA GUERRE AINSI QUE SUR LES RETRAITES DU COMBATTANT — `CIRC-23190`
+- INSTRUCTION N° 1215/DEF/EMAA/BAT relative aux écoles et centres d'instruction de l'armée de l'air assurant la formation des personnels des armées étrangères — `CIRC-15092`
+- INSTRUCTION N° 1100/DEF/DCSSA/PERS/ENS relative à la participation des hôpitaux d'instruction des armées à l'enseignement des écoles du service de santé des armées — `CIRC-10027`
+- CIRCULAIRE N° 1327/DEF/DCSSA/AAF/GF relative aux procédures du rattachement des recettes provenant des cessions du service de santé des armées — `CIRC-18596`
+- Mise en place des conseils de l'Education nationale, institués dans chaque académie, siégeant en formation — `CIRC-911`
+- MARCHES DES ETABLISSEMENTS D'HOSPITALISATION PUBLICS ET DES HOSPICES PUBLICS — `CIRC-23466`
+- Séjours d'activités scientifiques et technologiques, à la Cité des sciences et de l'industrie de La Villette, de — `CIRC-912`
+- Circulaire préfectorale du 28 mai 1986 relative aux conditions de stationnement des nomades en application des dispositions du code de l'urbanisme — `CIRC-27133`
+- INSTRUCTION N° 4858/DEF/EMAA/3/INS relative aux connaissances et examens qui déterminent l'ouverture du droit à l'indemnité pour connaissances spéciales en langues étrangères — `CIRC-12493`
+- REGIME DES EMPRUNTS D'ETAT A LONG TERME (PERPETUELS ET AMORTISSABLES) — `CIRC-24990`
+- INSTRUCTION N° 1354/DEF/SGA/DPC/PCE/O N° 381894/DEF/DGA/DPAG/SPC fixant les règles relatives aux opérations de notation des agents sur contrat du ministère de la défense — `CIRC-9329`
+- MODIFICATION DU PLAFOND DES COTISATIONS DE SECURITE SOCIALE AU 1ER JUILLET 1986 — `CIRC-23402`
+- CIRCULAIRE N° 201/EMM/MAT/ST relative aux tenues de feu des marins pompiers — `CIRC-11299`
+- PARTICIPATION DES COMPTABLES DU TRESOR AUX OPERATIONS D'EPARGNE-LOGEMENT DU CREDIT FONCIER DE FRANCE — `CIRC-24359`
+- SERVICE DES COLLECTIVITES ET ETABLISSEMENTS PUBLICS LOCAUX 1986 - 4EME SERIE — `CIRC-24510`
+- RECETTES PERCUES PAR LES REGISSEURS DES PREFECTURES ET SOUS-PREFECTURES — `CIRC-22818`
+- RECOUVREMENT DE L'IMPOT DIRECT. NOTIFICATION PERIODIQUE DE DECISIONS DE JURISPRUDENCE — `CIRC-22376`
+- CIRCULAIRE N° 1600/DEF/DCSSA/AAF/GF relative à l'exécution du budget du service de santé des armées — `CIRC-7663`

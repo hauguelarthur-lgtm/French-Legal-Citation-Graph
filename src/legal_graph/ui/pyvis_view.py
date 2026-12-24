@@ -8,6 +8,8 @@ from pathlib import Path
 import networkx as nx
 from pyvis.network import Network
 
+from legal_graph.graph.build import article_label
+
 TEXT_COLOURS = ["#2a78d6", "#d9822b", "#3a9d6e", "#a457c4", "#b8a020", "#d35d8f"]
 OTHER_ARTICLE = "#5d6b7a"
 PANEL = Path(__file__).with_name("panel.html")
@@ -24,11 +26,13 @@ def _panel(simple: nx.DiGraph) -> str:
     """The side panel opened by a click: full text, and decisions with their links."""
     details = {
         n: {
-            "title": f"{d['text_name']}, art. {d['num']}"
+            "title": article_label(d["num"], d["text_name"])
             if d["kind"] == "article"
             else d.get("heading", d["label"]),
             "path": " > ".join(d.get("sections", [])),
             "body": d.get("body", ""),
+            "nota": d.get("nota", ""),
+            "url": d.get("url", ""),
             "parts": d.get("parts", []),
             "count": d.get("case_count", 0),
             "cases": d.get("cases", []),
@@ -67,7 +71,7 @@ def render(g: nx.MultiDiGraph, out: Path, root: str | None = None, note: str = "
     def name(d: dict) -> str:
         """Numbers alone are ambiguous once several texts are shown."""
         if d["kind"] == "article" and len(names) > 1:
-            return f"{d['label']} {d['text_name']}"
+            return f"{d['label']} {d['text_name']}".strip()
         return d["label"]
 
     for n, d in simple.nodes(data=True):
@@ -75,7 +79,7 @@ def render(g: nx.MultiDiGraph, out: Path, root: str | None = None, note: str = "
         is_root = n == root
         if d["kind"] == "article":
             title = (
-                f"{d['text_name']}, art. {d['num']} (cited by {cited})\n"
+                f"{article_label(d['num'], d['text_name'])} (cited by {cited})\n"
                 f"{' > '.join(d['sections'])}\n\n{cut(d['body'], 600)}"
             )
             title += "".join(f"\n\nAlso refers to: {p}" for p in d.get("parts", [])[:5])
@@ -106,7 +110,7 @@ def render(g: nx.MultiDiGraph, out: Path, root: str | None = None, note: str = "
         entries.append((f"{len(names) - len(colours)} other texts", OTHER_ARTICLE))
     entries += [
         ("Whole text", OTHER["text"]),
-        ("Outside LEGI or repealed", OTHER["external"]),
+        ("Not in the corpus or repealed", OTHER["external"]),
     ]
     legend = "".join(
         f'<span style="color:{c}">●</span> {html.escape(n)} &nbsp; ' for n, c in entries

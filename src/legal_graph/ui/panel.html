@@ -24,6 +24,12 @@
     parent.appendChild(e);
     return e;
   }
+  function link(parent, text, url) {
+    const a = add(parent, "a", text);
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener";
+  }
   function close() { panel.hidden = true; }
   function open(d) {
     panel.replaceChildren();
@@ -33,20 +39,19 @@
     add(panel, "h2", d.title);
     if (d.path) add(panel, "p", d.path, "path");
     add(panel, "p", d.body);
+    if (d.nota) add(panel, "p", "Note : " + d.nota, "warn");
+    if (d.url) link(panel, "Official text", d.url);
     for (const part of d.parts) add(panel, "p", "Also refers to: " + part, "path");
     if (d.count) {
       const all = d.count > d.cases.length ? ", main ones first: " + d.cases.length + " shown" : "";
-      add(panel, "h3", "Court decisions (" + d.count + all + ")");
+      add(panel, "h3", "Decisions and guidance (" + d.count + all + ")");
     }
     for (const c of d.cases) {
       const box = add(panel, "div", "", "case");
       add(box, "b", c.head);
       if (c.about) add(box, "p", c.about);
       if (c.warning) add(box, "p", "Attention : " + c.warning, "warn");
-      const a = add(box, "a", "Read on Légifrance");
-      a.href = c.url;
-      a.target = "_blank";
-      a.rel = "noopener";
+      link(box, "Read it at the source", c.url);
     }
     panel.hidden = false;
     panel.scrollTop = 0;

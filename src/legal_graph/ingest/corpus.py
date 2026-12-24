@@ -3,6 +3,8 @@
 import gzip
 import multiprocessing as mp
 import os
+import re
+import sqlite3
 import time
 from collections import Counter
 from collections.abc import Iterator
@@ -10,7 +12,7 @@ from pathlib import Path
 
 from lxml import etree
 
-from legal_graph.ingest import eu
+from legal_graph.ingest import circulars, eu, kali, overseas, treaties
 from legal_graph.ingest.legi import iter_members
 from legal_graph.models import Text
 from legal_graph.parse.articles import PARSER, parse_article, parse_text, peek
@@ -179,7 +181,130 @@ def _collect(writer: CorpusWriter, results, texts: list, count: Counter) -> list
     return problems
 
 
-def build_corpus(dump: Path, ref: str, out: Path, eu_store: Path | None = None) -> Counter:
+# --- collective agreements, treaties, circulars -------------------------------------------------
+
+
+def _rows(found: list[tuple[Text, list]]) -> dict[str, list[tuple]]:
+    rows: dict[str, list[tuple]] = {"section": [], "article": [], "alinea": [], "raw_link": []}
+    for _, articles in found:
+        for a in articles:
+            for table, values in article_rows(a).items():
+                rows[table] += values
+    return rows
+
+
+def parse_kali_batch(job: tuple[list[tuple[str, bytes]], str]):
+    batch, ref = job
+    found, errors = [], []
+    for name, xml in batch:
+        try:
+            if parsed := kali.parse(xml, ref):
+                found.append((parsed[0], [parsed[1]]))
+        except Exception as e:  # one bad file must not stop the build, but it is reported
+            errors.append((name, f"{type(e).__name__}: {e}"))
+    return _rows(found), {t.id: t for t, _ in found}, errors
+
+
+def add_kali(writer: CorpusWriter, pool, dump: Path, ref: str, count: Counter) -> list:
+    texts: dict[str, Text] = {}
+
+    def jobs():
+        batch, seen = [], set()
+        for member in kali.members(dump):
+            if member[0] not in seen:
+                seen.add(member[0])
+                batch.append(member)
+            if len(batch) == BATCH:
+                yield batch, ref
+                batch = []
+        yield batch, ref
+
+    for rows, some, errors in pool.imap_unordered(parse_kali_batch, jobs()):
+        writer.add(rows)
+        texts.update(some)
+        count["collective agreements: articles"] += len(rows["article"])
+        for name, error in errors:
+            print(f"  ERROR {name}: {error}")
+    count["collective agreements: texts"] = len(texts)
+    return [(t, True) for t in texts.values()]
+
+
+def add_treaties(writer: CorpusWriter, pool, raw: Path, ref: str, count: Counter) -> list:
+    kept, left = treaties.load(raw, ref, pool)
+    rows = _rows(kept)
+    writer.add(rows)
+    count["treaties: texts"] = len(kept)
+    count["treaties: articles"] = len(rows["article"])
+    for (kind, reason), n in Counter((k, why) for k, _, why in left).items():
+        count[f"treaties left out ({kind}): {reason[:70]}"] = n
+    return [(t, True) for t, _ in kept]
+
+
+def parse_circular_batch(job: tuple[Path, list[dict[str, str]]]):
+    store, batch = job
+    db = sqlite3.connect(f"file:{store}?mode=ro", uri=True)
+    found = []
+    for d in batch:
+        row = db.execute("SELECT text FROM body WHERE id = ?", (int(d["id"]),)).fetchone()
+        found.append(circulars.parse_circular(d, row[0] if row else ""))
+    db.close()
+    return _rows(found), [t for t, _ in found]
+
+
+def add_circulars(writer: CorpusWriter, pool, raw: Path, ref: str, count: Counter) -> list:
+    every = circulars.descriptions(raw, pool)
+    good = []
+    for d in every.values():
+        if d["state"] != "V":
+            count["circulars left out: repealed"] += 1
+        elif not re.fullmatch(r"\d{4}-\d\d-\d\d", d["date"]) or not "1900" < d["date"] <= ref:
+            count["circulars left out: no valid date"] += 1
+        else:
+            good.append(d)
+    texts = []
+    jobs = [(raw / "texts.sqlite", good[i : i + 100]) for i in range(0, len(good), 100)]
+    for rows, some in pool.imap_unordered(parse_circular_batch, jobs):
+        writer.add(rows)
+        texts += some
+        count["circulars with an abstract only"] += sum(
+            a[7].startswith(circulars.ABSTRACT_ONLY) for a in rows["article"]
+        )
+    count["circulars: texts"] = len(texts)
+    return [(t, True) for t in texts]
+
+
+def add_overseas(writer: CorpusWriter, pool, data: Path, ref: str, count: Counter) -> list:
+    texts = []
+    jobs = [(path, place, ref) for path, place in overseas.files(data)]
+    for code in pool.imap(overseas.try_read, jobs, chunksize=1):
+        if isinstance(code, tuple):
+            print(f"  overseas file not read: {code[0]} ({code[1]})")
+            continue
+        writer.add(_rows([(code.text, code.articles)]))
+        texts.append((code.text, True))
+        count[f"overseas codes: {code.place}"] += 1
+        count["overseas codes: articles"] += len(code.articles)
+        later = sum("after the reference date" in p for p in code.problems)
+        count["overseas codes: articles worded after the reference date"] += later
+    return texts
+
+
+def add_others(writer: CorpusWriter, pool, raw: Path, ref: str, count: Counter) -> list:
+    """Each of these sources is optional: `legal-graph sources` downloads them."""
+    texts = []
+    if dumps := sorted((raw / "kali").glob("Freemium_kali_global_*.tar.gz")):
+        texts += add_kali(writer, pool, dumps[-1], ref, count)
+    if (raw / "treaties" / "decrees.jsonl").exists():
+        texts += add_treaties(writer, pool, raw / "treaties", ref, count)
+    if (raw / "circulaires" / "texts.sqlite").exists():
+        texts += add_circulars(writer, pool, raw / "circulaires", ref, count)
+    texts += add_overseas(writer, pool, raw.parent, ref, count)
+    return texts
+
+
+def build_corpus(
+    dump: Path, ref: str, out: Path, eu_store: Path | None = None, raw: Path | None = None
+) -> Counter:
     start = time.monotonic()
     count: Counter = Counter()
     current: dict[str, Text] = {}
@@ -207,6 +332,8 @@ def build_corpus(dump: Path, ref: str, out: Path, eu_store: Path | None = None) 
             eu_texts = []
             if eu_store and eu_store.exists():
                 eu_texts = add_eu(writer, pool, eu_store, ref, count)
+            if raw:
+                eu_texts += add_others(writer, pool, raw, ref, count)
         texts = [(t, True) for t in current.values()] + eu_texts
         texts += [(t, False) for i, t in others.items() if i and i not in current]
         for table, n in writer.drop(ended).items():

@@ -16,11 +16,14 @@ class Text(BaseModel):
     nor: str
     short: str  # "Décret n°93-975 du 27 juillet 1993"
     title: str
-    source: str = "LEGI"  # or EU
-    version: str = ""  # EU: the consolidated version read, e.g. 02016R0679-20160504
+    source: str = "LEGI"  # or EU, KALI (collective agreements), TREATY, CIRCULAIRE
+    # or LOCAL: the codes of New Caledonia and French Polynesia (role: NC or PF)
+    # EU: the consolidated version read, e.g. 02016R0679-20160504. Other sources: the web address
+    version: str = ""
     # EU: main, council, technical or amending; "cited" once the graph shows French law cites it
     role: str = ""
-    subjects: str = ""  # EU: codes of the official subject classification
+    # EU: codes of the official subject classification. Treaties: other days they are cited by
+    subjects: str = ""
 
 
 class Section(BaseModel):

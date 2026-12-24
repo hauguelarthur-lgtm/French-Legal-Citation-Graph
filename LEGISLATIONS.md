@@ -1,8 +1,8 @@
 # Législations répertoriées
 
-Tous les textes en vigueur au 2026-11-08 présents dans le corpus : **136 676** textes, issus de la base LEGI et de l'Office des publications de l'Union européenne.
+Tous les textes en vigueur au 2026-11-08 présents dans le corpus : **201 199** textes, issus des bases LEGI, KALI, JORF et Circulaires de la DILA, de l'Office des publications de l'Union européenne, du Conseil de l'Europe, de Fedlex, du Recueil des Traités des Nations Unies, de la Conférence de La Haye, de l'Assemblée nationale et de l'administration fiscale, et des codes de Nouvelle-Calédonie et de Polynésie française téléchargés à la main.
 
-Non inclus : les textes abrogés, les conventions collectives (KALI), les autres traités (dont la CEDH) et les textes publiés au seul Journal officiel.
+Non inclus : les textes abrogés, les lois du pays et délibérations non codifiées de Nouvelle-Calédonie et de Polynésie française, et les traités sans texte numérique officiel disponible.
 
 Chaque ligne se termine par l'identifiant du texte, utilisable avec `--text` (`legal-graph show` et `view`).
 
@@ -190,3 +190,47 @@ Fichier généré par `scripts/list_texts.py` : ne pas le modifier à la main.
 
 ### Union européenne : autres actes (12)
 - [2005 à 2025](docs/legislations/ue-autres.md) : 12 textes
+
+### Conventions internationales, traités et accords bilatéraux (3 531)
+- [1843 à 2003](docs/legislations/traites-01.md) : 1 935 textes
+- [2003 à 2026](docs/legislations/traites-02.md) : 1 596 textes
+
+### Conventions collectives nationales (351)
+- [1950 à 2025](docs/legislations/conventions-collectives.md) : 351 textes
+
+### Autres accords collectifs, avenants et arrêtés d'extension (28 995)
+- [1950 à 1985](docs/legislations/accords-collectifs-01.md) : 1 717 textes
+- [1985 à 1992](docs/legislations/accords-collectifs-02.md) : 1 619 textes
+- [1992 à 1995](docs/legislations/accords-collectifs-03.md) : 1 492 textes
+- [1995 à 1999](docs/legislations/accords-collectifs-04.md) : 1 546 textes
+- [1999 à 2002](docs/legislations/accords-collectifs-05.md) : 1 613 textes
+- [2002 à 2004](docs/legislations/accords-collectifs-06.md) : 1 593 textes
+- [2004 à 2006](docs/legislations/accords-collectifs-07.md) : 1 619 textes
+- [2006 à 2007](docs/legislations/accords-collectifs-08.md) : 1 677 textes
+- [2007 à 2010](docs/legislations/accords-collectifs-09.md) : 1 857 textes
+- [2010 à 2012](docs/legislations/accords-collectifs-10.md) : 1 821 textes
+- [2012 à 2015](docs/legislations/accords-collectifs-11.md) : 1 792 textes
+- [2015 à 2017](docs/legislations/accords-collectifs-12.md) : 1 765 textes
+- [2017 à 2019](docs/legislations/accords-collectifs-13.md) : 1 731 textes
+- [2019 à 2021](docs/legislations/accords-collectifs-14.md) : 1 692 textes
+- [2021 à 2022](docs/legislations/accords-collectifs-15.md) : 1 712 textes
+- [2022 à 2024](docs/legislations/accords-collectifs-16.md) : 1 730 textes
+- [2024 à 2026](docs/legislations/accords-collectifs-17.md) : 1 702 textes
+- [2026 à 2026, et sans date](docs/legislations/accords-collectifs-18.md) : 317 textes
+
+### Circulaires (31 603)
+- [1901 à 1973](docs/legislations/circulaires-01.md) : 3 415 textes
+- [1973 à 1986](docs/legislations/circulaires-02.md) : 3 032 textes
+- [1986 à 1998](docs/legislations/circulaires-03.md) : 3 047 textes
+- [1998 à 2002](docs/legislations/circulaires-04.md) : 2 651 textes
+- [2002 à 2005](docs/legislations/circulaires-05.md) : 2 455 textes
+- [2005 à 2007](docs/legislations/circulaires-06.md) : 2 503 textes
+- [2007 à 2009](docs/legislations/circulaires-07.md) : 2 644 textes
+- [2009 à 2011](docs/legislations/circulaires-08.md) : 2 460 textes
+- [2011 à 2013](docs/legislations/circulaires-09.md) : 2 472 textes
+- [2013 à 2015](docs/legislations/circulaires-10.md) : 2 570 textes
+- [2015 à 2017](docs/legislations/circulaires-11.md) : 2 407 textes
+- [2017 à 2026](docs/legislations/circulaires-12.md) : 1 947 textes
+
+### Codes de la Nouvelle-Calédonie et de la Polynésie française (43)
+- [sans date](docs/legislations/outre-mer.md) : 43 textes

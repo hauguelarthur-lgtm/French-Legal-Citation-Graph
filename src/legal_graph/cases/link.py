@@ -19,7 +19,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from legal_graph.cases.cite import Mention
-from legal_graph.refs.corpus import Corpus
+from legal_graph.refs.corpus import Corpus, subject
 from legal_graph.refs.parse import canon, fold
 
 LOOK_BACK = 10  # years between the facts and the decision
@@ -101,7 +101,7 @@ class Linker:
         # Several codes have had the same name: Code pénal (1810 and 1994), Code de commerce…
         self.same_name: dict[str, list[str]] = {}
         for t in self.texts.texts.values():
-            if t.nature == "CODE":
+            if t.nature == "CODE" and t.source != "LOCAL":
                 name = base_name(t.title)
                 self.same_name.setdefault(OLD_NAMES.get(name, name), []).append(t.id)
 
@@ -143,14 +143,38 @@ class Linker:
             return later[0] if later else None
         return None
 
+    def _treaty(self, key: str, about: str) -> str | None:
+        """Which of the treaties of that day? The only one of the kind named ("la convention",
+        beside accession agreements), or the one whose own words are in the decision:
+        "régimes matrimoniaux", not "contrats d'intermédiaires"."""
+        kind = key.split(":")[0]
+        found = [i for i in self.texts.by_ref.get(key, ())
+                 if (t := self.texts.texts[i]).source == "TREATY" and t.nature == kind]  # fmt: skip
+        if len(found) < 2:
+            return found[0] if found else None
+        words = [subject(self.texts.texts[i].title) for i in found]
+        said = subject(about)
+        scores = []
+        for i, own in zip(found, words, strict=True):
+            rare = own - set().union(*(w for w in words if w is not own))
+            seen = len(rare & said)
+            scores.append((seen / len(rare) if seen >= 2 else 0.0, i))
+        scores.sort(reverse=True)
+        return scores[0][1] if scores[0][0] >= 0.4 and scores[1][0] <= scores[0][0] / 2 else None
+
     def link(self, m: Mention, date: str, about: str) -> tuple[list[Link], str]:
         """Return the links, or the reason why there is none."""
         if m.text.kind == "code":
+            known = self.texts.texts.get(m.text.id)
+            if known and known.source in ("TREATY", "LOCAL"):
+                return self.current(known.id, m.num)
             if m.text.id not in self.texts.texts:  # the local codes of Alsace-Moselle
                 return [], "code not in the corpus"
             ids = self.same_name.get(self._name(m.text.id), [m.text.id])
         else:
             found, why = self.texts.find_text(m.text.id, m.text.tail, set())
+            if why.startswith("several"):
+                found = self._treaty(m.text.id, about)
             if not found:  # several laws of one day: often only one has such an article
                 having = [t for t in self.texts.by_ref.get(m.text.id, ())
                           if self._versions(t, canon(m.num))]  # fmt: skip
@@ -159,8 +183,8 @@ class Linker:
                     return [], "several laws of that day" if several else "text not in the corpus"
                 found = having[0]
             ids = [found]
-            if self.texts.texts[found].source == "EU":
-                return self._eu(found, m.num)
+            if self.texts.texts[found].source != "LEGI":
+                return self.current(found, m.num)
         key = canon(m.num)
         every = sorted((v for i in ids for v in self._versions(i, key)), key=lambda v: v.start)
         if not every:
@@ -370,14 +394,37 @@ class Linker:
             self.corpus.execute("SELECT 1 FROM article WHERE id_legi = ?", (aid,)).fetchone()
         )
 
-    def _eu(self, text: str, num: str) -> tuple[list[Link], str]:
-        rows = self.corpus.execute(
-            "SELECT a.id_legi, t.version FROM article a JOIN text t ON t.id = a.text_id "
-            "WHERE a.text_id = ? AND a.num = ?", (text, num),
-        ).fetchall()  # fmt: skip
-        if len(rows) != 1:
-            return [], "EU article not in force"
-        aid, version = rows[0]
+    @lru_cache(maxsize=20000)  # noqa: B019
+    def _articles(self, text: str) -> dict[str, list[str]]:
+        out: dict[str, list[str]] = defaultdict(list)
+        for aid, num in self.corpus.execute(
+            "SELECT id_legi, num FROM article WHERE text_id = ?", (text,)
+        ):
+            out[canon(num)].append(aid)
+        return out
+
+    def current(self, text: str, num: str) -> tuple[list[Link], str]:
+        """EU law, treaties, agreements: only today's wording is known, so none is compared."""
+        info = self.texts.texts.get(text)
+        if info is None or not info.in_force:
+            return [], "text not in force, or not in the corpus"
+        if text.startswith("CEDH"):
+            num = re.split(r"[-.\s§]", num)[0]  # "6-1" and "6.1" are article 6, paragraph 1
+        found = self._articles(text).get(canon(num), [])
+        if len(found) != 1:
+            return [], "several articles share this number" if found else "article not in force"
+        aid = found[0]
+        if text.startswith("CEDH"):
+            return [Link(aid, aid, False, 1.0, "Convention on human rights")], ""
+        if info.source == "LOCAL":
+            return [
+                Link(aid, "", True, 0.0, "code of an overseas territory: wording not compared")
+            ], ""
+        if info.source != "EU":
+            return [Link(aid, "", True, 0.0, "treaty or agreement: wording not compared")], ""
+        (version,) = self.corpus.execute(
+            "SELECT version FROM text WHERE id = ?", (text,)
+        ).fetchone()
         if version.startswith("0"):  # amended since: past wordings of EU law are not available
             return [Link(aid, "", True, 0.0, "EU act amended since: wording not compared")], ""
         return [Link(aid, aid, False, 1.0, "EU act never amended")], ""

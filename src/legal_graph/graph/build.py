@@ -12,6 +12,16 @@ EDGE = ["src_article", "dst", "src_alinea", "dst_alinea", "dst_kind", "type", "s
         "confidence", "rule", "evidence_text"]  # fmt: skip
 
 
+WHOLE = "Texte"  # a circular, or a treaty without articles, is stored in one piece
+
+
+def article_label(num: str, text: str = "") -> str:
+    """ "art. 6", or "Code civil, art. 6" with the name of the text."""
+    if num == WHOLE:
+        return text
+    return ", ".join(filter(None, (text, f"art. {num}" if num else "art. (no number)")))
+
+
 def _batches(ids, size: int = 500):
     ids = list(ids)
     for i in range(0, len(ids), size):
@@ -62,7 +72,7 @@ def _describe(db: sqlite3.Connection, ids: set[str]) -> dict[str, dict]:
         ):
             body = db.execute("SELECT text FROM alinea WHERE article_id = ? ORDER BY n", (i,))
             out[i] = dict(kind="article", text_id=tid, text_name=name, nature=nature, num=num,
-                          label=f"art. {num}" if num else "art. (no number)",
+                          label=article_label(num),
                           sections=section_path(db, section),
                           body="\n".join(t for (t,) in body))  # fmt: skip
         for i, tid, title in db.execute(

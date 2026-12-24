@@ -20,19 +20,47 @@ MAX_BYTES = 450_000
 
 # (file name, heading, source, natures); None takes every nature not listed before
 GROUPS = [
-    ("constitutions", "Constitutions et lois constitutionnelles", "LEGI",
-     ("CONSTITUTION", "LOI_CONSTIT")),
+    (
+        "constitutions",
+        "Constitutions et lois constitutionnelles",
+        "LEGI",
+        ("CONSTITUTION", "LOI_CONSTIT"),
+    ),
     ("lois-organiques", "Lois organiques", "LEGI", ("LOI_ORGANIQUE",)),
     ("lois", "Lois", "LEGI", ("LOI", "LOI_PROGRAMME")),
     ("ordonnances", "Ordonnances", "LEGI", ("ORDONNANCE",)),
     ("decrets", "Décrets et décrets-lois", "LEGI", ("DECRET", "DECRET_LOI")),
     ("arretes", "Arrêtés", "LEGI", ("ARRETE",)),
     ("autres", "Autres textes français", "LEGI", None),
-    ("ue-traites", "Union européenne : traités, Charte et conventions", "EU",
-     ("TRAITE", "CHARTE", "CONVENTION")),
+    (
+        "ue-traites",
+        "Union européenne : traités, Charte et conventions",
+        "EU",
+        ("TRAITE", "CHARTE", "CONVENTION"),
+    ),
     ("ue-reglements", "Union européenne : règlements", "EU", ("REGLEMENT",)),
     ("ue-directives", "Union européenne : directives", "EU", ("DIRECTIVE",)),
     ("ue-autres", "Union européenne : autres actes", "EU", None),
+    ("traites", "Conventions internationales, traités et accords bilatéraux", "TREATY", None),
+    (
+        "conventions-collectives",
+        "Conventions collectives nationales",
+        "KALI",
+        ("CONVENTION_COLLECTIVE",),
+    ),
+    (
+        "accords-collectifs",
+        "Autres accords collectifs, avenants et arrêtés d'extension",
+        "KALI",
+        None,
+    ),
+    ("circulaires", "Circulaires", "CIRCULAIRE", None),
+    (
+        "outre-mer",
+        "Codes de la Nouvelle-Calédonie et de la Polynésie française",
+        "LOCAL",
+        None,
+    ),
 ]
 
 
@@ -101,8 +129,8 @@ def main() -> None:
     for old in OUT.glob("*.md"):
         old.unlink()
 
-    codes = sorted((r for r in rows if r[1] == "CODE"), key=lambda r: r[4])
-    left = [r for r in rows if r[1] != "CODE"]
+    codes = sorted((r for r in rows if r[1] == "CODE" and r[0] != "LOCAL"), key=lambda r: r[4])
+    left = [r for r in rows if r[1] != "CODE" or r[0] == "LOCAL"]
     index, total = [], len(codes)
     for name, heading, source, natures in GROUPS:
         found = [r for r in left if r[0] == source and (natures is None or r[1] in natures)]
@@ -117,10 +145,14 @@ def main() -> None:
     head = (
         "# Législations répertoriées\n\n"
         f"Tous les textes en vigueur au {cfg.reference_date} présents dans le corpus : "
-        f"**{number(len(rows))}** textes, issus de la base LEGI et de l'Office des publications de "
-        "l'Union européenne.\n\n"
-        "Non inclus : les textes abrogés, les conventions collectives (KALI), les autres traités "
-        "(dont la CEDH) et les textes publiés au seul Journal officiel.\n\n"
+        f"**{number(len(rows))}** textes, issus des bases LEGI, KALI, JORF et Circulaires de "
+        "la DILA, de l'Office des publications de l'Union européenne, du Conseil de l'Europe, "
+        "de Fedlex, du Recueil des Traités des Nations Unies, de la Conférence de La Haye, "
+        "de l'Assemblée nationale et de l'administration fiscale, "
+        "et des codes de Nouvelle-Calédonie et de Polynésie française téléchargés à la main.\n\n"
+        "Non inclus : les textes abrogés, les lois du pays et délibérations non codifiées de "
+        "Nouvelle-Calédonie et de Polynésie française, et les traités sans texte numérique "
+        "officiel disponible.\n\n"
         "Chaque ligne se termine par l'identifiant du texte, utilisable avec `--text` "
         "(`legal-graph show` et `view`).\n\n"
         "Fichier généré par `scripts/list_texts.py` : ne pas le modifier à la main.\n\n"

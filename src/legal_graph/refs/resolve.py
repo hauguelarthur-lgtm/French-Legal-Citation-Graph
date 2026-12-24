@@ -27,7 +27,7 @@ from legal_graph.ingest.corpus import workers
 from legal_graph.models import Edge, External, Unresolved
 from legal_graph.parse.eu import RECITALS
 from legal_graph.refs.corpus import Art, Corpus
-from legal_graph.refs.parse import ART, NBSP, Ref, ReferenceParser, Text, canon, normalise_num
+from legal_graph.refs.parse import ART, NBSP, Ref, ReferenceParser, Text, canon, fold, normalise_num
 from legal_graph.store import connect, write_graph
 
 # Wider ranges ("les articles 711 à 2279 sont applicables à Mayotte") say where the law applies.
@@ -46,14 +46,72 @@ def code_names(db: sqlite3.Connection, aliases: dict[str, str]) -> dict[str, str
     """Every name a code may be cited by: the titles in LEGI, plus the aliases."""
     names = {}
     # Repealed codes first: a code in force wins if two share a title.
-    for i, title in db.execute(
-        "SELECT id, title FROM text WHERE nature = 'CODE' ORDER BY in_force, id DESC"
+    for i, title, source in db.execute(
+        "SELECT id, title, source FROM text WHERE nature = 'CODE' ORDER BY in_force, id DESC"
     ):
+        if source == "LOCAL":  # always with its place: "code civil" alone is the national one
+            names |= dict.fromkeys(local_spellings(title), i)
+            continue
         title = re.sub(r",\s*(?:CGI|LPF)[A-Z0-9]*\b\.?", "", title.rstrip(". "))
         names[title[:1].upper() + title[1:]] = i
     return names | aliases
 
 
+_PLACES = {"nouvelle-caledonie": "NC", "polynesie francaise": "PF"}
+
+
+def local_base(title: str) -> tuple[str, str]:
+    """ "Code civil applicable en Nouvelle-Calédonie" -> ("code civil", "nouvelle-caledonie")."""
+    name = re.sub(r"nouvelle caledonie", "nouvelle-caledonie", fold(title))
+    name = re.sub(r"^ancien |\(taxes et redevances\) ", "", name)
+    place = r"(nouvelle-caledonie|polynesie francaise|province .+)"
+    m = re.match(rf"(.+?)(?: applicable)?(?: \(| (?:de la|de|en|a la) ){place}\)?$", name)
+    if m:
+        return m[1], m[2]
+    return name.replace("code polynesien", "code"), "polynesie francaise"
+
+
+def local_spellings(title: str) -> set[str]:
+    base, place = local_base(title)
+    links = ("de la", "en", "applicable en", "applicable a la", "tel qu'applicable en",
+             "dans sa version applicable en", "dans sa redaction applicable en")  # fmt: skip
+    names = {re.sub(r"^ancien ", "", fold(title)), *(f"{base} {x} {place}" for x in links)}
+    if place == "nouvelle-caledonie":
+        names |= {f"{base} de {place}", f"{base} applicable a {place}"}
+    return {n[0].upper() + n[1:] for n in names}
+
+
+def local_codes(db: sqlite3.Connection) -> dict[str, dict[str, list[str]]]:
+    """What a code's name means inside the codes of New Caledonia and of French Polynesia."""
+    out: dict[str, dict[str, list[str]]] = {"NC": defaultdict(list), "PF": defaultdict(list)}
+    for i, title, role in db.execute("SELECT id, title, role FROM text WHERE source = 'LOCAL'"):
+        out[role][local_base(title)[0]].append(i)
+    return out
+
+
+def treaty_names(db: sqlite3.Connection) -> dict[str, str]:
+    """The names of the treaties that can be cited without their date, when only one has it."""
+    names: dict[str, list[str]] = defaultdict(list)
+    for i, title in db.execute("SELECT id, title FROM text WHERE source = 'TREATY' AND in_force"):
+        if i.startswith("RS-") and title.lower().startswith("convention"):
+            name = re.split(r", faite à|\s*\(| du \d", title)[0]
+            name = re.sub(r"^convention internationale ", "convention ", fold(name))
+            if len(name.split()) >= 4 or re.search(r"\bde (?:vienne|geneve)\b", name):
+                names[name.replace("’", "'")].append(i)
+    return {n: ids[0] for n, ids in names.items() if len(ids) == 1}
+
+
+# The articles named by an amendment to an agreement or a treaty are those of the amended text.
+AMENDING_TITLE = re.compile(
+    r"(?!convention\s+collective|annexe)(?:(?:[\w'’-]+\s+){0,4}avenant\b|(?:\w+\s+){0,3}(?:modifi|amend)"
+    r"|.*\b(?:portant\s+(?:modification|révision|amendement)|modifiant)\b)",
+    re.I,
+)
+# Accessions and the treaties of Nice and Lisbon speak of the EU treaties before their articles were
+# renumbered, and of the acts they amend.
+EU_TREATY = re.compile(
+    r".*(?:adhésion\b.*\bunion\s+européenne|modifiant\s+le\s+traité\s+sur\s+l['’]union)", re.I
+)
 # "3° L'article 4 est remplacé par…" in a decree is about article 4 of the text it amends, which
 # was named several lines earlier. Never read it as article 4 of the decree itself.
 AMENDS = re.compile(
@@ -77,7 +135,7 @@ class Resolver:
     def __init__(self, db: sqlite3.Connection, aliases: dict[str, str]):
         self.db = db
         self.corpus = Corpus(db)
-        self.parser = ReferenceParser(code_names(db, aliases))
+        self.parser = ReferenceParser(code_names(db, aliases), treaty_names(db), local_codes(db))
 
     def process(self, text_id: str) -> Result:
         """Resolve every citation made by one text."""
@@ -90,6 +148,7 @@ class Resolver:
         self.parser.source = text_id
         info = self.corpus.texts[text_id]
         self.parser.nature = info.nature
+        self.parser.place = info.role if info.source == "LOCAL" else ""
         arts = self.corpus.of_text[text_id]
         ordered = self.corpus.order(text_id)[1]
         done = {a.id for a in ordered}
@@ -101,9 +160,12 @@ class Resolver:
             eu_amends = info.source == "EU" and (
                 info.role == "amending" or any(EU_AMENDS.search(x) for _, x in self.lines[a.id])
             )
+            of_another = info.source in ("KALI", "TREATY") and AMENDING_TITLE.match(info.title)
             for n, line in self.lines[a.id]:
                 self.line = line
-                amends = eu_amends or (self.parser.nature != "CODE" and AMENDS.match(line))
+                amends = (
+                    eu_amends or of_another or (self.parser.nature != "CODE" and AMENDS.match(line))
+                )
                 for ref in self.parser.parse(line):
                     # In an EU amending act, "le présent règlement" is said by the quoted text.
                     named = ref.text and not (eu_amends and ref.text.kind == "own")
@@ -192,7 +254,7 @@ class Resolver:
         if found:
             info = self.corpus.texts[found]
             return replace(t, kind="code", id=found, label=info.label), how
-        if how == "text not in LEGI":  # EU law, treaties, individual decisions…
+        if how == "text not in the corpus":  # EU law, treaties, individual decisions…
             return t, "names the text"
         return None, how
 
@@ -248,13 +310,30 @@ class Resolver:
             return
 
         text, conf, rule = self._choose_text(ref, src)
-        if self.corpus.texts[src.text].source == "EU" and text and text.id not in ("", src.text):
+        source = self.corpus.texts[src.text].source
+        if source in ("EU", "TREATY") and text and text.id not in ("", src.text):
             # "code de procédure pénale" may be the Tunisian one, "Constitution" a mere noun
             known = self.corpus.texts.get(text.id)
-            if text.id == "CONSTITUTION" or (known and known.source != "EU"):
-                self._fail(ref, alinea, "national law named by an EU act: country not certain")
+            if text.id == "CONSTITUTION" or (known and known.source not in ("EU", "TREATY")):
+                self._fail(
+                    ref, alinea, "national law named by an EU act or treaty: country not certain"
+                )
+                return
+        if text and text.rival:
+            text, conf, rule = self._local_or_national(ref, src, text, conf, rule)
+        if source == "TREATY" and text and ref.kind != "text":
+            eu_law = self.corpus.texts.get(text.id)
+            old_number = text.id in ("12016E", "12016M") or not (eu_law and eu_law.source == "EU")
+            if old_number and EU_TREATY.match(self.corpus.texts[src.text].title):
+                self._fail(ref, alinea, "EU accession or amending treaty: numbers changed since")
                 return
         if src.num.startswith("Annexe") and rule == "no text named: this one":
+            if source == "LOCAL":  # an annexed form or contract has articles of its own
+                self._fail(ref, alinea, "no text named, in the annex of a code")
+                return
+            if source == "TREATY":  # it may be about the treaty, or an act listed in the annex
+                self._fail(ref, alinea, "no text named, in the annex of a treaty")
+                return
             if self.corpus.texts[src.text].source == "EU":
                 if ref.kind == "section":  # "partie 5" is a part of an annex, or of an accord
                     self._fail(ref, alinea, "section named in an annex: text not certain")
@@ -287,6 +366,22 @@ class Resolver:
                 rule += ", range not expanded"
                 self._add_external(ref, src, alinea, text, ref.num_end, conf, rule)
             self._add_external(ref, src, alinea, text, ref.num, conf, rule)
+
+    def _local_or_national(self, ref, src, text: Text, conf: float, rule: str):
+        """ "Le code de commerce", said by a local code, is the one applicable there. But if only
+        the national code has such an article, nothing says which was meant."""
+        if not ref.num or self._find_local(text.id, ref.num, src)[0]:
+            return text, min(conf, 0.80), "the code of that name applicable in the territory"
+        if self.corpus.find(text.rival, ref.num, src, set())[0]:
+            return None, 0, "local or national code: not certain"
+        return text, conf, rule
+
+    def _find_local(self, text: str, num: str, src: Art) -> tuple[Art | None, bool]:
+        """An article "L. 12" rewritten by a "loi du pays" becomes "Lp. 12"."""
+        a, certain = self.corpus.find(text, num, src, set())
+        if a is None and self.corpus.texts[text].source == "LOCAL" and re.match(r"L\.?\d", num):
+            a, certain = self.corpus.find(text, "LP" + num[1:], src, set())
+        return a, certain
 
     def _section(self, ref, src, alinea, text, conf, rule, current) -> None:
         if not current:
@@ -335,12 +430,18 @@ class Resolver:
                           rule if end else f"{rule}, inside a range")  # fmt: skip
             return
         first, certain = self.corpus.find(text, num, src, hints)
+        if first is None and (renamed := self._find_local(text, num, src)[0]):
+            first, certain = renamed, True
+            conf, rule = min(conf, 0.70), f"{rule}, now numbered Lp."
         if first is None:
             named = not ref.text and re.match(r"[LRDA]", num)
             if named and not any(k[1] for k in self.corpus.order(text)[0]):
                 self._fail(ref, alinea, "code not named")
             else:
                 self._fail(ref, alinea, "article not in force on the reference date")
+            return
+        if not certain and "no text named" in rule and self.corpus.texts[text].source == "TREATY":
+            self._fail(ref, alinea, "no text named, in the annex of a treaty")
             return
         if not certain:
             conf, rule = min(conf, 0.60), f"{rule}, several articles share this number"

@@ -37,6 +37,9 @@ class Text:
     label: str = ""
     # "du même code", "de ladite loi": named earlier "here" (same article) or in an "earlier" one
     anaphora: Literal["here", "earlier"] | None = None
+    rival: str = (
+        ""  # ID of the national code of the same name, when a local code cites "le code civil"
+    )
     tail: str = ""  # what follows a date: "relatif à…", to tell apart texts of the same day
 
 
@@ -80,9 +83,14 @@ LATIN = (
 BIS = rf"(?:\s{LATIN})?"
 # "L. 221-7", "LO 274", "R.* 421-1", "1er", "30-IV", "150-0 B ter", "44 sexies-0 A", "1635 bis Q"
 CAPITALS = r"(?:\s(?-i:(?!(?:ET|OU|DU|DE|LA|LE|LES|AU|AUX|DES|EST|EN)\b)[A-Z]{1,4})\b(?!'))?"
+# Overseas: LP. "loi du pays"; DEL. "délibération"; PS., PN., AN. rules of a province
+SERIES = r"L\.?\s?O|L[Pp]|DEL|P[NS]|AN|[LRDA]"
+# "article R. 171/4" of the traffic code of New Caledonia. Elsewhere, "3/4" is no article number.
+SLASH = "∕"
+WITH_SLASH = re.compile(r"(\b(?:articles?|et|ou|,|à)\s(?:R\.\s?)?\d{1,3})/(?=\d{1,2}\b)")
 ART = (
-    r"(?:(?-i:L\.?\s?O|LP|[LRDA])\.?\s?\*{0,2}\s?(?=\d))?\d+(?:er\b)?(?:-\d+)*(?:-(?-i:[IVX]+)\b)?"
-    rf"(?:\.\d+\b)?{BIS}(?:-\d+)?{CAPITALS}{BIS}(?:-\d+)*"
+    rf"(?:(?-i:{SERIES})\.?\s?\*{{0,2}}\s?(?=\d))?\d+(?:er\b)?(?:{SLASH}\d+)?(?:-\d+)*(?:-(?-i:[IVX]+)\b)?"
+    rf"(?:\.\d+\b){{0,3}}{BIS}(?:-\d+)?{CAPITALS}{BIS}(?:-\d+)*"
     r"(?![\d°/])(?!\s?°|\s\d{3}\b|\s?%|\s(?:euros?|francs?|jours?|mois|ans?|années|heures?)\b)"
 )
 ORD = rf"(?:(?:{_alt(ORDINALS)})s?\b|\d+(?:er|e|ème)\b)"
@@ -161,19 +169,66 @@ LAW = re.compile(
     rf"(?:\s+{SEEN}(?=\s+n[°o]))?"
     r"(?:\s+(?:organique|constitutionnelle))?(?:\s+(?:\((?P<org>UE|C\.?\s?E\.?(?:\s?E\.?)?|Euratom)[^)]*\)|(?:UE|CE|CEE)\b))?"
     r"(?:\s+n[°o]\s*(?P<num>\d+(?:[-/]\d+)*)|\s+(?P<num2>\d{2,4}/\d+|\d{2,4}-\d+\b))?"
-    r"(?:(?P<name>\s+[^,;:.]{0,60}?)?\s+du\s+(?P<day>\d{1,2})(?:er)?\s+(?P<month>"
-    + _alt(MONTHS)
-    + r")"
+    # Its own date first, never that of another act: "la loi du 3 mai et l'arrêté du 4 juin".
+    r"(?:(?P<name>\s+(?:(?!\b(?:loi|ordonnance|décret|arrêté|articles?|code|convention"
+    r"|circulaire)\b)"
+    r"[^,;:.]){0,60}?)??\s+du\s+(?P<day>\d{1,2})(?:er)?\s+(?P<month>" + _alt(MONTHS) + r")"
     r"\s+(?P<year>\d{4}))?",
     re.I,
 )
-CEDH = re.compile(
-    r"convention(?:\s+européenne)?\s+de\s+sauvegarde\s+des\s+droits\s+de\s+l'homme"
-    r"(?:\s+et\s+des\s+libertés\s+fondamentales)?",
+_CEDH = (
+    r"convention(?:\s+européenne)?\s+(?:de\s+sauvegarde\s+)?(?:européenne\s+)?des\s+droits\s+de\s+l'homme"
+    r"(?:\s+et\s+des\s+libertés\s+fondamentales)?(?:\s+(?:du\s+4\s+novembre\s+1950|\(CEDH\)))?"
+)
+CEDH = re.compile(_CEDH, re.I)
+CEDH_PROTOCOL = re.compile(
+    rf"(?:(?:premier|1er)\s+)?protocole(?P<which>(?:\s+additionnel|\s+n[°o]\s*\d+|\s+\d+)*)"
+    rf"(?:\s+du\s+\d+\s+\w+\s+\d{{4}})?\s+(?:annexé\s+)?(?:à|de)\s+la\s+{_CEDH}",
     re.I,
 )
+# Treaties, collective agreements and circulars are known by their date and their subject:
+# "la convention relative au statut des réfugiés, signée à Genève le 28 juillet 1951".
+_NAME = (
+    r"(?:(?!\b(?:loi|décret|ordonnance|arrêté|articles?|code|convention|accord|protocole|règlement"
+    r"|directive|décision|avenant|avant|après|depuis|compter|jusqu|vigueur|que|qui|dont|ser(?:a|ont)|au\s+plus\s+tard|publiée?|et\s+stocké)\b)"
+    r"[^;:.()]){0,200}?"
+)
+NAMED_ACT = re.compile(
+    r"(?P<nature>convention|accord|protocole|traité(?!\s+(?:et|ou|par|dans|conform))|arrangement"
+    r"|circulaire)\b"
+    rf"(?P<name>{_NAME})\s+(?:du|le|en\s+date\s+du)\s+(?P<day>\d{{1,2}})(?:er)?\s+(?P<month>{_alt(MONTHS)})"
+    r"\s+(?P<year>\d{4})\b",
+    re.I,
+)
+SUBJECT = re.compile(
+    r"\s*,?\s*(?:modifiée?\s+)?(?:relati|concernant|sur\b|pour\b|entre\b|en\s+(?:vue|matière)|tendant|portant|visant"
+    r"|fixant|instituant|contre\b|d(?:e|u|es)\s+(?:l'|la\s+)?\w)",
+    re.I,
+)
+LABOUR = re.compile(r"\bO\.?I\.?T\b|\bB\.?I\.?T\b|internationale?\s+du\s+travail", re.I)
+# "n° 1998 / 2006", "n° 92- 376 du 1er avril"
+SPACED = re.compile(
+    r"(?<=[°o]\s)(\d{2,4})(?:\s+(/)\s*(\d{2,4})\b|(?:\s+(-)\s*|(-)\s+)(\d{2,4})(?=\s+du\s))"
+)
+UNKNOWN_NAME = re.compile(r"\s*(?:du|de\s+la|de\s+l')\s*[A-Z]{3,}\b")  # "article 17 de la CML"
+# "l'article 1er, A, 2° de la convention": section A of article 1. Blanks keep the positions.
+TREATY_PART = re.compile(
+    r"(\barticle\s+(?:1er|premier|\d+(?!\d)))(?:[\s,]+(?:[A-F]\b|§?\s*\d{1,2}\s?[°)]?(?=[\s,])|\(?[a-z]\)))+"
+    r"\s*,?(?=\s*(?:de\s+la\s+(?:même\s+)?[Cc]onvention|de\s+l'[Aa]ccord|du\s+(?:[Pp]rotocole|[Tt]raité))\b)"
+)
 EU_NATURES = {"REGLEMENT", "DIRECTIVE", "DECISION", "TRAITE", "CHARTE", "CONVENTION"}
+# "paragraphe 6, alinéa a, de l'annexe D": the letter hides what follows
+LETTER_PART = re.compile(r"(?<=\d),?\s+alinéas?\s+[a-z]\)?(?=\s*,?\s+(?:de\s+la\b|de\s+l'|du\b))")
 CONSTITUTION = Text("law", "CONSTITUTION", "Constitution du 4 octobre 1958")
+# The noun is no text: "Constitution du dossier", "2. Constitution de provisions".
+IS_TEXT = re.compile(r"\b(?:la|cette|notre)\s+$", re.I)
+IS_NOUN = re.compile(
+    r"\s+(?:d'|des?\b|du\b)(?!\s*(?:4\s+octobre|1958|la\s+(?:V|République|France)))"
+)
+YEAR_1958 = re.compile(
+    r"\s+(?:du\s+4\s+octobre\s+1958|de\s+1958|française)|\s*,?\s+(?:notamment|art)"
+)
+OLDER = re.compile(r"\s+(?:du\s+(\d+)(?:er)?\s+(\w+)\s+|de\s+)(1[78]\d\d|194\d)\b")
 ANNEX_OF = re.compile(
     r"(?:l')?annexe\s+(?P<n>[IVX]+)\s+(?:au|du)\s+(?P<same>même\s+code|présent\s+code|dit\s+code)?"
 )
@@ -206,10 +261,26 @@ TREATIES = [
     ("sur l'union européenne", "TRAITE:TUE", "Traité sur l'Union européenne"),
     ("instituant la communauté", "TRAITE:TCE", "Traité instituant la Communauté européenne"),
 ]
+# How the codes of New Caledonia and French Polynesia tell the local code from the national one
+PLACE = (
+    r"(?:nouvelle[- ]caledonie|polynesie francaise|provinces?\s+(?:sud|nord|des\s+iles\s+loyaute))"
+)
+LOCALLY = re.compile(
+    r"\s*,?\s*(?:(?:tel\s+(?:que\s+rendu\s+|qu')|(?:dans\s+)?(?:sa|leur)\s+(?:version|redaction)\s+)?"
+    rf"applicable\s+(?:localement|(?:en|a|dans)\s+(?:la\s+)?{PLACE})|(?:de\s+la|de|en)\s+{PLACE})\b"
+)
+NATIONAL = re.compile(r"\s+(?:national|metropolitain|de\s+l'etat|de\s+la\s+metropole)\b")
+# "code de l'environnement de la province Sud": another code than the national one
+OF_A_PLACE = re.compile(rf"\s+(?:de\s+la|de)\s+{PLACE}\b")
+LOCAL_LAW = re.compile(
+    r"loi\s+du\s+pays(?:\s+(?:modifiée|susvisée|précitée))?(?:\s+n[°o]\s*(?P<num>\d+(?:[-/]\s?\d+)*))?"
+    r"(?:\s+du\s+(?P<day>\d{1,2})(?:er)?\s+(?P<month>" + _alt(MONTHS) + r")\s+(?P<year>\d{4}))?",
+    re.I,
+)
 # Most lines contain no reference at all: this quick test avoids the full search.
 TRIGGER = re.compile(
     r"article|livre|titre|section|chapitre|paragraphe|partie|code|loi|ordonnance|décret|arrêté"
-    r"|règlement|directive|convention|traité|constitution|\((?:alin|\d+e)|^\d+°|^[a-z]\)|^-",
+    r"|règlement|directive|convention|traité|constitution|accord|protocole|circulaire|arrangement|\((?:alin|\d+e)|^\d+°|^[a-z]\)|^-",
     re.I,
 )
 SAME = r"(?:ce\s+même|cette\s+même|même|ledit|dudit|ladite|dite|ce|cet|cette)"
@@ -226,14 +297,18 @@ HEAD = re.compile(
     r"|(?P<code>\b(?:code|livre\s+des\s+procédures)\b)"
     r"|(?P<constitution>\b(?-i:Constitution)\b)"
     r"|(?P<law>\b(?:loi|ordonnance|décret-loi|décret|règlement|directive|convention|traité|arrêté)\s+(?=n[°o]|\(|\d|(?:UE|CE|CEE)\s|déléguée?\s|d'exécution\s|du\s+\d"
-    rf"|{SEEN}\s+(?:du\s+\d|n[°o])|d[eu]\s|européenne))",
+    rf"|{SEEN}\s+(?:du\s+\d|n[°o])|d[eu]\s|européenne))"
+    rf"|(?P<act>\b(?:(?:convention|accord|traité|arrangement|circulaire)\b(?={_NAME}\s(?:du|le)\s+\d{{1,2}}(?:er)?\s+(?:{_alt(MONTHS)})\s+\d{{4}})"
+    rf"|convention\s+(?=internationale|relative|unique|des\s|sur\s)|(?:(?:premier|1er)\s+)?protocole\s))",
     re.I,
 )
 
 
 def _nature(t: Text) -> str:
     """ "LOI:78-17" -> "LOI" """
-    return "CONVENTION" if t.id == "CEDH" else t.id.split(":")[0]
+    if t.id.startswith("CEDH"):
+        return "PROTOCOLE" if "-" in t.id else "CONVENTION"
+    return t.id.split(":")[0]
 
 
 def fold(s: str) -> str:
@@ -245,7 +320,7 @@ def fold(s: str) -> str:
 def normalise_num(num: str) -> str:
     """ "L. 221-7" -> "L221-7", "1er" -> "1"."""
     num = re.sub(r"(?<=\d)er\b", "", " ".join(num.split()))
-    return re.sub(r"^(L\.?\s?O|LP|[LRDA])\.?\s?\*{0,2}\s?(?=\d)",
+    return re.sub(rf"^({SERIES})\.?\s?\*{{0,2}}\s?(?=\d)",
                   lambda m: re.sub(r"\W", "", m[1]), num)  # fmt: skip
 
 
@@ -253,7 +328,8 @@ def canon(num: str) -> str:
     """One spelling per article number, for comparing: "Article R.* 1 bis" -> "R1BIS"."""
     num = re.sub(r"^\s*articles?\s+(?=\S)", "", num, flags=re.I)
     num = re.sub(r"(?<=\d)\s?er\b", "", num, flags=re.I)
-    return re.sub(r"[\s.*]", "", num).upper()
+    # "7.1" is not article 71, but the dot of "L. 121-1" means nothing
+    return re.sub(r"[\s*]|(?<!\d)\.|\.(?!\d)", "", num).upper().replace(SLASH, "/")
 
 
 def roman(s: str) -> int:
@@ -312,10 +388,27 @@ def parse_selectors(s: str) -> tuple[Selector, ...]:
     return tuple(out)
 
 
+def _older(m: re.Match) -> Text:
+    """The Constitution of 1946, 1848…: parts of these two are still in force."""
+    day = {"1946": "1946-10-27", "1848": "1848-11-04"}.get(m[3], m[3])
+    return Text("law", f"CONSTITUTION:{day}", f"Constitution de {m[3]}")
+
+
 class ReferenceParser:
     """Reads the alinéas of one article in order, remembering what "le même code" refers to."""
 
-    def __init__(self, code_names: dict[str, str]):
+    def __init__(
+        self,
+        code_names: dict[str, str],
+        treaty_names: dict[str, str] | None = None,
+        local_codes: dict[str, dict[str, list[str]]] | None = None,
+    ):
+        # {"NC": {"code de commerce": [ID]}}: what this name means inside a local code
+        self.local_codes = local_codes or {}
+        self.place = ""  # NC or PF while reading one of their codes
+        # "convention relative aux droits de l'enfant" -> ID: treaties cited without their date
+        self.treaties = sorted((treaty_names or {}).items(), key=lambda x: -len(x[0]))
+        self.treaty_ids = {t for _, t in self.treaties}
         self.source = ""  # ID of the text being read
         self.nature = ""  # LOI, DECRET, CODE…
         titles = {fold(n): (i, n) for n, i in code_names.items()}
@@ -357,12 +450,44 @@ class ReferenceParser:
     def _code_at(self, s: str, pos: int) -> tuple[Text, int] | None:
         """Read "code civil" or "livre des procédures fiscales" at `pos`."""
         rest = s[pos : pos + 130]
+        if self.local_codes.get(self.place):
+            found = self._local_code(rest) or self._read_code(rest)
+            return found and (found[0], pos + found[1])
         if rest not in self._codes_seen:
             if len(self._codes_seen) > 20000:
                 self._codes_seen.clear()
             self._codes_seen[rest] = self._read_code(rest)
         found = self._codes_seen[rest]
         return found and (found[0], pos + found[1])
+
+    def _local_code(self, s: str) -> tuple[Text, int] | None:
+        """ "le code de commerce", said by a local code: the local one, unless it says otherwise."""
+        rest = fold(s)
+        if len(rest) != len(s):
+            return None
+        codes = self.local_codes[self.place]
+        for base in sorted(codes, key=len, reverse=True):
+            if not rest.startswith(base) or rest[len(base) : len(base) + 1].isalnum():
+                continue
+            here, end = LOCALLY.match(rest, len(base)), len(base)
+            if m := NATIONAL.match(rest, end):
+                national = self._read_code(s[:end])
+                return national and (national[0], m.end())
+            exact = self._read_code(s)  # "code de l'environnement de la province Nord"
+            if exact and exact[1] > end:
+                return exact
+            if m := OF_A_PLACE.match(rest, end):  # that of another place, or not in the corpus
+                if not re.search(r"caledonie|polynesie", m[0]):
+                    return Text("code", f"LOCAL:{rest[: m.end()]}", s[: m.end()]), m.end()
+            ids = codes[base]
+            if len(ids) > 1:
+                ids = [self.source] if self.source in ids else []
+            if not ids:
+                return Text("unknown", label=f"{s[:end]}: province not stated"), end
+            national = next((i for n, _, i in self.names if n == base), "")
+            rival = "" if here else national
+            return Text("code", ids[0], s[:end], rival=rival), here.end() if here else end
+        return None
 
     def _read_code(self, s: str) -> tuple[Text, int] | None:
         rest = fold(s)
@@ -371,10 +496,14 @@ class ReferenceParser:
         for folded, name, cid in self.names:
             if rest.startswith(folded) and not rest[len(folded) : len(folded) + 1].isalnum():
                 end = len(folded)
+                if m := OF_A_PLACE.match(rest, end):
+                    return Text("code", f"LOCAL:{rest[: m.end()]}", s[: m.end()]), m.end()
                 if m := re.compile(r"\s+locale?\b", re.I).match(s, end):
                     return Text("code", f"LOCAL:{folded}", f"{name} local"), m.end()
                 return Text("code", cid, name), end
         for folded, name, cid in self.names:  # the official text has typos: "code civilest"
+            if cid[:3] in ("NC-", "PF-"):  # "province Sud" is no typo for "province Nord"
+                continue
             matcher = SequenceMatcher(None, rest[: len(folded)], folded)
             if matcher.quick_ratio() > 0.94 and matcher.ratio() > 0.94:
                 return Text("code", cid, name), re.compile(r"\w*").match(s, len(folded)).end()
@@ -385,15 +514,42 @@ class ReferenceParser:
         return None
 
     def _law_at(self, s: str, pos: int) -> tuple[Text, int] | None:
+        if m := CEDH_PROTOCOL.match(s, pos):
+            n = re.search(r"\d+", m["which"])
+            n = int(n[0]) if n else 1
+            return Text("law", f"CEDH-P{n}", f"Protocole n° {n} à la CEDH"), m.end()
         if m := CEDH.match(s, pos):
             return Text("law", "CEDH", "Convention européenne des droits de l'homme"), m.end()
+        if m := LOCAL_LAW.match(s, pos):  # voted in Nouméa or Papeete: not in the corpus
+            when = (
+                f"{m['year']}-{MONTHS[m['month'].lower()]:02}-{int(m['day']):02}"
+                if m["day"]
+                else ""
+            )
+            if not (m["num"] or when):
+                return None
+            num = re.sub(r"\s", "", m["num"] or when)
+            key = f"LOI_DU_PAYS:{self.place or '?'}:{num}"
+            return Text("law", key, " ".join(m[0].split())), m.end()
         m = LAW.match(s, pos)
+        if m and not (m["num"] or m["num2"] or m["year"]):
+            m = None
+        if fold(s[pos : pos + 4]) in ("conv", "acco", "prot", "trai", "arra", "circ") and not (
+            m and (m["num"] or m["num2"])
+        ):
+            return self._act_at(s, pos)
         if not m:
             return None
         nature = m["nature"].lower().replace("décret-loi", "décret")
         num = m["num"] or m["num2"]
+        if self.place and nature == "arrêté" and not re.search(r"minist", s[pos : m.end() + 60]):
+            # an act of the local government: its number says nothing to LEGI
+            day = m["year"] and f"{m['year']}-{MONTHS[m['month'].lower()]:02}-{int(m['day']):02}"
+            return Text("law", f"ARRETE_{self.place}:{num or day}", " ".join(m[0].split())), m.end()
         if num:
             key = fold(nature).upper() + ":" + num
+            if nature == "convention" and LABOUR.search(s[max(0, pos - 150) : m.end() + 150]):
+                key = f"CONVENTION:OIT-{num}"
         elif m["year"]:
             month = MONTHS[m["month"].lower()]
             key = f"{fold(nature).upper()}:{m['year']}-{month:02}-{int(m['day']):02}"
@@ -402,10 +558,34 @@ class ReferenceParser:
         tail = "" if num else s[m.end() : m.end() + 160]
         return Text("law", key, " ".join(m[0].split()), tail=tail), m.end()
 
+    def _act_at(self, s: str, pos: int) -> tuple[Text, int] | None:
+        """A treaty, collective agreement or circular, by its date or by its exact name."""
+        if s[pos : pos + 6].lower() == "traité":  # those of the EU are known by name
+            rest = s[pos : pos + 70].lower()
+            for words, key, label in TREATIES:
+                if words in rest:
+                    return Text("law", key, label), pos + 6
+        if m := NAMED_ACT.match(s, pos):
+            nature = fold(m["nature"]).upper()
+            day = f"{m['year']}-{MONTHS[m['month'].lower()]:02}-{int(m['day']):02}"
+            after = s[m.end() : m.end() + 160]
+            tail = m["name"].strip(" ,")
+            if SUBJECT.match(after):
+                tail += " " + re.split(r"[;.]", after)[0]
+            label = " ".join(m[0].split())
+            return Text("law", f"{nature}:{day}", label, tail=tail.strip() or "-"), m.end()
+        rest = fold(s[pos : pos + 220])
+        rest_plain = re.sub(r"^convention internationale ", "convention ", rest)
+        for name, tid in self.treaties:
+            if rest_plain.startswith(name) and not rest_plain[len(name) : len(name) + 1].isalnum():
+                end = pos + len(name) + len(rest) - len(rest_plain)
+                return Text("code", tid, " ".join(s[pos:end].split())), end
+        return None
+
     def _qualifier(self, s: str, pos: int) -> tuple[Text | None, int]:
         """Read what follows an article number: "du code civil", "de la même loi"…"""
         m = re.compile(
-            QUALIFIED + r"\s*,?\s*(?:du|de\s+la|de\s+l'|de|dudit|de\s+ladite|des)\s*", re.I
+            QUALIFIED + r"\s*,?\s*(?:dudit|du|de\s+ladite|de\s+la|de\s+l'|de|des)\s*", re.I
         ).match(s, pos)
         if x := ACRONYM.match(s, pos):
             return Text("code", self.acronyms[x[1]][0], self.acronyms[x[1]][1]), x.end()
@@ -415,17 +595,23 @@ class ReferenceParser:
         said_same = re.search(r"dudit|ladite", m[0], re.I)
         if x := re.compile(
             r"présente?s?\s+(?:code|annexe|loi|ordonnance|décret|arrêté|décision|statuts?|règlement|accord"
-            r"|convention|délibération|directive|traité|charte)\b",
+            r"|convention|délibération|directive|traité|charte|protocole|avenant|arrangement)\b",
             re.I,
         ).match(s, p):
             # A délibération or convention annexed to an arrêté has its own article 2.
             word = fold(x[0].split()[1]).rstrip("s").upper()
             if word in ("DELIBERATION", "CONVENTION", "ACCORD", "STATUT", "DIRECTIVE", "TRAITE",
-                        "CHARTE"):  # fmt: skip
-                if not self.nature.startswith(word):
+                        "CHARTE", "PROTOCOLE", "AVENANT", "ARRANGEMENT"):  # fmt: skip
+                same = {"TRAITE", "CONVENTION", "ACCORD", "STATUT", "CHARTE", "ARRANGEMENT"}
+                treaty = self.nature in ("CONVENTION", "ACCORD") and word in same
+                if not self.nature.startswith(word) and not treaty:
                     return Text("unknown", label=x[0]), x.end()
             return Text("own"), x.end()
         if x := re.compile(r"Constitution\b").match(s, p):
+            if old := OLDER.match(s, x.end()):
+                return _older(old), old.end()
+            if IS_NOUN.match(s, x.end()):  # that of the Universal Postal Union…
+                return Text("unknown", label="another constitution"), x.end()
             return CONSTITUTION, x.end()
         if x := re.compile(r"(TFUE|TUE)\b").match(s, p):
             return Text("law", f"TRAITE:{x[1]}", x[1]), x.end()
@@ -445,7 +631,8 @@ class ReferenceParser:
             if base and (t := self.annexes.get((base.id, x["n"]))):
                 return t, end
         x = re.compile(
-            rf"(?:{SAME}\s+)?(code|loi|ordonnance|décret|arrêté|règlement|directive|convention)\b",
+            rf"(?:{SAME}\s+)?(code|loi|ordonnance|décret|arrêté|règlement|directive|convention"
+            r"|accord|protocole|circulaire)\b",
             re.I,
         ).match(s, p)
         if x and x[1].lower() == "code":
@@ -464,19 +651,25 @@ class ReferenceParser:
             if (last := self.laws.get(fold(x[1]).upper())) and not named:
                 return self._back(last), x.end()
             return Text("unknown", label=x[0]), x.end()
-        if "," not in m[0] and (x := FOREIGN.match(s, p)):
+        annex = s[p : p + 6].lower() == "annexe"  # "l'article 1er, paragraphe 6, de l'annexe D"
+        if ("," not in m[0] or annex) and (x := FOREIGN.match(s, p)):
             if x[0].lower().startswith("traité"):
                 rest = s[p : p + 70].lower()
                 for words, key, label in TREATIES:
                     if words in rest:
                         return Text("law", key, label), x.end()
             return Text("unknown", label=x[0]), x.end()
+        if x := UNKNOWN_NAME.match(s, pos):
+            return Text("unknown", label=x[0].strip()), x.end()
         return None, pos
 
     def _remember(self, t: Text | None) -> None:
-        if t and t.kind in ("own", "code"):
+        if t and t.kind in ("own", "code") and t.id not in self.treaty_ids:
             self.last_code = replace(t, anaphora=None)
             self.fresh.add("code")
+        elif t and t.kind == "code" and t.id in self.treaty_ids:
+            self.laws["CONVENTION"] = replace(t, anaphora=None)
+            self.fresh.add("CONVENTION")
         elif t and t.kind == "law":
             self.laws[_nature(t)] = replace(t, anaphora=None)
             self.fresh.add(_nature(t))
@@ -488,6 +681,11 @@ class ReferenceParser:
             self.listing = False
             return []
         s = raw.translate(NBSP)
+        if self.place == "NC":
+            s = WITH_SLASH.sub(rf"\1{SLASH}", s)
+        s = SPACED.sub(lambda m: "".join(filter(None, m.groups())).ljust(len(m[0])), s)
+        s = LETTER_PART.sub(lambda m: " " * len(m[0]), s)
+        s = TREATY_PART.sub(lambda m: m[1] + " " * (len(m[0]) - len(m[1])), s)
         refs: list[Ref] = []
         groups: list[list[Ref]] = []  # references written with one "article(s)" head
         pos = 0
@@ -535,9 +733,16 @@ class ReferenceParser:
                     self._remember(found[0])
                     pos = found[1]
             elif m["constitution"]:
-                self._remember(CONSTITUTION)
-                group = [Ref("text", m.start(), pos, m[0], text=CONSTITUTION)]
-            elif m["law"] and (found := self._law_at(s, m.start())):
+                text = CONSTITUTION
+                if old := OLDER.match(s, pos):
+                    text, pos = _older(old), old.end()
+                elif IS_NOUN.match(s, pos) or not (
+                    IS_TEXT.search(s[: m.start()]) or YEAR_1958.match(s, pos)
+                ):
+                    continue
+                self._remember(text)
+                group = [Ref("text", m.start(), pos, s[m.start() : pos], text=text)]
+            elif (m["law"] or m["act"]) and (found := self._law_at(s, m.start())):
                 self._remember(found[0])
                 pos = found[1]
                 group = [Ref("text", m.start(), pos, s[m.start() : pos], text=found[0])]
@@ -545,7 +750,7 @@ class ReferenceParser:
                 groups.append(group)
         self._inherit(s, groups)
         for g in groups:
-            refs += g
+            refs += [replace(r, evidence=r.evidence.replace(SLASH, "/")) for r in g]
         return refs
 
     def _before(self, s: str, pos: int) -> tuple[tuple[Selector, ...], int]:
@@ -681,5 +886,12 @@ class ReferenceParser:
             if not kinds <= {"article", "section"} or here[0].text or here[0].anchor:
                 continue
             target = after[0].text or after[0].inherited
+            # "article 14 du chapitre II de l'accord du 11 décembre": no doubt about the text
+            nested = re.fullmatch(
+                r"\s+(?:du|de\s+la|de\s+l'|des)\s+", s[here[-1].end : after[0].start]
+            )
+            if nested and after[0].kind == "section" and after[0].text:
+                groups[i] = [replace(r, text=after[0].text) for r in here]
+                continue
             if target and target.kind != "own" and glue.fullmatch(s[here[-1].end : after[0].start]):
                 groups[i] = [replace(r, inherited=target) for r in here]
